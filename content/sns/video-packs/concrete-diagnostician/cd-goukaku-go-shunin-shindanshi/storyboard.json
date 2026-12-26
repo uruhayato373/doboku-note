@@ -530,8 +530,8 @@
       "caption": "今回の技士合格だけでは、まだ受けられない",
       "visual": {
         "kind": "sheet",
-        "heading": "主任技士の受験資格の道",
-        "sheetTitle": "2026年度の決まり（今回の合格者は2029年度からの計算）",
+        "heading": "主任技士の受験資格（2026年度）",
+        "sheetTitle": "技士の道：今回の合格者は2029年度から（同じ決まりなら）",
         "rows": [
           {
             "label": "技士の合格",
@@ -604,14 +604,14 @@
       "start": 352,
       "end": 365,
       "narration": "主任技士に受かった人は、診断士を考える時期です。進むなら、講習を申し込み、登録の手続きを済ませます。今年は受けない人も、登録申込は忘れないでください。",
-      "caption": "受けない人も登録申込は忘れない",
+      "caption": "診断士を受けない人も登録申込は忘れない",
       "visual": {
         "kind": "points",
         "heading": "主任技士に受かった人",
         "items": [
           "診断士へ進むなら講習の申込",
           "合格した主任技士の登録申込",
-          "受けない人も登録申込は忘れない"
+          "診断士を受けない人も登録申込は忘れない"
         ]
       },
       "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
@@ -971,5 +971,12 @@
       },
       "sourceRef": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261226",
+    "coverRevision": "cover-pop-20261226",
+    "layout": "diagram-led"
+  }
 }

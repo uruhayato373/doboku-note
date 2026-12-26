@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "元発注者が解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/cover-pop.399e2832.png",
+        "sha256": "399e28328777757c55edd96dc9ef76811b5808e992a041c5c50aecdbb337e2eb",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "ae6edae47db4ed09d4fdcd0c82fe066f8c119482abdf335e14262908368b1580"
+      }
     }
   }
 }

@@ -1587,6 +1587,112 @@
         "expected": 3614,
         "heard": 3460
       }
+    },
+    "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform": {
+      "videoSha256": "7b03888fa58be8ec124d2f6ae287062cc0d8566456d12910f16cb7c8f3c4de49",
+      "at": "2026-12-26T10:03:05.946Z",
+      "similarity": 0.963,
+      "sceneSimilarityMin": 0.79,
+      "sceneSimilarityMinScene": 10,
+      "sceneCount": 40,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 1,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 9,
+          "token": "8区",
+          "expected": "ハック"
+        },
+        {
+          "scene": 14,
+          "token": "13.8パーセント",
+          "expected": "ジュウサンテンハチパアセント"
+        },
+        {
+          "scene": 16,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 17,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 18,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 19,
+          "token": "JCI",
+          "expected": "ジェイシイアイ"
+        },
+        {
+          "scene": 20,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 22,
+          "token": "2029年",
+          "expected": "ニセンニジュウキュウネン"
+        },
+        {
+          "scene": 22,
+          "token": "2029年",
+          "expected": "ニセンニジュウキュウネン"
+        },
+        {
+          "scene": 23,
+          "token": "2026年",
+          "expected": "ニセンニジュウロクネン"
+        },
+        {
+          "scene": 26,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 31,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 32,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 34,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 38,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 39,
+          "token": "JCI",
+          "expected": "ジェイシイアイ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3173,
+        "heard": 3059
+      }
     }
   }
 }

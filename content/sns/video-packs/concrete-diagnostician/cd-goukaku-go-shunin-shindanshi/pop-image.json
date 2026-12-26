@@ -1,0 +1,1511 @@
+{
+  "revisions": {
+    "cover-pop-20261226": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #6E3A8C と濃色 #522A69、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『合格発表のあと』『主任技士か』『診断士か』を大きく配置。上部の黄色帯に小さく『元発注者が解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 下端18%（高さの82%より下）に「診断士か」の文字の下部と縁取りがかかっていて、字幕と重なる。文字と先生の外見、ヘルメットのdoboku-noteは正しい。直し方: 文字ブロック3行を少し小さくするか上へ寄せ、「診断士か」の黒と白の縁取りの下端まで画面の上から80%より上に収める。黄色帯・左右の余白・先生の描き方は現状を保つ。下20%は背景だけにする",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-cover.720c7f09.png",
+          "sha256": "720c7f09c891ff34c35ee887ad606406010464fd15fb3b1b362ad9df92d74af2"
+        },
+        "generatedAt": "2026-12-26T10:00:28.363Z"
+      },
+      "copy": {
+        "exam": "concrete-diagnostician",
+        "headline": [
+          "合格発表のあと",
+          "主任技士か",
+          "診断士か"
+        ],
+        "authority": "元発注者が解説"
+      },
+      "output": {
+        "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/cover-pop.399e2832.png",
+        "sha256": "399e28328777757c55edd96dc9ef76811b5808e992a041c5c50aecdbb337e2eb",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "720c7f09c891ff34c35ee887ad606406010464fd15fb3b1b362ad9df92d74af2"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-26T10:00:28.363Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指定の文字3行と帯がすべて正しく、下端はごくわずかに縁取りが掛かるだけで文字は隠れない。先生の外見とヘルメットのdoboku-noteも正しい",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261226": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer-two",
+          "inputSha256": "21ce4d6dddbe88a256ced765926b51f2325e8b02c0714e019195d06ce5949412",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士へ進む今回の合格者』。 図の表題『2つの締切』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『診断士の講習の申込』 『2月1日まで』、2行目 『合格した資格の登録申込』 『2月5日まで（予定）』。 この場面の説明（文字にしない）: 今回、技士か主任技士に受かって診断士へ進むなら、講習の申込は2月1日まで。合格した資格の登録申込は、2月5日までの予定です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-answer-two.39b22f45.png",
+              "sha256": "39b22f457d0d121cc77f432aac702fd1f20baa3f77af9eefbee594a6b77a1be5"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/answer-two-diagram.a4ab45cd.png",
+            "sha256": "a4ab45cd110efe753c77e4d4c15129e11bb03242eb1f6a9c85f570a3c6f12bd0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "39b22f457d0d121cc77f432aac702fd1f20baa3f77af9eefbee594a6b77a1be5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・2行の項目と値が指示どおりで誤字がなく、講習申込と2月1日、登録申込と2月5日（予定）の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "goal",
+          "inputSha256": "c120ea898f2faf2bda67d1289bf37557084cc578ad74b8c380fd353cef519529",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画で決めること』。 図に入れる文字: 『主任技士か、診断士か』 『いつまでに何を申し込むか』 『結果が合わなかった人の道』。 この場面の説明（文字にしない）: この1本で、次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかを決めます。結果が合わなかった人の道も示します。 前回の不合格の理由を直す: 「結果が合わなかった人の道」の線が分岐点から出て矢印で「いつまでに何を申し込むか」へ戻っており、不合格の人の道が申込の項目に合流する意味に読める。直し方: 3つの項目「主任技士か、診断士か」「いつまでに何を申し込むか」「結果が合わなかった人の道」を同じ大きさ・同じ形の独立した並列の枠として縦に並べる。分岐点からそれぞれへ1本ずつ線を引くか線なしにし、項目どうしを結ぶ線や矢印は描かない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-goal.1900e577.png",
+              "sha256": "1900e5776bcc2fd74801bde86b3ff6e7e7d289d9dce406dce3e07dd1b36367b6"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/goal-diagram.7803e702.png",
+            "sha256": "7803e70280dd38c5eb8cd56579c20aba603df780dd2ac0d6e396c11dba0c7b0f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1900e5776bcc2fd74801bde86b3ff6e7e7d289d9dce406dce3e07dd1b36367b6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目が同じ形の独立した枠で並び、合流する矢印が無くなった。見出しと3項目の文字も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "author",
+          "inputSha256": "f372f2be851614a3cc9f086b20d2c90bd1facb6f1916fe582ad4465e8b45b654",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『作り手』。 図に入れる文字: 『元・自治体の土木職（発注者）』 『コンクリート主任技士』 『コンクリート診断士』。 この場面の説明（文字にしない）: 話すのは、元は自治体の土木職で、発注する側にいた者です。主任技士は2016年、診断士は2018年に取得しました。コンクリート技士は持っていません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-author.b371c0a0.png",
+              "sha256": "b371c0a0d6793c068f8e537216b14487413758fcffadbc9b19da8729fbef3e37"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/author-diagram.315d0009.png",
+            "sha256": "315d0009477b49631bb30b723a392b0ecc55e73bea7fcf441f635533da0d35f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b371c0a0d6793c068f8e537216b14487413758fcffadbc9b19da8729fbef3e37"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指定の文字がすべて正しく、元発注者の経歴と保有2資格を並列に結んでおり意味に合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "which",
+          "inputSha256": "d1d3eb779e1df4f704b3ad3257ef5837cd15ca286ea27709cfa4e8c7a1778f45",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『あなたはどれですか』。 図に入れる文字: 『技士に受かった』 『主任技士に受かった』 『結果が合わなかった』 『どちらも受けていない』。 この場面の説明（文字にしない）: まず、あなたはどれですか。一つ目、技士に受かった。二つ目、主任技士に受かった。三つ目、結果が合わなかった。四つ目、どちらも受けていない。後半で、それぞれの次の一手を示します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-which.41ab5454.png",
+              "sha256": "41ab54544ad1e91817c1c2e934142b375e9e27975fcdc1116d9cf937cc21c7f4"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/which-diagram.c1ab876f.png",
+            "sha256": "c1ab876f408f81ca1da8f03ffa940c7809c4752060b3ad58291489d76ae5bb91",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "41ab54544ad1e91817c1c2e934142b375e9e27975fcdc1116d9cf937cc21c7f4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4つの選択肢の文字が正しく並列に置かれ、合格はチェック、不合格はバツで意味と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "role",
+          "inputSha256": "512f9f58def4c720f93f9b86d81adcec483bfe247b5ff586c679d11c1042feb7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『守備範囲の違い』。 図の表題『どちらが上という話ではない』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『主任技士』 『計画・管理・指導（つくる側）』、2行目 『診断士』 『調査・診断・対策（診る側）』。 この場面の説明（文字にしない）: 二つの違いは、ひと言で言うと、つくる側と診る側です。主任技士は、製造や工事の計画、管理、指導。診断士は、すでにある構造物の調査、診断、対策の提案です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-role.b362dea2.png",
+              "sha256": "b362dea286e614edd688ad7aaefc99b2a10af5a072fddee1dd8b5ceb9a97afaa"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/role-diagram.6002b5bb.png",
+            "sha256": "6002b5bbe13abec45f0993417442197fabaecf90fe38e3a0f512b0b5f6f1ba49",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b362dea286e614edd688ad7aaefc99b2a10af5a072fddee1dd8b5ceb9a97afaa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と2行の文字が正しく、主任技士はつくる側、診断士は診る側の対応に取り違えがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "work-chief",
+          "inputSha256": "076504d3662246e29bcf671ed5752595092160eeb3c0c81ea9883ef0b9c7bf6e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主任技士が近い仕事』。 図に入れる文字: 『配合や施工計画を考える』 『不具合の原因を分析する』 『後輩や社内を指導する』。 この場面の説明（文字にしない）: 仕事で、配合や施工計画を考える、品質の不具合の原因を分析する、後輩を指導する。こうした場面が多いなら、主任技士の内容が近いでしょう。 前回の不合格の理由を直す: 並列の3つの仕事を左から右の矢印でつないでおり、配合・施工計画、原因分析、指導の順に進む手順や因果に読める。直し方: 3つの円の間の矢印と接続線をすべて無くし、同じ大きさの円を間隔を空けて並列に置く。文字と各アイコンはそのままでよい",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-work-chief.4cfa6d0d.png",
+              "sha256": "4cfa6d0d1d31d59abfd5a4b19c436b90358afe07e4651c5329a7310977e10273"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/work-chief-diagram.566e8229.png",
+            "sha256": "566e822981ab5f595df921c04a58879a628fbf8a8772fcee18a0d47e8928be36",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4cfa6d0d1d31d59abfd5a4b19c436b90358afe07e4651c5329a7310977e10273"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "矢印と接続線が無くなり3つの円が並列に置かれている。文字に誤りはなく、アイコンも内容に合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "work-diag",
+          "inputSha256": "f9509735eef738799f817458632cbf6e7046c05c2d1b6cf93902e8c81f79e356",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士が近い仕事』。 図に入れる文字: 『変状を点検する』 『原因を推定する』 『補修の方法を選ぶ』。 この場面の説明（文字にしない）: ひび割れや剥がれを点検する、原因を推定する、補修の方法を選ぶ。こうした仕事が多いなら、診断士の内容が近くなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-work-diag.610314da.png",
+              "sha256": "610314dafa308d9ad92b969cdb4ec14be102a770aeb637e1328d9cf93547d90d"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/work-diag-diagram.ebaf813d.png",
+            "sha256": "ebaf813d9e53bd5135d23ffbdc8518d49574f6d0ac60b10ee6d9a0b8a59e2e27",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "610314dafa308d9ad92b969cdb4ec14be102a770aeb637e1328d9cf93547d90d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が正しく、点検、原因推定、補修選定の矢印は原稿の語り順と実際の流れに合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "owner-view",
+          "inputSha256": "336fe6bbe6d0c010a155a085cd26b12367b9dbc07ccb8fc59e11fbf4615db1ba",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『点検の報告書の読み方』。 左の列の見出し『結論だけ読む』、右の列の見出し『根拠まで読む』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『調査』 左『結論の欄を見る』 右『原因の推定に足りるかを見る』、2行目 項目『判定』 左『判定をそのまま受け取る』 右『点検記録と食い違わないかを見る』。 この場面の説明（文字にしない）: 発注する側の目線も一つ。点検の報告書では、調査の項目が原因の推定に足りているか、判定が点検記録と食い違っていないかを見ます。診断士の学習は、この読み方とつながります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-owner-view.7e65335d.png",
+              "sha256": "7e65335d2606b7a74a0899b58c009a0adaddddb41b81b47cd4fba853c269df92"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/owner-view-diagram.bfb759d7.png",
+            "sha256": "bfb759d74ae2120fa2f5863768a2726d90e4f8ba4a696d3b3a1b91458fab493c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7e65335d2606b7a74a0899b58c009a0adaddddb41b81b47cd4fba853c269df92"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "列見出しと調査・判定の4つの内容が指示どおりで、行と左右の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "public",
+          "inputSha256": "5ea34df3709f874e3ff312ede5589ea31c973ebfa5f42b3855f5f5eabeba0faa",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『国土交通省の登録資格（診断士）』。 図の表題『点検と診断の担当技術者』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『対象』 『橋・トンネル・道路土工構造物』、2行目 『区分の数』 『計8区分』、3行目 『加点の有無』 『入札公告で確かめる』。 この場面の説明（文字にしない）: もう一つ。診断士は、国土交通省の登録資格です。橋、トンネル、道路土工構造物の点検と診断、合わせて8区分で、担当技術者の資格になっています。加点の有無や配点は業務ごとに違うので、入札公告で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-public.247fa2de.png",
+              "sha256": "247fa2de8b1492409792ab06ea442106604f7c857b0151a46e57eb6b92c6a286"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/public-diagram.de74c31f.png",
+            "sha256": "de74c31f2d00b4a924c909bc9abd7aa8bf53761aa404fc983ec98eee7ff3c361",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "247fa2de8b1492409792ab06ea442106604f7c857b0151a46e57eb6b92c6a286"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、表題、対象・区分の数・加点の有無の3行が正しく対応し、誤字や余計な文字がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "format",
+          "inputSha256": "67e1298243ec00a2533e71db6c3d4fe483a0ab4de1e193d3d099de3b81d4ab31",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『試験の中身』。 図の表題『どちらも書く問題がある』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『主任技士』 『四肢択一＋小論文（1題）』、2行目 『診断士』 『四肢択一＋記述式（1題を選ぶ）』。 この場面の説明（文字にしない）: 次は試験の中身です。主任技士は、四肢択一と小論文。小論文は、令和2年度以降、1題です。診断士は、四肢択一と記述式で、記述は診断の問題を一題選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-format.9fc97855.png",
+              "sha256": "9fc97855ee2b05910c5f3b51ce8caa0219d60f720a52422a66eb0fd63bab73de"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/format-diagram.650b8e5a.png",
+            "sha256": "650b8e5a6294ed123e9eb8a4b1edf60e1da5a07dc3ca1d63cfc88833153cac16",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9fc97855ee2b05910c5f3b51ce8caa0219d60f720a52422a66eb0fd63bab73de"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と2行の試験形式が一字も違わず、資格との対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass-line",
+          "inputSha256": "dc8265908490ed4860d6abebd4833398e04f383a3322910466f8f6cbfd0ce303",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格の条件』。 左の列の見出し『片方に寄せる』、右の列の見出し『両方そろえる』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『準備』 左『択一だけを繰り返す』 右『書く練習も並行する』、2行目 項目『結果』 左『書く方が届かないと不合格』 右『それぞれで基準点を超える』。 この場面の説明（文字にしない）: どちらも、択一と書く問題のそれぞれで、基準点を超えることが条件です。択一が高くても、書く方が届かなければ合格になりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-pass-line.cdb9f20d.png",
+              "sha256": "cdb9f20d0305f6cd198f7bd7fe3437c11efdef7a45f18ba27affd48b34de8f25"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/pass-line-diagram.1ce0bdde.png",
+            "sha256": "1ce0bddeeb1a0c7747bb70f4d20f8b2715671483186903e51dc229e351d94c7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cdb9f20d0305f6cd198f7bd7fe3437c11efdef7a45f18ba27affd48b34de8f25"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の文字と行・列の対応が正しく、片方寄りにバツ、両方そろえるにチェックが付き意味と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "write-diff",
+          "inputSha256": "9b17f68830a5323459b6b4e74a16bc2064b1f56c2d63e2d2b4ba98dd1dcb9bff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『書く問題で問われること』。 図に入れる文字: 『主任技士：自分の業務の判断』 『診断士：変状の原因と調査』 『診断士：対策の筋道』。 この場面の説明（文字にしない）: 書く内容も違います。主任技士は、自分の業務で何を判断したかを文章にします。診断士は、構造物の状態から、原因、調査、対策を筋道立てて書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-write-diff.2ba5331b.png",
+              "sha256": "2ba5331b558f0dcd92696f0d03c6cdd7c54f1cf9b602c05654861832357c3763"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/write-diff-diagram.0a5ba26e.png",
+            "sha256": "0a5ba26e326a468a708689bcbc9b58acb504a88bb7683a75287ca9d3090f080b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2ba5331b558f0dcd92696f0d03c6cdd7c54f1cf9b602c05654861832357c3763"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正しく、主任技士と診断士の区分けと診断士側の流れが原稿に合う（左端の余白はやや狭いが欠けはない）",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "hours",
+          "inputSha256": "0e132df7dcbd8294b69a8eca8bf56d86da0533ec288e82a852006c333df55f4d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2026年度の試験時間』。 図の表題『2027年度の講習は約9時間』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技士』 『2時間』、2行目 『主任技士』 『3時間』、3行目 『診断士』 『3時間』。 この場面の説明（文字にしない）: 2026年度の試験時間は、技士が2時間、主任技士と診断士が3時間でした。参考に、診断士は受験の前に講習があり、2027年度の講習は約9時間です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-hours.7f885418.png",
+              "sha256": "7f885418760c32828a6991db540c89be567059f6c1afe1ceed5b64970a65595b"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/hours-diagram.abce0512.png",
+            "sha256": "abce0512a52ca7bedd8d8b1e453bcb8f5df4494cdcb53382f087312e3196d023",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7f885418760c32828a6991db540c89be567059f6c1afe1ceed5b64970a65595b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、表題、3資格の試験時間が指示どおりで対応の取り違えがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "8337a8a8f734b0ddaf3dc5c2bea37c9830b0410479d40d18d1beeb56886398d0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『直近5年度の合格率』。 図の表題『合格者÷受験者』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技士（2021〜2025）』 『30.4〜31.9％』、2行目 『主任技士（2021〜2025）』 『13.0〜13.8％』、3行目 『診断士（2022〜2026）』 『15.7〜17.7％』。 この場面の説明（文字にしない）: 合格率です。直近5年度で、技士は30.4から31.9パーセント。主任技士は13.0から13.8パーセント。診断士は15.7から17.7パーセントでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-rate.3a031b70.png",
+              "sha256": "3a031b705f100ba50d2b0a970ae9d6f77b29dd091d8025a2ae52ae611b2b2a4b"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/rate-diagram.61f8faac.png",
+            "sha256": "61f8faac3e23aafa2a691f9ab02da5ae3c330fee340b3499ba3ca17d00535831",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3a031b705f100ba50d2b0a970ae9d6f77b29dd091d8025a2ae52ae611b2b2a4b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、表題、3行の年度範囲と合格率の数値がすべて指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate-read",
+          "inputSha256": "8765b827aad8de78a44da31ccc36ee959c5d12b1187e0ad73751559bce923b2c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格率の読み方』。 左の列の見出し『早合点』、右の列の見出し『正しい読み方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『比べ方』 左『高い方が楽』 右『受ける人の集まりが違う』、2行目 項目『使い方』 左『率で進む先を決める』 右『仕事の向きで決める』。 この場面の説明（文字にしない）: この数字を、やさしい順に並べて読まないでください。受験資格も出題の形も違い、受けている人の集まりが別です。診断士の方が高いから楽、とは言えません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-rate-read.edd936d7.png",
+              "sha256": "edd936d72ea93299ecdf9607731273f9d3487113ac766f6ecb6db590ea93ce80"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/rate-read-diagram.e82bef0b.png",
+            "sha256": "e82bef0b14e457b126c349ca817ae4ca044f69d63b019bb6bbfaa017972caa9d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "edd936d72ea93299ecdf9607731273f9d3487113ac766f6ecb6db590ea93ce80"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の文字がすべて正しく、早合点にバツ、正しい読み方にチェックが付き行の対応も合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "elig-date",
+          "inputSha256": "ae8e5324af9c3f2e7cd91c1785410d65e94110aec14dd27236cee4334ef9c944",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士の受験資格』。 図の表題『基準日は2027年5月1日』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『道A』 『指定の資格を登録している』、2行目 『道B』 『科目の履修と卒業＋実務経験』、3行目 『どちらも』 『講習の受講が必須』。 この場面の説明（文字にしない）: 受験資格です。診断士は、2027年5月1日の時点で、指定の資格を「登録」しているか、学歴と実務経験の条件を満たすことが必要です。そのうえで講習を受けます。 前回の不合格の理由を直す: 道A・道Bの枠と右の枠の線が、画面の左右の端で切れている。直し方: 今の配置（道Aと道Bが合流して講習の受講へ進む）と文字・アイコンはそのままに、全体を縮めて、すべての枠線を左右それぞれ画面幅の6%以上内側に収める",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-elig-date.dbd2128f.png",
+              "sha256": "dbd2128f8da05169253b27f07d7771b908cf209d1c743dd8990d8ac5e88449be"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/elig-date-diagram.01355414.png",
+            "sha256": "01355414a9e91c6f7601f914007c90741cdc33664f7f14a462d24476826787f0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dbd2128f8da05169253b27f07d7771b908cf209d1c743dd8990d8ac5e88449be"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字がstoryboardと一致し、道Aと道Bが合流して講習の受講へ進む形も正しい。枠線はすべて画面内に収まり端で切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "register",
+          "inputSha256": "e7e4a7c4666d9ae5a9237d05631b5a3ee3efd3dd3e281884aaba5ab71c238f11",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今回の合格者の流れ（予定）』。 図の表題『2026年度の技士・主任技士』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『合否の確認』 『1月15日』、2行目 『登録申込』 『2月5日まで』、3行目 『登録証の交付』 『4月1日』。 この場面の説明（文字にしない）: 落とし穴はここです。1月に合格しただけでは、登録した人になりません。今回の合格者の登録申込は2月5日まで、登録証の交付は4月1日の予定です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-register.b6997b46.png",
+              "sha256": "b6997b46b877a851560fc56233bb6067c7f5e826e09c0990593ed36e6e2dce6b"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/register-diagram.c8a28571.png",
+            "sha256": "c8a2857195ee3e690dcf43fff43de36ab2c1830158ed411dbb14a924f223dc4f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b6997b46b877a851560fc56233bb6067c7f5e826e09c0990593ed36e6e2dce6b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指定の文字がすべてあり、合否確認、登録申込、登録証交付の日付の対応が正しい（見出しと表題の上下が入れ替わるが意味は変わらない）",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "both",
+          "inputSha256": "eee7d6f84ad746cd00d0b32e80c26b6f164969e019e8f9ac78276efccd5117b4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士を受けるための手続き』。 左の列の見出し『受けられない』、右の列の見出し『済ませる手続き』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『登録』 左『指定資格の登録も学歴の道も無い』 右『今回の合格分の登録申込』、2行目 項目『講習』 左『講習を受けていない』 右『講習の申込』。 この場面の説明（文字にしない）: 期間内に登録を申し込めば、4月に登録証が交付され、5月1日の基準日に間に合う日程です。ほかの指定資格の登録も、学歴の道もない人は、この登録申込が必要です。講習の申込は別の手続きです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-both.65d425b8.png",
+              "sha256": "65d425b81757cd78126b1d154afdc8776c14aaec0dd489dfb80fd104c6875705"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/both-diagram.08cbe205.png",
+            "sha256": "08cbe205d556cf77ec5e1e8c48107a14b6a9f0cf3f8f2b5022ce291f4bc3e1d9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "65d425b81757cd78126b1d154afdc8776c14aaec0dd489dfb80fd104c6875705"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "列見出しと登録・講習の行の対応が正しく、指定の文字に誤りがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "elig-other",
+          "inputSha256": "25849f16d737546952acd15dbaeae51e13ee456209a134819e49bfb65db3438a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『指定の資格の例』。 図に入れる文字: 『一級建築士』 『技術士（建設部門）』 『RCCM（鋼構造及びコンクリート）』 『全区分はJCIの案内で確認』。 この場面の説明（文字にしない）: 指定の資格はほかにもあります。一級建築士、技術士の建設部門、RCCMの鋼構造及びコンクリートなどです。全部の区分は、JCIの案内で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-elig-other.4cf579e1.png",
+              "sha256": "4cf579e18ef05219bc56e99cbe8cef3141c7e8409be63955a7b9d7322f2fcbb0"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/elig-other-diagram.39c657af.png",
+            "sha256": "39c657af80f4130ea9b4c2f373b32ed61147ea6d65241be984896ce45d72080b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4cf579e18ef05219bc56e99cbe8cef3141c7e8409be63955a7b9d7322f2fcbb0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4つの文字が正しく、3資格は矢印のない線で並列に示されている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "elig-doboku",
+          "inputSha256": "18f6a731112b963f7066fb5ada736b7c40d1db54a3fb57c1b7b120c853c7fe63",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1級土木施工管理技士の場合』。 左の列の見出し『足りない書類』、右の列の見出し『必要な書類』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『書類』 左『合格証明書』 右『監理技術者資格者証』、2行目 項目『修了証』 左『監理技術者講習の修了証』 右『資格者証そのもの』。 この場面の説明（文字にしない）: 1級土木の人は注意です。必要なのは、監理技術者資格者証です。合格証明書や、監理技術者講習の修了証では足りません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-elig-doboku.4d40efb9.png",
+              "sha256": "4d40efb97ee9bf05bce48a808efaadb5c8c12f26d16c2a57ffb865724f748a73"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/elig-doboku-diagram.cff04859.png",
+            "sha256": "cff048599860c9c372d2cdb6ec03d7c85ca8c0dea38bdea00717663cb7f3bb47",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4d40efb97ee9bf05bce48a808efaadb5c8c12f26d16c2a57ffb865724f748a73"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字はすべて一致し余計な文言なし。足りない側に×、必要な側にチェックで意味どおり、行の対応も正しく、文字は字幕域にかからない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "elig-school",
+          "inputSha256": "5e4d430e13862e6f7a69efcfc72f212200f19c2292c2037d60e1b1b30a4816be",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『学歴と実務経験の道』。 図の表題『コンクリート技術の科目を履修』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『大学・高専専攻科』 『4年以上』、2行目 『短大・高専』 『6年以上』、3行目 『高校』 『8年以上』。 この場面の説明（文字にしない）: 学歴の道もあります。コンクリート技術の科目を履修して卒業した人で、大学なら4年以上、短大や高専なら6年以上、高校なら8年以上の実務経験です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-elig-school.46ee398c.png",
+              "sha256": "46ee398c950ad8f8723fd0b58795d88097028eb79a32e32304d2b6c2b1e1a8f1"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/elig-school-diagram.62c52075.png",
+            "sha256": "62c520759d5b9e90a86ad557c9f1e2a52f18ee37a93927e6ccc3219e264ed8a0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "46ee398c950ad8f8723fd0b58795d88097028eb79a32e32304d2b6c2b1e1a8f1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・3行の学歴と年数がすべて一致し、各行の矢印は学歴から対応する年数を指している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "elig-chief",
+          "inputSha256": "5ccf00293da8e594da1928ed4c11add316aa94ea1b463b343c24bab2de1220a6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主任技士の受験資格（2026年度）』。 図の表題『技士の道：今回の合格者は2029年度から（同じ決まりなら）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技士の合格』 『2023年度までに合格＋実務2年以上』、2行目 『実務経験のみ』 『7年以上』、3行目 『指定資格の登録』 『実務経験の年数は不要』、4行目 『学歴の道』 『大学・短大・高専4年／高校5年以上』。 この場面の説明（文字にしない）: 主任技士は、今回技士に受かっただけでは、次の年度の受験資格になりません。技士の合格を使う道は、2026年度の手引きでは、2023年度までに合格し、その後2年以上の実務経験がある人です。同じ決まりが続けば、今回の合格者がこの道を使えるのは、2029年度からという計算です。実務経験7年以上、指定資格の登録、学歴の道に当たれば、2029年度より前でも受けられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-elig-chief.56e6732a.png",
+              "sha256": "56e6732a979d2108cea76da34e05c523649ca4f33ffaa02b90598394cab8a26e"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/elig-chief-diagram.9587082c.png",
+            "sha256": "9587082c7cdcfec71e358987f1fd3dc0ac2cfa8fe85d7e6901eb2405d6cf1f6c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "56e6732a979d2108cea76da34e05c523649ca4f33ffaa02b90598394cab8a26e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・4行の文字が今のstoryboardと一致し行の対応も正しい。表題は冒頭の「技士の道：」で技士の経路の話と読める",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "both-ways",
+          "inputSha256": "9b023320674a1ce28b0987589f523cf14593bf7ed9cdbfca40dfb7357df06939",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『もう一方への道』。 図に入れる文字: 『診断士の登録は、主任技士の受験資格に』 『技士・主任技士の登録は、診断士の受験資格に』 『受験資格は年度の案内で確認』。 この場面の説明（文字にしない）: ここは大事な点です。2026年度の決まりでは、診断士の登録があると、主任技士の受験資格になります。逆に、技士や主任技士の登録は、診断士の受験資格になります。どちらを先に選んでも、もう一方への道は残ります。私は、主任技士、診断士の順でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-both-ways.3268824b.png",
+              "sha256": "3268824b67d9cebb32d51da57c05c2810fdffc947469e603f867c83100a1a64e"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/both-ways-diagram.7548820e.png",
+            "sha256": "7548820ee096d52cfff0a966efa8d24d5ce6bd91062bfc233e994fdf5bd6d515",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3268824b67d9cebb32d51da57c05c2810fdffc947469e603f867c83100a1a64e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の3文が一致し、矢印の向きは原稿の意味どおり（診断士から主任技士、主任技士側から診断士）。丸の診断士・主任技士は指示文内の語を節点名にしたもので意味は崩れない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "case-gishi",
+          "inputSha256": "3d0dd9c4868006eedade94b43cc8dec338a042c2575513c70df790807cf33eee",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技士に受かった人』。 図の表題『進みたい側で決める』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『診る側へ』 『講習の申込と登録の手続き』、2行目 『つくる側へ』 『主任技士の受験資格を確認（今回の合格だけでは不可）』。 この場面の説明（文字にしない）: ここから、次の一手です。技士に受かった人が診る側へ行くなら、さきほどの講習の申込と登録の手続きです。つくる側を深めるなら、主任技士の受験資格を確かめます。今回の技士合格だけでは、次の年度の受験資格になりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-case-gishi.7f207a2f.png",
+              "sha256": "7f207a2ffe27d1d06a6fc7010eca38a8c762564f91999fd595ae436423cdb15c"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/case-gishi-diagram.006e4070.png",
+            "sha256": "006e407093952830e9e00ca47b2040330b88712fad8151edeb7ead6a3db1bb9c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7f207a2ffe27d1d06a6fc7010eca38a8c762564f91999fd595ae436423cdb15c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・2行の文字が一致し、診る側とつくる側の分岐と行き先の対応が原稿どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "case-shunin",
+          "inputSha256": "e18075286dc11befaed93891e17f3f255cb55fd593a28e1f19b6d8c04b02a296",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主任技士に受かった人』。 図に入れる文字: 『診断士へ進むなら講習の申込』 『合格した主任技士の登録申込』 『診断士を受けない人も登録申込は忘れない』。 この場面の説明（文字にしない）: 主任技士に受かった人は、診断士を考える時期です。進むなら、講習を申し込み、登録の手続きを済ませます。今年は受けない人も、登録申込は忘れないでください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-case-shunin.8dfdb132.png",
+              "sha256": "8dfdb1324e5adb73ac7746e595d70611b44084aba5ba3e907a710bc7a2e40a7e"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/case-shunin-diagram.da71ff90.png",
+            "sha256": "da71ff904c608190c4b2d30b2c62a5410efa8e04422901ba4789de6044afd817",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8dfdb1324e5adb73ac7746e595d70611b44084aba5ba3e907a710bc7a2e40a7e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字がstoryboardと一致し、診断士へ進む側と受けない側の両方が主任技士の登録申込に至る流れは原稿の意味に合う。端の切れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "case-fail",
+          "inputSha256": "5d53a4bd946e59e61e244bdbd0cf650318914524b52b39f371fd1e5b916c461c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『結果が合わなかった人』。 図の表題『持っている資格で分かれる』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技士の登録がある』 『診断士の講習を申し込める』、2行目 『ほかの指定区分・学歴の道に該当』 『診断士の講習を申し込める』、3行目 『どれにも当たらない』 『講習は申し込まない』。 この場面の説明（文字にしない）: 結果が合わなかった人へ。主任技士が不合格でも、技士の登録があり、5月1日の時点で有効なら、診断士の講習を申し込めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-case-fail.e3cb11ed.png",
+              "sha256": "e3cb11edea566bab6cf5a65c50e3b3e34aa4421353f4a3a29c63c18f898cc12c"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/case-fail-diagram.23254628.png",
+            "sha256": "23254628d0ee30af1354f359ecebd0014c6b757a7c83d42d776d8cdcae0500cd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3cb11edea566bab6cf5a65c50e3b3e34aa4421353f4a3a29c63c18f898cc12c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・3行の文字が一致し、条件と結果の対応が原稿どおりで逆転なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "case-fail-next",
+          "inputSha256": "fada9202464db490520d737681826af14c5da0cd7c7056872d8bae5f5c1654f9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『どの区分にも当たらない人』。 図に入れる文字: 『主任技士を受けた人：小論文の振り返り』 『技士を受けた人：間違えた分野の見直し』 『日程は公表されてから確認』。 この場面の説明（文字にしない）: 指定の区分にも学歴の道にも当たらないときは、急がず次の受験の準備です。主任技士を受けた人は小論文の振り返り、技士を受けた人は間違えた分野の見直しを始めます。2027年度の日程は、公表されてから確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-case-fail-next.3e362e4f.png",
+              "sha256": "3e362e4ff44421e1c430ccf64f9d10cb5830bd90836b168b7cf4ac52f74b73ff"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/case-fail-next-diagram.3b1d59ce.png",
+            "sha256": "3b1d59ce542c2b40812f006f73904bbe13677fe473e734061cac4f99eae6d76a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3e362e4ff44421e1c430ccf64f9d10cb5830bd90836b168b7cf4ac52f74b73ff"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字がすべて一致。2つの対象者は左右の並列で、どちらも日程の確認へつながり原稿の意味と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "case-new",
+          "inputSha256": "1a01b4bb8a28e5db5c7208d9ac5a1074503defa0f4d3f86cc7a0d01a0eb1ef50",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『どちらも受けていない人』。 図の表題『自分の区分で決める』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『指定資格・学歴の道に該当』 『診断士の講習を検討』、2行目 『該当しない』 『技士・主任技士の受験資格を確認』。 この場面の説明（文字にしない）: どちらも受けていない人も、先に自分の区分を確かめます。指定の資格や学歴の道に当たるなら、診断士の講習を申し込めます。当たらないなら、技士か主任技士の受験資格を確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-case-new.894e1cec.png",
+              "sha256": "894e1cec92671b54fff791e30b682fca0f76c3409c43c7d0577f03f12ae6014d"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/case-new-diagram.aee4f440.png",
+            "sha256": "aee4f4404d7e2e3c6563cd8f7c125fba97bb35c4b71414213dca4d8caf80dde4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "894e1cec92671b54fff791e30b682fca0f76c3409c43c7d0577f03f12ae6014d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・2行の文字が一致し、該当・非該当と行き先の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "fee",
+          "inputSha256": "005f288b50f534a1df3e0d294ac371375979201a109190869959b7498439316f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士の費用（非会員）』。 図の表題『合格後の登録料は別』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『講習（テキスト込み）』 『24,750円』、2行目 『受験料（2027年度）』 『16,170円』、3行目 『合計』 『40,920円』。 この場面の説明（文字にしない）: 費用です。診断士は、講習が2万4750円、受験料が会員でない場合で1万6170円。合わせて4万920円です。合格後の登録料などは別にかかります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-fee.3039cbbd.png",
+              "sha256": "3039cbbd840b96702b1c28f57fb7cc0498a5d19c84425a64780d2b1773321340"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/fee-diagram.de9f087d.png",
+            "sha256": "de9f087d884bd0e1a7ffdbd8ddf0a51b47f5ff22d341df7383e225be2efc908d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3039cbbd840b96702b1c28f57fb7cc0498a5d19c84425a64780d2b1773321340"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字と金額がすべて一致し、合計40,920円も内訳と合う。文字は字幕域にかからない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "fee-chief",
+          "inputSha256": "88b337e3b66b125a2fb324b9b512b19b9cc9e593670f614e543d1921c3c13c8b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主任技士の費用と日程』。 図に入れる文字: 『2026年度の受験料：16,940円（非会員）』 『2027年度の金額は未公表』 『2027年度の日程は未公表』。 この場面の説明（文字にしない）: 主任技士の受験料は、2026年度は、会員でない場合で1万6940円でした。2027年度の金額と日程は、まだ公表されていません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-fee-chief.e281f6ba.png",
+              "sha256": "e281f6ba63c213f457dc3339f32fa048ae59a0b9161a0c86f2887cbe01f115cc"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/fee-chief-diagram.e8f50eb3.png",
+            "sha256": "e8f50eb3c09b2bf9daef6fce932eedb89031575bc43a3f51da59d1777daa23b8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e281f6ba63c213f457dc3339f32fa048ae59a0b9161a0c86f2887cbe01f115cc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字と金額が一致。2026年度の実績から2027年度は未公表へ進む矢印で、年度の前後関係として読める",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule-diag",
+          "inputSha256": "3cb68e3c4ccd0dafeb976a9fe0173600d2e389188e25485136af853fb810c534",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『診断士の2027年度』。 図の表題『講習と試験の申込は別々』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『講習の申込』 『2月1日まで』、2行目 『受講』 『4月5日〜5月18日（予定）』、3行目 『試験の申込』 『4月（予定）』、4行目 『試験』 『7月25日』。 この場面の説明（文字にしない）: 診断士の2027年度の日程です。講習の申込は2月1日まで。受講は4月5日から5月18日の予定。試験の申込は別に4月の予定。試験は7月25日です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-schedule-diag.8e72882b.png",
+              "sha256": "8e72882beb4acf9a45840dffc96b90583465f06dc59f6150bddc2ef95ec3d8bc"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/schedule-diag-diagram.2b2c4dc0.png",
+            "sha256": "2b2c4dc0f809016388c5c3e51f00cde27ae9490e5353ab5048dc95e8bf46ca31",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8e72882beb4acf9a45840dffc96b90583465f06dc59f6150bddc2ef95ec3d8bc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・4行の日程がすべて一致し、線は項目と日付を正しく対にしている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule-chief",
+          "inputSha256": "5a466cfa1be46036a76b198da1b5e2b2ff44c473cff013f4257ac7d945b159a5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主任技士の2026年度の実績』。 図の表題『2027年度は未公表』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込』 『7月1日〜8月25日』、2行目 『試験』 『11月29日』、3行目 『合格発表』 『2027年1月15日』。 この場面の説明（文字にしない）: 主任技士の2027年度の日程は、まだ公表されていません。参考に、2026年度は、申込が7月1日から8月25日、試験が11月29日でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-schedule-chief.67ccfdea.png",
+              "sha256": "67ccfdeae3e030ff1250f4cd97650fe4d40938765837532d20ea4603d5b8efef"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/schedule-chief-diagram.998aef9a.png",
+            "sha256": "998aef9a901be80599ff61e9981f300f74d1f3650af2c34d326efd40a12acff7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "67ccfdeae3e030ff1250f4cd97650fe4d40938765837532d20ea4603d5b8efef"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・3行の日付がすべて一致し、行の対応も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "trap-pc",
+          "inputSha256": "538f1c682d586de9335daf98bf44b42b9587918ccc78747e7f8edc76c3d6ba6c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『講習の申込に使う端末』。 左の列の見出し『使えない』、右の列の見出し『使う』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『端末』 左『スマートフォン』 右『パソコン』、2行目 項目『端末』 左『タブレット』 右『パソコン』。 この場面の説明（文字にしない）: 講習の申込の注意です。申込は、パソコンだけです。スマートフォンやタブレットは使えません。2027年度から申込の方法も変わりました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-trap-pc.6e8a4401.png",
+              "sha256": "6e8a440132217e10802ae13b1e5811eb6ce07477f3a48656abe6564535b5067b"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/trap-pc-diagram.c6823f49.png",
+            "sha256": "c6823f49337d1528bc59e89e2e67cdf5fac5fb5241384d2bbd7438d98bfc3f4f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6e8a440132217e10802ae13b1e5811eb6ce07477f3a48656abe6564535b5067b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が一致し、使えない側に×、使う側にチェック。端末の行の対応も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "trap-pay",
+          "inputSha256": "cf15f53b8cce3892026b7603b81a6af086dc672c0dfc779929c91eba8110e675",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『支払いまでが申込』。 図に入れる文字: 『2月1日までに支払いを終える』 『締切後は受け付けない』 『取り消しも返金もできない』。 この場面の説明（文字にしない）: 2月1日までに、入力だけでなく支払いまで終えます。締め切り後は受け付けません。申込の取り消しも、返金もできません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-trap-pay.53dad22c.png",
+              "sha256": "53dad22c4e2e46d0015ce20dbac85c0540e950ee6c03b131e0c34e9ead6648c0"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/trap-pay-diagram.1cd437cc.png",
+            "sha256": "1cd437cc76df652b9f924bdccb5568c871ab4dcbe276086643f66d8fcc0e570c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "53dad22c4e2e46d0015ce20dbac85c0540e950ee6c03b131e0c34e9ead6648c0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3文が一致。入力から支払いへの矢印と、締切後不可・返金不可の図が意味どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "carry",
+          "inputSha256": "6b4c9d3d8297192d43a3e6bb0ce1d2834ebfb9709a6ab83163e58aefc22fe497",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『前に受けた講習の扱い』。 図の表題『修了証は2年間有効』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2026年度に受講』 『2027年度の受講は免除』、2行目 『2025年度以前に受講』 『受け直し』、3行目 『2027年度に受講』 『次の年度も受験に使える』。 この場面の説明（文字にしない）: 講習の修了証は2年間有効です。2026年度に受けた人は、2027年度の受講が免除されます。2025年度以前の人は受け直しです。2027年度に受ければ、試験に受からなくても、次の年度は講習なしで受けられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-carry.ced30b8c.png",
+              "sha256": "ced30b8cafaf99bea42ffc4456f5d42bdcf92c6856d2c37638d175120c4bcd0d"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/carry-diagram.a910dd0c.png",
+            "sha256": "a910dd0c4d03ae0273b6bc50e274c89e46a33a34be594b0ac9c7ca540316cc82",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ced30b8cafaf99bea42ffc4456f5d42bdcf92c6856d2c37638d175120c4bcd0d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・3行の文字が一致し、受講年度と扱いの対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "skip",
+          "inputSha256": "6634798a67245ed59a4cb350ec06c089022226a85cf73f264fb553c3de6400d0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申し込む前に』。 左の列の見出し『急いで払う』、右の列の見出し『確かめて決める』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『受験資格』 左『後で確かめる』 右『先に確かめる』、2行目 項目『返金』 左『戻ると思う』 右『返金はない』。 この場面の説明（文字にしない）: 今年は見送る、という選択もあります。返金がないので、受験資格を満たすか確かめてから申し込んでください。JCIも、各自で確認してから申し込むよう求めています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-skip.cafef5c9.png",
+              "sha256": "cafef5c97ab8daa30e5d958d87d1bbdacff8f269acd66d214828839f96c69a87"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/skip-diagram.0eebbe6c.png",
+            "sha256": "0eebbe6ca990c6e8ccbb5f53cd9bbb4b1ef422186f9be8c115014072d35b27ef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cafef5c97ab8daa30e5d958d87d1bbdacff8f269acd66d214828839f96c69a87"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "列見出しと2行の文字が一致し、警告とチェックの向き、行の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "decide",
+          "inputSha256": "9c3178f2d3a688bad9d40c6d617e94cb3b0726651ca193bc768300e231b26f38",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『進む先を1つ決める』。 図の表題『仕事の向きで分ける』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『つくる・管理する仕事』 『主任技士』、2行目 『点検・診断の仕事』 『診断士』、3行目 『受験資格がまだ』 『受験資格を満たす準備』。 この場面の説明（文字にしない）: では、進む先を一つ決めてください。仕事が、つくる、管理する側なら主任技士。点検、診断の側なら診断士。受験資格がそろわないなら、今は受験資格を満たす準備です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-decide.1383e547.png",
+              "sha256": "1383e54759c701d4375a31f7db28c7f9b0b9e75c811c31c7750dd3de88cbb9c3"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/decide-diagram.173b476b.png",
+            "sha256": "173b476bf34e007dc575e398097122696cbe9424381865a75ada67995ea5e2dd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1383e54759c701d4375a31f7db28c7f9b0b9e75c811c31c7750dd3de88cbb9c3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・表題・3行の文字が一致し、仕事の向きと進む先の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "c9d7a35a2b53cf460911385f712e38b873241d3be2da5b29227f4986847a938c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手帳に書く2つの日』。 図の表題『2027年』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『診断士の講習の申込』 『2月1日』、2行目 『技士・主任技士の登録申込』 『2月5日（予定）』。 この場面の説明（文字にしない）: まとめます。診断士の講習の申込は2月1日まで。今回の技士、主任技士の合格者は、登録申込が2月5日までの予定。手帳に、この二つを書いてください。講習がまだの人が2月2日以降に見たときは、次の年度の講習案内を確認してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-summary.07b9726a.png",
+              "sha256": "07b9726a9186cca0d0266b1b43dbfb97ac0cb63d1595d63ecdc95df9890d8ee0"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/summary-diagram.8ab22d67.png",
+            "sha256": "8ab22d67bd80ffca53c46acdcb10851e8d77170fa34db97a2b00dd8fd1dcb8ed",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "07b9726a9186cca0d0266b1b43dbfb97ac0cb63d1595d63ecdc95df9890d8ee0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・年・2行の文字と日付が一致し、項目と日付の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "d369ab4bc4987a38caee6a1aad0392c0dad4577144ffa89de6f42c481cd6c300",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『概要欄のサイト記事』。 図に入れる文字: 『受験資格の確かめ方』 『講習から登録までの流れ』 『申込前にJCIの案内も確認』。 この場面の説明（文字にしない）: 受験資格の区分、講習から登録までの流れは、概要欄のサイト記事にまとめています。申し込む前に、記事とJCIの最新の案内で確かめてください。 前回の不合格の理由を直す: 並列の項目を順番に見せている: 「受験資格の確かめ方」から「講習から登録までの流れ」、さらに「申込前にJCIの案内も確認」へ矢印でつないでおり、申込前の確認が登録の後に来るように読める。直し方: 矢印・番号・つなぎ線を一切使わない。記事の内容の『受験資格の確かめ方』『講習から登録までの流れ』は同じ大きさのカードを左右に並べ、『申込前にJCIの案内も確認』はその下の別の注意の帯にする",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/factory/raw-cta.71023f32.png",
+              "sha256": "71023f32a11a9108fa75346caaaa50bcdafa1ecbad749e7d9ecca12b3354dd65"
+            },
+            "generatedAt": "2026-12-26T10:00:28.363Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/work/cta-diagram.7e039b5b.png",
+            "sha256": "7e039b5b791380cc5d8bcb9f1048125d9e4ba3606719e218f68f5c1c8181ce5f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "71023f32a11a9108fa75346caaaa50bcdafa1ecbad749e7d9ecca12b3354dd65"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-26T10:00:28.363Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3項目の文字が正しく、2つの記事内容を並列に置き、JCIの確認を下に添えていて余計な文字はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261226",
+  "activeBodyRevision": "body-diagram-20261226"
+}
