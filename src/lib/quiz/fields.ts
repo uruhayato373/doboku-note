@@ -43,6 +43,8 @@ export function countByField(exam: string, ids: Iterable<string>): Array<QuizFie
   });
 }
 
+export const fieldsOf = (exam: string): readonly QuizField[] => FIELDS[exam] ?? [];
+
 export function fieldLabel(exam: string, key: string): string {
   return FIELDS[exam]?.find((field) => field.key === key)?.label ?? key;
 }
