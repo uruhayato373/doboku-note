@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { breakEven, simulateCapacity } from '../scripts/lib/business-scenarios.mjs';
+import { breakEven, provision, simulateCapacity } from '../scripts/lib/business-scenarios.mjs';
 
 const common = { hoursPerWeek: 6, reserveRatio: 0.2, backlogMinutes: 0, minutes: { first: 90, resubmit: 40, contact: 10 } };
 
@@ -31,4 +31,13 @@ test('回収件数は切り上げ。既刊が減る分を引き、利益が 0 �
   assert.equal(breakEven({ ...base, lostPerUnit: 2500 }).status, 'no-profit');
   assert.equal(breakEven({ ...base, lostPerUnit: 3000 }).margin, -500);
   assert.deepEqual(breakEven({ ...base, receivedPerUnit: null }).missing, ['receivedPerUnit']);
+});
+
+test('研修向け: 更新は固定の時間、問い合わせは人数で増える。時間が受取を超えたら件数を出さない', () => {
+  const base = { hourlyYen: 2000, setupHours: 12, hoursPerUpdate: 3, contractHours: 2, receivedPerContract: 20000, receivedPerPerson: 0, people: 30, updatesPerYear: 1, inquiryMinutesPerPerson: 2 };
+  // 固定 (12+3)×2,000 = 30,000。1件 20,000 − (2+1)×2,000 = 14,000 → 3件
+  assert.equal(provision(base).contracts, 3);
+  assert.equal(provision({ ...base, updatesPerYear: 4 }).contracts, 4); // 固定 48,000
+  assert.equal(provision({ ...base, people: 60, inquiryMinutesPerPerson: 10 }).status, 'no-profit');
+  assert.deepEqual(provision({ ...base, people: null }), { status: 'missing', missing: ['people'] });
 });

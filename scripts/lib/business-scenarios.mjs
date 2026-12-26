@@ -1,5 +1,5 @@
 /**
- * 添削の週別の受注余力（O1）と、制作費を回収する件数（J2・O8）の計算。値は呼び出し側が渡す仮定で、実績ではない。
+ * 添削の週別の受注余力（O1）、制作費を回収する件数（J2・O8）、研修向け提供（O6）の計算。値は呼び出し側が渡す仮定で、実績ではない。
  * 足りない値は 0 にせず「未算出」と理由を返す。
  */
 const isNumber = (v) => typeof v === 'number' && Number.isFinite(v) && v >= 0;
@@ -38,4 +38,20 @@ export function breakEven({ fixedYen, hours, hourlyYen, receivedPerUnit, variabl
   const margin = receivedPerUnit - variablePerUnit - lostPerUnit;
   if (margin <= 0) return { status: 'no-profit', investment, margin };
   return { status: 'ok', investment, margin, units: Math.ceil(investment / margin) };
+}
+
+/**
+ * 学校・社内研修向けの提供（O6）の 1 年分。準備の時間を、何件の契約で回収するかを返す。
+ * 値はすべて仮定。1 件あたり = 受取 − (更新 + 契約の事務 + 人数分の問い合わせ) の時間 × 時給。
+ */
+export function provision({ hourlyYen, setupHours, hoursPerUpdate, contractHours, receivedPerContract, receivedPerPerson, people, updatesPerYear, inquiryMinutesPerPerson }) {
+  const missing = Object.entries({ hourlyYen, setupHours, hoursPerUpdate, contractHours, receivedPerContract, receivedPerPerson, people, updatesPerYear, inquiryMinutesPerPerson })
+    .filter(([, v]) => !isNumber(v)).map(([k]) => k);
+  if (missing.length) return { status: 'missing', missing };
+  const serviceHours = contractHours + (people * inquiryMinutesPerPerson) / 60;
+  // 教材の更新は契約の件数で増えないので、回収する側の固定の時間に入れる
+  const investment = (setupHours + updatesPerYear * hoursPerUpdate) * hourlyYen;
+  const margin = receivedPerContract + receivedPerPerson * people - serviceHours * hourlyYen;
+  if (margin <= 0) return { status: 'no-profit', investment, margin, serviceHours };
+  return { status: 'ok', investment, margin, serviceHours, contracts: Math.ceil(investment / margin) };
 }
