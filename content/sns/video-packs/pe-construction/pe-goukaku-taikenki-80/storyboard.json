@@ -1,0 +1,1036 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8,
+      "narration": "技術士に受かった公務員の体験記80本を読みました。最多は、申込書から始める口頭対策。47本です。",
+      "caption": "80本のうち47本が、申込書から口頭を準備",
+      "visual": {
+        "kind": "cover",
+        "heading": "公務員の技術士 合格体験記80本",
+        "items": [
+          "受かった人は何をしていたか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "answer-material",
+      "start": 8,
+      "end": 19,
+      "narration": "答えを先に言います。材料は二つです。80本のうち47本が申込書から口頭試験を組み立て、46本が国の公開資料を論文の軸にしました。",
+      "caption": "材料は申込書（47本）と国の資料（46本）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答えを先に：準備の材料",
+        "sheetTitle": "80本のうち",
+        "rows": [
+          {
+            "label": "申込書から口頭を準備",
+            "value": "47本",
+            "state": "focus"
+          },
+          {
+            "label": "国の資料を論文の軸",
+            "value": "46本",
+            "state": "focus"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "answer-decisive",
+      "start": 19,
+      "end": 32,
+      "narration": "合格の決め手の最多は、人に見てもらうこと。書いていた72本のうち21本です。申込書、国の資料、回数、時間、人の目の順に見て、足すものを一つ選びましょう。",
+      "caption": "決め手の最多は、人に見てもらうこと",
+      "visual": {
+        "kind": "points",
+        "heading": "合格の決め手で最多",
+        "items": [
+          "添削・模擬面接・勉強会",
+          "書いていた72本のうち21本"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "how-to-read",
+      "start": 32,
+      "end": 39,
+      "narration": "数えたのは、受かった人の体験記だけです。限界は後半で話します。",
+      "caption": "受かった人だけの集計",
+      "visual": {
+        "kind": "points",
+        "heading": "この集計の読み方",
+        "items": [
+          "国・都道府県・市町村の技術職員",
+          "受かった人の体験記だけ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "maker",
+      "start": 39,
+      "end": 47,
+      "narration": "作り手は元自治体の土木職で、発注者として20年以上。技術士は建設部門と総合技術監理部門です。",
+      "caption": "発注者として20年以上・技術士を取得",
+      "visual": {
+        "kind": "points",
+        "heading": "作り手",
+        "items": [
+          "元・自治体の土木職（発注者）20年以上",
+          "技術士（建設・総合技術監理）を取得"
+        ]
+      },
+      "sourceRef": "src/config/author.ts"
+    },
+    {
+      "sceneId": "form-intro",
+      "start": 47,
+      "end": 59,
+      "narration": "一つ目は申込書です。申込書は筆記の前に出すので、とりあえず埋めたくなります。けれど口頭試験では、そこに書いた内容が質問の起点になります。",
+      "caption": "申込書の内容が、口頭の質問の起点",
+      "visual": {
+        "kind": "points",
+        "heading": "本編1　申込書",
+        "items": [
+          "筆記の前に出す書類",
+          "口頭では質問の起点になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-numbers",
+      "start": 59,
+      "end": 69,
+      "narration": "80本を数えると、申込書から口頭の準備を組んだ人が47本。想定問答を作った人が40本、模擬面接を受けた人が30本でした。",
+      "caption": "47本・想定問答40本・模擬面接30本",
+      "visual": {
+        "kind": "sheet",
+        "heading": "口頭試験の準備",
+        "sheetTitle": "80本のうち",
+        "rows": [
+          {
+            "label": "申込書から組み立てる",
+            "value": "47本",
+            "state": "focus"
+          },
+          {
+            "label": "想定問答を作る",
+            "value": "40本",
+            "state": "done"
+          },
+          {
+            "label": "模擬面接を受ける",
+            "value": "30本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-more",
+      "start": 69,
+      "end": 82,
+      "narration": "ほかに、技術者倫理と、技術士法の義務や責務を押さえた人が、80本のうち20本。経歴の説明を、3分版や5分版のように長さ違いで用意した人が3本ありました。",
+      "caption": "倫理・義務20本、長さ違いの経歴説明3本",
+      "visual": {
+        "kind": "points",
+        "heading": "ほかに挙がっていた準備",
+        "items": [
+          "技術者倫理と義務・責務：80本のうち20本",
+          "長さ違いの経歴説明：80本のうち3本"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-order",
+      "start": 82,
+      "end": 94,
+      "narration": "詳細欄を、立場と役割、課題、自分の提案、成果の順で書いた、という人もいました。まねするなら、まずこの四つがそろっているかを見てください。",
+      "caption": "立場と役割→課題→提案→成果",
+      "visual": {
+        "kind": "points",
+        "heading": "詳細欄の並べ方（ある体験記）",
+        "items": [
+          "立場と役割",
+          "課題",
+          "自分の提案",
+          "成果"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-problem",
+      "start": 94,
+      "end": 105,
+      "narration": "公務員の仕事は、委託した設計や工事の管理が中心になりがちです。ここで大事だと考えるのは、そのうち自分が何を判断したのか、です。",
+      "caption": "問われるのは、自分は何を判断したか",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員がつまずきやすい所",
+        "items": [
+          "業務の中心は委託の管理",
+          "自分の判断を言葉にできるか"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "form-example1",
+      "start": 105,
+      "end": 118,
+      "narration": "架空の例で比べます。委託した設計で、コンサルが対策案を比較しました、だけでは、あなたの仕事が見えません。私は比較の条件を決めました、まで書きます。",
+      "caption": "架空の例：委託先の成果と自分の判断",
+      "visual": {
+        "kind": "compare",
+        "heading": "架空の例：設計の委託",
+        "ngLabel": "委託先の成果だけ",
+        "okLabel": "自分が判断したこと",
+        "rows": [
+          {
+            "label": "検討",
+            "ng": "コンサルが対策案を比較した",
+            "ok": "比較で重視する条件を私が決めた"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "form-example2",
+      "start": 118,
+      "end": 130,
+      "narration": "工事の管理でも同じです。受注者が施工方法を見直しました、で終わらせず、現場の条件を確かめ、変更を認める理由を整理した、と自分の動きを分けます。",
+      "caption": "架空の例：確かめて決めたことを分ける",
+      "visual": {
+        "kind": "compare",
+        "heading": "架空の例：工事の管理",
+        "ngLabel": "委託先の成果だけ",
+        "okLabel": "自分が判断したこと",
+        "rows": [
+          {
+            "label": "確認",
+            "ng": "受注者が施工方法を見直した",
+            "ok": "現場条件を確かめた"
+          },
+          {
+            "label": "判断",
+            "ng": "工事は無事に終わった",
+            "ok": "変更を認める理由を整理した"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "form-check",
+      "start": 130,
+      "end": 145,
+      "narration": "集計とは別に、読み返し方を一つ。書き終えたら、試験官になったつもりで読み返してください。なぜそうしたのか、ほかの案はなかったのか。答えに詰まる行があれば、そこが準備する場所です。",
+      "caption": "口頭の目で申込書を読み返す",
+      "visual": {
+        "kind": "points",
+        "heading": "読み返しの問い",
+        "items": [
+          "なぜ、そうしたのか",
+          "ほかの案はなかったのか",
+          "詰まる行が準備する場所"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-qa",
+      "start": 145,
+      "end": 159,
+      "narration": "想定問答は、申込書の一行ごとに作ると進めやすいと思います。これはこのチャンネルの見方です。なぜその課題か、なぜその提案か、結果をどう確かめたか、と順に聞いてみます。",
+      "caption": "申込書の1行ごとに問いを作る",
+      "visual": {
+        "kind": "points",
+        "heading": "想定問答の作り方の例",
+        "items": [
+          "なぜ、その課題なのか",
+          "なぜ、その提案なのか",
+          "結果をどう確かめたか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "form-pause",
+      "start": 159,
+      "end": 179,
+      "narration": "ここで一つ、こちらからの提案です。動画を止めて、自分の申込書の詳細欄を一行だけ思い出してください。その行に、自分が判断したことは入っていますか。なければ、主語を私にして、一度書き直してみましょう。",
+      "caption": "詳細欄の1行に、自分の判断はあるか",
+      "visual": {
+        "kind": "points",
+        "heading": "ここで考えてみる",
+        "items": [
+          "詳細欄の1行を思い出す",
+          "自分の判断は入っているか",
+          "主語を「私」にして書き直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-numbers",
+      "start": 179,
+      "end": 190,
+      "narration": "二つ目は国の資料です。論文の軸に国の公開資料を使った人が、80本のうち46本。そのうち白書の名前を挙げた人が33本でした。",
+      "caption": "46本、うち白書の名前は33本",
+      "visual": {
+        "kind": "sheet",
+        "heading": "本編2　国の資料",
+        "sheetTitle": "論文の軸にした資料",
+        "rows": [
+          {
+            "label": "国の公開資料（80本中）",
+            "value": "46本",
+            "state": "focus"
+          },
+          {
+            "label": "うち白書の名前あり",
+            "value": "33本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-kinds",
+      "start": 190,
+      "end": 200,
+      "narration": "白書のほかには、審議会の答申、ガイドライン、提言が挙がっていました。どれも、国が今どこを向いているかが分かる資料です。",
+      "caption": "国が今どこを向いているかを押さえる",
+      "visual": {
+        "kind": "points",
+        "heading": "挙がっていた資料",
+        "items": [
+          "白書",
+          "審議会の答申",
+          "ガイドライン・提言"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-why",
+      "start": 200,
+      "end": 210,
+      "narration": "担当している現場の話だけで答案を組むと、施策の方向が抜けやすいと思います。現場の経験は、国の示す方向と結んで使います。",
+      "caption": "現場の話だけでは方向が抜けやすい",
+      "visual": {
+        "kind": "compare",
+        "heading": "答案の組み立て方",
+        "ngLabel": "現場の話だけ",
+        "okLabel": "資料と結ぶ",
+        "rows": [
+          {
+            "label": "出発点",
+            "ng": "担当した現場の困りごと",
+            "ok": "国の資料で方向を確認"
+          },
+          {
+            "label": "使い方",
+            "ng": "経験をそのまま書く",
+            "ok": "方向に沿って経験を使う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-steps",
+      "start": 210,
+      "end": 222,
+      "narration": "資料を整理した後は、書く前に骨子や答案の型を決めた人が27本。有資格者などの添削を受けた人が22本でした。いずれも80本のうちの数です。",
+      "caption": "骨子や型27本・添削22本",
+      "visual": {
+        "kind": "sheet",
+        "heading": "資料を整理した後",
+        "sheetTitle": "80本のうち",
+        "rows": [
+          {
+            "label": "骨子や型を先に決める",
+            "value": "27本",
+            "state": "focus"
+          },
+          {
+            "label": "添削を受ける",
+            "value": "22本",
+            "state": "done"
+          },
+          {
+            "label": "想定問題を作って書く",
+            "value": "16本",
+            "state": "done"
+          },
+          {
+            "label": "手書きの練習",
+            "value": "13本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-frame",
+      "start": 222,
+      "end": 233,
+      "narration": "型の例は、現状、課題、解決策、留意点という流れです。型を先に決めておくと、資料で拾った内容をどこに置くか迷いにくいと思います。",
+      "caption": "現状→課題→解決策→留意点",
+      "visual": {
+        "kind": "points",
+        "heading": "答案の型の例",
+        "items": [
+          "現状",
+          "課題",
+          "解決策",
+          "留意点"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-example",
+      "start": 233,
+      "end": 247,
+      "narration": "集計の外の話ですが、資料の使い方を架空の例で提案します。老朽化を扱うなら、資料で国が示す方向を一つ書き出し、次に、自分の立場で進めにくい所を課題として添えます。",
+      "caption": "架空の例：資料の方向と自分の課題",
+      "visual": {
+        "kind": "compare",
+        "heading": "架空の例：老朽化を扱う",
+        "ngLabel": "写すだけ",
+        "okLabel": "自分の課題へつなぐ",
+        "rows": [
+          {
+            "label": "方向",
+            "ng": "資料の言葉を並べる",
+            "ok": "国が示す方向を1つ選ぶ"
+          },
+          {
+            "label": "課題",
+            "ng": "課題を一般論で書く",
+            "ok": "進めにくい所を添える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-note",
+      "start": 247,
+      "end": 263,
+      "narration": "ここは数えた結果ではなく、おすすめの読み方です。全部を覚えようとしなくて大丈夫です。テーマごとに、現状を一言、課題を一言、国の打ち手を一言。この三つをメモに残すと、骨子の材料にできます。",
+      "caption": "テーマごとに3つを一言でメモ",
+      "visual": {
+        "kind": "points",
+        "heading": "このチャンネルのメモの形",
+        "items": [
+          "現状を一言",
+          "課題を一言",
+          "国の打ち手を一言"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "gov-memorize",
+      "start": 263,
+      "end": 275,
+      "narration": "暗記は意見が分かれます。論文を丸ごと暗記して臨んだ人も、暗記せず骨子に当てはめた人もいました。どちらが正解とは、この集計では言えません。",
+      "caption": "丸暗記するかは、意見が分かれる",
+      "visual": {
+        "kind": "points",
+        "heading": "暗記は意見が分かれる",
+        "items": [
+          "丸ごと暗記して臨んだ人",
+          "暗記せず骨子に当てはめた人",
+          "どちらが正解とは言えない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "count-dist",
+      "start": 275,
+      "end": 288,
+      "narration": "三つ目は受験回数です。回数を書いていた24本の内訳を全部出します。1回目3本、2回目8本、3回目7本、4回目2本、5回目はゼロ、6回目以上が4本です。",
+      "caption": "回数を書いた24本の分布",
+      "visual": {
+        "kind": "sheet",
+        "heading": "本編3　受かった回",
+        "sheetTitle": "回数を書いた24本",
+        "rows": [
+          {
+            "label": "1回目",
+            "value": "■■■　3本",
+            "state": "done"
+          },
+          {
+            "label": "2回目",
+            "value": "■■■■■■■■　8本",
+            "state": "done"
+          },
+          {
+            "label": "3回目",
+            "value": "■■■■■■■　7本",
+            "state": "focus"
+          },
+          {
+            "label": "4回目",
+            "value": "■■　2本",
+            "state": "done"
+          },
+          {
+            "label": "5回目",
+            "value": "0本",
+            "state": "done"
+          },
+          {
+            "label": "6回目以上",
+            "value": "■■■■　4本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "count-median",
+      "start": 288,
+      "end": 299,
+      "narration": "この24本の真ん中は3回目でした。1回で受かった人は3本で、少数派です。一度落ちたことは、この中では珍しい話ではありません。",
+      "caption": "真ん中は3回目",
+      "visual": {
+        "kind": "points",
+        "heading": "24本の真ん中",
+        "items": [
+          "合格は3回目が真ん中",
+          "1回目の合格は24本のうち3本"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "count-caution",
+      "start": 299,
+      "end": 311,
+      "narration": "ただし、回数を書くのは苦労した人に偏りやすいと考えられます。受験者全体の分布ではありません。何回で受かるかの見込みには使わないでください。",
+      "caption": "受験者全体の分布ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "この数字の使い方",
+        "ngLabel": "言えないこと",
+        "okLabel": "言えること",
+        "rows": [
+          {
+            "label": "範囲",
+            "ng": "受験者全体の分布",
+            "ok": "回数を書いた24本の内訳"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "retry-types",
+      "start": 311,
+      "end": 327,
+      "narration": "落ちた後の立て直しには、三つの型がありました。80本のうち、書かれていた分で、方針を変えた人が6本、判定の推移を見て続けるか決めた人が5本、回数や年数の区切りを先に決めた人が3本です。",
+      "caption": "立て直しの3つの型（6・5・3）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "落ちた後の立て直し",
+        "sheetTitle": "80本のうち、書かれていた分",
+        "rows": [
+          {
+            "label": "方針を変える",
+            "value": "■■■■■■　6本",
+            "state": "focus"
+          },
+          {
+            "label": "判定の推移で決める",
+            "value": "■■■■■　5本",
+            "state": "done"
+          },
+          {
+            "label": "区切りを先に決める",
+            "value": "■■■　3本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "retry-change",
+      "start": 327,
+      "end": 341,
+      "narration": "方針を変えた中身は、話題や科目を合わせる、得意分野に絞る、国の施策に絞る、構成を見直す、です。量を足す前に、変える所を一つ決める。これはこのチャンネルの見方です。",
+      "caption": "量を足す前に、変える所を1つ決める",
+      "visual": {
+        "kind": "points",
+        "heading": "方針を変えた中身",
+        "items": [
+          "話題や科目を合わせる",
+          "得意分野に絞る",
+          "国の施策に絞る",
+          "構成を見直す"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "retry-first",
+      "start": 341,
+      "end": 357,
+      "narration": "1回目の失敗の理由に、慢心、先送り、準備しなかった、を挙げた人も、80本のうち、書かれていた分で7本ありました。落ちた理由を一言で書いてみると、次に変える所が決めやすいと思います。",
+      "caption": "慢心・先送り・準備しなかった、の7本",
+      "visual": {
+        "kind": "points",
+        "heading": "1回目の失敗の理由",
+        "items": [
+          "慢心・先送り・準備しなかった",
+          "80本のうち、書かれていた分で7本"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-受験回数/article.md"
+    },
+    {
+      "sceneId": "time-total",
+      "start": 357,
+      "end": 368,
+      "narration": "四つ目は時間です。勉強の総時間を書いていたのは、80本のうち2本だけでした。約300時間と約600時間で、これは目安になりません。",
+      "caption": "総時間を書いたのは2本だけ",
+      "visual": {
+        "kind": "points",
+        "heading": "本編4　時間",
+        "items": [
+          "総時間を書いたのは80本のうち2本",
+          "目安にはできない"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "time-period",
+      "start": 368,
+      "end": 381,
+      "narration": "準備期間を書いていたのは、80本のうち7本で、1.5か月から8か月、真ん中は約5か月でした。母数が小さいので、何か月あれば足りるという答えにはできません。",
+      "caption": "準備期間を書いたのは7本だけ",
+      "visual": {
+        "kind": "points",
+        "heading": "準備期間を書いた7本",
+        "items": [
+          "1.5〜8か月",
+          "真ん中は約5か月",
+          "何か月で足りるかは言えない"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "time-habit",
+      "start": 381,
+      "end": 391,
+      "narration": "代わりに多かったのは、時間の作り方です。朝、通勤、昼休みのような隙間の時間に触れた人が、80本のうち20本ありました。",
+      "caption": "朝・通勤・昼休みに触れた20本",
+      "visual": {
+        "kind": "points",
+        "heading": "時間の作り方",
+        "items": [
+          "朝・通勤・昼休み",
+          "80本のうち20本"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "time-slots",
+      "start": 391,
+      "end": 404,
+      "narration": "書き方を見ると、平日は出勤前の15分から、長い人で3時間ほど。休日は1時間から2時間、長い人で半日です。幅が広いので、自分の生活に合わせて選びます。",
+      "caption": "平日と休日の幅は人それぞれ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "体験記に出た時間の幅",
+        "sheetTitle": "朝・通勤などの時間",
+        "rows": [
+          {
+            "label": "平日",
+            "value": "出勤前の15分〜3時間ほど",
+            "state": "done"
+          },
+          {
+            "label": "休日",
+            "value": "1〜2時間（長い人で半日）",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "time-view",
+      "start": 404,
+      "end": 416,
+      "narration": "ここはこのチャンネルの見方です。公務員は繁忙期や災害対応で予定が崩れます。勉強は空いた時間ではなく、仕事の予定より先に来る時間に置きます。",
+      "caption": "仕事の予定より先に来る時間に置く",
+      "visual": {
+        "kind": "compare",
+        "heading": "このチャンネルの見方",
+        "ngLabel": "崩れやすい置き方",
+        "okLabel": "崩れにくい置き方",
+        "rows": [
+          {
+            "label": "時間",
+            "ng": "まとまった時間ができたら",
+            "ok": "出勤前・通勤の決まった時間"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "time-start",
+      "start": 416,
+      "end": 428,
+      "narration": "たとえば、通勤では資料の要点を一つ読み、朝は想定問答を一つ声に出す。最初は短くて構いません。毎日同じ場面に結びつけると、続けやすいと思います。",
+      "caption": "同じ場面に結びつけて続ける",
+      "visual": {
+        "kind": "points",
+        "heading": "このチャンネルの置き方の例",
+        "items": [
+          "通勤で資料の要点を1つ",
+          "朝に想定問答を1つ声に出す",
+          "毎日同じ場面に結びつける"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-朝と通勤/article.md"
+    },
+    {
+      "sceneId": "eyes-rank",
+      "start": 428,
+      "end": 442,
+      "narration": "五つ目は、人に見てもらうことです。決め手を書いていた72本のうち、添削、模擬面接、勉強会が21本。次の、続けたことと気持ちを保ったことが20本。差は1本です。",
+      "caption": "21本と20本。差は1本",
+      "visual": {
+        "kind": "sheet",
+        "heading": "本編5　決め手",
+        "sheetTitle": "書いていた72本",
+        "rows": [
+          {
+            "label": "添削・模擬面接・勉強会",
+            "value": "■■■■■■■■■■■■■■■■■■■■■　21本",
+            "state": "focus"
+          },
+          {
+            "label": "続けた・気持ちを保った",
+            "value": "■■■■■■■■■■■■■■■■■■■■　20本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "eyes-who",
+      "start": 442,
+      "end": 458,
+      "narration": "頼った相手も数えました。80本のうち、書かれていた分で、先輩の技術士や合格者に頼んだ人が29本、外部の添削や模擬面接が10本、職場の勉強会や講習が9本、独学と明記した人が4本です。",
+      "caption": "先輩29・外部10・職場9・独学4",
+      "visual": {
+        "kind": "sheet",
+        "heading": "頼った相手",
+        "sheetTitle": "80本のうち、書かれていた分",
+        "rows": [
+          {
+            "label": "先輩の技術士・合格者",
+            "value": "29本",
+            "state": "focus"
+          },
+          {
+            "label": "外部の添削・模擬面接",
+            "value": "10本",
+            "state": "done"
+          },
+          {
+            "label": "職場の勉強会・講習",
+            "value": "9本",
+            "state": "done"
+          },
+          {
+            "label": "独学と明記",
+            "value": "4本",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "eyes-closing",
+      "start": 458,
+      "end": 475,
+      "narration": "締めの言葉があった72本から、主なものです。1本で複数も数えています。まず受けてみる、若いうちに挑戦する、が21本。公務員として取る意味がある、が16本。諦めない、続ける、が15本。人を頼る、が11本です。",
+      "caption": "受ける21・意味16・続ける15・頼る11",
+      "visual": {
+        "kind": "points",
+        "heading": "後輩へのひと言（主なもの・複数計上）",
+        "items": [
+          "まず受けてみる・若いうちに挑戦：21本",
+          "公務員・発注者として取る意味：16本",
+          "諦めない・続ける：15本",
+          "先輩・仲間・添削者を頼る：11本"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "eyes-outside",
+      "start": 475,
+      "end": 487,
+      "narration": "職場に技術士がいなくても、手はあります。通信講座やオンライン添削、受験講座、Webの模擬面接です。職場の有志の勉強会があれば、それも使えます。",
+      "caption": "職場に技術士がいない人の選択肢",
+      "visual": {
+        "kind": "points",
+        "heading": "職場に技術士がいないとき",
+        "items": [
+          "通信講座・オンライン添削",
+          "受験講座",
+          "Webの模擬面接",
+          "職場の有志の勉強会"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "eyes-view",
+      "start": 487,
+      "end": 503,
+      "narration": "これはこのチャンネルの見方です。自分の判断と委託先の成果が混ざっていないかは、自分では気づきにくいものです。他人に読んでもらうと、それは誰が決めたのかと聞かれて気づけることがあります。",
+      "caption": "他人の問いで書き分けの不足に気づく",
+      "visual": {
+        "kind": "points",
+        "heading": "このチャンネルの見方",
+        "items": [
+          "自分では気づきにくい",
+          "「それは誰が決めたのか」と聞かれる",
+          "見てもらう相手を先に決める"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "eyes-ask",
+      "start": 503,
+      "end": 520,
+      "narration": "体験記の件数から離れて、頼み方も提案します。頼むときは、何を見てほしいかを一つ添えます。自分の判断が読み取れるか、課題と解決策がつながっているか、のような形です。相手も答えやすくなると思います。",
+      "caption": "見てほしい点を1つ添えて頼む",
+      "visual": {
+        "kind": "points",
+        "heading": "頼み方の例",
+        "items": [
+          "判断が読み取れるか",
+          "課題と解決策がつながっているか",
+          "見てほしい点は1つ"
+        ]
+      },
+      "sourceRef": "content/note/技術士建設部門/合格体験記-集計-他人の目/article.md"
+    },
+    {
+      "sceneId": "check-four",
+      "start": 520,
+      "end": 529,
+      "narration": "ここで、自分の準備を点検します。四つの問いに、心の中で、はい、か、まだ、で答えてください。一つずつ読みます。",
+      "caption": "4つの問いで自分の準備を点検",
+      "visual": {
+        "kind": "sheet",
+        "heading": "自分の点検",
+        "sheetTitle": "はい・まだ で答える",
+        "rows": [
+          {
+            "label": "1 申込書",
+            "value": "口頭の目で読み返したか",
+            "state": "todo"
+          },
+          {
+            "label": "2 資料",
+            "value": "国の資料で整理したか",
+            "state": "todo"
+          },
+          {
+            "label": "3 時間",
+            "value": "毎日の時間を決めたか",
+            "state": "todo"
+          },
+          {
+            "label": "4 相手",
+            "value": "見てもらう相手を決めたか",
+            "state": "todo"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "check-q12",
+      "start": 529,
+      "end": 540,
+      "narration": "一つ目、申込書を、口頭で聞かれる目で読み返しましたか。二つ目、論文のテーマを、国の資料で整理しましたか。動画を止めて考えても構いません。",
+      "caption": "問1 申込書　問2 国の資料",
+      "visual": {
+        "kind": "points",
+        "heading": "問1と問2",
+        "items": [
+          "申込書を口頭の目で読み返したか",
+          "国の資料で整理したか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "check-q34",
+      "start": 540,
+      "end": 555,
+      "narration": "三つ目、毎日の勉強の時間を決めましたか。四つ目、答案や面接を見てもらう相手を決めましたか。動画を止めて、答えてみてください。",
+      "caption": "問3 時間　問4 見てもらう相手",
+      "visual": {
+        "kind": "points",
+        "heading": "問3と問4",
+        "items": [
+          "毎日の時間を決めたか",
+          "見てもらう相手を決めたか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "check-pick",
+      "start": 555,
+      "end": 569,
+      "narration": "まだ、が複数あっても、今足すのは一つだけです。申込書なら詳細欄を一行直す。資料なら一つ読む。時間なら場面を一つ決める。相手なら一人、または一つのサービスを調べます。",
+      "caption": "足りないものを1つだけ選ぶ",
+      "visual": {
+        "kind": "compare",
+        "heading": "まず1つだけ足す",
+        "ngLabel": "足りないもの",
+        "okLabel": "今週の一歩",
+        "rows": [
+          {
+            "label": "申込書",
+            "ng": "読み返していない",
+            "ok": "詳細欄を1行直す"
+          },
+          {
+            "label": "資料",
+            "ng": "整理していない",
+            "ok": "資料を1つ読む"
+          },
+          {
+            "label": "時間",
+            "ng": "決めていない",
+            "ok": "場面を1つ決める"
+          },
+          {
+            "label": "相手",
+            "ng": "決めていない",
+            "ok": "候補を1つ調べる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "limit-pass",
+      "start": 569,
+      "end": 580,
+      "narration": "最後に、この数字の限界です。数えたのは受かった人だけで、落ちた人とは比べていません。だから、添削を受ければ受かる、とも言えません。",
+      "caption": "落ちた人とは比べていない集計",
+      "visual": {
+        "kind": "points",
+        "heading": "この集計の限界",
+        "items": [
+          "受かった人だけを数えた",
+          "落ちた人と比べていない",
+          "添削を受ければ受かる、とは言えない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "limit-old",
+      "start": 580,
+      "end": 596,
+      "narration": "取得の時期は、昭和の終わりから令和6年度まで幅があり、古い体験は今と試験の形が違います。書いていない人がやらなかったとも限りません。最新の制度は、受験申込み案内で確かめてください。",
+      "caption": "最新の制度は受験申込み案内で確認",
+      "visual": {
+        "kind": "compare",
+        "heading": "件数の読み方",
+        "ngLabel": "早合点",
+        "okLabel": "正しい読み方",
+        "rows": [
+          {
+            "label": "時期",
+            "ng": "今の試験と同じ",
+            "ok": "昭和の終わり〜令和6年度"
+          },
+          {
+            "label": "件数",
+            "ng": "書いていない人はしていない",
+            "ok": "書いた分だけを数えた"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 596,
+      "end": 608,
+      "narration": "まとめます。材料は申込書と国の資料。回数を書いた24本の真ん中は3回目。時間は作り方を決める。答案と面接は、人に見てもらう。今日足すものを一つ選んでください。",
+      "caption": "今日足すものを1つ選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "まとめ",
+        "items": [
+          "申込書と国の資料から組み立てる",
+          "回数を書いた24本の真ん中は3回目",
+          "毎日の時間と、見てもらう相手を決める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 608,
+      "end": 623,
+      "narration": "家族と職場の巻き込み方、総合技術監理部門の切り替えは、この動画では扱っていません。残りの型も含めて、概要欄のサイト記事で読めます。自分に足す一つを決めるのに使ってください。",
+      "caption": "概要欄のサイト記事で残りの型を読む",
+      "visual": {
+        "kind": "points",
+        "heading": "概要欄のサイト記事",
+        "items": [
+          "家族と職場の型",
+          "総合技術監理部門の切り替え",
+          "件数つきで全部読める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    }
+  ]
+}
