@@ -75,6 +75,13 @@ export default function SupportSection() {
               <p className="mt-3 font-bold text-(--ink)">{item.title}</p>
               <p>学習の順番: {item.order}</p>
               <p data-correction={item.correction.state}>訂正: {item.correction.text}</p>
+              {item.correction.records && <Disclosure variant="plain" summary={`訂正の内容と版の確かめ方（${item.correction.checkedAt}に照合）`} summaryClassName="py-2">
+                <ul className="list-disc pl-5">
+                  {item.correction.records.map((r) => <li key={r.date + r.where} className="mb-2">
+                    <span className="font-bold text-(--ink)">{r.where}</span>（{r.date}）<br />{r.fixed}<br />版の確かめ方: {r.check}
+                  </li>)}
+                </ul>
+              </Disclosure>}
               {item.chapters.map((chapter) => <Disclosure key={chapter.label} variant="plain" summary={chapter.label} summaryClassName="py-2">
                 <Link className={LINK} href={getPublicDocPath(chapter.doc)} data-cta="nav" data-cta-label={chapter.doc} data-cta-placement="links-after-purchase">{chapter.free}</Link>
                 <p>次の復習: {chapter.next}</p>
