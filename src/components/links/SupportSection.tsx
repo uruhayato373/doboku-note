@@ -34,6 +34,7 @@ function tensakuOptions(): TensakuOption[] {
     if (state === 'ended' || state === 'unknown') return [];
     return [{
       id: service.id, title: service.shortTitle ?? service.title, price: service.price,
+      kind: service.priceNote?.startsWith('月額') ? 'monthly' : 'single', deliver: service.priceNote ?? service.price,
       href: state === 'available' ? coconalaAffiliateHref(service.serviceUrl) : null,
       note: PRODUCT_STATE_MESSAGES[state], free: freeOf(service),
     }];
@@ -46,7 +47,7 @@ export default function SupportSection() {
       <section id="tensaku-check" aria-label="添削を申し込む前に" className="scroll-mt-24">
         <Disclosure variant="plain" className={BOX} summaryClassName={SUMMARY} summary="添削を申し込む前に: 返るものの見本と自己点検">
           <div className="max-w-2xl pb-4 text-sm leading-6 text-(--ink-body)">
-            <p className="font-bold text-(--ink)">架空の初稿（土木の経験記述）</p>
+            <p id="tensaku-sample" className="scroll-mt-24 font-bold text-(--ink)">架空の初稿（土木の経験記述）</p>
             <p>「掘削作業では安全に注意して施工した。」</p>
             <p className="mt-2 font-bold text-(--ink)">指摘と理由</p>
             <ul className="list-disc pl-5">
