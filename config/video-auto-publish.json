@@ -35,13 +35,7 @@
     "enabled": true,
     "decidedBy": "運営者（2026-12-25 のチャット・DN-0110）。公開済み動画の概要欄の修正は、機械の検査とエージェントの監査に通れば本人の承認なしで反映する"
   },
-  "hold": [
-    {
-      "pack": "pe-construction/pe-goukaku-taikenki-80",
-      "reason": "描画と画面確認まで（2026-12-26 運営者の指示）。承認と予約は運営者が別に決める",
-      "card": "DN-0110"
-    }
-  ],
+  "hold": [],
   "audio": {
     "model": "~/.cache/whisper/ggml-small.bin",
     "language": "ja",
