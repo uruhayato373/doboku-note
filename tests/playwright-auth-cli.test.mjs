@@ -416,3 +416,22 @@ test('status も新しい共用 state を読み込み、古い共用 state で�
     assert.deepEqual(cookies, [{ name: 'new' }]);
   } finally { rmSync(f.base, { recursive: true, force: true }); }
 });
+
+test('status は statusHeaded のサービスだけ画面を出して開く（X は画面なしの Chrome を拒む）', async () => {
+  const { statusAuthService } = await import('../scripts/ops/playwright-auth.mjs');
+  const f = makeFixture();
+  try {
+    const registryPath = join(f.repoRoot, '.claude', 'config', 'playwright-auth-profiles.json');
+    const registry = JSON.parse(readFileSync(registryPath, 'utf8'));
+    const seen = [];
+    const page = { goto: async () => {}, evaluate: async () => ({ url: 'http://127.0.0.1/login', text: '' }), waitForTimeout: async () => {} };
+    const playwright = { chromium: { launchPersistentContext: async (_dir, options) => { seen.push(options.headless); return { pages: () => [page], close: async () => {} }; } } };
+    mkdirSync(join(f.overrideRoot, 'profiles', 'playwright-note-profile'), { recursive: true });
+    for (const statusHeaded of [undefined, true]) {
+      registry.services.note.statusHeaded = statusHeaded;
+      writeFileSync(registryPath, JSON.stringify(registry));
+      await statusAuthService({ ...f, playwright }, 'note');
+    }
+    assert.deepEqual(seen, [true, false]);
+  } finally { rmSync(f.base, { recursive: true, force: true }); }
+});

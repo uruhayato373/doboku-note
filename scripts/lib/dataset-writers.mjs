@@ -330,7 +330,6 @@ export const WRITERS = {
   'state.note-swap-banner-done': ['script:note-swap-author-banner'],
   'state.note-update-aborted': { writer: ['script:note-update-body', 'script:note-patch-body', 'automation:weekly-review'], note: '中断の追加と解除は note-update-body。note-patch-body は、部分更新で反映できた記事の行を外すだけ' },
   'state.video-publication-verify': ['script:verify-video-publication'],
-  'state.x-sync-last-run': ['script:x-sync-status'],
   'state.x-repost-queue': { writer: ['file:scripts/x-repost/x-repost-discover.ts', 'agent:x-repost-curator'], note: '候補は x-repost-discover、承認の一覧は x-repost-curator' },
   'state.registry-reconcile': ['script:registry-reconcile', 'automation:youtube-single-publish'],
   'state.book-coverage': ['script:audit-reference-book-coverage'],

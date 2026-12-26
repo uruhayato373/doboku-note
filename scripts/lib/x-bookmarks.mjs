@@ -13,6 +13,47 @@ export function statusIdFromHref(href) {
   return m ? { author: m[1], id: m[2] } : null;
 }
 
+/** 投稿 ID に入っている投稿日時（秒まで）。2026-12 の画面は日付の文字しか出さない */
+export function postedAtFromId(id) {
+  const seconds = Math.floor((Number(BigInt(id) >> 22n) + 1288834974657) / 1000);
+  return new Date(seconds * 1000).toISOString();
+}
+
+/**
+ * 画面に出ている投稿を上から順に読む。page.evaluate に渡してブラウザの中で動かすので、外の変数は使わない。
+ * known に無い投稿は「さらに表示」を開いて全文にしてから読む（同じ画面の中で開く）。
+ * 引用された投稿は article の入れ子（div[role=link] の中）で、その URL を quoteHref に入れる。
+ * @param {string[]} known
+ */
+export async function extractPosts(known) {
+  const IN_POST = 'a, button, [role="link"], [role="button"], [role="group"]';
+  const isStatus = (a) => /^\/\w+\/status\/\d+$/.test(a.getAttribute('href'));
+  const hrefs = (els) => [...els].map((a) => a.getAttribute('href'));
+  const posts = [...document.querySelectorAll('article')].filter((art) => !art.parentElement.closest('article')).map((art) => ({
+    art,
+    href: hrefs([...art.querySelectorAll('a[href*="/status/"]')].filter((a) => isStatus(a) && !a.closest('[role="link"]')))[0] ?? null,
+    body: [...art.querySelectorAll('div[dir="auto"]')].find((el) => !el.closest(IN_POST)) ?? null,
+  }));
+  const more = posts.filter((p) => p.href && !known.includes(p.href.split('/').pop()))
+    .flatMap((p) => [...(p.body?.querySelectorAll('button') ?? [])].filter((b) => b.textContent.trim() === 'さらに表示'));
+  for (const button of more) button.click();
+  if (more.length) await new Promise((done) => setTimeout(done, 1500));
+  return posts.map(({ art, href, body }) => {
+    const quote = [...art.querySelectorAll('[role="link"]')].find((el) => el.querySelector('article'));
+    // 長文の記事（X の Article）は本文の欄が無く、題名と書き出しがリンクの中に入る
+    const article = body ? [] : [...art.querySelectorAll('a div[dir="auto"]')].filter((el) => !el.closest('[role="link"]')).slice(1);
+    return {
+      href,
+      text: body ? body.innerText : article.map((el) => el.innerText).join('\n'),
+      linkHrefs: body ? hrefs(body.querySelectorAll('a[href]')) : [],
+      cardHrefs: hrefs([...art.querySelectorAll('a[href^="http"]')].filter((a) => !body?.contains(a) && !a.closest('[role="link"], [role="button"]'))),
+      images: [...art.querySelectorAll('img[src*="pbs.twimg.com/media/"]')].map((img) => img.src),
+      quoteHref: quote ? hrefs([...quote.querySelectorAll('a[href*="/status/"]')].filter(isStatus))[0] ?? null : null,
+      truncated: Boolean(body && [...body.querySelectorAll('button')].some((b) => b.textContent.trim() === 'さらに表示')),
+    };
+  });
+}
+
 /** 相手のハンドルのハッシュ（x-reply-candidates の hashUser と同じ作り。台帳どうしで同じ相手を結べる） */
 export function authorHash(handle) {
   return createHash('sha256').update(String(handle).toLowerCase()).digest('hex').slice(0, 12);

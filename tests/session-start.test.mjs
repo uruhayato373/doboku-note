@@ -4,7 +4,7 @@
  * - run({ quiet: true }) は process.exit せず { code, stdout, stderr } を返す
  * - quiet の出力は CLI（node で直接起動）の出力と同じ
  * - session-start 自体は子の node を spawn しない
- * git fetch（git-sync）と Playwright（x-sync）は実行しない。
+ * git fetch（git-sync）は実行しない。
  */
 import process from 'node:process';
 import { strict as assert } from 'node:assert';
@@ -56,11 +56,4 @@ test('runCheck は script の読込失敗を error として返し、throw し�
   const r = await runCheck({ name: 'missing', script: 'scripts/__no_such_check__.mjs', args: [], timeout: 1000 });
   assert.equal(r.status, 'error');
   assert.ok(r.out.length > 0);
-});
-
-
-test('SNS hold skips X before importing a browser-capable checker', async () => {
-  const r = await runCheck({ name: 'x-sync', script: 'scripts/__must_not_load__.mjs' }, { env: { DOBOKU_SNS_PAUSED: '1' } });
-  assert.equal(r.status, 'skipped');
-  assert.match(r.out, /保留/);
 });
