@@ -4,6 +4,7 @@
  *   npm run report-sns-funnel                        # 保存済みの 28 日（訪問と教材クリック）
  *   npm run report-sns-funnel -- --stages            # 手元の鍵で GA4 を読み、7 日と 28 日の段（節→演習→自己点検→教材）を資格×型で出す。直近の完了月の広告収益・販売・受取の別表も付ける
  *   npm run report-sns-funnel -- --stages --end 2026-12-24
+ * 両方とも、SNS の集計と同じ期間の外部販売・広告収益・受取額の別表（lib/period-money.mjs）を付ける。
  * 罠: 金額は画面にだけ出す（公開リポジトリの文書へ写さない）。販売先へ直接行ったクリックと購入は入らない。
  */
 // npm run report-sns-funnel — SNS の utm_campaign 別のサイトセッション（分母）と教材クリックを表示（共有リンクは別行）
@@ -18,7 +19,9 @@ import { todayJst } from '../lib/jst-date.mjs';
 import { loadLocalEnv } from '../lib/local-env.mjs';
 import { loadMonthReceipts } from '../lib/net-receipts-ledger.mjs';
 import { campaignNames } from '../lib/metric-status.mjs';
-import { FUNNEL_EVENTS, FUNNEL_STAGES, buildSnsFunnel, buildSnsStages, groupByQualificationType } from '../lib/sns-funnel.mjs';
+import { FUNNEL_EVENTS, FUNNEL_STAGES, buildSnsFunnel, buildSnsStages, groupByQualificationType, usersCell } from '../lib/sns-funnel.mjs';
+import { readDatasetIf } from '../lib/dataset-io.mjs';
+import { periodMoney } from '../lib/period-money.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 
 const shift = (date, days) => new Date(Date.parse(date) + days * 86_400_000).toISOString().slice(0, 10);
@@ -46,6 +49,13 @@ function campaignMeta() {
   return meta;
 }
 
+/** 同じ期間の外部販売・広告収益・受取額。別の測り方なので足し合わせない。金額は画面にだけ出す */
+function printMoney(period, adRevenue) {
+  console.log(`別表 ${period.startDate}〜${period.endDate}: 項目 / 金額 / 範囲`);
+  const rows = periodMoney({ period, adRevenue, noteSales: readDatasetIf(ROOT, 'note.sales'), coconalaRevenue: readDatasetIf(ROOT, 'coconala.revenue'), kdpRoyalties: readDatasetIf(ROOT, 'kdp.royalties') });
+  for (const r of rows) console.log(`  ${r.item} / ${r.value === null ? '—' : `${Math.round(r.value).toLocaleString('ja-JP')} 円`} / ${r.note}`);
+}
+
 async function stages() {
   const args = parseCliArgs({ stages: { type: 'boolean' }, end: { type: 'string' } });
   const end = args.end ?? shift(todayJst(), -2);
@@ -61,19 +71,25 @@ async function stages() {
   for (const days of [7, 28]) {
     const start = shift(end, 1 - days);
     const [visits, events] = await Promise.all([
-      query(start, end, ['sessionCampaignName'], ['sessions', 'totalUsers']),
+      query(start, end, ['sessionCampaignName'], ['sessions', 'activeUsers']),
       query(start, end, ['sessionCampaignName', 'eventName'], ['eventCount'], { filter: { fieldName: 'eventName', inListFilter: { values: FUNNEL_EVENTS } } }),
     ]);
-    const { rows } = buildSnsFunnel({ campaigns: visits.rows.map((r) => ({ campaign: r.sessionCampaignName, sessions: r.sessions })), clicks: [], xNames: campaignNames(ROOT, 'x-campaigns'), videoNames: campaignNames(ROOT, 'video-packs') });
+    const { rows } = buildSnsFunnel({ campaigns: visits.rows.map((r) => ({ campaign: r.sessionCampaignName, sessions: r.sessions, activeUsers: r.activeUsers })), clicks: [], xNames: campaignNames(ROOT, 'x-campaigns'), videoNames: campaignNames(ROOT, 'video-packs') });
     const issues = [...visits.issues, ...events.issues];
     const list = buildSnsStages({ rows, events: events.issues.length ? null : events.rows, meta, endDate: end });
     inspected += list.length;
     problems += issues.length;
     console.log(`\nGA4 ${start}〜${end}（${days} 日）: 流入のあったキャンペーン ${list.length} 件${issues.length ? ` / 注意 ${issues.join('・')}` : ''}`);
-    console.log(`資格 / 型 / 本数 / 訪問（分母） / ${FUNNEL_STAGES.map(([l]) => l).join(' / ')}（カッコ内は訪問 100 あたり）`);
-    for (const g of groupByQualificationType(list)) console.log(`${g.qualification} / ${g.type} / ${g.campaigns} / ${g.sessions} / ${FUNNEL_STAGES.map(([l]) => (g.stages[l] === null ? '—' : `${g.stages[l]}（${g.sessions ? (g.stages[l] / g.sessions * 100).toFixed(1) : '—'}）`)).join(' / ')}`);
-    const users = new Map(visits.rows.map((r) => [r.sessionCampaignName, r.totalUsers]));
-    for (const r of list.slice(0, 10)) console.log(`  ${r.group} ${r.campaign}: 利用者 ${users.get(r.campaign) ?? '—'}・訪問 ${r.sessions}${r.dateMismatch ? '・配信日ずれ（予定日より前の流入）' : ''}`);
+    console.log(`資格 / 型 / 本数 / 利用者（重複なし） / 訪問（分母） / ${FUNNEL_STAGES.map(([l]) => l).join(' / ')}（カッコ内は訪問 100 あたり）`);
+    for (const g of groupByQualificationType(list)) {
+      // 利用者はキャンペーンをまたいで重複するので、組ごとに GA4 へまとめて聞く
+      const users = await query(start, end, [], ['activeUsers'], { filter: { fieldName: 'sessionCampaignName', inListFilter: { values: g.names } } });
+      problems += users.issues.length;
+      console.log(`${g.qualification} / ${g.type} / ${g.campaigns} / ${usersCell(g, users.issues.length ? null : users.rows[0]?.activeUsers ?? null)} / ${g.sessions} / ${FUNNEL_STAGES.map(([l]) => (g.stages[l] === null ? '—' : `${g.stages[l]}（${g.sessions ? (g.stages[l] / g.sessions * 100).toFixed(1) : '—'}）`)).join(' / ')}`);
+    }
+    for (const r of list.slice(0, 10)) console.log(`  ${r.group} ${r.campaign}: 利用者 ${r.users ?? '未取得'}・訪問 ${r.sessions}${r.dateMismatch ? '・配信日ずれ（予定日より前の流入）' : ''}`);
+    const ad = start >= ADSENSE_LINKED_ON ? await query(start, end, [], ['totalAdRevenue']) : null;
+    printMoney({ startDate: start, endDate: end }, ad && !ad.issues.length ? ad.rows[0]?.totalAdRevenue ?? null : null);
   }
   console.log('\n記事の節を読んだこと自体のイベントは無い（次の節・ページへ進んだクリックで代える）。販売先へ直接の移動と購入はここに無い。');
 
@@ -105,7 +121,12 @@ if (!campaign || !cta || !same(campaign, cta) || campaign.data.meta.truncated ||
 }
 const { rows, definedWithoutRows } = buildSnsFunnel({ campaigns: campaign.data.rows, clicks: cta.data.rows, xNames: campaignNames(ROOT, 'x-campaigns'), videoNames: campaignNames(ROOT, 'video-packs') });
 console.log(`GA4 ${campaign.data.meta.startDate}〜${campaign.data.meta.endDate}（${campaign.ref}）`);
-console.log('媒体 / utm_campaign / サイトのセッション / 教材クリック');
-for (const r of rows) console.log(`${r.group} / ${r.campaign} / ${r.sessions} / ${r.noteClicks}`);
+console.log('媒体 / utm_campaign / 利用者 / サイトのセッション / 教材クリック');
+for (const r of rows) console.log(`${r.group} / ${r.campaign} / ${r.users ?? '未取得'} / ${r.sessions} / ${r.noteClicks}`);
+console.log('\n資格 / 型 / 本数 / 利用者 / 訪問（「延べ」はキャンペーンをまたぐ重複を含む。重複なしは --stages）');
+const grouped = groupByQualificationType(buildSnsStages({ rows, events: null, meta: campaignMeta(), endDate: campaign.data.meta.endDate }));
+for (const g of grouped) console.log(`${g.qualification} / ${g.type} / ${g.campaigns} / ${usersCell(g)} / ${g.sessions}`);
+console.log('7 日の保存データは無い（7 日の利用者は --stages で GA4 から読む）。広告収益も --stages で読む\n');
+for (const days of [7, 28]) printMoney({ startDate: shift(campaign.data.meta.endDate, 1 - days), endDate: campaign.data.meta.endDate }, null);
 console.log(`一致 ${rows.length} 件。X・動画の定義済みで行が無いキャンペーン ${definedWithoutRows} 件（未公開・期間外・計測なしを区別できないので 0 にしない）`);
 console.log('節の移動・演習・自己点検の段は --stages で GA4 から読む。販売先へ直接の移動・購入は無い');

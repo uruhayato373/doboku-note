@@ -36,6 +36,7 @@ export const WRITERS = {
   'config.author-qualifications': ['human'],
   'config.practice-handbooks': ['human'],
   'config.standards-exam-links': ['human'],
+  'config.same-topic-rules': ['human'],
   'config.exam-calendar': ['human'],
   'config.exam-formats': ['human'],
   'config.exam-stats': ['human'],
