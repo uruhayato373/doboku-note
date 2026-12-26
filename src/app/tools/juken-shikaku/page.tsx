@@ -6,8 +6,10 @@ import AffiliateSlot from "@/components/ui/AffiliateSlot/AffiliateSlot";
 import { DEFAULT_OG_IMAGE } from "@/lib/metadata";
 import { SITE_ORIGIN } from "@/config/site-identity.mjs";
 import { READING_CONTAINER } from '@/components/layout/container';
+import { toolByHref } from "@/lib/tools";
 
-const TITLE = "受験資格チェッカー｜土木施工管理技士・コンクリート技士・主任技士・測量士";
+const tool = toolByHref("/tools/juken-shikaku");
+const TITLE = `${tool.title}｜土木施工管理技士・コンクリート技士・主任技士・測量士`;
 const DESCRIPTION = "土木施工管理技士（1級・2級）、コンクリート技士・主任技士、測量士・測量士補の受験資格を条件から確認。提出書類の一覧の印刷、申込期間と公式の問い合わせ先もまとめて表示します。";
 
 export const metadata: Metadata = {
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
 export default function JukenShikakuPage() {
   return (
     <ToolPageShell
-      title="受験資格チェッカー"
+      title={tool.title}
       lead={
         <>
           <strong className="text-(--ink)">土木施工管理技士・コンクリート技士と主任技士・測量士と測量士補</strong>の受験条件を確認し、提出書類と問い合わせ先を1枚にまとめて印刷できます。当てはまらない経歴は判定せず、公式の窓口を案内します。
