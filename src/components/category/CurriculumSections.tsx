@@ -128,6 +128,7 @@ export function CurriculumList({
   collapsible = false,
   thumbnails = false,
   previewFirst = false,
+  cardAdKey,
 }: {
   blocks: CurriculumBlockView[];
   numbered?: boolean;
@@ -135,6 +136,8 @@ export function CurriculumList({
   /** 記事選択に OGP と説明を添える。章の順序と見出しは維持する。 */
   thumbnails?: boolean;
   previewFirst?: boolean;
+  /** 開閉カードの並びの間にも広告を挟む（実務トップの棚。カードを閉じた一覧には、中の行の広告が無いため） */
+  cardAdKey?: string;
 }) {
   const visible = blocks.filter((b) => b.docs.length > 0 || (b.intro?.length ?? 0) > 0);
   return (
@@ -142,7 +145,9 @@ export function CurriculumList({
       {previewFirst && <nav aria-label="工種から探す" className="flex flex-wrap gap-2">
         {visible.map((block, i) => <a key={i} href={`#practice-field-${i}`} className="focus-ring rounded-card-inline border border-(--rule-soft) bg-(--paper) px-3 py-3 text-sm text-(--ink) hover:bg-(--accent-fill)">{block.label ?? 'その他'}</a>)}
       </nav>}
-      {visible.map((block, bi) => {
+      {(cardAdKey ? withFeedAds(visible, { key: cardAdKey, first: 5, budget: feedAdBudget() }) : visible.map((item, index) => ({ kind: 'item' as const, item, index }))).map((e) => {
+        if (e.kind === 'ad') return <AdSlot key={e.key} as="div" slot="inFeedText" className="py-2" />;
+        const { item: block, index: bi } = e;
         const showVolume = !!block.volume && block.volume !== visible[bi - 1]?.volume;
         const count = (block.intro?.length ?? 0) + block.docs.length;
         return (

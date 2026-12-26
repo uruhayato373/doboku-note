@@ -9,6 +9,7 @@ export const QUIZ_FUNNEL_EVENTS = [
   "note_cta_click",
   "quiz_second_complete",
   "written_guide_click",
+  "quiz_first_answer",
 ] as const;
 
 export type QuizFunnelAction = (typeof QUIZ_FUNNEL_EVENTS)[number];
