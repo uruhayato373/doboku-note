@@ -15,3 +15,9 @@ test('試験の区分と年度を読める形にする', () => {
   assert.equal(applyReadingDict('Ⅲ-13では'), 'さんの13では');
   assert.equal(applyReadingDict('IT と ICT、CO2、R10、抵抗R1の電流I'), 'あいてぃー と あいしーてぃー、CO2、R10、抵抗R1の電流I');
 });
+
+test('鋼構造を「はがね」と読ませない', () => {
+  assert.equal(applyReadingDict('鋼構造が3問'), 'こうこうぞうが3問');
+  assert.equal(applyReadingDict('鋼構造物'), 'こうこうぞう物');
+  assert.equal(applyReadingDict('コンクリート構造'), 'コンクリート構造');
+});
