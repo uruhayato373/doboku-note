@@ -918,6 +918,14 @@
       "visualDigest": "eabe2a3dcc4ee3ad2cd875c97bf61fcaf8d2856b962b1ee712923482554da991",
       "finalDigest": "b4d4b2808182ec6796e249983db80232156480bf52d6bf12015a70e12ddeb290",
       "contentDigest": "d84e7d22a26262444d2af5bbf677929fe0dc3544a46ef12c43bf43953d0692bf"
+    },
+    "pe-construction/pe-goukaku-taikenki-80/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全49場面と完成動画(bcd2f72e)の字幕174区切りのコマを確認。件数と分母はstoryboard・出典記事・note3本と一致(回数の内訳は合計24)。字幕は画面の文字に重ならない。受かった人だけの限界と矛盾する言い切り・個人の特定につながる記述なし。概要欄の記事URLは200。軽い指摘: 場面38の画面に分母72本が無く21本の棒が満杯に見える／場面40の矢印の末尾が「相手を先に決める」／場面5の資格は上下水道部門を省略。音声は聞いていない",
+      "at": "2026-12-26T08:31:36.627Z",
+      "visualDigest": "4252434bb09f083518452df02abcd1237f02df9652f0ed25d8f9b40468f7eb89",
+      "finalDigest": "4bddb4b0b6a14c286d31f2bc59cc2692bb108a9c7eb8c127453137d101fc72f9",
+      "contentDigest": "4bddb4b0b6a14c286d31f2bc59cc2692bb108a9c7eb8c127453137d101fc72f9"
     }
   }
 }

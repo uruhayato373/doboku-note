@@ -1541,6 +1541,52 @@
         "expected": 1168,
         "heard": 1107
       }
+    },
+    "pe-construction/pe-goukaku-taikenki-80/youtube.longform": {
+      "videoSha256": "bcd2f72e625ea7e406a06d222c6410165039895b0862db88177908761b6664e1",
+      "at": "2026-12-26T08:29:48.561Z",
+      "similarity": 0.971,
+      "sceneSimilarityMin": 0.618,
+      "sceneSimilarityMinScene": 47,
+      "sceneCount": 49,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "20本",
+          "expected": "ニジュッポン"
+        },
+        {
+          "scene": 29,
+          "token": "2本",
+          "expected": "ニホン"
+        },
+        {
+          "scene": 35,
+          "token": "20本",
+          "expected": "ニジュッポン"
+        },
+        {
+          "scene": 37,
+          "token": "21本",
+          "expected": "ニジュウイッポン"
+        },
+        {
+          "scene": 37,
+          "token": "16本",
+          "expected": "ジュウロッポン"
+        },
+        {
+          "scene": 37,
+          "token": "15本",
+          "expected": "ジュウゴホン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3614,
+        "heard": 3460
+      }
     }
   }
 }
