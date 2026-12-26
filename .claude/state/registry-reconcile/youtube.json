@@ -1,14 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T03:23:25.012Z",
+  "checkedAt": "2026-12-26T03:22:30.363Z",
   "channel": "youtube",
   "targets": 141,
   "checked": 141,
   "observed": 141,
-  "advanced": [
-    "pe-comprehensive-management/cm-fugokaku-tenken/youtube.short.point-tenken-2",
-    "pe-construction/pe-fugoukaku-toan/youtube.short.point-ippanron-1"
-  ],
+  "advanced": [],
   "goneMarked": [],
   "findings": []
 }

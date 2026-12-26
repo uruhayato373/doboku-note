@@ -325,7 +325,9 @@ async function insertTopCtaHtml(page, headingIndex, op) {
     const blocks = needle ? [...ed.children].filter((child) => (child.innerText || '').includes(needle)) : [heading];
     if (blocks.length !== 1) return null;
     if (markup) {
-      blocks[0].insertAdjacentHTML('beforebegin', markup);
+      // 目次は最初の h2 の直前にある。案内は目次より前へ入れる
+      const toc = !needle && blocks[0].previousElementSibling?.tagName === 'TABLE-OF-CONTENTS' ? blocks[0].previousElementSibling : null;
+      (toc || blocks[0]).insertAdjacentHTML('beforebegin', markup);
       ed.dispatchEvent(new InputEvent('input', { bubbles: true, inputType: 'insertText' }));
     }
     return text;
@@ -361,7 +363,8 @@ async function applyOperation(page, op) {
       let node = start;
       while (node && node !== followingH2) {
         if (node.querySelector?.('a[href*="api/v2/attachments/download"]')) return { count: -1, headingIndex: -1 };
-        nodes.push(node);
+        // 範囲の終わり（h2 の直前）にある目次は残す（DN-0272）
+        if (node.tagName !== 'TABLE-OF-CONTENTS') nodes.push(node);
         node = node.nextElementSibling;
       }
       for (const item of nodes) item.remove();
