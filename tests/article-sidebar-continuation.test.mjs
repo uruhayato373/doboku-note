@@ -113,7 +113,7 @@ test('代表7記事の描画で目次なしの右欄・設問ナビ維持・上�
   assert.ok(kinds.includes('rail-textbooks'),'1級土木の過去問に教科書の組');
   assert.ok(kinds.includes('rail-exam-years'),'技術士一次の過去問に年度の組');
   assert.equal(rows.find(row=>row.slug.endsWith('360-degree-evaluation')).groups.length,0,'短い総監キーワードは0組');
-  assert.ok(rows.find(row=>row.slug.endsWith('earthwork-key-points')).groups.length>=6,'長い記事は6組以上');
+  assert.ok(rows.find(row=>row.slug.endsWith('earthwork-key-points')).groups.length===3,'長い記事は広告の置ける3組まで（DN-1431）');
 });
 
 test('回遊候補が尽きれば組を作らない（上詰めでバナーだけの組が続かない）。広告枠が無くてもカードの組は出す', () => {
@@ -142,9 +142,10 @@ test('過去問は前後の年度→同じ年度の別区分の順。1組3件・
   assert.deepEqual(years.links.slice(0,3).map(href=>href.split('/').pop()),['r04-basic','r06-basic','r05-aptitude']);
   const hrefs=result.flatMap(group=>group.links);
   assert.equal(new Set(hrefs).size,hrefs.length,'同じ記事を2回出さない');
-  assert.ok(result.length>=4);
+  assert.equal(result.length,3,'組は3つまで（DN-1431）');
   result.forEach((group,i)=>{assert.notEqual(group.label,result[i-1]?.label);assert.ok(group.links.length===3||i===result.length-1&&group.links.length>=2);});
-  assert.equal(result[0].label,'rail-exam-years','関連が無ければ種類の違う組から始まる');
+  assert.equal(result[0].label,'rail-exam-years','押されている年度の組から始まる');
+  assert.ok(!result.some(group=>['rail-latest','rail-topic'].includes(group.label)),'新着・テーマの組は置かない');
 });
 
 test('上詰め: 過去問も含め下に続く組はカードだけ・1 組目と 3 組目に AdSense・ピクセルは上の束の 2 面だけ', () => {
