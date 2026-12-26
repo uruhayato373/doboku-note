@@ -104,3 +104,4 @@ Google Drive のアプリが不調だと、保存庫のファイルの読み取�
 
 ## local-newer の --force は向きを確かめてから（2026-11-24）
 check-drive-vault の local-newer（手元と台帳の sha256 が違う）は「どちらが新しいか」を見ていなかった。案内どおり 95 件を `--path … --commit --force` で上げたら、27 件は手元の方が古く、直した vault の版（総監の文字起こし・マガジンのカバー 24 枚・配布 PDF など）を古い版で上書きした。上げる前に、手元の更新日時と台帳の `verifiedAt`／`syncedAt` を比べる（#1735 で検査が vault-newer を分けて `--pull` を案内する）。戻し方: 上書き前の台帳（`git show <commit>~1:.claude/state/assets/drive-manifest.json`）の md5 と一致する版を、Drive API の版の履歴（`files/<id>/revisions?fields=revisions(id,md5Checksum)` → `revisions/<id>?alt=media`）から取り寄せる。トークンは `rclone config dump` の doboku-gdrive。ファイル ID は `rclone lsjson doboku-gdrive:doboku-note/<vaultRel>`。Drive MCP の download は過去の版に未対応。rclone の共有の窓口は 1 分あたりの上限が低いので、1 回 4 秒空け、403 は待ってやり直す。
+- **上げるときも `--path` で絞る（2026-12-26）**: `drive-vault-sync --group <g> --commit` は、頼まれた数枚だけでなく手元にある group の全件を上げ、手元の日付が新しい古い版で Drive の版を上書きしうる。数枚だけなら `--path <接頭辞>` で指し、先に dry-run の件数を見る。

@@ -13,9 +13,11 @@
 // - utm_term＝frontmatter.noteId（公開済みの記事の note キー）。既に note の UTM があり term だけ無いリンクには term だけ足す
 // - それ以外で既に utm_* が含まれているリンクはスキップ（重複付与防止）
 // - フラグメント (#anchor) が末尾にあればその前に挿入
+// - --note-dir は走査する note の置き場の差し替え（テスト用。実物の content/note に一時フォルダを作ると、
+//   並行して回る記事の分類テストがそれを拾って落ちる・DN-1303）
 
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { listFiles } from '../lib/fs-walk.mjs';
 import matter from 'gray-matter';
 import { applyNoteInboundUtm } from '../lib/utm-contract.mjs';
@@ -31,8 +33,9 @@ function parseArgs(argv) {
   const flags = parseCliArgs({
     'dry-run': { type: 'boolean' },
     campaign: { type: 'string' },
+    'note-dir': { type: 'string' },
   }, argv);
-  return { target: flags._.find(Boolean) ?? null, campaign: flags.campaign, dryRun: flags.dryRun };
+  return { target: flags._.find(Boolean) ?? null, campaign: flags.campaign, dryRun: flags.dryRun, noteDir: flags.noteDir ? resolve(flags.noteDir) : NOTE_DIR };
 }
 
 // content/note 配下の article.md を全部探す（2026-11-03: 資格フォルダを決め打ちの一覧で持っていたため、コンクリート技士・
@@ -41,9 +44,9 @@ function parseArgs(argv) {
 // 原稿は article.md のほか、建設部門などの分割原稿 article-II1.md・article-III.md もある（DN-1060）。
 const ARTICLE_FILE = /^article(-[^/\\]+)?\.md$/;
 
-function resolveDirectory(target) {
-  const all = [...new Set(listFiles(NOTE_DIR, { match: (_p, name) => ARTICLE_FILE.test(name), allowMissing: true })
-    .map((p) => relative(NOTE_DIR, dirname(p)).split('\\').join('/'))
+function resolveDirectory(noteDir, target) {
+  const all = [...new Set(listFiles(noteDir, { match: (_p, name) => ARTICLE_FILE.test(name), allowMissing: true })
+    .map((p) => relative(noteDir, dirname(p)).split('\\').join('/'))
     .filter((rel) => rel && rel !== '.'))]
     .map((rel) => ({ slug: rel.split('/').pop(), rel }));
   // パスの末尾が一致（"1級・2級土木/xxx" のように親フォルダつきで渡してもよい）
@@ -66,13 +69,13 @@ async function main() {
     console.error('Usage: node scripts/note/add-note-utm.mjs <slug|prefix> [--campaign <name>] [--dry-run]');
     process.exit(1);
   }
-  const dirName = resolveDirectory(args.target);
-  const files = readdirSync(join(NOTE_DIR, dirName)).filter((name) => ARTICLE_FILE.test(name)).sort();
+  const dirName = resolveDirectory(args.noteDir, args.target);
+  const files = readdirSync(join(args.noteDir, dirName)).filter((name) => ARTICLE_FILE.test(name)).sort();
   for (const file of files) addUtm(args, dirName, file);
 }
 
 function addUtm(args, dirName, file) {
-  const articlePath = join(NOTE_DIR, dirName, file);
+  const articlePath = join(args.noteDir, dirName, file);
   const raw = readFileSync(articlePath, 'utf-8');
   const { data } = matter(raw);
   const campaign = args.campaign || data.utmCampaign;
