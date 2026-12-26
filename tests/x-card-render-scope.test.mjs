@@ -3,8 +3,9 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
-import { isXCardPng, listScopedXCardPngs, parseLsFilesZ } from '../scripts/lib/x-card-render-scope.mjs';
+import { isXCardPng, listScopedXCardPngs, parseLsFilesZ, checkPopImageRecord } from '../scripts/lib/x-card-render-scope.mjs';
 
 test('isXCardPng: content/sns/x 配下の img/*.png だけを対象にし、_archive* は除く', () => {
   assert.equal(isXCardPng('content/sns/x/draft/073-a/img/tweet-01-card.png'), true);
@@ -45,6 +46,27 @@ test('listScopedXCardPngs: .gitignore 済み PNG はディスクにあっても�
       'content/sns/x/draft/073-card/img/tweet-01-card.png',
       'content/sns/x/draft/074-new/img/tweet-01-card.png',
     ]);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('checkPopImageRecord: 生成画像は pop-image.json の実体・寸法・文言・目視で確かめ、記録の無い PNG は素通りさせない', () => {
+  const root = mkdtempSync(join(tmpdir(), 'dn-x-pop-'));
+  try {
+    const rel = 'content/sns/x/draft/112-a/img/tweet-01-a.png';
+    mkdirSync(join(root, 'content/sns/x/draft/112-a/img'), { recursive: true });
+    writeFileSync(join(root, rel), 'png');
+    assert.equal(checkPopImageRecord(root, rel), null);
+    const entry = { output: { path: rel, width: 1200, height: 675, sha256: createHash('sha256').update('png').digest('hex') }, copy: { headline: '主題', examLabel: '資格' }, review: { result: 'ok' } };
+    const save = (e) => writeFileSync(join(root, 'content/sns/x/draft/112-a/pop-image.json'), JSON.stringify({ outputs: { t01: e } }));
+    save(entry);
+    assert.deepEqual(checkPopImageRecord(root, rel).problems, []);
+    assert.equal(checkPopImageRecord(root, 'content/sns/x/draft/112-a/img/tweet-02-b.png'), null);
+    writeFileSync(join(root, rel), 'changed');
+    assert.equal(checkPopImageRecord(root, rel).problems.length, 1);
+    save({ ...entry, output: { ...entry.output, width: 1600 }, copy: { headline: ' ' }, review: { status: 'ng' } });
+    assert.equal(checkPopImageRecord(root, rel).problems.length, 4);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }
