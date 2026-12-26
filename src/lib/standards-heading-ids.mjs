@@ -62,7 +62,8 @@ export function rehypeStandardHeadingIds({ chapterId } = {}) {
             children.splice(i, 0, { type: 'element', tagName: 'span', properties: { id: legacy, ariaHidden: 'true' }, children: [] });
             i += 1;
           }
-        } else if (child.type === 'element' || child.type === 'root') {
+        } else if (child.children) {
+          // 表を囲む <section>（mdxJsxFlowElement）の中の見出しにも付ける
           walk(child);
         }
       }

@@ -7,7 +7,6 @@ import type { Metadata } from "next";
 // PSI Performance ≥ 70 達成を狙う。
 import "../styles/globals.css";
 import { Suspense } from "react";
-import BackToTopButton from "@/components/ui/BackToTopButton";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import AdSenseScript from "@/components/ads/AdSenseScript";
 import { ADSENSE_CLIENT } from "@/config/adsense";
@@ -60,7 +59,6 @@ export default function RootLayout({
         <ThemeProvider>
           <div className="min-h-screen bg-(--bg) transition-colors duration-300">
             {children}
-            <BackToTopButton />
           </div>
           {process.env.NODE_ENV === "development" && <DevPreviewFocus />}
         </ThemeProvider>

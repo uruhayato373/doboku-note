@@ -59,6 +59,9 @@ import { planArticleCtas } from '@/lib/article-cta-plan';
 import { remarkArticleBanners } from '@/lib/article-inline-slots.mjs';
 import { ArticleBanner, articleImagePlacements, articlePixelCandidates } from '@/components/ui/ArticleAffiliateBanners/ArticleAffiliateBanners';
 import ArticleAffiliatePixels from './ArticleAffiliatePixels';
+import { adTrialArm, examGroupEndPosition } from '@/lib/ad-placement-trials.mjs';
+import AdSlot from '@/components/ads/AdSlot';
+import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 import { affiliateSlotPreview } from '@/lib/affiliate-slot-preview.mjs';
 import type React from 'react';
 import { getPublicDocPath } from '@/lib/content-routes';
@@ -270,11 +273,16 @@ export async function renderDocPage(slugStr: string) {
   const articleLawList = lawsOfArticle(doc.content, doc.meta.explainsLaw);
   const showTableOfContents = !isQuestionSeries && headings.some((h) => h.level === 2);
 
-  const { body, inlineCareerAd, careerMidCard, midSlot, endNoteSlot, midKinds, effectiveMidPositions, renderedCareerSlots, inline } = articlePlan;
+  const { body, inlineCareerAd, careerMidCard, midSlot, endNoteSlot, midKinds, renderedCareerSlots, inline } = articlePlan;
+  // AdSense の位置の比較（無効の間はどれも null で、描画は変わらない）
+  const trialPage = { slug: slugStr, category, docGroup, career: isCareerDoc(doc.meta), h2Count: headings.filter((h) => h.level === 2).length, bodyLength: body.length };
+  const groupEnd = adTrialArm('exam-group-end', trialPage) === 'change' ? examGroupEndPosition(headings, articlePlan.effectiveMidPositions) : null;
+  const effectiveMidPositions = groupEnd === null ? articlePlan.effectiveMidPositions : [...articlePlan.effectiveMidPositions, groupEnd];
   const midSlots = midKinds.map(kind => () => {
     if (kind === 'note' && midSlot) return <MidArticleCta mode="note" id={midSlot.magazineId} utmContent={`${midSlot.utmContent}-mid`} scopeNotice={magazinePlacement.scopeNotice} />;
     return <MidArticleCta mode="career" card={careerMidCard!} managedPixels />;
   });
+  if (groupEnd !== null) midSlots.push(() => <div className="my-12"><AdSlot slot="inArticle" className={CTA_STACK_CLASS} /></div>);
   // 多列データ表（ふるい分け 9 列・圧縮試験 5 列等）はモバイル 375px で画面外へはみ出し、
   // 右端の列が読めない（2026-07-14 実機確認）。SVG/画像化は「9 列を 375px に収める」制約が
   // 同じで解決にならず、テキスト選択・SEO 索引・読み上げを失うため却下。横スクロールできる
@@ -342,7 +350,7 @@ export async function renderDocPage(slugStr: string) {
           stretchAside
           lead={handbook ? <HandbookRail position={handbook} /> : undefined}
           aside={
-            <ArticleSidebar cards={sidebarCards} groups={sidebarGroups} placements={careerPlacements} questionSeries={isQuestionSeries} followHeadings={showTableOfContents ? headings : []} />
+            <ArticleSidebar cards={sidebarCards} groups={sidebarGroups} placements={careerPlacements} questionSeries={isQuestionSeries} followHeadings={showTableOfContents ? headings : []} adAfterToc={showTableOfContents && adTrialArm('rail-first', trialPage) === 'change'} />
           }
         >
             {/* Editorial article card: 12px radius, soft border + shadow。
@@ -438,6 +446,7 @@ export async function renderDocPage(slugStr: string) {
               offsiteCta={offsiteCta}
               faqs={faqs}
               hasCategoryNavCard={hasCategoryNavCard}
+              adBeforeAuthor={adTrialArm('guide-end', trialPage) === 'change'}
               authorDates={authorDates}
             />
         </TwoColumnShell>

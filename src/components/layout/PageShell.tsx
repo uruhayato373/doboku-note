@@ -17,6 +17,7 @@
 import type { ReactNode } from 'react';
 import Header from './Header';
 import Footer from './Footer';
+import BackToTopLink from './BackToTopLink';
 import { practiceShelves } from '@/lib/practice-handbook';
 
 type PageShellVariant = 'default' | 'content' | 'article';
@@ -77,6 +78,7 @@ export default function PageShell({
       {beforeHeader}
       <Header practice={practiceShelves() !== null} />
       {region}
+      <BackToTopLink />
       <Footer />
     </div>
   );

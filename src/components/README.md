@@ -30,7 +30,7 @@ MDX 用コンポーネントは `ui/` に置き、`src/lib/component-loader/inde
 - **`ui/` に置く条件**: 複数の記事種別・複数資格で再利用される、または MDX から呼ばれる。1 コンポーネント = 1 フォルダ（`ComponentName/ComponentName.tsx`）が基本。関連 CSS Modules・README・型もフォルダ内に置く
 - **機能フォルダ（`docs/` `category/` `home/` `search/` など）に置く条件**: 特定ページ・特定機能でのみ使う。他ページから import されない。記事ページ専用の部品は `docs/` に置く
 - **層の向き**: `src/lib/` と `ui/` は機能フォルダ（`docs` `laws` `category` `standards` `home` `search` `topics`）を import しない。型やデータ関数は `src/lib/` に置き、部品側が lib から import する
-- **単体 `.tsx`（フォルダを作らない）で良い条件**: 単一ファイルで完結し、専用 CSS・テスト・サブコンポーネントを持たない小さいコンポーネント（`ui/BackToTopButton.tsx`・`docs/TableOfContents.tsx` 等）
+- **単体 `.tsx`（フォルダを作らない）で良い条件**: 単一ファイルで完結し、専用 CSS・テスト・サブコンポーネントを持たない小さいコンポーネント（`layout/BackToTopLink.tsx`・`docs/TableOfContents.tsx` 等）
 
 ## import の実際
 

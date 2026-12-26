@@ -8,7 +8,8 @@
  */
 export const ADSENSE_LINKED_ON = '2026-11-23';
 const DAY = 86_400_000;
-const isFlash = (page) => /\/guide\/r\d+-(?:\w+-)?answers$/.test(page);
+/** 解答速報（試験日の前後だけの山） */
+export const isFlash = (page) => /\/guide\/r\d+-(?:\w+-)?answers$/.test(page);
 
 /** 収益と訪問のレポート 2 つから、比べられない理由を並べる（空なら比べてよい） */
 export function revenueWindowIssues(revenue, visits) {
