@@ -2,8 +2,7 @@ import Link from 'next/link';
 import catalog from '../../../../config/products.json';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import { getPublicDocPath } from '@/lib/content-routes';
-import { NOTE_LINK_REL } from '@/lib/external-link-rel';
-import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magazines';
+import { getMagazine, type MagazineId } from '@/lib/note-magazines';
 import { PRACTICE_SAMPLES, type PracticeSampleData, type PracticeSampleId } from '@/lib/practice-samples';
 import { PRODUCT_STATE_MESSAGES, productStateOf } from '@/lib/product-availability.mjs';
 import AnswerPad from './AnswerPad';
@@ -68,8 +67,8 @@ export default function PracticeSample({ id }: { id: PracticeSampleId }) {
             <p className="mt-2">この教材が合わない人</p>
             <ul className="list-disc pl-5">{sample.notFor.map((n) => <li key={n}>{n}</li>)}</ul>
             <p className="mt-2 text-xs text-(--ink-muted)">案内の更新日: {sample.updatedAt}。価格と収録は購入前にnoteで確かめてください。合格を保証するものではありません。</p>
-            <a className={`${LINK} font-bold`} href={buildMagazineUrl(magazine, placement)} target="_blank" rel={NOTE_LINK_REL}
-              data-cta="note" data-cta-label={sample.productId} data-cta-placement={placement}>noteで商品ページを見る ↗</a>
+            {/* 購入カードは同じ記事の下にある。商品への外部リンクを1ページに2つ置かない（check-cta-density） */}
+            <p className="mt-2 font-bold text-(--ink)">商品ページは、この記事の下にある教材の案内から開けます。</p>
           </div>
         </Disclosure>
       ) : (
