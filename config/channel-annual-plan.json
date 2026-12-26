@@ -3751,7 +3751,7 @@
         "status": "proposed",
         "packs": [],
         "products": [],
-        "make": "0度をまたぐ角度の平均を、そのまま足して割る誤りから直す。記事 assistant-keisan の練習へつなぐ"
+        "make": "角度の誤差2分30秒を230秒と読む誤りから直す（位置のずれ何mm）。記事 assistant-keisan の練習へつなぐ。0度をまたぐ角度の平均は次の題材に残す"
       },
       "role": "attract",
       "window": {
@@ -5177,6 +5177,19 @@
       "target": "2027-06-11",
       "priority": "P2",
       "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
+    },
+    {
+      "id": "y27-as-kakudo-gosa",
+      "exam": "assistant-surveyor",
+      "publicationId": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform",
+      "title": "測量士補 角度の誤差は何mm｜秒に直してから計算する",
+      "action": "new",
+      "slot": "as-keisan-2027",
+      "start": "2026-12-26",
+      "ready": "2027-01-12",
+      "target": "2027-02-26",
+      "priority": "P2",
+      "note": "K9（2026-12-26）の測量士補の短尺をつなぐ親動画。短尺は親を予約した後に作る"
     }
   ]
 }

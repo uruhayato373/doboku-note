@@ -5,7 +5,7 @@ import { getMagazine, buildMagazineUrl, type MagazineId } from '@/lib/note-magaz
 import { examDayEndUtcMs, examDayStartUtcMs } from '@/lib/exam-dates';
 import { partsOf, type Offer } from '@/lib/study-selection';
 import PeStudyPicker, { type PeSubjectOffers } from './PeStudyPicker';
-import { articlesOf, type PeArticle } from '@/lib/pe-study-offers';
+import { articlesOf, isAnswer, type PeArticle } from '@/lib/pe-study-offers';
 import peArticles from '@/config/pe-construction-articles.json';
 import { PE_CONSTRUCTION_SUBJECTS } from '@/lib/pe-construction-subjects';
 import { getPublicDocPath } from '@/lib/content-routes';
@@ -72,11 +72,11 @@ const sortKey = (a: PeArticle) => [a.year, a.kind, a.section, a.theme].join('|')
 
 /** 収録記事の年度・区分・note キー。表に無い記事は構成の誤りなので、案内を作らずに止める */
 function peArticlesOf(id: string): PeArticle[] {
-  const table: Record<string, unknown> = peArticles.articles;
+  const table: Record<string, { kind: string | null }> = peArticles.articles;
   return articlesOf(rows, id).map((ref) => {
     if (!table[ref]) throw new Error('npm run build-pe-study-articles を実行してください ' + ref);
-    return table[ref] as PeArticle;
-  }).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
+    return table[ref];
+  }).filter(isAnswer).map((row) => row as PeArticle).sort((a, b) => sortKey(a).localeCompare(sortKey(b)));
 }
 
 /** 建設部門の教材。年度のセットは公開中の科目だけ。収録は products.json の members / includes から数える */
