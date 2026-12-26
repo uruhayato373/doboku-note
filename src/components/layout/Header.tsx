@@ -3,13 +3,12 @@
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import ThemeToggle from "../ui/ThemeToggle/ThemeToggle";
-import categoriesData from "@/config/categories.json";
-import { CategoryDef, getCategoryHubPath } from "@/lib/categories";
+import { getCategoryHubPath, getVisibleCategories } from "@/lib/categories";
 import { getAreaLabel } from '@/lib/content-taxonomy';
 import { WIDE_CONTAINER } from './container';
 import Eyebrow from '@/components/ui/Eyebrow/Eyebrow';
 
-const categories = (categoriesData as CategoryDef[]).filter(c => c.visible !== false);
+const categories = getVisibleCategories();
 
 // 2026-04-26 #84 LCP 改善: above-fold の Header から lucide-react を除去し inline SVG 化。
 // SVG path は lucide v0.542.0（MIT、ISC は除外）の各アイコンから抽出。

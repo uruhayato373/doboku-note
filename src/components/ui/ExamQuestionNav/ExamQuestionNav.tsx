@@ -1,3 +1,4 @@
+import { operationLinkProps } from '@/config/adsense';
 import { questionHeadings } from '@/lib/exam-question-number';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
 import type { TocHeading } from '@/lib/toc';
@@ -27,6 +28,7 @@ export default function ExamQuestionNav({ headings }: ExamQuestionNavProps) {
         <a
           key={q.id}
           href={`#${q.id}`}
+          {...operationLinkProps()}
           className="focus-ring flex h-11 min-w-11 items-center justify-center rounded-card-inline border border-(--rule-soft) px-2 text-sm tabular-nums text-brand transition-colors hover:border-brand hover:bg-brand-fill hover:text-brand-deep dark:border-(--rule-soft)"
           aria-label={`問題 ${q.label} へ移動`}
         >
