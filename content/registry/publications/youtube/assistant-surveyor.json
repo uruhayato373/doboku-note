@@ -8,7 +8,7 @@
       "work": "as-kakudo-gosa-ichizure",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover",
         "scene-001": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001",
@@ -41,7 +41,42 @@
         "contentSha256": "b4d4b2808182ec6796e249983db80232156480bf52d6bf12015a70e12ddeb290"
       },
       "times": {
-        "rendered": "2026-12-26T07:34:52.460Z"
+        "rendered": "2026-12-26T07:34:52.460Z",
+        "uploaded": "2026-12-26T07:36:42.945Z",
+        "scheduled": "2026-12-26T07:36:51.381Z"
+      },
+      "delivery": {
+        "inputSha256": "7af4225771a871bcd7fd3280fde6fb9cddd8e100238bac99b63d2e7231f24695",
+        "marker": "dn-single-56f2768223d2169fa9e77e76e7ddb74480af7e60",
+        "uploadRequestedAt": "2026-12-26T07:36:00.443Z",
+        "videoId": "0udYLQ3X86Q",
+        "processedAt": "2026-12-26T07:36:42.382Z",
+        "thumbnailRequestedAt": "2026-12-26T07:36:42.985Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/default.jpg?sqp=CKTcvdkG&rs=AOn4CLC2Rs0kOCZ64gMbP3WClCrOEK2zaw",
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/mqdefault.jpg?sqp=CKTcvdkG&rs=AOn4CLD43m-pBN5y_ytsHa3l8DOhqPDLsw",
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/hqdefault.jpg?sqp=CKTcvdkG&rs=AOn4CLAdqw_zlSatZm7ikIWs-Pyijqslug",
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/sddefault.jpg?sqp=CKTcvdkG&rs=AOn4CLAxohw7u_6z8FgTzVJc5ccff1X38Q",
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/maxresdefault.jpg?sqp=CKTcvdkG&rs=AOn4CLD6hv6z-6TbNO3fpKjBWrZblZAhqg",
+          "https://i9.ytimg.com/vi/0udYLQ3X86Q/fhddefault.jpg?sqp=CKTcvdkG&rs=AOn4CLBZuCJpVLYROhwN8FKu8L9Con8yMA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T07:36:46.981Z",
+        "scheduleRequestedAt": "2026-12-26T07:36:48.007Z",
+        "scheduleAt": "2027-02-26T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-26T07:36:51.381Z"
+      },
+      "platform": {
+        "id": "0udYLQ3X86Q",
+        "url": "https://www.youtube.com/watch?v=0udYLQ3X86Q",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/assistant-surveyor/as-kakudo-gosa-ichizure/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T07:36:46.981Z"
       }
     }
   ]
