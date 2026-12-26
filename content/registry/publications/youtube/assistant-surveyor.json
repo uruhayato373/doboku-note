@@ -8,7 +8,7 @@
       "work": "as-kakudo-gosa-ichizure",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover",
         "scene-001": "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001",
@@ -39,6 +39,9 @@
         "by": "policy",
         "at": "2026-12-26T07:12:07.063Z",
         "contentSha256": "b4d4b2808182ec6796e249983db80232156480bf52d6bf12015a70e12ddeb290"
+      },
+      "times": {
+        "rendered": "2026-12-26T07:34:52.460Z"
       }
     }
   ]
