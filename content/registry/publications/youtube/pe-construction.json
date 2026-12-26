@@ -1270,7 +1270,7 @@
       "work": "pe-goukaku-taikenki-80",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-construction/pe-goukaku-taikenki-80/youtube.longform/cover",
         "scene-001": "pe-construction/pe-goukaku-taikenki-80/youtube.longform/scene-001",
@@ -1341,7 +1341,42 @@
         "contentSha256": "424731aee57d2c376965994bf9e4ef4628955563614fca4756d6ddb300f03110"
       },
       "times": {
-        "rendered": "2026-12-26T08:43:29.837Z"
+        "rendered": "2026-12-26T08:43:29.837Z",
+        "uploaded": "2026-12-26T08:45:30.472Z",
+        "scheduled": "2026-12-26T08:45:41.516Z"
+      },
+      "delivery": {
+        "inputSha256": "dd9c4e978cce5d788f373d46124fc581a253a81a67ce56e6ff042a34b0e339b1",
+        "marker": "dn-single-327a7202aabf0f488af1b2283cee86709b67a54b",
+        "uploadRequestedAt": "2026-12-26T08:44:38.439Z",
+        "videoId": "efYrxUesZb4",
+        "processedAt": "2026-12-26T08:45:29.674Z",
+        "thumbnailRequestedAt": "2026-12-26T08:45:30.604Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/efYrxUesZb4/default.jpg?sqp=CIz9vdkG&rs=AOn4CLDtcL5sNQdK6nT_AWzJn82plpBsKQ",
+          "https://i9.ytimg.com/vi/efYrxUesZb4/mqdefault.jpg?sqp=CIz9vdkG&rs=AOn4CLBa9kAp04NwuSg0frLl0K_yz7dAGA",
+          "https://i9.ytimg.com/vi/efYrxUesZb4/hqdefault.jpg?sqp=CIz9vdkG&rs=AOn4CLBmZlr8g48O1J35yuaxNyxUG-oo5w",
+          "https://i9.ytimg.com/vi/efYrxUesZb4/sddefault.jpg?sqp=CIz9vdkG&rs=AOn4CLDciM2MbLMhz8ckJGfq7CUxwWS6xA",
+          "https://i9.ytimg.com/vi/efYrxUesZb4/maxresdefault.jpg?sqp=CIz9vdkG&rs=AOn4CLC_4VlSY52egQG5RamawkUHCFue9w",
+          "https://i9.ytimg.com/vi/efYrxUesZb4/fhddefault.jpg?sqp=CIz9vdkG&rs=AOn4CLDNXoqpcRn4s3gHBRbvDRvUHAQiNQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-26T08:45:36.660Z",
+        "scheduleRequestedAt": "2026-12-26T08:45:38.016Z",
+        "scheduleAt": "2027-01-22T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-26T08:45:41.516Z"
+      },
+      "platform": {
+        "id": "efYrxUesZb4",
+        "url": "https://www.youtube.com/watch?v=efYrxUesZb4",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-goukaku-taikenki-80/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-26T08:45:36.660Z"
       }
     },
     {
