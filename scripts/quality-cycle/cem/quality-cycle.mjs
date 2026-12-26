@@ -56,7 +56,7 @@ import { buildCemQaPrompt, buildRewriterPrompt } from './lib/cem-qa-prompt.mjs';
 
 const BASE_DIR = join(SITE_CONTENT_ROOT, 'pe-comprehensive-management');
 const LINT_SCRIPT = join(REPO_ROOT, 'scripts/checks/lint-mdx-mobile.mjs');
-const HUB_SLUG = 'pe-comprehensive-management-keyword-2026';
+const HUB_SLUG = 'pe-comprehensive-management-keyword-2027';
 const FLAGSHIP_COUNT = 100;
 const DEFAULT_TOP = 200;
 const DEFAULT_BATCH = 3;
