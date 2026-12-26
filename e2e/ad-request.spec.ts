@@ -63,8 +63,8 @@ test('サイト内を移動すると、次のページの枠だけを要求す�
   await expect.poll(() => requests(page)).toEqual(['endMultiplex:']);
   const from = page.url();
   await page.evaluate(() => {
-    [...document.querySelectorAll<HTMLAnchorElement>('main a[href*="/textbook/"]')]
-      .find((el) => el.pathname !== location.pathname)!.click();
+    [...document.querySelectorAll<HTMLAnchorElement>('main a')]
+      .find((el) => /textbook\/[a-z]/.test(el.pathname) && el.pathname !== location.pathname)!.click();
   });
   await expect.poll(() => page.url()).not.toBe(from);
   await expect.poll(() => requests(page)).toEqual(['endMultiplex:', 'endMultiplex:']);
