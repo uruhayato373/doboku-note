@@ -12,6 +12,7 @@
 - [マガジン再収録](feedback_magazine_atomic_recollection.md) — 1答案1記事・切り口を消さない
 - [記事構成規約](feedback_content_structure.md) — 図・太字・3000字・価格直書き禁止
 - [画面は見せながら直す](feedback_ui_change_live_preview.md) — 内部ブラウザで前後を並べる・見終わるまで develop に戻らない
+- [検査は段階で配分する](feedback_staged_verification.md) — 途中は軽く作りきり、最後に重点検査
 - [デプロイ規律](feedback_deploy_discipline.md) — 性質別ブランチ・PR は Auto-fix を聞かずに有効化・直pushも audit:ci
 - [マージ前の CI 判定](feedback_merge_gate_explicit_check.md) — 表示と && でつながない・失敗 0 を条件で確かめる
 - [総監論文の規約](feedback_essay_char_limit.md) — 600字・散文・ペルソナは経験座限定
