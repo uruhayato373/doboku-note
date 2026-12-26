@@ -27,12 +27,12 @@
 > A. 2回目以降なら、前回分が入っていないか確かめます。今回の数量は、累計から前回までを引いた値です。
 > https://doboku-note.com/practice/partial-payment-cumulative-quantity-check?utm_source=threads&utm_medium=social&utm_campaign=threads-qa-2027&utm_content=post
 
-## サイトの FAQ への反映案（供用開始・部分払の記事は frontmatter に faqs が無い。河川法の教科書は追加時に確かめる）
+## サイトの FAQ への反映案（供用開始・部分払の記事は frontmatter に faqs が無い。河川法の教科書は FAQ 5 問あり）
 
 記事の MDX は未編集。追加するなら次の各1問（本文にある内容だけ）。
 
 - service-commencement: 「工事の完成検査が済めば供用開始ですか」→ 組1の短答と確認問題の答え
-- textbook-river-act: 「河川法の24条と26条の違いは何ですか」→ 組2の短答と、両方が要る場合
+- textbook-river-act（FAQ 5 問あり。3 問目が占用許可の対象）: 「河川法の24条と26条の違いは何ですか」→ 組2の短答と、両方が要る場合。24条と26条の違いの 1 問を足す
 - partial-payment-cumulative-quantity-check: 「既済部分検査の今回の数量はどう読みますか」→ 今回の累計から前回までの累計を引く
 
 ## 重複の確認（2026-12-26）
