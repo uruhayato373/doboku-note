@@ -63,6 +63,8 @@ on:
       - "scripts/content/parse-exam-questions.mjs"
       - "scripts/local/slim-build-output.mjs"
       - "scripts/build/build-civil-exam-textbook-index.mjs"
+      - "scripts/build/build-same-topic-links.mjs"
+      - "scripts/lib/same-topic.mjs"
       - "scripts/build/build-doc-meta-index.mjs"
       - "scripts/build/build-note-published-index.mjs"
       - "scripts/build/build-pillar-exam-questions.mjs"
