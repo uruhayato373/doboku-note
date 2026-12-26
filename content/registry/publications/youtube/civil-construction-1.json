@@ -415,7 +415,7 @@
       "account": "youtube:main",
       "format": "short",
       "variant": "niji-happyo-kakunin",
-      "status": "approved",
+      "status": "rendered",
       "copy": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027/youtube.json#shorts/niji-happyo-kakunin",
       "relatedTo": "civil-construction-1/c1-juken-junjo-2027/youtube.longform",
       "media": {
@@ -437,6 +437,9 @@
         "by": "policy",
         "at": "2026-12-26T04:58:23.282Z",
         "contentSha256": "779f0fb1bc887b63146e975d24fc5979abdd86980ca51336d5099cb08b04ee40"
+      },
+      "times": {
+        "rendered": "2026-12-26T05:00:08.883Z"
       }
     },
     {
