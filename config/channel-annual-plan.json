@@ -3822,6 +3822,458 @@
         ],
         "next": "公開後に記事への流入を見る。公開日は PR 2111 の反映後に見直す"
       }
+    },
+    {
+      "id": "cd-kanban-next-2027",
+      "exam": "concrete-diagnostician",
+      "format": "kanban-survey",
+      "title": "コンクリートの合格発表のあと 主任技士と診断士のどちらへ進むか（試行）",
+      "stance": "beyond-next-license",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-02"
+      },
+      "anchors": [
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
+      "reason": {
+        "reader": "コンクリート技士・主任技士の結果が出た後、次に主任技士と診断士のどちらを受けるか、いつまでに何を申し込むか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "主任技士と診断士に合格した元発注者が、3つの資格の違い・合格率・日程・受験資格を1本に並べる。診断士は講習の申込が先に締め切られることを知らせる",
+        "demand": "サイトの検索クリックは技士と主任技士の解答速報の記事に集中し、主任技士の動画14本の再生も大半が検索から来た。次の資格を比べる動画の需要は未検証",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx",
+          "content/site/concrete-engineer/guide-difference-chief/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "owner-kaikei-kensa-2027",
+      "exam": "civil-construction-1",
+      "format": "kanban-survey",
+      "title": "会計検査で見られる書類と記録（候補）",
+      "stance": "beyond-owner-eye",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "工事検査の動画（owner-eye-kouji-kensa）は完成検査が主題で、会計検査は扱っていない",
+      "reason": {
+        "reader": "会計検査が来ると言われたが、何を見られ何を揃えるのか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "検査の流れと揃える書類を、公表された指摘事例に沿って元発注者が順に開いて見せる",
+        "demand": "実務の記事の中で検索クリックが最も多い（28日で46）。会計検査を主題にした動画の需要は未検証",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "c1-kanban-goukaku-2027",
+      "exam": "civil-construction-1",
+      "format": "kanban-survey",
+      "title": "1級土木 合格体験記24本の集計（候補）",
+      "stance": "civil-start",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-03",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-construction-1/guide-goukaku-pattern-koumuin/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
+      "reason": {
+        "reader": "仕事をしながら受かった人が、実際にどれくらい・どう勉強したのか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "公務員技術者24人の体験記を数えた結果を無料で示し、7つの型はサイトの記事へつなぐ",
+        "demand": "未検証。80本の技術士の集計（2027-01-22 公開）と同じ型で、先の結果を見て決められる",
+        "evidence": [
+          "content/site/civil-construction-1/guide-goukaku-pattern-koumuin/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "owner-license-history-2027",
+      "exam": "pe-construction",
+      "format": "mindset",
+      "title": "元発注者が資格を取った順番と、今なら変えること（候補）",
+      "stance": "beyond-next-license",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-03",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "finalResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-comprehensive-management/public-engineer-qualification-map/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "一般論の順序を説明する civil-license-ladder-order と違い、本人の経験を主題にする",
+      "reason": {
+        "reader": "土木の資格が多く、何から順に取ればよいか、続けられるのか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "本人が10年以上かけて取った順番と理由、やり直すなら変える所を話す。チャンネルの看板にする",
+        "demand": "未検証。資格の選び方の記事は28日で検索クリック29。順序の動画（civil-license-ladder-order）は平均159秒見られている",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-comprehensive-management/public-engineer-qualification-map/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "owner-seiseki-hyoutei-2027",
+      "exam": "civil-construction-1",
+      "format": "kanban-survey",
+      "title": "工事成績評定は65点から何で動くか（候補）",
+      "stance": "beyond-owner-eye",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-03",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-practice/construction-performance-rating/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "発注者の目の5本（工事検査・設計図書・設計変更・数量・監督員）では評定を扱っていない",
+      "reason": {
+        "reader": "工事の成績が何で上がり何で下がるのか、評価する側の見方が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "国の要領に沿って、考査項目と評定者3人の点の付き方を元発注者が順に示す",
+        "demand": "未検証。発注者の目線の動画は再生は少ないが、1回あたり157〜163秒と長く見られている",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/civil-practice/construction-performance-rating/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "pc-kanban-hissu-2027",
+      "exam": "pe-construction",
+      "format": "kanban-survey",
+      "title": "必須科目Ⅰ 令和元〜8年度の全問を並べる（候補）",
+      "stance": "pc-hissu",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-04",
+        "to": "2027-05"
+      },
+      "anchors": [
+        "finalResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-construction/required-exam-themes/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "テーマの準備の順序を説明する pe-hissu1-theme-junbi と違い、全問の履歴を見せる。的中や予想は語らない",
+      "reason": {
+        "reader": "必須科目Ⅰで何が問われてきたか一望できず、準備するテーマを決められない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "8年分の問題を一枚に並べ、問われ方の変わった所と変わらない所を示す",
+        "demand": "競合の必須Ⅰの傾向の動画は再生が多い（技術士ぺんた 約1.5万回）。自社の動画では未検証",
+        "evidence": [
+          "data/youtube/competitors/2026-11-06.json",
+          "content/site/pe-construction/required-exam-themes/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "cm-kanban-kijutsu-2027",
+      "exam": "pe-comprehensive-management",
+      "format": "kanban-survey",
+      "title": "総監 記述式 20年分のテーマはどう変わったか（候補）",
+      "stance": "cm-essay",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-04",
+        "to": "2027-05"
+      },
+      "anchors": [
+        "finalResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
+      "reason": {
+        "reader": "過去問を何年分さかのぼればよいか、古い年度が今も役に立つか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "平成19〜令和8年度のテーマを時代の出来事と並べ、どの年度から読むかを決められるようにする",
+        "demand": "未検証。総監の動画は口頭対策が28日で196回再生・平均155秒と自社で最も見られた部類",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "pc-mindset-hissu-2027",
+      "exam": "pe-construction",
+      "format": "mindset",
+      "title": "必須科目Ⅰを1問、問題文から骨子まで考える（候補）",
+      "stance": "pc-hissu",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-05",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "finalResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-construction/guide-required-essay/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
+      "reason": {
+        "reader": "解答例は読めるが、白紙から何を考えて骨子にするのかが見えない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "1問を使い、迷った所と捨てた案も含めて考える順番を見せる。完成答案は出さない",
+        "demand": "考える過程を見せる動画の需要は未検証。必須科目Ⅰの模範解答集は販売の記録がある",
+        "evidence": [
+          "data/note/sales.json",
+          "content/site/pe-construction/guide-required-essay/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "cm-mindset-kotaeawase-2027",
+      "exam": "pe-comprehensive-management",
+      "format": "mindset",
+      "title": "令和8年度の総監で、準備した教材は何が当たり何が外れたか（候補）",
+      "stance": "cm-essay",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-05",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "finalResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "的中の帰属は設問3の施策バンクだけ。予想問題集が的中したとは言わない",
+      "reason": {
+        "reader": "予想や教材をどこまで信じてよいか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "自分の教材と本試験を突き合わせ、当たった所と外れた所を両方見せる。白書のどこを読めば準備になったかを示す",
+        "demand": "未検証。外れも並べて見せる動画が競合にあるかは調べていない",
+        "evidence": [
+          "content/note/技術士総監/白書連動分析の的中プロセス/article.md"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "cc-kanban-essay-2027",
+      "exam": "concrete-chief-engineer",
+      "format": "kanban-survey",
+      "title": "主任技士 小論文 14年分のテーマと問われ方（候補）",
+      "stance": "cc-essay-video",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-08",
+        "to": "2027-09"
+      },
+      "anchors": [
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "書き方の動画（shunin-shouronbun-kousei ほか）と違い、出題の履歴を見せる。出典が1つだけの年度は断る",
+      "reason": {
+        "reader": "小論文で何が出てきたか、令和の形式で何が変わったか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "平成24年度からの問いを並べ、形式の変わり目と続けて出る論点を示す",
+        "demand": "自社で最も検索から見られている題材。主任技士の動画14本は28日で674回再生・検索が545回",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
+    },
+    {
+      "id": "pc-mindset-kojutsu-2027",
+      "exam": "pe-construction",
+      "format": "mindset",
+      "title": "技術士 口頭試験の20分を最初から最後まで（候補）",
+      "stance": "pc-oral",
+      "materials": {
+        "status": "proposed",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-10",
+        "to": "2027-10"
+      },
+      "anchors": [
+        "writtenResult"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-construction/koutou-shiken/article.mdx"
+        ]
+      },
+      "count": 1,
+      "reuse": "new",
+      "reuseNote": "質問ごとの既存の動画（pe-kojutsu-fukabori ほか）と違い、20分を通して見せる",
+      "reason": {
+        "reader": "口頭試験の20分がどう進み、どこで深掘りされるのか想像できない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "架空の受験者で、最初の質問から終わりまでの流れと答え方の分かれ目を通して見せる",
+        "demand": "口頭試験の動画は28日で203回再生（自社で最多）、うち検索が157回",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-construction/koutou-shiken/article.mdx"
+        ],
+        "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
+      }
     }
   ],
   "entries": [
@@ -5190,6 +5642,138 @@
       "target": "2027-02-26",
       "priority": "P2",
       "note": "K9（2026-12-26）の測量士補の短尺をつなぐ親動画。短尺は親を予約した後に作る"
+    },
+    {
+      "id": "y27-cd-kanban-next-1",
+      "exam": "concrete-diagnostician",
+      "title": "コンクリートの合格発表のあと 主任技士と診断士のどちらへ進むか",
+      "action": "new",
+      "slot": "cd-kanban-next-2027",
+      "start": "2026-12-26",
+      "ready": "2027-01-12",
+      "target": "2027-01-19",
+      "priority": "P1",
+      "note": "信頼を築く長尺の2本目。技士・主任技士の合格発表の後、診断士の講習の申込締切の前に出す。過ぎたら出す意味が薄れるので日程を優先する。音声・画像・公開は別の承認"
+    },
+    {
+      "id": "y27-owner-kaikei-kensa-1",
+      "exam": "civil-construction-1",
+      "title": "会計検査で見られる書類と記録",
+      "action": "new",
+      "slot": "owner-kaikei-kensa-2027",
+      "start": "2027-01-18",
+      "ready": "2027-02-05",
+      "target": "2027-02-12",
+      "priority": "P2",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。公表資料だけで作れる。立ち会いの経験を話すなら運営者に確かめる"
+    },
+    {
+      "id": "y27-c1-kanban-goukaku-1",
+      "exam": "civil-construction-1",
+      "title": "1級土木 合格体験記24本の集計",
+      "action": "new",
+      "slot": "c1-kanban-goukaku-2027",
+      "start": "2027-02-08",
+      "ready": "2027-03-02",
+      "target": "2027-03-09",
+      "priority": "P2",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。受検申込の開始前に出す"
+    },
+    {
+      "id": "y27-owner-license-history-1",
+      "exam": "pe-construction",
+      "title": "元発注者が資格を取った順番と、今なら変えること",
+      "action": "new",
+      "slot": "owner-license-history-2027",
+      "start": "2027-02-01",
+      "ready": "2027-03-12",
+      "target": "2027-03-19",
+      "priority": "P2",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。取った理由・落ちた経験・やり直すなら変えることは運営者への聞き取りが要る。推測で書かない"
+    },
+    {
+      "id": "y27-owner-seiseki-hyoutei-1",
+      "exam": "civil-construction-1",
+      "title": "工事成績評定は65点から何で動くか",
+      "action": "new",
+      "slot": "owner-seiseki-hyoutei-2027",
+      "start": "2027-02-22",
+      "ready": "2027-03-16",
+      "target": "2027-03-23",
+      "priority": "P3",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-pc-kanban-hissu-1",
+      "exam": "pe-construction",
+      "title": "必須科目Ⅰ 令和元〜8年度の全問を並べる",
+      "action": "new",
+      "slot": "pc-kanban-hissu-2027",
+      "start": "2027-03-08",
+      "ready": "2027-04-06",
+      "target": "2027-04-13",
+      "priority": "P1",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-cm-kanban-kijutsu-1",
+      "exam": "pe-comprehensive-management",
+      "title": "総監 記述式 20年分のテーマはどう変わったか",
+      "action": "new",
+      "slot": "cm-kanban-kijutsu-2027",
+      "start": "2027-03-15",
+      "ready": "2027-04-16",
+      "target": "2027-04-23",
+      "priority": "P1",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-pc-mindset-hissu-1",
+      "exam": "pe-construction",
+      "title": "必須科目Ⅰを1問、問題文から骨子まで考える",
+      "action": "new",
+      "slot": "pc-mindset-hissu-2027",
+      "start": "2027-04-05",
+      "ready": "2027-05-07",
+      "target": "2027-05-14",
+      "priority": "P1",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-cm-mindset-kotaeawase-1",
+      "exam": "pe-comprehensive-management",
+      "title": "令和8年度の総監で、準備した教材は何が当たり何が外れたか",
+      "action": "new",
+      "slot": "cm-mindset-kotaeawase-2027",
+      "start": "2027-04-12",
+      "ready": "2027-05-18",
+      "target": "2027-05-25",
+      "priority": "P2",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-cc-kanban-essay-1",
+      "exam": "concrete-chief-engineer",
+      "title": "主任技士 小論文 14年分のテーマと問われ方",
+      "action": "new",
+      "slot": "cc-kanban-essay-2027",
+      "start": "2027-07-12",
+      "ready": "2027-08-24",
+      "target": "2027-08-31",
+      "priority": "P1",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-pc-mindset-kojutsu-1",
+      "exam": "pe-construction",
+      "title": "技術士 口頭試験の20分を最初から最後まで",
+      "action": "new",
+      "slot": "pc-mindset-kojutsu-2027",
+      "start": "2027-09-13",
+      "ready": "2027-10-19",
+      "target": "2027-10-26",
+      "priority": "P1",
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     }
   ]
 }
