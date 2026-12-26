@@ -1440,6 +1440,52 @@
         "expected": 449,
         "heard": 402
       }
+    },
+    "assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform": {
+      "videoSha256": "225d88d7e208e7465f299df23dcc72a32aeea7eb33a7b524dd3e8209db12378a",
+      "at": "2026-12-26T07:10:57.972Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.94,
+      "sceneSimilarityMinScene": 10,
+      "sceneCount": 11,
+      "tokenMisreads": [
+        {
+          "scene": 2,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 3,
+          "token": "150秒",
+          "expected": "ヒャクゴジュウビョオ"
+        },
+        {
+          "scene": 4,
+          "token": "180メートル",
+          "expected": "ヒャクハチジュウメエトル"
+        },
+        {
+          "scene": 4,
+          "token": "2分",
+          "expected": "ニフン"
+        },
+        {
+          "scene": 4,
+          "token": "0.00075",
+          "expected": "レエテンゼロゼロゼロナナゴオ"
+        },
+        {
+          "scene": 6,
+          "token": "1ラジアン",
+          "expected": "イチラジアン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 1168,
+        "heard": 1107
+      }
     }
   }
 }

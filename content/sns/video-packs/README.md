@@ -4,7 +4,7 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **104**（更新: 2026-12-26）
+パック数: **105**（更新: 2026-12-26）
 
 ## 1級土木施工管理技士（26）
 
@@ -154,3 +154,9 @@
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `cd-mondai-b-kakikata` | 診断士｜問題Bの書き方 — 変状から対策まで一本道で組む | 劣化した構造物の写真を前に、変状から原因、調査、対策へどうつなげて書けばよいか分からず、手が止まる | howto | 公開 | 台本/構成 | `cd-marugoto-pack` |
+
+## 測量士補（1）
+
+| packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
+|---|---|---|---|---|---|---|
+| `as-kakudo-gosa-ichizure` | 測量士補 角度の誤差は何mm｜秒に直してから計算する | 角度の誤差2分30秒を、位置のずれ何mmにするかで、秒への直し方と単位を取り違える | howto | レビュー | 台本/構成 | `assistant-surveyor-tekeisan-48` |

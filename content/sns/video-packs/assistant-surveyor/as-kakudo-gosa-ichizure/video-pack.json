@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "packId": "as-kakudo-gosa-ichizure",
+  "exam": "assistant-surveyor",
+  "title": "測量士補 角度の誤差は何mm｜秒に直してから計算する",
+  "audience": "測量士補の計算問題で、角度の分と秒の扱いや単位でつまずく受験者",
+  "pain": "角度の誤差2分30秒を、位置のずれ何mmにするかで、秒への直し方と単位を取り違える",
+  "promise": "分と秒を秒にそろえ、距離に掛けて位置のずれをmmで出し、別の道筋で検算できる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/primary-r04/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/primary-r05/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/primary-r08/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "assistant-surveyor-tekeisan-48",
+    "campaign": "as-kakudo-gosa-ichizure"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 1,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 4,
+      "narration": "180メートル先で2分30秒の誤差。何ミリずれる？",
+      "caption": "180m先で2分30秒の誤差。何mmずれる？",
+      "visual": {
+        "kind": "cover",
+        "heading": "角度の誤差は何mm？",
+        "items": [
+          "分と秒を秒にそろえる",
+          "仮の例で1問"
+        ]
+      }
+    },
+    {
+      "sceneId": "premise",
+      "start": 4,
+      "end": 23,
+      "narration": "180メートル先で2分30秒の誤差があると、ずれは135ミリです。2分30秒を230秒と読むと外れます。測量士補の過去問では、令和4年、5年、8年に同じ型が出ています。解き方を順に確かめます。",
+      "caption": "2分30秒を230秒と読むと外れる。過去問で繰り返し出た型",
+      "visual": {
+        "kind": "points",
+        "heading": "2分30秒は230秒ではない",
+        "items": [
+          "1分は60秒",
+          "令和4・5・8年に同じ型",
+          "数値は仮の例で確かめる",
+          "180m・2′30″ → 135mm"
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "idea",
+      "start": 23,
+      "end": 52,
+      "narration": "考え方は一つです。器械点Aから点Bへ伸ばした線と、角度だけ開いたもう1本の線を描いて考えます。器械から目標を見る向きがわずかにずれると、目標の位置は横にずれます。角度が小さいときは、ずれの長さは、距離に、ラジアンで表した角度を掛けた値とみなせます。遠いほど、同じ角度でもずれは大きくなります。",
+      "caption": "小さい角度では、ずれ＝距離×角度（ラジアン）",
+      "visual": {
+        "heading": "向きのずれは距離に比例",
+        "items": [
+          "器械点A→点B",
+          "角度θだけ向きがずれる",
+          "ずれ≒距離×θ（ラジアン）"
+        ],
+        "art": {
+          "type": "focus",
+          "note": "同じ角度でも、遠いほどずれは大きい"
+        }
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "convert",
+      "start": 52,
+      "end": 76,
+      "narration": "式にする前に、角度を秒にそろえます。1分は60秒です。2分30秒は、2掛ける60で120秒、そこに30秒を足して150秒です。次に、ラジアンへの直し方です。150秒を、1ラジアンの秒数で割ります。秒の数は、問題文が指定した値を使います。",
+      "caption": "2分30秒＝150秒。1ラジアンの秒数で割る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "秒にそろえてから割る",
+        "sheetTitle": "角度の直し方",
+        "rows": [
+          {
+            "label": "秒に直す",
+            "value": "2×60＋30＝150″",
+            "state": "done"
+          },
+          {
+            "label": "ラジアンに直す",
+            "value": "150″÷1ラジアンの秒数",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "example",
+      "start": 76,
+      "end": 116,
+      "narration": "仮の例で1問です。水平距離180メートル先の点を観測して、水平方向に2分30秒の誤差がありました。点の位置は何ミリずれるでしょう。1ラジアンは20万秒とします。まず2分30秒を秒に直します。2掛ける60に30を足して、150秒です。230秒ではありません。ずれは、距離に角度を掛けます。150を20万で割ると0.00075。180メートル、つまり18万ミリに掛けて、答えは135ミリです。",
+      "caption": "仮の例：180m、2分30秒 → 150秒 → 135mm",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仮の例（過去問ではありません）",
+        "sheetTitle": "位置のずれ",
+        "rows": [
+          {
+            "label": "条件",
+            "value": "距離180m・誤差2′30″・1ラジアン＝20万秒",
+            "state": "done"
+          },
+          {
+            "label": "秒に直す",
+            "value": "2×60＋30＝150″",
+            "state": "done"
+          },
+          {
+            "label": "掛ける",
+            "value": "180000mm×150÷200000",
+            "state": "done"
+          },
+          {
+            "label": "答え",
+            "value": "135mm",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "check",
+      "start": 116,
+      "end": 155,
+      "narration": "別の道筋で検算します。まず、1分だけずれた場合を出します。18万ミリに、60を掛けて20万で割ると54ミリです。2分30秒は2.5分なので、54掛ける2.5で135ミリ。一致しました。もう一つ、逆向きの確認です。135ミリを18万ミリで割り、20万を掛けると150秒、つまり2分30秒に戻ります。逆算は割り算の確認です。秒の直し違いは、1分ぶんから出す方で確かめます。",
+      "caption": "検算：54mm×2.5＝135mm。逆算すると150秒に戻る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2通りで135mmを確かめる",
+        "sheetTitle": "検算",
+        "rows": [
+          {
+            "label": "1分ぶん",
+            "value": "180000mm×60÷200000＝54mm",
+            "state": "done"
+          },
+          {
+            "label": "2.5分ぶん",
+            "value": "54mm×2.5＝135mm",
+            "state": "done"
+          },
+          {
+            "label": "逆算",
+            "value": "135÷180000×200000＝150″",
+            "state": "done"
+          }
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "pitfalls",
+      "start": 155,
+      "end": 185,
+      "narration": "間違いの出どころは二つです。一つ目は秒への直し方。230秒で計算すると207ミリになります。二つ目は単位です。距離はメートル、答えはミリなので、180メートルは先に18万ミリへ直しておきます。なお、1ラジアンの秒数は、問題文に206265秒とあれば、その値を使います。",
+      "caption": "230″なら207mmの誤答。距離はmmに直して計算",
+      "visual": {
+        "kind": "compare",
+        "heading": "外れる原因は読みと単位",
+        "ngLabel": "間違い",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "秒への直し方",
+            "ng": "2′30″＝230″で207mm",
+            "ok": "2×60＋30＝150″で135mm"
+          },
+          {
+            "label": "単位",
+            "ng": "mで出した0.135を0.135mmと読む",
+            "ok": "0.135m＝135mm"
+          }
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "practice-question",
+      "start": 185,
+      "end": 202,
+      "narration": "同じ順で、もう1問。距離は90メートル、誤差は1分20秒。1ラジアンは20万秒とします。何ミリでしょう。動画を止めて解いてみてください。",
+      "caption": "練習：90m先で1分20秒。何mm？",
+      "visual": {
+        "heading": "もう1問、手で解く",
+        "items": [
+          "距離90m",
+          "誤差1′20″",
+          "1ラジアン＝20万秒",
+          "？mm"
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "practice-answer",
+      "start": 202,
+      "end": 211,
+      "narration": "答えは36ミリです。1分20秒は80秒。9万ミリ掛ける80割る20万です。",
+      "caption": "答え：80秒 → 36mm",
+      "visual": {
+        "heading": "練習の答え",
+        "items": [
+          "1′20″＝80″",
+          "90000×80÷200000",
+          "36mm"
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 211,
+      "end": 227,
+      "narration": "まとめです。分と秒は秒にそろえる。ずれは、距離に角度の秒を掛けて、1ラジアンの秒数で割る。単位はミリにそろえて、別の道筋で検算します。",
+      "caption": "秒にそろえる・距離を掛ける・mmで検算",
+      "visual": {
+        "kind": "points",
+        "heading": "手順は3つ",
+        "items": [
+          "分と秒は秒にそろえる",
+          "距離×角度（秒）÷1ラジアンの秒数",
+          "mmにそろえて検算"
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 227,
+      "end": 246,
+      "narration": "概要欄の無料の記事に、計算問題の解き方と過去問へのリンクがあります。次は、令和8年のナンバー14で同じ型を1問解いてみてください。手計算の反復には、48問の有料ドリルもあります。",
+      "caption": "概要欄の無料記事から過去問を1問",
+      "visual": {
+        "kind": "cover",
+        "heading": "過去問で1問解いてみる",
+        "items": [
+          "計算問題の解き方（無料）",
+          "48問ドリル（note・有料）",
+          "リンクは概要欄"
+        ]
+      },
+      "sourceRef": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261226",
+    "coverRevision": "cover-pop-20261226",
+    "layout": "diagram-led"
+  }
+}

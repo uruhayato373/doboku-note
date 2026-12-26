@@ -1280,6 +1280,78 @@
       "reason": "指定文字『はじめての方へ』『資格別の学び方』を原寸で照合。先生の顔・メガネ・ひげ・服装、指差しの手指、3方向の矢印に破綻がない。",
       "reviewedAt": "2026-10-31T06:10:52.982Z"
     },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/cover": {
+      "sha": "f168c7a3d6ec45db",
+      "verdict": "ok",
+      "reason": "測量士補・角度の誤差は・何ミリ？・測量士が制作・doboku-noteを1字ずつ照合して一致。先生の顔と装備、手指、トータルステーションの望遠鏡・表示部・三脚に破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-001": {
+      "sha": "f168c7a3d6ec45db",
+      "verdict": "ok",
+      "reason": "測量士補・角度の誤差は・何ミリ？・測量士が制作・doboku-noteを1字ずつ照合して一致。先生の顔と装備、手指、トータルステーションの望遠鏡・表示部・三脚に破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-002": {
+      "sha": "74c046d0f08c5750",
+      "verdict": "ok",
+      "reason": "見出しと指定の4件を数字・′″・単位まで照合して一致し、余計な文字なし。角度の図は距離の線と横ずれの位置関係が正しく、破綻なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-003": {
+      "sha": "a98300ebe2bc5941",
+      "verdict": "ok",
+      "reason": "器械点Aから点Bへの線と角度θだけ開いた線の2本があり、ずれの矢印は点B側にある。指定の文字と注記全文が一致（注記の下端は字幕帯へ約13pxかかるが読みは妨げない）",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-004": {
+      "sha": "d01157aa21ebb9dd",
+      "verdict": "ok",
+      "reason": "見出し・表題・2行の項目と式（2×60＋30＝150″、150″÷1ラジアンの秒数）を記号まで照合して一致し、余計な文言なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-005": {
+      "sha": "edcb8d084e05059b",
+      "verdict": "ok",
+      "reason": "条件・秒に直す・掛ける・答えの4行を数字・′″・×÷・単位まで照合して一致。180000mm×150÷200000＝135mmで計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-006": {
+      "sha": "e9511457c5a3ab8b",
+      "verdict": "ok",
+      "reason": "1分ぶん54mm・2.5分ぶん135mm・逆算150″の3式を桁数と記号まで照合して一致し、計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-007": {
+      "sha": "726de1a21994ebb0",
+      "verdict": "ok",
+      "reason": "左右の列見出しと2行の比較（230″で207mm、150″で135mm、0.135m＝135mm）が指示どおりで、誤りと正しい側の取り違えなし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-008": {
+      "sha": "2e6ad8a39612878f",
+      "verdict": "ok",
+      "reason": "距離90m・誤差1′20″・1ラジアン＝20万秒・？mmが一致し、答えの36と80は見えない。角度と横ずれの位置関係も正しい",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-009": {
+      "sha": "924defc26df15caf",
+      "verdict": "ok",
+      "reason": "1′20″＝80″、90000×80÷200000、36mmを記号と桁数まで照合して一致し、計算も合う",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-010": {
+      "sha": "7e71587a3b0bc6f3",
+      "verdict": "ok",
+      "reason": "見出し『手順は3つ』と3つの手順の文字が一致。時計・角度・定規の絵に誤読を招く崩れや余計な文字なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
+    "media:assistant-surveyor/as-kakudo-gosa-ichizure/youtube.longform/scene-011": {
+      "sha": "3eec54def2c6d325",
+      "verdict": "ok",
+      "reason": "見出しと『計算問題の解き方（無料）』『48問ドリル（note・有料）』『リンクは概要欄』が一致し、余計な文言なし",
+      "reviewedAt": "2026-12-26T07:08:43.492Z"
+    },
     "media:brand/character-pop-v2/teacher-explaining": {
       "sha": "e88700289679362e",
       "verdict": "ok",
@@ -1783,6 +1855,12 @@
       "verdict": "ok",
       "reason": "文字: 見出し・ノート内『過去問の出題頻度を整理したノート』・吹き出し『リンクは概要欄から』・下の『1級土木 第1次検定 出る順 合格ノート』が一致。価格・URLなし",
       "reviewedAt": "2026-11-10T12:21:57.850Z"
+    },
+    "media:civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/cover": {
+      "sha": "1d90d307f9a9aaff",
+      "verdict": "ok",
+      "reason": "「1級土木」「2次の発表は」「1月8日」は誤字・余計な文字なし。ヘルメットのdoboku-noteは正確。白紙1枚を両手で持ち、手指の破綻なし",
+      "reviewedAt": "2026-12-26T04:54:54.744Z"
     },
     "media:civil-construction-1/c1-keiken-anzen-kakikata/youtube.longform/cover": {
       "sha": "7732217876037ad0",
@@ -8764,6 +8842,12 @@
       "verdict": "ok",
       "reason": "『続きは概要欄から』『総監記述式 完全パック』が正確で、箱からリンクのブラウザ窓への矢印図も説明に合う",
       "reviewedAt": "2026-11-04T23:40:50.988Z"
+    },
+    "media:pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/cover": {
+      "sha": "558f2a40b389d71d",
+      "verdict": "ok",
+      "reason": "黒縁込みの余白は実測で左8%以上・右の最小が約6.3%、紙は高さ約41〜55%。文言とヘルメット表記は正しく、指さしと腰の手に破綻なし、胴体は下端まで続く",
+      "reviewedAt": "2026-12-26T05:06:53.935Z"
     },
     "media:pe-comprehensive-management/setsumon3-shisaku/youtube.longform/cover": {
       "sha": "97df96e69e403105",
@@ -28654,18 +28738,6 @@
       "reason": "8項目すべてを確認し、題材・実物・安全・人物・文字・AI感・切れ・明るさに問題がない（codexの指摘は当たらない、または許容範囲）",
       "reviewer": "codex+ai-image-fidelity-auditor",
       "reviewedAt": "2026-11-13T03:10:08.314Z"
-    },
-    "media:civil-construction-1/c1-juken-junjo-2027/youtube.short.niji-happyo-kakunin/cover": {
-      "sha": "1d90d307f9a9aaff",
-      "verdict": "ok",
-      "reason": "「1級土木」「2次の発表は」「1月8日」は誤字・余計な文字なし。ヘルメットのdoboku-noteは正確。白紙1枚を両手で持ち、手指の破綻なし",
-      "reviewedAt": "2026-12-26T04:54:54.744Z"
-    },
-    "media:pe-comprehensive-management/sanso-kozo/youtube.short.tradeoff-kotei-kakunin/cover": {
-      "sha": "558f2a40b389d71d",
-      "verdict": "ok",
-      "reason": "黒縁込みの余白は実測で左8%以上・右の最小が約6.3%、紙は高さ約41〜55%。文言とヘルメット表記は正しく、指さしと腰の手に破綻なし、胴体は下端まで続く",
-      "reviewedAt": "2026-12-26T05:06:53.935Z"
     }
   }
 }

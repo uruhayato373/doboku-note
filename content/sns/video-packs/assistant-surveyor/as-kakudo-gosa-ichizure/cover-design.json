@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-red-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "assistant-surveyor",
+      "headline": [
+        "測量士補",
+        "角度の誤差は",
+        "何ミリ？"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "測量士が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/assistant-surveyor/as-kakudo-gosa-ichizure/work/cover-pop.f168c7a3.png",
+        "sha256": "f168c7a3d6ec45db9c0526d47d1f53aae2e00afa8dea6be17a1b377d123f6933",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "48c9f0fa8fa7f9d5b08dea3f2289a3ea3a8921d5e0dfbcba2822c2bd33f133be"
+      }
+    }
+  }
+}
