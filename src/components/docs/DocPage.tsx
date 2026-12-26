@@ -30,6 +30,8 @@ import rehypeHeadingIds from '@/lib/rehype-heading-ids';
 import rehypeExamReferences from '@/lib/rehype-exam-references';
 import rehypeAnswerReveal, { type AnswerRevealOptions } from '@/lib/rehype-answer-reveal';
 import rehypeYearLinks from '@/lib/rehype-year-links';
+import rehypeSameTopic, { type SameTopicOptions } from '@/lib/rehype-same-topic';
+import { sameTopicLinks } from '@/lib/same-topic-links';
 import { isAnswerGated } from '@/lib/answer-gate';
 import AnswerUpsell from '@/components/ui/AnswerUpsell/AnswerUpsell';
 import SectionShare from '@/components/ui/SectionShare/SectionShare';
@@ -85,7 +87,7 @@ type ArticleInlineSlot = { line: number; slot: string; afterLabel: string };
  * MDX コンパイルオプションを組み立てる。midCtaPositions が空でないときのみ
  * rehypeMidCta を rehypePlugins 末尾に追加し、本文中間に <midslot> を挿入する（1〜3 個）。
  */
-function buildMdxOptions(midCtaPositions: readonly number[] | undefined, inline: ArticleInlineSlot[], reveal: AnswerRevealOptions) {
+function buildMdxOptions(midCtaPositions: readonly number[] | undefined, inline: ArticleInlineSlot[], reveal: AnswerRevealOptions, sameTopic: SameTopicOptions) {
   const rehypePlugins: Pluggable[] = [
     rehypeHeadingIds,
     rehypeKatex,
@@ -93,6 +95,8 @@ function buildMdxOptions(midCtaPositions: readonly number[] | undefined, inline:
     rehypeExamReferences,
     // 解説を絞るページ（src/config/answer-gate.json）は正答の選択肢の理由だけを残す
     [rehypeAnswerReveal, reveal] satisfies Pluggable,
+    // 解説の末尾・教科書の節末に同じ論点の過去問へのリンク（rehypeAnswerReveal の目印を使うのでその後）
+    [rehypeSameTopic, sameTopic] satisfies Pluggable,
     // 年度の過去問一覧（5 項目以上のリンクだけの箇条書き）をチップに見せる目印
     rehypeYearLinks,
     // 本文中の外部リンク。note.com だけ referrer を渡す（判定は external-link-rel.ts に集約）
@@ -121,14 +125,16 @@ function SafeMDXRemote({
   midCtaPositions,
   inline,
   reveal,
+  sameTopic,
 }: {
   source: string;
   components: React.ComponentProps<typeof MDXProvider>['components'];
   midCtaPositions?: readonly number[] | undefined;
   inline: ArticleInlineSlot[];
   reveal: AnswerRevealOptions;
+  sameTopic: SameTopicOptions;
 }) {
-  return <SafeMdx source={source} components={components} options={buildMdxOptions(midCtaPositions, inline, reveal)} />;
+  return <SafeMdx source={source} components={components} options={buildMdxOptions(midCtaPositions, inline, reveal, sameTopic)} />;
 }
 
 /**
@@ -427,6 +433,7 @@ export async function renderDocPage(slugStr: string) {
                   components={componentsWithMid}
                   midCtaPositions={effectiveMidPositions}
                   inline={inline}
+                  sameTopic={sameTopicLinks(slugStr)}
                   reveal={{
                     gate: isAnswerGated(slugStr),
                     // 年度別のほか、二次の分野別過去問と応用情報の午後の設問も対象。
