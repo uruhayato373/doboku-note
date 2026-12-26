@@ -223,6 +223,7 @@ export default function Header({ practice = false }: { readonly practice?: boole
   return (
     <>
       <header
+        data-site-header
         className="bg-(--paper) border-b border-(--rule-soft) transition-colors duration-300"
       >
         <div className={WIDE_CONTAINER}>

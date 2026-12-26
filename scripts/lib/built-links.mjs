@@ -3,15 +3,25 @@
  * 読み手: scripts/checks/check-built-links.mjs・tests/built-links.test.mjs
  */
 import { escapeRegExp } from './regexp-escape.mjs';
-const unescapeHtml = (s) => s.replaceAll('&amp;', '&').replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+const ENTITIES = { '&amp;': '&', '&quot;': '"', '&#x27;': "'", '&#39;': "'", '&lt;': '<', '&gt;': '>' };
+const unescapeHtml = (s) => s.replace(/&(?:amp|quot|#x27|#39|lt|gt);/g, (m) => ENTITIES[m]);
 const decode = (s) => { try { return decodeURIComponent(s); } catch { return s; } };
 
 /** HTML から <a href> の値と、見出し先になる id の集合を取り出す。script・style の中は読まない */
 export function parsePage(html) {
-  const body = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/g, '');
-  const links = [...body.matchAll(/<a\b[^>]*?\shref="([^"]*)"/g)].map((m) => unescapeHtml(m[1]));
-  const ids = new Set([...body.matchAll(/\sid="([^"]+)"/g)].map((m) => unescapeHtml(m[1])));
-  for (const m of body.matchAll(/<a\b[^>]*?\sname="([^"]+)"/g)) ids.add(unescapeHtml(m[1]));
+  const links = [];
+  const ids = new Set();
+  // script・style は中身ごと 1 つの一致として読み飛ばす
+  for (const [tag, skip] of html.matchAll(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>|<[a-z][^>]*>/gi)) {
+    if (skip) continue;
+    const id = tag.match(/\sid="([^"]+)"/);
+    if (id) ids.add(unescapeHtml(id[1]));
+    if (!/^<a\b/i.test(tag)) continue;
+    const href = tag.match(/\shref="([^"]*)"/);
+    if (href) links.push(unescapeHtml(href[1]));
+    const name = tag.match(/\sname="([^"]+)"/);
+    if (name) ids.add(unescapeHtml(name[1]));
+  }
   return { links, ids };
 }
 
