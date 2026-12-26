@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, type ReactNode } from 'react';
-import { APPLICATION_LIMIT, EXAMPLE_APPLICATION, WORK_STEPS, countApplicationChars } from '@/lib/gyoumu-worksheet.mjs';
+import { APPLICATION_LIMIT, EXAMPLE_APPLICATION, REVIEW_SAMPLE, WORK_STEPS, countApplicationChars } from '@/lib/gyoumu-worksheet.mjs';
 import Button from '@/components/ui/Button/Button';
 import { TOOL_INPUT, TOOL_LABEL, ToolField, ToolLayout, ToolNotice, ToolPanel, ToolSources, ToolStatus, toolChoiceClass } from '@/components/tools/ToolParts';
 
@@ -58,6 +58,19 @@ export default function WorksheetClient({ related }: { related?: ReactNode }) {
         </div>
         <p className="mt-3 text-xs">doboku-note の学習用の用紙です。様式・字数は受験年度の受験申込み案内で確かめてください。</p>
       </section>
+
+      <ToolPanel spaced>
+        <h2 className="text-base font-bold text-(--ink)">添削の見本（架空の書きかけを直した例）</h2>
+        <p className="mt-2 text-sm leading-7 text-(--ink-body)">自分の下書きを見直すときも、人に見てもらうときも、同じ3か所を確かめます。</p>
+        {REVIEW_SAMPLE.map((r) => (
+          <div key={r.part} className="mt-4 border-t border-(--rule-soft) pt-4 text-sm leading-7 text-(--ink-body)">
+            <h3 className="font-bold text-(--ink)">{r.part}</h3>
+            <p className="mt-1"><strong>直す前</strong> {r.before}</p>
+            <p className="mt-1"><strong>指摘</strong> {r.comment}</p>
+            <p className="mt-1"><strong>直した後</strong> {r.after}</p>
+          </div>
+        ))}
+      </ToolPanel>
 
       <ToolNotice className="mt-4">
         記入例の業務・数値は架空で、合否を保証するものではありません。提出する内容は、自分が担当し、口頭で説明できる事実だけにしてください。様式は年度ごとに変わるため、次の年度の様式が公表されるまでは例示として使ってください。

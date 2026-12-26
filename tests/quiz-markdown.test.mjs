@@ -9,3 +9,14 @@ test('数式の不等号の後ろの本文を消さない', () => {
 test('タグは消し、文字参照は文字に戻す', () => {
   assert.equal(stripMarkdown('$D_1$&#65292;又は<ArticleImage src="/posts/x.png" alt="a" />**太字** &lt;5'), 'D_1，又は 太字 <5');
 });
+
+test('1級土木の解説: 試験のポイント・リンク・数式・図を文字のまま出さない', async () => {
+  const { richFields } = await import('../scripts/build/build-quiz-data.mjs');
+  const r = richFields('$R$ を使う（[国交省版 1-3](/standards/mlit/common/1-3)）。 <ExamPoint>取り違え</ExamPoint>');
+  assert.equal(r.text, 'R を使う（国交省版 1-3）。 試験のポイント: 取り違え');
+  assert.match(r.html, /target="_blank" rel="noopener" href="\/standards\/mlit\/common\/1-3"/);
+  assert.match(r.html, /<strong>試験のポイント<\/strong> 取り違え/);
+  assert.doesNotMatch(r.html, /ExamPoint|\$/);
+  assert.match(richFields('図 <img src="/posts/a.svg" width={500} />').html, /width="500"/);
+  assert.deepEqual(richFields('そのままの文'), { text: 'そのままの文' });
+});

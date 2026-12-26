@@ -99,6 +99,21 @@ export function statementFields(statements) {
   return { statements: withHtml, statementsHtml: renderStatementsHtml(withHtml) };
 }
 
+const RICH = /\$|\]\(|<\/?[A-Za-z]/;
+/**
+ * 1級土木の本文・選択肢・解説は記事の書き方（数式・図・リンク・ExamPoint）を含む。画面は html が無いと text を文字のまま出すので、
+ * 含むものだけ html を付け、text は記号を除いた文にする。リンクは演習の途中で画面を離れないよう別の画面で開く。
+ */
+export function richFields(value, options) {
+  const text = String(value || '').trim();
+  if (!RICH.test(text)) return { text };
+  const source = text
+    .replace(/<ExamPoint>([\s\S]*?)<\/ExamPoint>/g, '\n\n**試験のポイント** $1\n\n');
+  const html = renderQuizMarkdown(source, options).replace(/<a href="/g, '<a target="_blank" rel="noopener" href="');
+  const plain = stripMarkdown(text.replace(/<ExamPoint>/g, ' 試験のポイント: ').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1'));
+  return { text: plain, html };
+}
+
 /** 生の 1 問を共通スキーマへ正規化する（civil-1 系スキーマ） */
 function normalizeQuestion(raw, year) {
   // 組合せ問題は選択肢が本文の表の行にしかない（| (1) | … | や | (1) 掘削 | … |）。そのときは表の行を選択肢にする
@@ -106,7 +121,7 @@ function normalizeQuestion(raw, year) {
   const rawOptions = fromTable ? optionsFromTable(raw.body || raw.question || '') : raw.options;
   const options = rawOptions.map((o) => ({
     num: o.num,
-    text: String(o.text || '').trim(),
+    ...richFields(o.text),
   }));
   const correct = raw.correct ?? raw.correctNum;
   // optionExplanations（各選択肢の正誤解説）を共通の explanations へ。
@@ -115,7 +130,7 @@ function normalizeQuestion(raw, year) {
   for (const e of raw.optionExplanations || raw.explanations || []) {
     explByNum.set(e.num, {
       num: e.num,
-      text: String(e.text || '').trim(),
+      ...richFields(e.text),
       // civil-1の既存配信契約を維持する。ここでキー名を変えると、クイズ以外の
       // 既存クライアントが2MB超のJSON全体を差分として受け取ることになる。
       correct: typeof e.correct === 'boolean' ? e.correct : e.num === correct,
@@ -129,12 +144,15 @@ function normalizeQuestion(raw, year) {
         correct: o.num === correct,
       },
   );
+  const body = String(raw.body || raw.question || '').trim();
+  const rich = fromTable ? {} : richFields(body, { blanks: true });
   return {
     id: raw.id,
     year,
     yearLabel: toYearLabel(year),
     part: raw.part || '',
-    body: String(raw.body || raw.question || '').trim(),
+    body: rich.html ? rich.text : body,
+    ...(rich.html ? { bodyHtml: rich.html } : {}),
     // 選択肢を表から取った組合せ問題は、本文の表を表として見せる（Web はプレーンテキストだと | がそのまま出る）
     ...(fromTable ? { bodyHtml: renderQuizMarkdown(String(raw.body || raw.question || '').trim(), { blanks: true }) } : {}),
     options,

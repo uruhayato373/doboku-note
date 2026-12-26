@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { APPLICATION_LIMIT, EXAMPLE_APPLICATION, WORK_STEPS, countApplicationChars } from '../src/lib/gyoumu-worksheet.mjs';
+import { APPLICATION_LIMIT, EXAMPLE_APPLICATION, REVIEW_SAMPLE, WORK_STEPS, countApplicationChars } from '../src/lib/gyoumu-worksheet.mjs';
 import { LESSONS } from '../src/lib/lesson-sheets.mjs';
 
 test('申込書の字数は改行を除き、空白と半角を 1 字で数える', () => {
@@ -26,4 +26,10 @@ test('講師用の解答が条件からの計算と一致する', () => {
   const e = byId('embankment-order').questions;
   assert.equal(e[1].a, `${Math.ceil(120 / 30)}層`);
   assert.equal(e[2].a, `${Math.ceil(120 / 20)}層`);
+});
+
+test('添削の見本は、直す前・指摘・直した後がそろい、直した後は記入例と食い違わない', () => {
+  assert.equal(REVIEW_SAMPLE.length, 3);
+  for (const r of REVIEW_SAMPLE) assert.ok(r.part && r.before && r.comment && r.after && r.before !== r.after);
+  assert.ok(EXAMPLE_APPLICATION.includes('調査の追加、比較条件の設定、推奨案の選定を行った'));
 });

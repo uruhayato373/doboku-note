@@ -40,7 +40,8 @@ export function renderQuizMarkdown(value, { blanks = false } = {}) {
     return key;
   };
 
-  let source = String(value || '').trim();
+  // 記事に直接書いた JSX の属性（className・width={500}）は HTML の書き方にそろえる
+  let source = String(value || '').trim().replace(/(<[a-z][^>]*?)>/g, (tag) => tag.replace(/className=/g, 'class=').replace(/=\{(\d+)\}/g, '="$1"'));
   source = source.replace(/<ArticleImage\s+([\s\S]*?)\/>/g, (_, props) => {
     const src = (props.match(/src="([^"]+)"/) || [])[1] || '';
     const alt = (props.match(/alt="([^"]*)"/) || [])[1] || '';
