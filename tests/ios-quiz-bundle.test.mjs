@@ -135,13 +135,19 @@ test('Markdown しか無い問題（1級・2級土木）の図も同梱する画
   assert.deepEqual(bundledImageRels(q), ['civil-construction-2/primary-h26/img/q05-fig.webp']);
 });
 
+/** 画面に出る文字だけを、タグの間から拾う。annotation は数式の元の記法で、画面には出ない */
+const visibleText = (html) => {
+  const shown = html.split('<annotation').map((part, i) => (i ? part.split('</annotation>').at(-1) : part)).join('');
+  return [...`>${shown}`.matchAll(/>([^<]*)/g)].map((m) => m[1]).join('');
+};
+
 test('選択肢に数式の生の記号を出さない（表から作った選択肢も組版する）', () => {
   let checked = 0;
   for (const source of SOURCES) {
     for (const q of buildDataset(source).questions) {
       for (const o of q.options) {
         checked += 1;
-        const seen = o.html ? o.html.replace(/<annotation[\s\S]*?<\/annotation>/g, '').replace(/<[^>]+>/g, '') : o.text;
+        const seen = o.html ? visibleText(o.html) : o.text;
         assert.doesNotMatch(seen, /\\[a-zA-Z]+|\$/, `${source.exam} ${q.id} の選択肢 ${o.num}`);
       }
     }

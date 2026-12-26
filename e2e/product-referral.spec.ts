@@ -63,7 +63,7 @@ test('外部の計測を止めても画面は壊れず、商品のリンクは�
   const blocked: string[] = [];
   page.on('requestfailed', (request) => blocked.push(new URL(request.url()).hostname));
   await page.reload();
-  await expect.poll(() => blocked.some((host) => host.endsWith('googletagmanager.com')), { message: '計測の要求が出ていない（遮断を再現できていない）' }).toBe(true);
+  await expect.poll(() => blocked.some((host) => host === 'www.googletagmanager.com'), { message: '計測の要求が出ていない（遮断を再現できていない）' }).toBe(true);
   await expect(page.locator('main h1')).toBeVisible();
   await link.scrollIntoViewIfNeeded();
   await link.click({ button: 'middle' });
