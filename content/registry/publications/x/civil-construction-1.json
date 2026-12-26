@@ -1521,8 +1521,15 @@
       "variant": "t01",
       "legacyKey": "draft/123-evergreen-2027#1",
       "copy": "content/sns/x/draft/123-evergreen-2027/tweets.md#tweet/1",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-16T12:17:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "1393214636598693834a11b2c36978d5878144da229a619f52e9900064ddd8dc",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/evergreen/x.post.t02",
@@ -1543,8 +1550,15 @@
       "variant": "t03",
       "legacyKey": "draft/123-evergreen-2027#3",
       "copy": "content/sns/x/draft/123-evergreen-2027/tweets.md#tweet/3",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-18T07:24:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "7dfe387bb5f9faf62c13dbdfb47aa379956946a352ae60be7f10d9c756aab62a",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/evergreen/x.post.t04",
@@ -1554,8 +1568,15 @@
       "variant": "t04",
       "legacyKey": "draft/123-evergreen-2027#4",
       "copy": "content/sns/x/draft/123-evergreen-2027/tweets.md#tweet/4",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-21T12:31:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "1e6bfdbb8bcc9f345ec1025604de51779159d9d73a52c3475da62d081b4a9c35",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/evergreen/x.post.t05",
@@ -1565,8 +1586,15 @@
       "variant": "t05",
       "legacyKey": "draft/123-evergreen-2027#5",
       "copy": "content/sns/x/draft/123-evergreen-2027/tweets.md#tweet/5",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-20T19:36:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "9f1e110081d8bb8aea285eb609e2fe2cbde07aa202e845cfa115077f0e8237be",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/evergreen/x.post.t06",
@@ -1576,8 +1604,15 @@
       "variant": "t06",
       "legacyKey": "draft/123-evergreen-2027#6",
       "copy": "content/sns/x/draft/123-evergreen-2027/tweets.md#tweet/6",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-pc-oral-2026",
+      "publishAt": "2027-01-15T19:42:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "32c114c3d16707fac0cf7f5ced846ba752f1b625b9cef873e66890cc51523ea9",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/public-questions/x.post.t01",
@@ -1587,8 +1622,15 @@
       "variant": "t01",
       "legacyKey": "draft/124-public-questions-2027#1",
       "copy": "content/sns/x/draft/124-public-questions-2027/tweets.md#tweet/1",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-17T20:08:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "14a9b1d684fc82930fe53fb5f8bd0542a2495d2a6629e2fca2f9e4669caa7380",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/public-questions/x.post.t02",
@@ -1598,8 +1640,15 @@
       "variant": "t02",
       "legacyKey": "draft/124-public-questions-2027#2",
       "copy": "content/sns/x/draft/124-public-questions-2027/tweets.md#tweet/2",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-19T12:46:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "cd8fd462621d8e444da018f4ba6101ef967023c30c0e016e0cb620b04bb19614",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     },
     {
       "id": "civil-construction-1/public-questions/x.post.t03",
@@ -1609,8 +1658,15 @@
       "variant": "t03",
       "legacyKey": "draft/124-public-questions-2027#3",
       "copy": "content/sns/x/draft/124-public-questions-2027/tweets.md#tweet/3",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-22T08:21:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:51:21.110Z",
+        "contentSha256": "caf3e396d8bcdcf34f6de54d8aa58625b8c81cb2effb39548aea32615d1e19f8",
+        "scope": "x-plan:2027-01-evergreen.json"
+      }
     }
   ]
 }
