@@ -86,9 +86,10 @@ function bestWindow(expected, heard) {
 }
 
 /** 場面ごとの一致度の最小値（DN-1071）。全体の Dice 係数は 12 場面中 1 場面が欠けても 0.85 を下回らないので、場面ごとに聞こえた読みの中で最も近い窓を探して見る。
- *  読みが minChars 未満の場面（表紙の見出しなど）は偶然の一致に左右されるので数えない。数える場面が無ければ min は null（検査不成立） */
+ *  読みが minChars 未満の場面（表紙の見出しなど）は偶然の一致に左右されるので数えない。数える場面が無ければ min は null（検査不成立）
+ *  heardReading に同じ動画の文字起こしを複数渡すと、場面ごとに最も近いものを採る（音声が欠けた場面はどの文字起こしにも出ない） */
 export function sceneSimilarity(sceneReadings, heardReading, minChars = 6) {
-  const scenes = sceneReadings.map((r, index) => ({ index, similarity: normalizeSpeech(r).length >= minChars ? Number(bestWindow(r, heardReading).recall.toFixed(3)) : null }));
+  const scenes = sceneReadings.map((r, index) => ({ index, similarity: normalizeSpeech(r).length >= minChars ? Number(Math.max(...[heardReading].flat().map((h) => bestWindow(r, h).recall)).toFixed(3)) : null }));
   const counted = scenes.filter((s) => s.similarity !== null);
   const worst = counted.reduce((a, b) => (b.similarity < a.similarity ? b : a), counted[0]);
   return { min: worst ? worst.similarity : null, minScene: worst ? worst.index : null, counted: counted.length, scenes };

@@ -31,6 +31,6 @@ test('「一行」「行」「一言」「母数」を文章の読みにし、�
 test('土工の用語を現場の読みにし、別の語は変えない', () => {
   assert.equal(applyReadingDict('盛土量と土量、原位置試験、砂礫と礫質土'), 'もりどりょうとどりょう、げんいち試験、されきとれきしつど');
   assert.equal(applyReadingDict('法面の法肩と法尻。ブロック積擁壁の谷積'), 'のりめんののりかたとのりじり。ぶろっくづみようへきのたにづみ');
-  assert.equal(applyReadingDict('全体で割った値です'), '全体で割ったあたいです');
-  for (const text of ['N値と平均値', '値段の値上げ', 'この方法面での工夫']) assert.equal(applyReadingDict(text), text);
+  assert.equal(applyReadingDict('全体で割った値です。求めるのはN値です'), '全体で割ったあたいです。求めるのはえぬちです');
+  for (const text of ['平均値と実績値', '値段の値上げ', 'この方法面での工夫']) assert.equal(applyReadingDict(text), text);
 });
