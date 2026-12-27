@@ -36,6 +36,25 @@ const READING_DICT = {
   '鋼構造': 'こうこうぞう',
   // 辞書なしだと「ははすう」と読む（2026-12-26 に audio_query で確認）
   '母数': 'ぼすう',
+  // 土工の用語。辞書なしだと「ツチリョウ・モリツチ・ハライチ・ツブテシツド・ツモルヨオカベ」などと読む（2026-12-27 に audio_query で確認）
+  '盛土量': 'もりどりょう',
+  '切土量': 'きりどりょう',
+  '土量': 'どりょう',
+  '盛土': 'もりど',
+  '原位置': 'げんいち',
+  '法肩': 'のりかた',
+  '法尻': 'のりじり',
+  '礫質土': 'れきしつど',
+  '砂質土': 'さしつど',
+  '砂礫': 'されき',
+  '礫': 'れき',
+  '湧水': 'ゆうすい',
+  '粒径': 'りゅうけい',
+  '締固め': 'しめかため',
+  'ブロック積': 'ぶろっくづみ',
+  '擁壁': 'ようへき',
+  '谷積': 'たにづみ',
+  '胴込め': 'どうごめ',
   // 略語・アルファベット
   'KYT': 'けーわいてぃー',
   'BCP': 'びーしーぴー',
@@ -81,6 +100,14 @@ function readLineAndWord(text) {
     .replace(/一言(?!一句)/g, 'ひとこと');
 }
 
+// 「法面」は「ホウメン」、単独の「値」は「ネ」と読む（2026-12-27 に audio_query で確認）
+// 「方法面」「工法面」の法面と、「N値」「平均値」「値段」「値上げ」の値は変えない
+function readSlopeAndValue(text) {
+  return text
+    .replace(/(?<![方工])法面/g, 'のりめん')
+    .replace(/(?<![\p{Script=Han}A-Za-z])値(?![\p{Script=Han}])/gu, 'あたい');
+}
+
 /**
  * テキストに読み辞書を適用してひらがな化する。
  * @param {string} text
@@ -91,5 +118,5 @@ export function applyReadingDict(text) {
   for (const [from, to] of Object.entries(READING_DICT).sort(([a], [b]) => b.length - a.length)) {
     result = result.replaceAll(from, to);
   }
-  return readExamNotation(readLineAndWord(result));
+  return readExamNotation(readSlopeAndValue(readLineAndWord(result)));
 }
