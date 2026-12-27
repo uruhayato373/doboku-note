@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * youtube-daily-release.mjs — 在庫の通常動画とショートを、毎日予約へ進める（2026-11-12・運営者の決定）。
+ * youtube-daily-release.mjs — 運営者が出すと決めた通常動画と、公開・予約済みの動画のショートを、毎日予約へ進める（2026-11-12・2026-12-27 運営者の決定）。
  * 順番の判定は scripts/lib/youtube-daily-release.mjs。書き込みは既存の CLI（video-factory・registry・shorts-factory）だけで行う。
  * 手順と罠: .claude/knowledge/reference/video-factory.md「毎日の予約」
  *
@@ -38,7 +38,7 @@ function queue({ longformPerDay } = {}) {
   const stocked = shortsStatus(ROOT).filter((s) => s.stage === 'stocked');
   return releaseQueue({
     publications: reg.publications, stocked, plan: readDataset(ROOT, 'config.channel-annual-plan'),
-    today: todayJst(), hold: policy.hold, longformPerDay: longformPerDay ?? (policy.uploadPriority === 'longform' ? Infinity : policy.slot.maxPerDay),
+    today: todayJst(), hold: policy.hold, release: policy.release.packs, longformPerDay: longformPerDay ?? (policy.uploadPriority === 'longform' ? Infinity : policy.slot.maxPerDay),
   });
 }
 

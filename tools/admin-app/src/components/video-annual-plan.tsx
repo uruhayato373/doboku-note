@@ -7,7 +7,7 @@ import { PLAN_ACTIONS, type loadLongformPlan } from '../../../../scripts/lib/you
 
 type Board = ReturnType<typeof loadLongformPlan>;
 type PlanRow = Board['rows'][number];
-const viewOptions = { active: '予定・制作中', scheduled: '予約済み', published: '公開済み', stopped: '停止中', all: 'すべて' };
+const viewOptions = { active: '予定・制作中', stock: '保管中（いつでも出せる）', scheduled: '予約済み', published: '公開済み', stopped: '停止中', all: 'すべて' };
 
 function publicationState(row: PlanRow): { label: string; tone: Tone } {
   if (row.status === 'stopped') return { label: '停止中', tone: 'neutral' };
@@ -15,6 +15,7 @@ function publicationState(row: PlanRow): { label: string; tone: Tone } {
   if (row.action === 'reuse') return { label: '再案内', tone: 'neutral' };
   if (row.status === 'published') return { label: '公開済み', tone: 'good' };
   if (row.status === 'scheduled') return { label: '予約済み', tone: 'info' };
+  if (row.stocked) return { label: '保管中', tone: 'good' };
   return { label: '未予約', tone: 'neutral' };
 }
 
@@ -27,7 +28,7 @@ function VideoDetail({ row }: { row: PlanRow }) {
       <DetailList
         items={[
           { label: '実予約・公開日時', value: row.actual ?? '未予約' },
-          { label: '公開目標', value: `${row.target ?? '未設定'}${row.action === 'reuse' ? '（再案内）' : ''}` },
+          { label: '公開の目安', value: `${row.target ?? '未設定'}${row.action === 'reuse' ? '（再案内）' : ''}` },
           { label: '制作着手', value: row.start ?? '未設定' },
           { label: '確認期限', value: row.ready ?? '未設定' },
           { label: '優先度', value: row.priority ?? '未設定' },
@@ -56,12 +57,14 @@ export function VideoAnnualPlan({ board, months, exams, periods, month, exam, li
   const inventory = new Map(examRows.filter((r) => r.publicationId).map((r) => [r.publicationId, r.status]));
   const published = [...inventory.values()].filter((s) => s === 'published').length;
   const reserved = [...inventory.values()].filter((s) => s === 'scheduled').length;
+  const stocked = new Set(examRows.filter((r) => r.stocked).map((r) => r.publicationId)).size;
   const activeView = view && Object.hasOwn(viewOptions, view) ? view as keyof typeof viewOptions : library ? 'published' : 'active';
   const filtered = board.rows.filter((r) =>
     (r.inPeriod || !r.date || activeView === 'published') &&
     (!month || r.date?.startsWith(month)) && (!exam || r.exam === exam) &&
     (activeView === 'all' ||
       (activeView === 'active' && r.status !== 'stopped' && (r.status !== 'published' || r.action === 'reuse')) ||
+      (activeView === 'stock' && r.stocked && r.action !== 'reuse') ||
       (activeView === 'scheduled' && r.status === 'scheduled') ||
       (activeView === 'published' && r.status === 'published' && r.action !== 'reuse') ||
       (activeView === 'stopped' && r.status === 'stopped')));
@@ -71,7 +74,7 @@ export function VideoAnnualPlan({ board, months, exams, periods, month, exam, li
       id: r.id,
       values: { date: r.date, title: `${r.title} ${examLabel(r.exam)}`, state: state.label },
       cells: {
-        date: <><time dateTime={r.date ?? undefined}>{r.date ?? '未設定'}</time>{r.actual && r.action !== 'reuse' && <div className="text-xs text-muted-foreground">{r.actual.slice(11)}</div>}</>,
+        date: <><time dateTime={r.date ?? undefined}>{r.date ?? '未設定'}</time>{r.action !== 'reuse' && (r.actual || r.date) && <div className="text-xs text-muted-foreground">{r.actual ? r.actual.slice(11) : '目安'}</div>}</>,
         title: <><VideoDetail row={r} />{!exam && <div className="text-xs text-muted-foreground">{examLabel(r.exam)}</div>}</>,
         state: <StatusBadge tone={state.tone}>{state.label}</StatusBadge>,
       },
@@ -93,7 +96,7 @@ export function VideoAnnualPlan({ board, months, exams, periods, month, exam, li
     <FilterBar className="mb-3!">
       <FilterChip active={current === 'videos'} href={tabHref('videos')}>動画</FilterChip>
       <FilterChip active={current === 'plan'} href={tabHref('plan')}>月別制作配分</FilterChip>
-      <span className="small muted ml-auto">予約済み {reserved} 本 · 公開済み {published} 本</span>
+      <span className="small muted ml-auto">保管中 {stocked} 本 · 予約済み {reserved} 本 · 公開済み {published} 本</span>
     </FilterBar>
     {current === 'videos' && <>
     <form method="get" action="/sns/youtube/longform" className="mb-4 flex flex-wrap items-end gap-3">
