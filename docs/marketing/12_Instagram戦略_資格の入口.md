@@ -59,7 +59,7 @@ IGではクイズ量産、講義、添削、給与公開、現場密着、個別
 
 websiteUrlは既存の `/links?utm_source=instagram&utm_medium=social&utm_campaign=bio-link&utm_content=bio` を維持する。現行ページは1級土木が先頭ではないため「目次の1級土木→無料で学ぶ→受験ガイド」と案内する。学習計画は受験ガイドにある。個別記事への直リンクはストーリーで補い、共通bioを毎週書き換えない。
 
-固定投稿は追加制作せず、試行のW1「取る意味」、W3「仕事から考える」、W2「最初の確認」をこの順で固定する。新3件は設定上planned・URL未登録。既存3件のpublishedと実URLは公開台帳に残し、固定実体は未確認。新3件の公開確認後に差し替え、旧投稿は削除しない。ハイライトは2026-12-09承認の資格別構成を採用し、名前・順序は `config/ig-account.json`、素材・差し替え手順は [HOWTO](../../content/sns/instagram/highlights/HOWTO.md) を参照する。用途別ハイライト案は採用しない。
+固定投稿は追加制作せず、試行のW1「取る意味」、W3「仕事から考える」、W2「最初の確認」をこの順で固定する。新3件は設定上planned・URL未登録。既存3件のpublishedと実URLは公開台帳に残し、固定実体は未確認。新3件の公開確認後に差し替え、旧投稿は削除しない。ハイライトは2026-12-09承認の資格別構成を採用し、名前・順序は `config/ig-account.json`、素材・差し替え手順は [HOWTO](../../content/sns/instagram/highlights/HOWTO.md) を参照する。用途別ハイライト案は採用しない。2026-12-27 に、資格をまだ考えていない人向けの「現場の実務」だけを追加した（[入口リールの台本](../../content/sns/instagram/_drafts/2027-02-entrance-reels.md)）。
 
 送り先は `/exam/civil-construction-1/guide/` 配下の表記とする。`market-value-check` は転職サービス登録手順が中心なので主CTAから外す。市場価値・学習計画にも転職CTAがあり、待遇表現や数値は自動転記しない。
 
