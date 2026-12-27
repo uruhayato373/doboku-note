@@ -20,7 +20,14 @@
         "variant": "listen",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-doko-soumatome/work/cover-pop.68a90650.png",
+        "sha256": "68a90650f4754cf905b679495ea196045e972468b7df0c020edd789767e9e5c7",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "44c3ef8d879c0e9ae8f34a1109a8044a5e159cf9bfe2f4c9d8815c934c9ef659"
+      }
     }
   }
 }
