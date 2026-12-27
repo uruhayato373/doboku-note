@@ -398,6 +398,8 @@
 
 完了条件: 6件それぞれについて、一次資料（示方書・公式の正答と解説・気象庁や内閣府の定義）で確かめた結果を残し、誤りは直して refresh-indexes を通す。
 
+**観測（2026-12-27）**　保管中の長尺10本（未予約）に、内容QAと画面確認で合否に影響しない指摘が残る。予約の前に直すか見送るかを決める（直すと画像・音声・内容QA・画面確認のやり直し）。ce-uchikomi c02-slump: スランプ21cmの許容差に高性能AE減水剤・呼び強度27以上の前後2.0cmの例外が無い／ce-haigou: other-conds が混和材・混和剤を語りで言わない、density-units の誤りの列が語りと食い違って見える／cem-takuitsu: c08-law・c04-employ の画面と語りの語の不一致、c06-rate に掛ける数が無い／pe-fugoukaku: c03-winter・c05-full の画面の項目が語りに無い／pe1: c04-inverse-ex ほか3場面は画面だけで計算を追えない、c03-table-ex が r08-basic I-2-5 と同じ形／c1-kouzou: c02-resolve ほかに角度と単位が無い／cd-hibiware c04-flow: 内側が膨らむ場合の根拠が出典に無い／cd-shoujou: 凍結を凍害にそろえる／develop 済みの as-keisan・ce-uchikomi の youtube.json に固定タグ「答案の書き方」が残る（直すと画面確認の記録が外れる）、cem-5kanri の説明文に元の題名の引用が残る
+
 
 ### [DN-1566] Kindle 未提出 19 冊の表紙を作り、目視して採用する
 タグ: [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-27]
