@@ -22,7 +22,7 @@
           "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-cover.0698928d.png",
           "sha256": "0698928db466cd41e4b84e4dd1ad3a4981841134985590a643baaed91ab9d03d"
         },
-        "generatedAt": "2026-12-27T08:33:40.660Z"
+        "generatedAt": "2026-12-27T08:40:31.899Z"
       },
       "copy": {
         "exam": "assistant-surveyor",
@@ -45,7 +45,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-27T08:33:40.660Z",
+        "checkedAt": "2026-12-27T08:40:31.899Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "文字(表題3行・測量士が制作・doboku-note)と先生の外見を照合し誤りなし",
         "userImageReview": "pending"
@@ -76,7 +76,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-intro-why.6e3abfd0.png",
               "sha256": "6e3abfd011909a1e513b0298bcb1cb89ce74fb333cd3df00b07acbf1a06e77da"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/intro-why-diagram.cb11d896.png",
@@ -90,7 +90,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -113,7 +113,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-intro-plan.96931fbd.png",
               "sha256": "96931fbd14bf71cb61b7e503225280ed48ebc77978a73c2f89613745390aee0b"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/intro-plan-diagram.584c7786.png",
@@ -127,7 +127,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -150,7 +150,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-intro-note.ae211784.png",
               "sha256": "ae2117845a2d788875245b195d3b0b063abf9bada147903a81e9362b307942aa"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/intro-note-diagram.0ecece44.png",
@@ -164,7 +164,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -187,7 +187,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-title.20e1d73a.png",
               "sha256": "20e1d73ab63a2191b845935e3d0b03bb0048b3cbeed4f96879a9227aac1fc612"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-title-diagram.322994cb.png",
@@ -201,7 +201,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -224,7 +224,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-frame.459a0a8d.png",
               "sha256": "459a0a8d5650360665a96f1f2e4d5acf435c16f37cb4b2aec1ff44a6efc67b1c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-frame-diagram.0fef93d4.png",
@@ -238,7 +238,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -261,7 +261,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-count.c11586cd.png",
               "sha256": "c11586cde385e07189f3b23dae86aad1c3202bb5b54657c43f875355f33375ca"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-count-diagram.6e8515af.png",
@@ -275,7 +275,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -298,7 +298,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-survey.0b0c90af.png",
               "sha256": "0b0c90af05ee52f75f10b1a4c953a25a046aca13f25f1b3639f58bab776263a6"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-survey-diagram.804fa248.png",
@@ -312,7 +312,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -335,7 +335,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-fixed.cdcd8018.png",
               "sha256": "cdcd80180ba702311839356b88dd8b6b9ff45bd4250be5c7b46b8d0ae5b2585a"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-fixed-diagram.09bb1574.png",
@@ -349,7 +349,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -372,7 +372,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-rename.e240f46b.png",
               "sha256": "e240f46b1227de9d5752e180a2d7019f050181210ec6e3e7a30696c0a936216b"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-rename-diagram.884f7f92.png",
@@ -386,7 +386,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -409,7 +409,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c01-wrap.34e6d8a6.png",
               "sha256": "34e6d8a6436dac4b1f7abf6ebad195fb34cfca6aef2f1192c53cbd2a023ebb5c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c01-wrap-diagram.88fbfe65.png",
@@ -423,7 +423,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -446,7 +446,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-title.45b74f79.png",
               "sha256": "45b74f79c3b9a2062654fd5dc00e8ffdbf679f0e4f8c9286254e5c2b2ddcbeb6"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-title-diagram.fad66f2e.png",
@@ -460,7 +460,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -483,7 +483,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-tools.d84b8175.png",
               "sha256": "d84b8175107c9085d92a8185861199e7dc6a50f44d16e12185d83bd1be5beca3"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-tools-diagram.fc9f8bd2.png",
@@ -497,7 +497,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -520,7 +520,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-table.99160865.png",
               "sha256": "99160865b80d8e5c68628e8af2ee63c9c62dfafe9ebe584378c88ba5b46b6640"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-table-diagram.884f7383.png",
@@ -534,7 +534,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -557,7 +557,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-digits.45da0277.png",
               "sha256": "45da0277d6564bb752abde478404fa7e6b79ce3c57f901d874f706bd43e1378f"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-digits-diagram.f673b1b5.png",
@@ -571,7 +571,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -594,7 +594,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-special.04312eae.png",
               "sha256": "04312eae5e391af764a38de2ee769b19ec08c3e45f1925f3b733f614f4d1aeb7"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-special-diagram.76f05fa2.png",
@@ -608,7 +608,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -631,7 +631,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-complement.b4cf84b4.png",
               "sha256": "b4cf84b4ab564157420274b9337eadc42bc0fb6a9ffe6fe7fbd9031cd1e72254"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-complement-diagram.51b28ec0.png",
@@ -645,7 +645,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -668,7 +668,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-unit-first.76db4d11.png",
               "sha256": "76db4d114f551d4f07b6682315677041bb2bf22d2a49fdeaabd1fbe13a9093ad"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-unit-first-diagram.79a102c3.png",
@@ -682,7 +682,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -705,7 +705,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-power.d8aaebe8.png",
               "sha256": "d8aaebe8554452f035b99135cbcde2cad7b57540c829bfa0ee7abf73784ddbba"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-power-diagram.d2b16ffc.png",
@@ -719,7 +719,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの文字は指示と一字ずつ一致し、ゼロの丸は5個で10の5乗への矢印と合う。崩れは無い",
             "userReview": "pending",
@@ -742,7 +742,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-base.7270cd0c.png",
               "sha256": "7270cd0c48499d7bd3668d87590a2102fe2d26d462871ba04ea90b96047a5cea"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-base-diagram.96040299.png",
@@ -756,7 +756,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -779,7 +779,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-divide.95434047.png",
               "sha256": "95434047c159d1abf7dea3d842d95ac639ee9525dcc7e0583c846d25c809d93c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-divide-diagram.66469c3f.png",
@@ -793,7 +793,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの文字は指示と一致。6/8を2個ずつまとめて3/4にする約分、丸め、等間隔の刻みの図で破綻は無い",
             "userReview": "pending",
@@ -816,7 +816,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-root.004a6c99.png",
               "sha256": "004a6c9907e4295a871decb340b1c5c215b98676f4b7b568d3ba8dcddb6be5a9"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-root-diagram.83e3ecf3.png",
@@ -830,7 +830,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -853,7 +853,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-sanity.d2cde0e6.png",
               "sha256": "d2cde0e6218754fc016b5f9c9e4667e61ff581876c3f893831b0c4416bc901b5"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-sanity-diagram.5b60d3d2.png",
@@ -867,7 +867,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -890,7 +890,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c02-wrap.66c736f2.png",
               "sha256": "66c736f25c3ef0d45cf54434d96463f797827a7e830f9327971342f10b828812"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c02-wrap-diagram.0a7c6315.png",
@@ -904,7 +904,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -927,7 +927,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-title.78a80a8d.png",
               "sha256": "78a80a8d21edab217ea1ec8baa90f6997863318395faf81d928b840c4667de54"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-title-diagram.15cfad66.png",
@@ -941,7 +941,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -964,7 +964,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-sexa.dd32f23f.png",
               "sha256": "dd32f23ff3b59e0b50bbd6b25a0fafffc422b5972d3d3c7d5faaad6575f5c08d"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-sexa-diagram.6d3bb1a9.png",
@@ -978,7 +978,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1001,7 +1001,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-sub.c784ee65.png",
               "sha256": "c784ee656c0d5b0e24a20521086c6382cd0940b2e181a3180b77da6ccb6d5ba7"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-sub-diagram.bf739cc6.png",
@@ -1015,7 +1015,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1038,7 +1038,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-decimal.f9e3738c.png",
               "sha256": "f9e3738ce172f6f35ce9f82d8520dc670bdd793b96549c35e45f3c88e33ee50f"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-decimal-diagram.a394dc78.png",
@@ -1052,7 +1052,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1075,7 +1075,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-rad.85d0897d.png",
               "sha256": "85d0897dbc718a6f6aaa27a4fcaa6f42ca95377dc3a3d8d0a76687aa0d9c803c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-rad-diagram.45544b7c.png",
@@ -1089,7 +1089,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1112,7 +1112,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-radian-mm.989b0291.png",
               "sha256": "989b029130269f7941c475b881ba86e5bc223426283309f67493c758b18ca0c3"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-radian-mm-diagram.c89a736c.png",
@@ -1126,7 +1126,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1149,7 +1149,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-shift.a9f3bbe9.png",
               "sha256": "a9f3bbe9659b61183f69a689655ae536bc4fb367798eebdf3419ac063d971116"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-shift-diagram.2417272f.png",
@@ -1163,7 +1163,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1186,7 +1186,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-shift-check.f608b1c4.png",
               "sha256": "f608b1c4f83593d7ba1d02e1476d0830585109e3f7c4e9af4e25bff5e27be17b"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-shift-check-diagram.3c2d41ac.png",
@@ -1200,7 +1200,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1223,7 +1223,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-centering.95010c95.png",
               "sha256": "95010c950d73b85ec97af9e0eb1ac587120829cd85b43dfc7432c387b4bdd2b0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-centering-diagram.6067ee60.png",
@@ -1237,7 +1237,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1260,7 +1260,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-eccentric.a28846ce.png",
               "sha256": "a28846ce9ed5529242ae380c38547842408f7baed36ab27a2347d1ad78ec13b7"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-eccentric-diagram.7e8eed3b.png",
@@ -1274,7 +1274,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1283,10 +1283,10 @@
         },
         {
           "sceneId": "c03-eccentric-ex",
-          "inputSha256": "873d59020333607eeea1d53ace9eef905034a16eaeed7e630847157116e92b6e",
+          "inputSha256": "7046fe3520780844cb3a2d6f46c9c34a4f34fed6b54647a63025bf6954ae1260",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『偏心補正（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『偏心距離』 『0.5m・はさむ角30度』、2行目 『距離』 『1000m』、3行目 『大きさ』 『50秒』。 この場面の説明（文字にしない）: 例です。偏心の距離0.5メートル、視準方向と偏心の方向がはさむ角30度、点までの距離1000メートルとします。1ラジアンを20万秒とします。0.5に、サイン30度の0.5を掛けて、1000で割り、20万を掛けると50秒です。足すか引くかは、位置関係の図で判断します。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『偏心補正（架空の例）』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『偏心距離』 『0.5m・はさむ角30度』、2行目 『距離』 『1000m』、3行目 『大きさ』 『50秒』。 この場面の説明（文字にしない）: 例です。偏心の距離0.5メートル、視準方向と偏心の方向がはさむ角30度、点までの距離1000メートルとします。1ラジアンを20万秒とします。0.5に、サイン30度の0.5を掛けて、1000で割り、20万を掛けると50秒です。足すか引くかは、位置関係の図で判断します。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -1294,26 +1294,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-eccentric-ex.8b623b7f.png",
-              "sha256": "8b623b7f901aa2912825662fafb3fe400d63103f51e7eca09f3b28fc8b9441e8"
+              "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-eccentric-ex.f4705470.png",
+              "sha256": "f47054700d1844e6d0b6d009519162d82b0e673c5f13a69f715ca8a89e4e08e4"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
-            "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-eccentric-ex-diagram.c8941ac6.png",
-            "sha256": "c8941ac63e5c19f920c7b9cb24c9153361e7e2b5d3f2e4c63af649e1746ef901",
+            "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-eccentric-ex-diagram.4207cd0b.png",
+            "sha256": "4207cd0b0e0bc26cb16c92a29dcbff03c941f981c413193ba14385231d1b9a0c",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "8b623b7f901aa2912825662fafb3fe400d63103f51e7eca09f3b28fc8b9441e8"
+            "sourceSha256": "f47054700d1844e6d0b6d009519162d82b0e673c5f13a69f715ca8a89e4e08e4"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
+            "reason": "見出しと3行の項目・値（0.5m・はさむ角30度、1000m、50秒）が指示と1字ずつ一致し、余計な文字や崩れた字は無い。値は説明の計算と合う。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -1334,7 +1334,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-face.4071216e.png",
               "sha256": "4071216e6a72a20f7185b149630a3418eb4365a6bd85c05291ce67837bbb4252"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-face-diagram.f2bacf59.png",
@@ -1348,7 +1348,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1371,7 +1371,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-face2.6a9efed2.png",
               "sha256": "6a9efed29774b000c36f75c3e1dc1c5c0347478fd6f5f888ba5a7db4246aef9a"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-face2-diagram.bb8cd499.png",
@@ -1385,7 +1385,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1408,7 +1408,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-zenith.8092fbac.png",
               "sha256": "8092fbacd4016fe0cd2f210636a910964be942ea239b5daf8e1c3ca723d65200"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-zenith-diagram.5f25c8d0.png",
@@ -1422,7 +1422,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1445,7 +1445,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-zero.c412bf73.png",
               "sha256": "c412bf73531fc29055c4ff4fe899fdef88f601be1e5fd99340cbc415bdea4330"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-zero-diagram.238b1051.png",
@@ -1459,7 +1459,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1482,7 +1482,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-sd.48a1d7a7.png",
               "sha256": "48a1d7a7cafb9796a2895903404b62df79b36c808832742988ce24a5848ae603"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-sd-diagram.a98b567a.png",
@@ -1496,7 +1496,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1519,7 +1519,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-rms.10134911.png",
               "sha256": "1013491129266a16a4a75822e8a2a9622604e0a3599986c416a928f2a37e0b22"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-rms-diagram.86b5de16.png",
@@ -1533,7 +1533,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1556,7 +1556,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-poly.b6ab329a.png",
               "sha256": "b6ab329a457b4ea5a0d17a934d6066e50320c10f911cce13dd429f5ec191c856"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-poly-diagram.f2439d15.png",
@@ -1570,7 +1570,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1593,7 +1593,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c03-wrap.6849788b.png",
               "sha256": "6849788b2135ec379551d4fabde257cec950c5bd0ea5fe84709c2bae13f9da50"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c03-wrap-diagram.dff6bc42.png",
@@ -1607,7 +1607,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1630,7 +1630,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-title.d579dbdb.png",
               "sha256": "d579dbdbe8b5af506ca5233c80079df56a6cb68e57983e70cb3f9e45f8d9d7f9"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-title-diagram.21705346.png",
@@ -1644,7 +1644,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1667,7 +1667,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-level.5d7b1aa9.png",
               "sha256": "5d7b1aa93d6ac29d87c6ec6eb50f7bef5f9bec477975313a0e77e2e710956c3c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-level-diagram.49ee557e.png",
@@ -1681,7 +1681,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1704,7 +1704,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-level-ex.d373306c.png",
               "sha256": "d373306cfab88101b62be2be23c8c1934d4178f125722edd25448a282c62ccec"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-level-ex-diagram.a6ed2807.png",
@@ -1718,7 +1718,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1741,7 +1741,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-level-check.ee31cafd.png",
               "sha256": "ee31cafd62dfbfe86af127e46f29f28a3281454361df8b24d135f7fe324e3b78"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-level-check-diagram.74cf29a3.png",
@@ -1755,7 +1755,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1778,7 +1778,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-turning.3a62d1d2.png",
               "sha256": "3a62d1d2e55407e27a19f57f3e0acc9356d282f4239424048d6382b29cd7fc29"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-turning-diagram.15754293.png",
@@ -1792,7 +1792,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1815,7 +1815,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-reverse.f3da9870.png",
               "sha256": "f3da9870acef9d846c95c1d2b905a8a43d04d5966067447a5447b1588ed56c05"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-reverse-diagram.7cc3418c.png",
@@ -1829,7 +1829,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1852,7 +1852,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-weight.91377b42.png",
               "sha256": "91377b424aba2f47f91cc89d48c356034554075aca7f2e37ab1acae53f89b3f2"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-weight-diagram.bc7ab9b2.png",
@@ -1866,7 +1866,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1889,7 +1889,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-weight-ex2.4325c7da.png",
               "sha256": "4325c7da5691a8d5fb0934c92258345c8d1b36c1ca8ae84a88ba03d8979317c0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-weight-ex2-diagram.47b02b1b.png",
@@ -1903,7 +1903,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1926,7 +1926,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-roundtrip.6184fed3.png",
               "sha256": "6184fed3a6e181714314862ceac6f719ca50bf8fe6a385bff8d00c5101298b4a"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-roundtrip-diagram.9e8a69de.png",
@@ -1940,7 +1940,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -1963,7 +1963,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-limit.6012f38d.png",
               "sha256": "6012f38d8bc180af3f051afce0c1b93c85b8d57fc561dba7790bbfd7020938c8"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-limit-diagram.2a8250cc.png",
@@ -1977,7 +1977,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2000,7 +2000,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-adjust.526008cd.png",
               "sha256": "526008cd3d293306db66d1d738aa82cc63c9fadb41feb8914dd84bd955d58d3d"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-adjust-diagram.85896783.png",
@@ -2014,7 +2014,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2037,7 +2037,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-adjust-ex.80832642.png",
               "sha256": "80832642df8194bf829ab847a8aec287c264745436e06060d8270c4aa7279ca1"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-adjust-ex-diagram.b90713c7.png",
@@ -2051,7 +2051,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2074,7 +2074,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-adjust-ex2.a77f84e9.png",
               "sha256": "a77f84e9ea158e0b4ac98932b4b97ccdbd741184aba079d2bd7b122fda2431a0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-adjust-ex2-diagram.a6c36b93.png",
@@ -2088,7 +2088,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2111,7 +2111,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-slope.b2a79c57.png",
               "sha256": "b2a79c57bcd342427b69fea03a9bef07d5c5637154c995f1e3efce4fdda5d8cd"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-slope-diagram.dcbd9f33.png",
@@ -2125,7 +2125,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの指定文字は一字ずつ一致。水平線と斜距離の間の高低角、鉛直の高低差、器械と三脚の配置に矛盾なし",
             "userReview": "pending",
@@ -2148,7 +2148,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-height.dfc8f19c.png",
               "sha256": "dfc8f19c5a61bd0da11e6631ed72956a530cee6ff62791ffd08a0a397f643346"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-height-diagram.1edfa5af.png",
@@ -2162,7 +2162,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2185,7 +2185,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-height-ex.f76b8806.png",
               "sha256": "f76b880604d49c336fa9daf4e12d2dfec869ea90d8ffa5a0fc8e090e99507766"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-height-ex-diagram.9290faf9.png",
@@ -2199,7 +2199,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2222,7 +2222,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-height-ans.c19eb2c0.png",
               "sha256": "c19eb2c053598adf84979819955f75d8ddea31bec6447bfa79c7ed0de425aee6"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-height-ans-diagram.dcfe94c2.png",
@@ -2236,7 +2236,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2259,7 +2259,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-horizontal.6d8640de.png",
               "sha256": "6d8640de6c5af44d05af95e240c0b6310857ffd1b33f8046b2a1137ec2a57311"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-horizontal-diagram.590f880d.png",
@@ -2273,7 +2273,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2296,7 +2296,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-curve.6387895d.png",
               "sha256": "6387895d00c4b57812000a3f9b2c5317e2e1ada2e1a31052d1f96b7591fa8c24"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-curve-diagram.580cc942.png",
@@ -2310,7 +2310,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "2本の接線は接点で半径と直交し、曲線長と接線長の式の文字も指示と一字ずつ一致する",
             "userReview": "pending",
@@ -2333,7 +2333,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-curve-ex.dda2b0e2.png",
               "sha256": "dda2b0e22c2c653771cf15b491d923a3d5abfc879577d30aacfd2bbbcca3456d"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-curve-ex-diagram.fef4f6ab.png",
@@ -2347,7 +2347,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2370,7 +2370,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-deflect.c7a105b3.png",
               "sha256": "c7a105b323e1e06ec19b10d18b765eafafad0be795dd8e7f5da61615e4898e3b"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-deflect-diagram.1e1a6d3f.png",
@@ -2384,7 +2384,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指定文字は一字ずつ一致。接線と半径の直角、接線と弦の偏角、弦に対する中心角(偏角の約2倍)の配置が正しい",
             "userReview": "pending",
@@ -2407,7 +2407,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c04-wrap.51b81206.png",
               "sha256": "51b81206af033f8dda9e4752720bbb1afecd5e723c17489814c5479e33efeda8"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c04-wrap-diagram.97a0fbc1.png",
@@ -2421,7 +2421,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2444,7 +2444,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-title.e169339b.png",
               "sha256": "e169339b2210abef1c6059ccbb1beaaadab393ef746ff4f96ca61432d452f54c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-title-diagram.5166f7cc.png",
@@ -2458,7 +2458,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "章見出しと「多角測量の計算」は指示と一致し、北から時計回りの角を持つ多角路線の図で破綻は無い",
             "userReview": "pending",
@@ -2481,7 +2481,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-axis.1be93250.png",
               "sha256": "1be93250dea2b94e5cff51c00b48a0e467cb2e29b32e550dae3cf6a0d5a7c8c6"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-axis-diagram.9be0cc4f.png",
@@ -2495,7 +2495,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2518,7 +2518,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-diff.67861a10.png",
               "sha256": "67861a102877044c9ec5842b2276210cf2f87daad932a0cb3e3d546c21c78e2c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-diff-diagram.49b86571.png",
@@ -2532,7 +2532,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2555,7 +2555,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-quadrant.c8204b21.png",
               "sha256": "c8204b21a2391ae3097a21bc2c33f5979f725ded4947cf4217b2e38799ba7aa0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-quadrant-diagram.340663bc.png",
@@ -2569,7 +2569,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4行の符号の組と角の式は指示・本文と一致し、黄色の角は南北軸から測る鋭角として描かれている",
             "userReview": "pending",
@@ -2592,7 +2592,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-ex1.77dc64bc.png",
               "sha256": "77dc64bc4a16de9704563092a85841b6eee75225571f92d0024ad878c35f3aa1"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-ex1-diagram.7187c4a3.png",
@@ -2606,7 +2606,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指定文字と数値は一字ずつ一致。北が減り東が増える直角三角形の向きが正しく、破綻もない(辺の長さは模式で縮尺どおりではない)",
             "userReview": "pending",
@@ -2629,7 +2629,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-ex1-ans.a7d8b9c2.png",
               "sha256": "a7d8b9c2a663721bab98df375b56caab7881f63de8638978231888649241e16e"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-ex1-ans-diagram.96df193f.png",
@@ -2643,7 +2643,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3行の項目・値を指示と1字ずつ照合して一致し、余分な文字や崩れた字は無い。北から時計回りの鈍角の矢印と直角三角形は数値の無い模式図で（角度の大きさは実寸ではない）、本文と矛盾しない。下端は無地",
             "userReview": "pending",
@@ -2666,7 +2666,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-forward.c3dc2528.png",
               "sha256": "c3dc2528af19933e15b03c9cdb9db74d767aa8a6444d0770fb138495e8227407"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-forward-diagram.9a8cc6e5.png",
@@ -2680,7 +2680,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "北からの角、北と東の増分の分解、式の文字が指示・本文と一致する",
             "userReview": "pending",
@@ -2689,10 +2689,10 @@
         },
         {
           "sceneId": "c05-forward-ex",
-          "inputSha256": "7cdc72ec857d2ad9c46b858c927799462d068a74a983736cc066b8d46d7df2ad",
+          "inputSha256": "b29a814e3a03ef5d457ee0b2b5e893675e35027259902c52bb341351bcf8d2f8",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の点の座標（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『エックス』 『約465.359』、2行目 『ワイ』 『780.000』。 この場面の説明（文字にしない）: 例です。始点がエックス500、ワイ800、方向角210度、距離40メートルとします。210度は、180度に30度を足した向きです。30度のコサインは0.86603、サインは0.5です。210度では、どちらにもマイナスが付きます。40を掛けて、北は約34.641、東は20.000減ります。次の点は、エックスが約465.359、ワイが780.000です。210度は南西の向きなので、二つとも減るのは自然です。向きを頭に浮かべて符号を確かめましょう。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の点の座標（架空の例）』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『始点』 『エックス500・ワイ800』、2行目 『方向角と距離』 『210度・40m』、3行目 『エックス』 『500−34.641＝約465.359』、4行目 『ワイ』 『800−20.000＝780.000』。 この場面の説明（文字にしない）: 例です。始点がエックス500、ワイ800、方向角210度、距離40メートルとします。210度は、180度に30度を足した向きです。30度のコサインは0.86603、サインは0.5です。210度では、どちらにもマイナスが付きます。40を掛けて、北は約34.641、東は20.000減ります。次の点は、エックスが約465.359、ワイが780.000です。210度は南西の向きなので、二つとも減るのは自然です。向きを頭に浮かべて符号を確かめましょう。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -2700,26 +2700,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-forward-ex.6cc5a272.png",
-              "sha256": "6cc5a272d8d6c84bcab89a327cd0b4d18452e350cc385a84fe66e3aec5773b85"
+              "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-forward-ex.96864723.png",
+              "sha256": "96864723502fbb40a1fc53c5e5b01c0cfdf47540e9aa5ca187d6e0d9047197cd"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
-            "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-forward-ex-diagram.7e35ca91.png",
-            "sha256": "7e35ca91a52a2973dae50a2c54df759b946f6490e083b9c57a41b1be66d1ab07",
+            "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-forward-ex-diagram.de683e35.png",
+            "sha256": "de683e35147b608217697e2a189c65f8aa35faac15b55b0a079aafa05fd26bf4",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "6cc5a272d8d6c84bcab89a327cd0b4d18452e350cc385a84fe66e3aec5773b85"
+            "sourceSha256": "96864723502fbb40a1fc53c5e5b01c0cfdf47540e9aa5ca187d6e0d9047197cd"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
+            "reason": "見出しと4行の項目・値（座標、210度・40m、計算式465.359と780.000）が指示と1字ずつ一致し、余計な文字や崩れは無い。計算も説明と合う。",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -2740,7 +2740,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-azimuth.f4761231.png",
               "sha256": "f4761231994b1c3f721ecbb579fe929257ffa7f90e3aebe97ba7d54706893f2a"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-azimuth-diagram.8a915ec5.png",
@@ -2754,7 +2754,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4行の項目・値を指示と1字ずつ照合して一致。計算(120+180+95=395、395-360=35)も正しく、表の崩れや指示にない文字は無い",
             "userReview": "pending",
@@ -2777,7 +2777,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-zero-dx.ff064b45.png",
               "sha256": "ff064b4579d4d82702a46bb6e8baba17fe9d68ae386bbe003aefc20538aaf29e"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-zero-dx-diagram.ffab14fc.png",
@@ -2791,7 +2791,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2814,7 +2814,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-close.b71e122a.png",
               "sha256": "b71e122acb33c1041326fa910074f355bc6403de1f2ff12220d324ea50348b7e"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-close-diagram.0df731bf.png",
@@ -2828,7 +2828,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2851,7 +2851,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-ratio.984b1ced.png",
               "sha256": "984b1ced6644f1d3a600e6e1c19d4bb2db67c857ed84d3a03712dfb0c70cc454"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-ratio-diagram.f2507932.png",
@@ -2865,7 +2865,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2888,7 +2888,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-compass.326ee6c7.png",
               "sha256": "326ee6c7ed2ac0b098565bda7c566e7ff09a9f5e34005a5efc3194bb857809bb"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-compass-diagram.415cc11b.png",
@@ -2902,7 +2902,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2925,7 +2925,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-link.1e2b2b28.png",
               "sha256": "1e2b2b28d75ce3d468c4eb14b1c20793edaca59ffa24c6d46e1de0cd03168d85"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-link-diagram.39cafe97.png",
@@ -2939,7 +2939,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2962,7 +2962,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-distance.62e2f07d.png",
               "sha256": "62e2f07deab07db730178991936fd9cb6a77be08988638e4a2dabc83c9ecf09c"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-distance-diagram.857f7c19.png",
@@ -2976,7 +2976,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -2999,7 +2999,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c05-wrap.a46518a6.png",
               "sha256": "a46518a629b9b929072a951297a438f711472a4eb26b2a1555f24681e5f89340"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c05-wrap-diagram.a5660c8e.png",
@@ -3013,7 +3013,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3036,7 +3036,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-title.8e4fcd34.png",
               "sha256": "8e4fcd340112154cb929b0ba5902035c6ac543ae7bbb162e181d58f2878d4da4"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-title-diagram.6edc2541.png",
@@ -3050,7 +3050,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3073,7 +3073,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-choose.00f74d13.png",
               "sha256": "00f74d136d13d7458f6cd4c47fa551491fd84c3c9ed02b93505b292057b888fd"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-choose-diagram.cdb68f23.png",
@@ -3087,7 +3087,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3110,7 +3110,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-sine.aa121b7d.png",
               "sha256": "aa121b7d7e65b931d9d3244a7d96f1a9e4763d6a5eb82b6e5e9b06d552e4b0c3"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-sine-diagram.ecdc7626.png",
@@ -3124,7 +3124,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3147,7 +3147,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-heron.d1c6cdc8.png",
               "sha256": "d1c6cdc8d6e178e3c3e6406a159d70ec2023563c786d1871a4c9b9297a4293ca"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-heron-diagram.6fcc768b.png",
@@ -3161,7 +3161,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3184,7 +3184,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-coord.3487f088.png",
               "sha256": "3487f0882c2e906e7bad0fe9becdcf3940c190c45f7b19922beb76d23e369060"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-coord-diagram.1b03892b.png",
@@ -3198,7 +3198,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3221,7 +3221,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-coord-ex.4fb33158.png",
               "sha256": "4fb33158aff97d92bf2415c0796f69a10afcda1ea1375094c420658f34e6a835"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-coord-ex-diagram.e4759d19.png",
@@ -3235,7 +3235,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3258,7 +3258,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-order.5aa2494a.png",
               "sha256": "5aa2494aa43cff62a9985fe58eb2a323180e1ab52a71ed78535c74c936531429"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-order-diagram.34321a44.png",
@@ -3272,7 +3272,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3295,7 +3295,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-volume.7be82357.png",
               "sha256": "7be823573b113356c9f1d86ebc6a9cdd414c035b44c63a2d7b275d3565cddd0f"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-volume-diagram.75e3c714.png",
@@ -3309,7 +3309,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3332,7 +3332,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-volume-ex.c5a88a82.png",
               "sha256": "c5a88a8290ff6beec49c20c4f2bc69601038cf900ddf780ccd577b0aecda0a02"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-volume-ex-diagram.2f78e65f.png",
@@ -3346,7 +3346,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3369,7 +3369,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-vertical.5e0cac83.png",
               "sha256": "5e0cac83c834b106008f1b7d9e24b4fb86e0aca3d21a44bcb8dd67f90f772f12"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-vertical-diagram.7eaa3ac2.png",
@@ -3383,7 +3383,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3406,7 +3406,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-vertical-ex.019c9915.png",
               "sha256": "019c99151140796e61afc80a475432bbc3b1ca7d12556980b1150ef4d9907ce0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-vertical-ex-diagram.e4dce5dd.png",
@@ -3420,7 +3420,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと6つの指定文字・数値は一字ずつ一致。2本の接線の交点の下に曲線の中央があり、下向きの補正矢印と上に凸の縦断曲線は+2%から-2%の例と合う",
             "userReview": "pending",
@@ -3443,7 +3443,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c06-wrap.300e5b9f.png",
               "sha256": "300e5b9f8752c899ee61390c7b9156fe9db96eb5fab0a735e2ca57871aaec4e0"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c06-wrap-diagram.cc53495e.png",
@@ -3457,7 +3457,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3480,7 +3480,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-title.0aa4213d.png",
               "sha256": "0aa4213d9ca58ad69f7628b8321b2cc4c7dcaa78d1ce607741aaf5947343b719"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-title-diagram.19a9ea51.png",
@@ -3494,7 +3494,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3517,7 +3517,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-length.6f7b3f28.png",
               "sha256": "6f7b3f28ab145b629bc4203da59abc5ba1d8d805c4ff73212273875fd0e4819f"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-length-diagram.fcf69e63.png",
@@ -3531,7 +3531,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3554,7 +3554,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-area.77441443.png",
               "sha256": "77441443823f176ef84ceb99c07d385ef8a4dbf157057acd56f5414e7f4aab62"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-area-diagram.d3a2c79c.png",
@@ -3568,7 +3568,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3591,7 +3591,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-photo-scale.b4e61443.png",
               "sha256": "b4e6144310253e4d785ace3516e732543770feac30cd61c9071f9712cb034b80"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-photo-scale-diagram.ae32667f.png",
@@ -3605,7 +3605,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3628,7 +3628,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-height-def.a4ed8b35.png",
               "sha256": "a4ed8b359bad1e6863c3992c6e576c6291d7edeeec02361811994a338a176e9e"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-height-def-diagram.633b4ed2.png",
@@ -3642,7 +3642,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3665,7 +3665,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-pixel.efe1f39b.png",
               "sha256": "efe1f39b86bfa5dfd88b8a985b51e4022a0348c812a4c4673e48b7e7cffdd8d7"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-pixel-diagram.f7cdfc5a.png",
@@ -3679,7 +3679,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3702,7 +3702,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-parallax.3791ac62.png",
               "sha256": "3791ac629074284e355ac24075e5caf79fb1f300807dd831de5e1841d206e716"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-parallax-diagram.595456d1.png",
@@ -3716,7 +3716,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3739,7 +3739,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-relief.fe102804.png",
               "sha256": "fe10280473abed562de0673510a9108974b05c843fd192b62b703949c1ea38e8"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-relief-diagram.7082f535.png",
@@ -3753,7 +3753,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3776,7 +3776,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c07-wrap.047d7db8.png",
               "sha256": "047d7db8309b753f19410a9799cd7c807be321b153264b155ba58893c6ba446b"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c07-wrap-diagram.bcb590a7.png",
@@ -3790,7 +3790,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3813,7 +3813,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-title.d0146bc6.png",
               "sha256": "d0146bc624b1afcf0dd4b93bd7b8fc4370a7221ab8bbbf22754774f47e0860ce"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-title-diagram.d6f3fa35.png",
@@ -3827,7 +3827,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3850,7 +3850,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-miss-unit.007053f1.png",
               "sha256": "007053f12ed6f43271b1582c5533176e69cfae93d766f2f4fc31c1de3840ba00"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-miss-unit-diagram.31bd738d.png",
@@ -3864,7 +3864,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3887,7 +3887,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-miss-sign.e907733f.png",
               "sha256": "e907733f839dc520ab6aa267672f271776e0444ad4b4fd7b32480a693fac09d7"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-miss-sign-diagram.f0ce273d.png",
@@ -3901,7 +3901,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3924,7 +3924,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-miss-angle.788c2891.png",
               "sha256": "788c2891cde666d2f556294a64b799f50aa9c7f8b53678cadbc049708c64d6b8"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-miss-angle-diagram.d0c9b493.png",
@@ -3938,7 +3938,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "左右の見出しと項目の文字は指示と一致し、天頂角・高低角・北から時計回りの方向角の図に矛盾は無い",
             "userReview": "pending",
@@ -3961,7 +3961,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-miss-scale.96c41b3a.png",
               "sha256": "96c41b3aa313538370c9cb3c6572b1906136d60131f8223ad46b6759f6ebd84d"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-miss-scale-diagram.762635cf.png",
@@ -3975,7 +3975,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -3998,7 +3998,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q1.d2f14b92.png",
               "sha256": "d2f14b923634941b3c1c9c9cbe848ec51e3cf3768a6efe440b2db9ede9753293"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q1-diagram.581cbc96.png",
@@ -4012,7 +4012,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4035,7 +4035,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a1.25e0a02f.png",
               "sha256": "25e0a02f850176e5d82c38d7577e4c5acd08c0ea6312093caf5e103d22346575"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a1-diagram.11843255.png",
@@ -4049,7 +4049,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4072,7 +4072,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q2.247bc040.png",
               "sha256": "247bc04025f321d2a296caea77ce72cdc5c45f4bf782c7e997e568bd21da0c80"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q2-diagram.ddc649f4.png",
@@ -4086,7 +4086,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4109,7 +4109,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a2.57ef3334.png",
               "sha256": "57ef333431553f283abff8d43bdd4bbe5ed834734be5ce4f8dddfada9502adb9"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a2-diagram.2984c824.png",
@@ -4123,7 +4123,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "後視側より前視側が低い地形と差の矢印、文字が指示・本文と一致する",
             "userReview": "pending",
@@ -4146,7 +4146,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q3.ce33620a.png",
               "sha256": "ce33620a025ed33a5515c288acc019c17cb35b21190ad63f2d165bc47d942fc3"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q3-diagram.6f2e976b.png",
@@ -4160,7 +4160,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "原点から南西へ向かう北負・東負の図と文字が指示と一致する(辺の長さは模式)",
             "userReview": "pending",
@@ -4183,7 +4183,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a3.947906c3.png",
               "sha256": "947906c369a6a2cdfffc108a516260cf8f98f0ab6f2f0894203a04ed87ed8bc9"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a3-diagram.ac408d75.png",
@@ -4197,7 +4197,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "北から時計回りに南西の線まで回る弧、南の軸から45度の鋭角、方位と式の文字が正しい",
             "userReview": "pending",
@@ -4220,7 +4220,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q4.7afc2c1f.png",
               "sha256": "7afc2c1f02c47a1dc18cbf60dac8102d3e178ba9f1f6069375d6e49b5b996ddc"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q4-diagram.2eec08f1.png",
@@ -4234,7 +4234,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4257,7 +4257,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a4.7d634c85.png",
               "sha256": "7d634c85935d09a99541cb279d1b863219062ecd09cd5cf677a16794faa07b71"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a4-diagram.3678127c.png",
@@ -4271,7 +4271,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4294,7 +4294,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q5.01952d61.png",
               "sha256": "01952d617e3771fac434cdd0bd986d01393d7823ee3bc82a8aaa517e6f1b0fb4"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q5-diagram.ef82c459.png",
@@ -4308,7 +4308,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4331,7 +4331,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a5.853f7a80.png",
               "sha256": "853f7a80bb22b802aacd8d5a12a7f035d9a67737167ba55d0bf695af38aa05df"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a5-diagram.e4b919ef.png",
@@ -4345,7 +4345,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4368,7 +4368,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-q6.57844395.png",
               "sha256": "578443955728d2bff188f5c0a0eea5ebe4a7a2054c7aab886f32b50b49e12b48"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-q6-diagram.6bcfb425.png",
@@ -4382,7 +4382,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4405,7 +4405,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-a6.b1ec4aa8.png",
               "sha256": "b1ec4aa8731057393098332fb5aed572f58dfd4f5ee664aaf860090e392e63c8"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-a6-diagram.31f418d3.png",
@@ -4419,7 +4419,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4442,7 +4442,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-review.1f12f9a7.png",
               "sha256": "1f12f9a74280f038e809d92c97742c8d8a4bf07b1ebd858581c0438075339806"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-review-diagram.c473fbfa.png",
@@ -4456,7 +4456,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4479,7 +4479,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-c08-next.5b3aa3b4.png",
               "sha256": "5b3aa3b414de9135be598688a23c5f2c23ea52f00a0207144ccd073ca7dbcbe9"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/c08-next-diagram.57abd3b4.png",
@@ -4493,7 +4493,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
@@ -4516,7 +4516,7 @@
               "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/factory/raw-cta.ce145d3c.png",
               "sha256": "ce145d3c7a4aecfbf6c0a6bd10957a1970c38c90e2b8f4ca133a7eb359137d89"
             },
-            "generatedAt": "2026-12-27T08:33:40.660Z"
+            "generatedAt": "2026-12-27T08:40:31.899Z"
           },
           "output": {
             "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/cta-diagram.7d5a89de.png",
@@ -4530,7 +4530,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-27T08:33:40.660Z",
+            "checkedAt": "2026-12-27T08:40:31.899Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "指示の文字を1字ずつ照合して一致し、図に誤解を招く崩れや矛盾がないことを確認",
             "userReview": "pending",
