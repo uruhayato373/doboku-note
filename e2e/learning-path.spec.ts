@@ -248,3 +248,14 @@ test('検索から行政書士の過去問を開く: 年度を題名と図の両
   await expect(page).toHaveURL(/administrative-scrivener\/.*r06/);
   await expect(page.locator('main h1')).toContainText('令和6年度');
 });
+
+test('再開の一覧の返事が来ないときは、確かめ中の枠を閉じて学習を始められる。記録は消さない', async ({ page }) => {
+  await page.goto(`${PAPER}#${Q12}`);
+  await openAnswer(page, Q12);
+  await expect.poll(() => saved(page)).toContain('no12');
+  await page.route('**/resume/*.json', () => { /* 返事をしない */ });
+  await page.goto('/');
+  await expect(home(page)).toContainText('確かめています');
+  await expect(home(page)).toBeHidden({ timeout: 9_000 });
+  expect(await saved(page)).toContain('no12');
+});

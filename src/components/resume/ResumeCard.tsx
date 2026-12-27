@@ -24,13 +24,16 @@ function pausedQuiz(quizzes: readonly Quiz[]): ResumeTarget | null {
   return null;
 }
 
+/** 返事が来ないまま「確かめています」を出し続けない。古いブラウザ（AbortSignal.timeout なし）は待つだけ */
+const giveUp = () => ('timeout' in AbortSignal ? AbortSignal.timeout(6000) : null);
+
 async function latestTarget(entries: readonly ResumeEntry[]): Promise<ResumeTarget | null> {
   const indexes = new Map<string, ResumeIndex | null>();
   // 記事が無くなっていたら、その記録を消して次に新しい記録へ（読むのは多くて 3 資格）
   for (const entry of entries.slice(0, 5)) {
     if (!indexes.has(entry.c)) {
       if (indexes.size >= 3) break;
-      const res = await fetch(`/resume/${entry.c}.json`);
+      const res = await fetch(`/resume/${entry.c}.json`, { signal: giveUp() });
       if (!res.ok && res.status !== 404) return null;
       indexes.set(entry.c, res.ok ? await res.json() as ResumeIndex : null);
     }
@@ -55,7 +58,7 @@ export default function ResumeCard({ slotId, category, quizzes }: { slotId: stri
     if (!quiz && entries.length === 0) { show(false); return undefined; }
     show(true);
     let active = true;
-    // 一覧を読めない（通信が切れた）ときは枠を閉じる。記録は残す
+    // 一覧を読めない（通信が切れた・6 秒返事が無い）ときは枠を閉じる。記録は残す
     Promise.resolve(quiz ?? latestTarget(entries)).catch(() => null).then((next) => { if (active) { setTarget(next); if (!next) show(false); } });
     return () => { active = false; };
   }, [category, quizzes, show]);
