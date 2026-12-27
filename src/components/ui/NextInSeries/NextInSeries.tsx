@@ -28,7 +28,7 @@ export default function NextInSeries({
   const withImage = (item: { slug: string; title: string } | null) => {
     const doc = item && categoryArticles.find((m) => m.slug === item.slug);
     // 片側だけのときは大きな画像のカードにせず、文字のタイル 1 枚にする
-    return item && doc && next ? { ...item, image: getCardImage(doc) } : item;
+    return item && doc && next && nav.prev ? { ...item, image: getCardImage(doc) } : item;
   };
   return (
     <PrevNextNav

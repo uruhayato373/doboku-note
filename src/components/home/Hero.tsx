@@ -29,7 +29,8 @@ export default function Hero() {
           <span className="block">図で理解する。</span>
           <span className="block">過去問で確かめる。</span>
         </h1>
-        <p className="hero-ink-soft mt-2 hidden text-px-14 sm:block">doboku-note は、土木・建設資格の図解と過去問解説の学習ノートです。</p>
+        {/* 幅 768px 未満は 1 行の説明が人物の絵に重なるので出さない */}
+        <p className="hero-ink-soft mt-2 hidden text-px-14 md:block">doboku-note は、土木・建設資格の図解と過去問解説の学習ノートです。</p>
         <SearchBox className="mt-4 sm:mt-5 sm:max-w-[560px] lg:max-w-[640px]" />
       </div>
     </section>

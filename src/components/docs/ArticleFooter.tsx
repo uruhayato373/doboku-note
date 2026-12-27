@@ -157,7 +157,7 @@ export default function ArticleFooter({
           <PrimaryNext next={primaryNext} />
         </div>
       )}
-      {slugStr && <ExamYearNav currentSlug={slugStr} categoryArticles={categoryArticles} />}
+      {slugStr && <ExamYearNav currentSlug={slugStr} categoryArticles={categoryArticles} omit={primaryNext?.doc?.slug} />}
       {/* 前の記事・次に読む 1 本（資格ページと同じ並び＝category-curriculum.json）。教科書・過去問は上の前後ナビが担う */}
       {showSeries && (
         <div className="mt-8">
