@@ -37,7 +37,7 @@ export default function SearchPage() {
       titleSize="lg"
       breadcrumb={[{ label: "ホーム", href: "/" }, { label: "記事検索" }]}
       title="記事検索"
-      lead="キーワードを入力して記事・キーワードページを探す"
+      lead="過去問・用語・ガイドを言葉で探す"
       className="mb-6"
     />
   );

@@ -33,6 +33,11 @@ test('1級: 問題を解く → 離脱 → トップから同じ問題へ → �
   const heading = page.locator(`[id="${Q12}"]`);
   await expect.poll(async () => { const box = (await heading.boundingBox())!; const header = (await page.locator('header').first().boundingBox())!; return box.y >= header.y + header.height - 1 && box.y < page.viewportSize()!.height; }).toBe(true);
 
+  // 周りの段落が実寸へ置き換わった後も、見出しは追従ヘッダーのすぐ下に残る（スマホで 220px うしろへずれていた）
+  await page.waitForTimeout(1500);
+  expect((await heading.boundingBox())!.y).toBeGreaterThan(55);
+  expect((await heading.boundingBox())!.y).toBeLessThan(140);
+
   await page.goBack();
   await expect(home(page)).toBeVisible();
   await page.goto('/exam/civil-construction-2');

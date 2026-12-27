@@ -29,7 +29,7 @@ export default function ThemeToggle() {
         aria-label="読み込み中..."
       >
         <span className="block h-5 w-5 animate-pulse rounded-card-inline bg-(--rule-soft)" />
-        <span className="invisible hidden md:block text-xs font-medium" aria-hidden="true">light</span>
+        <span className="invisible hidden md:block text-xs font-medium" aria-hidden="true" data-pagefind-ignore>light</span>
       </button>
     );
   }

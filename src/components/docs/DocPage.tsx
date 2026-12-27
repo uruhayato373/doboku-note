@@ -43,6 +43,7 @@ import rehypeMidCta from '@/lib/rehype-mid-cta';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeExternalLinks from 'rehype-external-links';
 import { MDXProvider } from '@mdx-js/react';
+import HashLanding from '@/components/docs/HashLanding';
 import ResumeRecorder from '@/components/resume/ResumeRecorder';
 import { getCardImage } from '@/lib/site-thumbnail';
 import { resumeRecord } from '@/lib/resume/index-data';
@@ -373,6 +374,7 @@ export async function renderDocPage(slugStr: string) {
       beforeHeader={<StructuredData type="article" docMeta={doc.meta} />}
     >
         {resume && <ResumeRecorder {...resume} />}
+        {isQuestionSeries && <HashLanding key={doc.meta.slug} />}
         {/* 2カラムシェル（max-w-1280 / gap-10 / サイドバー w-[316px] の真実源）。gutter=flush-mobile で
             ≤576px は外周 0（記事カードをフルブリードさせる）。サイドバーは aside prop へ集約。 */}
         <TwoColumnShell
