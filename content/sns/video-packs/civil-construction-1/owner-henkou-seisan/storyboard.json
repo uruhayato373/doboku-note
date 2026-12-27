@@ -1,0 +1,2062 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 12.2,
+      "narration": "設計変更の協議がこじれる原因は、金額の話より前の段階にあることがあります。何が違ったのか、誰が何を決めたのかが、書面に残っていない段階です。",
+      "caption": "設計変更　最初の協議から精算まで",
+      "visual": {
+        "kind": "cover",
+        "heading": "設計変更",
+        "items": [
+          "最初の協議から精算まで"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 12.2,
+      "end": 33.7,
+      "narration": "この動画では、現場の条件が違ったときに、確認、協議、指示、精算、契約、支払がどうつながるかを順にたどります。協議を任された建設会社の技術者の方と、受ける側になった発注者の職員の方に向けた内容です。章に分けてあるので、いま困っている段階から聞けます。",
+      "caption": "確認から支払までを順につなぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で分かること",
+        "items": [
+          "確認と協議",
+          "指示と精算",
+          "契約と支払"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c00-source",
+      "start": 33.7,
+      "end": 55.4,
+      "narration": "制度の話は、公共工事の標準的な請負契約の約款と、国の仕様書や指針を整理したサイトの記事にもとづきます。自治体では条番号や日数が違うことがあるので、手元の契約書を開いて読み替えてください。運営者が発注者の側で経験したことは、その都度そう断って話します。",
+      "caption": "根拠は約款と国の資料の例",
+      "visual": {
+        "kind": "points",
+        "heading": "話の根拠",
+        "items": [
+          "公共工事の標準約款",
+          "国の仕様書と指針",
+          "自分の団体の契約書"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c00-myth",
+      "start": 55.4,
+      "end": 76.2,
+      "narration": "つい、設計変更は金額の交渉だ、と考えたくなります。実際には、金額の話は、事実を確かめて書面の指示を出したうえで詰め、最後に契約を結び直します。前の段が抜けていると、後の段で説明がつかなくなります。交渉のうまさより、記録の中身が効いてきます。",
+      "caption": "先に固めるのは事実と書面",
+      "visual": {
+        "kind": "compare",
+        "heading": "協議の出発点",
+        "ngLabel": "思いがち",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "出発点",
+            "ng": "金額の交渉",
+            "ok": "事実の確認"
+          },
+          {
+            "label": "決め手",
+            "ng": "話のうまさ",
+            "ok": "記録の中身"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 76.2,
+      "end": 92.9,
+      "narration": "第1章は、設計変更という言葉の意味と、契約のどこに根拠があるかです。言葉をそろえておくと、この先の話が混ざりません。同じ言葉を違う意味で使うと、打合せで合意したつもりの中身がずれてしまいます。",
+      "caption": "第1章 設計変更の意味と根拠",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 設計変更の意味と根拠",
+        "items": [
+          "言葉の区別",
+          "契約の条文"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c01-define",
+      "start": 92.9,
+      "end": 116.2,
+      "narration": "国の地方整備局の指針が引く定義では、設計変更とは、契約を変える手続きの前に、変更の内容をあらかじめ受注者に指示することです。金額や工期を確定させる契約の変更は、そのあとに来ます。似た言葉ですが、指す手続きは別です。指示が出ただけでは、代金も工期もまだ決まっていません。",
+      "caption": "指示が先、契約の変更は後",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの変更は別の手続",
+        "sheetTitle": "二つの変更は別の手続",
+        "rows": [
+          {
+            "label": "設計変更",
+            "value": "内容を先に指示する"
+          },
+          {
+            "label": "契約変更",
+            "value": "あとで契約を結び直す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c01-contract",
+      "start": 116.2,
+      "end": 139.5,
+      "narration": "根拠は、工事の請負契約に添えられる約款にあります。国の標準約款でいうと、現場の条件の違いを扱う第18条、発注者が内容を変える第19条、工事の中止を扱う第20条、そして工期と代金の決め方を定める第24条と第25条です。自分の工事の契約書で、同じ中身の条を開いておきます。",
+      "caption": "根拠は契約の約款にある",
+      "visual": {
+        "kind": "points",
+        "heading": "契約書に添う約款",
+        "items": [
+          "条件の違いを扱う条",
+          "発注者が変える条",
+          "中止と協議の条"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c01-art18",
+      "start": 139.5,
+      "end": 160.3,
+      "narration": "第18条が扱うのは、図面と仕様書の食い違い、設計図書の誤りや抜け、表示のはっきりしないところ、設計図書に示された条件と現場の状態の不一致、そして予期できなかった特別な状態です。設計図書とは、契約の中身になる図面や仕様書などの書類のことです。",
+      "caption": "現場が違うときは第18条",
+      "visual": {
+        "kind": "points",
+        "heading": "第18条が扱うもの",
+        "items": [
+          "図面と仕様書の食い違い",
+          "誤りや不明確",
+          "現場の状態の違い"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c01-art19",
+      "start": 160.3,
+      "end": 182.9,
+      "narration": "もう一つの入口が第19条です。発注者が内容を変えたいと判断したときは、変更の中身を受注者に通知して、設計図書を変えます。第18条は受注者が食い違いに気づいて通知するところから始まり、第19条は発注者の側から始まります。協議の記録では、この二つを分けて残します。",
+      "caption": "誰が言い出したかで道が分かれる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "始まりが違う二つの道",
+        "sheetTitle": "始まりが違う二つの道",
+        "rows": [
+          {
+            "label": "第18条",
+            "value": "受注者が食い違いを通知"
+          },
+          {
+            "label": "第19条",
+            "value": "発注者が変更を通知"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c01-own",
+      "start": 182.9,
+      "end": 203.4,
+      "narration": "仮設や施工の方法は、契約の書類に特別の定めがなければ、受注者が自分の責任で決めます。定めがあるものを指定、ないものを任意と呼び分けるのは、国の指針の整理です。任意の工法を受注者が工夫して変えても、原則として設計変更の対象にはなりません。",
+      "caption": "仮設や工法は指定か任意か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "手段を決めるのは誰か",
+        "sheetTitle": "手段を決めるのは誰か",
+        "rows": [
+          {
+            "label": "指定",
+            "value": "書類で定める・変えるには指示か承諾"
+          },
+          {
+            "label": "任意",
+            "value": "受注者が定める・工夫の変更は原則対象外"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c01-own-ex",
+      "start": 203.4,
+      "end": 225.6,
+      "narration": "ただし、ここには大事な例外があります。当初の積算で想定した条件と、現地の条件が違っていたことによる変更は、指定でも任意でも対象になります。任意だから一切変更しない、という読み方は、半分しか合っていません。手段の工夫なのか、条件の違いなのかを分けて考えます。",
+      "caption": "任意でも条件の違いは対象",
+      "visual": {
+        "kind": "points",
+        "heading": "任意の例外",
+        "items": [
+          "当初に想定した条件",
+          "現地の実際の条件",
+          "違えば変更の対象"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c01-duty",
+      "start": 225.6,
+      "end": 247.3,
+      "narration": "法律の面からも見ておきます。公共工事の品質を確保するための法律は、施工の条件を設計図書に適切に示すこと、そして必要があるときは設計図書、代金、工期を適切に変えることを、発注者の責務としています。お願いを聞くかどうか、という気持ちの問題ではありません。",
+      "caption": "適切な変更は発注者の責務",
+      "visual": {
+        "kind": "points",
+        "heading": "法律の位置づけ",
+        "items": [
+          "施工条件を明示する",
+          "現場が違えば見直す",
+          "代金と工期も見直す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 247.3,
+      "end": 266.2,
+      "narration": "第1章を言い直します。設計変更の指示と契約の変更は別の手続で、条件の違いは第18条、発注者の判断は第19条が入口です。任意の手段でも、条件の違いは変更の対象になります。まず、自分の件がどちらの入口かを確かめてください。",
+      "caption": "第1章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "指示と契約変更は別",
+          "条文が入口を分ける",
+          "条件の違いは任意でも対象"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 266.2,
+      "end": 279.1,
+      "narration": "第2章は、現場が設計と違うと気づいたときの動きです。気づいた直後の一手が、後の手続きの全部に響きます。通知、調査、結果の通知という順で見ていきます。",
+      "caption": "第2章 現場が違うと気づいたら",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 現場が違うと気づいたら",
+        "items": [
+          "最初の一手",
+          "待つ間の備え"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-case",
+      "start": 279.1,
+      "end": 299.9,
+      "narration": "ここからは、架空の例を一つ置いて考えます。水路を直す工事で掘削を進めたところ、図面に描かれていない古いコンクリートの基礎が出てきました。このまま壊して進めるのか、いったん止めるのか。現場代理人も監督員も、すぐには答えを持っていない場面です。",
+      "caption": "架空の例　水路で古い基礎が出た",
+      "visual": {
+        "kind": "points",
+        "heading": "架空の例で考える",
+        "items": [
+          "水路を直す工事",
+          "掘削中の古い基礎",
+          "図面には記載がない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c02-stop",
+      "start": 299.9,
+      "end": 321.4,
+      "narration": "約款の定めは、条件の違いを見つけた受注者が、直ちに監督員へ知らせて確認を求める、というものです。先に撤去してしまうと、もとの状態を誰も確かめられなくなります。まず知らせ、触る前の状態を写真と測量で残す。急ぐ場面ほど、この順番を崩さないようにします。",
+      "caption": "壊す前に通知と記録",
+      "visual": {
+        "kind": "compare",
+        "heading": "最初の一手",
+        "ngLabel": "避けたい動き",
+        "okLabel": "まず行う動き",
+        "rows": [
+          {
+            "label": "順番",
+            "ng": "とにかく撤去",
+            "ok": "監督員へ通知"
+          },
+          {
+            "label": "記録",
+            "ng": "後で思い出す",
+            "ok": "撤去前に残す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-delay",
+      "start": 321.4,
+      "end": 344.8,
+      "narration": "通知の速さは、受注者自身の利益にも関わります。知らせが遅れれば、調査も、指示も、契約の変更も、順に後ろへずれていきます。協力会社への段取りも立てにくくなります。金額がまだ見えなくても、違いに気づいた事実だけは先に知らせます。費用の見積りは、そのあとで詰めれば構いません。",
+      "caption": "通知が遅れると後ろが全部ずれる",
+      "visual": {
+        "kind": "points",
+        "heading": "通知の遅れが響く先",
+        "items": [
+          "調査の開始",
+          "指示と変更契約",
+          "協力会社との調整"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-investigate",
+      "start": 344.8,
+      "end": 365.3,
+      "narration": "通知を受けた監督員の仕事は、受注者の立会いのもとで、直ちに調査することです。例の基礎なら、位置、大きさ、深さ、設計のどの図面と違うのかを一緒に見ます。何を、どの図面と比べて確かめたかを、立会いの記録に残しておくと、後の説明がぶれません。",
+      "caption": "監督員は立会いで調査する",
+      "visual": {
+        "kind": "points",
+        "heading": "受けた側の最初の仕事",
+        "items": [
+          "受注者の立会い",
+          "直ちに調査",
+          "対比した図面を記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c02-nohurry",
+      "start": 365.3,
+      "end": 386,
+      "narration": "監督員の側で気をつけたいのは、書類の文面だけで、そのとおり変更します、と返してしまうことです。後で事実と違うと分かると、巻き戻すのが難しくなります。急ぐべきなのは結論ではなく、現場を見に行くことです。立会いをいつ行うかは、早めに返します。",
+      "caption": "文面だけで変更を約束しない",
+      "visual": {
+        "kind": "compare",
+        "heading": "返事の前に事実確認",
+        "ngLabel": "急いだ返事",
+        "okLabel": "順を踏む返事",
+        "rows": [
+          {
+            "label": "根拠",
+            "ng": "協議書の文面だけ",
+            "ok": "立会いで見た事実"
+          },
+          {
+            "label": "戻り",
+            "ng": "巻き戻しにくい",
+            "ok": "記録から説明できる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c02-result",
+      "start": 386,
+      "end": 406.2,
+      "narration": "調査が終わると、発注者は受注者の意見を聴いて結果をまとめ、契約書で定めた日数のうちに通知します。国の契約書の例では、調査の終了から十四日以内です。約款の上ではこの日数は空欄になっていて、団体ごとに違うため、手元の契約書で確かめます。",
+      "caption": "調査の結果は期限内に通知",
+      "visual": {
+        "kind": "points",
+        "heading": "調査のあとの流れ",
+        "items": [
+          "受注者の意見を聴く",
+          "結果をまとめる",
+          "定めた日数内に通知"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-deadline",
+      "start": 406.2,
+      "end": 426.9,
+      "narration": "返事を待つ間も、現場は止まりかけています。国の取組では、質問や協議には、その日のうちか、適切な期限までに対応します。すぐに答えが出ないときは、いつまでに答えるかを先に伝えます。期限に間に合いそうになければ、過ぎる前に新しい日を知らせます。",
+      "caption": "答えは約束した期限までに",
+      "visual": {
+        "kind": "points",
+        "heading": "回答待ちを短くする",
+        "items": [
+          "当日に返せるなら返す",
+          "無理なら回答予定日",
+          "遅れる前に新しい期限"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c02-ask",
+      "start": 426.9,
+      "end": 449.5,
+      "narration": "受注者の側からできる工夫もあります。協議の書面に、いつまでに回答がほしいかと、回答がないと止まる作業を書き添えることです。例の基礎なら、撤去の方法が決まらないと次の区間の掘削に入れない、という形です。必要な時期が分からないと、発注者も期限を決めにくくなります。",
+      "caption": "待つと止まる作業を伝える",
+      "visual": {
+        "kind": "points",
+        "heading": "受注者が添える二つ",
+        "items": [
+          "いつまでに回答が必要か",
+          "回答がないと止まる作業"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c02-suspend",
+      "start": 449.5,
+      "end": 473.8,
+      "narration": "調べた結果、工事を進められないと分かることもあります。用地の未確保や天災のように、受注者の責任ではない理由で施工できないときは、発注者が中止の内容を通知し、一時中止をさせなければならない、と約款に定められています。受注者に判断を預けたまま、現場を維持させ続けないための決まりです。",
+      "caption": "進められないなら中止は発注者が命じる",
+      "visual": {
+        "kind": "points",
+        "heading": "施工できないとき",
+        "items": [
+          "原因が受注者の責任外",
+          "中止の内容を通知",
+          "書面で命じる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 473.8,
+      "end": 496.1,
+      "narration": "第2章の要点です。受注者は手を付ける前に知らせて記録を残し、監督員は立会いで事実を確かめます。結論がすぐ出ないときは、回答の期限を決めて現場の見通しを共有します。受注者の責任ではない理由で工事が進められないと分かったら、発注者が中止の指示を書面で出します。",
+      "caption": "第2章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "触る前に知らせて記録",
+          "立会いで事実を確認",
+          "回答の期限を決める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 496.1,
+      "end": 509.1,
+      "narration": "第3章は、協議書に何を書くかです。事実、根拠、案、影響の四つに分けると、受け取る側が判断しやすくなります。一つずつ、水路の例に当てはめながら進めます。",
+      "caption": "第3章 協議書に書くこと",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 協議書に書くこと",
+        "items": [
+          "事実と根拠",
+          "案と影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-four",
+      "start": 509.1,
+      "end": 533.8,
+      "narration": "この四つは、この動画で整理した書き方の型で、制度の公式の様式ではありません。様式そのものは、団体の定めに従ってください。大切なのは、読む人が現場にいなくても、何が起き、なぜ問題で、どうしたいのか、何に響くのかを追えることです。書き手の頭の中にある前提は、文字にしなければ伝わりません。",
+      "caption": "四つに分けて書く",
+      "visual": {
+        "kind": "points",
+        "heading": "協議書の四つの柱",
+        "items": [
+          "事実",
+          "根拠",
+          "案",
+          "影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-fact",
+      "start": 533.8,
+      "end": 556,
+      "narration": "まず事実です。いつ見つけ、いつ、誰に知らせたか。どの位置で、どんな状態だったか。位置は、平面図の測点と呼ばれる中心線上の番号などで特定します。感想や推測は混ぜず、見たこと、測ったことを書きます。大きい、ひどい、といった言葉より、寸法と写真の方が伝わります。",
+      "caption": "事実は日時と場所と状態",
+      "visual": {
+        "kind": "sheet",
+        "heading": "事実に書くこと",
+        "sheetTitle": "事実に書くこと",
+        "rows": [
+          {
+            "label": "いつ",
+            "value": "見つけた日と通知した日"
+          },
+          {
+            "label": "どこ",
+            "value": "位置や測点"
+          },
+          {
+            "label": "何が",
+            "value": "設計と違う状態"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-evidence",
+      "start": 556,
+      "end": 577.4,
+      "narration": "次に根拠です。現場の写真、測量のデータ、図面と現況を並べた対比図。後から見返した人が、その場の状況を組み立て直せる資料を残します。写真は、何を撮ったのか、どこから撮ったのかが分かるようにします。掘り進めると消える状態は、その日のうちに押さえます。",
+      "caption": "根拠は状況を再現できる形で",
+      "visual": {
+        "kind": "points",
+        "heading": "根拠の資料",
+        "items": [
+          "現場の写真",
+          "測量のデータ",
+          "図面と現況の対比"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-article",
+      "start": 577.4,
+      "end": 601,
+      "narration": "根拠には、契約のどの定めに当たると考えるかも添えます。設計図書どうしの食い違いや誤りは、発注者が訂正する対象です。現場の条件の違いで目的物が変わるなら、発注者が設計図書を変更します。目的物が変わらないなら、協議して発注者が決めます。どれに当たるかで、後の動きが変わります。",
+      "caption": "どの条に当たると考えるか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "根拠には条も書く",
+        "sheetTitle": "根拠には条も書く",
+        "rows": [
+          {
+            "label": "食い違いや誤り",
+            "value": "設計図書の訂正"
+          },
+          {
+            "label": "目的物が変わる条件の違い",
+            "value": "発注者が変更"
+          },
+          {
+            "label": "目的物が変わらない",
+            "value": "協議して発注者が決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c03-burden",
+      "start": 601,
+      "end": 630.2,
+      "narration": "資料づくりにも線があります。確認を求めるために必要な地形図や対比図などは、国の指針では受注者の負担です。受注者には、設計図書と現場を照らし合わせる、照査という仕事があります。横断図を作り直す、構造の計算をやり直すといった作業は、その照査の範囲を超えます。こうした作業は、書面で協議して合意したうえで、発注者が指示し、変更の対象にします。",
+      "caption": "資料づくりにも線がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "どこまでが受注者の仕事か",
+        "sheetTitle": "どこまでが受注者の仕事か",
+        "rows": [
+          {
+            "label": "地形図・対比図",
+            "value": "受注者の負担"
+          },
+          {
+            "label": "横断図の作り直し・再計算",
+            "value": "協議して指示、変更の対象"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-plan",
+      "start": 630.2,
+      "end": 650.2,
+      "narration": "三つ目は案です。例の基礎なら、撤去する、残して構造物を避ける、形を変える、といった選択肢が考えられます。こうしたい、という提案は、事実の報告とは別の欄に分けます。提案は、発注者の判断を待っている段階で、指示でも決定でもありません。",
+      "caption": "案は提案として区別して書く",
+      "visual": {
+        "kind": "points",
+        "heading": "案の書き方",
+        "items": [
+          "撤去する",
+          "残して避ける",
+          "形を変える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c03-plan-kind",
+      "start": 650.2,
+      "end": 671.4,
+      "narration": "案が施工の方法に関わるときは、その方法が指定か任意かを先に確かめます。指定されたものを変えるには、発注者の指示か承諾が要ります。任意のものは、施工計画書の修正と提出で受けるのが基本です。ここを混ぜると、返事の形も、後の精算の扱いも食い違います。",
+      "caption": "案の対象は指定か任意か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "案の扱いが変わる",
+        "sheetTitle": "案の扱いが変わる",
+        "rows": [
+          {
+            "label": "指定の方法",
+            "value": "指示か承諾が要る"
+          },
+          {
+            "label": "任意の方法",
+            "value": "施工計画書で受ける・工夫による変更は原則対象外"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c03-impact",
+      "start": 671.4,
+      "end": 693.6,
+      "narration": "四つ目は影響です。どの作業が止まるのか、工期にどう響きそうか、どの数量が増えたり減ったりするのか。安全や周囲への影響も書きます。まだ固まらない数字は、見込みである、算出の条件はこれだ、と分かるように書きます。分からないことは、分からないと書いて構いません。",
+      "caption": "影響は作業、工期、数量、安全",
+      "visual": {
+        "kind": "points",
+        "heading": "影響に書くこと",
+        "items": [
+          "止まる作業と日数の見込み",
+          "増減する数量",
+          "安全と周囲への影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c03-bad",
+      "start": 693.6,
+      "end": 714.6,
+      "narration": "架空の例で比べます。基礎がありましたので協議します、だけでは、受け取った側は何を決めればよいのか分かりません。位置と寸法と写真を付け、撤去の可否を判断してほしい、いつまでに回答がないと次の掘削が止まる、と書けば、返事の中身と期限が定まります。",
+      "caption": "一行の協議書は判断できない",
+      "visual": {
+        "kind": "compare",
+        "heading": "書き方の比べ",
+        "ngLabel": "伝わりにくい",
+        "okLabel": "伝わる",
+        "rows": [
+          {
+            "label": "事実",
+            "ng": "基礎があった",
+            "ok": "位置と寸法と写真"
+          },
+          {
+            "label": "依頼",
+            "ng": "協議したい",
+            "ok": "判断してほしい点と期限"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c03-oneline",
+      "start": 714.6,
+      "end": 736.8,
+      "narration": "打合せをした後は、決まったことと、決まっていないことを分けて記録します。次に誰が、いつまでに、何を出すのかも残します。末尾に、協議した、とだけ書いた記録は、後で読むと何も決まっていないのか、合意したのかが分かりません。発言の主語も、省かずに書いておきます。",
+      "caption": "合意した点と争点を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "協議の後に残す",
+        "items": [
+          "決まったこと",
+          "未決のこと",
+          "次に動く人と日"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 736.8,
+      "end": 755,
+      "narration": "第3章を一言でまとめます。見た事実と根拠を先に置き、提案は別の欄に分け、影響と回答の期限まで書く。これで、受け取る側は何を判断すればよいかが分かります。返事を急ぎたいときほど、この形に整える手間が効いてきます。",
+      "caption": "第3章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "見た事実と根拠",
+          "提案は別の欄",
+          "影響と期限まで書く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 755,
+      "end": 771.2,
+      "narration": "第4章は、現場で口から出た話の扱いです。指示なのか、協議なのか、ただの連絡なのかで、書面の要り方が変わります。現場の会話は早いので、その場では区別せず、後で仕分ける手順を持っておきます。",
+      "caption": "第4章 口頭の話を書面にする",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 口頭の話を書面にする",
+        "items": [
+          "言葉の仕分け",
+          "日付の前後"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-words",
+      "start": 771.2,
+      "end": 792,
+      "narration": "国の共通仕様書は、似た言葉を定義で分けています。指示は、監督職員が必要な事項を示して実施させること。承諾は、契約の書類で定めた事項への同意。協議は、対等の立場で合議して結論を得ること。通知は、互いに知らせること。この四つは、書面が前提です。",
+      "caption": "書面が前提の四つの言葉",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仕様書の言葉",
+        "sheetTitle": "仕様書の言葉",
+        "rows": [
+          {
+            "label": "指示",
+            "value": "実施させる"
+          },
+          {
+            "label": "承諾",
+            "value": "同意する"
+          },
+          {
+            "label": "協議",
+            "value": "対等に合議する"
+          },
+          {
+            "label": "通知",
+            "value": "知らせる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c04-renraku",
+      "start": 792,
+      "end": 825.8,
+      "narration": "もう一つが連絡です。約款の第18条に当たらない事項や、緊急に伝えたい事項を、口頭や電子メールなどで知らせることで、後から書面にする必要はないと定められています。緊急でも、相手に作業をさせる話は指示です。指示は後で書面にします。一方、明日の確認の時刻を午後にする、といった知らせるだけの話は連絡です。ただし、工期や施工の計画に響く話は、連絡で終わらせません。",
+      "caption": "連絡だけは口頭で足りる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "書面が要るかどうか",
+        "sheetTitle": "書面が要るかどうか",
+        "rows": [
+          {
+            "label": "連絡",
+            "value": "口頭やメール・後日の書面は不要"
+          },
+          {
+            "label": "指示・承諾・協議・通知",
+            "value": "書面"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-mix",
+      "start": 825.8,
+      "end": 846.5,
+      "narration": "一回の打合せには、違う種類の話が混ざります。そこで発言を一つずつ、誰が言い出したか、どの種類か、結論はどういう形か、設計の変更に当たるか、の四つの欄に分けます。地元の要望を受けた発注者の依頼と、受注者の提案は、同じ方向でも別の行にします。",
+      "caption": "一回の打合せに複数の種類が混ざる",
+      "visual": {
+        "kind": "points",
+        "heading": "発言を分ける四つの欄",
+        "items": [
+          "誰が言い出したか",
+          "どの種類か",
+          "結論の形",
+          "設計の変更か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c04-emergency",
+      "start": 846.5,
+      "end": 869.3,
+      "narration": "大雨の予報で、急いで備えを増やすように言われる。こうした緊急の場面では、口頭の指示が認められています。その代わり、後日、監督職員と受注者の双方が、書面で中身を確認します。何日以内かの定めは、国の仕様書には見当たりません。団体の規程と特記仕様書で確かめてください。",
+      "caption": "緊急の口頭指示は後で書面確認",
+      "visual": {
+        "kind": "points",
+        "heading": "急ぎで口頭になったとき",
+        "items": [
+          "その場で口頭の指示",
+          "後日に書面で両者確認",
+          "期日は団体の定めを確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-rinki",
+      "start": 869.3,
+      "end": 892.7,
+      "narration": "似た場面でも、受注者が自分の判断で災害などを防ぐ手を打った場合は、別の扱いです。約款は、その内容を直ちに監督員に通知すると定めています。監督員の指示で動いたのか、受注者の判断で動いたのかは、記録の列を分けて残します。後で費用の話をするとき、ここが曖昧だと説明できません。",
+      "caption": "誰の判断かを必ず分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "似た緊急でも手続が違う",
+        "sheetTitle": "似た緊急でも手続が違う",
+        "rows": [
+          {
+            "label": "監督員の口頭指示",
+            "value": "後日、両者が書面で確認"
+          },
+          {
+            "label": "受注者の臨機の措置",
+            "value": "直ちに監督員へ通知"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-written",
+      "start": 892.7,
+      "end": 914.6,
+      "narration": "国の地方整備局の指針は、設計変更が原則できない例として、口頭だけの指示や協議、協議の回答が出る前の施工、承諾だけで施工した場合を挙げています。原則なので、例外の余地まで言い切るものではありません。ただ、手続を飛ばすと、後から説明する負担が重くなります。",
+      "caption": "書面より先の着手は注意",
+      "visual": {
+        "kind": "points",
+        "heading": "原則、設計変更できない例",
+        "items": [
+          "口頭だけの指示",
+          "回答前の施工",
+          "承諾だけでの施工"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c04-timeline",
+      "start": 914.6,
+      "end": 936.1,
+      "narration": "抱えた話が増えたら、一件ずつ日付順に並べます。口頭で聞いた日、書面の日、受注者が動き出した日を横に置くと、三つの形が見えます。書面が先の件、書面が後になった件、書面がないまま施工した件です。後ろの二つは、経緯を確かめて、要領でどう扱うかを調べます。",
+      "caption": "日付の前後を一列に並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "整理表で見る三つの形",
+        "items": [
+          "書面が先",
+          "書面が後",
+          "書面がない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-received",
+      "start": 936.1,
+      "end": 969.1,
+      "narration": "受注者から口頭で相談を受けた日も残します。国の約款では、申し出は書面で行うと定められ、その書面が監督員に届いた日が、発注者に届いた日の扱いになります。口頭の相談は書面の代わりにはなりませんが、いつ相談があったかは、消さずに残します。後で整えた書面の日付に置き換えてしまうと、回答までに何日かかったのかが分からなくなります。受けた日と書いた日は、二つの欄に分けて残すと混ざりません。",
+      "caption": "受け付けた日を消さない",
+      "visual": {
+        "kind": "points",
+        "heading": "申し出の日付",
+        "items": [
+          "口頭で受けた日",
+          "書面の日付",
+          "回答した日"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c04-shodaku",
+      "start": 969.1,
+      "end": 991.9,
+      "narration": "承諾と指示は、結論の欄で書き分けます。指針の用語の整理では、承諾は設計図書の変更ではありません。指定の方法を変える提案に、承諾で返したときの扱いは、国の資料に当てはめの例が見つかりません。変更の対象にする意思があるかを、返事の前に書面で確かめておくのが安全です。",
+      "caption": "返事の言葉で扱いが変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "承諾と指示を書き分ける",
+        "sheetTitle": "承諾と指示を書き分ける",
+        "rows": [
+          {
+            "label": "承諾",
+            "value": "申し出への同意・設計図書の変更ではない"
+          },
+          {
+            "label": "指示",
+            "value": "内容を示して実施・変更の対象になりうる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 991.9,
+      "end": 1008.8,
+      "narration": "第4章の締めです。連絡以外は書面を前提に分け、緊急の口頭も後で書面にそろえます。日付の前後と、承諾か指示かの区別が、後の支えになります。口頭で聞いたその日に、短いメモを残すことから始められます。",
+      "caption": "第4章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "書面の要る話を分ける",
+          "緊急でも後日の書面",
+          "日付と結論を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1008.8,
+      "end": 1023.2,
+      "narration": "第5章は、協議書を受けた発注者の内側です。返事に時間がかかる理由が分かると、受注者も資料の出し方を組み立てやすくなります。ここでは地方公共団体の発注を念頭に置きます。",
+      "caption": "第5章 発注者の中で起きること",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 発注者の中で起きること",
+        "items": [
+          "判断の順",
+          "予算と手続き"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-sort",
+      "start": 1023.2,
+      "end": 1045.7,
+      "narration": "発注者の担当は、申し出を受けると、まず約款のどこに当たるかを分けます。設計図書の訂正なのか、現場条件の違いなのか、発注者の側の意向で内容を変えるのか、施工できず中止が要るのか。当たる条が違えば、発注者に生じる義務も違います。返事の前に、この仕分けがあります。",
+      "caption": "まず申し出を条文で分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "受けた側の仕分け",
+        "items": [
+          "訂正が要るのか",
+          "条件の違いか",
+          "発注者の意向か",
+          "中止が要るのか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-internal",
+      "start": 1045.7,
+      "end": 1065.7,
+      "narration": "担当者がその場で決められる話ばかりではありません。国の手引きでも、重い判断が要る回答は、事務所の中の見解をそろえたり、上の組織へ相談したりします。確認先が多い案件ほど、回答の予定日を先に伝えると、現場は段取りを組みやすくなります。",
+      "caption": "重要な判断は組織で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "担当者一人で決めない",
+        "items": [
+          "事務所の中で見解をそろえる",
+          "上の組織へ相談する",
+          "回答予定日を伝える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-design",
+      "start": 1065.7,
+      "end": 1090.5,
+      "narration": "原因が設計の考え方にありそうなときは、設計者を交えて、発注者と施工者の三者で話す場があります。国の通知では、設計の意図を現場へ正しく伝える場として整理されています。どの工事でも開くものではありません。設計者を呼ぶ費用と契約は発注者の側が持つので、追加の委託が要るなら手続きも見込みます。",
+      "caption": "設計の意図は三者会議で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "設計者を呼ぶとき",
+        "items": [
+          "発注者",
+          "施工者",
+          "設計者"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c05-shiji",
+      "start": 1090.5,
+      "end": 1110.7,
+      "narration": "契約の変更より先に作業を進めてもらうときは、書面の指示を出します。国の指針では、この指示書に、変更で見込まれる概算の額を書きます。額は参考値で、後の契約の額を縛るものではありません。算定に時間がかかるときは、後で通知すると添えます。",
+      "caption": "指示は書面、先行なら概算額",
+      "visual": {
+        "kind": "points",
+        "heading": "先に作業させる指示",
+        "items": [
+          "書面で出す",
+          "変更見込みの概算額",
+          "概算は参考値"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c05-thirty",
+      "start": 1110.7,
+      "end": 1131.9,
+      "narration": "金額が膨らむと、身構えたくなります。国の地方整備局の指針は、変更の見込額が請負代金の三割を超えたことだけを理由に、設計変更に応じないのはあってはならないとしています。法令の定めではなく国の運用ですが、金額の大きさと、必要かどうかは別に考えます。",
+      "caption": "金額の大きさだけで断らない",
+      "visual": {
+        "kind": "compare",
+        "heading": "変更が大きくなったら",
+        "ngLabel": "誤った扱い",
+        "okLabel": "指針の考え方",
+        "rows": [
+          {
+            "label": "判断",
+            "ng": "率だけで拒む",
+            "ok": "中身を確かめる"
+          },
+          {
+            "label": "根拠",
+            "ng": "担当の感覚",
+            "ok": "必要性と妥当性"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-separate",
+      "start": 1131.9,
+      "end": 1156.7,
+      "narration": "一方で、何でも今の工事に足せるわけではありません。追加の仕事が元の工事の延長といえるのか、別に発注すべきものなのかを確かめます。競争を経ない契約が認められる場合は、法令で限られているからです。指針も、指示を出すときに、別の工事として発注するものではないかを確かめて示すよう求めています。",
+      "caption": "追加の中身が変更か別工事か",
+      "visual": {
+        "kind": "points",
+        "heading": "見極める点",
+        "items": [
+          "元の工事の延長か",
+          "独立した仕事か",
+          "設計図書と指示の記載で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-money",
+      "start": 1156.7,
+      "end": 1177.4,
+      "narration": "代金が増えるなら、財源が要ります。今の予算で足りるか、足りなければ補正予算などで手当てするのか。工期が次の年度にずれ込むなら、予算に定めた繰越しの仕組みを使うことになります。受けた側は返事の前に、こうした予算の手当てが要るかを確かめます。",
+      "caption": "増えた分の財源を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "予算の手当て",
+        "items": [
+          "今の予算で足りるか",
+          "足りなければ補正",
+          "翌年度なら繰越し"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-fukushi",
+      "start": 1177.4,
+      "end": 1197.7,
+      "narration": "年度をまたぐ支払いの約束を新たにする場合は、予算に、債務負担行為として定めておきます。また、議会の議決を経た契約は、変更でもう一度議決が要るかが、自治体の条例で決まります。率や金額の条件は団体ごとに違うので、例規集を確かめてください。",
+      "caption": "年度をまたぐ支払は予算の形が要る",
+      "visual": {
+        "kind": "points",
+        "heading": "年度の壁",
+        "items": [
+          "繰越し",
+          "債務を負う定め",
+          "議会の手続き"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-keiyaku",
+      "start": 1197.7,
+      "end": 1221.5,
+      "narration": "指示書や協議の記録がそろっても、まだ契約は変わっていません。契約書を作る場合は、発注者と受注者の双方が記名押印して、はじめて確定します。電子で結ぶ場合も、法令が定める方法が要ります。指示書は、契約の代わりにはなりません。受注者も、いつ契約の書面が出るのかを確かめておきます。",
+      "caption": "指示書は契約ではない",
+      "visual": {
+        "kind": "points",
+        "heading": "変更契約は書面で",
+        "items": [
+          "指示書",
+          "協議の記録",
+          "双方が記名押印する契約書"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c05-safety",
+      "start": 1221.5,
+      "end": 1240.4,
+      "narration": "運営者は発注者の側で、使われている港の工事を受け持ったとき、船の航路の安全は譲れない条件とし、その範囲で工程を詰めました。協議で案を比べるときも、まず動かせない条件をはっきりさせておくと、調整できる範囲が見えてきます。",
+      "caption": "動かせない条件を先に決める",
+      "visual": {
+        "kind": "points",
+        "heading": "比べる前の土台",
+        "items": [
+          "譲れない条件",
+          "その中で工程を詰める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-safety-apply",
+      "start": 1240.4,
+      "end": 1263.7,
+      "narration": "架空の水路の例なら、水を流し続ける必要があるのか、通行を止められるのか、近くの建物への影響をどこまで避けるのか。そこを先に決めれば、撤去と回避の案を同じ土俵で比べられます。受注者も、その条件を聞いてから案を作り直せます。条件は口頭で済ませず、協議の記録に書き残します。",
+      "caption": "条件が先、案の比べは後",
+      "visual": {
+        "kind": "compare",
+        "heading": "案を比べる順",
+        "ngLabel": "順番が逆",
+        "okLabel": "順番どおり",
+        "rows": [
+          {
+            "label": "出発",
+            "ng": "費用の安い案から",
+            "ok": "守る条件から"
+          },
+          {
+            "label": "見え方",
+            "ng": "調整の範囲が見えない",
+            "ok": "調整できる範囲が見える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1263.7,
+      "end": 1285.4,
+      "narration": "第5章の要点は三つです。申し出が約款のどの定めに当たるかを分けて組織で確かめ、財源と別発注の可能性を点検し、最後は書面の契約で確定する。返事の遅れには、こうした確認が隠れています。受注者は、判断に使える資料を早めに渡すことで、この時間を縮められます。",
+      "caption": "第5章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "条を分けて組織で確認",
+          "予算と別発注を点検",
+          "契約は書面で確定"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1285.4,
+      "end": 1300.2,
+      "narration": "第6章は、複数の工事にまたがる条件です。一つの工事の協議だけでは片づかない話を、誰がまとめるのかを考えます。道路のように工事を区切って発注する場面を思い浮かべてください。",
+      "caption": "第6章 工事をまたぐ条件",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 工事をまたぐ条件",
+        "items": [
+          "一社では決められない",
+          "当初の契約に入れる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-problem",
+      "start": 1300.2,
+      "end": 1322.8,
+      "narration": "仮設の道路を二つの工事で使う。一方の工事で出た土を、もう一方で使う。片方が終わらないと、もう片方が入れない。こうした条件は、どの工事の契約にも書かれていないと、工事どうしの間で、費用の分担や維持の役目があいまいになります。工事をまたいで見られる側が整理します。",
+      "caption": "共用するものは持ち主が曖昧になる",
+      "visual": {
+        "kind": "points",
+        "heading": "またがる条件の例",
+        "items": [
+          "共用する仮設の道",
+          "土の受け渡し",
+          "作業の順番"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-x10-a",
+      "start": 1322.8,
+      "end": 1346.9,
+      "narration": "運営者は発注者の側で、道路を新しくつくる仕事を受け持ち、奥の工事の車両が通る仮設の進入路を、複数の工事で共用しました。工事をまたぐ条件は一つの会社では調整できないので、発注者が整える、という考え方で扱いました。使う側と作る側の両方を見渡せる立場が、調整の役を持つという整理です。",
+      "caption": "運営者の経験　工事をまたぐ仮設の道",
+      "visual": {
+        "kind": "points",
+        "heading": "共用の進入路",
+        "items": [
+          "奥の工事の車両が通る",
+          "複数の工事で使う",
+          "一社では調整しにくい"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-x10-b",
+      "start": 1346.9,
+      "end": 1370.7,
+      "narration": "その進入路は、先に発注する工事の当初の契約に入れて、費用を計上しました。受注者に負担を押しつけないようにするためです。着工してから、誰が作るのかを協議で決めるのではなく、契約の段階で置き場所を決めておく、という判断の形です。協議で後から費用を足すより、前提がはっきりします。",
+      "caption": "進入路の費用は当初の契約に入れた",
+      "visual": {
+        "kind": "compare",
+        "heading": "費用の置き場所",
+        "ngLabel": "任せきり",
+        "okLabel": "当初の契約に入れる",
+        "rows": [
+          {
+            "label": "計上",
+            "ng": "後で相談",
+            "ok": "先の工事の当初契約"
+          },
+          {
+            "label": "負担",
+            "ng": "受注者に残りうる",
+            "ok": "発注者が整える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-judge",
+      "start": 1370.7,
+      "end": 1391.4,
+      "narration": "この考え方を自分の現場に当てはめるなら、まず三つ決めます。どの工事が使うのか。作る費用をどの工事の契約に入れるのか。維持、補修、撤去は誰が担うのか。後の工事の受注者には、使える条件を設計図書に書いて伝えます。使える期間の見通しも添えます。",
+      "caption": "条件は誰の契約に入れるか",
+      "visual": {
+        "kind": "points",
+        "heading": "発注前に決める三つ",
+        "items": [
+          "使う工事",
+          "作る費用を持つ契約",
+          "維持と撤去の担当"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-designated",
+      "start": 1391.4,
+      "end": 1415.4,
+      "narration": "国の地方整備局の指針も、指定仮設にすべき例として、他の工事で使うため完成後も残す仮設、一般の交通に使うもの、関係する役所との協議で制約があるものなどを挙げています。指定にすれば、条件が変わったときの変更の扱いがはっきりします。任意のままにするかどうかは、発注の前に検討します。",
+      "caption": "他工事で使う仮設は指定の候補",
+      "visual": {
+        "kind": "points",
+        "heading": "指定にすべき例",
+        "items": [
+          "他の工事で使うため残すもの",
+          "一般の交通に使うもの",
+          "官公署との協議で制約"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-x9",
+      "start": 1415.4,
+      "end": 1436.1,
+      "narration": "運営者は発注者の側で、複数の工事を同時に受け持ったとき、全体の工程表を作って課内で共有し、工程の会議を毎週開きました。工事どうしの重なりを見て、先に発注する工事を決めました。一件ずつの協議の前に、全体の重なりを見る場を持つ、という形です。",
+      "caption": "運営者の経験　全体の工程を共有する",
+      "visual": {
+        "kind": "points",
+        "heading": "重なりを先に見る",
+        "items": [
+          "全体の工程表",
+          "課内で共有",
+          "毎週の工程会議"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-x11",
+      "start": 1436.1,
+      "end": 1457.1,
+      "narration": "もう一つ、運営者は、トンネルで掘り出した土を盛土に使えるように、工事の順番と時期を合わせました。土の受け渡しは、片方の工事が遅れると、もう片方の条件が変わります。順番を決めた根拠と、相手の工事の名前を、記録に残しておくと協議しやすくなります。",
+      "caption": "運営者の経験　土の受け渡しは順番が鍵",
+      "visual": {
+        "kind": "points",
+        "heading": "掘る土と盛る土",
+        "items": [
+          "トンネルで掘った土",
+          "盛土の材料に使う",
+          "順番と時期を合わせる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-condition",
+      "start": 1457.1,
+      "end": 1484.6,
+      "narration": "条件は設計図書に書くほど、後の協議が楽になります。書いた条件と現場が違えば、第18条の現場条件の不一致として扱えます。書いていない事柄で、予想できないほどの特別な状態が出たときは、第18条の中の、別の項目で考えます。どちらも、当初に何を想定したかが出発点です。想定の根拠になった調査の資料も、引き継げる形で残します。",
+      "caption": "条件を書くと後の協議が楽",
+      "visual": {
+        "kind": "sheet",
+        "heading": "第18条のどこで扱うか",
+        "sheetTitle": "第18条のどこで扱うか",
+        "rows": [
+          {
+            "label": "明示した条件と違う",
+            "value": "現場条件の不一致"
+          },
+          {
+            "label": "明示していない特別な状態",
+            "value": "予期できない状態"
+          },
+          {
+            "label": "出発点",
+            "value": "当初に何を想定したか"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1484.6,
+      "end": 1504.4,
+      "narration": "第6章の要点です。複数の工事にまたがる条件は、発注者が全体を見て整え、費用と役割を当初の契約と設計図書に書いておきます。受注者は、共用の条件に気づいたら早めに知らせます。一つの工事の協議で決めた内容は、関係する工事にも伝えます。",
+      "caption": "第6章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "またぐ条件は発注者が整理",
+          "費用と役割を当初に決める",
+          "順番の根拠を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1504.4,
+      "end": 1518.8,
+      "narration": "第7章は、変更の契約、着手、支払の順番です。書類を一通ずつ見ると整っていても、日付を並べると抜けが見えることがあります。水路の例の撤去工事を頭に置いて聞いてください。",
+      "caption": "第7章 変更契約と着手・支払の順番",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 変更契約と支払の順番",
+        "items": [
+          "日付の表",
+          "検査と請求"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-dates",
+      "start": 1518.8,
+      "end": 1538.8,
+      "narration": "指示書の日、着手の日、協議の記録の日、変更契約の日、完成の通知、検査の合格、請求、支払。この八つを時間の順に並べます。日付が逆になっている行、空欄の行、書類の名前が違う行を探します。日付は、記憶ではなく書類に記された日を写します。",
+      "caption": "八つの日付を一本の表に",
+      "visual": {
+        "kind": "points",
+        "heading": "並べる日付",
+        "items": [
+          "指示と着手",
+          "協議の記録と契約変更",
+          "完成通知と検査",
+          "請求と支払"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-timing",
+      "start": 1538.8,
+      "end": 1564.2,
+      "narration": "国の通達を引いた指針では、契約の変更は、必要が生じた都度に行うのが原則で、軽微な設計変更に伴うものは工期の末でよいとされています。軽微の線は、国の資料には定義が見当たりません。いずれの場合も、支払より後になってはいけません。まとめて結ぶつもりなら、軽微に当たるかを団体の要領で先に確かめます。",
+      "caption": "契約の変更は都度が原則",
+      "visual": {
+        "kind": "sheet",
+        "heading": "結び直す時期",
+        "sheetTitle": "結び直す時期",
+        "rows": [
+          {
+            "label": "原則",
+            "value": "必要が生じた都度"
+          },
+          {
+            "label": "軽微な変更",
+            "value": "工期の末でよい"
+          },
+          {
+            "label": "共通",
+            "value": "支払より前"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-case-ex",
+      "start": 1564.2,
+      "end": 1588,
+      "narration": "架空の例です。追加の撤去に着手した日が、指示書の日より前で、変更契約の欄が空欄のまま、支払だけが済んでいる。この表を見たら、着手前に書面の指示か回答があったのか、緊急の措置に当たるのかを確かめます。空欄の理由も探します。この並びだけで違反と決めるのではなく、記録を集めます。",
+      "caption": "架空の例　指示より先の着手",
+      "visual": {
+        "kind": "sheet",
+        "heading": "日付が逆の例",
+        "sheetTitle": "日付が逆の例",
+        "rows": [
+          {
+            "label": "着手",
+            "value": "先"
+          },
+          {
+            "label": "指示書",
+            "value": "後"
+          },
+          {
+            "label": "変更契約",
+            "value": "空欄"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-next-doc",
+      "start": 1588,
+      "end": 1612.5,
+      "narration": "表は結論を出す道具ではありません。次に開く書類を教える道具です。指示より前の着手なら、そのあいだの記録を探します。契約の欄が空なら、何を根拠に払ったのかを確かめます。請求が検査の合格より前なら、金額が確定していたかを調べます。開いた書類で埋まらない欄が、担当に確認する点になります。",
+      "caption": "判定ではなく次に開く書類",
+      "visual": {
+        "kind": "points",
+        "heading": "表の読み方",
+        "items": [
+          "着手が指示より前なら記録を探す",
+          "契約欄が空なら支払の根拠",
+          "請求が検査前なら確定を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-board",
+      "start": 1612.5,
+      "end": 1638,
+      "narration": "過去の会計検査院の報告には、独立行政法人の工事で、設計変更の増額分の契約変更を結ばず、別の少額の契約に分けて支払った例があります。指摘されたのは、増額が分かった後も変更契約を結ばず、実際と違う書類で支払ったことです。自治体の規定にそのまま当てはまるわけではありませんが、避けたい形が分かります。",
+      "caption": "過去の指摘　契約変更のない支払",
+      "visual": {
+        "kind": "points",
+        "heading": "検査報告の型",
+        "items": [
+          "変更契約を結ばない",
+          "別の書類で支払う",
+          "少額の契約に分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-split",
+      "start": 1638,
+      "end": 1661.8,
+      "narration": "追加分を、少額で契約できる枠に収まるように小分けにすれば早い、と考えたくなるかもしれません。けれども、それは書類の形を飾るだけで、変更の契約の代わりにはなりません。追加の中身を元の契約でどう扱うかを、規則に沿って決めます。分けて処理すると、後から経緯を説明できなくなります。",
+      "caption": "分けても変更契約の代わりにならない",
+      "visual": {
+        "kind": "compare",
+        "heading": "支払の根拠",
+        "ngLabel": "分割した別契約",
+        "okLabel": "変更契約",
+        "rows": [
+          {
+            "label": "中身",
+            "ng": "元の工事の増額",
+            "ok": "元の契約の見直し"
+          },
+          {
+            "label": "書面",
+            "ng": "別工事の形",
+            "ok": "変更の契約書"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-inspect",
+      "start": 1661.8,
+      "end": 1682.6,
+      "narration": "完成の後は、通知、検査、請求、支払の順です。国の標準約款の例では、完成の通知を受けて十四日以内に検査を終え、請求を受けてから四十日以内に支払います。日数は団体の契約書で確かめます。変更した中身は、契約書と設計書にそろえてから検査に臨みます。",
+      "caption": "検査、請求、支払の順",
+      "visual": {
+        "kind": "points",
+        "heading": "完成の後",
+        "items": [
+          "完成の通知と検査",
+          "合格の後に請求",
+          "請求の後に支払"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-year",
+      "start": 1682.6,
+      "end": 1710.2,
+      "narration": "支払の年度も確認します。工事の費用は、法令上、履行のあった日の属する年度の歳出になります。何をもって履行の日とみるかは、自治体の会計規則などで扱いを確かめます。自治体の出納は、翌年度の5月31日に閉じると、法律で定められています。年度の末に変更が重なる工事は、早めに担当と相談します。工期が次の年度にかかる見込みは、分かった時点で伝えます。",
+      "caption": "支払の年度は履行の日が軸",
+      "visual": {
+        "kind": "points",
+        "heading": "年度の区切り",
+        "items": [
+          "工事の費用は履行の年度",
+          "出納の締め切り",
+          "自分の団体の規則"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c07-sub",
+      "start": 1710.2,
+      "end": 1730.5,
+      "narration": "受注者は、協力会社との契約にも目を配ります。追加や数量の変更で契約の内容が変わるときは、着工の前に内容を書面にして、相互に交わすことが建設業法で求められています。発注者との金額がまだ固まらないことを理由に、後回しにしないようにします。",
+      "caption": "協力会社との変更も先送りしない",
+      "visual": {
+        "kind": "points",
+        "heading": "下の契約もそろえる",
+        "items": [
+          "内容の変更",
+          "着工前に書面",
+          "相互に交付"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1730.5,
+      "end": 1746.7,
+      "narration": "第7章をまとめます。指示の書面が着手より先、契約の変更が支払より先、検査の合格が請求より先。この順を日付の表で確かめると、抜けに気づけます。工事の途中で一度、並べてみるのがおすすめです。",
+      "caption": "第7章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "指示の前に着手しない",
+          "支払の前に契約変更",
+          "検査と請求の順を守る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1746.7,
+      "end": 1770.5,
+      "narration": "第8章は、最後の変更の点検です。ここでいう精算とは、実際の施工に合わせて、数量と金額を最後にそろえる作業のことです。順番では、第7章で見た最後の変更契約を結ぶ前の作業です。検査に臨む前に済ませます。指示や協議が積み重なった工事ほど、突き合わせの手間をかける値打ちがあります。",
+      "caption": "第8章 精算で拾い漏れを防ぐ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 精算で拾い漏れを防ぐ",
+        "items": [
+          "打合せ簿と設計書",
+          "数量の実績"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-list",
+      "start": 1770.5,
+      "end": 1790.8,
+      "narration": "まず、打合せ簿と呼ばれる、指示や協議を残した書類を一覧にします。番号と日付、区分、内容、数量の増減。回答の欄が空いている協議は、区分のほかに、回答がないと分かる印を付けます。この区分の列が、設計書に入れるかどうかの分かれ目になります。",
+      "caption": "打合せ簿を一覧にする",
+      "visual": {
+        "kind": "sheet",
+        "heading": "四つの列",
+        "sheetTitle": "四つの列",
+        "rows": [
+          {
+            "label": "番号と日付",
+            "value": "いつ"
+          },
+          {
+            "label": "区分",
+            "value": "指示や協議"
+          },
+          {
+            "label": "内容",
+            "value": "何を"
+          },
+          {
+            "label": "数量",
+            "value": "増減の向き"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-include",
+      "start": 1790.8,
+      "end": 1811.5,
+      "narration": "国の共通仕様書は、設計図書の変更を、発注者が指示した内容と、変更の対象と認めた協議に基づくものとしています。回答のない協議は入れず、まず回答を確かめます。承諾や連絡は、設計書に無くて正しい行です。無いことだけで、漏れと決めないでください。",
+      "caption": "根拠は指示と認めた協議",
+      "visual": {
+        "kind": "sheet",
+        "heading": "何が項目の根拠か",
+        "sheetTitle": "何が項目の根拠か",
+        "rows": [
+          {
+            "label": "入れる",
+            "value": "指示の内容"
+          },
+          {
+            "label": "入れる",
+            "value": "変更を認めた協議"
+          },
+          {
+            "label": "入れない",
+            "value": "回答のない協議"
+          },
+          {
+            "label": "入れない",
+            "value": "承諾と連絡"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-match",
+      "start": 1811.5,
+      "end": 1830.8,
+      "narration": "次に、打合せ簿の一行と、変更の設計書の一項目を、一対一で結びます。打合せ簿の側から設計書を探し、設計書の側から根拠を探す。両側から引くと、片側からでは見えない抜けが出てきます。変更の数量計算書と、変更の根拠も横に置きます。",
+      "caption": "一行と一項目を対応させる",
+      "visual": {
+        "kind": "points",
+        "heading": "突合表の引き方",
+        "items": [
+          "打合せ簿の行",
+          "設計書の項目",
+          "線で結んで確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-three",
+      "start": 1830.8,
+      "end": 1850.6,
+      "narration": "結べなかったところは、三つの型に分かれます。指示があるのに項目がない漏れ。一つの指示が二つの項目に入った二重。打合せ簿に行がない項目や、回答のない協議を根拠にした項目が、根拠なしです。漏れは増額だけでなく、減額の指示も対象です。",
+      "caption": "誤りは三つの型",
+      "visual": {
+        "kind": "points",
+        "heading": "結んで分かる型",
+        "items": [
+          "漏れ",
+          "二重",
+          "根拠なし"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-total",
+      "start": 1850.6,
+      "end": 1873.7,
+      "narration": "仕分けが済んだら、変更の合計を二つの道で出します。設計書の合計から二重と根拠なしを引いて漏れを足す道と、打合せ簿の根拠がある行を積み上げる道です。二つの道で同じ数量と単価を使っているのに合わなければ、仕分けか、増減の符号を見直します。一つの道だけだと、仕分けの誤りがそのまま合計に入ります。",
+      "caption": "合計は二つの道で検算",
+      "visual": {
+        "kind": "sheet",
+        "heading": "金額の確かめ方",
+        "sheetTitle": "金額の確かめ方",
+        "rows": [
+          {
+            "label": "道1",
+            "value": "設計書の合計から二重・根拠なしを引き、漏れを足す"
+          },
+          {
+            "label": "道2",
+            "value": "根拠のある行を積み上げる"
+          },
+          {
+            "label": "確認",
+            "value": "二つが一致するか"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-estimate",
+      "start": 1873.7,
+      "end": 1894.7,
+      "narration": "先に出した指示の概算額と、最後の設計書の額が違っても、それだけで誤りにはなりません。概算額は参考値だからです。点検するのは、項目の過不足と合計の計算です。差が大きいときは、算出したときの条件の記録をさかのぼって、理由を説明できるようにします。",
+      "caption": "概算額との違いは理由を確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "一致しなくてよい",
+        "sheetTitle": "一致しなくてよい",
+        "rows": [
+          {
+            "label": "先行指示の概算額",
+            "value": "参考値"
+          },
+          {
+            "label": "差の理由",
+            "value": "算出条件の記録で確認"
+          },
+          {
+            "label": "点検",
+            "value": "項目の過不足と合計の計算"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-qty",
+      "start": 1894.7,
+      "end": 1920.2,
+      "narration": "数量は、出来上がった形と寸法を測って出した数量とも照らします。国の仕様書では、工事の完成までに、その数量を出して提出します。変更の数量計算書と食い違っていないか、打合せ簿と設計書を突き合わせた表に、列を一つ足して確かめると、見落としが減ります。測量や写真の記録は、掘削で元の形が無くなる前と、埋戻しで隠れる前にそろえます。",
+      "caption": "数量は実測の数量と合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "数量の裏付け",
+        "items": [
+          "出来上がりを測る",
+          "数量の計算書",
+          "食い違いの理由"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c08-temp",
+      "start": 1920.2,
+      "end": 1945.2,
+      "narration": "概算の数量で発注した仮設も、精算の対象を見落としやすいところです。当初の概算と実績を同じ単位で並べ、差と割合を出します。実績は、施工の写真、測量の成果、資材の納入記録などから拾います。差があるだけでは結論にせず、理由を調べます。任意の仮設は記録が薄くなりがちなので、取り方を先に決めます。",
+      "caption": "概算数量の仮設は実績と並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "仮設の数量の差",
+        "items": [
+          "概算の数量",
+          "実績の数量",
+          "差の理由"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx"
+    },
+    {
+      "sceneId": "c08-reason",
+      "start": 1945.2,
+      "end": 1965.4,
+      "narration": "差の理由は、大きく二つです。想定した条件と現地が違ったのなら、任意の仮設でも変更の対象になります。受注者が工法を工夫しただけなら、原則として変更しません。記録からどちらとも言えないときは、結論を急がず、受注者に説明と資料を求めます。",
+      "caption": "差の理由で扱いが分かれる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "差の読み分け",
+        "sheetTitle": "差の読み分け",
+        "rows": [
+          {
+            "label": "条件が違った",
+            "value": "任意でも対象"
+          },
+          {
+            "label": "工法を工夫した",
+            "value": "原則は対象外"
+          },
+          {
+            "label": "分けられない",
+            "value": "説明と資料を求める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx"
+    },
+    {
+      "sceneId": "c08-board",
+      "start": 1965.4,
+      "end": 1987.3,
+      "narration": "会計検査院の過去の報告には、国有林の治山工事で、大型の土のうを六百袋と見込んで、実際は十三袋だったのに、設計変更をしなかった例があります。任意の仮設は変更の対象外だ、という思い込みが原因とされました。他の項目の不足も含めて、金額は計算し直されています。",
+      "caption": "過去の指摘　任意だから変更しない",
+      "visual": {
+        "kind": "points",
+        "heading": "差が大きくても未変更",
+        "items": [
+          "概算の土のう六百袋",
+          "実際は十三袋",
+          "任意だから対象外と誤認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1987.3,
+      "end": 2007.3,
+      "narration": "第8章の要点です。指示と認めた協議を設計書と一つずつ結び、合計は二通りで確かめる。数量の差は、増えた場合も減った場合も、理由を調べてから扱いを決めます。この点検は工事の終盤にまとめず、変更が出るたびに少しずつ進めると楽になります。",
+      "caption": "第8章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第8章の要点",
+        "items": [
+          "打合せ簿と一項目ずつ照合",
+          "合計は二通り",
+          "数量の差は理由を調べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 2007.3,
+      "end": 2020.7,
+      "narration": "第9章は、通しの確認です。五つの問いを出します。少し間を置くので、自分の言葉で答えてから、解説を聞いてください。外れた問いは、その章に戻れば聞き直せます。",
+      "caption": "第9章 通しの確認と次の行動",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 通しの確認",
+        "items": [
+          "五つの問い",
+          "次の一歩"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 2020.7,
+      "end": 2032.6,
+      "narration": "問いの一です。架空の例の水路で、図面にない基礎が出ました。受注者は、壊す前に、まず何をするでしょうか。",
+      "caption": "問い一　最初の動き",
+      "visual": {
+        "kind": "points",
+        "heading": "問い一",
+        "items": [
+          "現場に図面と違う基礎",
+          "撤去の前にすること"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a1",
+      "start": 2032.6,
+      "end": 2046.5,
+      "narration": "監督員へすぐ知らせて確認を求め、触る前の状態を写真と測量で残します。監督員は立会いで調べます。忘れた方は第2章へ。通知が遅れるほど、後の手続きも後ろへずれます。",
+      "caption": "答え　知らせて状態を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "答え一",
+        "items": [
+          "監督員へ通知",
+          "触る前を記録",
+          "立会いで確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 2046.5,
+      "end": 2057.9,
+      "narration": "問いの二です。打合せの記録に、了解、とだけ書かれています。このままで足りないのは、何でしょうか。",
+      "caption": "問い二　返事の形",
+      "visual": {
+        "kind": "points",
+        "heading": "問い二",
+        "items": [
+          "打合せの記録",
+          "「了解」とだけ記載",
+          "このままで何が足りないか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a2",
+      "start": 2057.9,
+      "end": 2071.5,
+      "narration": "指示なのか承諾なのか、設計変更の対象にするのか、誰が言い出したのかが読み取れません。言葉を分けて、書面にそろえます。第4章の仕分けの欄を思い出してください。",
+      "caption": "答え　結論の区分と扱い",
+      "visual": {
+        "kind": "points",
+        "heading": "答え二",
+        "items": [
+          "指示か承諾か",
+          "設計変更の対象か",
+          "誰が言い出したか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 2071.5,
+      "end": 2083.7,
+      "narration": "問いの三です。指示書は出ていて、工事も終わりました。契約の変更はまだです。このまま支払ってよいでしょうか。",
+      "caption": "問い三　指示書だけで足りるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い三",
+        "items": [
+          "指示書は出ている",
+          "変更契約はまだ",
+          "支払ってよいか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a3",
+      "start": 2083.7,
+      "end": 2099.3,
+      "narration": "よくありません。指示書は契約ではないので、変更契約を書面で結び、それに基づいて支払います。第7章の日付の表で確かめてください。分割した別の契約で処理するのも、代わりにはなりません。",
+      "caption": "答え　契約の変更が先",
+      "visual": {
+        "kind": "points",
+        "heading": "答え三",
+        "items": [
+          "指示書は契約でない",
+          "変更契約を結ぶ",
+          "支払はその後"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 2099.3,
+      "end": 2112.1,
+      "narration": "問いの四です。任意の仮設で、実績の数量が概算より大幅に少なくなりました。任意だから変更しない、で済むでしょうか。",
+      "caption": "問い四　任意の仮設の差",
+      "visual": {
+        "kind": "points",
+        "heading": "問い四",
+        "items": [
+          "任意の仮設",
+          "実績が大きく減少",
+          "変更しないでよいか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a4",
+      "start": 2112.1,
+      "end": 2130.2,
+      "narration": "済むとは限りません。想定した条件と現地が違っていたなら、任意でも対象です。受注者の工夫なのかを、記録で切り分けます。工法を変える提案に承諾を返していたなら、その文書の中身と、現地の違いを示す資料を見比べます。",
+      "caption": "答え　理由を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "答え四",
+        "items": [
+          "条件の違いなら対象",
+          "工夫なら原則対象外",
+          "記録で切り分け"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx"
+    },
+    {
+      "sceneId": "c09-q5",
+      "start": 2130.2,
+      "end": 2143.1,
+      "narration": "問いの五です。打合せ簿に指示があるのに、変更の設計書に項目がありません。この型を何と呼び、どう見つけたでしょうか。",
+      "caption": "問い五　最後の点検",
+      "visual": {
+        "kind": "points",
+        "heading": "問い五",
+        "items": [
+          "打合せ簿にある指示",
+          "設計書に項目がない",
+          "何と呼ぶか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a5",
+      "start": 2143.1,
+      "end": 2156.1,
+      "narration": "漏れです。打合せ簿の側から項目を探し、結べない行を拾いました。減額の指示も同じ扱いです。合計は二通りで検算します。二重と根拠なしも、同じ表で拾います。",
+      "caption": "答え　漏れ。両側から結ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え五",
+        "items": [
+          "漏れ",
+          "打合せ簿から設計書へ",
+          "合計を二通り"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "sceneId": "c09-flow",
+      "start": 2156.1,
+      "end": 2180.9,
+      "narration": "全体を一本にします。違いを知らせて事実を確かめる。協議書で事実、根拠、案、影響を示す。書面で指示し、最終の変更契約の前に打合せ簿と設計書を突き合わせます。そのうえで契約を結び直し、検査と支払へ進みます。段ごとの記録が、次の段の根拠になります。途中の段を飛ばすと、後の段で説明が苦しくなります。",
+      "caption": "確認から支払までの流れ",
+      "visual": {
+        "kind": "points",
+        "heading": "一本の流れ",
+        "items": [
+          "確認と協議",
+          "指示と突合",
+          "変更契約",
+          "検査と支払"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c09-next",
+      "start": 2180.9,
+      "end": 2199.7,
+      "narration": "次の行動は一つです。いま抱えている話を一件選び、口頭で聞いた日、書面の日、着手の日、指示か協議かの区分を横に並べてください。空いた欄が見えたら、そこが次に確認する相手と書類です。一件でできたら、ほかの話にも広げます。",
+      "caption": "次は抱えている一件を表にする",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "口頭の話を一件選ぶ",
+          "日付と区分を書く",
+          "抜けた書面を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2199.7,
+      "end": 2217.6,
+      "narration": "協議を成り立たせる記録の残し方と、申し出を受けた発注者の進め方は、原価と設計変更の記事にまとめています。概要欄のリンクから、手元の工事の書類と並べて確かめてください。書き方に迷ったときの確認用にも使えます。",
+      "caption": "詳しくは原価と設計変更の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "記録の残し方",
+          "受けた側の進め方",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    }
+  ]
+}
