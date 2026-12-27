@@ -27,6 +27,22 @@ const CIVIL_1 = { text: '1級', color: 'civil-construction-1' } as const;
 const CIVIL_2 = { text: '2級', color: 'civil-construction-2' } as const;
 
 export const TILE_SPECS: Readonly<Record<string, TileSpec>> = {
+  // 行政書士の科目別テキストと解き方
+  'administrative-scrivener/textbook-foundation': { kind: 'mark', icon: 'book', label: '基礎法学', sub: '条文の読み方' },
+  'administrative-scrivener/textbook-constitution': { kind: 'mark', icon: 'law', label: '憲法', sub: '人権と統治' },
+  'administrative-scrivener/textbook-administration': { kind: 'mark', icon: 'plan', label: '行政法', sub: '総論' },
+  'administrative-scrivener/textbook-procedure': { kind: 'mark', icon: 'procedure', label: '行政手続法', sub: '申請と処分' },
+  'administrative-scrivener/textbook-review': { kind: 'mark', icon: 'select', label: '不服審査', sub: '審査請求' },
+  'administrative-scrivener/textbook-litigation': { kind: 'mark', icon: 'law', label: '行政訴訟', sub: '取消訴訟' },
+  'administrative-scrivener/textbook-local': { kind: 'mark', icon: 'town', label: '地方自治', sub: '国家賠償' },
+  'administrative-scrivener/textbook-civil': { kind: 'mark', icon: 'people', label: '民法', sub: '総則と物権' },
+  'administrative-scrivener/textbook-obligations': { kind: 'mark', icon: 'partnership', label: '民法', sub: '債権と家族法' },
+  'administrative-scrivener/textbook-company': { kind: 'mark', icon: 'consultant', label: '商法', sub: '会社法' }, // qualification-ssot: allow 商法と会社法は資格名ではなく行政書士試験の科目名
+  'administrative-scrivener/textbook-society': { kind: 'mark', icon: 'economy', label: '一般知識', sub: '政治と経済' },
+  'administrative-scrivener/textbook-knowledge': { kind: 'mark', icon: 'information', label: '基礎知識', sub: '情報と文章' },
+  'administrative-scrivener/textbook-multiple': { kind: 'mark', icon: 'select', label: '多肢選択式', sub: '解き方' },
+  'administrative-scrivener/textbook-writing': { kind: 'mark', icon: 'write', label: '記述式', sub: '答案の書き方' },
+
   // 難易度・合格率
   'civil-construction-1/guide-difficulty': { kind: 'rate', rows: [{ exam: 'civil-construction-1', stage: 'first', label: '1次' }, { exam: 'civil-construction-1', stage: 'second', label: '2次' }] }, // qualification-ssot: allow 図の中の級・段階の短い字
   'building-construction/guide-niji-difficulty': { kind: 'rate', head: '2次合格率', rows: [{ exam: 'building-construction-1', stage: 'second', label: '1級' }, { exam: 'building-construction-2', stage: 'second', label: '2級' }] }, // qualification-ssot: allow 図の中の級・段階の短い字
