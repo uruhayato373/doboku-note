@@ -1,7 +1,7 @@
 ---
 name: ig-muse-queue
 category: social
-description: Instagram の投稿をMuseのキューに置くまでを行う（構成・キャプション・post.json、Codexへの画像・動画の依頼、Driveへの配置、投稿済みの記録）。Use when user asks to [Instagram に投稿, IG 投稿の準備, ストーリーズを作って, Muse のキュー, 投稿済みにして, /ig-muse-queue].
+description: Instagram の投稿を作って保管し、出すと決めたものを Muse のキューに置く（構成・キャプション・post.json、Codexへの画像・動画の依頼、Driveへの配置、日時を付ける、投稿済みの記録）。Use when user asks to [Instagram に投稿, IG 投稿の準備, ストーリーズを作って, Muse のキュー, 投稿済みにして, /ig-muse-queue].
 domain: sns
 ---
 

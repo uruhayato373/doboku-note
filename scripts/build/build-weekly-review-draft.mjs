@@ -47,6 +47,7 @@ import { renderCoverageSection, renderSnsInflowSection, renderYoutubeWeekSection
 import { youtubePublications } from '../lib/registry-youtube-view.mjs';
 import { loadPlanAudit } from '../lib/youtube-longform-plan.mjs';
 import { pickYoutubeWeek, renderYoutubeResultsSection, stockCandidates, YOUTUBE_SECTION } from '../lib/youtube-week-results.mjs';
+import { loadChannelStock, renderStockSection, STOCK_SECTION } from '../lib/channel-stock.mjs';
 
 const TAG = '[weekly-review-draft]';
 const args = parseCliArgs({ week: { type: 'string' }, print: { type: 'boolean' }, check: { type: 'boolean' } });
@@ -204,7 +205,7 @@ const ytResults = tryRead(() => {
   const titles = new Map(youtubePublications(REPO_ROOT).map((p) => [p.id, p.title]));
   const stock = tryRead(() => {
     const { plan, publications } = loadPlanAudit(REPO_ROOT, todayJst());
-    return stockCandidates({ publications, entries: plan.entries, calendar: readDataset(REPO_ROOT, 'config.exam-calendar'), today: todayJst() });
+    return stockCandidates({ publications, entries: plan.entries, slots: plan.slots, calendar: readDataset(REPO_ROOT, 'config.exam-calendar'), today: todayJst() });
   }).value;
   return renderYoutubeResultsSection(at(current), at(previous), {
     stock,
@@ -215,6 +216,9 @@ const ytResults = tryRead(() => {
   });
 });
 md.push(...(ytResults.error ? unreadable(YOUTUBE_SECTION, ytResults.error) : ytResults.value));
+// 保管と予約（全チャネル）。作る作業は保管まで。今週出すものをここで決める
+const stockAll = tryRead(() => renderStockSection(loadChannelStock(REPO_ROOT)));
+md.push(...(stockAll.error ? unreadable(STOCK_SECTION, stockAll.error) : stockAll.value));
 const coverageFile = datasetPath('analysis.monetization-report');
 const coverage = tryRead(() => ({ report: readDatasetIf(REPO_ROOT, 'analysis.monetization-report'), trafficEnd: readLatest(REPO_ROOT, 'analysis.monetization-coverage')?.data?.meta?.trafficWindow?.end ?? null }));
 md.push(...(coverage.error ? unreadable('収益カバレッジ ダッシュボード', coverage.error) : renderCoverageSection(coverage.value.report, { file: coverageFile, trafficEnd: coverage.value.trafficEnd, windowEnd: windowPeriod.endDate })));

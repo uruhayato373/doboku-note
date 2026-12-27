@@ -4,9 +4,10 @@
  * 対象は公開台帳（content/registry/publications/instagram）のリールの行と muse-queue の post.json。
  * 旧 video-pack のリール 224 本は 2026-11-01 に撤去したので対象にしない（それを期待する検査は常に赤になる）。
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
+import { readJson } from './json-io.mjs';
 
 const PROFILE_CTA = 'プロフィールのリンク';
 /** 台帳でまだ投稿していない（＝キューに置いてよい）状態。scheduled・published をキューに置くと二重投稿になる */
@@ -56,7 +57,21 @@ export function checkInstagramReels(root, publications, { media = false, probe =
   return { errors, reels: rows.length, mediaInspected };
 }
 
-/** posts は [{ folder, post }]。二重投稿になる置き方と、証拠の無い投稿済みを止める */
+export const MUSE_QUEUE_DIR = 'content/sns/instagram/muse-queue';
+
+/** muse-queue の post.json を全部読む（`_` で始まる作りかけのフォルダは読まない）。[{ folder, post }] */
+export function loadMusePosts(root) {
+  return readdirSync(join(root, MUSE_QUEUE_DIR), { withFileTypes: true })
+    .filter((d) => d.isDirectory() && !d.name.startsWith('_') && existsSync(join(root, MUSE_QUEUE_DIR, d.name, 'post.json')))
+    .map((d) => ({ folder: d.name, post: readJson(root, `${MUSE_QUEUE_DIR}/${d.name}/post.json`) }))
+    .sort((a, b) => a.folder.localeCompare(b.folder));
+}
+
+/**
+ * posts は [{ folder, post }]。二重投稿になる置き方と、証拠の無い投稿済みを止める。
+ * status は stock（完成して保管中・日時なし・Muse は拾わない）→ queued（出すと決めて日時を付けた・Muse の投稿待ち）→ posted。
+ * 作るのは stock まで。日時を付けて queued にするのは予約の作業（.claude/knowledge/reference/make-and-schedule.md）
+ */
 export function checkMuseQueue(posts, publications) {
   const errors = [];
   const queued = new Map();
@@ -66,14 +81,17 @@ export function checkMuseQueue(posts, publications) {
       if (!post.posted?.at || !post.posted?.permalink) fail('posted なのに日時か permalink が無い');
       continue;
     }
-    if (post.status !== 'queued') { fail(`status が queued・posted でない: ${post.status}`); continue; }
-    if (post.posted) fail('queued なのに posted の記録がある');
+    if (!['stock', 'queued'].includes(post.status)) { fail(`status が stock・queued・posted でない: ${post.status}`); continue; }
+    if (post.posted) fail(`${post.status} なのに posted の記録がある`);
+    if (post.status === 'stock' && post.plannedAt) fail('stock なのに plannedAt がある（日時を付けるのは予約の作業。付けたら queued にする）');
+    if (post.status === 'stock' && !post.media?.files?.length) fail('stock なのに素材が無い（作りかけは _ で始まるフォルダに置く）');
+    if (post.status === 'queued' && !post.plannedAt) fail('queued なのに plannedAt が無い');
     if (!post.registryId) continue;
     if (queued.has(post.registryId)) fail(`同じ公開 ID を ${queued.get(post.registryId)} も待っている`);
     queued.set(post.registryId, folder);
     const row = publications.find((p) => p.id === post.registryId);
     if (!row) fail(`台帳に行が無い: ${post.registryId}`);
-    else if (!QUEUEABLE.has(row.status)) fail(`台帳が ${row.status} の作品を投稿待ちにしている（二重投稿になる）`);
+    else if (!QUEUEABLE.has(row.status)) fail(`台帳が ${row.status} の作品を${post.status === 'stock' ? '保管' : '投稿待ち'}にしている（二重投稿になる）`);
   }
   return errors;
 }

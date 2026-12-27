@@ -100,7 +100,7 @@ test('実台帳の枠は違反が無く、YouTube の枠へ結ばれている', 
   assert.ok(x.planned <= x.capacity && instagram.planned <= instagram.capacity);
   const ids = new Set(plan.slots.map((s) => s.id));
   for (const s of [...plan.channels.x.slots, ...plan.channels.instagram.slots]) for (const id of s.parents) assert.ok(ids.has(id), id);
-  assert.equal(loadChannelPlan(root).schemaVersion, 3);
+  assert.equal(loadChannelPlan(root).schemaVersion, 4);
 });
 test('集客の枠の販売・本数を超える販売の上限を型で拒否する', () => {
   const p = readDataset(root, 'config.channel-annual-plan');
