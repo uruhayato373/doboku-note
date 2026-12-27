@@ -479,7 +479,8 @@ export function nextStage(f) {
   if (!f.rendered) return 'render';
   if (f.review === 'fail') return 'review-failed';
   if (f.review !== 'pass') return 'review';
-  return 'ready-for-approval';
+  // 完成したが、運営者が出すと決めていない（2026-12-27）
+  return f.released === false ? 'stock' : 'ready-for-approval';
 }
 
 /**

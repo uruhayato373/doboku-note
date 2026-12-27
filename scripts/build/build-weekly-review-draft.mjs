@@ -45,7 +45,8 @@ import { renderSearchReviewSection, SEARCH_SECTION } from '../lib/search-review-
 import { lastChangeOfPage } from '../lib/page-last-change.mjs';
 import { renderCoverageSection, renderSnsInflowSection, renderYoutubeWeekSection } from '../lib/weekly-draft-sections.mjs';
 import { youtubePublications } from '../lib/registry-youtube-view.mjs';
-import { pickYoutubeWeek, renderYoutubeResultsSection, YOUTUBE_SECTION } from '../lib/youtube-week-results.mjs';
+import { loadPlanAudit } from '../lib/youtube-longform-plan.mjs';
+import { pickYoutubeWeek, renderYoutubeResultsSection, stockCandidates, YOUTUBE_SECTION } from '../lib/youtube-week-results.mjs';
 
 const TAG = '[weekly-review-draft]';
 const args = parseCliArgs({ week: { type: 'string' }, print: { type: 'boolean' }, check: { type: 'boolean' } });
@@ -201,7 +202,12 @@ const ytResults = tryRead(() => {
   const at = (date) => (date ? { date, record: readDataset(REPO_ROOT, 'youtube.analytics', { values: { date } }) } : null);
   const { current, previous } = pickYoutubeWeek(dates, period);
   const titles = new Map(youtubePublications(REPO_ROOT).map((p) => [p.id, p.title]));
+  const stock = tryRead(() => {
+    const { plan, publications } = loadPlanAudit(REPO_ROOT, todayJst());
+    return stockCandidates({ publications, entries: plan.entries, calendar: readDataset(REPO_ROOT, 'config.exam-calendar'), today: todayJst() });
+  }).value;
   return renderYoutubeResultsSection(at(current), at(previous), {
+    stock,
     latestDate: dates[0] ?? null,
     labelOf: (exam) => qualificationShortLabel(REGISTRY, exam) ?? exam,
     rank: (exam) => qualificationRank(REGISTRY, exam),

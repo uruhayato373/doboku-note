@@ -123,7 +123,7 @@ export function shortsSlotFill(plan, designs, publications = []) {
 /**
  * 全件の照合。
  * @param input plan・publications（改訂を除く）・revisions・formats・calendar・exists・hasTarget・shortDesigns
- *   hasTarget(kind, id) は CTA の宛先が実在するか、exists(path) はファイルの実在
+ *   publications の stocked は完成済みで保管中（lib/video-stock.mjs）。hasTarget(kind, id) は CTA の宛先が実在するか、exists(path) はファイルの実在
  */
 export function auditLongformPlan({ plan, publications, revisions = [], formats, calendar, exists, hasTarget, shortDesigns = [] }, today = todayJst()) {
   const shorts = shortsSlotFill(plan, shortDesigns, [...publications, ...revisions]);
@@ -157,11 +157,11 @@ export function auditLongformPlan({ plan, publications, revisions = [], formats,
   // 計画の行と枠の照合
   const fill = new Map(plan.slots.map((s) => [s.id, 0]));
   const weeks = new Map();
-  const countWeek = (day, label) => {
+  const countWeek = (day, label, actual) => {
     if (day < cycle.enforceFrom) return;
     const monday = mondayOf(day);
     const list = weeks.get(monday) ?? [];
-    list.push(label);
+    list.push({ label, actual });
     weeks.set(monday, list);
   };
   const covered = new Set();
@@ -183,10 +183,11 @@ export function auditLongformPlan({ plan, publications, revisions = [], formats,
     if (!slot) { errors.push(`枠に入っていない: ${e.id}`); continue; }
     checked += 1;
     if (slot.exam !== e.exam) errors.push(`枠と資格が違う: ${e.id}（${slot.id}）`);
-    if (!inWindow(day.slice(0, 7), slot.window) && !inFrontLoad(cycle, day)) errors.push(`枠の時期の外: ${e.id} ${day}（${slot.id} ${slot.window.from}〜${slot.window.to}）`);
-    if (!actual && p?.status !== 'published' && e.ready < today) warnings.push(`確認期限の超過: ${e.id} ${e.ready}`);
+    // 計画の公開日は枠の時期に置く。実際に出す日は運営者が決めるので、外れても違反にしない（2026-12-27）
+    if (!inWindow(day.slice(0, 7), slot.window) && !inFrontLoad(cycle, day)) (actual ? warnings : errors).push(`枠の時期の外: ${e.id} ${day}（${slot.id} ${slot.window.from}〜${slot.window.to}）`);
+    if (!actual && !p?.stocked && p?.status !== 'published' && e.ready < today) warnings.push(`確認期限の超過: ${e.id} ${e.ready}`);
     fill.set(slot.id, fill.get(slot.id) + 1);
-    countWeek(day, e.id);
+    countWeek(day, e.id, Boolean(actual));
     // 宛先はカタログの商品なら targetId、サイト記事なら targetPath（リポジトリのパス）で持つ
     const ctaTarget = p?.primaryCta?.targetId ?? p?.primaryCta?.targetPath;
     if (p?.primaryCta && (p.primaryCta.kind !== slot.primaryCta.kind || (slot.primaryCta.targets.length && !slot.primaryCta.targets.includes(ctaTarget)))) {
@@ -207,7 +208,7 @@ export function auditLongformPlan({ plan, publications, revisions = [], formats,
     const day = actualDay(r);
     if (!day) continue;
     if (!plan.entries.some((e) => e.publicationId === r.revisionOf && e.action !== 'reuse')) errors.push(`計画にない改訂版: ${r.id}`);
-    if (!plan.entries.some((e) => e.publicationId === r.revisionOf && e.slot)) countWeek(day, r.id);
+    if (!plan.entries.some((e) => e.publicationId === r.revisionOf && e.slot)) countWeek(day, r.id, true);
   }
 
   for (const [id, n] of fill) {
@@ -216,7 +217,9 @@ export function auditLongformPlan({ plan, publications, revisions = [], formats,
   }
   for (const [monday, list] of [...weeks].sort()) {
     const limit = weekLimit(cycle, monday);
-    if (list.length > limit) errors.push(`週の上限の超過: ${monday} の週 ${list.length} 本 / 上限 ${limit} 本（${list.join(', ')}）`);
+    // 違反は公開・予約した本数だけで決める。目安の日付が重なっただけなら要対応に出す
+    const over = list.filter((x) => x.actual).length > limit;
+    if (list.length > limit) (over ? errors : warnings).push(`週の上限の超過: ${monday} の週 ${list.length} 本 / 上限 ${limit} 本（${list.map((x) => x.label).join(', ')}）`);
   }
   for (const p of [...publications, ...revisions]) {
     const day = p.status === 'scheduled' ? actualDay(p) : null;
