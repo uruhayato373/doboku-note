@@ -379,6 +379,33 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1569] Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める
+タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-27] [期日:2027-01-05]
+
+長尺14本のうち4本は、Codex の画像生成の利用上限（2027-01-03 8:56 に解除）で止まっている。解除後に、下の原稿の修正を入れて画像を作り、保管（stock）まで進める。予約・承認はしない。
+
+状態（2026-12-27）
+- concrete-engineer/ce-haigou-tekeisan-tooshi: 画面確認で不合格（場面22 water-limit・場面63 total-check）。原稿の修正は未コミット（入れると完成動画が原稿より古くなり check-content-registry の R12 で止まる）。内容QAは修正後の原稿で PASS を記録済み。作る画像は3枚
+- concrete-diagnostician/cd-hibiware-mitame: 画面確認で不合格（場面48 c05-pitfall の矢印のラベル「原因」）。原稿の修正は未コミット（同じ理由）。作る画像は1枚、内容QAからやり直す
+- pe-first-stage/pe1-kiso-keisan-matome: 内容QAは PASS（原稿はコミット済み）。作る画像は3枚（c05-newton・c03-table・c03-end）
+- civil-construction-1/c1-kouzou-suiri-kiso: 内容QAは PASS。作る画像は1枚（c03-title）
+
+入れる修正（storyboard.json の該当場面）
+- ce-haigou water-limit の visual: {"kind":"sheet","heading":"水の量の見方","sheetTitle":"水の量の見方","rows":[{"label":"土木の上限の目安","value":"175kg程度"},{"label":"建築の上限の目安","value":"185kg程度"},{"label":"今回の条件","value":"165kg"}],"art":{"type":"sheet"}}
+- ce-haigou total-check の visual: {"kind":"sheet","heading":"前後の合計","sheetTitle":"前後の合計","rows":[{"label":"示方配合の合計","value":"2266kg"},{"label":"現場配合の合計","value":"2266kg"},{"label":"合わないとき","value":"引き忘れか足し忘れ"}],"art":{"type":"sheet"}}
+- ce-haigou q1-wait の items の2つ目を「割るか掛けるか」にする。q1-wait・q2-wait・q3-wait の場面に "thinkSec": 5 を足す（visual の外・sourceRef と同じ階層）
+- cd-hibiware c05-pitfall の visual: {"kind":"sheet","heading":"取り違え","sheetTitle":"取り違え","rows":[{"label":"誤った見方","value":"ひびが原因"},{"label":"調べ直し","value":"内部の腐食を調べる"}],"art":{"type":"sheet"}}
+
+手順
+1. worktree を作り、本体の .tmp/media・.tmp/video-render・.tmp/video-script の4本分を写す（生成済みの画像と監査の記録が入っている）
+2. 上の修正を入れる（ce-haigou の修正後の storyboard の控えは本体の .tmp/longform-14-pending/ にもある。無ければ上の値で入れる）
+3. Workflow video-factory を { stock: true, packs: 4本 } で流す。止まったら video-factory.md「角度・方位・断面の図」の段のとおり、図を表に変える
+4. 採用された表紙を drive-vault-sync の --verify --deep --cloud --commit で照合し、npm run video-factory -- commit --pack を4本
+5. PR（base develop）
+
+完了の条件: npm run stock に4本が保管で出る。npm run video-factory -- gate --pack <作品> --stock が4本とも ok。
+
+
 
 
 ### [DN-1567] 長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる
