@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/work/cover-pop.205951f0.png",
+        "sha256": "205951f0d028a778102ca659b3b8a33a428efe0c4dbb53f166bbf45c9a20b1cd",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "eb6e252088067440d7cf58d81ac7bd31e73c269c4319dfdd006e53e2d65cbfc3"
+      }
     }
   }
 }
