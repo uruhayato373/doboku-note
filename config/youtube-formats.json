@@ -43,7 +43,7 @@
       "ctaKinds": ["note-magazine", "links-hub", "site-article"],
       "producedBy": "承認済みパックがあるとき: compilation.json（章立てと冒頭・章の区切り・締めの語り）→ npm run build-video-compilation が場面から storyboard.json を生成 → render-longform（新しい台本は書かない）。つなぐ元が無いとき: video-pack.json の outline.format を compilation にし、章の区切り場面（cNN-title）つきの台本を新しく書く",
       "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
-      "packIds": ["c1-ichiji-doko-soumatome"],
+      "packIds": ["c1-ichiji-doko-soumatome", "ce-kiso-ippon", "as-keisan-tekeisan-tooshi", "owner-zumen-yomikata", "cem-5kanri-ichikouji"],
       "decision": "DN-0599",
       "note": "競合の土木の動画321本で、30〜60分は再生中央値21,000回、題名に「聞き流し」を含む19本は30,000回（2026-10-08）。2026-10-08 にユーザーが試作に採用。最初の1本は2級の直前総まとめ（15章・設計尺26分・2級の試験 10/25 の前に公開予定）。音声付きの描画・承認・公開は DN-0599"
     },

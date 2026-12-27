@@ -15,6 +15,19 @@
       }
     },
     {
+      "id": "ce-kiso-ippon",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "e38988f74e09fce97b943bc6c72960f4c63f1e93ad31a7e10fefde7f8f0b969a"
+      }
+    },
+    {
       "id": "ig-concrete-route",
       "kind": "ig-pack",
       "definition": "content/sns/instagram/profile-pinned/concrete-route"

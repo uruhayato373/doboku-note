@@ -1,0 +1,1395 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 9.9,
+      "narration": "土木の図面は、1枚ずつ読み切ろうとすると迷います。測点という、中心線の上の位置を示す番号で、図をつないで読みます。",
+      "caption": "図面は測点でつなぐ",
+      "visual": {
+        "kind": "cover",
+        "heading": "土木図面の読み方",
+        "items": [
+          "若手が最初に覚える見方"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 9.9,
+      "end": 28.8,
+      "narration": "目的は、平面図、縦断図、横断図を測点でつなぎ、構造図や数量と照らす順番が分かることです。入社や入庁から数年の方を想定しました。章ごとに戻れます。途中で迷った章だけを見直せます。手元に図面があれば、並べて聞いてください。",
+      "caption": "平面・縦断・横断を順につなぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で分かること",
+        "items": [
+          "三つの図を測点でつなぐ",
+          "構造図と数量に照らす",
+          "章ごとに戻れる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c00-myth",
+      "start": 28.8,
+      "end": 45.8,
+      "narration": "ありがちなのは、平面図を隅まで読んでから、次の図へ移る進め方です。三つの図は同じ中心線を別の向きから見たもの。同じ測点を3枚で追うと、話がつながります。読む順の軸を、図の順から場所の順へ変えます。",
+      "caption": "1枚を読み切ってから次へ、は遠回り",
+      "visual": {
+        "kind": "compare",
+        "heading": "読み進め方の違い",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "進め方",
+            "ng": "1枚を全部読む",
+            "ok": "同じ測点を追う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 45.8,
+      "end": 65.1,
+      "narration": "第1章は、図面の種類と、最初に見る順番です。束を渡されたら、どれから開けばよいのかを整理します。順番が決まると、どの図に何を尋ねるのかがはっきりし、行き来しても迷いにくくなります。まず一式の中身を見渡すところから始めます。",
+      "caption": "第1章 図面の種類と見る順番",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 図面の種類と順番",
+        "items": [
+          "どれを先に開くか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 65.1,
+      "end": 84.0,
+      "narration": "順番は、広い範囲から狭い範囲へです。まず位置図で工事の場所をつかみます。次に、全体の形を示す説明図。そのあと、個々の構造物を示す構造図や詳細図へ進みます。先に全体を知ると、細かい寸法がどの部分の話なのかを見失いません。",
+      "caption": "位置図から説明図、構造図へ",
+      "visual": {
+        "kind": "points",
+        "heading": "広い範囲から狭い範囲へ",
+        "items": [
+          "位置図で場所",
+          "平面・縦断・横断で全体",
+          "構造図と詳細図で形"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-role",
+      "start": 84.0,
+      "end": 102.1,
+      "narration": "全体の形を示すのが、三つの図です。平面図は、どこを通るか。縦断図は、どの高さで通るか。横断図は、その場所の幅方向の形はどうか。一枚ごとに答える問いが違います。知りたいことを先に決めて、答えられる図を開きます。",
+      "caption": "三つの図は役割が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "三つの図の役割",
+        "sheetTitle": "三つの図の役割",
+        "rows": [
+          {
+            "label": "平面図",
+            "value": "どこを通るか"
+          },
+          {
+            "label": "縦断図",
+            "value": "どの高さか"
+          },
+          {
+            "label": "横断図",
+            "value": "幅方向の形"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-line",
+      "start": 102.1,
+      "end": 122.1,
+      "narration": "道路や水路のように細長いものは、中心線を基準にします。真上から見たのが平面図。中心線に沿って縦に切ったのが縦断図。中心線と直角に切ったのが横断図です。切る向きが違うので、見える情報も違います。三つを重ねて、立体の形を組み立てます。",
+      "caption": "中心線を三方向から見ている",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ中心線の三つの見方",
+        "items": [
+          "真上から見る",
+          "線に沿って縦に切る",
+          "線と直角に切る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-legend",
+      "start": 122.1,
+      "end": 145.0,
+      "narration": "どの図でも、開いたら最初に凡例と縮尺を見ます。記号や略号の流儀は、図面ごとに違うためです。あわせて版の番号と日付も確かめると、古い図面を読み進めずに済みます。国の基準に沿った電子の図面では、ファイル名の改訂の記号も手がかりになります。自治体の指定は別に確かめます。",
+      "caption": "開いたら凡例と縮尺から",
+      "visual": {
+        "kind": "points",
+        "heading": "最初に見る三つ",
+        "items": [
+          "凡例の記号",
+          "縮尺",
+          "図面の版と日付"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 145.0,
+      "end": 165.2,
+      "narration": "第1章をまとめます。凡例と版を確かめてから、位置図、三つの図、構造図の順に絞ります。三つの図は、同じ中心線を別の向きから見ています。次の章からは、三つの図を一枚ずつ見ていきます。順番に迷ったら、場所、全体、細部と唱えてみてください。",
+      "caption": "要点は広くから狭くへ",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "凡例と版を先に",
+          "位置図から説明図へ",
+          "最後に構造図"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 165.2,
+      "end": 184.3,
+      "narration": "第2章は平面図です。真上から見た図で何が分かり、何がほかの図を開かないと分からないのかを分けます。できることの境目を知っておくと、次にどの図を開けばよいかが自然に決まります。上から眺めた地図のような図だと考えてください。",
+      "caption": "第2章 平面図の読み方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 平面図",
+        "items": [
+          "分かること・分からないこと"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-range",
+      "start": 184.3,
+      "end": 204.3,
+      "narration": "平面図を開いたら、細部より先に、工事区間の起点と終点を押さえます。どこからどこまでが今回の工事なのか。区間の前後の状況も、ここで一緒に見ておきます。位置の全体が分かると、あとの図で出てくる番号が、区間のどのあたりかを想像できます。",
+      "caption": "まず起点と終点を押さえる",
+      "visual": {
+        "kind": "points",
+        "heading": "最初に押さえる範囲",
+        "items": [
+          "工事の起点",
+          "工事の終点",
+          "前後の状況"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-symbol",
+      "start": 204.3,
+      "end": 225.0,
+      "narration": "曲がる区間には英字の記号が並びます。ビーピーは起点、イーピーは終点。ビーシーは円曲線の始まり、イーシーは終わりです。アイピーは、手前と先の直線を延ばして交わる点を指します。起点から終点へ向かって、記号を順にたどると区間の流れがつかめます。",
+      "caption": "曲がりの記号を覚える",
+      "visual": {
+        "kind": "sheet",
+        "heading": "道路線形の記号",
+        "sheetTitle": "道路線形の記号",
+        "rows": [
+          {
+            "label": "BP・EP",
+            "value": "起点・終点"
+          },
+          {
+            "label": "BC・EC",
+            "value": "曲線の始点・終点"
+          },
+          {
+            "label": "IP",
+            "value": "直線の延長の交点"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-ip",
+      "start": 225.0,
+      "end": 246.4,
+      "narration": "つまずきやすいのは、アイピーの位置です。道路の上の点だと思いがちですが、曲線の外側にあります。現場で曲線の上を探しても、その点は通っていません。設計で線の形を決める基準の点です。平面図には、曲線ごとの半径や、直線どうしが交わる角度も記入されます。",
+      "caption": "交点は道路の上にはない",
+      "visual": {
+        "kind": "compare",
+        "heading": "交点の位置の思い込み",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "交点",
+            "ng": "道路の中心線の上",
+            "ok": "曲線の外側"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-station",
+      "start": 246.4,
+      "end": 268.3,
+      "narration": "位置の住所になるのが測点です。道路の実施設計では、中心杭を20メートルごとに打つのが標準です。起点から順に番号がつきます。調査や計画の段階では、間隔がもっと広い場合もあります。番号が分かれば、ほかの図でも同じ場所を開けます。これが突き合わせの土台です。",
+      "caption": "測点は20mごとの番号",
+      "visual": {
+        "kind": "points",
+        "heading": "測点の読み方",
+        "items": [
+          "中心杭は20mごと",
+          "ナンバーは起点から",
+          "端数は足して表す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-plus",
+      "start": 268.3,
+      "end": 290.4,
+      "narration": "仮の例です。ナンバー4プラス12.5メートルは、20メートルの4つ分の80メートルに、12.5メートルを足した位置。起点から92.5メートルです。曲線の端や構造物の位置に、こうした端数がつきます。番号の間にある点も、この書き方で位置を一つに決められます。",
+      "caption": "端数はプラスで足す",
+      "visual": {
+        "kind": "points",
+        "heading": "ナンバー4プラス12.5",
+        "items": [
+          "4区間で80m",
+          "12.5mを足す",
+          "起点から92.5m"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-bm",
+      "start": 290.4,
+      "end": 310.6,
+      "narration": "見落としやすいのが、仮水準点の位置と高さです。高さを測るときの足場になる点で、仮ビーエムとも書きます。図面の値が現地の杭と合うかが、高さを読む前提になります。高さの話が合わないときは、まずこの点の位置と値に戻ると手がかりになります。",
+      "caption": "仮の水準点は高さの前提",
+      "visual": {
+        "kind": "points",
+        "heading": "平面図で見落としやすい点",
+        "items": [
+          "仮水準点の位置",
+          "その高さ",
+          "現地の杭と合うか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-limit",
+      "start": 310.6,
+      "end": 330.8,
+      "narration": "平面図で分かるのは、通る位置や曲がり、区間の広がりです。一方、どれだけ土を盛るのか、断面がどんな形かは、平面図だけでは決まりません。高さは縦断図、幅の形は横断図へ進みます。曲線の範囲がどこまでかは、この図で押さえてから持ち出します。",
+      "caption": "高さと断面は平面図では読めない",
+      "visual": {
+        "kind": "compare",
+        "heading": "平面図の守備範囲",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "位置",
+            "ng": "高さや土の量まで",
+            "ok": "通る位置と曲がり"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 330.8,
+      "end": 349.9,
+      "narration": "第2章をまとめます。起点と終点、曲線の始まりと終わり、仮水準点を押さえます。そして測点の番号を手に持って、次の縦断図へ移ります。平面で決めた場所を、次は高さの目で見直します。ここで決めた場所が、次の章の出発点になります。",
+      "caption": "要点は区間と曲線と測点",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "起点と終点",
+          "曲線の始まりと終わり",
+          "測点を持ち出す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 349.9,
+      "end": 369.7,
+      "narration": "第3章は縦断図です。中心線に沿って縦に切り、横に距離、縦に高さをとった図です。高さと勾配を読みます。平面図で決めた測点の番号を横に並べ、その場所が高いのか低いのかを追っていきます。道路なら、走る方向に沿って見た起伏にあたります。",
+      "caption": "第3章 縦断図の読み方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 縦断図",
+        "items": [
+          "高さと勾配を読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-three",
+      "start": 369.7,
+      "end": 394.0,
+      "narration": "図の下には、数字を並べた表のような欄があり、帯と呼びます。帯の項目は多く見えますが、目的で三つに分けられます。どの場所かを決める位置の欄。地面と計画の差を示す高さの欄。道がどう曲がり、傾くかを表す形の欄です。最初は位置の欄で場所を決め、次に高さ、最後に形の順で読むと混乱しません。",
+      "caption": "帯は三つに分けて読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "帯の項目の分け方",
+        "sheetTitle": "帯の項目の分け方",
+        "rows": [
+          {
+            "label": "位置",
+            "value": "測点と距離"
+          },
+          {
+            "label": "高さ",
+            "value": "地盤と計画、切り盛り"
+          },
+          {
+            "label": "形",
+            "value": "勾配と曲がり"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-diff",
+      "start": 394.0,
+      "end": 413.3,
+      "narration": "高さの欄は引き算でつながります。図面では計画の高さをエフエイチ、地面の高さをジーエイチと書くことがあります。計画が地面より高ければ盛土、低ければ切土です。地面の高さは、ジーエルと書く図面もあるので、略号は凡例で確かめます。",
+      "caption": "計画から地盤を引いて判断する",
+      "visual": {
+        "kind": "points",
+        "heading": "切り盛りの判定",
+        "items": [
+          "計画が高いと盛土",
+          "計画が低いと切土",
+          "差が高さになる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-example",
+      "start": 413.3,
+      "end": 432.1,
+      "narration": "仮の数値で確かめます。ある測点の地面の高さが12.0メートル、計画の高さが13.5メートルなら、引いた値は1.5メートル。計画のほうが高いので、その場所は盛土です。数値は説明のためのもので、実在の工事ではありません。",
+      "caption": "仮の例 差は1.5mの盛土",
+      "visual": {
+        "kind": "points",
+        "heading": "測点ナンバー4の例",
+        "items": [
+          "地盤12.0m",
+          "計画13.5m",
+          "1.5mの盛土"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-grade",
+      "start": 432.1,
+      "end": 451.6,
+      "narration": "勾配は、隣り合う測点の計画の高さの差を、水平の距離で割り、百分率にします。仮の例で、20メートル進んで0.4メートル上がるなら、2パーセントの上り勾配です。距離は、斜面に沿った長さではなく、水平の長さを使う点にも注意します。",
+      "caption": "勾配は高さの差を距離で割る",
+      "visual": {
+        "kind": "points",
+        "heading": "勾配の出し方",
+        "items": [
+          "計画の高さの差",
+          "水平の距離で割る",
+          "百分率で表す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-scale",
+      "start": 451.6,
+      "end": 470.5,
+      "narration": "注意したいのは、縦断図が高さを距離より引き伸ばして描くことです。縦の縮尺が横の5倍なら、線の傾きは実際の5倍に見えます。勾配は見た目ではなく、帯の数字で読みます。急に見える区間があっても、まず数字を見てから判断します。",
+      "caption": "縦は引き伸ばして描かれる",
+      "visual": {
+        "kind": "compare",
+        "heading": "傾きの見え方",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "勾配",
+            "ng": "線の傾きで判断",
+            "ok": "帯の数字で読む"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-datum",
+      "start": 470.5,
+      "end": 490.8,
+      "narration": "高さは、何を0にしたかも大切です。日本の標高は、東京湾の平均海面が基準。ところが河川には、利根川水系や淀川水系のように独自の基準面もあります。凡例で、どの面の値かを読みます。道路側の値と川の水位を、そのまま並べて比べないようにします。",
+      "caption": "高さの基準面を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "高さの基準",
+        "items": [
+          "標高は東京湾平均海面",
+          "河川は別の面もある",
+          "凡例で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-time",
+      "start": 490.8,
+      "end": 511.5,
+      "narration": "もう一つ、帯の地面の高さは、設計のために測った時点の値です。測量から着工まで時間が空けば、現地が変わっていることもあります。数字が正しく写っていても、現地の確認は別に要ります。掘る前の調査と組み合わせて、図面の値を現場で確かめていきます。",
+      "caption": "地盤の高さは測った時点の値",
+      "visual": {
+        "kind": "points",
+        "heading": "現地は変わりうる",
+        "items": [
+          "設計時の測量値",
+          "着工まで間が空く",
+          "現地で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 511.5,
+      "end": 530.4,
+      "narration": "第3章をまとめます。計画と地面の差で切り盛りを判断し、勾配は帯の数字で読みます。高さの基準面の名前も、一緒に確かめます。次は、その場所を中心線と直角に切った形を見ます。帯の値は、番号とセットで拾うと取り違えを防げます。",
+      "caption": "要点は帯の数字と基準面",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "計画と地盤の差",
+          "勾配は数字で",
+          "基準面を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 530.4,
+      "end": 549.2,
+      "narration": "第4章は横断図です。中心線と直角に切った断面で、幅の構成と、切土や盛土の形を読みます。縦断図が中心の高さを示したのに対して、横断図は道の外側まで含めた形を教えてくれます。用地の端まで含めて、その場所の収まりを見ます。",
+      "caption": "第4章 横断図の読み方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 横断図",
+        "items": [
+          "幅と切り盛りを読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-each",
+      "start": 549.2,
+      "end": 565.9,
+      "narration": "横断図は、測点ごとの断面です。地面の形と計画の形に加えて、のり面の勾配と長さ、用地の境界、舗装の構成、排水や擁壁の外形などが記入されます。どの測点の図なのかを、番号で確かめてから読み始めます。",
+      "caption": "測点ごとに1枚の断面",
+      "visual": {
+        "kind": "points",
+        "heading": "横断図に描かれるもの",
+        "items": [
+          "地面と計画の形",
+          "のり勾配と長さ",
+          "用地の境界"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-standard",
+      "start": 565.9,
+      "end": 588.0,
+      "narration": "似た名前に、標準横断図があります。代表的な箇所を選んで、道の幅や傾き、のり面の勾配などの決まりを示す図です。すべての測点の実際の形を描いたものではありません。決まりを先に知り、そのあと各測点の横断図で、切土と盛土の境や、のり面の下の端の移り方を追います。",
+      "caption": "標準横断図は決まりを示す",
+      "visual": {
+        "kind": "compare",
+        "heading": "二つの横断図の役割",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "標準横断図",
+            "ng": "全測点の実際の形",
+            "ok": "代表の決まり"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-mixed",
+      "start": 588.0,
+      "end": 608.5,
+      "narration": "斜面に道を通すと、一つの断面で、山側は切土、谷側は盛土になることがあります。中心の高さの差だけで、断面全体を決めつけないようにします。左右の端まで目を動かしてください。どこから切土が盛土に変わるのか、その境目も測点ごとに追っていきます。",
+      "caption": "片側が切土で片側が盛土もある",
+      "visual": {
+        "kind": "points",
+        "heading": "斜面の道の断面",
+        "items": [
+          "山側は切土",
+          "谷側は盛土",
+          "中心だけで決めない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-slope",
+      "start": 608.5,
+      "end": 627.6,
+      "narration": "勾配の書き方は二通りあります。道の路面の傾きは百分率。のり面は、1対1.5のように、垂直1に対して水平がどれだけかで書きます。数字が似ていても、意味はまったく違います。単位の記号があるか、比の形かを、値の前に確かめます。",
+      "caption": "のり勾配は縦1に対する水平",
+      "visual": {
+        "kind": "compare",
+        "heading": "勾配の書き方の違い",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "のり面",
+            "ng": "1.5パーセント",
+            "ok": "1対1.5"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-cant",
+      "start": 627.6,
+      "end": 644.5,
+      "narration": "曲がる区間では、路面を片側へ傾ける片勾配がつきます。平面図で曲線の範囲を確かめます。次に同じ測点で、縦断図の帯の片勾配の欄と、横断図の傾きの値を比べます。二つの値が違うときは、確かめる対象です。",
+      "caption": "曲線の傾きは三つの図でつながる",
+      "visual": {
+        "kind": "points",
+        "heading": "片勾配の追い方",
+        "items": [
+          "平面の曲線",
+          "縦断の帯の欄",
+          "横断の傾きの値"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-average",
+      "start": 644.5,
+      "end": 672.1,
+      "narration": "横断図の断面積は、土の量の計算にも使います。代表的な方法が平均断面法です。二つの測点の断面積を足して2で割り、間の距離をかけます。仮の例で、10平方メートルと14平方メートル、距離20メートルなら、240立方メートルです。横断図に記入された断面積を使います。切土と盛土は混ぜずに、別々に計算します。数値は仮のものです。",
+      "caption": "平均断面法で土量を出す",
+      "visual": {
+        "kind": "points",
+        "heading": "平均断面法の考え方",
+        "items": [
+          "二つの断面積を足す",
+          "2で割る",
+          "距離をかける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-river",
+      "start": 672.1,
+      "end": 695.2,
+      "narration": "分野が変わると、主役も変わります。河川では、川の中心を通る河心線や、堤防の線が軸で、水位と堤防の高さの関係を読みます。左岸と右岸は下流を向いて決めます。砂防では渓流の形と、土砂をためる範囲の断面も見ます。道路の感覚のまま開くと、見るべき線を取り違えることがあります。",
+      "caption": "河川や砂防では軸が変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "分野で変わる軸",
+        "sheetTitle": "分野で変わる軸",
+        "rows": [
+          {
+            "label": "道路",
+            "value": "道路中心線"
+          },
+          {
+            "label": "河川",
+            "value": "河心線と堤防"
+          },
+          {
+            "label": "砂防",
+            "value": "渓流と堆砂の範囲"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 695.2,
+      "end": 716.4,
+      "narration": "第4章をまとめます。標準横断図で決まりを知り、各測点の横断図で実際の形を見ます。勾配の書き方を取り違えず、断面積は切土と盛土に分けます。ここまでで三つの図がそろいました。次は、重ねて確かめます。気になる区間は、隣の測点と続けて見比べてください。",
+      "caption": "要点は決まりと実際の形",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "標準と各測点を分ける",
+          "左右の端まで見る",
+          "断面積は切り盛り別"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 716.4,
+      "end": 736.4,
+      "narration": "第5章は、三つの図を測点でつなぎます。着工前に突き合わせるときの見どころを、五つに分けて順に見ます。ばらばらに読んだ情報を、同じ番号の上に並べ直す作業です。合わないところが、ここで見えてきます。ここが、この動画の中心になる章です。",
+      "caption": "第5章 三つの図を測点でつなぐ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 測点でつなぐ",
+        "items": [
+          "突き合わせの五点"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-how",
+      "start": 736.4,
+      "end": 756.4,
+      "narration": "手順は簡単です。まず平面図で、見たい測点の場所を決めます。次に縦断図で、同じ番号の地面と計画の高さを拾います。最後に、その番号の横断図を開き、断面の形を確かめます。一つの測点で通せるようになれば、区間全体も同じ手順の繰り返しです。",
+      "caption": "一つの測点を3枚で追う",
+      "visual": {
+        "kind": "points",
+        "heading": "追い方の手順",
+        "items": [
+          "平面で場所を決める",
+          "縦断で高さを拾う",
+          "横断で形を見る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-first",
+      "start": 756.4,
+      "end": 775.3,
+      "narration": "一つ目は、起点と終点、そして延長です。平面図に書かれた起点と終点の測点が、縦断図の両端の測点と同じかを見ます。ここがずれていると、以降の突き合わせの土台が崩れます。延長の数字が別の表にもあれば、あわせて並べておきます。",
+      "caption": "一つ目 起点終点と延長",
+      "visual": {
+        "kind": "points",
+        "heading": "突き合わせの一つ目",
+        "items": [
+          "平面の起点と終点",
+          "縦断の両端",
+          "同じ測点か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-second",
+      "start": 775.3,
+      "end": 793.5,
+      "narration": "二つ目は曲線の位置です。平面図の円曲線の始まりと終わりの測点が、縦断図の帯にある平面線形の欄の曲線区間と、同じ範囲になっているかを確かめます。半径や曲線の長さの記載があれば、一緒に照らすと気づきやすくなります。",
+      "caption": "二つ目 曲線の位置",
+      "visual": {
+        "kind": "points",
+        "heading": "突き合わせの二つ目",
+        "items": [
+          "平面の曲線の始終点",
+          "縦断の曲線の欄",
+          "同じ区間か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-third",
+      "start": 793.5,
+      "end": 812.1,
+      "narration": "三つ目は高さです。縦断図の計画と地面の高さが、同じ測点の横断図に書かれた計画の高さ、中心の地面の高さと一致するか。同じ番号の数字を二つ並べて比べます。わずかな差でも、丸め方の違いなのか、版の違いなのかを確かめます。",
+      "caption": "三つ目 中心の高さが一致するか",
+      "visual": {
+        "kind": "points",
+        "heading": "突き合わせの三つ目",
+        "items": [
+          "縦断の計画と地盤",
+          "横断の中心の値",
+          "同じ番号で比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-fourth",
+      "start": 812.1,
+      "end": 832.6,
+      "narration": "四つ目は切り盛りの向きです。縦断図で盛土になる測点なら、横断図の中心でも盛土の断面になっているはず。向きが逆なら、数字の写し間違いや版の違いを疑います。ただし、斜面では左右で切土と盛土が分かれることもあるので、比べるのは中心の位置です。",
+      "caption": "四つ目 切り盛りの向き",
+      "visual": {
+        "kind": "compare",
+        "heading": "向きの食い違い",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "中心",
+            "ng": "縦断は盛土で横断は切土",
+            "ok": "どちらも盛土"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-fifth",
+      "start": 832.6,
+      "end": 852.1,
+      "narration": "五つ目は基準の高さです。仮水準点の高さが図面どうしで同じか、現地の杭とも合うかを見ます。ここが違えば、ほかの高さがそろって見えても、全体がずれている恐れがあります。現地で確かめる際は、誰がいつ測った値なのかも控えておきます。",
+      "caption": "五つ目 基準の高さ",
+      "visual": {
+        "kind": "points",
+        "heading": "突き合わせの五つ目",
+        "items": [
+          "図面どうしの仮水準点",
+          "同じ値か",
+          "現地の杭とも合うか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-between",
+      "start": 852.1,
+      "end": 873.8,
+      "narration": "構造物や勾配の変わり目は、20メートルの杭の間に来ることがあります。そのときは前後の測点の図も開き、どこで変わるかを確かめます。断面が用意されていなければ、推測で埋めずに尋ねます。途中の形が直線でつながるとは限らないためです。根拠のある図を探します。",
+      "caption": "測点の間の点は前後で見る",
+      "visual": {
+        "kind": "points",
+        "heading": "端数の測点の扱い",
+        "items": [
+          "前後の測点を開く",
+          "変化の位置を確かめる",
+          "図がなければ問う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-note",
+      "start": 873.8,
+      "end": 892.7,
+      "narration": "突き合わせた結果は、どの図面の、どの測点の、どの数値が、何と違うかで書き残します。合わないとだけ書くと、受け取った人は場所を探すところから始めることになります。図面の版と日付を添えると、あとから同じ資料を開き直せます。",
+      "caption": "気づきは測点と数値で残す",
+      "visual": {
+        "kind": "points",
+        "heading": "メモの残し方",
+        "items": [
+          "どの図面か",
+          "どの測点か",
+          "どの数値が違うか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 892.7,
+      "end": 909.4,
+      "narration": "第5章をまとめます。延長、曲線の位置、中心の高さ、切り盛りの向き、基準の高さ。この五つを、同じ測点で順に比べます。つながったら、次は細かい図と数字へ進みます。手元の図面でも、同じ順で試せます。",
+      "caption": "要点は五点の突き合わせ",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "延長と曲線",
+          "高さと切り盛り",
+          "基準の水準点"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 909.4,
+      "end": 929.0,
+      "narration": "第6章は、構造図や配筋図と、数量を照らします。全体の図で位置を決めたら、細かい図へ降りていきます。まず構造物がどの測点のどの区間にあるかを確かめ、区間で高さや鉄筋が変わらないかを見ます。そのうえで、版と数字をそろえていきます。",
+      "caption": "第6章 構造図と数量を照らす",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 構造図と数量",
+        "items": [
+          "位置と版をそろえる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c06-version",
+      "start": 929.0,
+      "end": 949.2,
+      "narration": "比べる前に、資料の版をそろえます。構造計算書の版と日付、配筋図の各図の改訂日、鉄筋の一覧表と数量の版。版が混ざると、正しい図どうしでも食い違って見えます。改訂の理由が書かれていれば、その項目を一つずつ図面の修正に当てはめていきます。",
+      "caption": "比べる前に版をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "版の確認",
+        "items": [
+          "計算書の版と日付",
+          "配筋図の改訂日",
+          "鉄筋表の版"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-position",
+      "start": 949.2,
+      "end": 969.2,
+      "narration": "配筋図は、部材の名前だけでなく、面と位置まで分けて読みます。擁壁なら、壁の背中側と前側。底版、つまり底の板の、上面と下面。それぞれで、鉄筋の太さ、間隔、段の数を拾います。部材の名前だけで結ぶと、前と後ろを取り違えることがあります。",
+      "caption": "部材は面と位置まで分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "位置を分けて番号を振る",
+        "sheetTitle": "位置を分けて番号を振る",
+        "rows": [
+          {
+            "label": "縦壁",
+            "value": "背面と前面"
+          },
+          {
+            "label": "底版",
+            "value": "上面と下面"
+          },
+          {
+            "label": "表示",
+            "value": "径・間隔・段数"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx",
+      "speech": "配筋図は、部材の名前だけでなく、面と位置まで分けて読みます。擁壁なら、壁の背中側と前側。ていばん、つまり底の板の、上面と下面。それぞれで、鉄筋の太さ、間隔、段の数を拾います。部材の名前だけで結ぶと、前と後ろを取り違えることがあります。"
+    },
+    {
+      "sceneId": "c06-spacing",
+      "start": 969.2,
+      "end": 988.0,
+      "narration": "鉄筋は、太さだけを見て安心しないでください。太さが同じでも、間隔が2倍になれば、幅1メートル当たりの鉄筋の量は半分です。太さと間隔は、いつも組で比べます。段の数が違う場合も、全体の量が変わるので、一緒に書き出します。",
+      "caption": "径と間隔は両方を読む",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄筋の表示の読み方",
+        "items": [
+          "太さが同じでも",
+          "間隔が2倍なら",
+          "配筋量は半分"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-example",
+      "start": 988.0,
+      "end": 1008.0,
+      "narration": "仮の例です。同じ間隔で、計算書が呼び名ディー19、配筋図がディー16なら、鉄筋の量は約7割になります。どちらが正しいかは自分で決めず、設計した側に確かめます。量だけで安全かどうかは決まらないため、再計算は設計の側の仕事になります。",
+      "caption": "仮の例 呼び19と16の差",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ間隔で比べた量",
+        "items": [
+          "呼び19が計算の値",
+          "図は呼び16",
+          "量は約7割"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-table",
+      "start": 1008.0,
+      "end": 1026.8,
+      "narration": "配筋図が計算書と合っていても、鉄筋の一覧表だけが違うことがあります。表は材料の手配に使うので、見逃すと違う太さが届くおそれがあります。計算書、図、表の三つを並べます。数量の総括表まで直っているかも、続けて確かめます。",
+      "caption": "図が合っても表が違うことがある",
+      "visual": {
+        "kind": "points",
+        "heading": "三つを並べる",
+        "items": [
+          "計算書の決定値",
+          "配筋図の表示",
+          "鉄筋表の行"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-unknown",
+      "start": 1026.8,
+      "end": 1045.6,
+      "narration": "該当の位置が図に描かれていないこともあります。そのときは一致とせず、未確認と書いて残します。結果を一致、不一致、未確認の三つに分けておくと、引き継いだ人が迷いません。未確認の位置は、追加の図を依頼する対象になります。",
+      "caption": "確かめられない位置は未確認",
+      "visual": {
+        "kind": "compare",
+        "heading": "照合の結果の残し方",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "図が無い",
+            "ng": "一致とみなす",
+            "ok": "未確認と書く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-quantity",
+      "start": 1045.6,
+      "end": 1065.8,
+      "narration": "数量は、数量計算書の何箇所かを、図面の寸法から自分で拾い直して確かめます。国の数量算出の要領では、長さ、面積、体積を、数学の公式や平均断面法などで求めます。図面を描くソフト、キャドで算出した値は、結果を確かめたうえで使える扱いです。",
+      "caption": "数量は図面から拾い直してみる",
+      "visual": {
+        "kind": "points",
+        "heading": "数量の確かめ方",
+        "items": [
+          "図面の寸法を拾う",
+          "計算の式を追う",
+          "何箇所か照合する"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/design-consultant-supervision/article.mdx"
+    },
+    {
+      "sceneId": "c06-rule",
+      "start": 1065.8,
+      "end": 1089.9,
+      "narration": "合わないときは、計算違いのほかに、控除と端数の扱いも疑います。国の要領では、コンクリート中の鉄筋や水抜き孔など、量がごくわずかなものは、構造物の数量から引きません。使う版は指定を確かめます。自分の拾い直しも、同じ約束にそろえてから比べます。そろえないと、差の理由が分かりません。",
+      "caption": "控除と端数の扱いも疑う",
+      "visual": {
+        "kind": "points",
+        "heading": "合わないときの確認",
+        "items": [
+          "引かない小さな部分",
+          "端数の丸め方",
+          "使う要領の版"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/design-consultant-supervision/article.mdx"
+    },
+    {
+      "sceneId": "c06-model",
+      "start": 1089.9,
+      "end": 1108.1,
+      "narration": "立体の設計モデルを受け取る場合もあります。斜めから見た画面や、写真を貼った見た目は、寸法の根拠にしません。寸法は、図面や、正面に向けた平行投影の図で確かめます。画面の見え方は、形を理解するための助けと考えます。",
+      "caption": "立体の画面は寸法の根拠にしない",
+      "visual": {
+        "kind": "compare",
+        "heading": "寸法を読む画面",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "寸法",
+            "ng": "斜めの立体表示",
+            "ok": "正対した投影と図面"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cad-3d-model-visualization/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1108.1,
+      "end": 1127.0,
+      "narration": "第6章をまとめます。版をそろえ、部材の位置ごとに、計算書、図、表を並べます。数量は拾い直し、控除の約束まで確かめます。食い違いが見つかったときの動き方を、次の章で整理します。照らした結果は、あとで見直せる形で残します。",
+      "caption": "要点は版と位置をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "版をそろえる",
+          "位置ごとに並べる",
+          "未確認を分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1127.0,
+      "end": 1147.3,
+      "narration": "第7章は、図面と図面、図面と現場が食い違ったときの確かめ方です。どちらかに決めてしまう前の順番を示します。見つけた瞬間に結論を出さず、確かめる順番を持っておくと、説明がしやすくなります。読みと場所の確認、種類分け、資料の順に進みます。",
+      "caption": "第7章 食い違ったときの順番",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 食い違いの確かめ方",
+        "items": [
+          "決めつけずに順に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-read",
+      "start": 1147.3,
+      "end": 1166.8,
+      "narration": "最初は、読み違いと場所の取り違えを除きます。略号を凡例どおりに読んでいるか。高さの基準面は同じか。開いている図面の版は新しいものか。ここで解ける食い違いもあります。あわせて、比べた数字が同じ測点、同じ面のものかも見直します。",
+      "caption": "一つ目 読みと場所を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "自分の読みを確かめる",
+        "items": [
+          "凡例と略号",
+          "高さの基準面",
+          "版と日付"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-kind",
+      "start": 1166.8,
+      "end": 1185.6,
+      "narration": "そのうえで、種類を分けます。図面や仕様書どうしの記載が合わないのか。図面の中の誤りや抜けなのか。図面の条件と実際の現場が違うのか。分けると、集める資料が決まります。一つの食い違いに、二つの原因が重なることもあります。",
+      "caption": "二つ目 どの種類の食い違いか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "食い違いの分け方",
+        "sheetTitle": "食い違いの分け方",
+        "rows": [
+          {
+            "label": "図書どうし",
+            "value": "記載が合わない"
+          },
+          {
+            "label": "図面の中",
+            "value": "誤りや抜け"
+          },
+          {
+            "label": "現地",
+            "value": "条件が違う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-material",
+      "start": 1185.6,
+      "end": 1205.2,
+      "narration": "続いて、事実が分かる資料をそろえます。現地の地形図、設計図と現地を並べた対比図、部材どうしの取り合いの図、施工図などです。写真には、測点が分かるようにします。どの図の値と、現地のどの状態を比べたのかが、一目で分かる形にします。",
+      "caption": "三つ目 示せる資料をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "そろえる資料の例",
+        "items": [
+          "現地の地形図",
+          "設計との対比図",
+          "取合い図や施工図"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-contract",
+      "start": 1205.2,
+      "end": 1231.4,
+      "narration": "公共工事の標準の約款では、こうした食い違いを受注者が見つけたら、直ちに監督員へ通知し、確認を求める定めがあります。ただし、図書の間の優先順位が定められている食い違いは、扱いが別です。条の中身と番号は、自分の工事の契約書で確かめてください。口頭で伝えて終わりにせず、何を確認してほしいのかを形に残します。",
+      "caption": "契約では通知して確認を求める",
+      "visual": {
+        "kind": "points",
+        "heading": "公共工事の約款の扱い",
+        "items": [
+          "直ちに監督員へ通知",
+          "確認を請求する",
+          "契約書の条を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-hold",
+      "start": 1231.4,
+      "end": 1248.1,
+      "narration": "急いでいても、図面どうしのどちらが正しいかを、現場の判断だけで決めないでください。該当する部分の扱いは、確認の結果と指示を受けてから進めます。関係する作業を進めてよいかも、あわせて確かめます。",
+      "caption": "自分でどちらかに決めない",
+      "visual": {
+        "kind": "compare",
+        "heading": "判断の持ち方",
+        "ngLabel": "つまずき",
+        "okLabel": "見方",
+        "rows": [
+          {
+            "label": "延長の不一致",
+            "ng": "多い方を採って進む",
+            "ok": "指示を受けて進む"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c07-record",
+      "start": 1248.1,
+      "end": 1266.7,
+      "narration": "回答を受けたら、日付、指示の内容、打合せ記録の番号を残します。変更後の図が出たら、古い版は消さず、有効でなくなった日を添えます。あとで数量の根拠をたどれます。記憶に頼らず、異動した後の担当者にも分かる形で残します。",
+      "caption": "指示は日付と記録で残す",
+      "visual": {
+        "kind": "points",
+        "heading": "あとで戻れる記録",
+        "items": [
+          "確認した日",
+          "指示の内容",
+          "打合せ簿の番号"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/works-file-index-for-basis/article.mdx"
+    },
+    {
+      "sceneId": "c07-owner",
+      "start": 1266.7,
+      "end": 1286.0,
+      "narration": "発注者の側から見ると、確認の依頼は、どの資料の何頁で何が違うかがそろうほど動きやすくなります。依頼に一件ずつ番号をつけておくと、回答の抜けに気づけます。図が直って戻ったら、直した図だけでなく、直さないはずの図も見直します。",
+      "caption": "依頼は根拠と番号をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "確認の依頼と見直し",
+        "items": [
+          "どの資料の何頁か",
+          "何がどう違うか",
+          "直す図の範囲"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1286.0,
+      "end": 1305.5,
+      "narration": "第7章をまとめます。読み違いと場所の取り違えを除き、種類を分けて資料をそろえ、通知して指示を受けます。記録は日付と番号で残します。最後の章で、ここまでを問いで確かめます。順番があれば、初めての食い違いでも落ち着いて動けます。",
+      "caption": "要点は読み、場所、種類、資料",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "読みと場所を確かめる",
+          "種類を分けて資料",
+          "通知して指示を待つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1305.5,
+      "end": 1321.8,
+      "narration": "第8章は通しの確認です。問いのあと、短い間をおいて答えを言います。先に自分の答えを決めてください。耳だけでも考えられるように、仮の値は読み上げます。間違えた問いは、その章へ戻ってください。",
+      "caption": "第8章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 通しの確認",
+        "items": [
+          "問いを聞いて考える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1321.8,
+      "end": 1337.1,
+      "narration": "問いの1です。平面図、縦断図、横断図をつなぐ、共通の鍵は何でしょう。少し考えてみてください。第2章で、位置の住所と呼んだものです。",
+      "caption": "問い1 位置をつなぐ鍵は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "三つの図の共通の鍵",
+          "答えを考える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1337.1,
+      "end": 1356.0,
+      "narration": "答えは測点です。同じ番号を3枚で追えば、場所、高さ、形がそろいます。河川では、距離標という目印も手がかりになります。この鍵があるから、場所を取り違えずに図を行き来できます。手元のメモにも、この番号を書き添えてください。",
+      "caption": "答え1 測点",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "測点でつなぐ",
+          "河川は距離標も使う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-q2",
+      "start": 1356.0,
+      "end": 1374.6,
+      "narration": "問いの2は仮の値です。ある測点の地面の高さが18.0メートル、計画の高さが16.5メートル。中心では切土でしょうか、盛土でしょうか。何メートルかも考えてください。引き算の順番を思い出してから、答えを決めてください。",
+      "caption": "問い2 切土か盛土か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "地盤18.0m",
+          "計画16.5m",
+          "どちらでしょう"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 1374.6,
+      "end": 1391.8,
+      "narration": "答えは、1.5メートルの切土です。計画の高さが地面より低いためです。ただし、これは中心線の位置の話。左右の形は、横断図で別に確かめます。問いを取り違えた方は、第3章の帯の読み方に戻ると整理できます。",
+      "caption": "答え2 1.5mの切土",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "計画が低い",
+          "1.5mの切土",
+          "中心の話に限る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-q3",
+      "start": 1391.8,
+      "end": 1410.0,
+      "narration": "問いの3です。縦断図の線が、ずいぶん急な坂に見えます。本当の勾配を知りたいとき、何を見ればよいでしょうか。さて、どこでしょう。縦の引き伸ばしを思い出すと、手がかりになります。図の中の、別の場所に答えがあります。",
+      "caption": "問い3 勾配の読み方",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "線の傾きが急に見える",
+          "何で確かめるか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 1410.0,
+      "end": 1428.4,
+      "narration": "答えは、下の帯の数字です。勾配の欄を読み、必要なら高さの差と距離から確かめます。縦と横で縮尺が違うので、見た目の角度はあてにしません。分からなくなったら、第3章に戻ってください。数字の欄が、判断のよりどころです。",
+      "caption": "答え3 帯の数字",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "帯の勾配の値",
+          "高さの差と距離",
+          "縮尺も確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "c08-q4",
+      "start": 1428.4,
+      "end": 1447.0,
+      "narration": "問いの4です。配筋図の鉄筋の太さは計算書と同じ。けれども間隔が2倍でした。この配筋は、合っていると言えるでしょうか。第6章で扱った、太さと間隔の組を思い出してください。一メートルの幅に何本並ぶかを想像してください。",
+      "caption": "問い4 太さが同じなら安心か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "太さは計算どおり",
+          "間隔は2倍",
+          "合っているか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-a4",
+      "start": 1447.0,
+      "end": 1464.2,
+      "narration": "答えは、合っていません。幅1メートル当たりの量が半分になります。不一致として、どの図の、どの位置かを書き、設計した側に確かめます。正しい値がどちらかは、自分では決めません。第6章と第7章の流れです。",
+      "caption": "答え4 量は半分で不一致",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "量は半分",
+          "不一致として残す",
+          "設計の側へ確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-next",
+      "start": 1464.2,
+      "end": 1482.3,
+      "narration": "次の行動は一つです。手元の図面で測点を一つ選び、平面図、縦断図、横断図を順に開いてください。高さと形が合うかを確かめ、気づいたことを数値でメモします。一つの測点で通せたら、区間の起点から終点へ広げていきます。",
+      "caption": "次は手元の1測点を3枚で追う",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "測点を1つ選ぶ",
+          "3枚の図を開く",
+          "違いを数値でメモ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1482.3,
+      "end": 1498.1,
+      "narration": "記号の意味や、帯に並ぶ項目、突き合わせで見る点は、サイトの記事に整理してあります。概要欄のリンクから、手元の図面と並べて確かめてください。最初の一枚を開く前の、確認用として使えます。",
+      "caption": "図面の読み方は概要欄の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "記号と帯の項目",
+          "突き合わせの確認点",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    }
+  ]
+}

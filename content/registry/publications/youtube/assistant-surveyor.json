@@ -78,6 +78,13 @@
         "status": "set",
         "setAt": "2026-12-26T07:36:46.981Z"
       }
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform",
+      "work": "as-keisan-tekeisan-tooshi",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     }
   ]
 }

@@ -1,0 +1,3174 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 7.7,
+      "narration": "水を足すと、なぜ弱くなるのか。コンクリートの基礎は、この問いから、ひと続きにたどれます。",
+      "caption": "材料から劣化まで、理由でつなぐ",
+      "visual": {
+        "kind": "cover",
+        "heading": "コンクリートの基礎を1本で",
+        "items": [
+          "材料・配合・施工・劣化"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "intro-thread",
+      "start": 7.7,
+      "end": 31.5,
+      "narration": "手がかりは、水と、すき間です。練るときに入れた水が、固まったあとのすき間を左右します。すき間は強さに響き、さらに何年も先の傷み方にも響きます。材料、配合、施工、劣化は、ばらばらの暗記項目ではありません。この一本の線を持っていると、初めて見る用語にも、置き場所が見つかります。",
+      "caption": "一本の線は「水とすき間」",
+      "visual": {
+        "kind": "points",
+        "heading": "一本の線は水とすき間",
+        "flow": [
+          "水の量",
+          "すき間",
+          "強さ",
+          "長持ち"
+        ],
+        "items": [
+          "水の量",
+          "すき間",
+          "強さ",
+          "長持ち"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "intro-who",
+      "start": 31.5,
+      "end": 48.0,
+      "narration": "コンクリート技士を受ける人と、現場で扱い始めて、用語どうしの関係がつかめない人に向けて作りました。一つの用語を覚えるときに、それがなぜ必要になるのか、次の工程の何に効くのかを一緒に話します。",
+      "caption": "技士の受験者と、現場の若手へ",
+      "visual": {
+        "kind": "points",
+        "heading": "こんな人に",
+        "items": [
+          "コンクリート技士を受ける",
+          "現場で扱い始めた",
+          "用語がつながらない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "intro-use",
+      "start": 48.0,
+      "end": 66.9,
+      "narration": "順番は、材料と固まる仕組み、固まる前の性質と配合、工場と現場の仕事、固まったあとの性質と劣化です。最後に問いで通して確かめます。苦手な章は、目次から戻って聞き直してください。どの章も、前の章で出た理由を受けて進みます。",
+      "caption": "章ごとに戻って聞き直せる",
+      "visual": {
+        "kind": "points",
+        "heading": "進む順番",
+        "flow": [
+          "材料と水和",
+          "固まる前と配合",
+          "製造と施工",
+          "硬化後と劣化"
+        ],
+        "items": [
+          "材料と水和",
+          "固まる前と配合",
+          "製造と施工",
+          "硬化後と劣化"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 66.9,
+      "end": 80.6,
+      "narration": "第1章は、コンクリートは何でできているか、です。材料ごとに、受け持つ仕事を分けて見ていきます。どれを変えると何が変わるのかが、後の配合や劣化の土台になります。",
+      "caption": "第1章 何でできているか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 コンクリートは何でできているか",
+        "items": [
+          "4つの材料の役割"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-family",
+      "start": 80.6,
+      "end": 103.9,
+      "narration": "セメントと水を練ったものが、セメントペーストです。そこに砂などの細骨材を加えるとモルタル、さらに砂利や砕石などの粗骨材を加えるとコンクリートになります。名前の違いは、骨材の有無で見分けられます。コンクリートの中では、ペーストが石や砂の周りを包み、すき間を埋めています。",
+      "caption": "ペースト、モルタル、コンクリート",
+      "visual": {
+        "kind": "points",
+        "heading": "足していくと名前が変わる",
+        "flow": [
+          "水＋セメント",
+          "＋細骨材",
+          "＋粗骨材"
+        ],
+        "items": [
+          "水＋セメント",
+          "＋細骨材",
+          "＋粗骨材"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c01-roles",
+      "start": 103.9,
+      "end": 122.3,
+      "narration": "役割を大づかみにすると、セメントと水は、反応して全体をつなぐのりの役です。骨材は自分では反応せず、体積を占める骨組みの役です。混和材料は、その性質を目的に合わせて調整する役です。のりの質が、全体の質を左右します。",
+      "caption": "のりの役と、骨組みの役",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受け持ちの違い",
+        "sheetTitle": "受け持ちの違い",
+        "rows": [
+          {
+            "label": "セメントと水",
+            "value": "反応して骨材をつなぐ"
+          },
+          {
+            "label": "骨材",
+            "value": "体積を占めて骨組みになる"
+          },
+          {
+            "label": "混和材料",
+            "value": "性質を調整する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c01-cement-make",
+      "start": 122.3,
+      "end": 147.7,
+      "narration": "セメントは、石灰石や粘土などの原料を粉にして調合し、回転する窯の高温で焼いて作ります。焼けてできた塊をクリンカーと呼びます。これに少量のせっこうを加えて細かく砕くと、製品のセメントになります。せっこうを加えるのは、水に触れた直後の急な反応を抑えて、運んで打ち込むまでの時間を確保するためです。",
+      "caption": "セメントは焼いて作る粉",
+      "visual": {
+        "kind": "points",
+        "heading": "セメントができるまで",
+        "flow": [
+          "原料を粉砕して調合",
+          "高温で焼く",
+          "せっこうを加え粉砕"
+        ],
+        "items": [
+          "原料を粉砕して調合",
+          "高温で焼く",
+          "せっこうを加え粉砕"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-minerals",
+      "start": 147.7,
+      "end": 172.2,
+      "narration": "成分には、それぞれ性格があります。けい酸三カルシウムは比較的速く反応し、早い時期の強さを支えます。けい酸二カルシウムはゆっくりで、長い期間の強さを受け持ちます。アルミン酸三カルシウムは反応が速く、熱を多く出します。種類の違いは、こうした成分の割合や、粉の細かさの違いから生まれます。",
+      "caption": "成分ごとに反応の速さが違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主な成分の性格",
+        "sheetTitle": "主な成分の性格",
+        "rows": [
+          {
+            "label": "けい酸三カルシウム",
+            "value": "速く反応し初期の強さ"
+          },
+          {
+            "label": "けい酸二カルシウム",
+            "value": "ゆっくり反応し長期の強さ"
+          },
+          {
+            "label": "アルミン酸三カルシウム",
+            "value": "特に速く発熱が大きい"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-types",
+      "start": 172.2,
+      "end": 197.0,
+      "narration": "この性格が分かると、種類の名前が読めます。早く強さが欲しいなら早強。厚い部材で熱を抑えたいなら中庸熱や低熱。硫酸塩のある環境には耐硫酸塩です。名前は丸暗記せず、何を求めて成分や粉の細かさを変えたのかで押さえます。温度ひび割れや劣化の話が出てきたときに、この選び分けを思い出してください。",
+      "caption": "セメントの種類は目的で読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "目的と種類",
+        "sheetTitle": "目的と種類",
+        "rows": [
+          {
+            "label": "早く強くしたい",
+            "value": "早強"
+          },
+          {
+            "label": "熱を抑えたい",
+            "value": "中庸熱・低熱"
+          },
+          {
+            "label": "硫酸塩に備える",
+            "value": "耐硫酸塩"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-blend",
+      "start": 197.0,
+      "end": 222.0,
+      "narration": "ポルトランドセメントに、製鉄で出る高炉スラグや、石炭の灰であるフライアッシュを混ぜたものが、混合セメントです。混ぜる割合でエー種、ビー種、シー種に分かれます。反応の進み方が変わるので、養生や劣化の章でもう一度出てきます。反応がゆっくりな分、初めの段階で水を切らさないことが大切になります。",
+      "caption": "混合セメントは後から伸びる",
+      "visual": {
+        "kind": "points",
+        "heading": "混合セメント",
+        "items": [
+          "高炉の副産物を混ぜる",
+          "石炭灰を混ぜる",
+          "区分はA・B・C種"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-hydraulic",
+      "start": 222.0,
+      "end": 246.2,
+      "narration": "セメントは、水と反応して固まる材料で、水の中でも固まり続けます。これを水硬性といいます。一方、消石灰は、空気中の二酸化炭素と反応して固まります。こちらは気硬性で、水で練っても水硬性とは呼びません。コンクリートが水中の基礎や湿った地盤で使えるのは、セメントに水硬性があるからです。",
+      "caption": "水の中でも固まる材料",
+      "visual": {
+        "kind": "compare",
+        "heading": "固まる場所が違う",
+        "ngLabel": "よくある誤解",
+        "okLabel": "理由でつなぐと",
+        "rows": [
+          {
+            "label": "消石灰",
+            "ng": "水と反応して固まる",
+            "ok": "空気中の二酸化炭素で固まる"
+          },
+          {
+            "label": "セメント",
+            "ng": "乾いて固まる",
+            "ok": "水との反応で水中でも固まる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-aggregate",
+      "start": 246.2,
+      "end": 271.6,
+      "narration": "次に骨材です。求められるのは、固くて安定していること、大きい粒と小さい粒がほどよく混ざっていること、有害なものが少ないことです。大小がうまく混ざると粒の間のすき間が減り、そこを埋めるペーストが少なくて済みます。ペーストは水とセメントを含むので、使う量を抑えられれば、熱や縮みの面でも有利です。",
+      "caption": "骨材は体積の大きな骨組み",
+      "visual": {
+        "kind": "points",
+        "heading": "骨材に求めること",
+        "items": [
+          "固くて安定している",
+          "大小がほどよく混ざる",
+          "有害物が少ない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-moisture",
+      "start": 271.6,
+      "end": 297.1,
+      "narration": "骨材は、水の含み方で四つに分けます。完全に乾いた状態、空気中で乾いた状態、中は水で満ちて表面は乾いた表面乾燥飽水状態、表面まで濡れた状態です。配合は、この三つ目、略して表乾の状態を基準に考えます。乾いた骨材は練り混ぜ水を吸い、濡れた骨材は水を持ち込みます。どちらも実際に働く水の量を動かします。",
+      "caption": "骨材の水の状態は4つ",
+      "visual": {
+        "kind": "points",
+        "heading": "乾いた順に",
+        "flow": [
+          "絶対乾燥",
+          "空気中乾燥",
+          "表面乾燥飽水",
+          "湿潤"
+        ],
+        "items": [
+          "絶対乾燥",
+          "空気中乾燥",
+          "表面乾燥飽水",
+          "湿潤"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-surface",
+      "start": 297.1,
+      "end": 314.7,
+      "narration": "大事なのは、骨材の中に吸われた水と、表面に付いた水を分けることです。表面の水は、練り混ぜ水として働きます。濡れた砂を量るときに、この分を忘れると、入れたつもりより水が多くなります。強さの話に直結します。",
+      "caption": "内側の水と表面の水は別物",
+      "visual": {
+        "kind": "compare",
+        "heading": "水の扱い",
+        "ngLabel": "よくある誤解",
+        "okLabel": "理由でつなぐと",
+        "rows": [
+          {
+            "label": "吸った水",
+            "ng": "練り混ぜ水に数える",
+            "ok": "骨材の中にとどまる"
+          },
+          {
+            "label": "表面の水",
+            "ng": "骨材の重さに含めて放置",
+            "ok": "練り混ぜ水として差し引く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-admixture",
+      "start": 314.7,
+      "end": 342.0,
+      "narration": "混和材料は二つに分かれます。漢字は違いますが、読みはどちらも、こんわざいです。この動画では、粉のこんわざい、薬のこんわざい、と呼び分けます。粉のほうは、材料の材の字で、フライアッシュや高炉スラグの微粉末などです。量が多いので配合の計算に入れます。薬のほうは、薬剤の剤の字で、少しの量で空気や流れやすさを調整します。",
+      "caption": "粉の混和材と、少量の混和剤",
+      "visual": {
+        "kind": "sheet",
+        "heading": "混和材料は2つに分かれる",
+        "sheetTitle": "混和材料は2つに分かれる",
+        "rows": [
+          {
+            "label": "混和材（粉の材料）",
+            "value": "量が多く配合計算に入れる"
+          },
+          {
+            "label": "混和剤（薬剤）",
+            "value": "少量で性質を調整する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-chemical",
+      "start": 342.0,
+      "end": 361.1,
+      "narration": "代表的な薬剤は三つの働きで覚えます。同じ軟らかさを少ない水で得る減水剤。細かく独立した気泡を入れる空気連行剤、いわゆるエーイー剤。固まり始めを早めたり遅らせたりする剤です。それぞれ、なぜ欲しいのかは後の章でつながります。",
+      "caption": "減水と空気連行の薬剤",
+      "visual": {
+        "kind": "points",
+        "heading": "代表的な混和剤",
+        "items": [
+          "減水して水を少なく",
+          "細かい気泡を入れる",
+          "固まる速さを調整"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-water",
+      "start": 361.1,
+      "end": 383.7,
+      "narration": "練り混ぜる水も材料です。塩分は鉄筋をさびやすくし、糖分は固まるのを遅らせます。そのため上水道以外の水は、品質を確かめてから使います。鉄筋コンクリートに、海水をそのまま練り混ぜ水として使うことは認められていません。水は、量だけでなく中身も品質を左右するわけです。",
+      "caption": "練り混ぜ水は品質を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "水に入っては困るもの",
+        "items": [
+          "塩分は鉄筋に不利",
+          "糖分は固まりを遅らせる",
+          "海水は鉄筋に使わない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 383.7,
+      "end": 401.1,
+      "narration": "第1章の要点です。セメントと水のペーストが、骨材をつなぎます。材料を変えれば固まる速さや熱や流れやすさが変わり、骨材の表面の水は、ペーストの濃さを変えます。では、そのペーストはどう固まるのでしょうか。",
+      "caption": "第1章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "材料の要点",
+        "items": [
+          "ペーストがつなぐ",
+          "骨材は骨組み",
+          "水は量も質も大事"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 401.1,
+      "end": 414.3,
+      "narration": "第2章は、なぜ固まるのか、そして水の割合がどうして強さを決めるのか、です。ここが分かると、加水の禁止も、養生も、劣化への備えも、同じ理由で説明できます。",
+      "caption": "第2章 なぜ固まるのか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 なぜ固まるのか",
+        "items": [
+          "水和と水セメント比"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-not-dry",
+      "start": 414.3,
+      "end": 432.5,
+      "narration": "コンクリートは、乾いて固まるのではありません。セメントと水が化学反応を起こして固まります。この反応を水和、できたものを水和物と呼びます。乾いて固まると思い込むと、養生を、早く乾かす作業だと取り違えてしまいます。",
+      "caption": "乾くからではなく、反応する",
+      "visual": {
+        "kind": "compare",
+        "heading": "固まる理由",
+        "ngLabel": "よくある誤解",
+        "okLabel": "理由でつなぐと",
+        "rows": [
+          {
+            "label": "仕組み",
+            "ng": "水が蒸発して固まる",
+            "ok": "水とセメントが反応する"
+          },
+          {
+            "label": "養生",
+            "ng": "早く乾かす",
+            "ok": "水を切らさない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-growth",
+      "start": 432.5,
+      "end": 455.3,
+      "narration": "反応は、水に触れたセメント粒子の表面から始まります。生まれた水和物が伸びて、粒どうしが結びついていきます。水があった場所が少しずつ水和物で埋まるほど、すき間が減り、全体は固く、通しにくくなります。反応は一瞬では終わらず、水がある限り、時間をかけて続いていきます。",
+      "caption": "粒の表面から結びつきが育つ",
+      "visual": {
+        "kind": "points",
+        "heading": "水和の進み方",
+        "flow": [
+          "粒の表面で反応",
+          "水和物が育つ",
+          "互いに結びつく",
+          "すき間が減る"
+        ],
+        "items": [
+          "粒の表面で反応",
+          "水和物が育つ",
+          "互いに結びつく",
+          "すき間が減る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-setting",
+      "start": 455.3,
+      "end": 478.7,
+      "narration": "固まり方には二つの段階があります。練ったあと、だんだん形を変えられなくなる過程が凝結です。そこからさらに固さと強さが増していく過程が硬化です。打ち重ねや仕上げは凝結を、型枠を外す判断は硬化を基準に考えます。流れなくなったからといって、十分な強さが出たわけではありません。",
+      "caption": "凝結と硬化は別の段階",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの段階",
+        "sheetTitle": "二つの段階",
+        "rows": [
+          {
+            "label": "凝結",
+            "value": "流れなくなっていく"
+          },
+          {
+            "label": "硬化",
+            "value": "強さが育っていく"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-three",
+      "start": 478.7,
+      "end": 502.0,
+      "narration": "反応が進むには、水があること、温度が合うこと、時間があることの三つが要ります。どれかが欠けると、材料がよくても育ちきりません。養生、暑い時期と寒い時期の対策、検査の時期は、この三つから説明できます。現場の判断の多くは、この三つのどれを守り、どれを調整するかの問題です。",
+      "caption": "水・温度・時間の3条件",
+      "visual": {
+        "kind": "points",
+        "heading": "反応を進める3条件",
+        "items": [
+          "水がある",
+          "温度が合う",
+          "時間をかける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-water-use",
+      "start": 502.0,
+      "end": 525.3,
+      "narration": "練り混ぜた水は、すべてが反応に使われるわけではありません。反応で結びつく水、水和物の細かいすき間に保たれる水、そして行き場のない余りの水に分かれます。この余りが、あとで効いてきます。それでも水を多めに入れるのは、型枠の隅まで流し込んで締め固める軟らかさが要るからです。",
+      "caption": "使う水と、余る水",
+      "visual": {
+        "kind": "points",
+        "heading": "練り混ぜた水の行き先",
+        "flow": [
+          "反応で結びつく",
+          "水和物に抱えられる",
+          "余って残る"
+        ],
+        "items": [
+          "反応で結びつく",
+          "水和物に抱えられる",
+          "余って残る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-need",
+      "start": 525.3,
+      "end": 552.2,
+      "narration": "研究論文では、完全に水和させるのに必要な水は、セメントの重さの約44パーセントとされています。内訳は、結びつく水が約23パーセント、水和物に抱えられる水が約21パーセントです。実際の配合は、これより多くの水を入れるのがふつうです。数字そのものより、水には使われる分と余る分がある、という構図をつかんでください。",
+      "caption": "完全な水和に必要な水の目安",
+      "visual": {
+        "kind": "sheet",
+        "heading": "セメントの重さに対して",
+        "sheetTitle": "セメントの重さに対して",
+        "rows": [
+          {
+            "label": "結びつく水",
+            "value": "約23％"
+          },
+          {
+            "label": "抱えられる水",
+            "value": "約21％"
+          },
+          {
+            "label": "合わせて",
+            "value": "約44％"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-voids",
+      "start": 552.2,
+      "end": 570.8,
+      "narration": "余った水は、固まったあとに少しずつ抜け、その跡が細かいすき間として残ります。すき間が多いほど、強さは下がり、水や物質が通りやすくなります。水の多い配合が弱いのは、のりが薄まっているからだと考えると分かりやすいです。",
+      "caption": "余った水の跡がすき間になる",
+      "visual": {
+        "kind": "points",
+        "heading": "余る水が残すもの",
+        "flow": [
+          "余る水が抜ける",
+          "跡がすき間に",
+          "強さと緻密さが低下"
+        ],
+        "items": [
+          "余る水が抜ける",
+          "跡がすき間に",
+          "強さと緻密さが低下"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-wc",
+      "start": 570.8,
+      "end": 594.1,
+      "narration": "この濃さを表すのが、水セメント比です。水の重さを、セメントの重さで割って求めます。たとえば、水が170キログラム、セメントが340キログラムなら、50パーセントです。割る順番を逆にしないでください。セメントに対して水がどれだけあるか、つまり、のりの濃さを表す数字です。",
+      "caption": "水セメント比は、水÷セメント",
+      "visual": {
+        "kind": "points",
+        "heading": "水とセメントの割合",
+        "flow": [
+          "水の重さ",
+          "÷ セメントの重さ",
+          "＝ 水セメント比"
+        ],
+        "items": [
+          "水の重さ",
+          "÷ セメントの重さ",
+          "＝ 水セメント比"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c02-strength",
+      "start": 594.1,
+      "end": 618.2,
+      "narration": "一般に、水セメント比が小さいほど、硬化後のすき間が減り、圧縮への強さと、塩分や二酸化炭素を通しにくい性質が高まります。大きくすると逆に向かいます。強さと長持ちが、同じ一つの比から影響を受けるわけです。ただし、締固めと養生が十分で、比の効果が生きる、という点も忘れないでください。",
+      "caption": "比が小さいほど緻密で強い",
+      "visual": {
+        "kind": "compare",
+        "heading": "水セメント比の向き",
+        "ngLabel": "取り違え",
+        "okLabel": "実際の向き",
+        "rows": [
+          {
+            "label": "小さい",
+            "ng": "水が少なく弱くなる",
+            "ok": "すき間が減り強く緻密"
+          },
+          {
+            "label": "大きい",
+            "ng": "軟らかいので品質も良い",
+            "ok": "すき間が増え弱くなる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c02-limit",
+      "start": 618.2,
+      "end": 637.0,
+      "narration": "では、小さければ小さいほどよいかというと、そうではありません。水を抑えると粘りが強くなって施工しにくくなり、セメントを増やして比を下げれば、熱や縮みの負担も増えます。必要な性能に合わせて決める、というのが考え方です。",
+      "caption": "小さすぎても扱いにくい",
+      "visual": {
+        "kind": "points",
+        "heading": "比を下げすぎると",
+        "items": [
+          "粘りが強くなる",
+          "施工しにくい",
+          "セメント増で熱も増える"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c02-add-water",
+      "start": 637.0,
+      "end": 655.6,
+      "narration": "現場で水を足してはいけない理由も、ここから分かります。セメントの量は同じまま水だけ増えると、水セメント比が上がります。流れやすさは戻っても、約束した強さと耐久性の根拠が崩れます。だから調整は、配合と薬剤で行います。",
+      "caption": "現場の加水はなぜだめか",
+      "visual": {
+        "kind": "compare",
+        "heading": "軟らかさが足りないとき",
+        "ngLabel": "現場で水を足す",
+        "okLabel": "配合で対応する",
+        "rows": [
+          {
+            "label": "調整のしかた",
+            "ng": "その場で水を足す",
+            "ok": "工場と配合・薬剤を見直す"
+          },
+          {
+            "label": "結果",
+            "ng": "比が上がり根拠が崩れる",
+            "ok": "比を保って軟らかさを得る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 655.6,
+      "end": 671.6,
+      "narration": "第2章の要点です。コンクリートは水との反応で固まり、余った水の跡がすき間になります。水セメント比は、そのすき間の多さを左右する目安です。次は、固まる前の、軟らかいコンクリートを見ます。",
+      "caption": "第2章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "水とすき間の筋",
+        "flow": [
+          "余る水が増える",
+          "すき間が増える",
+          "強さと耐久性が下がる"
+        ],
+        "items": [
+          "余る水が増える",
+          "すき間が増える",
+          "強さと耐久性が下がる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 671.6,
+      "end": 684.6,
+      "narration": "第3章は、固まる前の性質です。流し込みやすさと、分かれにくさの両方を見ます。ここで分かれてしまったコンクリートは、固まった後に直すのが難しくなります。",
+      "caption": "第3章 固まる前の性質",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 固まる前の性質",
+        "items": [
+          "扱いやすさと分かれにくさ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-workability",
+      "start": 684.6,
+      "end": 708.4,
+      "narration": "ワーカビリティーとは、材料がばらけずに、運び、打ち込み、締め固め、仕上げができる度合いのことです。一つの試験の数字では決まりません。部材の形や鉄筋の込み具合、運び方によって、ちょうどよい状態が変わります。たとえば、鉄筋が込んだ壁と、広い床とでは、求める流れやすさが違います。",
+      "caption": "ワーカビリティーは総合評価",
+      "visual": {
+        "kind": "points",
+        "heading": "ワーカビリティー",
+        "items": [
+          "運びやすい",
+          "締め固めやすい",
+          "分かれにくい"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-slump",
+      "start": 708.4,
+      "end": 727.7,
+      "narration": "そのうち軟らかさを測るのが、スランプ試験です。円すいの上を切った形の型に詰め、真上に引き上げて、頂上が何センチ下がったかを測ります。数字が大きいほど、一般に軟らかい状態です。下がり方が崩れた場合は、そのまま比べられません。",
+      "caption": "スランプは軟らかさの目安",
+      "visual": {
+        "kind": "points",
+        "heading": "スランプ試験",
+        "flow": [
+          "円すい台の型に詰める",
+          "型を真上に引き上げる",
+          "下がった量を測る"
+        ],
+        "items": [
+          "円すい台の型に詰める",
+          "型を真上に引き上げる",
+          "下がった量を測る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-slump-limit",
+      "start": 727.7,
+      "end": 745.4,
+      "narration": "ここに落とし穴があります。スランプは軟らかさを示すだけで、ばらけにくさや、ポンプで送りやすいかまでは表しません。同じ値でも、粘りが違えば扱い心地は違います。大きいほど良い、と一言で決めないことが大切です。",
+      "caption": "同じスランプでも施工性は違う",
+      "visual": {
+        "kind": "compare",
+        "heading": "スランプの読み方",
+        "ngLabel": "よくある誤解",
+        "okLabel": "理由でつなぐと",
+        "rows": [
+          {
+            "label": "大きい",
+            "ng": "施工しやすいコンクリート",
+            "ok": "軟らかいが分かれる心配も"
+          },
+          {
+            "label": "同じ値",
+            "ng": "施工性も同じ",
+            "ok": "粘りや圧送性は別に見る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-slumploss",
+      "start": 745.4,
+      "end": 769.4,
+      "narration": "練ったコンクリートは、時間とともにスランプが小さくなります。反応が進み、水が蒸発し、骨材が水を吸うからです。気温が高いほど、また水の少ない配合ほど、影響が出やすくなります。だから打ち込むときの状態を基準に考えます。固まり始め、つまり凝結も、暑いほど早く、寒いほど遅くなります。",
+      "caption": "時間がたつと硬くなる",
+      "visual": {
+        "kind": "points",
+        "heading": "軟らかさが落ちる原因",
+        "items": [
+          "反応が進む",
+          "水が蒸発する",
+          "骨材が水を吸う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-air",
+      "start": 769.4,
+      "end": 791.1,
+      "narration": "次は空気です。練るときに自然に巻き込まれる、大きくて不ぞろいな泡があります。一方、エーイー剤で意図して入れる、細かく独立した丸い泡があります。役に立つ性質を持つのは、主に後のほうの泡です。同じ空気でも、大きさと散らばり方で働きが違う、ということです。",
+      "caption": "気泡には2種類ある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "気泡の違い",
+        "sheetTitle": "気泡の違い",
+        "rows": [
+          {
+            "label": "自然に巻き込む泡",
+            "value": "大きく不ぞろい"
+          },
+          {
+            "label": "薬剤で入れる泡",
+            "value": "細かく独立して丸い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-air-good",
+      "start": 791.1,
+      "end": 813.0,
+      "narration": "細かい泡には、二つの利点があります。小さな玉が転がるように働いて、軟らかさが出ること。そして、水が凍ってふくらむとき、押し出された水の逃げ場になることです。寒い地域の耐久性を支える、大事な空間です。泡どうしの間隔が近いほど、水は逃げ込みやすくなります。",
+      "caption": "細かい泡は凍結に備える",
+      "visual": {
+        "kind": "points",
+        "heading": "凍る水の逃げ場",
+        "flow": [
+          "水が凍ってふくらむ",
+          "押された水が泡へ",
+          "圧力が和らぐ"
+        ],
+        "items": [
+          "水が凍ってふくらむ",
+          "押された水が泡へ",
+          "圧力が和らぐ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/primary-materials/article.mdx"
+    },
+    {
+      "sceneId": "c03-air-trade",
+      "start": 813.0,
+      "end": 830.6,
+      "narration": "ただし空気は、強さにとってはすき間です。少なすぎれば凍結に弱くなり、多すぎれば圧縮の強さが下がります。片方を追うと、もう片方が失われる関係です。そのため、目標の範囲を決めて、受け入れのときに確かめます。",
+      "caption": "空気は多すぎても少なすぎても",
+      "visual": {
+        "kind": "compare",
+        "heading": "空気量の影響",
+        "ngLabel": "思い込み",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "少なすぎる",
+            "ng": "強さが出るので安心",
+            "ok": "凍結に弱くなる"
+          },
+          {
+            "label": "多すぎる",
+            "ng": "耐久性がさらに増す",
+            "ok": "強さが下がる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-segregation",
+      "start": 830.6,
+      "end": 853.4,
+      "narration": "材料は重さや大きさが違うので、ばらけようとします。これが材料分離です。高い所から落とすと粗い石が先に落ち、型枠の中で長く横へ流すと石が取り残されます。振動のかけすぎでも起こります。配合と施工の両方で防ぎます。石とモルタルが分かれた部分は、均一な性能になりません。",
+      "caption": "材料分離は重さの違いから",
+      "visual": {
+        "kind": "points",
+        "heading": "分かれやすい原因",
+        "items": [
+          "高い所から落とす",
+          "型枠内で長く横へ流す",
+          "振動をかけすぎる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-bleeding",
+      "start": 853.4,
+      "end": 874.2,
+      "narration": "打ち込んだあと、重い粒はゆっくり沈み、軽い水が上へ浮いてきます。これがブリーディングです。分離の仲間で、水が多い配合、細かい粒が足りない配合、固まるのが遅い条件で増えやすくなります。表面に水が光って見えるのは、この現象が起きている合図です。",
+      "caption": "水が上に浮くブリーディング",
+      "visual": {
+        "kind": "points",
+        "heading": "打ったあとに起こること",
+        "flow": [
+          "粒が沈む",
+          "水が上へ上がる",
+          "表面に水がたまる"
+        ],
+        "items": [
+          "粒が沈む",
+          "水が上へ上がる",
+          "表面に水がたまる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-bleed-effect",
+      "start": 874.2,
+      "end": 894.7,
+      "narration": "上がった水は、三か所に悪さをします。上の面には弱い層を作り、横に通る鉄筋の下には水の膜やすき間を残して、鉄筋との付き方を弱めます。打ち継ぐ面では、次の層との一体性を妨げます。水が多い配合ほど、この影響は大きくなりやすいと考えてください。",
+      "caption": "浮いた水が弱点を作る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "どこに影響が出るか",
+        "sheetTitle": "どこに影響が出るか",
+        "rows": [
+          {
+            "label": "上の面",
+            "value": "弱い層ができる"
+          },
+          {
+            "label": "鉄筋の下",
+            "value": "すき間ができて付着が落ちる"
+          },
+          {
+            "label": "打継ぎ部",
+            "value": "一体性が落ちる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-settle-crack",
+      "start": 894.7,
+      "end": 920.9,
+      "narration": "固まる前のひび割れには、二種類あります。沈下ひび割れは、沈もうとするコンクリートが鉄筋などに邪魔されて起こります。乾燥ひび割れは、表面の水が急に奪われて起こります。原因が違うので、対策を取り違えないようにします。沈下のひびは鉄筋の真上、乾燥のひびは風や日の当たる広い面に出やすい、と場所でも見分けます。",
+      "caption": "沈みを邪魔されるとひび",
+      "visual": {
+        "kind": "sheet",
+        "heading": "初期のひび割れ2種",
+        "sheetTitle": "初期のひび割れ2種",
+        "rows": [
+          {
+            "label": "沈下の原因",
+            "value": "鉄筋の上で沈みが止まる"
+          },
+          {
+            "label": "沈下の対策",
+            "value": "水を減らし再振動"
+          },
+          {
+            "label": "乾燥の原因",
+            "value": "表面の水が急に奪われる"
+          },
+          {
+            "label": "乾燥の対策",
+            "value": "風よけと早めの養生"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 920.9,
+      "end": 934.8,
+      "narration": "第3章の要点です。軟らかさだけで扱いやすさは決まらず、空気は範囲で管理し、水が浮けば弱点ができます。こうした性質を、材料の量の決め方で整えるのが、次の配合です。",
+      "caption": "第3章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "固まる前の要点",
+        "items": [
+          "軟らかさと分離は別",
+          "空気は範囲で管理",
+          "水が浮くと弱点に"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 934.8,
+      "end": 948.7,
+      "narration": "第4章は、配合の考え方です。何を先に決め、何を後から決めるのか、理由と一緒に追います。順番を知っていると、途中で条件が変わったときに、どこへ戻るかも分かります。",
+      "caption": "第4章 配合の考え方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 配合の考え方",
+        "items": [
+          "決める順番には理由がある"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-goals",
+      "start": 948.7,
+      "end": 966.9,
+      "narration": "配合とは、水、セメント、砂、石、空気の割合と量を決めることです。目標は、強さ、長持ちすること、施工しやすいこと、経済的であることの四つです。どれか一つだけを追うと、ほかが崩れるので、順番を決めて詰めていきます。",
+      "caption": "配合で満たしたい4つの目標",
+      "visual": {
+        "kind": "points",
+        "heading": "4つの目標",
+        "items": [
+          "強さ",
+          "長持ち",
+          "施工しやすさ",
+          "経済性"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-order",
+      "start": 966.9,
+      "end": 989.3,
+      "narration": "流れはこうです。まず構造物と施工の条件を整理します。次に水セメント比、単位水量、単位セメント量と進み、砂と石の割り振りを決めます。最後に試し練りで確かめます。前の決定が、次の条件になります。計算の公式を並べて覚えるより、この順を先に固定しておくと迷いません。",
+      "caption": "順番は条件から割合、量へ",
+      "visual": {
+        "kind": "points",
+        "heading": "配合を決める順",
+        "flow": [
+          "条件を整理",
+          "水セメント比",
+          "単位水量",
+          "単位セメント量",
+          "細骨材率",
+          "試し練り"
+        ],
+        "items": [
+          "条件を整理",
+          "水セメント比",
+          "単位水量",
+          "単位セメント量",
+          "細骨材率",
+          "試し練り"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-conditions",
+      "start": 989.3,
+      "end": 1012.2,
+      "narration": "最初の条件は、必要な強さ、置かれる環境、部材の寸法と鉄筋の間隔、運び方や打ち込み方です。目標のスランプや空気量、石の最大の大きさは、これらから考えます。多くは、発注者が仕様書で指定する事項でもあります。条件が曖昧なまま量を計算しても、合っているかを判断できません。",
+      "caption": "最初に条件をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "先に決まる条件",
+        "items": [
+          "必要な強さ",
+          "置かれる環境",
+          "部材と鉄筋の間隔",
+          "運び方と打ち方"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-strength-words",
+      "start": 1012.2,
+      "end": 1036.2,
+      "narration": "強さの言葉は三つに分けます。設計基準強度は、設計の計算で使う値です。呼び強度は、生コンを注文するときの区分です。配合強度は、工場が実際に狙って作る値です。似ていますが、使う人と場面が違います。配合強度が呼び強度より高いのは、試験の値がばらついても、下回る確率を抑えるためです。",
+      "caption": "3つの強度は立場が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "誰が使う値か",
+        "sheetTitle": "誰が使う値か",
+        "rows": [
+          {
+            "label": "設計基準強度",
+            "value": "設計の計算"
+          },
+          {
+            "label": "呼び強度",
+            "value": "注文の区分"
+          },
+          {
+            "label": "配合強度",
+            "value": "工場が狙う値"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-wc",
+      "start": 1036.2,
+      "end": 1055.3,
+      "narration": "ここで水セメント比です。強さから決まる上限と、環境など耐久性から決まる上限を比べて、厳しい方を採ります。架空の例で、強さからは55パーセント以下、耐久性からは50パーセント以下なら、50パーセント以下を満たす値にします。",
+      "caption": "水セメント比は厳しい方を採る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの上限を比べる例",
+        "sheetTitle": "二つの上限を比べる例",
+        "rows": [
+          {
+            "label": "強さから",
+            "value": "55％以下"
+          },
+          {
+            "label": "耐久性から",
+            "value": "50％以下"
+          },
+          {
+            "label": "採用",
+            "value": "50％以下を満たす値"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-env",
+      "start": 1055.3,
+      "end": 1079.1,
+      "narration": "国土交通省の共通仕様書では、一般の環境で、鉄筋コンクリートは55パーセント以下、無筋は60パーセント以下が示されています。塩分や凍結がある環境では、特記仕様書などで、より厳しい値がないかを確認します。環境で決まる上限は、どれだけ強さに余裕があっても、超えることはできません。",
+      "caption": "環境が厳しいほど上限は下がる",
+      "visual": {
+        "kind": "points",
+        "heading": "耐久性の上限",
+        "items": [
+          "一般の鉄筋は55％以下",
+          "一般の無筋は60％以下",
+          "塩分や凍結はさらに確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-durability-specification/article.mdx"
+    },
+    {
+      "sceneId": "c04-water",
+      "start": 1079.1,
+      "end": 1103.7,
+      "narration": "次が単位水量、つまりコンクリート1立方メートルに入れる水の重さです。目標の軟らかさ、石の大きさと形、粒の混ざり具合、空気量、混和剤などで決まります。軟らかくしたいほど、何もしなければ多くの水が必要になります。だから、水の量は、強さの計算からではなく、どう打ちたいかから決まってきます。",
+      "caption": "単位水量は施工性から決める",
+      "visual": {
+        "kind": "points",
+        "heading": "単位水量を左右するもの",
+        "items": [
+          "目標スランプ",
+          "石の大きさと形",
+          "空気と混和剤"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-water-cap",
+      "start": 1103.7,
+      "end": 1122.3,
+      "narration": "水が多いと、乾いて縮みやすく、ブリーディングも増えます。そのため上限の目安があり、土木では1立方メートルあたり175キログラム程度、建築では185キログラム程度です。分野で違うので、どちらの話かを確かめてください。",
+      "caption": "単位水量はできるだけ抑える",
+      "visual": {
+        "kind": "sheet",
+        "heading": "上限の目安",
+        "sheetTitle": "上限の目安",
+        "rows": [
+          {
+            "label": "土木の示方書",
+            "value": "175 kg/m3程度"
+          },
+          {
+            "label": "建築の標準仕様書",
+            "value": "185 kg/m3程度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-cement",
+      "start": 1122.3,
+      "end": 1148.3,
+      "narration": "水と水セメント比が決まると、セメントの量は自動で決まります。水の量を、小数に直した比で割ります。水が170キログラム、比が50パーセントなら、170割る0.50で、340キログラムです。百分率のまま割らないでください。セメントが多すぎれば、熱や費用の面で負担になり、水を減らす工夫がここでも効きます。",
+      "caption": "セメント量は割り算で出る",
+      "visual": {
+        "kind": "points",
+        "heading": "単位セメント量",
+        "flow": [
+          "単位水量170",
+          "÷ 水セメント比0.50",
+          "＝ 340 kg/m3"
+        ],
+        "items": [
+          "単位水量170",
+          "÷ 水セメント比0.50",
+          "＝ 340 kg/m3"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-sa",
+      "start": 1148.3,
+      "end": 1172.3,
+      "narration": "そして細骨材率です。これは、砂と石を合わせた体積のうち、砂が占める割合です。重さではなく体積で考えます。大きくするとモルタルが増え、石の間を満たしやすくなる一方、多すぎると、必要な水やペーストが増えてきます。同じ重さでも密度が違えば体積が違うので、重さの割合とは一致しません。",
+      "caption": "細骨材率は砂の割合",
+      "visual": {
+        "kind": "points",
+        "heading": "細骨材率",
+        "items": [
+          "骨材全体の体積のうち砂",
+          "多いとモルタルが増える",
+          "重さでなく体積の割合"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-sa-judge",
+      "start": 1172.3,
+      "end": 1190.7,
+      "narration": "細骨材率は、石の大きさ、粒の形、目標の軟らかさ、ポンプで送るかどうかなどを考えて選びます。大きければ必ず施工しやすい、という一方向の関係ではありません。ばらけないか、軟らかさは足りるかを、実際に練って確かめます。",
+      "caption": "大きいほど良いとは言えない",
+      "visual": {
+        "kind": "compare",
+        "heading": "細骨材率の考え方",
+        "ngLabel": "よくある誤解",
+        "okLabel": "理由でつなぐと",
+        "rows": [
+          {
+            "label": "大きくする",
+            "ng": "施工性はいつも良くなる",
+            "ok": "水とペーストが増える場合も"
+          },
+          {
+            "label": "決め方",
+            "ng": "式だけで確定する",
+            "ok": "試し練りで分離や軟らかさを見る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-volume",
+      "start": 1190.7,
+      "end": 1234.5,
+      "narration": "量の詰め方は、体積で考えます。1立方メートルは1000リットルです。水、セメント、空気の体積を引くと、残りが骨材の分です。重さを密度で割れば体積になり、体積に密度を掛ければ重さに戻ります。どこかの材料を増やせば、そのぶん別の材料の体積が減る、と考えると整理できます。架空の例で、水170キログラムは170リットル。セメント340キログラムは、密度を1リットルあたり3.15キログラムとすると約108リットル。空気4.5パーセントは45リットル。1000からこの三つを引いた677リットルが、骨材の分です。",
+      "caption": "全部の体積を1000リットルに",
+      "visual": {
+        "kind": "points",
+        "heading": "絶対容積の考え方",
+        "flow": [
+          "水・セメント・空気を引く",
+          "残りが骨材の体積",
+          "砂と石に分ける"
+        ],
+        "items": [
+          "水・セメント・空気を引く",
+          "残りが骨材の体積",
+          "砂と石に分ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-trial",
+      "start": 1234.5,
+      "end": 1259.5,
+      "narration": "机の上の配合は、まだ仮のものです。試し練りで、軟らかさ、空気量、分離しにくさを確かめ、強度の供試体も作ります。軟らかさが足りないときに水だけ足すと比が崩れるので、薬剤や細骨材率、セメントとの組で直します。一度に何か所も変えると原因が分からなくなるので、直した後はもう一度練って確かめます。",
+      "caption": "試し練りで直して確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "試し練り",
+        "flow": [
+          "練って軟らかさと空気を測る",
+          "強度の供試体を作る",
+          "ずれた所だけ直す"
+        ],
+        "items": [
+          "練って軟らかさと空気を測る",
+          "強度の供試体を作る",
+          "ずれた所だけ直す"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-field",
+      "start": 1259.5,
+      "end": 1282.8,
+      "narration": "示方配合は、骨材が表乾の状態という前提です。実際の砂が濡れていれば、その水の分だけ砂を多く量り、練り混ぜ水からは同じ量を差し引きます。狙いは砂を増やすことではなく、決めた水と骨材の量を保つことです。濡れた石があれば同じように計算し、二つの表面水を合わせて差し引きます。",
+      "caption": "現場では表面水を差し引く",
+      "visual": {
+        "kind": "points",
+        "heading": "現場配合への補正",
+        "items": [
+          "砂は表面水の分だけ増やす",
+          "水はその分だけ減らす"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 1282.8,
+      "end": 1297.4,
+      "narration": "第4章の要点です。水の割合は強さと耐久性から、水の量は施工性から考え、残りの体積を砂と石に分けます。決めた配合は、工場で正しく作り、現場で正しく受け取る必要があります。",
+      "caption": "第4章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "配合の順番",
+        "flow": [
+          "耐久性と強さで比",
+          "施工性で水",
+          "体積で骨材",
+          "試し練り"
+        ],
+        "items": [
+          "耐久性と強さで比",
+          "施工性で水",
+          "体積で骨材",
+          "試し練り"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1297.4,
+      "end": 1311.8,
+      "narration": "第5章は、製造と受入れです。工場で練って運ぶ生コンを、どう注文し、どう確かめるかを見ます。配合が正しくても、量り間違いや運搬の遅れがあれば、性能は変わってしまいます。",
+      "caption": "第5章 製造と受入れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 製造と受入れ",
+        "items": [
+          "注文して、確かめて受け取る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-ready",
+      "start": 1311.8,
+      "end": 1336.5,
+      "narration": "工場で練って届ける生コンを、レディーミクストコンクリートといいます。注文では、種類、呼び強度、スランプなどの軟らかさ、石の最大の大きさ、セメントの種類を組にして伝えます。品質の条件を、短い記号で共有するわけです。保証する材齢を28日以外にするなどの条件は、この五つとは別に指定します。",
+      "caption": "呼び方は品質の約束",
+      "visual": {
+        "kind": "points",
+        "heading": "呼び方の5要素",
+        "items": [
+          "コンクリートの種類",
+          "呼び強度とスランプ",
+          "石の最大寸法",
+          "セメントの種類"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-example",
+      "start": 1336.5,
+      "end": 1359.4,
+      "narration": "たとえば、普通、27、18、20、エヌという呼び方なら、普通コンクリートで、呼び強度27、スランプ18センチ、石の最大寸法20ミリ、普通ポルトランドセメントです。並びの順を知っていれば、記号は読み解けます。暗記するより、何を指定している記号かを読むことが大切です。",
+      "caption": "「普通27 18 20 N」を読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "呼び方の読み方の例",
+        "sheetTitle": "呼び方の読み方の例",
+        "rows": [
+          {
+            "label": "普通",
+            "value": "コンクリートの種類"
+          },
+          {
+            "label": "27・18",
+            "value": "呼び強度・スランプ"
+          },
+          {
+            "label": "20・N",
+            "value": "石の大きさ・普通セメント"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-plant",
+      "start": 1359.4,
+      "end": 1384.6,
+      "narration": "工場では、材料を種類ごとに分けて貯蔵します。違うセメントが同じ貯蔵槽に入れば、性質がずれます。砂は天気で表面の水が変わるので、定期的に測って計量に反映します。量るときの許される誤差は、水とセメントが特に厳しめです。水とセメントの比が性能を直接左右するので、この二つは細かく管理するわけです。",
+      "caption": "材料を分けて貯蔵し量る",
+      "visual": {
+        "kind": "points",
+        "heading": "工場の流れ",
+        "flow": [
+          "受け入れる",
+          "分けて貯蔵",
+          "量る",
+          "練り混ぜる"
+        ],
+        "items": [
+          "受け入れる",
+          "分けて貯蔵",
+          "量る",
+          "練り混ぜる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-mixing",
+      "start": 1384.6,
+      "end": 1408.7,
+      "narration": "練り混ぜは、工場のミキサで行います。時間は、長いほどよいとは限らず、均一になるかを試験で確かめて決めます。ミキサ車のドラムは、運ぶ間にゆっくり回して分離などを防ぐもので、練り混ぜそのものの代わりではありません。生コンは、工場で練り上がった状態を保って届ける、というのが基本です。",
+      "caption": "練り混ぜは工場のミキサで",
+      "visual": {
+        "kind": "compare",
+        "heading": "役割の違い",
+        "ngLabel": "誤解",
+        "okLabel": "正しい役割",
+        "rows": [
+          {
+            "label": "工場のミキサ",
+            "ng": "材料を保管するだけ",
+            "ok": "均一に練り混ぜる"
+          },
+          {
+            "label": "運搬車",
+            "ng": "ここで練り上げる",
+            "ok": "撹拌して分離を防ぐ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-time",
+      "start": 1408.7,
+      "end": 1432.8,
+      "narration": "品質は時間とともに変わるので、日本産業規格では、練り混ぜの開始から荷卸し地点に到着するまでを、原則1.5時間以内としています。購入者との協議で変える場合もあります。到着の時刻と、打ち終わる時刻は別の話です。時間がかかるほど、第3章で見た軟らかさや空気の変化が大きくなるからです。",
+      "caption": "到着までは原則1.5時間以内",
+      "visual": {
+        "kind": "points",
+        "heading": "時間の区間",
+        "flow": [
+          "練り混ぜ開始",
+          "運搬",
+          "荷卸し地点に到着"
+        ],
+        "items": [
+          "練り混ぜ開始",
+          "運搬",
+          "荷卸し地点に到着"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-note",
+      "start": 1432.8,
+      "end": 1455.9,
+      "narration": "ミキサ車が着いたら、試験の前に納入書を確かめます。注文した呼び方か、容積はどれだけか、何時に出て何時に着いたか。別のコンクリートを打ってしまえば、試験の値がよくても目的を果たせません。時刻は運搬時間の根拠にもなります。ここで違いに気づけば、打ち込む前に止められます。",
+      "caption": "まず納入書を照らし合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "納入書で照合",
+        "items": [
+          "呼び方",
+          "容積",
+          "発着の時刻",
+          "指定事項"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-three-inspect",
+      "start": 1455.9,
+      "end": 1480.8,
+      "narration": "検査は三つに分けると整理できます。材料が規格に合うかを見る、原材料の受入検査。作る途中が狙いどおりかを見る工程検査。そして荷卸し地点で、完成した生コンを受け取ってよいかを判定する製品検査です。見る相手と責任が違います。どの段階の誰の検査かを確かめると、選択肢や記録の読み違いが減ります。",
+      "caption": "検査は3つの目的に分かれる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "何を見る検査か",
+        "sheetTitle": "何を見る検査か",
+        "rows": [
+          {
+            "label": "原材料の受入検査",
+            "value": "届いた材料"
+          },
+          {
+            "label": "工程検査",
+            "value": "作る途中の状態"
+          },
+          {
+            "label": "製品検査",
+            "value": "荷卸しのコンクリート"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-onsite",
+      "start": 1480.8,
+      "end": 1504.4,
+      "narration": "荷卸し地点の検査では、軟らかさ、空気の量、塩化物の量を確かめ、圧縮強度の供試体を採ります。塩化物は鉄筋のさび、空気は凍結への備え、軟らかさは施工に関わります。第3章の性質が、ここで合否の項目になります。試験の前に水などを足せば、届いた品質そのものの判定にならなくなります。",
+      "caption": "荷卸しでは4項目を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "荷卸しで確かめる",
+        "items": [
+          "スランプ",
+          "空気量",
+          "塩化物の量",
+          "圧縮強度の供試体"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-strength",
+      "start": 1504.4,
+      "end": 1530.1,
+      "narration": "強度の判定は、二つを同時に満たすことが条件です。1回の試験結果、つまり供試体3本の平均が、呼び強度の85パーセント以上であること。そして3回の平均が呼び強度以上であることです。ばらつきを認めつつ、全体の水準も下げないための仕組みです。呼び強度を一回でも下回れば即不合格、という意味ではありません。",
+      "caption": "強度の合格は二つの条件",
+      "visual": {
+        "kind": "sheet",
+        "heading": "圧縮強度の判定",
+        "sheetTitle": "圧縮強度の判定",
+        "rows": [
+          {
+            "label": "1回ごと",
+            "value": "呼び強度の85％以上"
+          },
+          {
+            "label": "3回の平均",
+            "value": "呼び強度以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-manage",
+      "start": 1530.1,
+      "end": 1551.5,
+      "narration": "検査に合格していても、値がじわじわ下がっている場合があります。品質管理は、材料の水分や粒の変化を早く見つけて、配合や製造に戻す活動です。合否の判定だけでは、次の失敗は防げません。たとえば、砂の表面の水が変わったら、量る水と砂の値をすぐに直します。",
+      "caption": "検査と品質管理は違う",
+      "visual": {
+        "kind": "compare",
+        "heading": "二つの活動",
+        "ngLabel": "取り違え",
+        "okLabel": "本来の役目",
+        "rows": [
+          {
+            "label": "検査",
+            "ng": "工程の変化を見張る",
+            "ok": "基準に合うか判定する"
+          },
+          {
+            "label": "品質管理",
+            "ng": "合否だけを決める",
+            "ok": "変化の兆しで直す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1551.5,
+      "end": 1566.1,
+      "narration": "第5章の要点です。呼び方で品質を約束し、工場で正しく量って練り、現場で照合して判定します。合格した生コンを、型枠の中でよい構造物にできるかは、次の施工にかかっています。",
+      "caption": "第5章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "注文から受入れ",
+        "flow": [
+          "呼び方で約束",
+          "工場で量る",
+          "納入書を照合",
+          "荷卸しで判定"
+        ],
+        "items": [
+          "呼び方で約束",
+          "工場で量る",
+          "納入書を照合",
+          "荷卸しで判定"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1566.1,
+      "end": 1578.8,
+      "narration": "第6章は、運搬、打込み、締固めです。目標は、ばらけず、すき間なく、切れ目なく詰めることです。どれか一つが欠けても、固まった後の性能に傷が残ります。",
+      "caption": "第6章 運搬・打込み・締固め",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 運搬・打込み・締固め",
+        "items": [
+          "ばらけず、すき間なく、切れ目なく"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-plan",
+      "start": 1578.8,
+      "end": 1602.8,
+      "narration": "現場の品質は、打つ前の段取りで大きく決まります。工場が出せる量と現場で打てる速さ、経路、機械、人員、天気、打ち継ぐ位置を合わせます。供給が遅れれば継ぎ目の不良、来すぎれば車の待ち時間で軟らかさが落ちます。何かが起きてから考えるのでは、固まっていくコンクリートに間に合いません。",
+      "caption": "段取りは打つ前に決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "打込み前に合わせる",
+        "items": [
+          "供給の速さ",
+          "運ぶ経路と機械",
+          "人員と予備",
+          "打ち継ぐ位置"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-form",
+      "start": 1602.8,
+      "end": 1627.1,
+      "narration": "型枠は、生コンの圧力に耐えて形を保つ器です。すき間があると、モルタル分だけが漏れて、詰まりの悪い所ができます。乾いた型枠は水を吸うので、あらかじめ湿らせます。鉄筋の位置を保つ部品も確かめ、かぶりの厚さを守ります。壁の下の方に確認用の開口を残し、詰まり具合を確かめる工夫もあります。",
+      "caption": "型枠は漏れと乾きを防ぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "打込み前の点検",
+        "items": [
+          "すき間と緩み",
+          "かぶりを保つ部品",
+          "型枠を湿らせる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-pipe",
+      "start": 1627.1,
+      "end": 1655.2,
+      "narration": "現場の中の運び方は、ポンプ、クレーンで吊るバケット、斜めの溝を滑らせて流すシュートなどです。どれも、材料がばらけること、軟らかさや空気が変わること、打込みが途切れることを防ぐように選びます。高い所から自由に落とすのは避けます。なお、ポンプの管を潤すために先に送るモルタルは、水の割合が違うので、原則として構造体に使いません。",
+      "caption": "場内運搬は分離と変化を防ぐ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "運び方の特徴",
+        "sheetTitle": "運び方の特徴",
+        "rows": [
+          {
+            "label": "ポンプ",
+            "value": "高所や狭い所へ送る"
+          },
+          {
+            "label": "バケット",
+            "value": "まとめて吊って運ぶ"
+          },
+          {
+            "label": "シュート",
+            "value": "流し落として運ぶ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-nofleet",
+      "start": 1655.2,
+      "end": 1677.9,
+      "narration": "打ち込むときは、振動機で横へ流してならそうとせず、入れたい場所の近くに供給します。横に流すと、石が残って、モルタルだけが先へ行きます。一層の厚さは、振動機が下の層まで届くように決めます。薄すぎる層を長い時間かけて打つと、今度は下の層が固まりに近づいてしまいます。",
+      "caption": "横流しをせず、近くに入れる",
+      "visual": {
+        "kind": "compare",
+        "heading": "打ち込み方",
+        "ngLabel": "避けたい",
+        "okLabel": "基本",
+        "rows": [
+          {
+            "label": "供給の位置",
+            "ng": "一か所から流して広げる",
+            "ok": "移動しながら近くに入れる"
+          },
+          {
+            "label": "層の厚さ",
+            "ng": "厚くまとめて打つ",
+            "ok": "振動機が届く厚さにする"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-cold",
+      "start": 1677.9,
+      "end": 1700.7,
+      "narration": "下の層が固まり始めてから上を重ねると、二つが一体にならず、継ぎ目の欠陥が残ります。これがコールドジョイントです。第3章の凝結の速さがここで効きます。暑い日ほど、重ねてよい時間は短くなります。区画を分けたり、打つ順を工夫したりして、重ねるまでの間隔を短く保ちます。",
+      "caption": "固まり始める前に重ねる",
+      "visual": {
+        "kind": "points",
+        "heading": "打重ねの限度",
+        "flow": [
+          "下の層がまだ軟らかい",
+          "上を重ねて振動",
+          "一体になる"
+        ],
+        "items": [
+          "下の層がまだ軟らかい",
+          "上を重ねて振動",
+          "一体になる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-settle",
+      "start": 1700.7,
+      "end": 1717.4,
+      "narration": "柱や壁と、床や梁のように深さが違うところは、深い部分を先に打ち、沈みが落ち着いてから続けます。そうしないと境目に沈下ひび割れが出ます。ただし待ちすぎると継ぎ目になるので、待ち時間も管理します。",
+      "caption": "深い所を先に、沈みを待つ",
+      "visual": {
+        "kind": "points",
+        "heading": "段差のある部材",
+        "items": [
+          "柱や壁を先に打つ",
+          "沈みが落ち着くのを待つ",
+          "待ちすぎない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-vibrate",
+      "start": 1717.4,
+      "end": 1739.5,
+      "narration": "締固めは、型枠の隅や鉄筋の周りまで詰め、余分な空気を追い出す作業です。内部振動機は鉛直に、下の層へ少し届くまで差し込み、一定の間隔で移動します。抜くときはゆっくりと、穴を残さないようにします。鉄筋や型枠に押し当てて、コンクリートを運ぶ道具ではありません。",
+      "caption": "振動機は鉛直に下の層まで",
+      "visual": {
+        "kind": "points",
+        "heading": "内部振動機の使い方",
+        "flow": [
+          "鉛直に差し込む",
+          "下の層へ少し入れる",
+          "ゆっくり引き抜く"
+        ],
+        "items": [
+          "鉛直に差し込む",
+          "下の層へ少し入れる",
+          "ゆっくり引き抜く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-vibrate-judge",
+      "start": 1739.5,
+      "end": 1760.2,
+      "narration": "いつまで振動させるかは、時間の長さではなく状態で判断します。大きな泡が出なくなり、表面が水平に近づき、のりがまんべんなく現れるのが目安です。足りなければ空洞、かけすぎれば石が沈んで水が浮きます。長くかけるほど密になる、とは限らないのです。",
+      "caption": "時間ではなく状態で見極める",
+      "visual": {
+        "kind": "points",
+        "heading": "締固め完了の目安",
+        "items": [
+          "大きな泡が出ない",
+          "表面がほぼ水平",
+          "ペーストが均等に出る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-joint",
+      "start": 1760.2,
+      "end": 1785.4,
+      "narration": "続けて打てないときは、打ち継ぎを設けます。古い面には、浮いた水と細かい粉でできた弱い層、レイタンスが残ります。これを除いて粗い面を出し、湿らせて、水はためずに打ちます。浮き水の性質を知っていると、理由が分かります。打ち継ぐ位置は、大きな力がかかりにくい場所を基本に、前もって決めておきます。",
+      "caption": "打ち継ぎ面は弱い層を除く",
+      "visual": {
+        "kind": "points",
+        "heading": "打ち継ぎの準備",
+        "flow": [
+          "表面の弱い層を除く",
+          "粗い面を出す",
+          "湿らせて打つ"
+        ],
+        "items": [
+          "表面の弱い層を除く",
+          "粗い面を出す",
+          "湿らせて打つ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-finish",
+      "start": 1785.4,
+      "end": 1810.1,
+      "narration": "床などの仕上げでは、浮いてきた水が残るうちに、こて仕上げを進めないことです。その水を表面に練り込むと、弱い層ができます。逆に風や日射で急に乾くときは、水を撒いてのりを薄めるのではなく、風よけや覆いで蒸発を抑えます。凝結の前に表面の水が足りなくなると、細かいひび割れが出やすくなります。",
+      "caption": "水が残るうちは仕上げない",
+      "visual": {
+        "kind": "compare",
+        "heading": "仕上げの注意",
+        "ngLabel": "避けたい",
+        "okLabel": "基本",
+        "rows": [
+          {
+            "label": "浮き水",
+            "ng": "こてで練り込む",
+            "ok": "引くのを待ってから仕上げる"
+          },
+          {
+            "label": "乾く日",
+            "ng": "表面に水を撒く",
+            "ok": "風よけや被覆で蒸発を抑える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-hot-cold",
+      "start": 1810.1,
+      "end": 1833.7,
+      "narration": "条件が特別な場合も、理由は同じです。暑い時期は急な乾燥と早い凝結、寒い時期は固まる前の凍結、厚い部材は内部の熱と表面との温度差によるひび割れが主な心配です。普通の時期のやり方をそのまま当てはめないようにします。どの心配に当たるのかを先に分ければ、取るべき対策が決まります。",
+      "caption": "暑中・寒中・マスは分けて考える",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主な心配",
+        "sheetTitle": "主な心配",
+        "rows": [
+          {
+            "label": "暑い時期",
+            "value": "急な乾燥と早い凝結"
+          },
+          {
+            "label": "寒い時期",
+            "value": "固まる前の凍結"
+          },
+          {
+            "label": "厚い部材",
+            "value": "内外の温度差のひび"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1833.7,
+      "end": 1847.4,
+      "narration": "第6章の要点です。分離させないように近くに入れ、下が固まる前に重ね、状態を見て締め固めます。打ち終わっても品質は決まりません。次は、固まっていく間の養生です。",
+      "caption": "第6章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "施工の要点",
+        "items": [
+          "近くに入れる",
+          "時間内に重ねる",
+          "状態で締固め判断"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1847.4,
+      "end": 1860.1,
+      "narration": "第7章は、養生と、型枠を外す時期です。第2章の、水、温度、時間の三条件が、現場の判断になります。打ち終わった後の数日が、表面の長持ちを左右します。",
+      "caption": "第7章 養生と型枠",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 養生と型枠を外す時期",
+        "items": [
+          "水と温度と強さで判断する"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-what",
+      "start": 1860.1,
+      "end": 1884.4,
+      "narration": "養生とは、打ったコンクリートの水分と温度を保ち、衝撃や振動から守ることです。打込みが終わった時点では、反応は始まったばかりです。ここで手を抜くと、後から直すのが難しい弱さが、表面に残ります。方法、開始の時期、期間、温度の対策は打つ前に決め、測った時刻と位置が分かる記録を残します。",
+      "caption": "養生は反応を守る仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "養生で守るもの",
+        "items": [
+          "水分",
+          "温度",
+          "衝撃や振動から保護"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c07-dry",
+      "start": 1884.4,
+      "end": 1906.6,
+      "narration": "コンクリートは表面から先に水を失います。乾くと、反応に使うはずの水が足りなくなり、表層はすき間の多い粗い状態になります。内部は強くても、外から水や塩分が入りやすい入口ができてしまうのです。風の強い日、日差しの強い日、空気が乾いた日は、とくに注意が必要です。",
+      "caption": "乾くと表面の反応が止まる",
+      "visual": {
+        "kind": "points",
+        "heading": "早く乾くと",
+        "flow": [
+          "表面の水が失われる",
+          "反応が止まる",
+          "粗い表層になる"
+        ],
+        "items": [
+          "表面の水が失われる",
+          "反応が止まる",
+          "粗い表層になる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-timing",
+      "start": 1906.6,
+      "end": 1928.5,
+      "narration": "順番は、まず水を逃がさないことです。打ってすぐは、日よけや風よけで蒸発を抑えます。表面を荒らさない程度に固まってから、水を張る、散水する、湿った布で覆うなどで給水します。型枠を外した面も養生を続けます。早く水をかければよいわけではなく、順番があります。",
+      "caption": "まず逃がさず、次に水を足す",
+      "visual": {
+        "kind": "points",
+        "heading": "湿潤養生の順",
+        "flow": [
+          "日よけ・風よけ",
+          "表面が荒れない硬さ",
+          "散水や湿布で給水"
+        ],
+        "items": [
+          "日よけ・風よけ",
+          "表面が荒れない硬さ",
+          "散水や湿布で給水"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-days",
+      "start": 1928.5,
+      "end": 1951.3,
+      "narration": "湿らせる日数の目安は、たとえば日平均気温が15度以上で普通ポルトランドセメントなら、5日以上です。気温が低い場合や混合セメントでは長くなります。反応が遅い条件ほど長く湿らせる、と理由で覚えてください。適用する基準や特記仕様書で、その現場の条件を確かめてください。",
+      "caption": "日数はセメントと気温で変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "湿潤養生の標準の一例",
+        "sheetTitle": "湿潤養生の標準の一例",
+        "rows": [
+          {
+            "label": "日平均15℃以上・普通",
+            "value": "5日以上"
+          },
+          {
+            "label": "気温が下がる",
+            "value": "日数を長く"
+          },
+          {
+            "label": "混合セメント",
+            "value": "長めになる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c07-cold",
+      "start": 1951.3,
+      "end": 1970.1,
+      "narration": "低い温度では反応が遅れますが、凍らなければ少しずつ進みます。だから保温して、期間を延ばします。一方、固まって間もない時期に凍ると、組織そのものが壊れ、後から養生を直しても戻りません。寒中では凍結させないことが先です。",
+      "caption": "寒いと遅れ、凍ると傷つく",
+      "visual": {
+        "kind": "compare",
+        "heading": "低温の影響",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "凍らない低温",
+            "ng": "反応が止まる",
+            "ok": "遅れるので日数を延ばす"
+          },
+          {
+            "label": "若い時期の凍結",
+            "ng": "養生し直せば戻る",
+            "ok": "組織が壊れて戻らない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-hot",
+      "start": 1970.1,
+      "end": 1992.9,
+      "narration": "高い温度では、反応が速く、早い時期の強さは大きくなります。その代わり、長い期間の伸びは小さくなる傾向があります。型枠を早く外すための加熱では、温度を上げすぎないことが、後々の品質につながります。早く固めることと、長持ちするように固めることは、同じではありません。",
+      "caption": "高温は早いが後で伸びにくい",
+      "visual": {
+        "kind": "points",
+        "heading": "養生温度の影響",
+        "flow": [
+          "高温",
+          "初期の強さが早い",
+          "長期の伸びは小さめ"
+        ],
+        "items": [
+          "高温",
+          "初期の強さが早い",
+          "長期の伸びは小さめ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-mass",
+      "start": 1992.9,
+      "end": 2017.6,
+      "narration": "反応は熱を出します。厚い部材では内部に熱がこもり、外気に触れる表面との温度差で、ひび割れが起こることがあります。保温して急に冷やさないことも養生です。冷たい水を撒きすぎると、かえって差を広げる場合があります。発熱の小さいセメントを選ぶ、打ち込む区画を分ける、といった対策も使われます。",
+      "caption": "厚い部材は温度差に注意",
+      "visual": {
+        "kind": "points",
+        "heading": "温度ひび割れ",
+        "flow": [
+          "内部が水和熱で高温",
+          "表面は冷える",
+          "差がひび割れに"
+        ],
+        "items": [
+          "内部が水和熱で高温",
+          "表面は冷える",
+          "差がひび割れに"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/special-concrete-selection/article.mdx"
+    },
+    {
+      "sceneId": "c07-form",
+      "start": 2017.6,
+      "end": 2039.7,
+      "narration": "型枠や支えを外す時期は、決まった日数ではなく、必要な強さに達したかで決めます。温度で反応の速さが変わるので、同じ三日でも夏と冬では中身が違います。必要な値は、適用する基準と施工計画で確認してください。柱の側面と、梁の下の支えとでは、求める強さも違います。",
+      "caption": "型枠は日数ではなく強度で外す",
+      "visual": {
+        "kind": "compare",
+        "heading": "型枠を外す判断",
+        "ngLabel": "危ない決め方",
+        "okLabel": "強度で判断",
+        "rows": [
+          {
+            "label": "日数",
+            "ng": "何日たったら外す",
+            "ok": "必要な強さに達したら外す"
+          },
+          {
+            "label": "根拠",
+            "ng": "経験の勘",
+            "ok": "同じ条件で養生した供試体"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-specimen",
+      "start": 2039.7,
+      "end": 2064.7,
+      "narration": "水中で温度を一定にした標準養生の供試体は、配合の品質を確かめるためのものです。現場の構造体は、風や気温の影響を受けます。型枠を外す判断には、構造物に近い条件で養生した供試体を使います。何を判定する試験体かを先に見ます。同じ生コンから採っても、置かれた場所で育ち方が変わる、ということです。",
+      "caption": "供試体と構造体は条件が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "養生の違い",
+        "sheetTitle": "養生の違い",
+        "rows": [
+          {
+            "label": "標準養生の供試体",
+            "value": "水中で温度が一定"
+          },
+          {
+            "label": "現場の構造体",
+            "value": "気温や風の影響を受ける"
+          },
+          {
+            "label": "判断の供試体",
+            "value": "構造物に近い条件で養生"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 2064.7,
+      "end": 2077.2,
+      "narration": "第7章の要点です。水を切らさず、温度を守り、強さを確かめて型枠を外します。では、こうして固まったコンクリートには、どんな性質があるのでしょうか。",
+      "caption": "第7章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "養生の要点",
+        "flow": [
+          "水を逃がさない",
+          "温度を守る",
+          "強度で型枠を外す"
+        ],
+        "items": [
+          "水を逃がさない",
+          "温度を守る",
+          "強度で型枠を外す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 2077.2,
+      "end": 2090.9,
+      "narration": "第8章は、固まった後の性質です。強さと変形、そして縮みがひび割れになる理由を追います。固まった後の性能には、ここまでの水の量、締固め、養生がそのまま表れます。",
+      "caption": "第8章 固まった後の性質",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 固まった後の性質",
+        "items": [
+          "強さ・変形・縮み"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-compress",
+      "start": 2090.9,
+      "end": 2112.1,
+      "narration": "基本は圧縮強度です。直径の二倍の高さを持つ円柱の供試体を上下から押して、壊れるまでの最大の力を、断面の面積で割ります。端の面が平らでないと力が偏り、本来より低い値で壊れることがあります。配合や受入れで出てきた強度は、この試験の値を指しています。",
+      "caption": "圧縮強度は押しつぶして測る",
+      "visual": {
+        "kind": "points",
+        "heading": "圧縮強度の試験",
+        "flow": [
+          "円柱の供試体を作る",
+          "上下から押す",
+          "最大の力を面積で割る"
+        ],
+        "items": [
+          "円柱の供試体を作る",
+          "上下から押す",
+          "最大の力を面積で割る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-condition",
+      "start": 2112.1,
+      "end": 2130.0,
+      "narration": "強度の値は、試験の条件でも動きます。供試体が大きいほど欠陥を含みやすく、値は小さめになる傾向です。乾かしてから試験すると高めに出やすくなります。数字を比べるときは、形、養生、何日目の値かをそろえて読みます。",
+      "caption": "試験の条件で値は変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "値に影響する例",
+        "sheetTitle": "値に影響する例",
+        "rows": [
+          {
+            "label": "供試体が大きい",
+            "value": "小さめに出やすい"
+          },
+          {
+            "label": "乾かしてから試験",
+            "value": "高めに出やすい"
+          },
+          {
+            "label": "養生と材齢",
+            "value": "伸び方が変わる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-age",
+      "start": 2130.0,
+      "end": 2153.1,
+      "narration": "呼び強度は、指定がなければ、28日目の値で保証されます。ただし28日は検査の区切りであって、完成の日ではありません。水分があれば反応はその先も進みます。早く乾かせば、この伸びと表層が緻密になる機会を失います。設計で別の材齢を使う場合は、注文でもその材齢を指定します。",
+      "caption": "28日は区切りで、完成ではない",
+      "visual": {
+        "kind": "points",
+        "heading": "28日という材齢",
+        "items": [
+          "検査の区切り",
+          "水があれば反応は続く",
+          "指定で変わることも"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-tension",
+      "start": 2153.1,
+      "end": 2177.1,
+      "narration": "コンクリートは、押す力には強い一方で、引っ張る力にはずっと弱い材料です。曲げの強さも引っ張りの強さも、圧縮よりかなり小さくなります。そこで引っ張られる側に鉄筋を入れて補うのが、鉄筋コンクリートの考え方です。鉄筋は引っ張りに、コンクリートは圧縮に、と得意な力を分担させています。",
+      "caption": "引っ張りには弱い",
+      "visual": {
+        "kind": "compare",
+        "heading": "力の種類と強さ",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "引っ張り",
+            "ng": "圧縮と同じくらい強い",
+            "ok": "圧縮よりずっと弱い"
+          },
+          {
+            "label": "対策",
+            "ng": "コンクリートを厚くするだけ",
+            "ok": "引っ張り側を鉄筋で補う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-bond",
+      "start": 2177.1,
+      "end": 2200.7,
+      "narration": "鉄筋と組めるのには理由があります。熱で伸び縮みする割合が近く、付着して力を伝え合えること。さらに、コンクリートの強いアルカリ性が、鉄筋の表面に薄い保護の膜を保ちます。この膜の話が、次の章の劣化の鍵になります。どれか一つが崩れると、鉄筋コンクリートとしての働きが弱まります。",
+      "caption": "鉄筋と一体になる理由",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄筋と組める理由",
+        "items": [
+          "熱での伸び縮みが近い",
+          "付着で力を伝える",
+          "アルカリが鉄筋を守る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "sceneId": "c08-ndt",
+      "start": 2200.7,
+      "end": 2225.0,
+      "narration": "完成した構造物を壊さず調べる方法もあります。ハンマーの跳ね返りは表面の硬さ、超音波は内部の均質さ、電磁波などは鉄筋の位置を調べます。推定値は条件に左右されるので、強さの確認には、抜き取った円柱で補います。とくに跳ね返りの試験は表面だけを見ていて、中の強さや空洞までは分かりません。",
+      "caption": "壊さず調べる試験は目安",
+      "visual": {
+        "kind": "sheet",
+        "heading": "非破壊試験の役割",
+        "sheetTitle": "非破壊試験の役割",
+        "rows": [
+          {
+            "label": "打撃の跳ね返り",
+            "value": "表面の硬さから強さを推定"
+          },
+          {
+            "label": "超音波",
+            "value": "均質さや空洞を探る"
+          },
+          {
+            "label": "電磁波など",
+            "value": "鉄筋の位置と深さ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-elastic",
+      "start": 2225.0,
+      "end": 2248.1,
+      "narration": "変形のしにくさを表すのが、弾性係数です。同じ力を受けたとき、大きいほど変形は小さくなります。強度が高いほど大きくなる傾向ですが、強度だけでは決まらず、骨材の種類や量にも影響されます。軽い骨材では小さめです。たわみやひび割れを考えるときは、強さと並んで大事な性質です。",
+      "caption": "弾性係数は変形しにくさ",
+      "visual": {
+        "kind": "points",
+        "heading": "弾性係数",
+        "items": [
+          "力とひずみの関係",
+          "大きいほど変形しにくい",
+          "骨材の種類も影響"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-creep",
+      "start": 2248.1,
+      "end": 2270.5,
+      "narration": "力をかけ続けると、時間とともに変形がじわじわ増えます。これがクリープです。若いうちに力をかける、水セメント比が大きい、乾きやすい、部材が薄いという条件で大きくなりやすく、力を外しても完全には戻りません。長い年月の変形を見込むときに、この性質を考えに入れます。",
+      "caption": "押し続けると少しずつ縮む",
+      "visual": {
+        "kind": "points",
+        "heading": "クリープ",
+        "flow": [
+          "一定の力をかけ続ける",
+          "時間とともに変形が増える",
+          "外しても戻りきらない"
+        ],
+        "items": [
+          "一定の力をかけ続ける",
+          "時間とともに変形が増える",
+          "外しても戻りきらない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-shrink",
+      "start": 2270.5,
+      "end": 2294.3,
+      "narration": "固まったコンクリートは、水が抜けると縮みます。これが乾燥収縮です。単位水量が多いほど大きくなる傾向があります。ここでも水の量です。軟らかくするために水を足すと、強さだけでなく、縮みの面でも不利になります。単位水量だけでなく、骨材の量を適切にすることも、この縮みに関わります。",
+      "caption": "乾くと縮むのが乾燥収縮",
+      "visual": {
+        "kind": "points",
+        "heading": "乾燥収縮",
+        "flow": [
+          "水が外へ抜ける",
+          "体積が小さくなる",
+          "水が多いほど大きい"
+        ],
+        "items": [
+          "水が外へ抜ける",
+          "体積が小さくなる",
+          "水が多いほど大きい"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-restraint",
+      "start": 2294.3,
+      "end": 2320.0,
+      "narration": "縮むだけなら、ひびは入りにくいものです。鉄筋や周りの部材が縮みを止めると、内側に引っ張る力が生まれます。引っ張りに弱いコンクリートは、そこで割れます。縮み、拘束、引っ張りの弱さ。この三つをつなげて理解してください。手当ては、水の量を抑え、十分に養生し、目地や鉄筋でひびの場所と幅を抑えることです。",
+      "caption": "縮みを止められるとひびになる",
+      "visual": {
+        "kind": "points",
+        "heading": "ひび割れの仕組み",
+        "flow": [
+          "縮もうとする",
+          "鉄筋や周囲が止める",
+          "引っ張りが生じてひび"
+        ],
+        "items": [
+          "縮もうとする",
+          "鉄筋や周囲が止める",
+          "引っ張りが生じてひび"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-crack-kinds",
+      "start": 2320.0,
+      "end": 2345.9,
+      "narration": "ひび割れは、いつ出たかと、どこに沿うかを手がかりにします。打って数時間なら沈下や急な乾燥、数日から二週間ほどなら温度差、数週間から数か月なら乾燥収縮、何年もたってからなら劣化が候補です。ひびは乾燥のせい、と決めつけると対策を取り違えます。幅や向き、鉄筋の位置との重なりも、合わせて記録しておきます。",
+      "caption": "ひびは原因で対策が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ひび割れの原因の例",
+        "sheetTitle": "ひび割れの原因の例",
+        "rows": [
+          {
+            "label": "数時間",
+            "value": "沈下や急な乾燥"
+          },
+          {
+            "label": "数日〜二週間",
+            "value": "水和熱の温度差"
+          },
+          {
+            "label": "数週間〜数か月",
+            "value": "乾燥収縮"
+          },
+          {
+            "label": "何年もたつ",
+            "value": "劣化"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-crack-causes/article.mdx"
+    },
+    {
+      "sceneId": "c08-watertight",
+      "start": 2345.9,
+      "end": 2362.1,
+      "narration": "もう一つ大事なのが、水密性、水を通しにくい性質です。水セメント比を適切に小さくし、すき間なく締め固め、初めの養生を行うことで高まります。これはそのまま、次の章の劣化への抵抗力になります。",
+      "caption": "水を通しにくい性質",
+      "visual": {
+        "kind": "points",
+        "heading": "水密性を高める",
+        "items": [
+          "水セメント比を抑える",
+          "十分に締め固める",
+          "初めの養生を行う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 2362.1,
+      "end": 2375.1,
+      "narration": "第8章の要点です。圧縮に強く引っ張りに弱いから鉄筋で補い、水が抜けて縮むのを止められると割れます。では、長い年月で何が壊れるのか、劣化を見ていきます。",
+      "caption": "第8章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "硬化後の要点",
+        "flow": [
+          "押す力に強い",
+          "引っ張りに弱い",
+          "水が抜けて縮む"
+        ],
+        "items": [
+          "押す力に強い",
+          "引っ張りに弱い",
+          "水が抜けて縮む"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 2375.1,
+      "end": 2389.5,
+      "narration": "第9章は、劣化です。代表的な四つを、何が入り、何が壊れ、何で防ぐかの順で見ていきます。固まった後に起こる傷みは、ここまでの材料、配合、施工の選び方と結びついています。",
+      "caption": "第9章 劣化とのつながり",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 劣化",
+        "items": [
+          "中性化・塩害・膨張・凍害"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-two-types",
+      "start": 2389.5,
+      "end": 2407.2,
+      "narration": "四つは二組に分けられます。中性化と塩害は、コンクリートがおおむね保たれたまま、鉄筋を守る力が失われます。アルカリシリカ反応と凍害は、コンクリートそのものが膨らんで壊れます。最初に何が壊れるかを押さえます。",
+      "caption": "鉄筋が先か、本体が先か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "最初に壊れるもの",
+        "sheetTitle": "最初に壊れるもの",
+        "rows": [
+          {
+            "label": "中性化・塩害",
+            "value": "鉄筋を守る力"
+          },
+          {
+            "label": "アルカリシリカ反応・凍害",
+            "value": "コンクリート本体"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-carbon",
+      "start": 2407.2,
+      "end": 2430.8,
+      "narration": "まず中性化です。空気中の二酸化炭素がすき間から入り、コンクリートの成分と反応して、アルカリ性を下げます。下がった部分が鉄筋まで届くと、守っていた膜が保てなくなります。水と酸素があれば、さびが進みます。コンクリート自体が急に弱くなるのではなく、鉄筋を守る力が先に失われます。",
+      "caption": "中性化は二酸化炭素が原因",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化の進み方",
+        "flow": [
+          "二酸化炭素が入る",
+          "アルカリ性が下がる",
+          "鉄筋の保護膜が失われる"
+        ],
+        "items": [
+          "二酸化炭素が入る",
+          "アルカリ性が下がる",
+          "鉄筋の保護膜が失われる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-carbon-dry",
+      "start": 2430.8,
+      "end": 2453.8,
+      "narration": "意外なのは、速さが湿り具合に大きく左右されることです。すき間が水で満ちていると、二酸化炭素は通りにくくなります。かといって乾ききると反応が進みません。中くらいの湿度で進みやすいため、屋内の方が速い場合があります。屋外の方が過酷だから速いはず、と考えると間違えます。",
+      "caption": "屋内の方が進みやすいことも",
+      "visual": {
+        "kind": "compare",
+        "heading": "中性化の速さ",
+        "ngLabel": "直感",
+        "okLabel": "湿度で考える",
+        "rows": [
+          {
+            "label": "雨のかかる外",
+            "ng": "過酷だから一番速い",
+            "ok": "水がすき間をふさぎ遅め"
+          },
+          {
+            "label": "屋内",
+            "ng": "安心なので遅い",
+            "ok": "半乾燥で進みやすい"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-carbon-depth",
+      "start": 2453.8,
+      "end": 2477.8,
+      "narration": "中性化の深さは、経験的に、年数の平方根に比例するとされます。年数が4倍になると、深さはおよそ2倍という関係です。大事なのは、かぶりの厚さとの差です。同じ深さでも、かぶりが薄い場所は、早く鉄筋に届きます。深さは、割った面に指示薬を吹き付け、色が変わらない範囲を測って確かめます。",
+      "caption": "深さは年数の平方根が目安",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化の深さ",
+        "items": [
+          "進みは次第に緩やか",
+          "4倍の年数で約2倍",
+          "かぶりとの差を見る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-salt",
+      "start": 2477.8,
+      "end": 2500.7,
+      "narration": "次が塩害です。塩化物イオンが鉄筋の位置にたまると、アルカリ性が残っていても、保護の膜が一部で壊れてさびが始まります。さびは体積が大きくなるので、内側からコンクリートを押し、鉄筋に沿ったひびやはく落を生みます。中性化がまだ鉄筋に届いていなくても、さびは始まり得ます。",
+      "caption": "塩害は塩化物イオンが原因",
+      "visual": {
+        "kind": "points",
+        "heading": "塩害の進み方",
+        "flow": [
+          "塩化物が入り込む",
+          "鉄筋位置に濃くたまる",
+          "保護膜が局部的に壊れる"
+        ],
+        "items": [
+          "塩化物が入り込む",
+          "鉄筋位置に濃くたまる",
+          "保護膜が局部的に壊れる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-salt-source",
+      "start": 2500.7,
+      "end": 2526.0,
+      "narration": "塩分の入り方は二つです。一つは、砂などの材料に含まれて最初から入る、内在塩。もう一つは、海の飛沫や潮風、凍結防止剤のように外からしみ込む、外来塩です。海から遠い山間の道路でも、凍結防止剤をまけば、塩害の条件が生まれます。内在塩は初めから鉄筋の近くにあり、外来塩は時間をかけて表面から進みます。",
+      "caption": "練り込みと外からの2経路",
+      "visual": {
+        "kind": "sheet",
+        "heading": "塩分はどこから",
+        "sheetTitle": "塩分はどこから",
+        "rows": [
+          {
+            "label": "内在塩",
+            "value": "材料に含まれて入る"
+          },
+          {
+            "label": "外来塩",
+            "value": "海風や凍結防止剤"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-salt-rule",
+      "start": 2526.0,
+      "end": 2543.6,
+      "narration": "練り込む塩分を抑えるため、荷卸し時の塩化物イオン量は、原則として1立方メートルあたり0.30キログラム以下です。これは新しく作る段階の基準で、外から入る塩には、かぶり、緻密さ、表面の保護などで備えます。",
+      "caption": "受入れの上限は0.30 kg/m3",
+      "visual": {
+        "kind": "points",
+        "heading": "内在塩を抑える",
+        "flow": [
+          "受入れで塩化物を測る",
+          "0.30 kg/m3以下",
+          "外からの塩は別の対策"
+        ],
+        "items": [
+          "受入れで塩化物を測る",
+          "0.30 kg/m3以下",
+          "外からの塩は別の対策"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-asr",
+      "start": 2543.6,
+      "end": 2564.4,
+      "narration": "三つ目はアルカリシリカ反応です。骨材に含まれる反応しやすいシリカが、セメント由来のアルカリと反応して、ゼリー状の物質を作ります。これが水を吸って膨らみ、網の目のようなひび割れや白いしみ出しを生みます。水が常に当たる部位ほど、注意が必要です。",
+      "caption": "骨材とアルカリが膨らむ",
+      "visual": {
+        "kind": "points",
+        "heading": "アルカリシリカ反応",
+        "flow": [
+          "反応する骨材",
+          "アルカリ性の水分",
+          "ゲルが水を吸い膨張"
+        ],
+        "items": [
+          "反応する骨材",
+          "アルカリ性の水分",
+          "ゲルが水を吸い膨張"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-asr-control",
+      "start": 2564.4,
+      "end": 2589.0,
+      "narration": "反応する骨材、アルカリ、水の三条件がそろうと進みます。対策は、無害と確認した骨材を使う、アルカリの総量を、酸化ナトリウムに換算して、1立方メートルあたり3.0キログラム以下にする、効果のある混合セメントを使う、のいずれかです。竣工から年数がたっていても、反応が終わったとは限りません。",
+      "caption": "対策は3方式のいずれか",
+      "visual": {
+        "kind": "points",
+        "heading": "抑える考え方",
+        "items": [
+          "無害と確認した骨材",
+          "アルカリの総量を抑える",
+          "効果のある混合セメント"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-asr-check",
+      "start": 2589.0,
+      "end": 2606.0,
+      "narration": "この反応では、圧縮強度より先に弾性係数が下がることがあります。強度が出ているから反応はない、とは言えません。ゆっくり反応する骨材は試験で見つけにくい場合もあり、抜き取った試料を顕微鏡で観察します。",
+      "caption": "強度だけでは見抜けない",
+      "visual": {
+        "kind": "points",
+        "heading": "調べ方の注意",
+        "items": [
+          "弾性係数が先に下がる",
+          "反応の遅い骨材もある",
+          "顕微鏡で観察する"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-frost",
+      "start": 2606.0,
+      "end": 2628.2,
+      "narration": "四つ目が凍害です。水は凍ると体積が約9パーセント増えます。すき間の水が凍ったり溶けたりを繰り返すと、内側から押されて組織が傷み、表面がはがれます。凍結防止剤がある場所では、表面のはがれが促されます。日中に溶けて夜に凍る回数が多いほど、傷みは積み重なります。",
+      "caption": "凍害は水が凍ってふくらむ",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害の進み方",
+        "flow": [
+          "すき間の水が凍る",
+          "約9％ふくらむ",
+          "繰り返して組織が壊れる"
+        ],
+        "items": [
+          "すき間の水が凍る",
+          "約9％ふくらむ",
+          "繰り返して組織が壊れる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-frost-protect",
+      "start": 2628.2,
+      "end": 2645.1,
+      "narration": "備えは、第3章の細かい気泡と、水セメント比を抑えた緻密な組織です。水がなければ凍って膨らみようがないので、水がたまらないよう排水することも大切です。日の当たる面や部材の上面、角は特に注意します。",
+      "caption": "細かい泡と少ない水で守る",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害への備え",
+        "items": [
+          "細かい気泡を入れる",
+          "水セメント比を抑える",
+          "水がたまらない形"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-durability-design",
+      "start": 2645.1,
+      "end": 2670.1,
+      "narration": "防ぎ方は、置かれる環境から選びます。一般の大気ならかぶりと水セメント比、塩分があるならかぶりや混合セメントや表面の保護、凍結があるなら空気量と水セメント比です。全部を一律に強めるのではなく、原因を断ちます。図面の値がどの環境から来ているかを読むと、安易に変えてはいけない理由も分かります。",
+      "caption": "環境から配合とかぶりを選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "環境と主な打ち手",
+        "sheetTitle": "環境と主な打ち手",
+        "rows": [
+          {
+            "label": "一般の大気",
+            "value": "かぶり・水セメント比"
+          },
+          {
+            "label": "塩分がある",
+            "value": "かぶり・混合セメント"
+          },
+          {
+            "label": "凍結融解",
+            "value": "空気量・水セメント比"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-durability-specification/article.mdx"
+    },
+    {
+      "sceneId": "c09-blend-tradeoff",
+      "start": 2670.1,
+      "end": 2691.1,
+      "narration": "混合セメントは、緻密になって塩分の浸入を抑え、骨材の膨張の対策にもなります。一方で、中性化は速く進む傾向があります。どの劣化を相手にするかで、良い材料が変わります。万能な材料はありません。塩分の心配が小さい乾いた環境では、有利とは限りません。",
+      "caption": "混合セメントは得意と苦手がある",
+      "visual": {
+        "kind": "compare",
+        "heading": "高炉などを混ぜると",
+        "ngLabel": "誤った理解",
+        "okLabel": "実際の傾向",
+        "rows": [
+          {
+            "label": "塩分・膨張",
+            "ng": "塩分には弱くなる",
+            "ok": "緻密で塩分を通しにくい"
+          },
+          {
+            "label": "中性化",
+            "ng": "速さは変わらない",
+            "ok": "やや速く進む傾向"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-durability-specification/article.mdx"
+    },
+    {
+      "sceneId": "c09-construction",
+      "start": 2691.1,
+      "end": 2716.1,
+      "narration": "どんなに配合がよくても、締固めが足りなければ通り道ができます。養生が足りなければ表層が粗くなり、かぶりが薄ければ鉄筋に早く届きます。劣化の速さは、打つ日の仕事でも決まります。ここで材料から施工までが一本になります。かぶりを保つ部品や、初めの数日の水の管理が、何十年後の状態につながります。",
+      "caption": "施工の不良が入口になる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "施工の失敗と影響",
+        "sheetTitle": "施工の失敗と影響",
+        "rows": [
+          {
+            "label": "締固め不足",
+            "value": "すき間から物質が入る"
+          },
+          {
+            "label": "養生不足",
+            "value": "表層が粗くなる"
+          },
+          {
+            "label": "かぶり不足",
+            "value": "鉄筋に早く届く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-combined",
+      "start": 2716.1,
+      "end": 2738.2,
+      "narration": "実際には、劣化が重なることもあります。膨張や凍結でできたひびから塩分が入り、鉄筋のさびが加わる、という具合です。見た目のひび一つで原因を決めつけず、環境、材料の記録、調査の結果を合わせて判断します。目立つさび汁の裏に、別の原因が隠れていることもあります。",
+      "caption": "劣化は重なることがある",
+      "visual": {
+        "kind": "points",
+        "heading": "重なる例",
+        "flow": [
+          "ひび割れができる",
+          "水と塩分が入る",
+          "さびがさらに進む"
+        ],
+        "items": [
+          "ひび割れができる",
+          "水と塩分が入る",
+          "さびがさらに進む"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 2738.2,
+      "end": 2751.6,
+      "narration": "第9章の要点です。入り込む二酸化炭素や塩分や水を、緻密な組織と十分なかぶりで遠ざけ、膨らむ原因は材料で断ちます。最後は、ここまでの内容を問いで確かめます。",
+      "caption": "第9章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "劣化を防ぐ鍵",
+        "items": [
+          "緻密なコンクリート",
+          "十分なかぶり",
+          "環境に合う材料"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 2751.6,
+      "end": 2765.2,
+      "narration": "第10章は通しの確認です。問いのあとに短い間を置くので、理由まで声に出して答えてみてください。答えられなかった問いがあれば、その章へ戻る目印にしてください。",
+      "caption": "第10章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "少し考えてから答えを聞く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 2765.2,
+      "end": 2776.7,
+      "narration": "一問目です。コンクリートが固まるのは、水が蒸発して乾くからでしょうか。それとも別の理由でしょうか。",
+      "caption": "問1 固まる理由は",
+      "visual": {
+        "kind": "points",
+        "heading": "問1",
+        "items": [
+          "コンクリートは",
+          "なぜ固まる？"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a1",
+      "start": 2776.7,
+      "end": 2792.2,
+      "narration": "答えは、セメントと水の反応、水和です。だから水分が失われると反応が進まなくなり、養生では水を保つことが大事になります。乾いて固まる、という理解から切り替えられていれば大丈夫です。",
+      "caption": "答え　水との反応",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "flow": [
+          "水和という反応",
+          "水分があれば進む",
+          "養生は水を保つ"
+        ],
+        "items": [
+          "水和という反応",
+          "水分があれば進む",
+          "養生は水を保つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 2792.2,
+      "end": 2802.5,
+      "narration": "二問目。届いた生コンが硬いので、現場で少し水を足しました。何が問題になるでしょうか。",
+      "caption": "問2 軟らかさが足りないとき",
+      "visual": {
+        "kind": "points",
+        "heading": "問2",
+        "items": [
+          "現場で硬い",
+          "水を足してよい？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a2",
+      "start": 2802.5,
+      "end": 2816.6,
+      "narration": "水セメント比が上がり、すき間が増えて、強さと耐久性の根拠が崩れます。乾いて縮む量も増えやすくなります。水は足さず、工場や関係者に連絡して、手順に沿って判定します。",
+      "caption": "答え　水セメント比が上がる",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "flow": [
+          "比が上がる",
+          "すき間が増える",
+          "強さと耐久性が低下"
+        ],
+        "items": [
+          "比が上がる",
+          "すき間が増える",
+          "強さと耐久性が低下"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 2816.6,
+      "end": 2827.8,
+      "narration": "三問目です。わざわざ細かい泡を入れるのは、なぜでしょうか。入れすぎると、何が起こるでしょうか。",
+      "caption": "問3 空気を入れる意味",
+      "visual": {
+        "kind": "points",
+        "heading": "問3",
+        "items": [
+          "細かい泡は",
+          "何に役立つ？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a3",
+      "start": 2827.8,
+      "end": 2841.0,
+      "narration": "泡は、凍ってふくらむ水の逃げ場になり、軟らかさも助けます。ただし泡は強さにとってはすき間なので、多すぎると圧縮強度が下がります。だから範囲で管理します。",
+      "caption": "答え　凍結への備えと強度低下",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答え3",
+        "sheetTitle": "答え3",
+        "rows": [
+          {
+            "label": "利点",
+            "value": "凍る水の逃げ場と軟らかさ"
+          },
+          {
+            "label": "入れすぎ",
+            "value": "圧縮の強さが下がる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 2841.0,
+      "end": 2852.0,
+      "narration": "四問目。下の層が固まり始めてから、上のコンクリートを重ねました。どんな欠陥が心配でしょうか。",
+      "caption": "問4 上の層を重ねる時期",
+      "visual": {
+        "kind": "points",
+        "heading": "問4",
+        "items": [
+          "下の層が固まり始めた",
+          "何が起こる？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a4",
+      "start": 2852.0,
+      "end": 2870.6,
+      "narration": "一体にならない継ぎ目、コールドジョイントです。そこは水などの通り道にもなります。凝結の速さを考えて区画と順序を決め、重ねるまでの時間を管理します。起きてしまった中断は、打ち継ぎとして処理するかを判断し、記録します。",
+      "caption": "答え　コールドジョイント",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "flow": [
+          "一体にならない継ぎ目",
+          "水や空気の通り道",
+          "時間内に重ねる"
+        ],
+        "items": [
+          "一体にならない継ぎ目",
+          "水や空気の通り道",
+          "時間内に重ねる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 2870.6,
+      "end": 2880.1,
+      "narration": "五問目です。型枠を外してよいかは、経過した日数だけで決めてよいでしょうか。",
+      "caption": "問5 型枠を外す根拠",
+      "visual": {
+        "kind": "points",
+        "heading": "問5",
+        "items": [
+          "型枠を外すのは",
+          "何で決める？"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a5",
+      "start": 2880.1,
+      "end": 2892.3,
+      "narration": "いいえ。必要な強さに達したかで判断します。同じ日数でも、気温で反応の進み方が違うからです。構造物に近い条件で養生した供試体などで確かめます。",
+      "caption": "答え　必要な強度で判断",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "flow": [
+          "温度で伸びが違う",
+          "同じ条件の供試体",
+          "強度を確認して外す"
+        ],
+        "items": [
+          "温度で伸びが違う",
+          "同じ条件の供試体",
+          "強度を確認して外す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q6",
+      "start": 2892.3,
+      "end": 2903.8,
+      "narration": "六問目。乾いて縮むだけで、なぜひび割れになるのでしょうか。二つの言葉を使って説明してみてください。",
+      "caption": "問6 ひびが入る理由",
+      "visual": {
+        "kind": "points",
+        "heading": "問6",
+        "items": [
+          "乾いて縮むと",
+          "なぜ割れる？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a6",
+      "start": 2903.8,
+      "end": 2914.8,
+      "narration": "鍵は、拘束と、引っ張りの弱さです。鉄筋や周りの部材に縮みを止められると引っ張る力が生じ、引っ張りに弱いコンクリートが割れます。",
+      "caption": "答え　拘束と引っ張りの弱さ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え6",
+        "flow": [
+          "縮みを周囲が拘束",
+          "引っ張る力が生じる",
+          "引っ張りに弱く割れる"
+        ],
+        "items": [
+          "縮みを周囲が拘束",
+          "引っ張る力が生じる",
+          "引っ張りに弱く割れる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    },
+    {
+      "sceneId": "c10-q7",
+      "start": 2914.8,
+      "end": 2927.0,
+      "narration": "七問目です。中性化と塩害は、どちらも鉄筋のさびにつながります。保護の膜を壊すものは、それぞれ何でしょうか。",
+      "caption": "問7 中性化と塩害の違い",
+      "visual": {
+        "kind": "points",
+        "heading": "問7",
+        "items": [
+          "どちらも鉄筋がさびる",
+          "何が違う？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a7",
+      "start": 2927.0,
+      "end": 2940.0,
+      "narration": "中性化は、二酸化炭素でアルカリ性が下がること。塩害は、アルカリ性が残っていても、塩化物イオンが膜を壊すことです。調べる項目も、深さと塩分量で違います。",
+      "caption": "答え　アルカリ低下と塩化物",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答え7",
+        "sheetTitle": "答え7",
+        "rows": [
+          {
+            "label": "中性化",
+            "value": "二酸化炭素でアルカリ性低下"
+          },
+          {
+            "label": "塩害",
+            "value": "塩化物イオンが膜を壊す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c10-q8",
+      "start": 2940.0,
+      "end": 2955.8,
+      "narration": "八問目。骨材の成分とセメントのアルカリが反応して、水を吸って膨らみ、網の目のようなひびを生む劣化は何でしょうか。必要な条件も挙げてください。",
+      "caption": "問8 網目のひびと膨張",
+      "visual": {
+        "kind": "points",
+        "heading": "問8",
+        "items": [
+          "骨材が原因で",
+          "膨らむ反応は？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a8",
+      "start": 2955.8,
+      "end": 2967.1,
+      "narration": "アルカリシリカ反応です。条件は、反応性の骨材、アルカリ、水分の三つです。骨材の確認、アルカリの総量の抑制、混合セメントで備えます。",
+      "caption": "答え　アルカリシリカ反応",
+      "visual": {
+        "kind": "points",
+        "heading": "答え8",
+        "items": [
+          "反応性の骨材",
+          "アルカリ",
+          "水分"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c10-link",
+      "start": 2967.1,
+      "end": 2991.8,
+      "narration": "答えをつなぐと、最初の問いに戻ります。水の量は配合で決め、すき間を残さない打ち方をし、水を保つ養生で緻密にする。その積み重ねが、強さと長持ちになります。用語は、この流れのどこに効くかで整理してください。名前だけを覚えるより、理由でつながっている方が、問われ方が変わっても対応できます。",
+      "caption": "全部は水とすき間でつながる",
+      "visual": {
+        "kind": "points",
+        "heading": "一本につながる",
+        "flow": [
+          "水の量と締固めと養生",
+          "すき間の少なさ",
+          "強さと耐久性"
+        ],
+        "items": [
+          "水の量と締固めと養生",
+          "すき間の少なさ",
+          "強さと耐久性"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-next",
+      "start": 2991.8,
+      "end": 3007.1,
+      "narration": "次の行動は一つです。単位水量、水セメント比、セメントの密度、空気量を仮に決めて、セメント量と骨材の体積を、紙に書いて出してみてください。手が止まった所が、この動画で戻る章です。",
+      "caption": "次の一歩は1問を手で解く",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動は1つ",
+        "items": [
+          "1立方メートルの配合を",
+          "紙に手で解いてみる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 3007.1,
+      "end": 3022.2,
+      "narration": "配合計算と品質の判断を続けて練習したい方には、途中式と全選択肢の解説がついた実戦演習12問があります。概要欄のリンクからご覧ください。お聞きいただき、ありがとうございました。",
+      "caption": "概要欄：配合計算とJIS判断 12問",
+      "visual": {
+        "kind": "cover",
+        "heading": "手を動かして確かめる",
+        "items": [
+          "配合計算・JIS判断 12問",
+          "途中式と全選択肢の解説"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    }
+  ]
+}

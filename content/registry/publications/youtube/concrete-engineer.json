@@ -227,6 +227,13 @@
         "status": "set",
         "setAt": "2026-12-15T22:15:50.035Z"
       }
+    },
+    {
+      "id": "concrete-engineer/ce-kiso-ippon/youtube.longform",
+      "work": "ce-kiso-ippon",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     }
   ]
 }

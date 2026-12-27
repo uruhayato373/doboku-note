@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-red-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "assistant-surveyor",
+      "headline": [
+        "測量士補",
+        "計算問題を",
+        "手計算で通す"
+      ],
+      "accentLine": 2,
+      "subtitle": "関数表の読み方から",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "測量士が制作"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}
