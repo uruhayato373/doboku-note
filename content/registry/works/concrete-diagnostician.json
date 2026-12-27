@@ -15,6 +15,19 @@
       }
     },
     {
+      "id": "cd-hibiware-mitame",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "7eac75c661bc5763a69f82a5041b68ae5c27f095aedbd1338d08b40b872f40a6"
+      }
+    },
+    {
       "id": "cd-mondai-b-kakikata",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-diagnostician/cd-mondai-b-kakikata",
@@ -24,6 +37,19 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "87454bcee06ed558036b86c56cc4d8efa2ff942a3f0002debfb6e89d91fee38a"
+      }
+    },
+    {
+      "id": "cd-shoujou-rekka-miwake",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "96fb54cf56d50529e346039658678537416c643bb9c4146c5beaa2cce65a58a2"
       }
     }
   ]

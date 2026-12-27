@@ -1,0 +1,1988 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 5.8,
+      "narration": "さび汁、白い析出物、表面のはがれ。症状から劣化の原因を見分けます。",
+      "caption": "さび汁や剥離から、原因を見分ける",
+      "visual": {
+        "kind": "cover",
+        "heading": "症状から劣化の原因を見分ける",
+        "items": [
+          "コンクリート診断士"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "intro-pain",
+      "start": 5.8,
+      "end": 26.0,
+      "narration": "劣化の名前と特徴を順に覚えても、現場で目に入るのは名前ではなく症状です。しかも、同じさび汁でも原因の候補は一つではありません。症状の側から引けるように、知識を並べ直すのがこの動画の目的です。覚える順と、使う順は逆だと考えてください。",
+      "caption": "名前から覚えると、現場で逆引きできない",
+      "visual": {
+        "kind": "points",
+        "heading": "逆引きできない理由",
+        "items": [
+          "劣化の名前から暗記",
+          "現場は症状から始まる",
+          "同じ症状に候補が複数"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "intro-map",
+      "start": 26.0,
+      "end": 44.8,
+      "narration": "前半は症状の種類ごとに、候補と裏づけの調査を見ます。後半は、劣化が重なる場合と判定の段階、記述式の型、最後に通しの問いです。気になる章には、概要欄の目次から戻れます。通して聞いても、必要な章だけ選んでもかまいません。",
+      "caption": "章ごとに戻れる。症状、候補、調査、判定",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の道順",
+        "items": [
+          "症状から候補を挙げる",
+          "調査で裏づける",
+          "判定して説明する"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 44.8,
+      "end": 61.7,
+      "narration": "第1章は、症状から入る考え方です。順番は、症状を記録し、原因の候補を挙げ、調査で裏づけ、判定するという四段階です。この順番を、後の章でもそのまま使います。途中で候補が増えても、順番は崩しません。",
+      "caption": "第1章 症状から入る考え方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 症状から入る考え方",
+        "items": [
+          "症状、候補、調査、判定"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c01-record",
+      "start": 61.7,
+      "end": 83.8,
+      "narration": "最初の記録では、症状の形だけを写さないでください。雨がかりや排水の良し悪し、水がたまる面かどうか。図面で分かる打継目や目地の位置。過去の点検と補修の履歴。同じ症状でも、置かれた条件で意味が変わります。現地へ行く前に図面を読んでおくと、見落としが減ります。",
+      "caption": "症状は、場所と環境と施工を組で記録する",
+      "visual": {
+        "kind": "points",
+        "heading": "症状と一緒に記録する",
+        "items": [
+          "場所と方位、水の流れ",
+          "打継目や目地の位置",
+          "供用と補修の履歴"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 83.8,
+      "end": 109.0,
+      "narration": "候補を挙げるときは、何が先に壊れるかで分けると整理できます。鉄筋を守る力が先に失われるのが、中性化と塩害。コンクリート自体が膨らんだり崩れたりするのが、アルカリシリカ反応、凍害、化学的侵食。荷重の繰返しで傷がたまるのが疲労です。外に出ている症状は似ていても、最初の原因は系統ごとに違います。",
+      "caption": "何が先に壊れるかで、三つに分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "最初に壊れるもので分ける",
+        "sheetTitle": "最初に壊れるもので分ける",
+        "rows": [
+          {
+            "label": "鉄筋の守り",
+            "value": "中性化・塩害"
+          },
+          {
+            "label": "コンクリート自体",
+            "value": "反応・凍結・侵食"
+          },
+          {
+            "label": "繰返し荷重",
+            "value": "疲労"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c01-scope",
+      "start": 109.0,
+      "end": 127.8,
+      "narration": "加熱が原因の火災も劣化の一つですが、診断では受熱の調査という別の進め方になるので、今回は扱いません。代わりに、使われ方で表面が削られる、すり減りを加えます。ひび割れの形は一つの章にまとめ、ほかの症状に時間を使います。",
+      "caption": "今回は火災を扱わず、すり減りを加える",
+      "visual": {
+        "kind": "points",
+        "heading": "今回扱う範囲",
+        "items": [
+          "中性化と塩害",
+          "反応・凍害・化学的侵食",
+          "すり減りと疲労"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c01-plan",
+      "start": 127.8,
+      "end": 148.3,
+      "narration": "調査は、できる試験を全部並べるものではありません。こういう理由で傷んだのではないか、という仮説を先に立てます。そのうえで、候補どうしを区別できる試験を選び、どこで何か所測るかを決めます。仮説が外れたら、結果に合わせて調査を組み直します。",
+      "caption": "調査は、仮説に必要なものに絞る",
+      "visual": {
+        "kind": "points",
+        "heading": "調査の組み立て方",
+        "items": [
+          "仮説を立てる",
+          "区別できる試験を選ぶ",
+          "場所と数を決める"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c01-urgent",
+      "start": 148.3,
+      "end": 172.6,
+      "narration": "もう一つ、順番の例外があります。かけらが落ちて、通行する人などに被害が出るおそれがあるときは、原因の調査がそろうのを待ちません。浮いた部分を取り除くか、落下を防ぐ措置を先に行います。症状を見たら、まず危険を確かめます。記録を残すときも、緊急の手当てが要るかどうかを最初に書きます。",
+      "caption": "第三者被害のおそれは、調査より先に手当て",
+      "visual": {
+        "kind": "points",
+        "heading": "先に確かめること",
+        "items": [
+          "落ちるおそれがあるか",
+          "浮きを除くか防ぐ",
+          "そのあと原因を調べる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 172.6,
+      "end": 185.3,
+      "narration": "第2章は、さび汁、浮き、剥離です。まず疑うのは鉄筋のさびで、その引き金になる代表が、中性化と塩害です。見た目は似ていても、確かめる項目が違います。",
+      "caption": "第2章 さび汁・浮き・剥離",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 さび汁・浮き・剥離",
+        "items": [
+          "中性化と塩害を見分ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-steps",
+      "start": 185.3,
+      "end": 209.1,
+      "narration": "言葉をそろえます。浮きは、内部で層に分かれているが、まだ落ちていない状態です。剥離は、浮いた部分の一部がはがれた状態。剥落は、その部分がすっかり落ちた状態です。はがれると、落ちる、を混ぜないでください。剥落は、下を通る人や車への被害に直結します。調書では三つを書き分けます。",
+      "caption": "浮き、剥離、剥落は進み方の段階",
+      "visual": {
+        "kind": "sheet",
+        "heading": "三つの言葉の違い",
+        "sheetTitle": "三つの言葉の違い",
+        "rows": [
+          {
+            "label": "浮き",
+            "value": "中で分離、まだ落ちない"
+          },
+          {
+            "label": "剥離",
+            "value": "一部がはがれた"
+          },
+          {
+            "label": "剥落",
+            "value": "完全に脱落した"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-tap",
+      "start": 209.1,
+      "end": 228.9,
+      "narration": "浮きは表面を見ただけでは分かりにくいので、打音調査、つまりハンマーでたたく調査を使います。健全な所は澄んだ高い音、浮いた所は濁った低い音になります。音の判断は人の経験に左右されるため、範囲を記録して、ほかの調査と組み合わせます。",
+      "caption": "浮きは、たたいた音の違いで確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "打音調査の聞き分け",
+        "sheetTitle": "打音調査の聞き分け",
+        "rows": [
+          {
+            "label": "健全な所",
+            "value": "澄んだ高い音"
+          },
+          {
+            "label": "浮いた所",
+            "value": "濁った低い音"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-cause",
+      "start": 228.9,
+      "end": 253.4,
+      "narration": "ここで早合点を避けます。表面が落ちる原因には、鉄筋のさびが膨らんで押し出す場合のほか、凍結と融解の繰返し、吹付けや左官の仕上げ材の接着不良、アルカリシリカ反応などによる内側からの膨張があります。落ちた面にさびた鉄筋があるかを、まず確かめます。原因が違えば、次に測るものも変わります。",
+      "caption": "剥落の原因は、鉄筋のさびだけではない",
+      "visual": {
+        "kind": "points",
+        "heading": "剥落のおもな候補",
+        "items": [
+          "鉄筋のさびの膨張",
+          "凍結と融解の繰返し",
+          "仕上げや補修材の接着不良"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-rust",
+      "start": 253.4,
+      "end": 273.0,
+      "narration": "さび汁は、鉄筋などのさびが水に運ばれて出たものです。出ている位置は、腐食している場所の手がかりになります。一方、色は黒から赤茶まで環境の間で重なるので、色だけで中性化か塩害かは決められません。仮説にとどめて、測って確かめます。",
+      "caption": "さび汁の色は仮説まで。決め手にしない",
+      "visual": {
+        "kind": "points",
+        "heading": "さび汁の読み方",
+        "items": [
+          "位置から鉄筋を推定",
+          "色は環境の仮説",
+          "測定で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-other",
+      "start": 273.0,
+      "end": 297.8,
+      "narration": "さび汁が全部、内部の鉄筋から出ているとも限りません。骨材に含まれる鉄分がさびる場合や、表面に付けた鋲、手すりなどの金物がさびる場合もあります。位置と数を確かめて区別します。ただし、鉄筋の腐食が同時に起きている可能性は残しておきます。金物の錆なら、部材の性能への影響は小さいと扱われます。",
+      "caption": "鉄筋以外のさび汁も区別する",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄筋以外のさび",
+        "items": [
+          "骨材に含まれる鉄分",
+          "鋲や手すりの金物",
+          "位置と数で区別"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-carbon",
+      "start": 297.8,
+      "end": 322.3,
+      "narration": "候補の一つめは中性化です。空気中の二酸化炭素がコンクリートに入り、中の水酸化カルシウムと反応して、アルカリ性が弱まります。鉄筋は、強いアルカリの中でできる薄い膜に守られています。中性化が鉄筋の位置まで進むと、その膜が保てなくなります。膜がなくなると、水と酸素があれば腐食が進みます。",
+      "caption": "中性化は、アルカリが失われる現象",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化の道筋",
+        "items": [
+          "二酸化炭素が入る",
+          "アルカリが弱まる",
+          "鉄筋の守りが崩れる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-dry",
+      "start": 322.3,
+      "end": 341.4,
+      "narration": "中性化は、屋外のほうが速いとは限りません。湿度がおおむね五割から七割の半乾きが、進みやすい条件です。屋内はこの状態が続きやすく、雨がかりで水に満たされた所は二酸化炭素が入りにくくなります。症状の場所の湿り方を確かめます。",
+      "caption": "屋内の半乾きは、中性化が進みやすい",
+      "visual": {
+        "kind": "compare",
+        "heading": "屋内と屋外の思い込み",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "進みやすい側",
+            "ng": "屋外が必ず速い",
+            "ok": "屋内の半乾きが続く所"
+          },
+          {
+            "label": "決め手",
+            "ng": "風雨の厳しさ",
+            "ok": "湿度と水分の条件"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-depth",
+      "start": 341.4,
+      "end": 368.5,
+      "narration": "裏づけは中性化深さの測定です。割った面などに、フェノールフタレインという試薬を吹きます。アルカリが残る所は赤紫になり、失われた所は色がつきません。表面から色の縁までが中性化深さです。ただし、色がつかない原因は炭酸化だけとは限りません。吹きつけた後の色は、時間がたつと広がることがあるので、落ち着いてから読みます。",
+      "caption": "中性化深さは、試薬の色で測る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "フェノールフタレイン法",
+        "sheetTitle": "フェノールフタレイン法",
+        "rows": [
+          {
+            "label": "赤紫になる",
+            "value": "アルカリが残る"
+          },
+          {
+            "label": "色がつかない",
+            "value": "アルカリが失われた"
+          },
+          {
+            "label": "測るもの",
+            "value": "表面から色の縁まで"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c02-remain",
+      "start": 368.5,
+      "end": 392.6,
+      "narration": "深さだけでは判定できません。かぶり、つまり表面から鉄筋までの厚さから、中性化深さを引いた値を、中性化残りといいます。塩分の影響がない一般の環境では、十ミリ程度が目安として挙げられます。適用する基準の本文で確かめてから使います。残りが小さいほど、腐食が始まる危険は高いと読みます。",
+      "caption": "かぶりから深さを引いた値が中性化残り",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化残りの考え方",
+        "items": [
+          "かぶりを測る",
+          "深さを引く",
+          "塩分があれば余裕は小さく"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-example",
+      "start": 392.6,
+      "end": 413.6,
+      "narration": "架空の例です。柱の際は、かぶり二十五ミリで中性化深さ二十七ミリ、残りはマイナス二ミリ。壁の中央は、かぶり五十五ミリで深さ二十一ミリ、残り三十四ミリ。平均すると十六ミリの余裕に見えますが、柱の際はもう鉄筋を超えています。位置ごとに組で扱います。",
+      "caption": "架空の例：平均すると危ない場所が隠れる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の例の読み方",
+        "sheetTitle": "架空の例の読み方",
+        "rows": [
+          {
+            "label": "柱の際",
+            "value": "かぶり25、深さ27"
+          },
+          {
+            "label": "壁の中央",
+            "value": "かぶり55、深さ21"
+          },
+          {
+            "label": "中性化残り",
+            "value": "マイナス2と34ミリ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-salt",
+      "start": 413.6,
+      "end": 437.4,
+      "narration": "候補の二つめは塩害です。塩化物イオンが鉄筋の位置にたまり、限界の濃度を超えると、守りの膜が局部的に壊れます。アルカリ性が保たれていても起きる点が、中性化との違いです。さびは元の鉄より体積が大きく、かぶりを内側から押します。ふくらんだ分が、ひび割れや剥離、剥落につながります。",
+      "caption": "塩害は、アルカリが残っていても起きる",
+      "visual": {
+        "kind": "points",
+        "heading": "塩害の道筋",
+        "items": [
+          "塩化物イオンが届く",
+          "限界の濃度を超える",
+          "膜が局部的に壊れる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-env",
+      "start": 437.4,
+      "end": 457.7,
+      "narration": "塩分の出どころは二つです。材料に初めから含まれていたのが内在塩、海からの飛来塩分や凍結防止剤のように後から入るのが外来塩です。海の構造物では、しぶきがかかる部分が特に厳しく、水中は酸素が少ないため、腐食はむしろ緩やかになりやすいです。",
+      "caption": "塩分の出どころは、内在塩と外来塩",
+      "visual": {
+        "kind": "sheet",
+        "heading": "塩分の出どころ",
+        "sheetTitle": "塩分の出どころ",
+        "rows": [
+          {
+            "label": "内在塩",
+            "value": "練混ぜのときから"
+          },
+          {
+            "label": "外来塩",
+            "value": "飛来塩分や凍結防止剤"
+          },
+          {
+            "label": "海の近く",
+            "value": "しぶきの帯が厳しい"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-core",
+      "start": 457.7,
+      "end": 484.1,
+      "narration": "塩害の裏づけは、コアという円柱状の試料を抜いて、深さごとに塩化物イオンの量を測ります。深さ方向の分布を作ると、表面から入ってきた様子を読む材料になります。大事なのは、表面の値だけでなく、鉄筋の位置でどれだけあるかです。使っている構造物でさびが始まる限界の濃度と、練り混ぜるときの塩分の上限は、別の値です。",
+      "caption": "塩化物量は、深さごとに分けて測る",
+      "visual": {
+        "kind": "points",
+        "heading": "塩化物イオンの調査",
+        "items": [
+          "コアを採る",
+          "深さごとに分ける",
+          "鉄筋位置の濃度を読む"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c02-limit",
+      "start": 484.1,
+      "end": 510.5,
+      "narration": "限界の濃度は一つの固定値ではありません。コンクリート一立方メートルあたり、かつて広く使われた値は一点二キログラム、港湾の基準は二点零キログラム、現行の示方書はセメントの種類と水セメント比から算定します。どの基準で判定したかを必ず書き添えます。同じ測定値でも、基準の置き方で判定が入れ替わることがあります。",
+      "caption": "限界の濃度は、基準で値が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "限界値は基準を先に決める",
+        "sheetTitle": "限界値は基準を先に決める",
+        "rows": [
+          {
+            "label": "かつての一般値",
+            "value": "1.2キログラム"
+          },
+          {
+            "label": "港湾の基準",
+            "value": "2.0キログラム"
+          },
+          {
+            "label": "いまの示方書",
+            "value": "条件から算定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c02-steel",
+      "start": 510.5,
+      "end": 535.3,
+      "narration": "鉄筋の状態も調べます。自然電位法は、鉄筋と表面の間の電位の差から、腐食が活発かどうかを面で推定する方法です。腐食の速さまでは分かりません。必要な所はコンクリートを削るはつり調査で、鉄筋を直接見て、断面が欠けていないかを確かめます。含水の状態や温度にも左右されるため、単独では決めません。",
+      "caption": "腐食の状態は、電位とはつりで確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "鉄筋そのものを調べる",
+        "sheetTitle": "鉄筋そのものを調べる",
+        "rows": [
+          {
+            "label": "自然電位法",
+            "value": "腐食の活発さを面で"
+          },
+          {
+            "label": "はつり調査",
+            "value": "鉄筋を直接見る"
+          },
+          {
+            "label": "注意",
+            "value": "電位で速さは分からない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 535.3,
+      "end": 553.7,
+      "narration": "まとめると、鉄筋に沿うさび汁や剥離は、中性化でも塩害でも現れます。見た目で分けようとせず、中性化は深さとかぶり、塩害は深さごとの塩化物量で裏づけます。両方を同じ場所で測ると、二つが重なっている場合にも気づけます。",
+      "caption": "中性化か塩害かは、見た目で決めない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "第2章の要点",
+        "sheetTitle": "第2章の要点",
+        "rows": [
+          {
+            "label": "中性化を確かめる",
+            "value": "深さとかぶり"
+          },
+          {
+            "label": "塩害を確かめる",
+            "value": "深さごとの塩化物量"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 553.7,
+      "end": 570.7,
+      "narration": "第3章は、網の目のようなひび割れと、ゲル状の析出物です。ひび割れの形を手がかりにするのは、この章が中心です。候補は、アルカリシリカ反応です。形だけでなく、水とゲルと試験の結果まで順に見ていきます。",
+      "caption": "第3章 網の目のひび割れとゲル",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 網目のひび割れとゲル",
+        "items": [
+          "アルカリシリカ反応を疑う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c03-mech",
+      "start": 570.7,
+      "end": 593.6,
+      "narration": "アルカリシリカ反応は、骨材の中の反応しやすいシリカが、コンクリート内のアルカリと反応してゲルを作る現象です。ゲルは水を吸って膨らみ、内側からひび割れを生みます。反応する骨材、高いアルカリ、水分の三つがそろうと進みます。三つのうち水は、対策で断つ対象になる条件です。",
+      "caption": "三つの条件がそろうと膨張する",
+      "visual": {
+        "kind": "points",
+        "heading": "反応が進む三条件",
+        "items": [
+          "反応する骨材",
+          "高いアルカリ",
+          "水分の供給"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c03-shape",
+      "start": 593.6,
+      "end": 614.4,
+      "narration": "鉄筋コンクリートでは、向きの定まらない、きっこう状や地図状のひび割れが典型です。プレストレスという圧縮の力を入れた部材では、力の方向にひび割れがそろいます。柱や橋脚も同じように並ぶことがあるため、網目でないだけで候補から外さないでください。",
+      "caption": "形は拘束で変わる。部材の種類も見る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ひび割れの並び方",
+        "sheetTitle": "ひび割れの並び方",
+        "rows": [
+          {
+            "label": "鉄筋コンクリート",
+            "value": "きっこう状・地図状"
+          },
+          {
+            "label": "緊張材がある部材",
+            "value": "緊張の方向にそろう"
+          },
+          {
+            "label": "柱や橋脚",
+            "value": "拘束の向きに並ぶことも"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c03-gel",
+      "start": 614.4,
+      "end": 638.2,
+      "narration": "次は白い析出物です。内部の成分が水で運ばれ、表面で炭酸カルシウムになったものを、エフロレッセンス、または白華と呼びます。まず水が動いている合図と読みます。ゲル状の析出物を伴う場合は、アルカリシリカ反応の疑いが高まります。白華の流れた筋は、水が移動した経路をおおよそ示します。",
+      "caption": "白い析出物は、まず水が動いた合図",
+      "visual": {
+        "kind": "sheet",
+        "heading": "白い析出物を分ける",
+        "sheetTitle": "白い析出物を分ける",
+        "rows": [
+          {
+            "label": "白華",
+            "value": "溶けた成分が表面で固まる"
+          },
+          {
+            "label": "ゲル状のもの",
+            "value": "反応の疑いが高まる"
+          },
+          {
+            "label": "共通の手がかり",
+            "value": "水の通り道"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-notonly",
+      "start": 638.2,
+      "end": 657.5,
+      "narration": "網目のひび割れが出たからといって、反応と決めるのは早すぎます。乾燥して縮んだ場合にも似た形ができ、凍害などでも似た模様が出ることがあります。ゲルがあるか、部材がどんな水の条件にあるか、試験でどう出るかを合わせて判断します。",
+      "caption": "網目ひび割れは、乾燥収縮でも出る",
+      "visual": {
+        "kind": "points",
+        "heading": "網目の形で即断しない",
+        "items": [
+          "乾燥収縮でも出る",
+          "凍害なども候補",
+          "ゲルと環境を合わせる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c03-flow",
+      "start": 657.5,
+      "end": 680.8,
+      "narration": "調査は三段で進めます。目視で、ひび割れの形、ゲル、白華、変色を記録する。次に、同じ測点の距離やひび割れ幅を繰り返し測り、今も膨らんでいるかを追う。最後にコアを採り、内部を調べます。一回の測定では、進行中かどうかは分かりません。計測の間隔を決めて、続けることが前提です。",
+      "caption": "現地で測り、コアで確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "調査の進め方",
+        "items": [
+          "目視で形とゲルを記録",
+          "同じ測点で変化を追う",
+          "コアで内部を調べる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c03-modulus",
+      "start": 680.8,
+      "end": 699.0,
+      "narration": "コアでは、圧縮強度と一緒に、静弾性係数を測ります。これは力をかけたときの変形しにくさです。この反応では、強度の低下は小さいのに、弾性係数が大きく下がるのが典型です。強度だけを見て問題なしと読むと、見落とします。",
+      "caption": "強度より、弾性係数の低下が目立つ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "コアの力学試験の読み方",
+        "sheetTitle": "コアの力学試験の読み方",
+        "rows": [
+          {
+            "label": "圧縮強度",
+            "value": "下がり方は小さめ"
+          },
+          {
+            "label": "静弾性係数",
+            "value": "大きく下がる"
+          },
+          {
+            "label": "読み違い",
+            "value": "強度だけで問題なし"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c03-micro",
+      "start": 699.0,
+      "end": 723.8,
+      "narration": "もう一つの決め手は、顕微鏡の観察です。反応が進んだ骨材の周りには、反応リムと呼ぶ変色した縁ができ、ゲルやひび割れが連なることがあります。偏光顕微鏡などで、ゲルが反応した骨材の周りにあり、ひび割れとつながるかを確かめます。ひび割れが骨材の内側から始まるのか、境目なのかも分けて記録します。",
+      "caption": "骨材のまわりの縁とゲルを顕微鏡で見る",
+      "visual": {
+        "kind": "points",
+        "heading": "内部の証拠を取る",
+        "items": [
+          "偏光顕微鏡で観察",
+          "骨材の周りの変色した縁",
+          "ゲルとひび割れの位置"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c03-test",
+      "start": 723.8,
+      "end": 752.4,
+      "narration": "骨材の反応性を調べる化学法やモルタルバー法には、限界があります。ゆっくり遅れて膨らむ型は、検出できない場合があります。また、化学法もモルタルバー法も、固まったコンクリートから取り出した骨材には、判定の規定を当てはめません。無害の結果だけで候補から外しません。設計図書や出荷の記録から、骨材の産地と岩石の種類を拾うことも役立ちます。",
+      "caption": "骨材試験の無害は、反応なしの保証ではない",
+      "visual": {
+        "kind": "points",
+        "heading": "骨材試験の限界",
+        "items": [
+          "遅れて膨らむ型がある",
+          "検出できない場合がある",
+          "コアは顕微鏡で観察"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c03-remain",
+      "start": 752.4,
+      "end": 778.8,
+      "narration": "原因が分かったら、これから先どれだけ膨らむかを調べます。採ったコアを湿った状態で温度をかけて養生する、残存膨張の試験です。余地が大きければ、水を断つなど膨張を抑える手当てまで考えます。判定値は機関や試験法で違うので、条件と出典を併せて記録します。膨張が収まったと、一つの試験だけで言い切ることは避けます。",
+      "caption": "残りの膨張で、次の手当てが変わる",
+      "visual": {
+        "kind": "points",
+        "heading": "残存膨張の読み方",
+        "items": [
+          "今後の膨らむ余地",
+          "大きいなら水を断つ",
+          "条件と判定値を併記"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c03-rebar",
+      "start": 778.8,
+      "end": 799.5,
+      "narration": "見落としやすいのが鉄筋です。膨張が続くと、鉄筋の曲げた部分が破断した例が報告されています。外からは分かりにくいため、ひび割れが著しい部材では、削って確かめます。この章は、形とゲルと水で疑い、変化の追跡とコアで裏づける、と押さえてください。",
+      "caption": "ひどいひび割れでは鉄筋の破断も確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "形とゲルと水で疑う",
+          "変化とコアで裏づける",
+          "曲げた部分の鉄筋も確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 799.5,
+      "end": 813.4,
+      "narration": "第4章は、表面が薄くはがれる症状と、ポップアウトです。寒い地域や、凍結防止剤をまく道路の近くでは、凍害を候補に入れます。雪や冷え込みの条件も、最初に確かめます。",
+      "caption": "第4章 表面のはがれとポップアウト",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 はがれとポップアウト",
+        "items": [
+          "凍害を疑う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c04-mech",
+      "start": 813.4,
+      "end": 833.2,
+      "narration": "凍害は、コンクリートの中の水が凍ると体積が約九パーセント増え、その圧力が周りを傷める現象です。凍っては融けることを繰り返すうちに傷がたまり、組織が粗くなって、強度や硬さが下がっていきます。吸水した部分ほど、凍る水が多くなります。",
+      "caption": "水が凍って膨らむことの繰返し",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害の道筋",
+        "items": [
+          "中の水が凍る",
+          "体積が約9%増える",
+          "繰返しで組織が傷む"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c04-two",
+      "start": 833.2,
+      "end": 852.7,
+      "narration": "外に出る形は二つを区別します。表面がうろこのように薄くはがれるのが、スケーリング。粗い骨材の所が円すい状に欠けるのが、ポップアウトです。凍結防止剤がまかれる環境では、表面のはがれが促されます。はがれの深さと範囲を記録します。",
+      "caption": "はがれ方は二つ。薄い層か、円すい状か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "凍害の代表的な外観",
+        "sheetTitle": "凍害の代表的な外観",
+        "rows": [
+          {
+            "label": "スケーリング",
+            "value": "表面が薄くはがれる"
+          },
+          {
+            "label": "ポップアウト",
+            "value": "円すい状に欠ける"
+          },
+          {
+            "label": "促す条件",
+            "value": "凍結防止剤の散布"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c04-popout",
+      "start": 852.7,
+      "end": 873.9,
+      "narration": "ここは注意が要ります。ポップアウトは、膨張する性質の骨材でも生じます。つまり、この形が一つあるだけでは凍害と決められません。欠けた所の骨材の種類と、水がかかる条件を合わせて、原因を絞ります。同じ欠け方でも、原因は二通り考えておくということです。",
+      "caption": "ポップアウトだけでは、凍害と決めない",
+      "visual": {
+        "kind": "compare",
+        "heading": "ポップアウトの読み方",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "原因",
+            "ng": "凍害に限られる",
+            "ok": "膨らむ骨材でも起きる"
+          },
+          {
+            "label": "確かめ方",
+            "ng": "形だけで決める",
+            "ok": "骨材と水の条件を見る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-place",
+      "start": 873.9,
+      "end": 892.7,
+      "narration": "出ている場所の偏りも手がかりです。日射を受ける面は、融けては凍る回数が増えることがあり、日陰の面は乾きにくく水を多く含みます。方位だけで決めず、両方の面を比べます。漏水や排水の悪い所も、症状の偏りを説明する材料です。",
+      "caption": "日射と日陰の両面を比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "偏りを見る場所",
+        "items": [
+          "日射を受ける面",
+          "乾きにくい日陰の面",
+          "漏水や排水不良の所"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c04-bubble",
+      "start": 892.7,
+      "end": 915.3,
+      "narration": "抵抗の中心は、AE剤という薬剤で入れる細かい気泡です。凍るときに押し出された水が、近くの気泡へ逃げて圧力が和らぎます。気泡どうしの距離を表すのが気泡間隔係数で、この値が小さいほど、水は逃げ場にたどり着きやすくなります。空気の量が足りないと、逃げ場が不足します。",
+      "caption": "小さな気泡が、圧力の逃げ場になる",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害への抵抗",
+        "items": [
+          "細かい気泡を入れる",
+          "気泡の間隔が短い",
+          "間隔係数は小さいほど有利"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c04-survey",
+      "start": 915.3,
+      "end": 940.6,
+      "narration": "調査では、傷みがどの深さまで及んだかを見ます。コアを深さ方向に超音波で測り、伝わる速さが落ちた範囲を目安にします。内部の細かなひび割れは、表面の見た目では分かりにくいので、コアの観察や、相対動弾性係数という振動から求める硬さの指標で確かめます。凍害への抵抗のほうは、気泡間隔係数で確認します。",
+      "caption": "深さは、超音波の速さの落ち方でも読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "凍害の調査",
+        "sheetTitle": "凍害の調査",
+        "rows": [
+          {
+            "label": "凍害の深さ",
+            "value": "コアの超音波の速さ"
+          },
+          {
+            "label": "内部の傷み",
+            "value": "コア観察・相対動弾性係数"
+          },
+          {
+            "label": "抵抗性",
+            "value": "気泡間隔係数"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-factor",
+      "start": 940.6,
+      "end": 965.4,
+      "narration": "原因は、内側と外側に分けて考えます。内側は、気泡の不足や水を吸いやすい骨材。外側は、凍結と融解の回数、水の供給、凍結防止剤の量です。内側が主因なのに、外の薬剤を減らすだけでは足りません。どちらが主かを調べてから対策を選びます。水の供給が主因なら、水を遠ざける対策の効果が大きくなります。",
+      "caption": "内の弱さか、外の水かで対策が変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "要因を二つに分ける",
+        "sheetTitle": "要因を二つに分ける",
+        "rows": [
+          {
+            "label": "内側",
+            "value": "気泡や骨材の性質"
+          },
+          {
+            "label": "外側",
+            "value": "凍結の回数・水・薬剤"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 965.4,
+      "end": 988.8,
+      "narration": "凍害のまとめです。薄いはがれか、円すい状の欠けかを区別し、偏りと水の当たり方を見て、深さと気泡で裏づけます。はがれているのが後から施した仕上げ材なら、接着の不良という別の候補もあります。何がはがれたのかを最初に確かめます。ここまでを組にすれば、候補に順位を付けられます。",
+      "caption": "はがれは、仕上げ材の不良とも区別する",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "はがれ方を区別",
+          "偏りと水を見る",
+          "深さと気泡で裏づける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 988.8,
+      "end": 1004.6,
+      "narration": "第5章は、表面が溶けたように減る、もろく崩れる、骨材が顔を出す、という症状です。候補は、周りの水や土、ガスが反応する化学的侵食です。相手となる物質を特定することが、出発点になります。",
+      "caption": "第5章 表面が溶ける・崩れる",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 溶ける・崩れる",
+        "items": [
+          "化学的侵食を疑う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-two",
+      "start": 1004.6,
+      "end": 1028.6,
+      "narration": "最初に、膨らんでいるのか、減っているのかを見ます。硫酸塩は、体積の大きい生成物を作り、膨らんでひび割れや剥離を起こします。酸は、カルシウム分を溶かし出し、表面が軟らかくなって骨材が露出し、断面が小さくなります。同じ侵食でも、系統が違えば、調べることと手当ての方向が変わります。",
+      "caption": "膨らむのか、減るのかで分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "化学的侵食の二系統",
+        "sheetTitle": "化学的侵食の二系統",
+        "rows": [
+          {
+            "label": "膨らむ型",
+            "value": "硫酸塩：ひび割れ・剥離"
+          },
+          {
+            "label": "減る型",
+            "value": "酸：骨材の露出・断面減少"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-water",
+      "start": 1028.6,
+      "end": 1047.0,
+      "narration": "症状の次に見るのは、相手です。その面に、どこから水が来ているかをたどります。温泉や火山の地域の酸性の川、鉱山の排水、下水、硫酸塩を含む土や地下水が代表です。周りに相手が見当たらないなら、ほかの候補を考え直します。",
+      "caption": "どこから来る水かを先にたどる",
+      "visual": {
+        "kind": "points",
+        "heading": "接している相手を探す",
+        "items": [
+          "温泉や酸性の河川",
+          "鉱山の排水や下水",
+          "硫酸塩を含む土と地下水"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-sewer",
+      "start": 1047.0,
+      "end": 1076.0,
+      "narration": "下水道の施設には、特有の流れがあります。酸素の乏しい下水で、微生物が硫化水素を作ります。これが気体になって管の上側の結露に溶け、そこで別の微生物が硫酸に変えて、コンクリートを傷めます。下水の硫酸では、溶かす作用と膨らむ作用が重なります。管の上側が傷むという位置が手がかりです。生物の働きが絡むため、水の流れだけを追っても見落とします。",
+      "caption": "下水管の上側が傷むのは、硫酸ができるから",
+      "visual": {
+        "kind": "points",
+        "heading": "下水で起きる連鎖",
+        "items": [
+          "硫化水素ができる",
+          "管の上の結露に溶ける",
+          "微生物が硫酸にする"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-leach",
+      "start": 1076.0,
+      "end": 1098.2,
+      "narration": "酸でなくても、水が入れ替わり続ける所では、セメントのカルシウム分が少しずつ溶け出します。漏水と白い析出物、つらら状の付着が手がかりです。すき間が増えて、強度や硬さが下がり、中性化も進みやすくなります。静かな水より、流れや漏れが続く所のほうが、速く進みます。",
+      "caption": "漏水が続く所は、成分が溶け出す",
+      "visual": {
+        "kind": "points",
+        "heading": "成分の溶出を疑う",
+        "items": [
+          "漏水と白い析出物",
+          "水が入れ替わり続ける",
+          "すき間が増え弱くなる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-safety",
+      "start": 1098.2,
+      "end": 1120.8,
+      "narration": "調査に入る順番にも注意します。強い酸やアルカリが関わる場所では、保護具を着け、まずピーエイチを測ってから、触れたりコアを採ったりします。硫化水素の臭いと、周りの地盤の硫酸イオンの量も、原因を絞る手がかりになります。自分の安全を守ることも、診断の手順の一部です。",
+      "caption": "強い酸やアルカリは、安全を先に確保する",
+      "visual": {
+        "kind": "points",
+        "heading": "現場に近づく前に",
+        "items": [
+          "保護具を着ける",
+          "まずpHを測る",
+          "臭気と周辺の土も調べる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-depth",
+      "start": 1120.8,
+      "end": 1140.1,
+      "narration": "判定では、見た目の荒れ具合より、侵食された深さを測ります。時期を変えて比べれば、進む速さが分かります。そして、かぶりから侵食深さを引いた残りが、鉄筋を守っている厚さです。侵食が鉄筋に届くと、今度は鉄筋の腐食につながります。",
+      "caption": "判定の基本は、侵食された深さ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "化学的侵食の判定",
+        "sheetTitle": "化学的侵食の判定",
+        "rows": [
+          {
+            "label": "測る値",
+            "value": "侵食深さ"
+          },
+          {
+            "label": "速さ",
+            "value": "深さの経時変化"
+          },
+          {
+            "label": "残り",
+            "value": "かぶりから深さを引く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-curve",
+      "start": 1140.1,
+      "end": 1164.2,
+      "narration": "将来の深さを読むときは、型を選びます。傷んだ層が残って守りになるなら、時間の平方根に比例する形。流水で傷んだ層が洗い流されるなら、時間に比例する直線に近づきます。確かめずに平方根で延ばすと、深さを小さく見積もるおそれがあります。表層の生成物が残るかどうかが、分かれ目になります。",
+      "caption": "平方根で先読みすると、甘くなる場合がある",
+      "visual": {
+        "kind": "compare",
+        "heading": "将来の深さの読み方",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "式の型",
+            "ng": "いつも平方根で延ばす",
+            "ok": "実測の形を確かめる"
+          },
+          {
+            "label": "流水がある所",
+            "ng": "進み方は鈍っていく",
+            "ok": "直線に近づくことがある"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-phenol",
+      "start": 1164.2,
+      "end": 1183.5,
+      "narration": "第2章の試薬の話がここで効きます。色がつかない範囲は、アルカリ性が失われたことを示すだけで、硫酸による変質でも生じます。下水や温泉のような環境で無色の層が出たら、中性化だけで説明せず、接していた水と成分の分析を合わせます。",
+      "caption": "試薬が発色しない原因は、中性化だけではない",
+      "visual": {
+        "kind": "points",
+        "heading": "無色でも即断しない",
+        "items": [
+          "アルカリが失われた印",
+          "硫酸の変質でも起こる",
+          "環境と成分を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1183.5,
+      "end": 1206.3,
+      "narration": "溶ける、崩れる症状は、二つの問いで整理できます。膨らんだのか、減ったのか。そして、何がそこに接しているのか。水や土のピーエイチと硫酸イオンを測り、コアで侵食の深さを押さえると、候補から判定へ進めます。どちらか分からないときは、無理に決めず、両方の調査を組みます。",
+      "caption": "膨らむか減るか、相手は何かで押さえる",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "膨らむか減るか",
+          "接する水と土を調べる",
+          "深さで判定する"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1206.3,
+      "end": 1222.6,
+      "narration": "第6章は、使われ方による劣化です。表面が削られるすり減りと、荷重の繰返しで傷がたまる疲労を扱います。どちらも、何が通り、何が当たるかをたどります。同じ傷に見えても、原因となる力が違います。",
+      "caption": "第6章 使われ方による劣化",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 すり減りと疲労",
+        "items": [
+          "使われ方をたどる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c06-wear",
+      "start": 1222.6,
+      "end": 1247.3,
+      "narration": "すり減りは、表面に何が作用したかで三つに分けます。車輪や水の中の砂礫がこする、固体の作用。流れる水が削る、液体の作用。そして水の中の気泡がつぶれる衝撃です。用語は資料で揺れるので、何が作用したかを言葉で添えます。表面のモルタルが減ると、骨材が露出し、中性化や塩分への抵抗も下がります。",
+      "caption": "すり減りは、何が作用したかで分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "削る作用は三つ",
+        "sheetTitle": "削る作用は三つ",
+        "rows": [
+          {
+            "label": "固体",
+            "value": "車輪や砂礫がこする"
+          },
+          {
+            "label": "液体",
+            "value": "流れる水が削る"
+          },
+          {
+            "label": "気泡",
+            "value": "つぶれる衝撃"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c06-cavi",
+      "start": 1247.3,
+      "end": 1267.1,
+      "narration": "水路や放流設備で、一部だけがえぐれたように傷んでいたら、キャビテーションを疑います。水の圧力が下がって生じた気泡が、下流でつぶれる衝撃による傷です。流路の急な変化や段差の下流で起きやすく、起き始める流速を一律には決められません。",
+      "caption": "えぐれた局所の傷は、気泡の崩壊を疑う",
+      "visual": {
+        "kind": "points",
+        "heading": "キャビテーション",
+        "items": [
+          "えぐれた凹凸",
+          "段差や急な変化の下流",
+          "一律の限界流速はない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c06-measure",
+      "start": 1267.1,
+      "end": 1292.6,
+      "narration": "すり減りの調査は、摩耗した深さの実測が中心です。それを使ってきた年数で割ると、一年あたりの速さになります。これを今後の供用期間へ延ばすと、断面の欠けが性能に響く時期を予測できます。流れや交通の条件が変わらないかも確かめます。水路や水叩き、舗装のように、水や交通が直接当たる部位で問題になります。",
+      "caption": "摩耗は、深さと年数で速さを出す",
+      "visual": {
+        "kind": "points",
+        "heading": "摩耗の調査",
+        "items": [
+          "摩耗の深さを測る",
+          "供用年数で割る",
+          "将来の深さを延ばす"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-fatigue",
+      "start": 1292.6,
+      "end": 1318.0,
+      "narration": "疲労は、一度なら耐えられる力でも、繰り返し受けるうちに傷がたまる現象です。道路の橋では、通る台数だけでなく、一台ごとの軸の重さが大きく影響します。同じ台数でも大型車が多いほど傷はたまりやすいので、交通の中身を調べます。橋の床版では、ひび割れを通じた雨水による鉄筋の腐食が重なることもあります。",
+      "caption": "疲労は、重い軸の繰返しが効く",
+      "visual": {
+        "kind": "points",
+        "heading": "疲労の特徴",
+        "items": [
+          "小さめの力でも繰返しで壊れる",
+          "台数より軸の重さ",
+          "大型車の混じり方を見る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-slab",
+      "start": 1318.0,
+      "end": 1342.3,
+      "narration": "橋の道路面を支える板、しょうばんの場合です。主な鉄筋に沿う一方向のひび割れが数本の段階から、直交方向にも広がって格子の網になり、さらに網目が細かくなってこすれ合います。最後は貫通して、はりのように分かれます。連続性を保っているかが境目です。四つの段階の名前は、第8章で整理します。",
+      "caption": "床版は、ひび割れの形で段階を読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "橋の床版の進み方",
+        "sheetTitle": "橋の床版の進み方",
+        "rows": [
+          {
+            "label": "潜伏期",
+            "value": "一方向の数本"
+          },
+          {
+            "label": "進展期",
+            "value": "格子の網に広がる"
+          },
+          {
+            "label": "加速期",
+            "value": "網目が細かくこすれ合う"
+          },
+          {
+            "label": "劣化期",
+            "value": "貫通して連続性を失う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-water",
+      "start": 1342.3,
+      "end": 1361.9,
+      "narration": "同じ荷重でも、条件で寿命が変わります。ひび割れに水が入ると、荷重のたびに水が出入りして角がすり減り、乾いた状態より寿命が大きく縮みます。床版が薄いことや、橋の長手方向の配力鉄筋が少ないことも不利です。防水層と排水を確かめます。",
+      "caption": "水が入ると、床版の寿命は大きく縮む",
+      "visual": {
+        "kind": "points",
+        "heading": "疲労を早める条件",
+        "items": [
+          "ひび割れに水が入る",
+          "板が薄い、鉄筋が少ない",
+          "防水と排水を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-survey",
+      "start": 1361.9,
+      "end": 1385.5,
+      "narration": "裏づけは、繰返し荷重がどれだけ作用してきたかの調査と、たわみの変化の追跡です。ひび割れがどれだけ密になってきたかも、同じ範囲で追います。たわみが急に増え始めたら、傷が加速している合図と考え、補強の検討を前倒しします。一回の記録ではなく、同じ条件で重ねた記録が力になります。",
+      "caption": "荷重とたわみの経時変化を追う",
+      "visual": {
+        "kind": "points",
+        "heading": "疲労の裏づけ",
+        "items": [
+          "荷重の有無と規模",
+          "たわみの経時変化",
+          "ひび割れの増え方"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1385.5,
+      "end": 1403.1,
+      "narration": "使われ方の劣化は、削れて減ったのか、繰り返し押されて割れたのかを分けます。前者は作用するものと深さ、後者は荷重の履歴とたわみで裏づけます。一度きりの外観より、時間をおいた記録が、判断の根拠を強くします。",
+      "caption": "削れたのか、繰返しで割れたのかを分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "第6章の要点",
+        "sheetTitle": "第6章の要点",
+        "rows": [
+          {
+            "label": "すり減り",
+            "value": "作用と深さを調べる"
+          },
+          {
+            "label": "疲労",
+            "value": "荷重とたわみを調べる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1403.1,
+      "end": 1418.9,
+      "narration": "第7章は、複数の劣化が重なる場合です。実際の構造物では、候補を一つに決めきれないことがあります。そのときの考え方をまとめます。一つに決めることより、関係を説明できることを目指します。",
+      "caption": "第7章 複数の劣化が重なるとき",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 劣化が重なるとき",
+        "items": [
+          "主因と促す要因を分ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-carbsalt",
+      "start": 1418.9,
+      "end": 1438.7,
+      "narration": "代表は、中性化と塩害の重なりです。セメントに固定されていた塩化物が、中性化で離れて、中性化の先端のすぐ内側に集まります。限界の濃度も下がるため、片方だけの場合より早く腐食が始まりやすくなります。深さと塩分の分布を一緒に測ります。",
+      "caption": "中性化と塩害は、塩分を内側へ寄せる",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化と塩分の重なり",
+        "items": [
+          "固定された塩分が離れる",
+          "中性化の先端の内側に集まる",
+          "限界の濃度も下がる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-crack",
+      "start": 1438.7,
+      "end": 1461.6,
+      "narration": "ほかにも組合せがあります。アルカリシリカ反応や疲労でできたひび割れは、塩水の通り道になります。海の近くなどでは、塩分の影響で凍害のはがれが加速します。目立つ症状がさびでも、入口を作った原因が別にあるかもしれません。症状の下に、二つの劣化が隠れていないかを疑います。",
+      "caption": "ひび割れが、塩水の通り道になる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "重なりの組合せ",
+        "sheetTitle": "重なりの組合せ",
+        "rows": [
+          {
+            "label": "反応と塩害",
+            "value": "膨張のひび割れから浸透"
+          },
+          {
+            "label": "疲労と塩害",
+            "value": "繰返しのひび割れから浸透"
+          },
+          {
+            "label": "凍害と塩害",
+            "value": "表面のはがれが加速"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-order",
+      "start": 1461.6,
+      "end": 1481.1,
+      "narration": "順番を調べることも大切です。先にひび割れが入って、そこから腐食が進んだのか。それとも、内部で腐食が進み、押されて後からひび割れたのか。鉄筋に沿う割れは後者の結果であることが多く、表面を塞ぐだけでは内部の塩分や腐食が残ります。",
+      "caption": "ひび割れが先か、腐食が先かを調べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの順番",
+        "sheetTitle": "二つの順番",
+        "rows": [
+          {
+            "label": "ひび割れが先",
+            "value": "通り道を塞ぐ判断"
+          },
+          {
+            "label": "腐食が先",
+            "value": "内部の腐食を調べる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-history",
+      "start": 1481.1,
+      "end": 1500.0,
+      "narration": "順番を考える材料は、記録です。施工の記録、過去の点検、補修の履歴を並べます。点検で初めて見つけた日は、症状が生まれた日ではありません。記録がないときは、時期は不明とし、形と拘束の条件から推定したと分かるように書きます。",
+      "caption": "発見した時期と発生した時期を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "順番の根拠を探す",
+        "items": [
+          "施工の記録",
+          "過去の点検と補修の記録",
+          "なければ時期不明と書く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-rank",
+      "start": 1500.0,
+      "end": 1523.6,
+      "narration": "整理するときは、主になっている劣化と、それを促している劣化を分けて書きます。たとえば、主は塩分による鉄筋の腐食で、促しているのは繰返し荷重のひび割れ、という形です。それぞれに測定の根拠を付けると、対策の漏れを防げます。主と副を分けておくと、対策の組み立てにもつながります。",
+      "caption": "主な機構と、促す機構を分けて書く",
+      "visual": {
+        "kind": "points",
+        "heading": "重なりの整理",
+        "items": [
+          "主な劣化を一つ置く",
+          "促している要因を添える",
+          "それぞれに根拠を付ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1523.6,
+      "end": 1542.4,
+      "narration": "重なりを扱うときの姿勢は、候補を早く一つに絞り込まないことです。候補ごとの調査を並行して進め、どれが支配的かに順位をつけます。候補を外すときは、外した理由も残します。判定を受け取る人が、後から確かめられる形にします。",
+      "caption": "一つの症状で、原因を一つに決めない",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "候補ごとに並行して調べる",
+          "支配的な機構を比べる",
+          "主因と副因を分ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1542.4,
+      "end": 1557.0,
+      "narration": "第8章は、判定と、劣化の進み方の段階です。原因が絞れたら、今どの段階にあり、この先どうなるかを考え、対策の要否につなげます。段階の判断にも、症状と調査の知識を使います。",
+      "caption": "第8章 判定と劣化の段階",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 判定と劣化の段階",
+        "items": [
+          "今どこで、次に何をするか"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-four",
+      "start": 1557.0,
+      "end": 1575.8,
+      "narration": "段階は、潜伏期、進展期、加速期、劣化期の四つで呼びます。原因が内部にたまる時期から、劣化が動き出し、やがて急に進み、性能が必要な水準を大きく下回る時期へ向かいます。呼び名は同じでも、境目の決め方は機構ごとに違います。",
+      "caption": "潜伏期、進展期、加速期、劣化期",
+      "visual": {
+        "kind": "sheet",
+        "heading": "劣化過程の四つの呼び名",
+        "sheetTitle": "劣化過程の四つの呼び名",
+        "rows": [
+          {
+            "label": "潜伏期",
+            "value": "原因が内部でたまる"
+          },
+          {
+            "label": "進展期",
+            "value": "劣化が動き出す"
+          },
+          {
+            "label": "加速期・劣化期",
+            "value": "急に進み性能が落ちる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-define",
+      "start": 1575.8,
+      "end": 1599.4,
+      "narration": "中性化と塩害は鉄筋の腐食の始まりが大事な区切りで、中性化残りや塩化物の濃度で確かめます。アルカリシリカ反応は膨張の様子、凍害は表面から内部への傷みの深さ、化学的侵食は侵食の深さで読みます。機構に合った物差しを選びます。一つの物差しを、すべての劣化に当てはめないでください。",
+      "caption": "段階の区切りは、機構ごとに違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "何で段階を読むか",
+        "sheetTitle": "何で段階を読むか",
+        "rows": [
+          {
+            "label": "中性化・塩害",
+            "value": "鉄筋の腐食の始まり"
+          },
+          {
+            "label": "反応・凍害",
+            "value": "膨張や表面の傷み"
+          },
+          {
+            "label": "化学的侵食",
+            "value": "侵食の深さ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-hidden",
+      "start": 1599.4,
+      "end": 1622.3,
+      "narration": "気をつけたいのは、何も見えないから潜伏期、という決め方です。内部で腐食が始まっていても、表面に出ていない場合があります。段階を書くときは、外観だけで決めたのか、深さや塩分の測定を伴うのかを、分けて示します。点検の結果を受け取る人は、この違いで次の調査を判断します。",
+      "caption": "変状がなくても、潜伏期とは限らない",
+      "visual": {
+        "kind": "compare",
+        "heading": "外観だけの判定",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "変状が見えない",
+            "ng": "潜伏期と決める",
+            "ok": "測定で確かめる"
+          },
+          {
+            "label": "調書の根拠",
+            "ng": "段階だけを書く",
+            "ok": "根拠の種類も書く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-calc",
+      "start": 1622.3,
+      "end": 1641.9,
+      "narration": "架空の例で先を読みます。中性化深さは、経過年数の平方根に比例するという経験則を使います。二十五年で二十ミリなら、係数は四。同じ条件が続くとして、かぶり三十二ミリに届くのは六十四年目です。三十二を四で割った八を、二乗した値です。",
+      "caption": "架空の例：中性化の進み方を先読みする",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平方根の経験則の例",
+        "sheetTitle": "平方根の経験則の例",
+        "rows": [
+          {
+            "label": "25年で深さ20",
+            "value": "係数は4"
+          },
+          {
+            "label": "かぶり32ミリ",
+            "value": "64年目に到達"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c08-calc2",
+      "start": 1641.9,
+      "end": 1662.1,
+      "narration": "ところが、残り十ミリの目安で見ると、深さ二十二ミリに達する約三十年目が節目になります。鉄筋に届く年だけを見ると、手当てが遅れます。これは塩分の影響がなく、条件が変わらない場合の計算です。塩分があれば、余裕はもっと小さく見積もります。",
+      "caption": "鉄筋に届く前に、目安を割ることがある",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ例の続き",
+        "items": [
+          "残り10ミリは深さ22ミリ",
+          "約30年目に当たる",
+          "塩分があれば前提が変わる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c08-grade",
+      "start": 1662.1,
+      "end": 1693.2,
+      "narration": "ここからは劣化の段階とは別の区分で、鉄筋そのものの腐食度です。鉄筋を露出させたら、状態を区分して記録します。一例では、腐食度の一は薄いさび、二は斑点状の浮きさび、三は全体に浮きさびがあるが断面は欠けていない、四は断面が欠けている、の四段階です。文言は基準で少し違うので、採用した基準名も書きます。三と四は、さびの量ではなく、断面が欠けたかどうかで分かれます。",
+      "caption": "鉄筋の腐食度は、断面の欠けで分かれる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "腐食度の区分の一例",
+        "sheetTitle": "腐食度の区分の一例",
+        "rows": [
+          {
+            "label": "1・2",
+            "value": "薄いさび、斑点の浮きさび"
+          },
+          {
+            "label": "3",
+            "value": "全体に浮きさび、欠損なし"
+          },
+          {
+            "label": "4",
+            "value": "断面が欠けている"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c08-urgent",
+      "start": 1693.2,
+      "end": 1714.9,
+      "narration": "対策を考える順番は、まず安全と第三者への影響です。落下などの危険があれば、余寿命の見込みが何年か先でも、応急の措置を先にします。そのうえで、今の段階と進み方から、何もしないのか、いつ何をするのかを決めます。緊急性の判断は、ほかの検討より優先されます。",
+      "caption": "安全と第三者への影響を、先に判断する",
+      "visual": {
+        "kind": "points",
+        "heading": "対策の要否の順番",
+        "items": [
+          "落下や安全の危険",
+          "今の段階と進み方",
+          "いつ何をするか"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-life",
+      "start": 1714.9,
+      "end": 1733.8,
+      "narration": "余寿命は、今の状態を測り、予測の式に当てはめ、限界に達する時期までの年数として出します。式の仮定や、材料と施工のばらつきがあるため、一つの年数を言い切らず、幅や前提を添えます。重なる劣化があれば、互いの影響も考えます。",
+      "caption": "余寿命は、幅を持った見込みとして示す",
+      "visual": {
+        "kind": "points",
+        "heading": "余寿命の出し方",
+        "items": [
+          "今の状態を数値にする",
+          "予測の式に当てはめる",
+          "限界までの年数と不確かさ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-measure",
+      "start": 1733.8,
+      "end": 1754.0,
+      "narration": "判定の結果は対策の重さにつながります。早いうちは原因の侵入を防ぐ予防、進めば原因を取り除く補修、さらに性能が足りなければ補強や更新を考えます。段階の名前だけでなく根拠を示し、アルカリシリカ反応では、残りの膨張の大きさも一緒に見ます。",
+      "caption": "段階が進むほど、対策は重くなる",
+      "visual": {
+        "kind": "points",
+        "heading": "第8章の要点",
+        "items": [
+          "予防から補修、補強へ",
+          "段階の根拠を示す",
+          "反応は残りの膨張も見る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1754.0,
+      "end": 1769.6,
+      "narration": "第9章は、記述式でどう書くかです。ここでは型だけを扱います。覚えた症状の知識を、理由でつながる一本の文章にする練習です。答案の文章そのものではなく、考える順番を持ち帰ってください。",
+      "caption": "第9章 記述式の書き方の型",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 記述式の型",
+        "items": [
+          "一本の理由でつなぐ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-chain",
+      "start": 1769.6,
+      "end": 1792.5,
+      "narration": "骨組みは、症状、原因となる仕組み、調査の項目、判定、対策の五つです。一つ前の内容が、次の理由になるようにつなぎます。原因に書いた言葉が、調査の目的になり、調査の結果が、対策を選ぶ理由になっているかを読み返します。輪が一つ抜けると、対策の理由が読み手に伝わりません。",
+      "caption": "症状、原因、調査、判定、対策の鎖",
+      "visual": {
+        "kind": "points",
+        "heading": "答案の五つの輪",
+        "items": [
+          "症状",
+          "原因と調査",
+          "判定と対策"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-fact",
+      "start": 1792.5,
+      "end": 1812.3,
+      "narration": "次に、事実と推定を分けます。架空の例で、床の下面に水の跡がある、は観察した事実です。排水口から水が入った、は推定です。推定を書き切るには、継ぎ目など別の経路と区別できた根拠が要ります。区別できていなければ、調査が必要と書きます。",
+      "caption": "観察した事実と、推定を分けて書く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "書き分けの例（架空）",
+        "sheetTitle": "書き分けの例（架空）",
+        "rows": [
+          {
+            "label": "事実",
+            "value": "下面に水の跡がある"
+          },
+          {
+            "label": "推定",
+            "value": "排水口から入った疑い"
+          },
+          {
+            "label": "根拠",
+            "value": "別の経路と区別できた"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c09-criteria",
+      "start": 1812.3,
+      "end": 1835.4,
+      "narration": "判定に数値を使うときは、値だけを並べず、どの基準と比べたのかを書きます。塩化物の限界の濃度のように、基準で値が違うものがあるからです。湿り方や酸素の条件など、数値の読み方を変える事情があれば、一言添えます。基準の名前がなければ、同じ数値でも判定の意味が伝わりません。",
+      "caption": "数値の判定は、基準の名前を添える",
+      "visual": {
+        "kind": "points",
+        "heading": "判定を書くとき",
+        "items": [
+          "測った値",
+          "比べる基準の名前",
+          "読み方を変える条件"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-limit",
+      "start": 1835.4,
+      "end": 1854.2,
+      "narration": "書きすぎにも気をつけます。写真から読めるのは、位置と、見えている面の状態です。原因や、内部のどこまで広がっているかは、別に確かめる事柄です。分かったこと、まだ分からないこと、次に調べることを分けると、説得力が出ます。",
+      "caption": "写真で分からないことは、分かると書かない",
+      "visual": {
+        "kind": "points",
+        "heading": "言い過ぎを防ぐ",
+        "items": [
+          "写真だけで原因を決めない",
+          "奥行きは別に調べる",
+          "次の調査を示す"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 1854.2,
+      "end": 1873.0,
+      "narration": "型が同じでも、中身は条件ごとに変わります。丸暗記した文章を貼るのではなく、問題に示された環境と経歴から、理由を選び直してください。構成の立て方や対策の目的の置き方は、問題Bの書き方を扱った別の動画で取り上げています。",
+      "caption": "型は一つ。中身は現場の条件で変える",
+      "visual": {
+        "kind": "points",
+        "heading": "第9章の要点",
+        "items": [
+          "五つの輪をつなぐ",
+          "事実と推定を分ける",
+          "基準と限界を書く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 1873.0,
+      "end": 1884.5,
+      "narration": "第10章は、通しの確認です。問いを聞いたら少し間を置くので、声に出して答えてみてください。思い出せなくても、章へ戻ればかまいません。",
+      "caption": "第10章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "問い、考える間、答え"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 1884.5,
+      "end": 1897.9,
+      "narration": "一問目。鉄筋に沿ってさび汁とひび割れがあります。原因の候補を二つと、それぞれを確かめる調査を答えてください。",
+      "caption": "一問目。鉄筋沿いのさび汁の区別",
+      "visual": {
+        "kind": "points",
+        "heading": "一問目",
+        "items": [
+          "鉄筋に沿うさび汁",
+          "二つの候補と調査は？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a1",
+      "start": 1897.9,
+      "end": 1912.9,
+      "narration": "答えは、中性化と塩害です。中性化は、試薬で測る中性化深さと、かぶりの比較。塩害は、コアの深さごとの塩化物イオン量で確かめます。両方を同じ位置で測ると、重なりにも気づけます。",
+      "caption": "答え　中性化と塩害",
+      "visual": {
+        "kind": "sheet",
+        "heading": "一問目の答え",
+        "sheetTitle": "一問目の答え",
+        "rows": [
+          {
+            "label": "中性化",
+            "value": "深さとかぶり"
+          },
+          {
+            "label": "塩害",
+            "value": "深さごとの塩化物量"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 1912.9,
+      "end": 1928.7,
+      "narration": "二問目。網目のひび割れと白いゲルがあり、コアの圧縮強度はあまり落ちていないのに、静弾性係数が大きく下がっています。どの劣化を疑いますか。",
+      "caption": "二問目。弾性係数が大きく低い",
+      "visual": {
+        "kind": "points",
+        "heading": "二問目",
+        "items": [
+          "網目のひび割れとゲル",
+          "強度の低下は小さい",
+          "弾性係数は大きく低下"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a2",
+      "start": 1928.7,
+      "end": 1944.9,
+      "narration": "答えは、アルカリシリカ反応です。顕微鏡で骨材の周りのゲルと反応の縁を確かめ、残りの膨張の大きさを調べて、次の手当てにつなげます。強度だけを見て、問題がないと判断しないことがポイントです。",
+      "caption": "答え　アルカリシリカ反応",
+      "visual": {
+        "kind": "points",
+        "heading": "二問目の答え",
+        "items": [
+          "アルカリシリカ反応",
+          "顕微鏡で反応の縁とゲル",
+          "残りの膨張を調べる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 1944.9,
+      "end": 1959.0,
+      "narration": "三問目。寒い地域の壁に、円すい状の欠けが一つありました。これだけで凍害と決めてよいでしょうか。理由も考えてください。",
+      "caption": "三問目。円すい状の欠けが一か所",
+      "visual": {
+        "kind": "points",
+        "heading": "三問目",
+        "items": [
+          "円すい状の欠けが一つ",
+          "凍害と決めてよい？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a3",
+      "start": 1959.0,
+      "end": 1975.0,
+      "narration": "決められません。膨張する性質の骨材でも、同じ形ができます。欠けた所の骨材の種類と、水のかかり方、ほかの面のはがれを合わせて判断します。形の名前だけで、原因の名前に飛ばないようにします。",
+      "caption": "答え　決めない。膨らむ骨材もある",
+      "visual": {
+        "kind": "points",
+        "heading": "三問目の答え",
+        "items": [
+          "決められない",
+          "膨らむ骨材でも起きる",
+          "骨材と水の条件を調べる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 1975.0,
+      "end": 1988.8,
+      "narration": "四問目。流水が傷んだ層を洗い流す場所で、侵食の深さを平方根の形で先読みすると、どんな誤りが起きやすいでしょうか。",
+      "caption": "四問目。流水のある所の侵食深さ",
+      "visual": {
+        "kind": "points",
+        "heading": "四問目",
+        "items": [
+          "流水が層を洗い流す",
+          "平方根で延ばすと？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a4",
+      "start": 1988.8,
+      "end": 2001.3,
+      "narration": "将来の深さを、小さく見積もるおそれがあります。洗い流される場所では、時間に比例する直線の形に近づきます。実測の変化を見てから、式の型を選びます。",
+      "caption": "答え　将来の深さを小さく見積もる",
+      "visual": {
+        "kind": "points",
+        "heading": "四問目の答え",
+        "items": [
+          "小さく見積もるおそれ",
+          "直線型に近づく",
+          "実測の変化で型を選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 2001.3,
+      "end": 2013.8,
+      "narration": "五問目。目で見て変状がない部材は、潜伏期だと言い切れるでしょうか。何で確かめるかも答えてください。",
+      "caption": "五問目。変状がなければ潜伏期か",
+      "visual": {
+        "kind": "points",
+        "heading": "五問目",
+        "items": [
+          "目視で変状なし",
+          "潜伏期と言える？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a5",
+      "start": 2013.8,
+      "end": 2026.2,
+      "narration": "言い切れません。内部で腐食が始まっていても、外に出ていないことがあります。中性化残りや塩化物量の測定で確かめ、外観だけの判断ならそう書きます。",
+      "caption": "答え　言い切れない。測定が要る",
+      "visual": {
+        "kind": "points",
+        "heading": "五問目の答え",
+        "items": [
+          "言い切れない",
+          "中性化残りや塩化物量",
+          "根拠の種類を書く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c10-next",
+      "start": 2026.2,
+      "end": 2040.8,
+      "narration": "次の行動は一つです。身近な構造物か演習の写真から症状を一つ選び、候補を二つ、それを区別する調査、判定の根拠を紙に書いてみてください。書けなかった所は、その章へ戻ります。",
+      "caption": "次は、症状を一つ選んで書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動は一つ",
+        "items": [
+          "症状を一つ選ぶ",
+          "候補を二つ挙げる",
+          "調査と判定の根拠を書く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2040.8,
+      "end": 2052.5,
+      "narration": "続けて演習したい方には、択一と記述式をまとめたノートの教材を、概要欄の先頭に置いています。自分の準備に合うかを確かめて使ってください。",
+      "caption": "択一と記述の教材は、概要欄の先頭から",
+      "visual": {
+        "kind": "points",
+        "heading": "続きの学習",
+        "items": [
+          "択一と記述式をまとめた教材",
+          "概要欄の先頭から"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    }
+  ]
+}

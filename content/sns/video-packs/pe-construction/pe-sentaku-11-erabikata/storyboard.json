@@ -1,0 +1,1531 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 5.9,
+      "narration": "選択科目は、得意な分野ではなく、業務経歴で説明できる分野で選びます。",
+      "caption": "建設部門　11の選択科目の選び方",
+      "visual": {
+        "kind": "cover",
+        "heading": "建設部門の選択科目選び",
+        "items": [
+          "技術士第二次試験",
+          "11科目の選び方"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "intro-who",
+      "start": 5.9,
+      "end": 21.6,
+      "narration": "技術士の第二次試験、建設部門を初めて受けるけれど、どの科目にするか決められない。申込の前のそんな方に向けて、順を追って話します。名前の印象で決める前に、判断の材料をそろえましょう。",
+      "caption": "申込の前に決められない人へ",
+      "visual": {
+        "kind": "points",
+        "heading": "申込の前に決められない人へ",
+        "items": [
+          "建設部門を初めて受ける",
+          "科目が決まらない",
+          "判断の材料をそろえる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 21.6,
+      "end": 48,
+      "narration": "聞き終えると、11の選択科目の範囲と出題の違いが分かり、自分の経歴から選ぶ手順を言葉にできます。受かりやすい科目を当てる話はしません。試験のしくみ、科目の範囲、迷う組合せ、選ぶ手順の順に進みます。苦手な所は概要欄の目次から戻れます。一度通して聞いてから、自分の経歴を手元に置いて聞き直すのもおすすめです。",
+      "caption": "経歴で説明できる科目を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "経歴で説明できる科目を選ぶ",
+        "items": [
+          "11科目の範囲",
+          "出題の違い",
+          "経歴からの手順"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "intro-reason",
+      "start": 48,
+      "end": 74.6,
+      "narration": "早めに考える理由があります。受験申込書を出した後は、どんな理由があっても、選択科目も、専門とする事項も変えられないと案内に書かれています。業務経歴の書き足しや訂正もできません。だから申込の前に、根拠をもって決める必要があります。申し込んだ後に勉強を進めて合わないと気づいても、同じ年度の試験では直せません。",
+      "caption": "先に決めておく理由",
+      "visual": {
+        "kind": "points",
+        "heading": "先に決めておく理由",
+        "items": [
+          "申込後は変更できない",
+          "経歴の書き直しも不可",
+          "口頭試験まで続く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 74.6,
+      "end": 84.5,
+      "narration": "第1章は、試験のしくみです。科目を選ぶ話に入る前に、選択科目が点数と面接のどこに効いてくるのかを、順に確かめます。",
+      "caption": "第1章 試験のしくみと選択科目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 試験のしくみ",
+        "items": [
+          "筆記と口頭",
+          "科目が関わる所"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c01-two",
+      "start": 84.5,
+      "end": 110,
+      "narration": "第二次試験は、筆記試験と口頭試験の二段階に分かれています。筆記に合格した人だけが、口頭試験に進みます。選択科目は、筆記の答案の中身にも、口頭で話す内容にも関わる、両方の土台になります。最初の選び方が、後ろの準備を左右します。先に全体の流れを知っておくと、科目の選び方がどこに効くかが分かります。",
+      "caption": "試験は二段階",
+      "visual": {
+        "kind": "points",
+        "heading": "試験は二段階",
+        "items": [
+          "筆記試験",
+          "口頭試験",
+          "筆記の合格者が口頭へ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c01-required",
+      "start": 110,
+      "end": 134.7,
+      "narration": "筆記の一つ目は、必須科目です。建設部門の全般にわたる問題に、600字詰めの答案用紙3枚以内で答えます。配点は40点、時間は2時間です。防災や担い手のような部門共通のテーマが題材で、どの選択科目を選んでも、この科目は同じです。ここで点が取れても、選択科目の不足を埋めることはできません。",
+      "caption": "必須科目は部門共通",
+      "visual": {
+        "kind": "points",
+        "heading": "必須科目は部門共通",
+        "items": [
+          "必須科目Ⅰ",
+          "600字詰め3枚",
+          "40点・2時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/shiken-toujitsu-tejun/article.mdx"
+    },
+    {
+      "sceneId": "c01-select",
+      "start": 134.7,
+      "end": 160.1,
+      "narration": "二つ目が選択科目です。問題はローマ数字で区分され、この動画では2の1、2の2、3と呼びます。2の1は答案1枚で10点、2の2は2枚で20点、3は3枚で30点です。合わせて6枚、60点が、あなたの選んだ科目の問題から出ます。つまり、筆記の点の半分より多くが、科目の選び方に関わることになります。",
+      "caption": "選択科目の配点",
+      "visual": {
+        "kind": "points",
+        "heading": "選択科目の配点",
+        "items": [
+          "2の1：1枚10点",
+          "2の2：2枚20点",
+          "3：3枚30点"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-time",
+      "start": 160.1,
+      "end": 186.3,
+      "narration": "選択科目の試験時間は、三つの区分をまとめて3時間30分です。合格の基準は6割で、必須科目は24点以上、選択科目は三つの合計で36点以上が必要になります。必須と選択のそれぞれで基準を満たす必要があるので、片方が高得点でも、もう片方の不足は補えません。準備していない題材に当たると、時間も足りなくなります。",
+      "caption": "合格の基準",
+      "visual": {
+        "kind": "points",
+        "heading": "合格の基準",
+        "items": [
+          "選択は3時間30分",
+          "必須は24点以上",
+          "選択は合計36点以上"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/shiken-toujitsu-tejun/article.mdx"
+    },
+    {
+      "sceneId": "c01-measure",
+      "start": 186.3,
+      "end": 214,
+      "narration": "区分ごとに、見られる力が違います。2の1は専門知識の正確さ。2の2は、担当責任者として調査や手順を組み立て、関係者と調整する力です。3番目の区分、ローマ数字の3は、技術的な課題を抽出し、解決策とその進め方を示す力を問います。知識の暗記だけでは届きません。同じ技術の知識でも、問いの種類で答え方が変わると考えてください。",
+      "caption": "三つの区分が見る力",
+      "visual": {
+        "kind": "points",
+        "heading": "三つの区分が見る力",
+        "items": [
+          "2の1：専門知識",
+          "2の2：手順と調整",
+          "3：課題と解決策"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c01-count",
+      "start": 214,
+      "end": 240.2,
+      "narration": "令和8年度の問題では、2の1は4つの設問から1つ、2の2と、ローマ数字の3はそれぞれ2つから1つを選ぶ形でした。選べるのは、申し込んだ科目の問題の中だけです。ある区分で苦手な題材が並んでも、別の科目の問題へ逃がすことはできません。だから、候補の科目の問題を事前に読んで、幅を確かめておく意味があります。",
+      "caption": "選ぶ問題数",
+      "visual": {
+        "kind": "points",
+        "heading": "選ぶ問題数",
+        "items": [
+          "2の1：4問から1問",
+          "2の2：2問から1問",
+          "3：2問から1問"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/road-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c01-oral",
+      "start": 240.2,
+      "end": 265.9,
+      "narration": "口頭試験は、約20分の面接で、10分ほど延びる場合があります。筆記の答案と業務経歴を踏まえて、実務能力と取組姿勢を、4つの項目ごとに判定します。選んだ科目と自分の経歴がどうつながるかを、書類ではなく、自分の言葉で説明する場になります。経歴と離れた科目を選ぶと、この説明が苦しくなることがあります。",
+      "caption": "口頭試験でも経歴を問う",
+      "visual": {
+        "kind": "points",
+        "heading": "口頭試験でも経歴を問う",
+        "items": [
+          "約20分の面接",
+          "答案と業務経歴が材料",
+          "4項目を判定"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 265.9,
+      "end": 282.2,
+      "narration": "まとめると、筆記の得点の6割と、口頭試験で語る内容の土台が、選択科目によって決まります。受験する年度の数字は公表資料で確かめてください。申込の前に、時間をかけて考える値打ちがある選択です。",
+      "caption": "第1章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "点の6割は科目選びに左右",
+          "答案と面接の両方",
+          "申込前に決める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 282.2,
+      "end": 298.9,
+      "narration": "第2章は、11科目の全体像です。全部を一度に覚えなくて構いません。三つのまとまりに分けて聞き、自分の経歴がどこに近いかだけ押さえてください。正式な名前は、申込書に書くときと同じものを使います。",
+      "caption": "第2章 11科目の全体像",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 11科目の全体像",
+        "items": [
+          "三つのまとまり",
+          "正式な科目名"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c02-group1",
+      "start": 298.9,
+      "end": 321.6,
+      "narration": "一つ目のまとまりは、構造物と地盤です。鋼構造及びコンクリート、そして土質及び基礎の2科目。道路や鉄道のような施設の名前ではなく、材料、部材、地盤といった、多くの施設に共通する対象を扱います。この2科目は、橋や道路など、別の施設の仕事をしてきた人も候補になります。",
+      "caption": "まとまり1 構造物と地盤",
+      "visual": {
+        "kind": "points",
+        "heading": "まとまり1 構造物と地盤",
+        "items": [
+          "鋼構造及びコンクリート",
+          "土質及び基礎"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c02-group2",
+      "start": 321.6,
+      "end": 344.7,
+      "narration": "二つ目は、施設の名前で呼ぶまとまりです。河川、砂防及び海岸・海洋、港湾及び空港、道路、鉄道、トンネルの5科目。自分が携わった施設の名前がそのまま科目名に入っているので、最初の当たりを付けやすい所です。ただし、同じ施設でも、仕事の内容が別の科目に当たる場合があります。",
+      "caption": "まとまり2 施設ごと",
+      "visual": {
+        "kind": "points",
+        "heading": "まとまり2 施設ごと",
+        "items": [
+          "河川・港湾空港",
+          "道路・鉄道",
+          "トンネル"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c02-group3",
+      "start": 344.7,
+      "end": 367.1,
+      "narration": "三つ目は、残りの4科目です。都市及び地方計画、電力土木、施工計画、施工設備及び積算、そして建設環境。まちの将来、発電の施設、工事の進め方、環境の守り方と、仕事の目的で分かれる科目です。工事全体を見てきた人や、行政の計画部門にいた人は、ここも確かめてください。",
+      "caption": "まとまり3 計画と横断分野",
+      "visual": {
+        "kind": "points",
+        "heading": "まとまり3 計画と横断分野",
+        "items": [
+          "都市及び地方計画",
+          "電力土木",
+          "施工・積算",
+          "建設環境"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c02-official",
+      "start": 367.1,
+      "end": 390.5,
+      "narration": "科目の正式な範囲は、日本技術士会の受験申込み案内にある科目表で確かめます。そこに「選択科目の内容」という欄があります。これから述べる範囲は、令和8年度の表を言い換えた要約です。受ける年度の表も開いてください。動画の言葉だけで申込書を書かず、原文で語句を確かめてください。",
+      "caption": "範囲は科目表で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "範囲は科目表で確かめる",
+        "items": [
+          "受験申込み案内の科目表",
+          "「選択科目の内容」欄",
+          "年度ごとに確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c02-how",
+      "start": 390.5,
+      "end": 413.3,
+      "narration": "次の章からは、科目ごとに二つの点を聞いてください。一つは、何を扱い、どんな仕事が含まれるか。もう一つは、直近の出題にどんな題材が出たかです。自分の経歴の言葉と重なる語があれば、書き留めておきましょう。分からない語は、後で科目表と過去の問題で確かめれば大丈夫です。",
+      "caption": "範囲の聞き方",
+      "visual": {
+        "kind": "points",
+        "heading": "範囲の聞き方",
+        "items": [
+          "対象は何か",
+          "どんな仕事か",
+          "出題でどう現れるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 413.3,
+      "end": 423.7,
+      "narration": "第3章は、構造物と地盤の2科目です。同じ橋や盛土の現場に関わっていても、何を見て判断していたかで、選ぶ科目が変わります。",
+      "caption": "第3章 構造物と地盤の科目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 構造物と地盤",
+        "items": [
+          "鋼構造及びコンクリート",
+          "土質及び基礎"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c03-steel",
+      "start": 423.7,
+      "end": 448.5,
+      "narration": "鋼構造及びコンクリートは、鋼の構造、コンクリートの構造、二つを組み合わせた複合構造を扱います。計画、設計、施工、維持管理に加えて、鋼やコンクリートをはじめとする建設材料も範囲に入ります。橋だけに限らない科目です。橋や港の構造物などで、部材の検討をしてきた人にも当てはまる場合があります。",
+      "caption": "鋼構造及びコンクリートの範囲",
+      "visual": {
+        "kind": "points",
+        "heading": "鋼構造及びコンクリートの範囲",
+        "items": [
+          "鋼・コンクリート・複合構造",
+          "計画から維持管理",
+          "建設材料"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/steel-concrete-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c03-steel-q",
+      "start": 448.5,
+      "end": 474.5,
+      "narration": "令和8年度には、腐食した鋼の部材の性能回復や、現場で接合する部分の品質確保が出ました。近づいて目で見るのが難しい箇所の点検や、環境に配慮したコンクリートも題材です。材料と部材の性能に踏み込んだ知識が求められます。令和7年度の問題3では、老朽化した構造物の更新や、省人化による生産性の向上も出ています。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "腐食鋼部材の補修",
+          "現場接合部の品質",
+          "点検が難しい箇所"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/steel-concrete-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c03-soil",
+      "start": 474.5,
+      "end": 499.2,
+      "narration": "土質及び基礎は、土質の調査、地盤、盛土などの土の構造物、基礎、山留めの、計画から維持管理までを扱います。山留めは、掘削する面が崩れないように支える工事のことです。地盤を調べて支える仕事が中心になります。橋や擁壁の下を支える基礎や、掘削の安全を確かめてきた人は、この範囲が近いはずです。",
+      "caption": "土質及び基礎の範囲",
+      "visual": {
+        "kind": "points",
+        "heading": "土質及び基礎の範囲",
+        "items": [
+          "土質調査と地盤",
+          "土構造と基礎",
+          "山留め"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/geotechnical-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c03-soil-q",
+      "start": 499.2,
+      "end": 522.3,
+      "narration": "令和8年度には、河川堤防が水のしみ通りで壊れる現象や、杭が押込みや引抜きに耐える力が出ました。斜面を補強する工法、住宅と道路の液状化対策もあります。地盤がどう動くかを読み解く話が中心の科目です。過去には、切土ののり面の安定や、軟らかい地盤の沈下の仕組みも出ています。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "堤防の浸透破壊",
+          "杭の支持力",
+          "液状化対策"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/geotechnical-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c03-figure",
+      "start": 522.3,
+      "end": 546.8,
+      "narration": "土質及び基礎の令和8年度の2の2では、地盤の条件に加え、地下水の流れや対策の対象範囲を図から読み取り、調査や設計の段階へ反映する力が問われました。条件を文章で与えられるのを待たず、自分で読む姿勢が要ります。令和7年度の問題3では、情報通信技術を使う施工や、大地震の教訓が題材でした。",
+      "caption": "図から条件を読む問題",
+      "visual": {
+        "kind": "points",
+        "heading": "図から条件を読む問題",
+        "items": [
+          "地盤条件を読み取る",
+          "地下水の流れ",
+          "調査・設計・施工"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/geotechnical-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 546.8,
+      "end": 563.7,
+      "narration": "二つを分ける目安は、判断の中心です。橋の部材の傷みや、材料の選び方を考えてきた人は、鋼構造及びコンクリート。地盤が持ちこたえるか、沈むか、崩れるかを考えてきた人は、土質及び基礎が候補になります。",
+      "caption": "地盤か部材か",
+      "visual": {
+        "kind": "points",
+        "heading": "地盤か部材か",
+        "items": [
+          "鋼構造・コンクリート：部材と材料の性能",
+          "土質・基礎：地盤と土の挙動"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 563.7,
+      "end": 574.7,
+      "narration": "第4章は、施設の名前がつく5科目です。河川、港湾と空港、道路、鉄道、そしてトンネル。水の施設から陸の交通、地下の順に進みます。",
+      "caption": "第4章 施設ごとの科目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 施設ごとの科目",
+        "items": [
+          "河川・港湾空港",
+          "道路・鉄道・トンネル"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c04-river",
+      "start": 574.7,
+      "end": 597.6,
+      "narration": "河川、砂防及び海岸・海洋は、洪水を防ぐ治水と水を使う利水、河川の構造物を扱います。砂防、地すべりの防止、海岸と海洋の保全や構造物、流域全体の土砂の管理も範囲に入る、幅の広い科目です。担当が川だけだった人も、問題を選ぶ前に、ほかの領域の設問を一度読んでおきましょう。",
+      "caption": "河川、砂防及び海岸・海洋",
+      "visual": {
+        "kind": "points",
+        "heading": "河川、砂防及び海岸・海洋",
+        "items": [
+          "治水と利水",
+          "砂防・地すべり防止",
+          "海岸と海洋の施設"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/river-coast-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-river-q",
+      "start": 597.6,
+      "end": 621.4,
+      "narration": "令和8年度の知識の問題は、川の流れる道、ダム、砂防の情報、海岸堤防の4つの領域から出ました。同じ科目でも、川、山、海の知識が並びます。2の2には、地域の住民と一緒に避難の計画をつくる話もありました。問題3は、複合災害の応急対応と、水災害の事業の評価に観点が絞られていました。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "河道の形",
+          "ダムの堆砂",
+          "海岸堤防の高さ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/river-coast-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-port",
+      "start": 621.4,
+      "end": 645.9,
+      "narration": "港湾及び空港は、港の計画と施設や構造物、空港の計画と施設や構造物について、調査、設計、施工、維持管理を扱います。一つの科目の中に、港と空港の両方が含まれるので、片方の経験者も知識の範囲は両側にわたります。空港の舗装の性能や、防波堤の配置のように、対象の違う知識が同じ科目に並びます。",
+      "caption": "港湾及び空港",
+      "visual": {
+        "kind": "points",
+        "heading": "港湾及び空港",
+        "items": [
+          "港と空港の計画",
+          "施設と構造物",
+          "調査から維持管理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/port-airport-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-port-q",
+      "start": 645.9,
+      "end": 670.7,
+      "narration": "令和8年度には、港湾か空港を選んで被災した状況を論じる設問と、施設の更新や廃止について両方でも一方でもよい設問がありました。指定は設問ごとに違います。自分の経験がどちら側でも、問いの条件を読み落とさないでください。知識の問題には、施設の維持管理の水準や、埋立てと環境の調査も出ています。",
+      "caption": "施設を選ぶ指定",
+      "visual": {
+        "kind": "points",
+        "heading": "施設を選ぶ指定",
+        "items": [
+          "港湾か空港を選ぶ問題",
+          "両方でも一方でも可",
+          "指定は設問ごと"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/port-airport-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-road",
+      "start": 670.7,
+      "end": 695.2,
+      "narration": "道路は、道路の計画、道路の施設や構造物の調査、設計、施工、維持管理と更新を扱います。道路の情報に関わる内容も範囲です。舗装だけ、橋だけの科目ではなく、道路という対象の全体を見る科目だと考えてください。発注者として道路の事業を広く担当した人は、この幅に重なる経験が多いかもしれません。",
+      "caption": "道路",
+      "visual": {
+        "kind": "points",
+        "heading": "道路",
+        "items": [
+          "道路の計画",
+          "道路の構造物",
+          "維持管理・更新と情報"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/road-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-road-q",
+      "start": 695.2,
+      "end": 721.1,
+      "narration": "令和8年度には、舗装で出る二酸化炭素の削減や、道路の法律に基づく新しい制度、駅の周辺の道路空間の作り直し、海沿いの軟らかい地盤の盛土が出ました。制度、計画、施工の話がまんべんなく現れます。問題3の一つは、大規模な災害時の道路の機能で、老朽化の維持管理は対象から外されました。条件を読む力が要ります。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "舗装のCO2削減",
+          "駅周辺の道路空間",
+          "臨海部の盛土"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/road-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-rail",
+      "start": 721.1,
+      "end": 745.4,
+      "narration": "鉄道は、新幹線、普通の鉄道、特殊な鉄道などについて、計画、施設、構造物などを扱います。線路の構造も、駅の施設も、橋りょうも、列車を走らせる輸送の全体を支えるものとして対象になります。運行している鉄道のそばで仕事をする独特の条件があるので、経験の有無が表れやすい科目かもしれません。",
+      "caption": "鉄道",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄道",
+        "items": [
+          "新幹線・普通・特殊鉄道",
+          "計画と施設",
+          "構造物"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/railway-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-rail-q",
+      "start": 745.4,
+      "end": 767.1,
+      "narration": "令和8年度には、線路のゆがみの管理や、ホームと車両の段差、列車が走る線路の下や近くでの施工が出ました。構造物をつくる技術に加え、安全に列車を走らせ続ける条件を考える力が問われます。問題3では、防災と減災、工事費が高くなる中での費用の抑え方が出ました。",
+      "caption": "安全な輸送を守る条件",
+      "visual": {
+        "kind": "points",
+        "heading": "安全な輸送を守る条件",
+        "items": [
+          "軌道の管理",
+          "営業線のそばの施工",
+          "点検と補修"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/railway-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-tunnel",
+      "start": 767.1,
+      "end": 783.8,
+      "narration": "トンネルは、トンネル本体とその施設、地中の構造物を扱います。計画、調査、設計、施工、維持管理と更新に加え、掘り方の工法も範囲に入ります。地下鉄や道路のトンネルを含め、地下を造る仕事が対象です。",
+      "caption": "トンネル",
+      "visual": {
+        "kind": "points",
+        "heading": "トンネル",
+        "items": [
+          "トンネルと地中構造物",
+          "調査から更新まで",
+          "トンネル工法"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/tunnel-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-tunnel-q",
+      "start": 783.8,
+      "end": 810.3,
+      "narration": "令和8年度の知識の問題は、山を掘る山岳工法が2問、地面を開けて掘る開削工法と、筒形の機械で掘るシールド工法が各1問でした。知識の問題は4問から1問を選びます。自分の経験した工法の設問がどう問われるかを、過去の年度も含めて確かめてください。市街地の近くの工事で、周りの環境をどう守るかという設問もありました。",
+      "caption": "工法で分かれる問題",
+      "visual": {
+        "kind": "points",
+        "heading": "工法で分かれる問題",
+        "items": [
+          "山岳工法",
+          "開削工法",
+          "シールド工法"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/tunnel-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 810.3,
+      "end": 831.7,
+      "narration": "施設の5科目は、携わった施設の名前から候補を絞れます。ただし、名前が合うだけで決めず、自分の判断の中心が、その施設の性能や使われ方だったのかを確かめてください。同じ道路の事業でも、舗装の仕事と地下のトンネルの仕事では、当てはまる科目が変わります。",
+      "caption": "施設の5科目の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "施設の5科目の要点",
+        "items": [
+          "施設の名前で絞る",
+          "仕事の中心を確認",
+          "設問の指定も読む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 831.7,
+      "end": 844.6,
+      "narration": "第5章は、残りの4科目です。都市及び地方計画、電力土木、施工計画、施工設備及び積算、建設環境を順に見ます。施設の名前では分けにくい仕事が集まります。",
+      "caption": "第5章 計画と横断分野の科目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 計画と横断の4科目",
+        "items": [
+          "都市・電力",
+          "施工・環境"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c05-urban",
+      "start": 844.6,
+      "end": 868.7,
+      "narration": "都市及び地方計画は、国土の計画、都市の計画、地域の計画を扱います。都市の計画には、土地の使い方、都市の交通施設、公園と緑地、市街地の整備が含まれます。制度と地域の合意を考える仕事が多い科目です。区画を整える事業や、市街地の再開発に携わった人は、この範囲と照らし合わせてください。",
+      "caption": "都市及び地方計画",
+      "visual": {
+        "kind": "points",
+        "heading": "都市及び地方計画",
+        "items": [
+          "国土と地域の計画",
+          "土地利用と都市交通",
+          "公園緑地と市街地整備"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/urban-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-urban-q",
+      "start": 868.7,
+      "end": 891.8,
+      "narration": "令和8年度には、二つの地域を行き来する暮らし方、空き家の活用を進める区域、災害の前に復興を考えるまちづくりが出ました。問題3には、居住や都市の機能を誘導する計画を、5年後に評価して見直す話もあります。地域の歴史的な建物を、持ち主の所有のまま活用する事業も出ています。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "二地域居住",
+          "空き家の活用",
+          "事前復興まちづくり"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/urban-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-power",
+      "start": 891.8,
+      "end": 915.6,
+      "narration": "電力土木は、電源開発の計画と施設、水を取り入れて流す水路の構造物などを扱います。水力に限らず、電気を生み出すための土木の仕事が対象です。電力会社などで発電の施設を支えてきた人が、最初に照らし合わせる科目です。ダム、トンネル、海の構造物と、扱う施設が多岐にわたる点も特徴です。",
+      "caption": "電力土木",
+      "visual": {
+        "kind": "points",
+        "heading": "電力土木",
+        "items": [
+          "電源開発の計画",
+          "発電の施設",
+          "取水・放水と水路"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/power-civil-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-power-q",
+      "start": 915.6,
+      "end": 939.7,
+      "narration": "令和8年度には、原子力発電所で想定する津波、雨の予測を使うダムの運用、壊さずに傷みを調べる検査、発電用のダムにたまる土砂が出ました。国のエネルギー政策を問う設問もあります。施設と政策の両方に目が要ります。問題3は、施設の建て替え工事と、維持管理の技術を次の世代へ渡すことでした。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "原子力の基準津波",
+          "降雨予測とダム運用",
+          "発電用ダムの堆砂"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/power-civil-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-const",
+      "start": 939.7,
+      "end": 964.5,
+      "narration": "施工計画、施工設備及び積算は、施工の計画と管理、維持管理と更新、機械や設備、建設の情報通信技術、工事費を見積もる積算と建設のマネジメントを扱います。特定の施設に限らず、工事を進める仕組みを見る横断の科目です。複数の工種の施工管理や積算を続けてきた人は、施設の科目より近いかもしれません。",
+      "caption": "施工計画、施工設備及び積算",
+      "visual": {
+        "kind": "points",
+        "heading": "施工計画、施工設備及び積算",
+        "items": [
+          "施工計画と施工管理",
+          "施工設備と建設ICT",
+          "積算とマネジメント"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/construction-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-const-q",
+      "start": 964.5,
+      "end": 987.4,
+      "narration": "令和8年度には、地下の埋設物の近くの掘削や、使っている橋の床版の更新が出ました。2の2では条件が途中で変わったときの計画の再検討が問われ、問題3は外国人の働き手と猛暑の対策に絞られていました。過去には、入札と契約の方式や、墜落などの労働災害を防ぐ対策も出ています。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "埋設物の近くの掘削",
+          "橋の床版更新",
+          "外国人労働者と猛暑"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/construction-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-env",
+      "start": 987.4,
+      "end": 1011.7,
+      "narration": "建設環境は、建設の事業における自然環境と生活環境を守り、つくり出すことと、環境影響評価を扱います。環境影響評価は、事業の実施の前に、環境への影響を調査、予測、評価し、保全の対策を検討する手続きのことです。植物や水の調査、騒音や廃棄物への対応を担ってきた人は、ここが候補になります。",
+      "caption": "建設環境",
+      "visual": {
+        "kind": "points",
+        "heading": "建設環境",
+        "items": [
+          "自然環境と生活環境",
+          "保全と創出",
+          "環境影響評価"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/environment-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-env-q",
+      "start": 1011.7,
+      "end": 1037.1,
+      "narration": "令和8年度には、状況を見ながら対策を手直しする順応的管理、街路樹の点検、河川の外来植物、地下鉄の事業の環境影響評価が出ました。生きもののつながりや、廃材などの循環する資源の利用も題材です。問題3の2問は、挙げる課題の数が「三つ」ではなく「複数」という指定でした。条件の読み取りが欠かせません。",
+      "caption": "出題に現れた題材",
+      "visual": {
+        "kind": "points",
+        "heading": "出題に現れた題材",
+        "items": [
+          "順応的管理",
+          "外来植物",
+          "生態系ネットワーク"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/environment-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1037.1,
+      "end": 1060.2,
+      "narration": "この4科目は、仕事の目的で見分けます。まちの将来像を描いたのか、電気を生む施設を支えたのか、工事の段取りを組んだのか、環境を守る判断をしたのか。一番深く関わった目的を、一つ挙げてみてください。複数あるときは、期間が長く、自分で判断した場面が多いほうを先に照らします。",
+      "caption": "横断分野の見分け方",
+      "visual": {
+        "kind": "points",
+        "heading": "横断分野の見分け方",
+        "items": [
+          "まちの計画か",
+          "発電の施設か",
+          "施工か環境か"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1060.2,
+      "end": 1072.7,
+      "narration": "第6章は、迷いやすい組合せを六つ見ます。ここで述べる分かれ目は、科目表と出題の題材をもとにした、この動画の考え方です。公式の基準ではありません。",
+      "caption": "第6章 迷いやすい組合せ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 迷いやすい組合せ",
+        "items": [
+          "分かれ目は判断の中心",
+          "六つの例"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c06-dam",
+      "start": 1072.7,
+      "end": 1097.2,
+      "narration": "一つ目はダムです。河川の科目でも電力土木でも、ダムにたまる土砂が令和8年度に出ています。洪水を防ぐことや水の利用が仕事の目的なら河川の側、発電の施設として運用や点検をしてきたなら電力土木を考えます。どちらの経験もある人は、直近の問題を両方読み、手順を語りやすい方を確かめてください。",
+      "caption": "ダムの仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "ダムの仕事",
+        "items": [
+          "河川など：治水・利水の施設",
+          "電力土木：発電の施設"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/river-coast-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-const",
+      "start": 1097.2,
+      "end": 1122,
+      "narration": "二つ目はコンクリートです。施工計画の科目でも、暑い時期の打込みや橋の床の更新が出ます。ひび割れや耐久性の原因を考える判断が中心なら鋼構造及びコンクリート、工程や安全、費用の段取りが中心なら施工計画が候補です。現場代理人として工事をまとめた経験は、施工計画の側に寄りやすいと考えられます。",
+      "caption": "コンクリートの仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "コンクリートの仕事",
+        "items": [
+          "鋼構造：部材と材料の性能",
+          "施工計画：段取りと管理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/construction-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-ground",
+      "start": 1122,
+      "end": 1144.8,
+      "narration": "三つ目は盛土です。道路の令和8年度にも、軟らかい地盤の上の盛土が出ました。沈下や安定の解析と対策の検討が中心なら土質及び基礎、道路を整備する事業の一部として盛土を進めたのなら、道路を考えます。土質の試験値を読み、設計の条件を決めた経験があるかも、目安になります。",
+      "caption": "盛土の仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "盛土の仕事",
+        "items": [
+          "土質及び基礎：地盤の安定と対策",
+          "道路：道路としての計画と施工"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/geotechnical-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-urban",
+      "start": 1144.8,
+      "end": 1169.8,
+      "narration": "四つ目は駅の周辺です。令和8年度は、道路の科目に駅周辺の道路空間の再編が出て、都市の科目には駅前の再開発が出ました。道路の形と使い方が中心なら道路、土地利用やまち全体の整備が中心なら都市及び地方計画です。道路の事業が、まちの計画の一部だった場合は、自分の役割がどちら寄りかを書き出します。",
+      "caption": "駅周辺の道路の仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "駅周辺の道路の仕事",
+        "items": [
+          "道路：道路空間と構造",
+          "都市計画：土地利用と市街地"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/urban-planning-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-tunnel",
+      "start": 1169.8,
+      "end": 1193.4,
+      "narration": "五つ目は地下の工事です。鉄道や道路の事業でトンネルを担当した人は、迷いやすいでしょう。掘る方法や壁の設計と施工が判断の中心ならトンネル。路線全体の施設や運行の条件が中心なら、鉄道や道路を考えます。土留めや地下水が判断の中心だった人は、土質及び基礎との比較も加えてください。",
+      "caption": "地下の仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "地下の仕事",
+        "items": [
+          "トンネル：掘る構造と工法",
+          "鉄道・道路：路線の施設"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/tunnel-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-env",
+      "start": 1193.4,
+      "end": 1219.3,
+      "narration": "六つ目は環境です。河川や道路の事業の中で、環境の調査を担当した人もいます。影響の予測や保全の方法を自分で判断してきたなら建設環境。施設整備の一部として調査を手配した立場なら、施設の科目が候補になります。同じ工事の経験でも、切り口を変えると当てはまる科目が変わることがある、という点を覚えておきます。",
+      "caption": "環境に関わる仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "環境に関わる仕事",
+        "items": [
+          "建設環境：影響の評価と保全",
+          "施設の科目：施設の整備と管理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/environment-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1219.3,
+      "end": 1240.3,
+      "narration": "どの組合せでも、迷ったら、自分が何を決め、何を調べ、何に責任を持ったのかを書き出します。工事の名前や部署の名前ではなく、この三つの言葉が、科目表のどこに重なるかを見てください。説明の相手は、科目名ではなく、あなたの判断の中身を知りたがります。",
+      "caption": "迷ったときの問い",
+      "visual": {
+        "kind": "points",
+        "heading": "迷ったときの問い",
+        "items": [
+          "何を決めたか",
+          "何を調べたか",
+          "何に責任を持ったか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1240.3,
+      "end": 1250.9,
+      "narration": "第7章は、この動画の中心です。経歴の棚卸し、科目の範囲との照合、口頭で説明できるかの確認。この順に、七つの手順で進めます。",
+      "caption": "第7章 経歴から選ぶ手順",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 経歴から選ぶ手順",
+        "items": [
+          "棚卸し",
+          "照合",
+          "説明できるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c07-list",
+      "start": 1250.9,
+      "end": 1273.3,
+      "narration": "手順の1です。繰り返し担ってきた仕事を、動詞で3件から5件書き出します。調査、設計、照査、積算、維持管理といった言葉です。照査は、設計の内容を確かめ直すことです。部署名でなく、したことから入ります。まず量を出すことを優先し、言葉の整え方は後で直してください。",
+      "caption": "手順1 動詞で書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "手順1 動詞で書き出す",
+        "items": [
+          "調査・設計・照査",
+          "積算・維持管理",
+          "3〜5件"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-object",
+      "start": 1273.3,
+      "end": 1296.4,
+      "narration": "手順の2です。動詞の横に、何を対象にしたか、どのくらい関わったか、どんな立場だったかを添えます。対象は、橋、堤防、まちの区域などです。期間と立場がそろうと、どの仕事に厚みがあるかが見えてきます。一件ごとに紙に分けて書くと、後で科目表と並べるときに比べやすくなります。",
+      "caption": "手順2 対象と年数を添える",
+      "visual": {
+        "kind": "points",
+        "heading": "手順2 対象と年数を添える",
+        "items": [
+          "何を対象にしたか",
+          "どれだけ関わったか",
+          "自分の立場"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-match",
+      "start": 1296.4,
+      "end": 1318.3,
+      "narration": "手順の3です。科目表の「選択科目の内容」を読み、動詞と対象が重なる語句に印を付けます。印の多い科目を候補にします。比べやすいように、この動画では候補を二つまでに絞ることをおすすめします。印の数が同じなら、期間の長さと、自分で決めた場面の多さで比べます。",
+      "caption": "手順3 科目表と照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "手順3 科目表と照らす",
+        "items": [
+          "「選択科目の内容」を読む",
+          "重なる語句に印",
+          "候補は二つまで"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-past",
+      "start": 1318.3,
+      "end": 1342.1,
+      "narration": "手順の4です。候補の科目の直近の問題を開きます。2の1の知識の問題と、2の2の業務の問題を読み、自分なら何を調べ、どんな順で進めるかを話せるか確かめます。名前の印象と中身が違うことは、ここで分かります。答えを全部書けなくても、何を調べれば書けるかの見当がつくかを確かめます。",
+      "caption": "手順4 過去の問題を読む",
+      "visual": {
+        "kind": "points",
+        "heading": "手順4 過去の問題を読む",
+        "items": [
+          "直近の問題を開く",
+          "知識の問題に目を通す",
+          "書けそうか確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-specialty",
+      "start": 1342.1,
+      "end": 1366.9,
+      "narration": "手順の5です。申込書に書く「専門とする事項」を決めます。専門として行っている業務を、30字以内で、科目表の内容かそれと同程度の言葉で書きます。経歴のうち2件から3件が無理なく収まる広さが、一つの目安です。選択科目の名前そのままでは広すぎ、工法の名前まで絞ると経歴の行が足りなくなります。",
+      "caption": "手順5 専門とする事項",
+      "visual": {
+        "kind": "points",
+        "heading": "手順5 専門とする事項",
+        "items": [
+          "30字以内",
+          "科目の内容の言葉",
+          "経歴の2〜3件が収まる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-detail",
+      "start": 1366.9,
+      "end": 1389.5,
+      "narration": "手順の6は、詳しく書く業務を1件選ぶことです。720字以内で、目的、立場と役割、技術的な内容と課題、成果をまとめます。この1件は、専門とする事項に関連するものから選ぶよう定められています。図や表は使えず、半角の文字も1字と数えるので、早めに下書きしておきます。",
+      "caption": "手順6 詳細に書く1件",
+      "visual": {
+        "kind": "points",
+        "heading": "手順6 詳細に書く1件",
+        "items": [
+          "720字以内",
+          "立場と役割",
+          "課題と成果"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-oral",
+      "start": 1389.5,
+      "end": 1410.7,
+      "narration": "手順の7は、口頭で説明できるかの確認です。なぜその課題を選んだのか。なぜ別の案でなく、その案を採ったのか。成果は何で確かめたのか。声に出して言葉に詰まる所が、書類の弱い所です。詰まった所は、判断の根拠となる記録を見直して、言葉を足しておきます。",
+      "caption": "手順7 口頭で話せるか",
+      "visual": {
+        "kind": "points",
+        "heading": "手順7 口頭で話せるか",
+        "items": [
+          "なぜその課題か",
+          "なぜその案か",
+          "成果の確かめ方"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c07-own",
+      "start": 1410.7,
+      "end": 1433.5,
+      "narration": "話すときは、事業全体の成果と、自分が判断した範囲を分けます。組織の決定まで自分の手柄にすると、深掘りされたときに説明が崩れます。何を提案し、誰が承認したかを言い分けられるようにしておきます。分担が小さくても、自分の判断が明確な仕事の方が、説明はしやすいものです。",
+      "caption": "自分の判断を切り分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "自分の判断を切り分ける",
+        "items": [
+          "事業の成果：組織全体の結果",
+          "自分の判断：提案し決めた範囲"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c07-public",
+      "start": 1433.5,
+      "end": 1456.1,
+      "narration": "役所などの発注者の立場の仕事も、経歴になります。設計の照査、積算の審査、住民や関係機関との調整などです。大事なのは肩書や勤め先ではなく、自分が技術的な判断と責任を担っていたことを具体的に示せるかです。住民や関係機関と合意をつくった経験も、書けることの一つです。",
+      "caption": "発注者の仕事も経歴になる",
+      "visual": {
+        "kind": "points",
+        "heading": "発注者の仕事も経歴になる",
+        "items": [
+          "設計の照査",
+          "積算の審査",
+          "住民や機関との調整"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-example",
+      "start": 1456.1,
+      "end": 1479.5,
+      "narration": "手順を、架空の例で通してみます。市の職員が、橋の点検結果から補修の順番を決め、道路の舗装の補修計画も担当してきたとします。動詞は点検の評価と計画づくり。候補は、鋼構造及びコンクリートと道路の二つです。どちらの科目表の言葉にも印が付くので、ここからは中身の比較に移ります。",
+      "caption": "架空の例で考える",
+      "visual": {
+        "kind": "points",
+        "heading": "架空の例で考える",
+        "items": [
+          "橋の点検と補修順位",
+          "舗装の補修計画",
+          "候補は二つ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-example2",
+      "start": 1479.5,
+      "end": 1500.7,
+      "narration": "この人が、部材の傷みの原因を調べて直し方を判断してきたなら、鋼構造及びコンクリート。路線全体の点検と補修の計画を組んできたなら、道路です。どちらが正しいかではなく、深く語れる方を選びます。もう一方の科目に当たる経験は、経歴欄の行として残せます。",
+      "caption": "分かれ目は判断の中心",
+      "visual": {
+        "kind": "points",
+        "heading": "分かれ目は判断の中心",
+        "items": [
+          "鋼構造：部材の傷みと補修法",
+          "道路：路線の維持管理計画"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-rate",
+      "start": 1500.7,
+      "end": 1525.2,
+      "narration": "ここで合格率の話です。科目による差はあり、直近の年度と5年の合計では、一番高い科目が違います。低い科目がなぜ低いのかも、統計からは分かりません。率を見て移る前に、その科目で書ける経験があるかを確かめます。合格率の統計は公表されていますが、あなたが書けるかは、数字からは分かりません。",
+      "caption": "合格率は選ぶ理由にしない",
+      "visual": {
+        "kind": "points",
+        "heading": "合格率は選ぶ理由にしない",
+        "items": [
+          "科目で差はある",
+          "順位は年度で動く",
+          "理由は統計に出ない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c07-unrelated",
+      "start": 1525.2,
+      "end": 1550,
+      "narration": "手順とあわせて、経歴の一覧の書き方も確かめます。受験する部門と選択科目に関わる業務を中心に、何のための業務で、計画や設計、試験、評価のどれに当たるのかが分かるように書きます。作業の名前だけで終わらせません。たとえば点検の担当なら、点検の結果を評価して、補修の優先度を決めた、と表します。",
+      "caption": "経歴欄は目的と種類が見える形に",
+      "visual": {
+        "kind": "points",
+        "heading": "経歴欄は目的と種類が見える形に",
+        "items": [
+          "何のための業務か",
+          "計画・設計・評価などの種類",
+          "作業名だけにしない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1550,
+      "end": 1563.4,
+      "narration": "書き出して、照らし合わせ、問題を読み、声に出す。この流れを通すと、得意だと思っていた分野と、経歴で説明できる分野が、違っていることに気づくかもしれません。",
+      "caption": "手順の振り返り",
+      "visual": {
+        "kind": "points",
+        "heading": "手順の振り返り",
+        "items": [
+          "書き出して照らす",
+          "問題を読む",
+          "声に出して確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1563.4,
+      "end": 1571.2,
+      "narration": "第8章は、科目を決めた後の最初の一歩です。勉強を一気に広げる前に、三つのことだけ整えます。",
+      "caption": "第8章 選んだ後の最初の一歩",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 選んだ後にすること",
+        "items": [
+          "案内の確認",
+          "経歴票の下書き",
+          "問題を解く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c08-guide",
+      "start": 1571.2,
+      "end": 1593.1,
+      "narration": "一つ目は、受ける年度の受験申込み案内を開くことです。令和8年度の受付は4月でした。様式や期間、科目表は年度で変わることがあるので、日本技術士会の公表資料で確かめてください。申込の準備はそこから始まります。手数料や提出の方法も、同じ案内に書かれています。",
+      "caption": "その年度の案内を確認",
+      "visual": {
+        "kind": "points",
+        "heading": "その年度の案内を確認",
+        "items": [
+          "受付期間",
+          "科目表",
+          "記入の要領"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-draft",
+      "start": 1593.1,
+      "end": 1614.5,
+      "narration": "二つ目は、業務経歴票の下書きです。専門とする事項の言葉を軸に、経歴の並びをそろえます。提出すると直せないので、日を置いて読み返し、事実と合っているか、口頭で説明できるかを確かめてください。固有の工事名は避けて、施設の種類と規模で書くのが無難です。",
+      "caption": "経歴票を下書きする",
+      "visual": {
+        "kind": "points",
+        "heading": "経歴票を下書きする",
+        "items": [
+          "経歴の並び",
+          "言葉をそろえる",
+          "提出前に読み返す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-problem",
+      "start": 1614.5,
+      "end": 1633.8,
+      "narration": "三つ目は、直近の問題から1問を選んで、答案の骨組みを書くことです。2の2なら、調査することと手順、関係者との調整まで並べます。書けなかった所が、これから調べる項目の一覧になります。時間を計ると、書く分量の感覚もつかめます。",
+      "caption": "最新の問題を一度解く",
+      "visual": {
+        "kind": "points",
+        "heading": "最新の問題を一度解く",
+        "items": [
+          "1問を選んで骨子",
+          "手順と調整",
+          "書けない所を記録"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-answer",
+      "start": 1633.8,
+      "end": 1656,
+      "narration": "知識の勉強は、覚えて終わりにしないでください。なぜその技術を選ぶのか、どんな条件で使えるのかまで押さえると、2の1で得た知識が、2の2の手順や、3の解決策の根拠として使えるようになります。科目を決めたら、専門用語を自分の業務の場面と一緒に整理していきます。",
+      "caption": "知識を手順で使う",
+      "visual": {
+        "kind": "points",
+        "heading": "知識を手順で使う",
+        "items": [
+          "2の1で知識",
+          "2の2で手順",
+          "3で解決策"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-required",
+      "start": 1656,
+      "end": 1677.2,
+      "narration": "必須科目の準備も忘れないでください。建設部門の全体に関わる社会的な課題を、複数の観点から論じる科目です。選択科目で技術の深さをつくりながら、並行して、答案の型を手で書く練習を始めます。合格の基準は科目ごとにあるので、片方に偏った配分は避けます。",
+      "caption": "必須科目も並行する",
+      "visual": {
+        "kind": "points",
+        "heading": "必須科目も並行する",
+        "items": [
+          "選択科目とは別の土台",
+          "部門全般の課題",
+          "早めに書き始める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1677.2,
+      "end": 1687,
+      "narration": "整えるのは、案内の確認、経歴票の下書き、問題を一度解くこと。この三つを済ませてから、教材を選んでも間に合います。",
+      "caption": "申込前に整える三つ",
+      "visual": {
+        "kind": "points",
+        "heading": "申込前に整える三つ",
+        "items": [
+          "案内の確認",
+          "経歴票の下書き",
+          "問題を一度解く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1687,
+      "end": 1694.5,
+      "narration": "第9章は、通しの確認です。問いを聞いたら、答えを口に出してから、続きを聞いてください。",
+      "caption": "第9章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 通しの確認",
+        "items": [
+          "問いを聞く",
+          "考える",
+          "答え合わせ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 1694.5,
+      "end": 1704.1,
+      "narration": "問いの1です。選択科目の三つの区分を合わせた配点は何点で、必須科目の配点は何点でしょうか。考えてみてください。",
+      "caption": "問い1 配点",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1 配点",
+        "items": [
+          "選択科目の合計点は",
+          "必須科目の点は"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c09-a1",
+      "start": 1704.1,
+      "end": 1712.3,
+      "narration": "答えは、選択科目が合わせて60点、必須科目が40点です。どちらも6割の得点が合格の基準でした。",
+      "caption": "答え 60点と40点",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 60点と40点",
+        "items": [
+          "選択科目は合計60点",
+          "必須科目は40点",
+          "それぞれ6割が基準"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 1712.3,
+      "end": 1720.1,
+      "narration": "問いの2です。申込書を出した後に、選択科目を変えたり、経歴を書き直したりできるでしょうか。",
+      "caption": "問い2 申込の後",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2 申込の後",
+        "items": [
+          "選択科目は変えられるか",
+          "経歴は直せるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c09-a2",
+      "start": 1720.1,
+      "end": 1731.2,
+      "narration": "答えは、どちらもできません。選択科目も専門とする事項も変えられず、経歴や詳しい記述の加筆も訂正もできません。出す前に確かめます。",
+      "caption": "答え どちらもできない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え どちらもできない",
+        "items": [
+          "科目も専門事項も変更不可",
+          "経歴の加筆訂正も不可",
+          "出す前に確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 1731.2,
+      "end": 1739.7,
+      "narration": "問いの3です。発電用のダムの運用を長く担当してきた人は、どの科目を最初に照らし合わせるでしょうか。",
+      "caption": "問い3 ダムの仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3 ダムの仕事",
+        "items": [
+          "発電の施設の運用",
+          "候補の科目は"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/power-civil-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c09-a3",
+      "start": 1739.7,
+      "end": 1748.2,
+      "narration": "答えは、電力土木です。ただし洪水を防ぐ仕事が中心だったなら、河川、砂防及び海岸・海洋とも比べます。",
+      "caption": "答え 電力土木",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 電力土木",
+        "items": [
+          "発電の施設が中心",
+          "河川の科目と比べる",
+          "仕事の目的で判断"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/power-civil-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 1748.2,
+      "end": 1755.9,
+      "narration": "問いの4です。合格率の高い科目に移ろうと考えたとき、その前に何を確かめるべきでしょうか。",
+      "caption": "問い4 合格率",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4 合格率",
+        "items": [
+          "率の高い科目へ移るか",
+          "先に何を確かめるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c09-a4",
+      "start": 1755.9,
+      "end": 1764.3,
+      "narration": "答えは、その科目の答案を、自分の業務経験で具体的に書けるかです。率の順位は年度で入れ替わります。",
+      "caption": "答え 書ける経験",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 書ける経験",
+        "items": [
+          "経歴で説明できるか",
+          "答案で書けるか",
+          "順位は年度で動く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c09-q5",
+      "start": 1764.3,
+      "end": 1771.6,
+      "narration": "問いの5です。経歴の棚卸しは、何の言葉で書き出し、次に何と照らし合わせるでしょうか。",
+      "caption": "問い5 手順の最初",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5 手順の最初",
+        "items": [
+          "棚卸しは何で書き出すか",
+          "次に何と照らすか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c09-a5",
+      "start": 1771.6,
+      "end": 1782.9,
+      "narration": "答えは、仕事を動詞で書き出し、科目表の「選択科目の内容」と照らすことです。詰まった問いがあれば、目次から該当の章に戻ってください。",
+      "caption": "答え 動詞と科目表",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 動詞と科目表",
+        "items": [
+          "仕事を動詞で書き出す",
+          "対象と立場を添える",
+          "科目表の内容と照合"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 1782.9,
+      "end": 1794.9,
+      "narration": "五つに答えられれば、選ぶための材料はそろっています。得意かどうかより、経歴で説明できるか。この一点から、申込書と答案と面接がつながります。",
+      "caption": "説明できる分野を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "説明できる分野を選ぶ",
+        "items": [
+          "得意より説明",
+          "経歴と科目を照合",
+          "口頭まで一本の筋"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1794.9,
+      "end": 1807.9,
+      "narration": "次の行動は一つです。今日、担当してきた仕事を動詞で3件書き出してください。どの選択科目でも共通で要る必須科目の解答集は、概要欄の先頭から確認できます。",
+      "caption": "次は経歴を動詞で書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "次は経歴を動詞で書き出す",
+        "items": [
+          "仕事を3件書き出す",
+          "科目表と照らす",
+          "必須科目の教材は概要欄"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    }
+  ]
+}

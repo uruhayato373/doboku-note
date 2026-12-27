@@ -2023,6 +2023,13 @@
       }
     },
     {
+      "id": "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform",
+      "work": "c1-kouzou-suiri-kiso",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "civil-construction-1/c1-next-license-after-first/youtube.longform",
       "work": "c1-next-license-after-first",
       "account": "youtube:main",
@@ -3114,6 +3121,13 @@
         "status": "set",
         "setAt": "2026-11-19T13:08:31.184Z"
       }
+    },
+    {
+      "id": "civil-construction-1/owner-shinro-hikaku/youtube.longform",
+      "work": "owner-shinro-hikaku",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     },
     {
       "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform",

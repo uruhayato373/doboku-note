@@ -109,6 +109,13 @@
       }
     },
     {
+      "id": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform",
+      "work": "cd-hibiware-mitame",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
       "work": "cd-mondai-b-kakikata",
       "account": "youtube:main",
@@ -184,6 +191,13 @@
         "status": "set",
         "setAt": "2026-11-23T12:57:38.363Z"
       }
+    },
+    {
+      "id": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform",
+      "work": "cd-shoujou-rekka-miwake",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     }
   ]
 }

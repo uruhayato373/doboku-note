@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "packId": "ce-haigou-tekeisan-tooshi",
+  "exam": "concrete-engineer",
+  "title": "コンクリート技士｜配合計算を最初から最後まで手で解く",
+  "audience": "コンクリート技士を受け、配合計算を式の代入で解いていて途中で迷う人",
+  "pain": "配合計算の途中で、次に何を求めるか、割るか掛けるかが分からなくなる",
+  "promise": "条件の読み取りから水セメント比・単位量・絶対容積・現場配合への直しまで、1題を最後まで手で通せる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/primary-mix-design/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "ce-mix-jis-practice",
+    "campaign": "ce-haigou-tekeisan-tooshi"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 28,
+    "titleCandidates": [
+      "コンクリート技士｜配合計算を最初から最後まで手で解く",
+      "【コンクリート技士】配合計算の解き方｜水セメント比・絶対容積・表面水補正を1題で",
+      "コンクリート技士の配合計算を手で解く｜条件の読み取りから現場配合まで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "配合計算は順番で解く"
+      },
+      {
+        "at": "0:50",
+        "title": "条件を拾い単位をそろえる",
+        "body": "1000リットル・表乾・百分率"
+      },
+      {
+        "at": "4:03",
+        "title": "水セメント比と単位セメント量",
+        "body": "165kgと55%から300kg"
+      },
+      {
+        "at": "7:28",
+        "title": "絶対容積で骨材の量を出す",
+        "body": "1000から水・セメント・空気を引く"
+      },
+      {
+        "at": "11:20",
+        "title": "細骨材率で砂と砂利に分ける",
+        "body": "骨材690Lを276Lと414Lに分ける"
+      },
+      {
+        "at": "14:34",
+        "title": "質量に直して合計で確かめる",
+        "body": "示方配合の単位量と合計2266kg"
+      },
+      {
+        "at": "17:04",
+        "title": "表面水の補正で現場配合へ",
+        "body": "現場で量る値へ直す"
+      },
+      {
+        "at": "20:39",
+        "title": "間違えやすい所の点検",
+        "body": "百分率・向き・空気・水・丸め"
+      },
+      {
+        "at": "24:16",
+        "title": "別の数値で通しの確認",
+        "body": "三つの問いと次の一歩"
+      }
+    ],
+    "free": [
+      "架空の1題を条件から現場配合まで通す手順",
+      "間違えやすい所の点検",
+      "別の数値の確認3問"
+    ],
+    "paid": [
+      "配合計算・JIS判断の実戦演習12問（途中式・全選択肢解説）"
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "packId": "ce-uchikomi-zenjitsu-dakkei",
+  "exam": "concrete-engineer",
+  "title": "コンクリートの打込み｜前日の準備から型枠を外すまで",
+  "audience": "コンクリート技士を受ける人と、初めて打込みの段取りを任された若手",
+  "pain": "打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない",
+  "promise": "打込みの前日から、受入れ・打込み・締固め・仕上げ・養生・型枠の取外しまでを、時間の順に、理由と一緒に説明できる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-placement-order/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-compaction-numbers/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-placement-timing/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-finishing-curing/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/formwork-removal-timing/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-concrete-placement/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "ce-mix-jis-practice",
+    "campaign": "ce-uchikomi-zenjitsu-dakkei"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 30,
+    "titleCandidates": [
+      "コンクリートの打込み｜前日の準備から型枠を外すまで",
+      "【コンクリート技士】打込みの段取り｜受入れ・締固め・養生・型枠脱型を時間の順に",
+      "コンクリート打込みの手順と理由｜前日準備から型枠の取外しまで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "打込みは前日で大きく決まる"
+      },
+      {
+        "at": "0:51",
+        "title": "前日までに確かめること",
+        "body": "型枠・鉄筋・打つ順番・人と機械"
+      },
+      {
+        "at": "5:33",
+        "title": "当日の朝と受入れの検査",
+        "body": "限度の時刻、納入書、スランプ・空気量・塩化物・強度"
+      },
+      {
+        "at": "9:03",
+        "title": "運搬と打込み",
+        "body": "時間の限度、落とす高さ、層の厚さと打ち重ね"
+      },
+      {
+        "at": "13:36",
+        "title": "締固め",
+        "body": "振動機の入れ方、間隔と時間、終わりの目安"
+      },
+      {
+        "at": "16:25",
+        "title": "仕上げと浮き水の扱い",
+        "body": "こての時期、打ち継ぐ面の下ごしらえ"
+      },
+      {
+        "at": "19:09",
+        "title": "養生",
+        "body": "湿らせる日数と温度"
+      },
+      {
+        "at": "22:06",
+        "title": "型枠と支保工を外す時期",
+        "body": "強度の確かめ方と外す順番"
+      },
+      {
+        "at": "24:29",
+        "title": "暑い時期・寒い時期",
+        "body": "暑中と寒中で変わること"
+      },
+      {
+        "at": "26:59",
+        "title": "通しの確認",
+        "body": "五つの問いと次の一歩"
+      }
+    ],
+    "free": [
+      "前日から型枠を外すまでの段取りと理由",
+      "受入れ検査の判定と時間の限度",
+      "五つの確認の問い"
+    ],
+    "paid": [
+      "配合計算の実戦演習の問題と解説"
+    ],
+    "beforeScript": [
+      "時間・温度・強度の数値は適用する示方書・共通仕様書・特記仕様書の版を確認する"
+    ]
+  }
+}

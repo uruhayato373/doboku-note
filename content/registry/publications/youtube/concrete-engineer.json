@@ -229,8 +229,22 @@
       }
     },
     {
+      "id": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform",
+      "work": "ce-haigou-tekeisan-tooshi",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "concrete-engineer/ce-kiso-ippon/youtube.longform",
       "work": "ce-kiso-ippon",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
+      "id": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform",
+      "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
       "status": "qa_passed"

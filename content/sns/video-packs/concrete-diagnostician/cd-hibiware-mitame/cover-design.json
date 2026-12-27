@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-diagnosis",
+      "headline": [
+        "ひび割れの原因",
+        "見た目から",
+        "絞る"
+      ],
+      "accentLine": 1,
+      "subtitle": "向き・位置・時期で見る",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

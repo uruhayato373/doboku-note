@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-diagnosis",
+      "headline": [
+        "診断士",
+        "症状から",
+        "劣化を見分ける"
+      ],
+      "accentLine": 2,
+      "subtitle": "候補・調査・判定の順",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

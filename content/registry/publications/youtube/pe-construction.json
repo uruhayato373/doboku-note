@@ -816,6 +816,13 @@
       }
     },
     {
+      "id": "pe-construction/pe-fugoukaku-ichinen/youtube.longform",
+      "work": "pe-fugoukaku-ichinen",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.longform",
       "work": "pe-fugoukaku-toan",
       "account": "youtube:main",
@@ -2902,6 +2909,13 @@
         "status": "set",
         "setAt": "2026-11-15T14:27:46.068Z"
       }
+    },
+    {
+      "id": "pe-construction/pe-sentaku-11-erabikata/youtube.longform",
+      "work": "pe-sentaku-11-erabikata",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     },
     {
       "id": "pe-construction/pe-tunnel-shutsudai-yomikata/youtube.longform",

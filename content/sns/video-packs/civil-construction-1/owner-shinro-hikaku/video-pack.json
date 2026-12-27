@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-shinro-hikaku",
+  "exam": "civil-construction-1",
+  "title": "公務員土木・建設会社・発注者支援｜仕事の中身で比べる",
+  "audience": "土木の仕事をしていて転職や進路を考え、発注者・施工者・発注者支援の違いが分からない人",
+  "pain": "給料や会社名だけで比べると、入ってから仕事の中身で迷うのに、3つの働き方の違いが分からない",
+  "promise": "3つの働き方を、1日の仕事・責任の範囲・身につく力で比べ、土木技術者全体の給与統計と給料表の読み方も踏まえて、自分の基準で選べる",
+  "intent": "career",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-company-types/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-market-value/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/public-servant-merit/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-consultant-transition/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-quit-or-stay/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-public-servant/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx",
+    "campaign": "owner-shinro-hikaku"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 35,
+    "titleCandidates": [
+      "公務員土木・建設会社・発注者支援｜仕事の中身で比べる",
+      "土木の転職で迷ったら｜公務員土木・施工管理・発注者支援の違い",
+      "発注者支援とは？公務員土木・建設会社との仕事内容の違い"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "冒頭の悩みと、3つの立場を並べて比べる約束"
+      },
+      {
+        "at": "0:51",
+        "title": "3つの立場の受け持ち",
+        "body": "同じ公共工事を、誰がどこまで受け持つか"
+      },
+      {
+        "at": "3:13",
+        "title": "公務員土木の仕事",
+        "body": "管理と事業の二本立てと、1年の重なり"
+      },
+      {
+        "at": "7:22",
+        "title": "建設会社の仕事",
+        "body": "現場をまとめる施工管理の一日"
+      },
+      {
+        "at": "11:24",
+        "title": "発注者支援の仕事",
+        "body": "業務の種類と、雇われ先と通う先の違い"
+      },
+      {
+        "at": "15:06",
+        "title": "責任の範囲と決められること",
+        "body": "安全・変更・検査で、誰が何を決めるか"
+      },
+      {
+        "at": "19:08",
+        "title": "身につく力と資格",
+        "body": "3つの立場で伸びる力と、資格の使い道"
+      },
+      {
+        "at": "22:41",
+        "title": "給与と働き方",
+        "body": "公表の統計と給料表の読み方、休みの確かめ方"
+      },
+      {
+        "at": "26:58",
+        "title": "移るときに確かめること",
+        "body": "3つの行き先ごとの確認と、辞める前の順番"
+      },
+      {
+        "at": "30:22",
+        "title": "自分の基準の作り方",
+        "body": "経験の棚卸しから、譲れない条件を決める"
+      },
+      {
+        "at": "32:37",
+        "title": "通しの確認と次の一歩",
+        "body": "6つの問いで確かめ、次の行動を1つ"
+      }
+    ],
+    "free": [
+      "3つの働き方の1日の仕事・責任の範囲・身につく力",
+      "公表されている給与の統計と給料表の読み方",
+      "移る前の確認と自分の基準の作り方"
+    ],
+    "paid": [
+      "有料教材の中身（この動画では扱わない）"
+    ],
+    "beforeScript": [
+      "給与と採用の数字は記事の確認日・年度を照合する"
+    ]
+  }
+}

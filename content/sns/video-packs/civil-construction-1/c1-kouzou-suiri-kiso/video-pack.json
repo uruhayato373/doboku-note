@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-kouzou-suiri-kiso",
+  "exam": "civil-construction-1",
+  "title": "1級土木 第一次検定｜構造力学と水理の基礎を式の意味から",
+  "audience": "1級土木の一次を受け、工学基礎の計算を式の暗記で解いていて応用が利かない人",
+  "pain": "公式は覚えたのに、数字や形が変わると手が止まる",
+  "promise": "力のつり合い・反力・曲げモーメントと、静水圧・連続の式・ベルヌーイの定理を式の意味から説明でき、基本の計算を通せる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-1-ichiji-ronten",
+    "campaign": "c1-kouzou-suiri-kiso"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 39,
+    "titleCandidates": [
+      "1級土木 第一次検定｜構造力学と水理の基礎を式の意味から",
+      "1級土木 一次の工学基礎｜反力・曲げモーメント・静水圧・ベルヌーイの定理",
+      "【1級土木】構造力学と水理の計算を、暗記から理解へ"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "式の前に何と何がつり合うかを見る"
+      },
+      {
+        "at": "0:45",
+        "title": "工学基礎はどう出るか",
+        "body": "5問の内訳と3番から5番の出題"
+      },
+      {
+        "at": "2:22",
+        "title": "力のつり合いと支点の反力",
+        "body": "矢印・モーメント・支点・反力の例題"
+      },
+      {
+        "at": "8:05",
+        "title": "せん断力と曲げモーメント",
+        "body": "区間ごとの式と図の形、片持ちばり"
+      },
+      {
+        "at": "14:33",
+        "title": "断面の性質と応力",
+        "body": "図心・断面一次モーメント・応力"
+      },
+      {
+        "at": "17:35",
+        "title": "構造の確認",
+        "body": "4つの問いで理由まで言う"
+      },
+      {
+        "at": "20:44",
+        "title": "静水圧と面に働く力",
+        "body": "壁の圧力分布と合力の位置"
+      },
+      {
+        "at": "24:33",
+        "title": "流量と連続の式",
+        "body": "断面と流速の収支"
+      },
+      {
+        "at": "27:44",
+        "title": "ベルヌーイの定理",
+        "body": "水頭・流出速度・層流と乱流"
+      },
+      {
+        "at": "31:39",
+        "title": "開水路の流れ",
+        "body": "径深・フルード数・限界水深"
+      },
+      {
+        "at": "35:28",
+        "title": "通しの確認と次の一歩",
+        "body": "5つの問いと今日からやること"
+      }
+    ],
+    "free": [
+      "令和6〜8年度の問題A No.3〜5で問われた内容",
+      "反力・曲げモーメント・応力の考え方と架空の例題",
+      "静水圧・連続の式・ベルヌーイの定理・開水路の基本"
+    ],
+    "paid": [
+      "施工管理法と法規の出る順の整理（出る順 合格ノート）"
+    ],
+    "beforeScript": [
+      "2027年度の受検の手引で問題数と範囲を照合する"
+    ]
+  }
+}

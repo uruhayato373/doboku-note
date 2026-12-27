@@ -28,6 +28,19 @@
       "legacyKey": "132-cem-restart-2027"
     },
     {
+      "id": "cem-takuitsu-18nen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cem-takuitsu-18nen",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "958503e93b6d2e4114c3f0b0baa7079147b6ac32d1765ed0f3e71f796a997360"
+      }
+    },
+    {
       "id": "cem-textbook-diagrams",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/098-cem-textbook-diagrams",

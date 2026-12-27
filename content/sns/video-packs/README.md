@@ -4,9 +4,9 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **111**（更新: 2026-12-27）
+パック数: **121**（更新: 2026-12-27）
 
-## 1級土木施工管理技士（28）
+## 1級土木施工管理技士（30）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `c1-keiken-ochiru-naoshikata` | 1級土木 経験記述｜落ちる答案の直し方 | 経験記述を書いたが、課題に処置を書くなど欄の中身を取り違えていないか不安で、どこをどう直せばよいか分からない | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
 | `c1-keiken-omoikomi-top3` | 施工経験記述で落ちる人の思い込みTOP3｜発注者の目線で答案を点検する3つの問い | 経験記述を書き切ったのに落ちた、あるいは落ちそうで、何が足りないのか自分では分からない | diagnosis | 公開 | 台本/構成 | `civil-1-keiken-complete-pack` |
 | `c1-keiken-shudai-rireki` | 1級土木 経験記述｜16年分の出題テーマ全履歴と令和9年度の見立て | 経験記述でどの管理項目が出るか読めず、5つ全部を準備するべきか、山を張ってよいか決められない | exam-point | 公開 | 台本/構成 | `civil-1-keiken-complete-pack` |
+| `c1-kouzou-suiri-kiso` | 1級土木 第一次検定｜構造力学と水理の基礎を式の意味から | 公式は覚えたのに、数字や形が変わると手が止まる | exam-point | レビュー | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-next-license-after-first` | 1級の次に取る資格 | 1級を取ったあと、技術士・RCCM・コンクリート診断士のどれを次に取るか、基準が分からず決められない | roadmap | 公開 | 台本/構成 | `site-article` |
 | `c1-next-pe-construction` | 1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験 | 1級の次に技術士（建設部門）を考えているが、経験記述の延長で書けるのか、何が違うのか分からない | roadmap | レビュー | 台本/構成 | `site-article` |
 | `c1-niji-muryo-moshi` | 1級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 二次の準備をしても、本番の形で解ける分野と解けない分野が自分で分からない | exam-point | 予約 | 台本/構成 | `civil-1-niji-marugoto-pack` |
@@ -37,7 +38,8 @@
 | `owner-eye-sekkei-henkou-hantei` | 設計変更を発注者はどう判断するか | 設計変更を申し出ても、発注者が何を見て判断するのか分からず、通る申出の組み立てが分からない | howto | 公開 | 台本/構成 | `site-article` |
 | `owner-eye-sekkei-tosho` | 発注者の目で読む設計図書 | 設計図書のどこを先に読み、発注者が何を前提に書いているかが分からず、着工前の照査や食い違いの確認が後手になる | howto | 公開 | 台本/構成 | `site-article` |
 | `owner-eye-suryo-sekisan` | 数量と積算を発注者の目で見る | 積算や数量の話が総額でしか読めず、どの費目や数量が動いたのか、何を根拠に言えばよいかが分からない | howto | 公開 | 台本/構成 | `site-article` |
-| `owner-zumen-yomikata` | 土木図面の読み方｜若手が最初に覚える見方 | 図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない | howto | 未登録 | 台本/構成 | `site-article` |
+| `owner-shinro-hikaku` | 公務員土木・建設会社・発注者支援｜仕事の中身で比べる | 給料や会社名だけで比べると、入ってから仕事の中身で迷うのに、3つの働き方の違いが分からない | career | レビュー | 台本/構成 | `site-article` |
+| `owner-zumen-yomikata` | 土木図面の読み方｜若手が最初に覚える見方 | 図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない | howto | レビュー | 台本/構成 | `site-article` |
 
 ## 2級土木施工管理技士（11）
 
@@ -55,7 +57,7 @@
 | `keiken-koji-gaiyo-kakikata` | 工事概要の書き方｜具体さと本文との整合 | 施工経験記述の工事概要は埋めたが、採点者に現場が伝わる具体さか、本文と食い違っていないかが分からない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
 | `keiken-teishutsumae-tenken` | 提出前の点検｜経験記述を5点で見直す | 書き上げた経験記述の答案を、どの観点でどの順に見直せばよいか分からず、不安なまま仕上げてしまう | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
 
-## 技術士 第一次試験（12）
+## 技術士 第一次試験（13）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -64,6 +66,7 @@
 | `pe1-kiso-gradient-length` | 技術士一次 基礎科目 勾配ベクトルと最急勾配の長さを取り違えない | 令和7年度 基礎Ⅰ-3-2の論点である、勾配ベクトルそのものと、最急勾配の長さ（ノルム）を取り違えてしまう | howto | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-kiso-gyouretsu-vector` | 技術士一次 基礎科目 ベクトルの射影を求める1つの手順 | 基礎科目のベクトルの射影で、内積の値をどう使うか分からず、式を丸暗記になる | howto | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-kiso-kairo-setsuten` | 技術士一次 基礎科目 直列と並列は接続点の名前から読む | 基礎科目の回路で、図の形から直列か並列かを決めてしまい、合成抵抗の途中で手が止まる | howto | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
+| `pe1-kiso-keisan-matome` | 技術士一次｜基礎科目の計算だけを集めて解く【型で拾う】 | 基礎科目の計算問題を、捨てるべきか拾うべきか決められない | exam-point | レビュー | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-kiso-newton-hou` | 技術士一次 基礎科目 ニュートン法の分母は高さを横の距離に直す | 基礎科目のニュートン法で、なぜ導関数で割るのか分からず、更新式を丸暗記になる | howto | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-kiso-senmon` | 技術士一次 基礎科目の6問から3問の選び方 | 基礎科目の5群それぞれで、6問からどの3問を選べばよいか分からない | exam-point | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-kiso-simpson-haba` | 技術士一次 基礎科目 シンプソン則の h は区間全体ではなく刻み幅 | シンプソン則の h を積分区間全体の幅と取り違え、答えが2倍になる | howto | 公開 | 台本/構成 | `pe1-chokuzen-pack` |
@@ -72,7 +75,7 @@
 | `pe1-tekisei-3shiten` | 技術士一次 適性科目の正誤判定で見る3つの視点 | 適性科目で、覚えたはずの内容でも選択肢の正誤判定に迷う | exam-point | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 | `pe1-zentaizou` | 技術士一次の全体像 — 3科目の構成と学習設計 | 基礎・適性・専門の3科目で何をどの配分から仕込めばよいか掴めない | roadmap | 公開 | 台本/構成 | `pe1-takuitsu-pdf` |
 
-## 技術士（建設部門）（23）
+## 技術士（建設部門）（25）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -80,6 +83,7 @@
 | `hissu1-kensetsu-dx` | 建設DX・i-Construction — 施策の全体像と論点 | DX施策の名前は知っていても論文で使える形になっていない | exam-point | 停止 | 台本/構成 | `pe-construction-required-magazine` |
 | `kaitourei-tsukaikata` | 模範解答の正しい使い方 — 写経では受からない | 解答例を読んでも自分の答案がよくならない | howto | 停止 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-environment-shutsudai-yomikata` | 建設部門 建設環境｜出題の読み方 | 建設環境の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、題材が幅広い中で数の指定や除外の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-environment-magazine` |
+| `pe-fugoukaku-ichinen` | 技術士二次｜不合格からの1年の組み直し方【建設部門】 | 不合格の後、次の1年を何から始めればよいか決められない | roadmap | レビュー | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-fugoukaku-toan` | 技術士建設部門 不合格の答案はどこで落ちるか — 評価項目に照らして点検する | 筆記試験の答案がどこで点を落としたのか分からず、来年度の学習をどこから直せばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-geotechnical-shutsudai-yomikata` | 建設部門 土質及び基礎｜出題の読み方 | 土質及び基礎の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、数や図の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-geotechnical-magazine` |
 | `pe-goukaku-taikenki-80` | 公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか | 周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない | roadmap | 予約 | 台本/構成 | `site-article` |
@@ -96,15 +100,17 @@
 | `pe-kojutsu-keireki` | 技術士建設部門の口頭対策 — 業務経歴とコンピテンシーを結ぶ | 業務経歴は説明できても、自分の判断と成果をコンピテンシーにつなげて語れない | howto | 公開 | 台本/構成 | `pe-construction-oral-guide` |
 | `pe-river-coast-shutsudai-yomikata` | 建設部門 河川、砂防及び海岸・海洋｜出題の読み方 | 河川、砂防及び海岸・海洋の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、河川・ダム・砂防・海岸のどこに気を付けて問題文を読めばよいか分からない | howto | 予約 | 台本/構成 | `pe-construction-river-coast-magazine` |
 | `pe-road-shutsudai-yomikata` | 建設部門 道路｜出題の読み方 | 道路の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、どこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-road-magazine` |
+| `pe-sentaku-11-erabikata` | 技術士 建設部門｜11の選択科目をどう選ぶか | 11の選択科目の違いが分からず、申込の前に決められない | howto | レビュー | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-tunnel-shutsudai-yomikata` | 建設部門 トンネル｜出題の読み方 | トンネルの過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、山岳・開削・シールドの条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-tunnel-magazine` |
 | `pe-urban-planning-shutsudai-yomikata` | 建設部門 都市及び地方計画｜出題の読み方 | 都市及び地方計画の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、制度の説明と課題の抽出でどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-urban-planning-magazine` |
 | `toan-kousei-template` | 答案構成のテンプレート — 課題抽出から効果・リスクまで | 書き始めてから構成が崩れ時間内に論文がまとまらない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 
-## 技術士（総合技術監理部門）（15）
+## 技術士（総合技術監理部門）（16）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
-| `cem-5kanri-ichikouji` | 技術士 総監｜5つの管理を1つの工事で通して説明する | 5つの管理を別々に覚えても、1つの事案でどこがぶつかるかを説明できない | exam-point | 未登録 | 台本/構成 | `tradeoff-5kanri` |
+| `cem-5kanri-ichikouji` | 技術士 総監｜5つの管理を1つの工事で通して説明する | 5つの管理を別々に覚えても、1つの事案でどこがぶつかるかを説明できない | exam-point | レビュー | 台本/構成 | `tradeoff-5kanri` |
+| `cem-takuitsu-18nen` | 技術士 総監｜択一で繰り返し問われたこと【18年分・720問】 | 択一の範囲が広く、どこから覚えればよいか決められない | exam-point | レビュー | 台本/構成 | `tankan-takuitsu-reiwa-pdf` |
 | `cm-essay-tradeoff-kakikata` | 総監 記述｜5管理のトレードオフを答案に書く | 施策を書いたあと、その裏の問題点を5管理のトレードオフとしてどう書けばよいか分からない | howto | 公開 | 台本/構成 | `essay-core-pack` |
 | `cm-fugokaku-tenken` | 総監｜落ちた原因を点検して学習を始め直す | 不合格の原因が分からないまま、同じ勉強を最初から繰り返してしまう | diagnosis | 公開 | 台本/構成 | `essay-core-pack` |
 | `cm-mondaibun-yomikata` | 総監 記述｜問題文の読み方 | 問題文が長く、どこを拾って答案の条件にすればよいか分からない | howto | 公開 | 台本/構成 | `essay-core-pack` |
@@ -127,12 +133,14 @@
 | `rccm-mondai1-keiken-kakikata` | RCCM｜問題Ⅰの業務経験の書き方 — 証明書と整合させ、判断を主語に書く | 問題Ⅰで業務の選び方と、技術上・業務上の問題点の書き分けが分からず、業務の説明だけで字数が終わる | howto | 公開 | 台本/構成 | `rccm-mondai1-template` |
 | `rccm-mondai3-ronbun-kata` | RCCM｜問題Ⅲの論文の型 — 骨子・用語の因果・配分・立場 | 問題Ⅲで、テーマが選べない中の備え方と、指定用語の使い方、設問①②の配分が分からず、用語を並べるだけの答案になる | howto | 公開 | 台本/構成 | `rccm-mondai3-magazine` |
 
-## コンクリート技士（2）
+## コンクリート技士（4）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `ce-haigou-kakunin-jun` | コンクリート技士 配合計算を、確認順で1問解き切る | 配合計算で、百分率・単位・空気量・表面水のどこかでずれ、選択肢の数字と合わない | howto | 公開 | 台本/構成 | `ce-mix-jis-practice` |
-| `ce-kiso-ippon` | コンクリートの基礎を1本で｜材料・配合・施工・劣化 | 材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない | exam-point | 未登録 | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-haigou-tekeisan-tooshi` | コンクリート技士｜配合計算を最初から最後まで手で解く | 配合計算の途中で、次に何を求めるか、割るか掛けるかが分からなくなる | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-kiso-ippon` | コンクリートの基礎を1本で｜材料・配合・施工・劣化 | 材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない | exam-point | レビュー | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-uchikomi-zenjitsu-dakkei` | コンクリートの打込み｜前日の準備から型枠を外すまで | 打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
 
 ## コンクリート主任技士（14）
 
@@ -153,16 +161,18 @@
 | `shunin-shouronbun-kousei` | 主任技士 小論文の答案構成 — 項目と行数から骨子を作る | 技術的な文章を書き慣れておらず、1,000字前後の答案構成が組めない | howto | 停止 | 台本/構成 | `cce-essay-mokuji` |
 | `shunin-theme-tachiba-erabi` | 主任技士 小論文｜テーマの傾向と立場の選び方 | 小論文は選択式のテーマが多いのに、どの系統を準備し、どの立場の経験で書くか決められない | roadmap | 公開 | 台本/構成 | `cce-marugoto-pack` |
 
-## コンクリート診断士（2）
+## コンクリート診断士（4）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `cd-goukaku-go-shunin-shindanshi` | コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日） | 次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかが分からない | roadmap | 予約 | 台本/構成 | `site-article` |
+| `cd-hibiware-mitame` | コンクリートのひび割れ｜見た目から原因を絞る | ひび割れの写真や実物を前にして、どの原因なのか候補を絞れず手が止まる | diagnosis | レビュー | 台本/構成 | `cd-marugoto-pack` |
 | `cd-mondai-b-kakikata` | 診断士｜問題Bの書き方 — 変状から対策まで一本道で組む | 劣化した構造物の写真を前に、変状から原因、調査、対策へどうつなげて書けばよいか分からず、手が止まる | howto | 公開 | 台本/構成 | `cd-marugoto-pack` |
+| `cd-shoujou-rekka-miwake` | コンクリート診断士｜症状から劣化の原因を見分ける | 劣化の名前は覚えたのに、さび汁や剥離を見ても原因の候補と調査が出てこない | diagnosis | レビュー | 台本/構成 | `cd-marugoto-pack` |
 
 ## 測量士補（2）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `as-kakudo-gosa-ichizure` | 測量士補 角度の誤差は何mm｜秒に直してから計算する | 角度の誤差2分30秒を、位置のずれ何mmにするかで、秒への直し方と単位を取り違える | howto | 予約 | 台本/構成 | `assistant-surveyor-tekeisan-48` |
-| `as-keisan-tekeisan-tooshi` | 測量士補｜計算問題を手計算で通す｜関数表・角度・水準・座標・面積 | 電卓のない計算で、関数表の引き方や桁・単位・符号を取り違えて手が止まる | howto | 未登録 | 台本/構成 | `assistant-surveyor-tekeisan-48` |
+| `as-keisan-tekeisan-tooshi` | 測量士補｜計算問題を手計算で通す｜関数表・角度・水準・座標・面積 | 電卓のない計算で、関数表の引き方や桁・単位・符号を取り違えて手が止まる | howto | レビュー | 台本/構成 | `assistant-surveyor-tekeisan-48` |

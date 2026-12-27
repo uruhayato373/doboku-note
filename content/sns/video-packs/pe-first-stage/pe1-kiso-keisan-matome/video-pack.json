@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe1-kiso-keisan-matome",
+  "exam": "pe-first-stage",
+  "title": "技術士一次｜基礎科目の計算だけを集めて解く【型で拾う】",
+  "audience": "技術士第一次試験を受け、基礎科目の計算問題を捨てるか拾うか決められない人",
+  "pain": "基礎科目の計算問題を、捨てるべきか拾うべきか決められない",
+  "promise": "基礎科目でくり返し出る計算の型を1本で通し、どれを拾うかを自分で決められる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r01-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r01-retry-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r04-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r06-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r07-basic/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-first-stage/r08-basic/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "pe1-takuitsu-pdf",
+    "campaign": "pe1-kiso-keisan-matome"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 38,
+    "titleCandidates": [
+      "技術士一次｜基礎科目の計算だけを集めて解く【型で拾う】",
+      "技術士一次 基礎科目の計算問題｜信頼度・補数・行列・数値計算・回路を型で解く",
+      "技術士第一次試験 基礎科目｜計算は拾う？後回し？型で決める聞き流し"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "型で拾うという考え方"
+      },
+      {
+        "at": "0:29",
+        "title": "基礎科目のしくみと計算の位置",
+        "body": "30問と各群3問の選び方・合格の基準"
+      },
+      {
+        "at": "3:07",
+        "title": "信頼度の計算",
+        "body": "直列・並列・多数決と検算"
+      },
+      {
+        "at": "8:56",
+        "title": "2進数・補数と論理演算",
+        "body": "基数変換・補数・真理値表"
+      },
+      {
+        "at": "14:31",
+        "title": "ベクトル・行列・勾配",
+        "body": "射影・逆行列・行列式・勾配"
+      },
+      {
+        "at": "20:49",
+        "title": "数値計算",
+        "body": "ニュートン法・台形則とシンプソン則"
+      },
+      {
+        "at": "26:18",
+        "title": "電気回路の計算",
+        "body": "節点・直列並列・対称性・節点の式"
+      },
+      {
+        "at": "31:45",
+        "title": "拾う問題の決め方",
+        "body": "3つの仕分けと群ごとの数え方"
+      },
+      {
+        "at": "34:32",
+        "title": "通しの確認と次の行動",
+        "body": "5問の確認と次の1つの行動"
+      }
+    ],
+    "free": [
+      "5つの型の手順と検算方法",
+      "独自の数値例と5問の確認",
+      "拾う問題の決め方の提案"
+    ],
+    "paid": [
+      "過去問の全選択肢の解説（PDF合本）"
+    ],
+    "beforeScript": [
+      "次の年度の受験案内で問題数と合格基準を確認する"
+    ]
+  }
+}

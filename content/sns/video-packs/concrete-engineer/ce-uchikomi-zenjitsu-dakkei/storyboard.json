@@ -1,0 +1,1680 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 4.7,
+      "narration": "打込みは、当日よりも前の日で、出来が大きく決まります。",
+      "caption": "打込みは前日で決まる",
+      "visual": {
+        "kind": "cover",
+        "heading": "打込みは前日で決まる",
+        "items": [
+          "コンクリート技士｜打込みの段取り"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "intro-map",
+      "start": 4.7,
+      "end": 24.9,
+      "narration": "理由は、コンクリートが固まっていくからです。当日に困ってから考える時間は、ほとんどありません。そこでこの動画は、前日の準備から型枠を外すまでを時間の順にたどり、なぜその順なのかを一緒に話します。暑さ寒さの違いと確認の問いで締めます。",
+      "caption": "時間の順に理由をたどる",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の流れ",
+        "items": [
+          "前日と受入れ",
+          "打込みから仕上げ",
+          "養生と型枠"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "intro-basis",
+      "start": 24.9,
+      "end": 51.3,
+      "narration": "数値は出どころと一緒に話します。示方書は土木学会のコンクリート標準示方書、共通仕様書は近畿地方整備局版の土木工事共通仕様書です。現場では特記仕様書が優先する場合があるので、確かめてから使ってください。生コンの受入れには、日本産業規格のJIS A 5308が出てきます。版や年度で値は変わることがあります。",
+      "caption": "基準の名前を先にそろえる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "出てくる基準",
+        "sheetTitle": "出てくる基準",
+        "rows": [
+          {
+            "label": "示方書",
+            "value": "土木学会の標準"
+          },
+          {
+            "label": "共通仕様書",
+            "value": "近畿地方整備局版"
+          },
+          {
+            "label": "JIS A 5308",
+            "value": "生コンの規格"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 51.3,
+      "end": 63.5,
+      "narration": "第1章は、前日までに確かめることです。型枠、鉄筋、打つ順番、人と機械の四つを、順に見ていきます。どれも、打ち始めると直すのが難しいものです。",
+      "caption": "第1章 前日までに確かめる",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 前日の準備",
+        "items": [
+          "型枠・鉄筋・順番",
+          "人と機械"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "c01-plan",
+      "start": 63.5,
+      "end": 85.9,
+      "narration": "土台になるのは打設計画書です。打込みの区画、順番、一度に打ち上げる高さなどを紙にまとめます。共通仕様書は、あらかじめこの計画書を作り、それに基づいて打つことを求めています。担当と合図、連絡先まで書いておくと、当日に別の人が交代しても、決めたことが消えません。",
+      "caption": "打設計画書を先に作る",
+      "visual": {
+        "kind": "points",
+        "heading": "打設計画書を作る",
+        "items": [
+          "区画と打つ順",
+          "打ち上げる高さ",
+          "担当と連絡先"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c01-form-force",
+      "start": 85.9,
+      "end": 108.7,
+      "narration": "型枠は、固まる前のコンクリートが横へ押す力と振動に耐える枠です。締付けの部品の緩みは前日に点検します。目地や下の端にすき間があると、モルタル分だけが漏れ、これをノロ漏れと呼びます。コンクリートが行き渡らない所が残るので、何度も使った型枠は清掃と補修を確かめます。",
+      "caption": "型枠の力と漏れを点検",
+      "visual": {
+        "kind": "points",
+        "heading": "型枠を点検する",
+        "items": [
+          "横に押す力と振動に耐える",
+          "締付け部品の緩み",
+          "すき間のノロ漏れ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c01-form-clean",
+      "start": 108.7,
+      "end": 131.8,
+      "narration": "型枠の中は、ごみを取り除きます。乾いた型枠や古いコンクリートの面は水を吸うので、前もって散水して湿らせます。ただし、底にたまった水は打つ前に抜きます。湿らせることと、水をためることは別です。乾いた面は練り混ぜた水を奪い、表面の水とセメントの比を変えてしまうからです。",
+      "caption": "清掃して湿らせ、水はためない",
+      "visual": {
+        "kind": "points",
+        "heading": "打つ前の型枠内",
+        "items": [
+          "ごみを取り除く",
+          "吸水する面は湿らせる",
+          "たまった水は抜く"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-concrete-placement/article.mdx"
+    },
+    {
+      "sceneId": "c01-shoring",
+      "start": 131.8,
+      "end": 158.4,
+      "narration": "床や梁の型枠を下で支える部材を支保工と呼びます。荷重を基礎へ確実に伝え、基礎が沈まないことが大事です。型枠を支える仕組みは、打つ日の作業を始める前にも点検し、異状があれば直してから始めます。下の地盤がやわらかい所は、荷重で沈むと上の型枠がゆがみます。支保工を組んだ後に、誰がいつ確かめるかも決めておきます。",
+      "caption": "支えの足元も見る",
+      "visual": {
+        "kind": "points",
+        "heading": "支保工の足元",
+        "items": [
+          "荷重が地面へ伝わるか",
+          "沈んだり傾いたりしないか",
+          "その日の作業前にも点検"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c01-rebar",
+      "start": 158.4,
+      "end": 186.0,
+      "narration": "鉄筋は、結束の緩みと、位置を保つスペーサを確かめます。外側を覆うコンクリートの厚さがかぶりで、打込み中にずれると耐久性に響きます。鉄筋が混み合う所では、太さや間隔に合う振動機を選びます。共通仕様書は、狭い所の器具と方法を、施工前に施工計画書へ書くよう求めています。打込み後に確かめても直せないので、前日のうちに見ます。",
+      "caption": "鉄筋の位置と棒の通り道",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄筋を確かめる",
+        "items": [
+          "結束とスペーサ",
+          "かぶりの厚さ",
+          "振動機が入るか"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c01-order",
+      "start": 186.0,
+      "end": 208.2,
+      "narration": "打つ順番は、低い方から高い方へ、一方向に層を重ねて進むのが基本です。あちこちから打って途中で合流させると、合わせ目が計画していない継ぎ目になりやすくなります。順番は図に書き、当日は動かさないようにします。打つ順番が変われば、区画ごとの待ち時間も変わります。",
+      "caption": "打つ順番は前日に固定",
+      "visual": {
+        "kind": "points",
+        "heading": "打ち進め方の原則",
+        "items": [
+          "低い方から高い方へ",
+          "一方向に層で進む",
+          "途中で合流させない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-order/article.mdx"
+    },
+    {
+      "sceneId": "c01-settle",
+      "start": 208.2,
+      "end": 228.9,
+      "narration": "柱や壁の上に床や梁がつながる形では、先に柱や壁を打ち、沈みがほぼ終わってから床や梁を打ちます。深さの違う所が一度に沈むと、境目に沈下ひび割れが出やすいためです。待つ時間は工程に入れます。待ちすぎると継ぎ目になるので、上限も決めておきます。",
+      "caption": "深い柱や壁を先に打つ",
+      "visual": {
+        "kind": "points",
+        "heading": "柱・壁と床の順番",
+        "items": [
+          "柱や壁を打つ",
+          "沈みがほぼ終わる",
+          "床や梁を打つ"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c01-joint",
+      "start": 228.9,
+      "end": 252.0,
+      "narration": "一日で打ち切れないときは、打ち継ぐ位置を先に決めます。原則は、部材をずらそうとする力、せん断力が小さい位置で、面は押す力に直角にします。弱くなりやすい面を、力が効きにくい場所へ置く考え方です。契約図面にない場所へ設けるときは、位置と方法を定めて監督職員と協議します。",
+      "caption": "継ぎ目は力の小さい位置",
+      "visual": {
+        "kind": "points",
+        "heading": "打ち継ぐ位置",
+        "items": [
+          "せん断力の小さい位置",
+          "圧縮の力に直角",
+          "図面にない所は協議"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c01-supply",
+      "start": 252.0,
+      "end": 273.5,
+      "narration": "生コンの量は、工場が出せる量と現場で打てる速さの両方を合わせます。供給が足りなければ層がつながらず、多すぎれば車が待って軟らかさが落ちます。出せる量はカタログではなく、工場へ直接確かめます。配車の間隔まで決めておくと、待ち時間が読みやすくなります。",
+      "caption": "出荷と打込みの速さを合わせる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "生コンの供給",
+        "sheetTitle": "生コンの供給",
+        "rows": [
+          {
+            "label": "少なすぎ",
+            "value": "継ぎ目の不良"
+          },
+          {
+            "label": "多すぎ",
+            "value": "車が待つ"
+          },
+          {
+            "label": "確かめ方",
+            "value": "工場へ照会"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "c01-people",
+      "start": 273.5,
+      "end": 294.3,
+      "narration": "前日の打合せには、役割で人を呼びます。打込み班の職長、ポンプの業者、生コン工場の出荷担当、型枠と鉄筋の職長、試験の担当などです。誰が答え、いつまでに決めるかを分けて持ち寄ります。呼ぶ人を決めずに開くと、結論が当日に持ち越されやすくなります。",
+      "caption": "役割で呼ぶ人を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "前日に集める顔ぶれ",
+        "items": [
+          "打込み班の職長",
+          "ポンプと生コン工場",
+          "型枠・鉄筋・試験"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "c01-pump-signal",
+      "start": 294.3,
+      "end": 319.3,
+      "narration": "ポンプ車を使うなら、操作する人とホースの先端を持つ人の合図を決めます。労働安全衛生規則は、装置か一定の合図を定め、使う人を指名するよう求めています。予備の振動機や電源、雨や雷で中止する基準も、手配や判断が間に合うように前日までに決めます。口頭の約束は忘れられるので、紙と掲示にそろえます。",
+      "caption": "合図と予備を前日に決める",
+      "visual": {
+        "kind": "points",
+        "heading": "合図と備え",
+        "items": [
+          "ポンプの合図と指名",
+          "予備の機材と電源",
+          "中止の基準"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 319.3,
+      "end": 333.4,
+      "narration": "前日の仕事は、打ち始めたら直せないことを潰すことです。型枠と鉄筋を見て、順番と継ぎ目を決め、人と機械を割り当てます。では、当日の朝に何を確かめるのかを次に見ます。",
+      "caption": "直せない準備を前日に",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "型枠と鉄筋を点検",
+          "順番と継ぎ目を固定",
+          "人と機械を割り当て"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 333.4,
+      "end": 347.1,
+      "narration": "第2章は、当日の朝と、生コンを受け取るときの検査です。打ち始める前に確かめ損ねると、後では取り戻せません。受け取った生コンが注文どおりかを、ここで確かめます。",
+      "caption": "第2章 当日の朝と受入れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 朝と受入れ",
+        "items": [
+          "朝の確認",
+          "荷卸しの検査"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "sceneId": "c02-morning",
+      "start": 347.1,
+      "end": 383.9,
+      "narration": "朝はまず天気と気温を確かめます。生コンには、練り混ぜてから打ち終わるまでや、層を重ねるまでの時間の限度があり、どちらも25度が境目です。ただし共通仕様書の打ち終わりの限度は日平均の外気温、示方書は外気温で見ます。どちらに従うかは仕様書で確かめます。練り上がりの時刻が分かったら限度の時刻を書き出し、班で共有します。打ち始めてから計算すると、判断が遅れます。雨の見通しがあれば、続ける条件と中止の条件も、朝のうちに共有します。",
+      "caption": "朝に限度の時刻を書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "朝に決めること",
+        "items": [
+          "天気と気温を見る",
+          "限度時刻を書く",
+          "続ける基準を共有"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-timing/article.mdx"
+    },
+    {
+      "sceneId": "c02-slip",
+      "start": 383.9,
+      "end": 407.7,
+      "narration": "車が着いたら、まず納入書を注文の内容と照らします。注文した強度の区分である呼び強度、軟らかさを表すスランプ、粗い骨材の最大寸法、セメントの種類、練り混ぜた時刻などです。ここが違えば、試験の前に立ち止まります。指定と違う配合が届いていれば、試験値が基準内でも意味がありません。",
+      "caption": "納入書を先に照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "納入書の確認",
+        "items": [
+          "呼び強度とスランプ",
+          "骨材の最大寸法",
+          "練混ぜの時刻"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "sceneId": "c02-three",
+      "start": 407.7,
+      "end": 432.0,
+      "narration": "荷卸しの場所で確かめるのは、スランプ、空気の量、塩化物イオンの量です。圧縮強度は供試体を作って後日試験します。塩化物イオンは鉄筋の腐食を早めるため、JIS A 5308は1立方メートルあたり0.30キログラム以下を原則とし、購入者の承認があれば0.60キログラム以下まで認めます。",
+      "caption": "荷卸しで確かめる項目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受入れ検査の項目",
+        "sheetTitle": "受入れ検査の項目",
+        "rows": [
+          {
+            "label": "その場で",
+            "value": "スランプ・空気量・塩化物イオン"
+          },
+          {
+            "label": "後日",
+            "value": "圧縮強度"
+          },
+          {
+            "label": "塩化物イオン",
+            "value": "0.30kg/m³以下が原則"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c02-slump",
+      "start": 432.0,
+      "end": 457.4,
+      "narration": "許容の幅は、注文の指定値ごとに違います。生コンの日本産業規格、JIS A 5308では、スランプの指定が8から18センチなら前後2.5センチ、21センチなら前後1.5センチが目安です。普通コンクリートの空気量は、指定4.5パーセントに対して前後1.5パーセントです。指定値ごとに幅を覚えます。",
+      "caption": "スランプと空気量の許容",
+      "visual": {
+        "kind": "sheet",
+        "heading": "許される差",
+        "sheetTitle": "許される差",
+        "rows": [
+          {
+            "label": "スランプ8〜18cm",
+            "value": "前後2.5cm"
+          },
+          {
+            "label": "21cm",
+            "value": "前後1.5cm"
+          },
+          {
+            "label": "普通の空気量",
+            "value": "4.5%の前後1.5%"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c02-retest",
+      "start": 457.4,
+      "end": 480.0,
+      "narration": "スランプか空気量のどちらかが範囲を外れた場合は、同じ車の生コンから別の試料を取り、両方を試験し直します。片方だけで合否を決めません。再試験でも外れれば、その車は打込みに使わないのが実務の扱いです。現場で決めた連絡先へ知らせ、同じ車を打ち続けないことが大事です。",
+      "caption": "外れたら両方を取り直す",
+      "visual": {
+        "kind": "points",
+        "heading": "スランプか空気量が外れた",
+        "items": [
+          "片方が範囲外",
+          "同じ車から取り直す",
+          "両方を再試験"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c02-nowater",
+      "start": 480.0,
+      "end": 500.3,
+      "narration": "軟らかさが足りないからと、現場で水を足してはいけません。セメントの量はそのままで水だけが増えると、水とセメントの比が上がり、強度と耐久性が落ちます。困ったときは、生コン工場と協議します。水で軟らかさを戻しても、落ちた強さは戻りません。",
+      "caption": "現場で水を足さない",
+      "visual": {
+        "kind": "points",
+        "heading": "加水が禁じられる理由",
+        "items": [
+          "水を足す",
+          "水セメント比が上がる",
+          "強度と耐久性が下がる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "sceneId": "c02-strength",
+      "start": 500.3,
+      "end": 526.5,
+      "narration": "強度の試験は150立方メートルに1回が標準です。合格には、1回の結果が呼び強度の85パーセント以上で、3回の平均が呼び強度以上という二つが要ります。試料を特定の車だけから取って代表とみなすと誤ります。取った車と時刻を記録し、供試体の置き場と養生も決めておきます。判定の単位を取り違えないことが肝心です。",
+      "caption": "強度は二条件で判定",
+      "visual": {
+        "kind": "sheet",
+        "heading": "圧縮強度の合否",
+        "sheetTitle": "圧縮強度の合否",
+        "rows": [
+          {
+            "label": "1回の結果",
+            "value": "呼び強度の85%以上"
+          },
+          {
+            "label": "3回の平均",
+            "value": "呼び強度以上"
+          },
+          {
+            "label": "試料",
+            "value": "車と時刻を記録"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 526.5,
+      "end": 543.5,
+      "narration": "受入れでは、書類を照らし、その場で分かる三つの値を判定し、水は足しません。外れたときに誰へ連絡し、どの車を止めるかも、先に決めておきます。品質が確かめられたら、次はその生コンを型枠の中へ運びます。",
+      "caption": "受入れは打つ前の関門",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "書類を照合する",
+          "三項目をその場で判定",
+          "水は足さない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 543.5,
+      "end": 558.1,
+      "narration": "第3章は、現場の中の運搬と打込みです。材料を分離させないことと、打込みを途切れさせないことが二つの軸になります。打ち込む速さと順番は、前日に決めた計画をもとに進めます。",
+      "caption": "第3章 運搬と打込み",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 運んで打つ",
+        "items": [
+          "落とす高さ",
+          "打ち重ねの時間"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c03-transport-time",
+      "start": 558.1,
+      "end": 582.4,
+      "narration": "まず時間です。共通仕様書では、練り混ぜ始めから荷卸し地点に着くまでは1時間半以内。打ち終わりまでは、外気温が日平均で25度を超える場合は1時間半、25度以下なら2時間以内が原則です。超えそうなときは監督職員と協議します。遠い現場では、運ぶ時間の限度が先に効いてくることがあります。",
+      "caption": "運ぶ時間と打ち終わりの限度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの時間の限度",
+        "sheetTitle": "二つの時間の限度",
+        "rows": [
+          {
+            "label": "荷卸しまで",
+            "value": "1時間半以内"
+          },
+          {
+            "label": "打ち終わり(日平均25度超)",
+            "value": "1時間半以内"
+          },
+          {
+            "label": "打ち終わり(日平均25度以下)",
+            "value": "2時間以内"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c03-carry",
+      "start": 582.4,
+      "end": 611.2,
+      "narration": "現場の中では、管で送るポンプ、クレーンで吊るすバケット、滑らせて流すシュートなどで運びます。ポンプで送る前には、管の中を滑らかにするモルタルを先に流しますが、水とセメントの割合が本体と違うので打込み箇所には使いません。管が詰まったら、圧力が残ったまま接続部を外さないことです。選んだ方法は、施工量や距離、高低差に合うかで見直します。",
+      "caption": "運び方と先に流すモルタル",
+      "visual": {
+        "kind": "points",
+        "heading": "運び方の注意",
+        "items": [
+          "ポンプ・バケット・シュート",
+          "先のモルタルは打たない",
+          "詰まりは圧を抜いてから"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c03-vertical",
+      "start": 611.2,
+      "end": 638.8,
+      "narration": "ホースの出口から打ち込む面までの自由落下の高さは、共通仕様書で1.5メートル以下です。高く落とすと重い骨材が飛び散り、セメントペーストと分かれて、ジャンカと呼ぶすき間の原因になります。型枠が深いときは、投入口を設けるか、縦の筒や配管の出口を面の近くまで下げます。高い型枠では、前日のうちに出口の下げ方を決めておきます。",
+      "caption": "落下は1.5m以下に",
+      "visual": {
+        "kind": "points",
+        "heading": "自由落下の高さ",
+        "items": [
+          "高く落とす",
+          "石が飛び散り分かれる",
+          "出口を下げて1.5m以下"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c03-lateral",
+      "start": 638.8,
+      "end": 659.6,
+      "narration": "打ち込んだコンクリートは、型枠の中で横に移動させません。横へ流すと、石が取り残され、モルタルだけが先に行きます。一か所に大量に入れてならすのではなく、入れたい場所へ、少しずつ直接入れます。目的の場所の近くへ入れ、順に打ち口を移していきます。",
+      "caption": "型枠内で横へ流さない",
+      "visual": {
+        "kind": "compare",
+        "heading": "打ち込む位置",
+        "ngLabel": "避ける",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "置き方",
+            "ng": "一か所に入れて流す",
+            "ok": "目的の場所へ直接入れる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c03-layer",
+      "start": 659.6,
+      "end": 686.3,
+      "narration": "一層の厚さは、示方書で40から50センチ以下が目安です。厚すぎると振動が下の端まで届かず、締固め不足が残ります。型枠に高さの目印を付けると、目分量のずれを減らせます。打ち上がりが速いほど型枠を横へ押す力も大きくなるので、決めた速さを守り、型枠を見る担当を置きます。前日に決めた高さを、当日もそのまま守ります。",
+      "caption": "一層の厚さと打ち上がる速さ",
+      "visual": {
+        "kind": "points",
+        "heading": "層の厚さと速さ",
+        "items": [
+          "一層40〜50cm以下",
+          "高さの目印",
+          "速いと型枠を強く押す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-compaction-numbers/article.mdx"
+    },
+    {
+      "sceneId": "c03-overlap",
+      "start": 686.3,
+      "end": 713.9,
+      "narration": "下の層が固まり始める前に上の層を重ねます。示方書の標準では、重ねるまでの時間は25度以下で2時間半、25度を超えると2時間が限度です。打ち終わりの限度とは別の数字です。固まり始めてから重ねると二つが一体にならず、コールドジョイントという弱い継ぎ目が残ります。下の層が振動でまだ一体になれるうちに重ねる、という意味です。",
+      "caption": "打ち重ねの限度と弱い継ぎ目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "層を重ねる間隔",
+        "sheetTitle": "層を重ねる間隔",
+        "rows": [
+          {
+            "label": "25度以下",
+            "value": "2時間半以内"
+          },
+          {
+            "label": "25度超",
+            "value": "2時間以内"
+          },
+          {
+            "label": "超えると",
+            "value": "コールドジョイント"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-timing/article.mdx"
+    },
+    {
+      "sceneId": "c03-rotate",
+      "start": 713.9,
+      "end": 737.5,
+      "narration": "架空の例で数えます。6つの区画を層ごとに順に回り、1区画に20分かかるなら、同じ場所に次の層が載るのは120分後です。25度を超える日なら限度いっぱいです。区画の組み方や段の進め方で、間隔を縮める工夫をします。机上で時刻の表を作り、空きが一番長くなる境を見つけておきます。",
+      "caption": "回り方で重ねる間隔が変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の例で数える",
+        "sheetTitle": "架空の例で数える",
+        "rows": [
+          {
+            "label": "区画数",
+            "value": "6区画"
+          },
+          {
+            "label": "一区画",
+            "value": "20分"
+          },
+          {
+            "label": "次の層が載る",
+            "value": "120分後"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-order/article.mdx"
+    },
+    {
+      "sceneId": "c03-watch",
+      "start": 737.5,
+      "end": 763.9,
+      "narration": "打ち始めたら、流す人とは別の目で見ます。共通仕様書は、型枠のずれや浮き上がり、目地の材料の離れ、鉄筋の配置の乱れを起こさないよう注意することを求めています。人の足や配管の重みで鉄筋が下がることもあるので、足場の板と配管の受け方も確かめます。異常を見つけたら、打込みを止めて誰が判断するかも決めておきます。",
+      "caption": "打ちながら型枠と鉄筋を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "打込み中の見張り",
+        "items": [
+          "型枠のずれと浮き",
+          "目地材の離れ",
+          "鉄筋の乱れ"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c03-rain",
+      "start": 763.9,
+      "end": 785.6,
+      "narration": "雨でいつ止めるかには、全国一律の数値の基準はありません。型枠に入る水の量、仕上げる面の広さ、打ち継ぐ面への影響を見て判断します。中断したらシートで覆い、再開するときは先に打った面の弱い部分を除きます。雷の危険があれば、雨の量に関係なく作業を止めます。",
+      "caption": "雨は現場の条件で判断",
+      "visual": {
+        "kind": "points",
+        "heading": "雨と雷への対応",
+        "items": [
+          "型枠に入る水",
+          "打ち継ぐ面への影響",
+          "雷の危険があれば中止"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-timing/article.mdx"
+    },
+    {
+      "sceneId": "c03-delay",
+      "start": 785.6,
+      "end": 802.6,
+      "narration": "遅れて下の層が固まり始めた場合は、普通の打ち重ねとして続けないでください。打ち継ぎに準じ、表面の弱い層やゆるんだ骨材を除いて湿らせ、新しい側を入念に締めます。予定外の継ぎ目は監督職員と協議します。",
+      "caption": "遅れた境は継ぎ目として扱う",
+      "visual": {
+        "kind": "points",
+        "heading": "固まり始めたとき",
+        "items": [
+          "下の層が固まり始める",
+          "弱い部分を除く",
+          "湿らせて締め直す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-order/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 802.6,
+      "end": 816.0,
+      "narration": "低い位置から直接入れること、層を薄く保つこと、時間の限度を超えないこと。この三つが打込みの柱です。次は、入れたコンクリートの中の空気を追い出す締固めです。",
+      "caption": "分離させず、途切れさせず",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "低く直接入れる",
+          "層を薄く保つ",
+          "時間の限度を見る"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 816.0,
+      "end": 827.3,
+      "narration": "第4章は、締固めです。型枠のすみと鉄筋の周りまで詰めて、余分な空気を抜く作業になります。打込みと締固めは、同じ場所で順に進めます。",
+      "caption": "第4章 締固め",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 締固め",
+        "items": [
+          "入れ方",
+          "間隔と時間"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c04-tool",
+      "start": 827.3,
+      "end": 847.3,
+      "narration": "共通仕様書では、締固めに棒の形をした振動機を使うのが原則です。内部に差し込んで振動させます。薄い壁などで差し込めない所は、型枠の外側から振動させる型枠用の振動機を使います。どの場所でどちらを使うかも、前日の計画書に書いておきます。",
+      "caption": "棒の振動機が原則",
+      "visual": {
+        "kind": "sheet",
+        "heading": "道具の使い分け",
+        "sheetTitle": "道具の使い分け",
+        "rows": [
+          {
+            "label": "原則",
+            "value": "棒状の振動機"
+          },
+          {
+            "label": "薄い壁など",
+            "value": "型枠の振動機"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c04-depth",
+      "start": 847.3,
+      "end": 875.4,
+      "narration": "層を重ねるときは、振動機を垂直に差し込み、先端を下の層へ10センチ程度入れます。これは共通仕様書の定めです。上の層の中だけで止めると、境目が残ります。抜くときは穴が残らないようゆっくり抜き、鉄筋や型枠に押し当てたり、コンクリートを横へ運ぶ道具にしたりしないようにします。深く入れれば入れるほど良い、というものでもありません。",
+      "caption": "下の層へ10cm、ゆっくり抜く",
+      "visual": {
+        "kind": "points",
+        "heading": "入れ方と抜き方",
+        "items": [
+          "下の層へ10cm程度",
+          "ゆっくり引き抜く",
+          "鉄筋に当てない"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c04-interval",
+      "start": 875.4,
+      "end": 902.0,
+      "narration": "差し込む間隔は50センチ以下、一か所の振動は5から15秒が目安です。間隔が広いと振動の届かない所が残ります。硬めの配合は長めに、軟らかい配合は短めに調整します。区画の目印を置き、時間を数える担当を決めておくと、人によるばらつきを抑えられます。供給が締固めより速いと追いつかないので、台数の釣り合いも見ます。",
+      "caption": "間隔は50cm以下で5〜15秒",
+      "visual": {
+        "kind": "sheet",
+        "heading": "間隔と時間",
+        "sheetTitle": "間隔と時間",
+        "rows": [
+          {
+            "label": "間隔",
+            "value": "50cm以下"
+          },
+          {
+            "label": "一か所",
+            "value": "5〜15秒"
+          },
+          {
+            "label": "ばらつき対策",
+            "value": "目印と時間の担当"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-compaction-numbers/article.mdx"
+    },
+    {
+      "sceneId": "c04-judge",
+      "start": 902.0,
+      "end": 930.0,
+      "narration": "終わりは、時間だけでなく状態で判断します。大きな泡が出なくなり、表面がほぼ水平になって、ペーストの部分がまんべんなく現れるのが目安です。足りないと、すき間の残るジャンカになります。かけすぎると石が沈み、ペーストと水が浮いて分かれます。長いほど良いわけではありません。状態を見る担当を決めると、急いで次へ移る失敗を防げます。",
+      "caption": "状態を見て終える",
+      "visual": {
+        "kind": "points",
+        "heading": "締固め完了の目安",
+        "items": [
+          "大きな泡が出ない",
+          "表面がほぼ水平",
+          "不足もかけすぎも害"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c04-hard",
+      "start": 930.0,
+      "end": 949.6,
+      "narration": "型枠のきわや鉄筋の裏側は、振動が届きにくい場所です。型枠を外側から軽くたたいたり、棒で突いたりして、すみまで行き渡らせます。外からたたく人と打ち込む人は互いに見えないことがあるので、合図は笛や無線など、前もって決めておきます。",
+      "caption": "届きにくい所は外からたたく",
+      "visual": {
+        "kind": "points",
+        "heading": "形の難しい場所",
+        "items": [
+          "型枠のきわと鉄筋の裏",
+          "外からたたく",
+          "棒で突く作業"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c04-revib",
+      "start": 949.6,
+      "end": 973.6,
+      "narration": "締固め後にもう一度振動を加える再振動は、沈下ひび割れの手当てになります。共通仕様書は、時期をあらかじめ定めるなど、適切な時期に行うことを求めています。固まりが進んでからかけると、かえって周りを傷めます。時期と担当、時間を打設計画書に書き、当日の思いつきで足さないようにします。",
+      "caption": "再振動は時期を決めて",
+      "visual": {
+        "kind": "points",
+        "heading": "もう一度振動する場合",
+        "items": [
+          "沈下のひび割れに備える",
+          "時期を前もって決める",
+          "固まる前に行う"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 973.6,
+      "end": 985.4,
+      "narration": "締固めは、下の層とつなぎ、決めた間隔で差し、状態を見て止める作業です。打ち込みが終わると、次は表面に浮いてくる水との付き合いになります。",
+      "caption": "入れたら届かせて終える",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "下の層へつなぐ",
+          "間隔と時間を守る",
+          "状態を見て止める"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 985.4,
+      "end": 995.8,
+      "narration": "第5章は、仕上げです。表面に浮いてくる水をどう扱うかで、表面の強さが変わります。水がいつ浮き、いつ引くかを見る時間です。",
+      "caption": "第5章 仕上げと浮き水",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 仕上げ",
+        "items": [
+          "水の扱い",
+          "こての時期"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c05-wait",
+      "start": 995.8,
+      "end": 1017.5,
+      "narration": "練り混ぜた水の一部が表面に浮く現象を、ブリーディングと呼びます。共通仕様書は、型枠の板に接しない上面は、この水がなくなるか処理した後でなければ仕上げないと定めています。水が残ったまま押さえると、水と細かい粉を練り込み、弱い層やはがれの原因になります。",
+      "caption": "浮き水が引いてから仕上げる",
+      "visual": {
+        "kind": "points",
+        "heading": "浮き水と仕上げの順",
+        "items": [
+          "締固めとならし",
+          "浮き水が引くか処理",
+          "こてで仕上げる"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c05-timing",
+      "start": 1017.5,
+      "end": 1043.2,
+      "narration": "木のこてをかけるのは、沈みがほぼ落ち着き、浮いた水がなくなる頃です。金属のこては、指で押してもへこまなくなってからが目安で、湿らせる養生もこの頃から始めます。外気温や部材の厚さで早さが変わるので、時計だけに頼らず、表面の状態で判断します。季節で凝結の速さが変わるので、同じ時刻でも状態が違います。",
+      "caption": "木ごてと金ごての時期",
+      "visual": {
+        "kind": "sheet",
+        "heading": "表面の状態で見分ける",
+        "sheetTitle": "表面の状態で見分ける",
+        "rows": [
+          {
+            "label": "水がなくなる",
+            "value": "木ごて"
+          },
+          {
+            "label": "指で押してへこまない",
+            "value": "金ごてと湿らせる養生"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-finishing-curing/article.mdx"
+    },
+    {
+      "sceneId": "c05-dry",
+      "start": 1043.2,
+      "end": 1064.9,
+      "narration": "風や日差しで表面が急に乾くときは、水をまいて表面を薄めず、風よけや覆いで蒸発を抑えます。表面近くの水とセメントの比が変わってしまうからです。固まり始めの前に蒸発の方が勝つと、細かいひび割れが生じやすくなります。気温だけでなく、湿度や風の強さも見ます。",
+      "caption": "乾きが速い日は風を防ぐ",
+      "visual": {
+        "kind": "compare",
+        "heading": "急な乾燥への対応",
+        "ngLabel": "避ける",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "表面",
+            "ng": "水をまく",
+            "ok": "風よけと覆い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c05-settle",
+      "start": 1064.9,
+      "end": 1090.4,
+      "narration": "鉄筋の上や断面の変わり目には、沈みによるひび割れが出ることがあります。固まる前なら、表面をたたいて締めるタンピングや、再振動で直せます。共通仕様書も、この手当てを定めています。見回る担当と時刻を前もって決め、ひびを見つけたら早く知らせます。時期を逃すと、固まった後の補修になり、手間が増えます。",
+      "caption": "沈下のひび割れは早く直す",
+      "visual": {
+        "kind": "points",
+        "heading": "仕上げ中の異常",
+        "items": [
+          "ひび割れを見つける",
+          "たたき締めや再振動",
+          "固まる前に"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c05-laitance",
+      "start": 1090.4,
+      "end": 1117.1,
+      "narration": "浮き上がった水と細かい粉が固まった弱い層を、レイタンスと呼びます。続きを打つ面に残すと、一体になりません。固まる前なら高圧の水や空気で、固まった後はワイヤブラシなどで取り除いて、粗い面を出します。時間が経つほど手間の大きい方法になるので、時期の見極めも大切です。除いた後の面は、粗い骨材が見える状態にします。",
+      "caption": "弱い層は打ち継ぐ前に除く",
+      "visual": {
+        "kind": "points",
+        "heading": "レイタンス",
+        "items": [
+          "水と粉が上がる",
+          "固まって弱い層",
+          "除いて粗い面に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-order/article.mdx"
+    },
+    {
+      "sceneId": "c05-joint-wet",
+      "start": 1117.1,
+      "end": 1137.3,
+      "narration": "硬くなった面に打ち継ぐときは、弱い層やゆるんだ骨材を取り除き、水を吸わせます。乾いた面は新しいコンクリートの水を吸ってしまうからです。ただし余分な水が表面に残ると水とセメントの比が変わるので、湿らせつつ、水はためない状態に整えます。",
+      "caption": "吸水させて水は残さない",
+      "visual": {
+        "kind": "points",
+        "heading": "打ち継ぐ面の下ごしらえ",
+        "items": [
+          "弱いものを取り除く",
+          "水を吸わせる",
+          "水はためない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1137.3,
+      "end": 1149.3,
+      "narration": "仕上げは、水が引くのを待つ、状態で時期を見る、継ぐ面は弱い層を除く、の順で考えます。表面が整った後は、その水分と温度を守る養生に移ります。",
+      "caption": "水の引き具合で次を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "浮き水を練り込まない",
+          "状態を見てこて",
+          "継ぎ目は弱い層を除く"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1149.3,
+      "end": 1160.3,
+      "narration": "第6章は、養生です。固まるまでの間、水分と温度を守り、衝撃を避ける仕事です。打ち終わった後の数日が、表面の長持ちを左右します。",
+      "caption": "第6章 養生",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 養生",
+        "items": [
+          "湿らせる期間",
+          "温度を守る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-hydration",
+      "start": 1160.3,
+      "end": 1184.3,
+      "narration": "コンクリートは乾いて固まるのではなく、セメントと水の反応で固まります。反応には水と適した温度と時間が必要です。だから養生の目的は、固まり始めるまでは日差しや風を防ぎ、硬くなるまでは衝撃や重い荷重を避け、その間の温度と湿り気を保つことです。表面が乾くと、そこに粗い層が残ります。",
+      "caption": "反応を守るのが養生",
+      "visual": {
+        "kind": "points",
+        "heading": "固まる理由と目的",
+        "items": [
+          "水と温度と時間で反応",
+          "日差し・風・衝撃を避ける",
+          "温度と湿り気を保つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-order",
+      "start": 1184.3,
+      "end": 1204.5,
+      "narration": "手順は、まず水を逃がさず、次に水を足します。打ってすぐは日よけや風よけで蒸発を抑え、表面を荒らさない程度に固まってから、散水や湿った布、湛水などで給水します。早すぎる散水は表面を傷めます。型枠を付けた面も、外した面も養生の対象です。",
+      "caption": "逃がさず、次に足す",
+      "visual": {
+        "kind": "points",
+        "heading": "水の与え方",
+        "items": [
+          "まず蒸発を防ぐ",
+          "表面が荒れない硬さを待つ",
+          "水を与える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-days",
+      "start": 1204.5,
+      "end": 1230.7,
+      "narration": "普通ポルトランドセメントの湿潤養生の目安は、共通仕様書で、日平均気温15度以上なら5日、10度以上なら7日、5度以上なら9日です。15度以上の場合、早強セメントは3日、混合セメントのB種は7日です。気温が低いほど、また反応がゆっくりなほど、長く湿らせます。目安にない条件は、施工の実績や試験で定めます。",
+      "caption": "日数は気温とセメントで",
+      "visual": {
+        "kind": "sheet",
+        "heading": "普通セメントの日数",
+        "sheetTitle": "普通セメントの日数",
+        "rows": [
+          {
+            "label": "15度以上",
+            "value": "5日"
+          },
+          {
+            "label": "10度以上",
+            "value": "7日"
+          },
+          {
+            "label": "5度以上",
+            "value": "9日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c06-membrane",
+      "start": 1230.7,
+      "end": 1250.2,
+      "narration": "散水を続けにくい壁や柱などには、表面に薬剤の膜をつくって蒸発を抑える膜養生という方法があります。共通仕様書は、膜養生を行う場合、監督職員との協議を求めています。方法はどれを選んでも、開始の時期と担当を打つ前に決めておきます。",
+      "caption": "膜で覆う養生は協議",
+      "visual": {
+        "kind": "points",
+        "heading": "散水が難しいとき",
+        "items": [
+          "膜をつくる薬剤",
+          "監督職員との協議",
+          "開始の時期を守る"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c06-formface",
+      "start": 1250.2,
+      "end": 1270.5,
+      "narration": "型枠が付いている間は、板が乾燥を防いでくれます。外した直後は急に外の空気に触れるので、そこで養生を切らさないことが大切です。型枠を外せることと、湿らせる期間が終わることは別の条件です。外した直後こそ、表面のひび割れが出やすい時期です。",
+      "caption": "外した面も養生を続ける",
+      "visual": {
+        "kind": "points",
+        "heading": "型枠の面の扱い",
+        "items": [
+          "型枠が乾燥を防ぐ",
+          "外すと空気に触れる",
+          "続けて湿らせる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-temp",
+      "start": 1270.5,
+      "end": 1291.0,
+      "narration": "反応は熱を出します。厚い部材では内部に熱がこもり、外気で冷える表面との差から、ひび割れが起こることがあります。冷たい水をかけすぎると差が広がる場合があるので、急に冷やさないようにします。型枠を外して急に冷やすことも、同じ理由で避けます。",
+      "caption": "急な温度差を避ける",
+      "visual": {
+        "kind": "points",
+        "heading": "厚い部材の注意",
+        "items": [
+          "内部は熱がこもる",
+          "表面は冷える",
+          "差でひび割れ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-record",
+      "start": 1291.0,
+      "end": 1315.1,
+      "narration": "養生は、方法、始めた時刻、終えた日と日数、温度を測った場所と時刻を残します。数字だけで、いつどこで測ったかが分からない記録は、後から確かめられません。後でひび割れが問題になったときに、適切な養生をしていたことを説明する材料になります。担当者が替わっても、続きが分かる形にします。",
+      "caption": "始めた時刻と温度を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "養生の記録",
+        "items": [
+          "方法と開始の時刻",
+          "終了の日と日数",
+          "測った場所と温度"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1315.1,
+      "end": 1326.9,
+      "narration": "養生の中身は、水を逃がさず足し、気温とセメントに応じて続け、型枠を外した面も守ることです。では、その型枠はいつ外してよいのかを考えます。",
+      "caption": "水と温度を切らさない",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "水を逃がさず足す",
+          "気温で日数を決める",
+          "外した面も続ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1326.9,
+      "end": 1338.6,
+      "narration": "第7章は、型枠と支保工を外す時期です。日数ではなく、必要な強度に達したかで決めます。打込みの前に、判定に使う供試体を用意しておきます。",
+      "caption": "第7章 型枠と支保工を外す",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 型枠を外す",
+        "items": [
+          "必要な強度",
+          "外す順番"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/formwork-removal-timing/article.mdx"
+    },
+    {
+      "sceneId": "c07-strength",
+      "start": 1338.6,
+      "end": 1367.6,
+      "narration": "共通仕様書は、自分の重さと施工中の荷重を受けるのに必要な強度になるまで、型枠と支保工を外さないよう定めています。気温で反応の速さが変わるので、同じ三日でも夏と冬では強さが違います。強度は外してよい条件で、直ちに外す合図ではありません。工程が許せば遅いほど、ひび割れの面では有利です。必要な値と確かめ方は、施工計画書に前もって書きます。",
+      "caption": "日数ではなく強度で決める",
+      "visual": {
+        "kind": "points",
+        "heading": "判断の軸",
+        "items": [
+          "温度で反応が変わる",
+          "同じ日数でも中身が違う",
+          "圧縮強度で判断"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c07-specimen",
+      "start": 1367.6,
+      "end": 1388.6,
+      "narration": "確かめるのは、構造物と同じような状態で養生した供試体の圧縮強度です。温度一定の水中で育てる標準養生の供試体は、配合の品質を確かめるためのものです。現場の構造物の強さを代表するとは限りません。条件が近い供試体を、どこに置くかまで前日に決めます。",
+      "caption": "構造物と同じ状態の供試体",
+      "visual": {
+        "kind": "compare",
+        "heading": "何で強度を見るか",
+        "ngLabel": "避ける",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "供試体",
+            "ng": "水中の標準養生",
+            "ok": "構造物と同じ状態"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c07-vertical",
+      "start": 1388.6,
+      "end": 1412.9,
+      "narration": "示方書の参考値は、部材の面で三つに分かれます。フーチングのような厚い部材の側面は1平方ミリメートルあたり3.5ニュートン、柱や壁のような薄い部材の側面は5.0、床や梁の底は14.0です。底の型枠を外すと、自分の重さで曲がる力を受けるためです。これは参考値で、建築の基準とは別です。",
+      "caption": "型枠を外す強度の参考値",
+      "visual": {
+        "kind": "sheet",
+        "heading": "部材の面で分ける",
+        "sheetTitle": "部材の面で分ける",
+        "rows": [
+          {
+            "label": "厚い部材の側面",
+            "value": "3.5"
+          },
+          {
+            "label": "薄い部材の側面",
+            "value": "5.0"
+          },
+          {
+            "label": "床・梁の底面",
+            "value": "14.0"
+          },
+          {
+            "label": "単位",
+            "value": "N/mm²(参考値)"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/formwork-removal-timing/article.mdx"
+    },
+    {
+      "sceneId": "c07-order",
+      "start": 1412.9,
+      "end": 1432.5,
+      "narration": "順番は、荷重を支えていない側面が先です。柱や壁の側面から始め、床や梁の側面へ進み、梁の底や支保工は最後にします。支保工を一か所抜くと、荷重が隣へ移ります。支保工は、どこから抜くと、どこへ荷重が移るかを考えて、順番を計画します。",
+      "caption": "荷重のかからない所から",
+      "visual": {
+        "kind": "points",
+        "heading": "外す順番",
+        "items": [
+          "柱や壁の側面",
+          "床や梁の側面",
+          "梁の底と支保工"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/formwork-removal-timing/article.mdx"
+    },
+    {
+      "sceneId": "c07-repair",
+      "start": 1432.5,
+      "end": 1457.2,
+      "narration": "外した後は、締付け材の穴や壁つなぎの穴を、本体と同等以上の品質のモルタルなどで補修します。欠けやジャンカは記録して直し方を決めます。どの供試体を、どんな養生で、何日目に試験して、いくつだったかも残すと、外した時期の適切さを後で説明できます。型枠の穴を残したままにしないことが大事です。",
+      "caption": "補修と判定の記録",
+      "visual": {
+        "kind": "points",
+        "heading": "外した後の手当て",
+        "items": [
+          "締付け穴を埋める",
+          "欠けやジャンカを記録",
+          "判定の根拠を残す"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1457.2,
+      "end": 1469.7,
+      "narration": "型枠を外すときは、構造物に近い供試体で強度を確かめ、荷重を支えていない側面から順に進み、外した後も養生を続けます。ここまでは普通の時期の話です。",
+      "caption": "強度を確かめて順に外す",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "供試体で強度確認",
+          "側面から順に",
+          "外した後も養生"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/formwork-removal-timing/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1469.7,
+      "end": 1481.5,
+      "narration": "第8章は、暑い時期と寒い時期に変わることです。同じ段取りでも、心配の中身が入れ替わります。どの区分に当たるかで、前日の準備も変わります。",
+      "caption": "第8章 暑い時期と寒い時期",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 季節の違い",
+        "items": [
+          "暑中",
+          "寒中"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-define",
+      "start": 1481.5,
+      "end": 1503.7,
+      "narration": "共通仕様書では、日平均気温が25度を超えると予想されるときは暑中コンクリート、4度以下が予想されるときは寒中コンクリートとして施工します。当日の時刻ごとの気温ではなく、一日の平均で区分を決めます。当日の打ち方だけでなく、材料や養生まで含めて計画を変えます。",
+      "caption": "日平均気温で区分する",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの区分",
+        "sheetTitle": "二つの区分",
+        "rows": [
+          {
+            "label": "暑中",
+            "value": "日平均25度超の見込み"
+          },
+          {
+            "label": "寒中",
+            "value": "日平均4度以下の見込み"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-hot-before",
+      "start": 1503.7,
+      "end": 1520.4,
+      "narration": "暑中は、打つ前に、水を吸いそうな地盤や型枠へ十分に水を含ませます。型枠や鉄筋が日差しで熱くなる場合は、散水や覆いをします。熱い面に触れると、コンクリートの温度が上がり、固まりが早まるからです。",
+      "caption": "打つ前に冷やして湿らせる",
+      "visual": {
+        "kind": "points",
+        "heading": "暑中の打つ前",
+        "items": [
+          "型枠や地盤に吸水",
+          "高温の型枠に散水や覆い",
+          "熱い鉄筋にも散水や覆い"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-hot-time",
+      "start": 1520.4,
+      "end": 1546.1,
+      "narration": "暑中では、練り混ぜから打ち終わりまでを1時間半以内にします。打ち込むときのコンクリート温度にも上限があり、版や基準で扱いに幅があるので、適用する仕様書と特記仕様書で確かめて実測します。区画と配車を組み直し、打ち終わったらすぐに乾燥を防ぐ養生を始めます。温度の上昇を抑える手配も、前日から始めます。",
+      "caption": "暑中の時間と温度",
+      "visual": {
+        "kind": "points",
+        "heading": "暑中の打込み",
+        "items": [
+          "打ち終わりまで1時間半",
+          "温度の上限は仕様書",
+          "すぐに乾燥を防ぐ"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-cold-material",
+      "start": 1546.1,
+      "end": 1566.3,
+      "narration": "寒中では、凍った骨材や、氷や雪が混じった骨材は使いません。氷雪の付いた鉄筋や型枠に打ってもいけません。材料を温めるときは水か骨材を温め、セメントは直接熱しないと定められています。地盤が凍っていれば、溶かして水分を除いてから打ちます。",
+      "caption": "寒中は凍った材料を使わない",
+      "visual": {
+        "kind": "points",
+        "heading": "寒中の材料と下地",
+        "items": [
+          "凍った骨材は不可",
+          "氷雪の付いた型枠や鉄筋は不可",
+          "セメントは直接熱しない"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-cold-temp",
+      "start": 1566.3,
+      "end": 1582.6,
+      "narration": "寒中の打込み時のコンクリート温度は、5から20度の範囲に保ちます。運ぶ間の熱の逃げを抑え、打ち終わったら直ちにシートなどで覆い、表面が急に冷えないようにします。風を防ぐことが特に大事です。",
+      "caption": "打込み時は5から20度",
+      "visual": {
+        "kind": "points",
+        "heading": "寒中の温度管理",
+        "items": [
+          "打込み時5〜20度",
+          "熱を逃がさない運び方",
+          "風を防いで覆う"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-cold-cure",
+      "start": 1582.6,
+      "end": 1606.0,
+      "narration": "寒中の養生では、養生温度を5度以上に保ち、定めた期間の後も、さらに2日間はコンクリートの温度を0度以上に保ちます。若いうちに凍ると組織が壊れて、後で養生し直しても戻りません。型枠を外す時期も後ろへずれます。寒い時期は反応が遅いので、湿らせる期間の目安も併せて満たします。",
+      "caption": "養生温度は5度以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "凍らせない養生",
+        "sheetTitle": "凍らせない養生",
+        "rows": [
+          {
+            "label": "養生温度",
+            "value": "5度以上"
+          },
+          {
+            "label": "期間の後",
+            "value": "2日間は0度以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1606.0,
+      "end": 1619.4,
+      "narration": "暑中は乾燥と早い固まりを、寒中は凍結と遅い固まりを心配します。反応が温度で変わるという同じ理由から、手当てが逆向きになるのです。最後に、通しで確かめます。",
+      "caption": "心配の向きが逆になる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "心配の向きが逆",
+        "sheetTitle": "心配の向きが逆",
+        "rows": [
+          {
+            "label": "暑中",
+            "value": "乾燥と早い固まり"
+          },
+          {
+            "label": "寒中",
+            "value": "凍結と遅い固まり"
+          }
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1619.4,
+      "end": 1627.9,
+      "narration": "第9章は、通しの確認です。五つの問いを出します。少し間を置くので、理由まで口に出してみてください。",
+      "caption": "第9章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 問いで確認",
+        "items": [
+          "五つの問い",
+          "次の一歩"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 1627.9,
+      "end": 1637.0,
+      "narration": "一問目。一日で打ち切れない構造物で、打ち継ぐ位置は、せん断力がどのくらいの場所を選ぶのが原則でしょうか。",
+      "caption": "一問目。打ち継ぐ位置",
+      "visual": {
+        "kind": "points",
+        "heading": "一問目",
+        "items": [
+          "打ち継ぐ位置は",
+          "力の大きさで考える"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a1",
+      "start": 1637.0,
+      "end": 1655.1,
+      "narration": "答えは、せん断力の小さい位置です。打ち継ぎは弱くなりやすいので、力が効きにくい場所へ置き、面は押す力に直角にします。前日に図で決めておくことまで含めて覚えてください。打ち継ぐ面を整える手順も合わせて決めます。",
+      "caption": "答え。せん断力の小さい位置",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "せん断力の小さい位置",
+          "打ち継ぐ面は圧縮に直角",
+          "前日までに決める"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 1655.1,
+      "end": 1665.9,
+      "narration": "二問目。荷卸しのスランプが指定より小さかったので、現場で水を足した。この対応は、認められるでしょうか。理由も考えてください。",
+      "caption": "二問目。スランプが小さい",
+      "visual": {
+        "kind": "points",
+        "heading": "二問目",
+        "items": [
+          "水を足すのは認められる？",
+          "理由も言う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a2",
+      "start": 1665.9,
+      "end": 1685.0,
+      "narration": "答えは、認められません。水を足すと水とセメントの比が上がり、強度と耐久性が落ちます。許容差を外れた場合は、定めの再試験をして、外れれば受け入れず、工場と協議します。数値だけを合わせにいくと、別の基準を崩すことになります。",
+      "caption": "答え。水は足さない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "認められない",
+          "水セメント比が上がる",
+          "工場と協議"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-mix-acceptance/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 1685.0,
+      "end": 1695.1,
+      "narration": "三問目。気温が25度を超える日に、下の層の上へ次の層を重ねるまでの時間は、示方書の標準で何時間までが限度でしょうか。",
+      "caption": "三問目。重ねる間隔",
+      "visual": {
+        "kind": "points",
+        "heading": "三問目",
+        "items": [
+          "25度超の日の限度",
+          "示方書の標準"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-timing/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a3",
+      "start": 1695.1,
+      "end": 1710.4,
+      "narration": "答えは、2時間です。25度以下なら2時間半です。似た数字の、練り混ぜから打ち終わりまでの限度とは別の数字だ、と区別して覚えます。超えそうな区画は、打つ順の見直しを先に考えます。",
+      "caption": "答え。2時間",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "25度超は2時間",
+          "25度以下は2時間半",
+          "打ち終わりの限度と別"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-placement-timing/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 1710.4,
+      "end": 1719.3,
+      "narration": "四問目。二層目を締め固めるとき、棒の振動機の先端は、下の層へどのくらい差し込むとされているでしょうか。",
+      "caption": "四問目。振動機の深さ",
+      "visual": {
+        "kind": "points",
+        "heading": "四問目",
+        "items": [
+          "下の層へどこまで",
+          "一体にする目的"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a4",
+      "start": 1719.3,
+      "end": 1735.5,
+      "narration": "答えは、10センチ程度です。共通仕様書の定めで、上下の層を一つにするためです。引き抜くときは穴を残さないよう、ゆっくり抜きます。深く入れるほど良いわけではない、という点も添えて覚えます。",
+      "caption": "答え。10cm程度",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "下の層へ10cm程度",
+          "上下の層を一体にする",
+          "抜くときはゆっくり"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c09-q5",
+      "start": 1735.5,
+      "end": 1744.4,
+      "narration": "五問目。型枠を外してよいかを判断するときの圧縮強度は、どんな状態で養生した供試体で確かめるでしょうか。",
+      "caption": "五問目。外す判断の供試体",
+      "visual": {
+        "kind": "points",
+        "heading": "五問目",
+        "items": [
+          "どの供試体で見る",
+          "養生の条件が鍵"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-a5",
+      "start": 1744.4,
+      "end": 1760.4,
+      "narration": "答えは、構造物と同じような状態で養生した供試体です。水中の標準養生は配合の品質を見るためのもので、現場の構造物の強度を代表するとは限りません。判断の前に、何を確かめる供試体かを見ます。",
+      "caption": "答え。構造物と同じ状態",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "構造物と同じ状態で養生",
+          "標準養生とは目的が違う",
+          "必要な強度まで外さない"
+        ]
+      },
+      "sourceRef": "content/site/standards-articles/kinki/common/chapters/1-3.md"
+    },
+    {
+      "sceneId": "c09-next",
+      "start": 1760.4,
+      "end": 1780.6,
+      "narration": "次の一歩は一つだけです。架空の擁壁を一つ想定して、区画、打つ順番、層を重ねる時刻、担当者を紙1枚の時刻表に書いてみてください。埋まらない欄が、前日までに確かめることです。打込み後には実績の時刻も書き足すと、次の現場の材料になります。",
+      "caption": "次の一歩は時刻表を1枚",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "架空の擁壁を想定",
+          "区画と打つ順",
+          "時刻と担当を書く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-work-preparation/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1780.6,
+      "end": 1794.5,
+      "narration": "配合の計算や品質の判断を続けて練習したい方には、途中式と全選択肢の解説がついた実戦演習があります。概要欄のリンクから確認できます。ご視聴ありがとうございました。",
+      "caption": "実戦演習は概要欄へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続けて練習するなら",
+        "items": [
+          "配合計算と品質の判断",
+          "途中式つきの解説",
+          "リンクは概要欄"
+        ]
+      },
+      "sourceRef": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    }
+  ]
+}

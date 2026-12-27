@@ -78,6 +78,19 @@
       }
     },
     {
+      "id": "pe-fugoukaku-ichinen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "2806971d6e602e50e23072e1771ccfff5e09b8f20925e739d4563676df95dc9b"
+      }
+    },
+    {
       "id": "pe-fugoukaku-toan",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-construction/pe-fugoukaku-toan",
@@ -298,6 +311,19 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "2462e71e5711fc940a2df34fc3ff68a31c7e9725cb458da89ef25779d948fb1e"
+      }
+    },
+    {
+      "id": "pe-sentaku-11-erabikata",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-sentaku-11-erabikata",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "a7480213cbe5b4b5e2930c5da2d900f2ef882d3941f10748de0505d4ff902a7b"
       }
     },
     {
