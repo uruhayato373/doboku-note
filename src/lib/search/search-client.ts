@@ -41,7 +41,7 @@ export interface SearchResult {
 
 type PagefindModule = {
   init(): Promise<void>;
-  search(q: string): Promise<{
+  search(q: string, options?: { filters: { examYear: string } }): Promise<{
     results: Array<{ id: string; data(): Promise<PagefindData> }>;
     unfilteredResultCount: number;
   }>;
@@ -116,6 +116,17 @@ function toEntry(data: PagefindData): SearchIndexEntry {
 /** 全角の英数字・記号と余分な空白をそろえ（「ＰＣ」でも「PC」と同じ結果）、「1土木」のような略し方を資格名に直す */
 const normalizeQuery = (q: string) => expandAbbreviations(q.normalize("NFKC").replace(/\s+/gu, " ").trim());
 
+/** 本文中で別年度を参照する教材より、指定された年度の過去問を先に出す。
+ * 索引の ID で並べ替えてからページを切り出し、本文の取得は表示分に限る。 */
+export async function rankedResults(engine: Pick<PagefindModule, 'search'>, q: string) {
+  const { results } = await engine.search(q);
+  const years = q.match(/(?:令和|平成)(?:元|[0-9]{1,2})年度/gu);
+  if (!q.includes('過去問') || years?.length !== 1 || !results.length) return results;
+  const matching = await engine.search(q, { filters: { examYear: years[0]! } });
+  const ids = new Set(matching.results.map((r) => r.id));
+  return [...results].sort((a, b) => Number(ids.has(b.id)) - Number(ids.has(a.id)));
+}
+
 export async function search(query: SearchQuery): Promise<SearchResult> {
   const q = normalizeQuery(query.q);
   const page = query.page ?? 1;
@@ -126,7 +137,7 @@ export async function search(query: SearchQuery): Promise<SearchResult> {
   // 資格切替・ページ送りで同じ結果を再取得しない。
   // 保持は直近1検索だけ。失敗した取得は次の操作で再試行できる。
   if (cachedQuery?.q !== q) {
-    const results = (async () => (await (await getPagefind()).search(q)).results)();
+    const results = getPagefind().then((engine) => rankedResults(engine, q));
     const cached = { q, results, entryAt: new Map<number, Promise<SearchIndexEntry>>() };
     cachedQuery = cached;
     void results.catch(() => { if (cachedQuery === cached) cachedQuery = null; });
@@ -169,8 +180,8 @@ export async function getSuggestions(
   if (q.length < 2) return [];
   try {
     const engine = await getPagefind();
-    const raw = await engine.search(normalizeQuery(q));
-    const top = raw.results.slice(0, limit);
+    const results = await rankedResults(engine, normalizeQuery(q));
+    const top = results.slice(0, limit);
     const dataList = await Promise.all(top.map((r) => r.data()));
     return dataList.map((d) => d.meta.title ?? "").filter(Boolean);
   } catch {
