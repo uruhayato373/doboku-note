@@ -43,14 +43,16 @@
       "visual": {
         "kind": "figure",
         "heading": "今日の道順",
-        "flow": [
+        "items": [
           "条件",
           "水とセメント",
           "骨材の容積",
           "質量",
           "現場へ直す"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -90,7 +92,7 @@
     {
       "sceneId": "problem",
       "start": 75.7,
-      "end": 100.0,
+      "end": 100,
       "narration": "架空の問題を置きます。過去問の数値ではありません。単位水量は165キログラム、水セメント比は55パーセント、空気量は5.0パーセント、細骨材率は40パーセントです。単位水量とは、1立方メートルに入れる水の量のことです。求めるのは、単位セメント量、骨材の量、そして現場で量る値です。",
       "caption": "架空の1題の条件を置く",
       "visual": {
@@ -120,7 +122,7 @@
     },
     {
       "sceneId": "density",
-      "start": 100.0,
+      "start": 100,
       "end": 119.5,
       "narration": "密度も与えます。密度の単位は、1リットルあたりのキログラムです。セメントは3.15、細骨材、つまり砂は2.55、粗骨材、つまり砂利や砕石は2.65です。水の密度は1.00とします。密度は、質量と容積を行き来するための橋です。",
       "caption": "密度は容積と質量をつなぐ数字",
@@ -296,12 +298,14 @@
       "visual": {
         "kind": "figure",
         "heading": "水セメント比",
-        "flow": [
+        "items": [
           "水の質量",
           "÷",
           "セメントの質量"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -331,12 +335,14 @@
       "visual": {
         "kind": "figure",
         "heading": "比の決め方",
-        "flow": [
+        "items": [
           "強度からの上限",
           "耐久性の上限",
           "小さい方を採る"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -349,12 +355,14 @@
       "visual": {
         "kind": "figure",
         "heading": "式を組み替える",
-        "flow": [
+        "items": [
           "水の量",
           "÷0.55",
           "セメント量"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -457,7 +465,7 @@
     {
       "sceneId": "wrap2",
       "start": 425.2,
-      "end": 448.0,
+      "end": 448,
       "narration": "この段で出たのは一つ、セメント300キログラムです。手順は、水の量を小数の比で割り、逆向きに割って比が戻るかを見る。これで水とセメントが両方そろいました。次は、この二つが器の中でどれだけ場所を取るかを調べます。水の165という数字は、第6章でもう一度出てきます。",
       "caption": "水が先、セメントは割って出す",
       "visual": {
@@ -473,7 +481,7 @@
     },
     {
       "sceneId": "c03-title",
-      "start": 448.0,
+      "start": 448,
       "end": 452.9,
       "narration": "第3章の主役は容積です。骨材が入る場所の広さを求めます。",
       "caption": "第3章 絶対容積で骨材の場所を出す",
@@ -524,24 +532,26 @@
     {
       "sceneId": "divide-density",
       "start": 497.8,
-      "end": 515.0,
+      "end": 515,
       "narration": "容積は、質量を密度で割って求めます。密度が1リットルあたりのキログラムなので、キログラムを割れば、答えはリットルになります。迷ったら単位を追ってください。掛けてしまうと、単位がリットルになりません。",
       "caption": "質量÷密度で容積になる",
       "visual": {
         "kind": "figure",
         "heading": "容積の出し方",
-        "flow": [
+        "items": [
           "質量 kg",
           "÷密度",
           "容積 L"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
     {
       "sceneId": "water-volume",
-      "start": 515.0,
+      "start": 515,
       "end": 536.5,
       "narration": "まず水です。165キログラムを、密度1.00で割ると165リットル。水は、質量の数字と容積の数字が同じになります。楽なところですが、ほかの材料まで同じ感覚で写さないように気を付けます。紙には、質量、密度、容積の順に三つ並べて書くと、後から追えます。",
       "caption": "水165kgは165リットル",
@@ -622,24 +632,26 @@
     {
       "sceneId": "air-volume",
       "start": 577.7,
-      "end": 602.0,
+      "end": 602,
       "narration": "三つ目は空気です。空気量は容積の割合なので、密度は使いません。1000リットルに0.05を掛けて、50リットルです。5.0をそのまま5リットルとして引くと、45リットル分も骨材が多くなってしまいます。0.5を掛けると500リットルになり、器の半分が空気という不自然な値になります。",
       "caption": "空気5.0%は50リットル",
       "visual": {
         "kind": "figure",
         "heading": "空気の容積",
-        "flow": [
+        "items": [
           "1000L",
           "×0.05",
           "50L"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
     {
       "sceneId": "sum-known",
-      "start": 602.0,
+      "start": 602,
       "end": 621.5,
       "narration": "ここで、先に埋まった分を足します。水165、セメント95、空気50で、合計310リットルです。紙には、三つの数字を縦に並べて書きます。横に長い式にするより、入れ忘れが目に見えます。合計を丸で囲んでから、次の引き算に進みます。",
       "caption": "水・セメント・空気で310リットル",
@@ -677,12 +689,14 @@
       "visual": {
         "kind": "figure",
         "heading": "残りが骨材",
-        "flow": [
+        "items": [
           "1000L",
           "－310L",
           "690L"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -754,19 +768,21 @@
       "visual": {
         "kind": "figure",
         "heading": "細骨材率",
-        "flow": [
+        "items": [
           "砂の容積",
           "÷",
           "骨材全体の容積"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
     {
       "sceneId": "sand-volume",
       "start": 705.7,
-      "end": 726.0,
+      "end": 726,
       "narration": "では計算します。骨材の690リットルに、細骨材率の0.40を掛けて、276リットル。これが砂の絶対容積です。10パーセントが69リットルなので、その4倍、と暗算でも確かめられます。答えの単位はリットルのままで、まだ重さではありません。",
       "caption": "690×0.40で砂は276リットル",
       "visual": {
@@ -792,7 +808,7 @@
     },
     {
       "sceneId": "gravel-volume",
-      "start": 726.0,
+      "start": 726,
       "end": 746.2,
       "narration": "砂利は、残りです。690から276を引いて、414リットル。690に0.60を掛けても414になります。二通りで同じ値になれば、引き算の写し間違いは起きていないと分かります。ここでも、276足す414が690になることを確かめます。",
       "caption": "690－276で砂利は414リットル",
@@ -846,7 +862,7 @@
     {
       "sceneId": "sa-meaning",
       "start": 764.6,
-      "end": 783.0,
+      "end": 783,
       "narration": "細骨材率には、性質の面の意味もあります。大きくするとモルタル分が増え、砂利の間を埋めやすくなります。ただし大きすぎると、必要な水やペーストが増え、収縮や粘りに影響します。大きいほど良い、という数字ではありません。",
       "caption": "大きくするとモルタル分が増える",
       "visual": {
@@ -871,7 +887,7 @@
     },
     {
       "sceneId": "sa-factors",
-      "start": 783.0,
+      "start": 783,
       "end": 801.1,
       "narration": "この割合は、砂利の最大寸法、骨材の粒の形と大きさの分布、目標の軟らかさ、空気量、加える薬剤などを考えて決めます。今回の40パーセントは、問題で与えられた架空の条件です。一般の目安として覚える値ではありません。",
       "caption": "最大寸法や粒の形なども考えて決める",
@@ -896,12 +912,14 @@
       "visual": {
         "kind": "figure",
         "heading": "割合を戻して確認",
-        "flow": [
+        "items": [
           "砂276L",
           "÷690L",
           "0.40"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -981,7 +999,7 @@
     {
       "sceneId": "c05-title",
       "start": 874.3,
-      "end": 879.0,
+      "end": 879,
       "narration": "第5章は、容積を単位量、つまりキログラムに直す段です。",
       "caption": "第5章 質量に直して合計で確かめる",
       "visual": {
@@ -996,19 +1014,21 @@
     },
     {
       "sceneId": "multiply",
-      "start": 879.0,
+      "start": 879,
       "end": 900.7,
       "narration": "さきほどは質量を密度で割って容積にしました。今度は戻る向きなので、容積に密度を掛けます。砂と砂利には、表乾密度を使います。割るか掛けるかは、求めたい単位がどちらかで判断してください。単位を書いておけば、リットルが消えてキログラムが残ることを追えます。",
       "caption": "容積×表乾密度で質量になる",
       "visual": {
         "kind": "figure",
         "heading": "向きが逆になる",
-        "flow": [
+        "items": [
           "容積 L",
           "×密度",
           "質量 kg"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1100,7 +1120,7 @@
     {
       "sceneId": "total",
       "start": 964.4,
-      "end": 984.0,
+      "end": 984,
       "narration": "四つを足します。水とセメントで465、砂と砂利で1801、合計は2266キログラム。今回の条件で作る1立方メートル分の材料の重さで、暗記する数字ではありません。この合計を控えて、量る値を直したあとに、もう一度照らし合わせます。",
       "caption": "4材料の合計は2266kg",
       "visual": {
@@ -1126,36 +1146,51 @@
     },
     {
       "sceneId": "recheck-volume",
-      "start": 984.0,
-      "end": 1008.0,
+      "start": 984,
+      "end": 1008,
       "narration": "質量も、戻して確かめられます。砂の704を2.55で割ると、およそ276リットル。砂利の1097を2.65で割ると、およそ414リットルです。大きく違えば、掛ける密度を取り違えた可能性があります。丸めているので、割り戻した値はぴったりの整数にならなくても、近ければ構いません。",
       "caption": "密度で割り戻して容積に戻す",
       "visual": {
         "kind": "figure",
         "heading": "戻して確認",
-        "flow": [
+        "items": [
           "砂704kg",
           "÷2.55",
           "約276L"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
     {
       "sceneId": "wrap5",
-      "start": 1008.0,
+      "start": 1008,
       "end": 1024.3,
       "narration": "ここまでが、机の上の配合です。砂と砂利は容積に密度を掛け、四つの質量の合計を書き添える。けれど現場の砂や砂利は、表乾の状態とは限りません。濡れている場合に、何をどう変えるかを次に扱います。",
       "caption": "表乾の単位量と合計を控える",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "第5章の要点",
-        "items": [
-          "砂704kg",
-          "砂利1097kg",
-          "合計2266kg"
-        ]
+        "sheetTitle": "第5章の要点",
+        "rows": [
+          {
+            "label": "水とセメント",
+            "value": "165kg・300kg"
+          },
+          {
+            "label": "砂と砂利",
+            "value": "704kg・1097kg"
+          },
+          {
+            "label": "四つの合計",
+            "value": "2266kg"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1306,7 +1341,7 @@
     {
       "sceneId": "water-reduce",
       "start": 1139.3,
-      "end": 1164.0,
+      "end": 1164,
       "narration": "水の番です。表面水は、砂の14と砂利の5で、合わせて19キログラム。示方配合の165から19を引いて、146キログラムです。練り混ぜに使う水の全体は、骨材に付いた19と、量った146で、165のまま保たれます。単位水量そのものを小さくしたわけではなく、計量する水の量を直しただけです。",
       "caption": "水は165－19で146kg",
       "visual": {
@@ -1332,7 +1367,7 @@
     },
     {
       "sceneId": "field-mix",
-      "start": 1164.0,
+      "start": 1164,
       "end": 1183.8,
       "narration": "現場配合をまとめます。水146、セメント300、砂718、砂利1102キログラム。セメントは変わりません。濡れた骨材に合わせて動くのは、水と砂と砂利の三つです。示方配合の表の横に、増減を書き添えて並べると、直した理由も残せます。",
       "caption": "現場配合は146・300・718・1102",
@@ -1390,7 +1425,7 @@
     {
       "sceneId": "dry-case",
       "start": 1203.6,
-      "end": 1221.0,
+      "end": 1221,
       "narration": "反対に、骨材が表乾より乾いていると、練り混ぜ水の一部を吸います。その場合は、吸われる分の水を足し、骨材の質量は少なく量ります。問題文が絶乾か、気乾か、湿潤かを読んでから、足すか引くかを決めてください。",
       "caption": "乾いた骨材なら水を足す向き",
       "visual": {
@@ -1415,7 +1450,7 @@
     },
     {
       "sceneId": "wrap6",
-      "start": 1221.0,
+      "start": 1221,
       "end": 1239.1,
       "narration": "補正の要は、骨材に足した量の合計と、水から引く量が一致することです。今回は14と5を足して、19を引きました。これで1題が、条件から現場の計量値までつながりました。次は、途中で起こりやすい間違いを点検します。",
       "caption": "移した水の量を一致させる",
@@ -1502,7 +1537,7 @@
     {
       "sceneId": "mist-cement",
       "start": 1291.8,
-      "end": 1308.0,
+      "end": 1308,
       "narration": "たとえば、セメントの300に3.15を掛けてしまうと、945になります。これをリットルとすると、器の1000をほとんど使い切り、水も入りません。あり得ない値が出たら、式の向きに戻ります。",
       "caption": "密度を掛けると945Lで器をほぼ使う",
       "visual": {
@@ -1528,7 +1563,7 @@
     },
     {
       "sceneId": "mist-air",
-      "start": 1308.0,
+      "start": 1308,
       "end": 1327.1,
       "narration": "三つ目は空気の入れ忘れです。空気の50を引かないと、骨材が740リットルになります。そこに40パーセントを掛けると、砂は296リットル。以降の質量が、すべて大きめになります。条件に空気量があれば、最初の引き算に含めます。",
       "caption": "空気を忘れると骨材が50L多くなる",
@@ -1666,13 +1701,15 @@
       "visual": {
         "kind": "figure",
         "heading": "見直しの順番",
-        "flow": [
+        "items": [
           "条件と状態",
           "小数と単位",
           "向きと空気",
           "水の補正"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1805,7 +1842,7 @@
     {
       "sceneId": "a2",
       "start": 1536.2,
-      "end": 1559.0,
+      "end": 1559,
       "narration": "答えは、砂が306リットル、砂利が374リットルです。680に0.45を掛けて306、680から306を引いて374。足して680に戻ることと、306を680で割ると0.45になることを確かめます。砂利を先に求めたい場合は、680に0.55を掛けても374です。",
       "caption": "答え2 砂306L・砂利374L",
       "visual": {
@@ -1831,7 +1868,7 @@
     },
     {
       "sceneId": "q3",
-      "start": 1559.0,
+      "start": 1559,
       "end": 1574.1,
       "narration": "問い3。表乾の砂が750キログラム、表面水率が4.0パーセント、示方配合の水が162キログラムです。砂利には表面水がないとします。現場で量る砂と水は、何キログラムでしょうか。",
       "caption": "問3 表乾の砂750kg・表面水率4.0%",
@@ -1915,12 +1952,14 @@
       "visual": {
         "kind": "figure",
         "heading": "通しの順番",
-        "flow": [
+        "items": [
           "条件とセメント",
           "容積と分割",
           "質量と補正"
         ],
-        "items": []
+        "art": {
+          "type": "steps"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1944,7 +1983,7 @@
     {
       "sceneId": "cta",
       "start": 1663.4,
-      "end": 1681.0,
+      "end": 1681,
       "narration": "同じ型を別の問題でも練習したい方は、配合計算とJIS判断の実戦演習12問を、概要欄から確認できます。途中式と全選択肢の解説が付いています。まずは今日の1題を、自分の手で解き直すところから始めてください。",
       "caption": "配合計算の演習は概要欄から",
       "visual": {
@@ -1958,5 +1997,12 @@
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
 }
