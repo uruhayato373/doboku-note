@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-diagnostician/cd-shoujou-rekka-miwake/work/cover-pop.901938bc.png",
+        "sha256": "901938bc996b6147f5e31c9d6afa23ba674036ecfdcf4b7690097f13d1a3b70c",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "d3707547c073bf2a526ece01b368595a5186419befc68b07beae4fa53f8f7f57"
+      }
     }
   }
 }
