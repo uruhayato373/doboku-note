@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "enabled": false,
+  "decidedBy": "運営者（2026-12-27 のチャット「自動化に変える」）。この系列だけ、検査に通ったリールを週1本、日時を付けて投稿待ち（queued）へ自動で入れる。投稿は Muse の下書きを運営者が承認してから。enabled は、continueRule の数字を運営者が確かめてから true にする",
+  "slot": "ig-genba-2027",
+  "startOn": "2027-02-01",
+  "weekday": 2,
+  "timeJst": "20:30",
+  "leadDays": 9,
+  "trialCount": 6,
+  "continueRule": {
+    "afterPosted": 3,
+    "minWeeks": 2,
+    "minWeeklyUsers": 3
+  },
+  "waitWarnDays": 14,
+  "items": [
+    "genba-formwork",
+    "genba-audit-records",
+    "genba-hydration",
+    "genba-inspector",
+    "genba-rebar-cover",
+    "genba-rating"
+  ]
+}

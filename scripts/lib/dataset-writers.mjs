@@ -222,6 +222,7 @@ export const WRITERS = {
   'config.youtube-production-disclosure': ['human'],
   'config.youtube-formats': ['human'],
   'config.youtube-shorts-formats': ['human'],
+  'config.ig-genba-reels': ['human'],
   'config.video-auto-publish': ['human'],
   'config.content-registry': ['human'],
   'config.reference-sources': ['human'],
