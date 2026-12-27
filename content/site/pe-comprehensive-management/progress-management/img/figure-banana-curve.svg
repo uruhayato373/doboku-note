@@ -36,10 +36,10 @@
     <text x="252" y="136" font-size="10" fill="#b22234" font-weight="bold">現在</text>
 
     <!-- Legend labels -->
-    <text x="318" y="80" font-size="10" fill="#555">上方許容限界</text>
+    <text x="318" y="80" font-size="10" fill="#555" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">上方許容限界</text>
     <text x="318" y="180" font-size="10" fill="#555">下方許容限界</text>
     <text x="295" y="125" font-size="10" fill="#222" font-weight="bold">予定</text>
-    <text x="150" y="180" font-size="10" fill="#b22234" font-weight="bold">実績</text>
+    <text x="150" y="180" font-size="10" fill="#b22234" font-weight="bold" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">実績</text>
   </g>
 
   <!-- サマリー（290 * 0.9091 = 263.6 → 余白 236px） -->

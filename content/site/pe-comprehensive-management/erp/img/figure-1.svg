@@ -110,5 +110,5 @@
   <!-- 補足 -->
   <line x1="10" y1="432" x2="390" y2="432" stroke="#d7d7d7" stroke-width="1"/>
   <text class="t-leg" x="200" y="450" text-anchor="middle" fill="#1a3a5c" font-weight="bold">ERP の代表製品：SAP・Oracle・Microsoft Dynamics</text>
-  <text class="t-leg" x="200" y="467" text-anchor="middle">モジュール単位で段階的導入が可能（疎結合アーキテクチャ）</text>
+  <text class="t-leg" x="200" y="467" text-anchor="middle" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">モジュール単位で段階的導入が可能（疎結合アーキテクチャ）</text>
 </svg>

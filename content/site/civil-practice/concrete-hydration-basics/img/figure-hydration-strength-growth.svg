@@ -56,7 +56,6 @@
   <path class="c-low" d="M54,392C100,388 130,342 190,297C250,252 310,221 366,213"/>
 
   <path class="c-frz" d="M104,370L120,380H366"/>
-  <text class="nt" x="130" y="372">凍結：損傷。後の養生で戻らない</text>
   <path class="md" d="M250,204V392"/>
   <text class="nt" x="244" y="219" text-anchor="end">28日：検査の区切り</text>
   <text class="nt" x="244" y="235" text-anchor="end">区切りの後も伸びる</text>
@@ -65,4 +64,5 @@
   <path class="c-low" d="M22,446H46"/><text class="lt" x="56" y="450">温度が低い（凍らない）：遅れるが、伸びる</text>
   <path class="c-dry" d="M22,464H46"/><text class="lt" x="56" y="468">水が切れる：反応が進まず、伸びが止まる</text>
   <path class="c-frz" d="M22,482H46"/><text class="lt" x="56" y="486">凍結：遅れではなく組織の損傷</text>
+  <text class="nt" x="130" y="372" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">凍結：損傷。後の養生で戻らない</text>
 </svg>

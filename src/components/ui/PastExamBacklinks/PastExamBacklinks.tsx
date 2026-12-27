@@ -14,7 +14,7 @@ import backlinksData from '@/config/past-exam-backlinks.json';
 import civilExamTextbookIndex from '@/config/civil-exam-textbook-index.json';
 import civilExamTextbookIndex2 from '@/config/civil-exam-textbook-index-2.json';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
-import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
+import MetaListItem, { META_ROW_LINK } from '@/components/ui/MetaListItem/MetaListItem';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { qualificationShortLabel } from '@/lib/qualification-names';
 
@@ -63,12 +63,12 @@ export default function PastExamBacklinks({ category, currentSlug }: PastExamBac
 
     return (
       <MetaCard ariaLabel="過去問での出題" trackNav="past-exam-backlinks" title="過去問での出題" lead={<>この教材の分野が登場した {label}の過去問 ({civilEntries.length} 件)</>}>
-        <ul className="space-y-2">
+        <ul className="sm:space-y-2">
           {civilEntries.map((b, i) => (
             <li key={`${b.examSlug}-${b.section}-${i}`}>
               <Link
                 href={getPublicDocPath(`${prefix}${b.examSlug}`)}
-                className="block group"
+                className={META_ROW_LINK}
               >
                 <MetaListItem
                   title={
@@ -95,10 +95,10 @@ export default function PastExamBacklinks({ category, currentSlug }: PastExamBac
 
   return (
     <MetaCard ariaLabel="過去問での出題" trackNav="past-exam-backlinks" title="過去問での出題" lead="このキーワードが登場した過去問の設問">
-      <ul className="space-y-2">
+      <ul className="sm:space-y-2">
         {backlinks.map((b, i) => (
           <li key={`${b.examSlug}-${b.anchor}-${i}`}>
-            <Link href={`${getPublicDocPath(b.examSlug)}#${b.anchor}`} className="block group">
+            <Link href={`${getPublicDocPath(b.examSlug)}#${b.anchor}`} className={META_ROW_LINK}>
               <MetaListItem
                 title={
                   <>

@@ -78,7 +78,7 @@
   <path d="M 370 294 L 380 294 L 380 134 L 360 134"
         fill="none" stroke="#3a7d44" stroke-width="2" stroke-dasharray="5,3"
         marker-end="url(#arr-loop)"/>
-  <text class="t-loop" x="388" y="214" text-anchor="middle" transform="rotate(-90,388,214)">②〜④を繰り返す</text>
+  <text class="t-loop" x="388" y="214" text-anchor="middle" transform="rotate(-90,388,214)" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">②〜④を繰り返す</text>
 
   <!-- arrow 4→5 -->
   <line x1="200" y1="322" x2="200" y2="342" stroke="#555" stroke-width="2" marker-end="url(#arr-down)"/>

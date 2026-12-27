@@ -16,7 +16,7 @@
   <line x1="72" y1="388" x2="72" y2="362" stroke="#2e6da4" stroke-width="1.5"/>
   <line x1="180" y1="325" x2="180" y2="299" stroke="#2e6da4" stroke-width="1.5"/>
   <line x1="300" y1="256" x2="300" y2="230" stroke="#2e6da4" stroke-width="1.5"/>
-  <text x="232" y="250" font-family="sans-serif" font-size="12" fill="#222">手すり 85cm 以上</text>
+  <text x="232" y="250" font-family="sans-serif" font-size="12" fill="#222" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">手すり 85cm 以上</text>
 
   <!-- 角度マーク -->
   <path d="M108 392 A48 48 0 0 0 96 376" fill="none" stroke="#1a3a5c" stroke-width="1.5"/>

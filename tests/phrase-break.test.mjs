@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { phraseSegments } from '../src/lib/phrase-break.ts';
+import { phraseSegments, titleWords } from '../src/lib/phrase-break.ts';
 
 test('1 文字の語は前の語へつなぎ、「受験ガ／イド」「科目別過／去問」のように折らない', () => {
   assert.deepEqual(phraseSegments('科目別過去問'), ['科目別', '過去問']);
@@ -19,4 +19,19 @@ test('学習を始めるのタイルは区切りの間だけで折り返す（ke
   assert.match(src, /phrases\(/);
   assert.match(src, /<wbr \/>/);
   assert.match(src, /data-cta-label="category-jump-nav"/);
+});
+
+test('題名の語は途中で折れない単位に分かれ、文字は変わらない', () => {
+  const title = '建設現場でOSHMSを回す方法 — 方針を日々の安全管理へ落とすPDCA';
+  const words = titleWords(title);
+  assert.equal(words.map((w) => w.text).join(''), title);
+  const kept = words.filter((w) => w.keep).map((w) => w.text);
+  assert.ok(kept.includes('方針'), kept.join('/'));
+  assert.ok(kept.includes('OSHMS'), kept.join('/'));
+});
+
+test('11 文字以上の語とひらがなだけの語は、狭い画面からはみ出さないよう折れるまま残す', () => {
+  for (const w of titleWords('Supercalifragilistic とは スクレーパの種類')) {
+    if (w.keep) assert.ok(w.text.length <= 10 && !/^[ぁ-ん]+$/.test(w.text), w.text);
+  }
 });

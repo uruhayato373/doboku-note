@@ -12,3 +12,19 @@ export function phraseSegments(text: string): string[] {
   }
   return out;
 }
+
+/**
+ * 題名を「途中で折らない語」とそれ以外に分ける。題名は word-break: auto-phrase で文節ごとに折るが、
+ * 「総合技術監理部門」「マネジメントシステム」のような長い複合語が 1 行に入らないと、ブラウザは語の途中（部／門・システ／ム）で折る。
+ * 語だけを white-space: nowrap にすると、そのときも語の切れ目で折れる。1 行に入らない長さの語（11 文字以上）と、ひらがなだけの語（助詞。前の語から離して折れるようにする）は対象にしない。
+ */
+export function titleWords(text: string): readonly { readonly text: string; readonly keep: boolean }[] {
+  const out: { text: string; keep: boolean }[] = [];
+  for (const { segment, isWordLike } of new Intl.Segmenter('ja', { granularity: 'word' }).segment(text)) {
+    const keep = Boolean(isWordLike) && segment.length >= 2 && segment.length <= 10 && !/^[ぁ-ん]+$/.test(segment);
+    const last = out[out.length - 1];
+    if (!keep && last && !last.keep) last.text += segment;
+    else out.push({ text: segment, keep });
+  }
+  return out;
+}

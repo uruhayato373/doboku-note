@@ -35,12 +35,12 @@
   <!-- Left: OR gate (電源喪失) -->
   <rect class="gate-or" x="70" y="160" width="120" height="28" rx="4"/>
   <text class="gate-label" x="130" y="178" text-anchor="middle">OR</text>
-  <text class="label" x="130" y="155" text-anchor="middle">交流電源の喪失</text>
+  <text class="label" x="130" y="155" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">交流電源の喪失</text>
 
   <!-- Right: AND gate (発電機全台故障) -->
   <rect class="gate-and" x="330" y="160" width="120" height="28" rx="4"/>
   <text class="gate-label" x="390" y="178" text-anchor="middle">AND</text>
-  <text class="label" x="390" y="155" text-anchor="middle">予備電源3台全故障</text>
+  <text class="label" x="390" y="155" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">予備電源3台全故障</text>
 
   <!-- OR gate branches -->
   <line class="line" x1="100" y1="188" x2="60" y2="225"/>

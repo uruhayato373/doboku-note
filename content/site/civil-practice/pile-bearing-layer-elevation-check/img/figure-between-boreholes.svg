@@ -45,7 +45,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <line class="ng" x1="139" y1="343.0" x2="199" y2="343.0"/>
 <text class="s" x="205" y="347.0" text-anchor="start">根入れ1.00の先端 -4.70</text>
 <circle cx="169" cy="317.0" r="5" fill="#2e6da4"/>
-<text class="s" x="205" y="321.0" text-anchor="start">掘削底と設計先端 -4.50</text>
+<text class="s" x="205" y="321.0" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">掘削底と設計先端 -4.50</text>
 <line class="dim" x1="151" y1="213.0" x2="151" y2="343.0"/><path d="M147 220.0 L151 213.0 L155 220.0 M147 336.0 L151 343.0 L155 336.0" fill="none" stroke="#2e6da4" stroke-width="1.5"/>
 <text class="b" x="145" y="268.99999999999994" text-anchor="end">1.00</text>
 <text class="s" x="16" y="482" text-anchor="start">緑＝支持層上面　青＝掘削底（点）と根入れ（矢印）</text>

@@ -39,7 +39,7 @@
   <line class="line-dash" x1="190" y1="280" x2="190" y2="74"/>
   <text class="t-axis" x="190" y="298" text-anchor="middle">300 ℃ 程度</text>
   <text class="t-label" x="62" y="215">ヤング係数</text>
-  <text class="t-label" x="230" y="118">圧縮強度</text>
+  <text class="t-label" x="230" y="118" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">圧縮強度</text>
   <rect class="box" x="20" y="326" width="360" height="144" rx="6"/>
   <text class="t-desc" x="32" y="350">・ヤング係数は低い温度域から低下し始め、大きく失われる</text>
   <text class="t-desc" x="32" y="374">・圧縮強度は 300 ℃ 程度まで比較的よく保たれ、それを超えると</text>

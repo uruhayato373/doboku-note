@@ -40,7 +40,7 @@
 
   <!-- numbered markers along curve -->
   <text class="t-label" x="52" y="258">①</text>
-  <text class="t-label" x="110" y="190">②</text>
+  <text class="t-label" x="110" y="190" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">②</text>
   <text class="t-label" x="207" y="190">③</text>
   <text class="t-label" x="236" y="226">④</text>
   <text class="t-label" x="325" y="270" text-anchor="middle">⑤</text>

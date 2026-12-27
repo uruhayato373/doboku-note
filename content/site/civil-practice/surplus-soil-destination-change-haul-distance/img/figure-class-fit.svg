@@ -26,7 +26,6 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <rect class="g" x="256.9" y="72" width="41.2" height="30"/>
 <rect class="g" x="298.1" y="72" width="41.2" height="30"/>
 <rect class="g" x="339.4" y="72" width="20.6" height="30"/>
-<text class="b" x="30" y="156" text-anchor="start">人口集中地区 有り（数字は m3/日）</text>
 <rect class="g" x="30.0" y="164" width="12.4" height="30"/>
 <rect class="g" x="42.4" y="164" width="8.2" height="30"/>
 <rect class="g" x="50.6" y="164" width="20.6" height="30"/>
@@ -47,7 +46,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text class="s h" x="256.9" y="118" text-anchor="middle">5.5</text>
 <text class="s h" x="298.1" y="118" text-anchor="middle">6.5</text>
 <text class="s h" x="339.4" y="118" text-anchor="middle">7.5</text>
-<text class="s h" x="153.8" y="210" text-anchor="middle">3</text>
+<text class="s h" x="153.8" y="210" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">3</text>
 <text class="s h" x="174.4" y="210" text-anchor="middle">3.5</text>
 <text class="s h" x="236.2" y="210" text-anchor="middle">5</text>
 <text class="s h" x="277.5" y="210" text-anchor="middle">6</text>
@@ -87,4 +86,5 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text class="b" x="36" y="428" text-anchor="start">誤 2: 経路 5.2 km でも無し → 5.5km以下（56）</text>
 <text class="s" x="36" y="444" text-anchor="start">1,200 ÷ 56 ≒ 21.4 日（−3.6 日）</text>
 <text class="s" x="36" y="470" text-anchor="start">A 3.0 km・無し → 3.0km以下（77）で 15.6 日</text>
+<text class="b" x="30" y="156" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">人口集中地区 有り（数字は m3/日）</text>
 </svg>

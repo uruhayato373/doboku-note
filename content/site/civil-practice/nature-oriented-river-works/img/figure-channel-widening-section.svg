@@ -41,7 +41,7 @@
 
   <!-- 河床幅 -->
   <path class="dim" d="M96,176H254" marker-start="url(#at)" marker-end="url(#at)"/>
-  <text class="n" x="175" y="170" text-anchor="middle">河床幅を広く残す</text>
+  <text class="n" x="175" y="170" text-anchor="middle" paint-order="stroke" stroke="#e8f0fe" stroke-width="5" stroke-linejoin="round">河床幅を広く残す</text>
 
   <!-- 注記 -->
   <text class="t" x="300" y="118">のり勾配</text>
@@ -51,8 +51,8 @@
   <text x="296" y="198">植生を持たせる</text>
   <path d="M294,166L281,152" stroke="#8a8a8a" fill="none"/>
   <text x="14" y="216">自然河岸を保全</text>
-  <text x="14" y="232">河床はみお筋を平行移動</text>
-  <text x="14" y="246">し、平坦な台形にしない</text>
+  <text x="14" y="232" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">河床はみお筋を平行移動</text>
+  <text x="14" y="246" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">し、平坦な台形にしない</text>
   <text x="140" y="290" text-anchor="middle">深く掘る案</text>
   <path class="dim" d="M168,198V260" marker-start="url(#at)" marker-end="url(#at)"/>
   <text class="t" x="176" y="226">掘削深</text>

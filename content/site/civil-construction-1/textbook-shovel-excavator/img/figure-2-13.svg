@@ -72,7 +72,6 @@
   <!-- 4. ブーム角度センサ (本体-ブーム接合部) -->
   <circle cx="232" cy="225" r="3.5" class="sensor"/>
   <line x1="235" y1="225" x2="278" y2="176" class="lead"/>
-  <text x="282" y="174" class="label">ブーム角度センサ</text>
 
   <!-- 5. 荷重検出用圧力センサ (ブームシリンダ付近) -->
   <circle cx="185" cy="175" r="3.5" class="sensor"/>
@@ -124,4 +123,5 @@
   <text x="25" y="450" font-size="11" fill="#555">荷重・角度・水平の3要素を連動制御し転倒を防ぐ</text>
   <text x="25" y="468" font-size="11" fill="#555">クレーンモード時は定格荷重表・フック格納の確認が必須</text>
   <text x="25" y="486" font-size="11" fill="#555">兼用機：クレーン構造規格＋移動式クレーン規則の両適用</text>
+  <text x="282" y="174" class="label" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">ブーム角度センサ</text>
 </svg>
