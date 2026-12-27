@@ -384,15 +384,15 @@
 **完了条件**　4 本の変更前後の値と、題名の形をほかの動画へ広げるか・戻すか・そのままにするかの判断を書く。表示が少なく差が読めないときは「判断できない」と書いて閉じる。
 
 
-### [DN-1558] 配布PDFの残り178本を12月27〜29日に差し替える
+### [DN-1558] 配布PDFの残り155本を12月28〜29日に差し替える
 タグ: [領域:商品] [時期:2026-12] [種類:改善] [検証:check-note-pdf-text] [起票:2026-12-26] [期日:2026-12-29]
 
-配布PDFの言い回しだけの差がある分を、原稿の今の版に差し替える。12月26日に50本を済ませた。note の添付は1日およそ90回までなので3日に分ける。
+配布PDFの言い回しだけの差がある分を、原稿の今の版に差し替える。12月26日に50本、27日に23本を済ませた。27日は週次の同期が先に67件を添付したので、残りの枠の分だけ流した。note の添付は全作業の合算で1日90回まで。始める前に develop を最新にしてから、その日の回数を `.claude/state/note-attach-done.json` で数える。
 
 **やること**
-- 12月27日に85本: `node scripts/note/note-update-body.mjs --list .tmp/recheck/day2.txt --reattach-pdf --commit`
-- 12月28日に85本: 一覧は `.tmp/recheck/day3.txt`
-- 12月29日に8本: 一覧は `.tmp/recheck/day4.txt`。総監の過去問PDFの2記事は、本文（完全パックの記事数の数字を外した版）の反映も兼ねる
+- 12月28日に88本: `node scripts/note/note-update-body.mjs --list .tmp/recheck/1228.txt --reattach-pdf --commit`（最初の8本は、本文の反映も兼ねる総監の過去問PDFの2記事を含む）
+- 12月29日に67本: 一覧は `.tmp/recheck/1229.txt`
+- 作り直した PDF は Drive の控えに登録済み。差し替えたあと、台帳の控えと一致するかだけ見る
 
 **完了条件**　178本がすべて ok で、`npm run check-note-pdf-text` と Drive の控えの照合が合格している。
 
@@ -1527,7 +1527,7 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 週次レビュー（2026-12-21〜2026-12-27）: 土曜の収集（2026-12-26）の x-bookmarks 段が、https://x.com/i/bookmarks への遷移で net::ERR_HTTP_RESPONSE_CODE_FAILURE になり失敗した。X のログインは blocked（運営者対応待ち）。ブックマークの判定（/x-bookmarks）の入力が今週は足されていない。
 
-**次**: 運営者が X のログインと凍結対策を対応したあと、auth:status で状態を確かめて土曜の収集の x-bookmarks 段を再実行する（ログインは auth:login だけで行う）。
+**次**: 直しは PR 2128 で develop に入った（12月27日）。残りは実際の収集で確かめるだけ。運営者が端末で、収集用の作業場所（.claude/worktrees/weekly-collect・detached。先に origin/develop に合わせる）に入って `node scripts/ops/weekly-collect.mjs --only x-bookmarks` を1回動かすか（メインの作業場所では断られる）、1月2日の土曜の収集の結果を読む。
 
 **完了条件**: x-bookmarks 段が failed にならず、data/x/bookmarks.json に新しい行が足される。
 
