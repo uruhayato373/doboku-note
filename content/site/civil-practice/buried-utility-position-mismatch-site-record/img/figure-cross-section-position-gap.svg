@@ -16,7 +16,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <text x="60" y="76" text-anchor="middle">道路中心線</text>
 <text x="366" y="130" text-anchor="end">官民境界側</text>
 <line class="g" x1="24" y1="270" x2="366" y2="270"/>
-<text x="24" y="286" text-anchor="start">計画の床掘り底 GL−2.00 m</text>
+<text x="24" y="286" text-anchor="start" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">計画の床掘り底 GL−2.00 m</text>
 <circle cx="156" cy="240" r="10" fill="none" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3"/>
 <circle cx="116" cy="208" r="10" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
 <text x="250" y="244" text-anchor="start">設計図の管</text>

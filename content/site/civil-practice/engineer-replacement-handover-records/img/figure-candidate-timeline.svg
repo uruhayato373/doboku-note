@@ -24,12 +24,12 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <line stroke="#d7d7d7" x1="376.0" y1="40" x2="376.0" y2="320"/>
 <text class="s" x="376.0" y="336" text-anchor="middle">2030</text>
 <text class="b" x="24" y="62" text-anchor="start">候補Y</text>
-<text class="s" x="84" y="62" text-anchor="start">講習が交代日の前に切れる</text>
+<text class="s" x="84" y="62" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">講習が交代日の前に切れる</text>
 <text class="s" x="24" y="84" text-anchor="start">雇用</text>
 <rect class="j" x="60.0" y="72" width="308.0" height="16"/><polygon fill="#3a7d44" points="368,70 376,80 368,90"/>
 <text class="s" x="24" y="106" text-anchor="start">講習</text>
 <rect class="r" x="130.1" y="94" width="159.7" height="16"/>
-<text class="s" x="24" y="124" text-anchor="start">Yの雇用は2015年から（左は省略）</text>
+<text class="s" x="24" y="124" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">Yの雇用は2015年から（左は省略）</text>
 <text class="b" x="24" y="152" text-anchor="start">候補Z</text>
 <text class="s" x="84" y="152" text-anchor="start">雇用が申込日より後</text>
 <text class="s" x="24" y="174" text-anchor="start">雇用</text>

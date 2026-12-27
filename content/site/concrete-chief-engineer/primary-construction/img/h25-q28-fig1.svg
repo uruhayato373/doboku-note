@@ -21,6 +21,6 @@
   <text class="t-label" x="210" y="94">a</text>
   <text class="t-label" x="130" y="40" text-anchor="middle">15 m</text>
   <line class="thin" x1="60" y1="45" x2="340" y2="45"/>
-  <text class="t-label" x="200" y="115" text-anchor="middle">コンクリート</text>
+  <text class="t-label" x="200" y="115" text-anchor="middle" paint-order="stroke" stroke="#e8f0fe" stroke-width="5" stroke-linejoin="round">コンクリート</text>
   <text class="t-axis" x="200" y="195" text-anchor="middle">図1</text>
 </svg>

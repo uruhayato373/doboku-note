@@ -38,11 +38,11 @@
   <path class="line-main" d="M60,100 L200,100 C 210,100 212,200 222,215 L360,225"/>
   <path class="line-dash" d="M222,215 C 260,190 300,140 350,112"/>
   <line class="line-dash" x1="210" y1="50" x2="210" y2="290"/>
-  <text class="t-label" x="70" y="90">不動態被膜が保たれ、比較的貴な値で安定</text>
+  <text class="t-label" x="70" y="90" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">不動態被膜が保たれ、比較的貴な値で安定</text>
   <text class="t-label" x="228" y="248">腐食反応が続く間は</text>
   <text class="t-label" x="228" y="264">低い値が保たれる</text>
-  <text class="t-desc" x="330" y="150" text-anchor="end">腐食が停止</text>
-  <text class="t-desc" x="330" y="166" text-anchor="end">した場合は戻る</text>
+  <text class="t-desc" x="330" y="150" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">腐食が停止</text>
+  <text class="t-desc" x="330" y="166" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">した場合は戻る</text>
   <rect class="box" x="20" y="340" width="360" height="130" rx="6"/>
   <text class="t-desc" x="32" y="366">・塩化物イオンが限界を超えると不動態被膜が破れる</text>
   <text class="t-desc" x="32" y="392">・電位は卑（負）方向へ大きく振れる</text>

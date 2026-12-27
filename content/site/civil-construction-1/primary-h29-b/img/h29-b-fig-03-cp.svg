@@ -27,7 +27,7 @@
   <!-- 1->6 G -->
   <line x1="118" y1="162" x2="176" y2="233" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#ar)"/>
   <text x="132" y="205" text-anchor="middle" class="ac">G</text>
-  <text x="148" y="205" text-anchor="middle" class="du">2</text>
+  <text x="148" y="205" text-anchor="middle" class="du" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">2</text>
   <!-- 6->7 H -->
   <line x1="200" y1="245" x2="265" y2="245" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#ar)"/>
   <text x="232" y="238" text-anchor="middle" class="ac">H</text>
@@ -39,7 +39,7 @@
   <!-- 8->9 K -->
   <line x1="390" y1="234" x2="448" y2="162" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#ar)"/>
   <text x="432" y="205" text-anchor="middle" class="ac">K</text>
-  <text x="416" y="205" text-anchor="middle" class="du">4</text>
+  <text x="416" y="205" text-anchor="middle" class="du" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">4</text>
   <!-- 5->8 dummy -->
   <line x1="355" y1="164" x2="378" y2="231" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#ar)"/>
 
@@ -59,7 +59,7 @@
   <!-- 3->5 D -->
   <line x1="280" y1="72" x2="340" y2="139" stroke="#b22234" stroke-width="3.5" marker-end="url(#arcp)"/>
   <text x="328" y="98" text-anchor="middle" class="ac">D</text>
-  <text x="311" y="110" text-anchor="middle" class="du">6</text>
+  <text x="311" y="110" text-anchor="middle" class="du" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">6</text>
   <!-- 5->9 J -->
   <line x1="365" y1="150" x2="445" y2="150" stroke="#b22234" stroke-width="3.5" marker-end="url(#arcp)"/>
   <text x="405" y="143" text-anchor="middle" class="ac">J</text>

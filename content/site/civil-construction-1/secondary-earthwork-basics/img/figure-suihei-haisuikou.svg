@@ -31,7 +31,7 @@
   <path class="wl" d="M 384 150 Q 260 180 120 300"/>
   <text class="t-note" x="378" y="144" text-anchor="end">抜く前の地下水位</text>
   <path d="M 384 230 Q 300 260 130 310" fill="none" stroke="#2e6da4" stroke-width="2"/>
-  <text class="t-note" x="378" y="250" text-anchor="end">抜いた後</text>
+  <text class="t-note" x="378" y="250" text-anchor="end" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">抜いた後</text>
   <line x1="132" y1="262" x2="282" y2="232" stroke="#3a7d44" stroke-width="5"/>
   <line x1="132" y1="262" x2="282" y2="232" stroke="#ffffff" stroke-width="2" stroke-dasharray="3 5"/>
   <line class="water" x1="138" y1="264" x2="110" y2="284" marker-end="url(#aw)"/>

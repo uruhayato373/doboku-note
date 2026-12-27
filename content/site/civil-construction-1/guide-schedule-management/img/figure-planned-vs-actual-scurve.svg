@@ -37,7 +37,7 @@
 
   <line class="gap" x1="237" y1="146" x2="237" y2="133" marker-end="url(#sc-g)"/>
   <line class="gap" x1="237" y1="146" x2="237" y2="161" marker-end="url(#sc-g)"/>
-  <text class="t-gap" x="247" y="150">遅れ</text>
+  <text class="t-gap" x="247" y="150" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">遅れ</text>
 
   <text class="t-plan" x="332" y="60" text-anchor="middle">計画</text>
   <text class="t-act" x="285" y="120">実施</text>

@@ -64,7 +64,6 @@
   <text class="t-desc" x="200" y="66" text-anchor="middle">2 m 以下</text>
 
   <text class="t-name" x="96" y="46" text-anchor="middle">注入管</text>
-  <text class="t-name" x="366" y="132" text-anchor="middle">粗骨材</text>
   <line class="dim" x1="356" y1="128" x2="344" y2="124"/>
   <text class="t-name" x="366" y="178" text-anchor="middle">モルタル</text>
   <text class="t-name" x="366" y="192" text-anchor="middle">上面</text>
@@ -78,4 +77,5 @@
   <rect class="box-warn" x="20" y="410" width="360" height="52" rx="6"/>
   <text class="t-name" x="200" y="432" text-anchor="middle">注入管は先端を埋めたまま引き抜く</text>
   <text class="t-desc" x="200" y="450" text-anchor="middle">モルタル上面の位置を測れるようにしておく</text>
+  <text class="t-name" x="366" y="132" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">粗骨材</text>
 </svg>
