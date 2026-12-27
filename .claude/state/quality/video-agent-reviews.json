@@ -937,11 +937,11 @@
     },
     "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
       "verdict": "pass",
-      "note": "youtube.json の題名・説明文を確認。題名は表紙と一致、章は0:00と第1〜9章が順番どおりで26:22に収まり字幕の章頭と一致、CTAの note（1級土木一次・公開中1480円）とサイト記事は実在（200）。誤字・言い過ぎ・年度の矛盾なし。画像と動画は前回合格から変化なし（sha一致）。公開日時は意図して未設定。音声と動画の再生は未確認。",
-      "at": "2026-12-27T04:08:13.869Z",
+      "note": "再描画した完成動画を確認。第9章の秒読み30コマ全部で数字は下端の帯に出て、文字・図との重なりなし、判読可。字幕との時間重複0。全114場面を各1フレームと場面一覧・表紙・台本・説明文で確認し、切れ・重なり・順序の問題なし。音声は未確認",
+      "at": "2026-12-27T08:51:08.576Z",
       "visualDigest": "a33c67d5c412c1b00bc3277dc7119c62d721ad473f73b29934d40db3e6fb9f6e",
-      "finalDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d",
-      "contentDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d"
+      "finalDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d",
+      "contentDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d"
     },
     "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform": {
       "verdict": "pass",
