@@ -3,6 +3,7 @@
 import { useCallback, useDeferredValue, useMemo, useState, type ReactNode } from 'react';
 import { CHECK_ITEMS, MAX_DRAFT_LENGTH, SAMPLES, countChanges, diffClauses } from '@/lib/answer-rewrite.mjs';
 import { countAnswerChars } from '@/lib/keiken-charcount.mjs';
+import DraftForm from '@/components/ui/DraftForm/DraftForm';
 import { useClearOnRestore } from '@/hooks/useClearOnRestore';
 import Button from '@/components/ui/Button/Button';
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolSources, toolChoiceClass } from '@/components/tools/ToolParts';
@@ -51,7 +52,7 @@ export default function AnswerRewriteClient({ experienceMax, related }: { experi
           <Button variant="secondary" onClick={() => { setDraft(EMPTY); clearChecks(); setStatus('本文と点検を消しました。'); }}>消去</Button>
         </div>
         <p role="status" className="mt-2 text-sm text-(--ink-body)">{status}</p>
-        <div className="mt-3 grid gap-4 md:grid-cols-2">
+        <DraftForm className="mt-3 grid gap-4 md:grid-cols-2">
           {VERSIONS.map((v) => (
             <div key={v.id}>
               <label htmlFor={`draft-${v.id}`} className={`${TOOL_LABEL} mb-2`}>{v.label}</label>
@@ -72,7 +73,7 @@ export default function AnswerRewriteClient({ experienceMax, related }: { experi
               </p>
             </div>
           ))}
-        </div>
+        </DraftForm>
       </ToolPanel>
 
       <ToolPanel spaced>
