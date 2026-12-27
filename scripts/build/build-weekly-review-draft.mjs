@@ -11,7 +11,7 @@
  * 集めるもの（すべてオフライン。GitHub の Issue だけ gh を使う）: 計測ダイジェスト（W−1）・資格別 KPI（W−1 窓と前週）・
  * ダイジェストの未処分・実験の期限・点検と Issue・バックログの関門と健全性・検索の改善候補・PSI と実ユーザー計測・
  * build 後 SEO スキャン（check-seo-build の件数と前週比）・
- * SNS 流入（business.weekly の sns）・その週の YouTube の公開（コンテンツ台帳）・収益カバレッジ（coverage-latest.md の要約）・
+ * SNS 流入（business.weekly の sns）・その週の YouTube の公開（コンテンツ台帳）・YouTube の成績と判断の欄（youtube.analytics）・収益カバレッジ（coverage-latest.md の要約）・
  * note 同期・X 予約キュー・ココナラ取引・売上台帳の当月行。
  *
  * Usage:
@@ -30,10 +30,10 @@ import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { todayJst } from '../lib/jst-date.mjs';
 import { isoWeekKey, reviewWeekOfDay, reviewWindowOfWeek, weekPeriod } from '../lib/review-week.mjs';
-import { datasetPath } from '../lib/datasets.mjs';
-import { readDatasetIf, readLatest } from '../lib/dataset-io.mjs';
+import { datasetFiles, datasetPath } from '../lib/datasets.mjs';
+import { readDataset, readDatasetIf, readLatest } from '../lib/dataset-io.mjs';
 import { renderSeoBuildSection } from '../lib/seo-build-summary.mjs';
-import { qualificationShortLabel } from '../lib/qualification-names.mjs';
+import { qualificationRank, qualificationShortLabel } from '../lib/qualification-names.mjs';
 import { loadRegistry } from '../lib/qualification-registry.mjs';
 import { loadMonthReceipts } from '../lib/net-receipts-ledger.mjs';
 import { shiftMonth } from '../lib/net-receipts.mjs';
@@ -44,6 +44,8 @@ import { loadSearchMonitor, scopeLabeler } from '../lib/search-monitor-io.mjs';
 import { renderSearchReviewSection, SEARCH_SECTION } from '../lib/search-review-section.mjs';
 import { lastChangeOfPage } from '../lib/page-last-change.mjs';
 import { renderCoverageSection, renderSnsInflowSection, renderYoutubeWeekSection } from '../lib/weekly-draft-sections.mjs';
+import { youtubePublications } from '../lib/registry-youtube-view.mjs';
+import { pickYoutubeWeek, renderYoutubeResultsSection, YOUTUBE_SECTION } from '../lib/youtube-week-results.mjs';
 
 const TAG = '[weekly-review-draft]';
 const args = parseCliArgs({ week: { type: 'string' }, print: { type: 'boolean' }, check: { type: 'boolean' } });
@@ -194,6 +196,19 @@ const sns = tryRead(() => readDatasetIf(REPO_ROOT, 'business.weekly', { values: 
 md.push(...(sns.error ? unreadable('SNS 流入', sns.error) : renderSnsInflowSection(sns.value, { windowWeek, file: snsFile })));
 const yt = tryRead(() => loadContentRegistry(REPO_ROOT).publications);
 md.push(...(yt.error ? unreadable('YouTube の公開', yt.error) : renderYoutubeWeekSection(yt.value, period)));
+const ytResults = tryRead(() => {
+  const dates = datasetFiles(REPO_ROOT, 'youtube.analytics').map((f) => /(\d{4}-\d{2}-\d{2})\.json$/.exec(f)[1]);
+  const at = (date) => (date ? { date, record: readDataset(REPO_ROOT, 'youtube.analytics', { values: { date } }) } : null);
+  const { current, previous } = pickYoutubeWeek(dates, period);
+  const titles = new Map(youtubePublications(REPO_ROOT).map((p) => [p.id, p.title]));
+  return renderYoutubeResultsSection(at(current), at(previous), {
+    latestDate: dates[0] ?? null,
+    labelOf: (exam) => qualificationShortLabel(REGISTRY, exam) ?? exam,
+    rank: (exam) => qualificationRank(REGISTRY, exam),
+    titleOf: (id) => titles.get(id) ?? null,
+  });
+});
+md.push(...(ytResults.error ? unreadable(YOUTUBE_SECTION, ytResults.error) : ytResults.value));
 const coverageFile = datasetPath('analysis.monetization-report');
 const coverage = tryRead(() => ({ report: readDatasetIf(REPO_ROOT, 'analysis.monetization-report'), trafficEnd: readLatest(REPO_ROOT, 'analysis.monetization-coverage')?.data?.meta?.trafficWindow?.end ?? null }));
 md.push(...(coverage.error ? unreadable('収益カバレッジ ダッシュボード', coverage.error) : renderCoverageSection(coverage.value.report, { file: coverageFile, trafficEnd: coverage.value.trafficEnd, windowEnd: windowPeriod.endDate })));
