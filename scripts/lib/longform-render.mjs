@@ -53,8 +53,13 @@ function assTime(sec) {
  * @param {Array} scenes storyboard.scenes
  * @param {number[]} [durations] 各 scene の実尺（wav 実測）。省略時は storyboard の end-start
  */
-/** subtitleVersion 1 は 2026-11-11 より前の字幕の区切り（render-manifest の integrity.subtitleVersion が無い描画） */
-export const SUBTITLE_VERSION = 2;
+/**
+ * subtitleVersion 1 は 2026-11-11 より前の字幕の区切り（render-manifest の integrity.subtitleVersion が無い描画）。
+ * 2 は考える間の秒数をどの画面でも一問一答の位置（COUNTDOWN_POS）に描いた。生成画像の図や文字に重なった（2026-12-27）
+ */
+export const SUBTITLE_VERSION = 3;
+/** 一問一答（kind: 'quiz'）以外の画面で秒数を描く位置。考える間は字幕が出ないので、画像が空けている字幕の帯（下端 13%）に置く */
+const BAND_COUNTDOWN = { x: 960, y: 1008, size: 120 };
 export function buildLongformAss(scenes, durations, { subtitleVersion = SUBTITLE_VERSION } = {}) {
   const header = `[Script Info]
 ScriptType: v4.00+
@@ -90,9 +95,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text`
       lines.push(`Dialogue: 0,${assTime(chunkStart)},${assTime(chunkEnd)},Default,,0,0,${marginV},,${text}`);
       chunkStart = chunkEnd;
     });
+    const countdown = subtitleVersion >= 3 && scene.visual?.kind !== 'quiz' ? BAND_COUNTDOWN : { ...COUNTDOWN_POS, size: 190 };
     for (let left = think; left >= 1; left--) {
       const from = t + dur - left;
-      lines.push(`Dialogue: 1,${assTime(from)},${assTime(from + 1)},Default,,0,0,0,,{\\an5\\pos(${COUNTDOWN_POS.x},${COUNTDOWN_POS.y})\\fs190\\1c&H553515&\\bord0\\shad0}${left}`);
+      lines.push(`Dialogue: 1,${assTime(from)},${assTime(from + 1)},Default,,0,0,0,,{\\an5\\pos(${countdown.x},${countdown.y})\\fs${countdown.size}\\1c&H553515&\\bord0\\shad0}${left}`);
     }
     t += dur;
   });
