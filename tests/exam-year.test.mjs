@@ -1,7 +1,7 @@
 // 過去問の年度コードの表示と並べ順（src/lib/exam-year.mjs）。資格トップの表がゼロ埋めのまま「令和07年度」と出ていた（2026-11-17）。
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { examYearLabel, examYearRank, compareExamYearDesc, examYearIn, parseExamYear } from '../src/lib/exam-year.mjs';
+import { examYearLabel, examYearRank, compareExamYearDesc, examYearIn, examYearInQuery, parseExamYear } from '../src/lib/exam-year.mjs';
 
 test('表示: ゼロ埋めを外し、令和 1 年は元年', () => {
   assert.equal(examYearLabel('r07'), '令和7年度');
@@ -21,4 +21,8 @@ test('slug の中の年度コード', () => {
   assert.equal(examYearIn('civil-construction-1-primary-r07-a'), 'r07');
   assert.equal(examYearIn('pe-first-stage-h30'), 'h30');
   assert.equal(examYearIn('civil-construction-1-textbook-ch03'), null);
+});
+
+test('年度の書き方を過去問のページの印にそろえ、年度でない語は拾わない', () => {
+  for (const [q, want] of [['行政書士 過去問 令和6年度', 'R6'], ['令和元年', 'R1'], ['平成30年度 土木', 'H30'], ['技術士 R7', 'R7'], ['h30 過去問', 'H30'], ['土木', null], ['RC造', null], ['H形鋼 12', null], ['3年', null]]) assert.equal(examYearInQuery(q), want);
 });

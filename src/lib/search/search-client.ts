@@ -1,7 +1,8 @@
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
+import { examYearInQuery } from '@/lib/exam-year.mjs';
 import type { ThumbTile } from '@/lib/thumb-tile';
 import { trimExcerpt } from './excerpt';
-import { examYearInQuery, expandAbbreviations } from './query-alias';
+import { expandAbbreviations } from './query-alias';
 
 /**
  * Pagefind ベースのクライアントサイド検索クライアント
