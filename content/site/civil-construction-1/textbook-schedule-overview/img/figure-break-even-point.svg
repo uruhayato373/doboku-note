@@ -47,7 +47,7 @@
   <circle cx="210" cy="160" r="6" fill="#2e6da4"/>
 
   <!-- 領域ラベル -->
-  <text class="f" x="115" y="232" text-anchor="middle" font-size="11" font-weight="bold" fill="#b22234">損失</text>
+  <text class="f" x="115" y="232" text-anchor="middle" font-size="11" font-weight="bold" fill="#b22234" paint-order="stroke" stroke="#f8d7da" stroke-width="5" stroke-linejoin="round">損失</text>
   <text class="f" x="306" y="100" text-anchor="middle" font-size="11" font-weight="bold" fill="#3a7d44">利益</text>
 
   <!-- 採算速度の領域 -->

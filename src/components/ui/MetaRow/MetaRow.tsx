@@ -43,12 +43,12 @@ export default function MetaRow({
   return (
     <div className="mt-8 pt-4 border-t border-(--rule-soft) flex items-center gap-3 flex-wrap">
       {showTags && (
-        <div className="flex gap-2 flex-wrap">
+        <div className="flex flex-wrap gap-x-2 sm:gap-y-2">
           {visibleTags.map((tag) => (
             <Link
               key={tag}
               href={getTopicPathForTag(tag) ?? `/search?q=${encodeURIComponent(tag)}`}
-              className="focus-ring group"
+              className="focus-ring group inline-flex items-center max-sm:min-h-11"
             >
               <Pill variant="tag" className="transition-colors group-hover:bg-(--accent) group-hover:text-(--paper)">#{tag}</Pill>
             </Link>

@@ -1,5 +1,6 @@
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
 import type { ThumbTile } from '@/lib/thumb-tile';
+import { trimExcerpt } from './excerpt';
 import { expandAbbreviations } from './query-alias';
 
 /**
@@ -99,14 +100,15 @@ function toEntry(data: PagefindData): SearchIndexEntry {
   const url = new URL(data.url, SITE_ORIGIN);
   const path = (url.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/\/$/, '') || '/') + url.hash;
   const tile = toTile(data.meta.tile);
+  const excerpt = trimExcerpt(data.excerpt);
   return {
     id: path.replace(/^\//, ""),
     title: data.meta.title ?? "",
-    description: stripMark(data.excerpt),
+    description: stripMark(excerpt),
     path,
     category: categoryFromPath(path),
     tags: [],
-    excerpt: data.excerpt,
+    excerpt,
     ...(tile ? { tile } : {}),
   };
 }

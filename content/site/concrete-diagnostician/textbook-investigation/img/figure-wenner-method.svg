@@ -48,7 +48,7 @@
   <line class="line-dash" x1="236" y1="174" x2="304" y2="174" />
   <rect class="box" x="40" y="186" width="320" height="110" rx="4" />
   <path d="M70,186 A120,80 0 0 0 310,186" fill="none" stroke="#2e6da4" stroke-width="1.5" stroke-dasharray="4 3" />
-  <text class="t-label" x="56" y="210">コンクリート</text>
+  <text class="t-label" x="56" y="210" paint-order="stroke" stroke="#f5f5f5" stroke-width="5" stroke-linejoin="round">コンクリート</text>
   <text class="t-desc" x="200" y="246" text-anchor="middle">電流の流れる範囲</text>
   <text class="t-axis" x="82" y="124">外側＝電流</text>
   <text class="t-axis" x="242" y="124">内側＝電位差</text>

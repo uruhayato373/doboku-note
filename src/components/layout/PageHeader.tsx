@@ -9,6 +9,7 @@
  * - `inline` : 帯なし。content rail やカラムの内側に置く（terms 等）。
  */
 
+import TitleText from '@/components/ui/TitleText/TitleText';
 import type { ReactNode } from 'react';
 import Breadcrumb, { type Crumb } from '@/components/ui/Breadcrumb/Breadcrumb';
 import SectionBlock from './SectionBlock';
@@ -57,7 +58,7 @@ function HeaderStack({
         className={`font-serif font-black text-(--ink) tracking-[0.01em] text-balance [word-break:auto-phrase] ${TITLE_SIZES[titleSize]}`}
         style={{ fontFeatureSettings: '"palt" 1' }}
       >
-        {title}
+        <TitleText>{title}</TitleText>
       </h1>
       {lead && (
         <p className="mt-3 text-px-15 sm:text-px-16 text-(--ink-body) leading-[1.9] text-pretty max-w-[62ch]">

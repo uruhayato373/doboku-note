@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { stripMarkdown } from '../scripts/lib/quiz-markdown.mjs';
+import { renderQuizMarkdown, stripMarkdown } from '../scripts/lib/quiz-markdown.mjs';
 
 test('数式の不等号の後ろの本文を消さない', () => {
   assert.equal(stripMarkdown('管断面積（$A_1 < A_2$）と管径（$D_1 < D_2$）とする。<br/>図の > 印'), '管断面積（A_1 < A_2）と管径（D_1 < D_2）とする。 図の > 印');
@@ -19,4 +19,12 @@ test('1級土木の解説: 試験のポイント・リンク・数式・図を�
   assert.doesNotMatch(r.html, /ExamPoint|\$/);
   assert.match(richFields('図 <img src="/posts/a.svg" width={500} />').html, /width="500"/);
   assert.deepEqual(richFields('そのままの文'), { text: 'そのままの文' });
+});
+
+test('記事に枠つきで書いた空欄（［ア］・［　］）も、演習では空白で書いた空欄と同じ枠になる', () => {
+  const html = renderQuizMarkdown('次の記述の、［　］に入る語句はどれか。\n\n標準化は［ア］である。', { blanks: true });
+  assert.match(html, /の、<span class="quiz-blank">\u3000<\/span>に入る/);
+  assert.match(html, /は<span class="quiz-blank">ア<\/span>である/);
+  assert.doesNotMatch(html, /［/);
+  assert.match(renderQuizMarkdown('［ア］である。'), /［ア］/, '問題文以外（解説など）では変えない');
 });

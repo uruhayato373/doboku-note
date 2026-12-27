@@ -44,7 +44,6 @@
   <circle class="box-d" cx="55" cy="110" r="5"/>
   <circle class="box-d" cx="345" cy="110" r="5"/>
 
-  <text class="t-desc" x="200" y="134" text-anchor="middle">●＝列車見張員（軌道の両端付近に配置し列車接近を監視）</text>
 
   <line class="link" x1="112" y1="148" x2="150" y2="118"/>
   <rect class="box-b" x="35" y="148" width="155" height="44" rx="6"/>
@@ -80,4 +79,5 @@
   <text class="t-desc" x="35" y="440">列車見張員の担当範囲：前後50m程度</text>
   <text class="t-desc" x="35" y="458">大型機械の留置：建築限界の外方1m以上</text>
   <text class="t-desc" x="35" y="476">精密作業の照度：150ルクス以上</text>
+  <text class="t-desc" x="200" y="134" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">●＝列車見張員（軌道の両端付近に配置し列車接近を監視）</text>
 </svg>

@@ -224,6 +224,7 @@ export default function Header({ practice = false }: { readonly practice?: boole
   return (
     <>
       <header
+        data-pagefind-ignore
         data-site-header
         className={`${adGuard('header')} bg-(--paper) border-b border-(--rule-soft) transition-colors duration-300`}
       >

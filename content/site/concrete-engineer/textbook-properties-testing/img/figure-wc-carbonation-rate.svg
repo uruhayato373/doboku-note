@@ -42,7 +42,7 @@
 <line class="line-dash" x1="190" y1="194" x2="190" y2="290"/>
 <path class="line-main" d="M90,242 C130,230 160,212 190,194 C240,164 290,140 340,117"/>
 <circle cx="190" cy="194" r="4" fill="#2e6da4"/>
-<text class="t-label" x="198" y="186">基準（W/C60%＝1.0）</text>
+<text class="t-label" x="198" y="186" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">基準（W/C60%＝1.0）</text>
 <text class="t-warn" x="330" y="104" text-anchor="end">中性化が進みやすい</text>
 <text class="t-label" x="100" y="272">中性化が遅い</text>
 <rect class="box-w" x="20" y="348" width="360" height="80" rx="6"/>

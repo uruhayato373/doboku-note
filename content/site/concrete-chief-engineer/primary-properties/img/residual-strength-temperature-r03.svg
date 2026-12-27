@@ -27,7 +27,7 @@
   <path class="line-main" d="M50,90 L120,90 L330,200" />
   <circle cx="120" cy="90" r="3" fill="#2e6da4" />
   <circle cx="330" cy="200" r="3" fill="#2e6da4" />
-  <text class="t-label" x="60" y="112">低温域はほぼ低下しない</text>
+  <text class="t-label" x="60" y="112" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">低温域はほぼ低下しない</text>
   <text class="t-label" x="330" y="222" text-anchor="end">温度上昇とともに直線的に低下</text>
   <text class="t-lead" x="20" y="326">読み取り方</text>
   <rect class="box" x="20" y="332" width="360" height="64" rx="6" />

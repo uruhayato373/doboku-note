@@ -638,7 +638,7 @@ function MenuScreen({
         <div className="text-sm text-(--ink-muted) py-6 text-center">読み込み中…</div>
       ) : (
         <div className="grid gap-2.5 grid-cols-2 sm:grid-cols-3">
-          {(data?.years ?? config.placeholderYears ?? []).map((y) => (
+          {[...(data?.years ?? config.placeholderYears ?? [])].reverse().map((y) => (
             <button
               key={y.year}
               type="button"

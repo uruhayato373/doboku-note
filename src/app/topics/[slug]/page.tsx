@@ -136,9 +136,9 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
                   <h3 className="font-serif text-lg font-bold text-(--ink)">{step.label}</h3>
                   <p className="mt-1 text-px-15 leading-[1.8] text-(--ink-body)">{step.summary}</p>
                   {step.docs.length > 0 && (
-                    <ul className="mt-2 space-y-1">
+                    <ul className="mt-2 sm:space-y-1">
                       {step.docs.map((doc) => (
-                        <li key={doc.slug} className="text-px-14"><Link href={getPublicDocPath(doc.slug)} className="focus-ring text-(--accent) hover:underline">{doc.title}</Link></li>
+                        <li key={doc.slug} className="text-px-14"><Link href={getPublicDocPath(doc.slug)} className="focus-ring text-(--accent) hover:underline max-sm:inline-flex max-sm:min-h-11 max-sm:items-center">{doc.title}</Link></li>
                       ))}
                     </ul>
                   )}
