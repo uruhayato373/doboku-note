@@ -50,7 +50,7 @@
   <circle cx="70" cy="79" r="3" fill="#2e6da4" />
   <text class="t-label" x="74" y="69">1.000</text>
   <circle cx="126" cy="89" r="6" fill="#fff3cd" stroke="#b22234" stroke-width="2" />
-  <text class="t-label" x="116" y="93" text-anchor="end">0.998</text>
+  <text class="t-label" x="116" y="93" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">0.998</text>
   <circle cx="182" cy="117" r="3" fill="#2e6da4" />
   <text class="t-label" x="172" y="121" text-anchor="end">0.992</text>
   <circle cx="238" cy="159" r="3" fill="#2e6da4" />

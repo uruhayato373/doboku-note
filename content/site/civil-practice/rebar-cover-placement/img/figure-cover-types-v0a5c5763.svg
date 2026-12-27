@@ -26,7 +26,6 @@
 
   <!-- 鉄筋（円）: 中心 x=150、最外縁 x=122 -->
   <circle cx="150" cy="110" r="28" fill="#ffffff" stroke="#555" stroke-width="2"/>
-  <text class="t-label" x="150" y="114" text-anchor="middle">鉄筋</text>
   <path d="M122,52 V170" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3"/>
   <path d="M150,110 V168" fill="none" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3"/>
 
@@ -63,4 +62,5 @@
 
   <text class="t-label" x="200" y="454" text-anchor="middle">現場では純かぶりで測る（芯かぶりで測ると</text>
   <text class="t-label" x="200" y="472" text-anchor="middle">実際より大きい値が出て誤判定しやすい）</text>
+  <text class="t-label" x="150" y="114" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">鉄筋</text>
 </svg>

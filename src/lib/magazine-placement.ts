@@ -627,7 +627,9 @@ function resolvePlacementRaw(
   //      page.tsx 側で note 有料教材まとめ /links へ誘導するバナーを出す（2026-05-29 改修）。
   //      inline (モバイル) は従来どおり精読ガイドを維持。
   const isKeywordHub = slug === 'pe-comprehensive-management-keyword-2026' || slug === 'pe-comprehensive-management-keyword-2027';
-  if (docGroup === 'keyword' || isKeywordHub) {
+  // 総監だけに限る。建設部門の用語・論点のページも docGroup は keyword で、総監の教材が 23 ページに出ていた（2026-12-27）。
+  // 建設部門は本文に科目別・必須科目の教材を手で置いている
+  if ((docGroup === 'keyword' && slug.startsWith('pe-comprehensive-management-')) || isKeywordHub) {
     const isHub = isKeywordHub;
     if (isHub) {
       // 受験期最大の入口（GA4 トップ）。**試験後は精読ガイドを先頭**に置く（2026-08-25・DN-0100）。

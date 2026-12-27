@@ -4,6 +4,8 @@ import ContentThumbnail from '@/components/ui/ContentThumbnail';
 import RankMarker from '@/components/ui/RankMarker/RankMarker';
 import NavChevron from '@/components/ui/NavChevron/NavChevron';
 import { bandSupplement } from '@/lib/thumbnail-band';
+import ThumbTile from '@/components/ui/ThumbTile';
+import { thumbKind, tileFor } from '@/lib/thumb-frame';
 import type { CardImage } from '@/lib/site-thumbnail';
 
 type Variant = 'card' | 'rail' | 'feed';
@@ -51,7 +53,8 @@ interface ArticleThumbRowProps {
  * サムネイルの縦横比は self-start で保つ（親 flex の align-items:stretch がサムネを文字の列の高さに引き伸ばす・2026-07-15）。
  */
 export default function ArticleThumbRow({ href, title, caption, image, ctaLabel, variant = 'card', rank, eager = false, headingLevel: Heading = 'h3', eyebrow, meta, framed = false, thumb: thumbSize = 'compact', band = true, chevron = false, data }: ArticleThumbRowProps) {
-  const label = { ...data, ...(image ? { 'data-thumb': image.band ? 'photo' : 'ogp' } : {}), ...(ctaLabel ? { 'data-cta-label': ctaLabel } : {}) };
+  const tile = image && tileFor(image, variant === 'feed' ? 'list' : 'small');
+  const label = { ...data, ...(image ? { 'data-thumb': thumbKind(image, tile) } : {}), ...(ctaLabel ? { 'data-cta-label': ctaLabel } : {}) };
   if (variant === 'feed') {
     const width = thumbSize === 'wide' ? 'w-[128px] sm:w-[188px] md:w-[204px]' : 'w-[124px] sm:w-[168px]';
     // 260px 以下（400% 拡大など）は画像を上に積む。横に並べると題名と日付の幅が足りず横にはみ出す
@@ -62,7 +65,7 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
           ? `focus-ring nav-tile nav-chevron-host group gap-3 p-3 max-[260px]:flex-wrap sm:gap-4 sm:p-4 ${chevron ? 'items-center' : 'items-start'}`
           : 'focus-ring group flex gap-3 py-4 max-[260px]:flex-wrap sm:gap-4'}>
           {image && <div data-thumb-frame="" className={`relative aspect-1200/630 ${width} shrink-0 max-[260px]:w-full self-start overflow-hidden ${framed ? 'rounded-[8px]' : 'border border-(--rule-soft)'} bg-(--bg)`}>
-            <ContentThumbnail src={image.src} fallback={image.fallback} band={band ? image.band : null} eager={eager} sizes={sizes} />
+            {tile ? <ThumbTile tile={tile} /> : <ContentThumbnail src={image.src} fallback={image.fallback} band={band ? image.band : null} eager={eager} sizes={sizes} />}
           </div>}
           <div className="flex min-w-0 flex-1 gap-2.5">
             {rank != null && <RankMarker rank={rank} />}
@@ -83,7 +86,7 @@ export default function ArticleThumbRow({ href, title, caption, image, ctaLabel,
   // 96px の小型枠は帯を描かない（DN-1514・帯の末尾が切れていた）。帯にしか無い識別の語は題名の隣に補う
   const thumbnail = image && (
     <span data-thumb-frame="" className="block aspect-1200/630 w-24 shrink-0 self-start overflow-hidden rounded-card-inline bg-(--bg)">
-      <ContentThumbnail src={image.src} fallback={image.fallback} band={image.band} frame="small" sizes="96px" />
+      {tile ? <ThumbTile tile={tile} /> : <ContentThumbnail src={image.src} fallback={image.fallback} band={image.band} frame="small" sizes="96px" />}
     </span>
   );
   const extra = bandSupplement(title, image?.band);

@@ -40,7 +40,7 @@
 
   <!-- ②割線弾性係数：原点から応力点Pを結ぶ直線 -->
   <line class="ln-sec" x1="60" y1="280" x2="172" y2="130"/>
-  <text class="t-num" x="100" y="222" fill="#d4a017">②</text>
+  <text class="t-num" x="100" y="222" fill="#d4a017" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">②</text>
 
   <!-- ③接線弾性係数：応力点Pにおける接線 -->
   <line class="ln-tan" x1="99" y1="164" x2="244" y2="96"/>

@@ -1,6 +1,7 @@
 import config from '../../config/site-thumbnails.json';
 import tokens from '../../scripts/assets/design-tokens/note-cover-tokens.json';
 import categories from '@/config/categories.json';
+import { thumbTileOf, type ThumbTile, type TileDoc } from '@/lib/thumb-tile';
 import { getOgpDisplayUrl, getPostAssetDisplayUrl } from '@/lib/r2-image-loader';
 
 interface SiteThumbnail {
@@ -12,10 +13,7 @@ interface SiteThumbnail {
   readonly color: string;
 }
 
-interface ThumbnailDoc {
-  readonly slug: string;
-  readonly category?: string;
-}
+type ThumbnailDoc = TileDoc;
 
 interface PageThumbnail { readonly text: string; readonly short?: string; readonly version?: string }
 
@@ -44,16 +42,30 @@ function getSiteThumbnail(doc: ThumbnailDoc): SiteThumbnail | null {
   return { src: `${getPostAssetDisplayUrl(`${category}/${key}/${config.imageFile}`)}?v=${page.version}`, text: page.text, ...(page.short ? { short: page.short } : {}), color };
 }
 
-/** カードに出す画像。写真サムネイルがあればそれ（帯つき）、無ければ OGP の縮小。client へ渡すときはこの形で渡す（台帳を client に読ませない） */
+/**
+ * カードに出す画像。記事の意味から描くタイル（年度・比較・合格率・段階・用語の節など）→ 写真（帯つき）→ OGP の縮小、の順。
+ * client へ渡すときはこの形で渡す（台帳を client に読ませない）
+ */
 export interface CardImage {
   readonly src: string;
   readonly band: SiteThumbnail | null;
   /** 写真が読めなかったときの代わり（記事の OGP）。写真でないカードは src と同じなので持たない */
   readonly fallback?: string | undefined;
+  /** 意味タイル。小型（96px）と一覧（124〜204px）の枠で画像の代わりに描く。上に画像を置く大きなカードは写真があれば写真 */
+  readonly tile?: ThumbTile;
+  /** 小型の枠だけでタイルを使う（法令。一覧の枠は対象分野の写真と名前の帯が読める） */
+  readonly tileSmallOnly?: true;
 }
 
 export function getCardImage(doc: ThumbnailDoc): CardImage {
   const band = getSiteThumbnail(doc);
   const ogp = getOgpDisplayUrl(doc.slug);
-  return band ? { src: band.src, band, fallback: ogp } : { src: ogp, band: null };
+  const tile = thumbTileOf(doc, bandColor(doc.category ?? '') ?? commonColor ?? '#475569');
+  // 写真のある実務の記事は、工程や場所が分かる写真を優先する（タイルは写真の無い記事の代わり）
+  const useTile = tile && !(band && doc.category === 'civil-practice');
+  return {
+    ...(band ? { src: band.src, band, fallback: ogp } : { src: ogp, band: null }),
+    ...(useTile ? { tile } : {}),
+    ...(useTile && band && tile.kind === 'law' ? { tileSmallOnly: true as const } : {}),
+  };
 }

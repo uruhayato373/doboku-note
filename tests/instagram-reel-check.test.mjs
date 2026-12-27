@@ -40,8 +40,21 @@ test('--media は動画の欠落・解像度・尺を見る', (t) => {
 
 test('公開済み・予約済みの作品の再投稿待ち、二重の待ち、証拠の無い投稿済みを止める', () => {
   const rows = [reel(), reel({ id: 'p', status: 'published' }), reel({ id: 'q', status: 'scheduled' })];
-  const q = (folder, post) => ({ folder, post: { status: 'queued', posted: null, ...post } });
+  const q = (folder, post) => ({ folder, post: { status: 'queued', plannedAt: '2027-01-19T20:30:00+09:00', posted: null, ...post } });
   assert.deepEqual(checkMuseQueue([q('1', { registryId: 'x/a/instagram.reel' }), q('2', { registryId: null }), q('3', { status: 'posted', posted: { at: 'a', permalink: 'u' } })], rows), []);
   const errors = checkMuseQueue([q('1', { registryId: 'p' }), q('2', { registryId: 'q' }), q('3', { registryId: 'x/a/instagram.reel' }), q('4', { registryId: 'x/a/instagram.reel' }), q('5', { status: 'posted' }), q('6', { registryId: 'none' })], rows);
   assert.equal(errors.length, 5);
+});
+
+test('保管（stock）は日時を持たず、素材がそろったものだけ。日時を付けるのは投稿待ち（queued）にするとき', () => {
+  const rows = [reel(), reel({ id: 'p', status: 'published' })];
+  const files = [{ name: '00-cover.jpg' }];
+  const s = (folder, post) => ({ folder, post: { status: 'stock', plannedAt: null, media: { files }, posted: null, registryId: null, ...post } });
+  assert.deepEqual(checkMuseQueue([s('a', { registryId: 'x/a/instagram.reel' }), s('b', {})], rows), []);
+  assert.match(checkMuseQueue([s('a', { plannedAt: '2027-01-19T20:30:00+09:00' })], rows)[0], /stock なのに plannedAt/);
+  assert.match(checkMuseQueue([s('a', { media: { files: [] } })], rows)[0], /素材が無い/);
+  assert.match(checkMuseQueue([s('a', { registryId: 'p' })], rows)[0], /保管にしている/);
+  assert.match(checkMuseQueue([s('a', { status: 'queued' })], rows)[0], /queued なのに plannedAt が無い/);
+  assert.match(checkMuseQueue([s('a', { registryId: 'x/a/instagram.reel' }), s('b', { status: 'queued', plannedAt: '2027-01-19T20:30:00+09:00', registryId: 'x/a/instagram.reel' })], rows)[0], /同じ公開 ID/);
+  assert.match(checkMuseQueue([s('a', { status: 'draft' })], rows)[0], /stock・queued・posted でない/);
 });

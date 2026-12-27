@@ -34,7 +34,7 @@ export function SearchResults({
   if (isLoading) {
     return (
       <div className="flex justify-center items-center py-12">
-        <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-(--accent)"></div>
+        <div aria-hidden="true" className="h-8 w-8 animate-spin rounded-full border-b-2 border-(--accent) motion-reduce:animate-none"></div>
       </div>
     );
   }
@@ -65,7 +65,7 @@ export function SearchResults({
   if (results.posts.length === 0) {
     const elsewhere = categoryLabel ? results.totalAll : 0;
     return (
-      <div className="py-12 text-center" role="status">
+      <div className="py-12 text-center">
         <p className="mb-2 text-(--ink-body)">
           {categoryLabel ? `「${categoryLabel}」の中に、` : ""}「{query}」に一致する記事が見つかりませんでした
         </p>
@@ -102,7 +102,7 @@ export function SearchResults({
             framed
             href={post.path}
             title={post.title}
-            image={images[post.path.replace(/\/$/, "")]}
+            image={images[post.path.replace(/\/$/, "")] ?? (post.tile && { src: "", band: null, tile: post.tile })}
             eyebrow={`${getCategoryLabel(post.category)} · ${docKindLabelFromPath(post.path, post.category)}`}
             caption={post.excerpt && <span className="[&_mark]:rounded-card-inline [&_mark]:bg-yellow-200 [&_mark]:px-0.5 dark:[&_mark]:bg-yellow-800/60 dark:[&_mark]:text-warn" dangerouslySetInnerHTML={{ __html: post.excerpt }} />}
             meta={post.tags && post.tags.length > 0 && (

@@ -1,8 +1,10 @@
 'use client';
 
-import { useDeferredValue, useMemo, useState, type ReactNode } from 'react';
+import { useCallback, useDeferredValue, useMemo, useState, type ReactNode } from 'react';
 import { CHECK_ITEMS, MAX_DRAFT_LENGTH, SAMPLES, countChanges, diffClauses } from '@/lib/answer-rewrite.mjs';
 import { countAnswerChars } from '@/lib/keiken-charcount.mjs';
+import DraftForm from '@/components/ui/DraftForm/DraftForm';
+import { useClearOnRestore } from '@/hooks/useClearOnRestore';
 import Button from '@/components/ui/Button/Button';
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolSources, toolChoiceClass } from '@/components/tools/ToolParts';
 
@@ -25,6 +27,7 @@ export default function AnswerRewriteClient({ experienceMax, related }: { experi
   const [drafts, setDrafts] = useState<Record<Mode, Drafts>>({ essay: EMPTY, experience: EMPTY });
   const [checks, setChecks] = useState<Record<string, boolean>>({});
   const [status, setStatus] = useState('');
+  useClearOnRestore(useCallback(() => { setDrafts({ essay: EMPTY, experience: EMPTY }); setChecks({}); setStatus(''); }, []));
   const draft = drafts[mode];
   const deferred = useDeferredValue(draft);
   const parts = useMemo(() => diffClauses(deferred.before, deferred.after), [deferred]);
@@ -49,7 +52,7 @@ export default function AnswerRewriteClient({ experienceMax, related }: { experi
           <Button variant="secondary" onClick={() => { setDraft(EMPTY); clearChecks(); setStatus('本文と点検を消しました。'); }}>消去</Button>
         </div>
         <p role="status" className="mt-2 text-sm text-(--ink-body)">{status}</p>
-        <div className="mt-3 grid gap-4 md:grid-cols-2">
+        <DraftForm className="mt-3 grid gap-4 md:grid-cols-2">
           {VERSIONS.map((v) => (
             <div key={v.id}>
               <label htmlFor={`draft-${v.id}`} className={`${TOOL_LABEL} mb-2`}>{v.label}</label>
@@ -70,7 +73,7 @@ export default function AnswerRewriteClient({ experienceMax, related }: { experi
               </p>
             </div>
           ))}
-        </div>
+        </DraftForm>
       </ToolPanel>
 
       <ToolPanel spaced>

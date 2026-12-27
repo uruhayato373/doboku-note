@@ -324,7 +324,8 @@ test('nextStage: 工程を飛ばさない', () => {
     [{ status: 'qa_passed', standard: true, rendered: false, qa: 'passed' }, 'render'],
     [{ status: 'qa_passed', standard: true, rendered: true, qa: 'passed', review: 'none' }, 'review'],
     [{ status: 'qa_passed', standard: true, rendered: true, qa: 'passed', review: 'fail' }, 'review-failed'],
-    [{ status: 'qa_passed', standard: true, rendered: true, qa: 'passed', review: 'pass' }, 'ready-for-approval'],
+    [{ status: 'qa_passed', standard: true, rendered: true, qa: 'passed', review: 'pass', released: true }, 'ready-for-approval'],
+    [{ status: 'qa_passed', standard: true, rendered: true, qa: 'passed', review: 'pass', released: false }, 'stock'],
   ];
   for (const [facts, stage] of cases) assert.equal(nextStage(facts), stage, JSON.stringify(facts));
 });
@@ -356,10 +357,12 @@ test('関門: 1 項目でも欠けたら通さず、検査していない音声�
   const policy = { enabled: true, scope: { channel: 'youtube', format: 'longform' }, minQaAvg: 2, maxBlocks: 0, minLeadHours: 24, audio: { minSimilarity: 0.6, minMaxVolumeDb: -12, maxMaxVolumeDb: -0.1, maxDurationGapSec: 3 } };
   const now = Date.parse('2026-11-05T00:00:00Z');
   const pub = { channel: 'youtube', format: 'longform', publishAt: '2026-11-07T11:30:00Z' };
-  const good = { pub, planProblems: [], standard: true, aiBlocked: [], renderVerified: true, qa: { avg: 2.5, blocks: 0 }, review: 'pass', funnelOk: true, audioProblems: [] };
+  const good = { pub, released: true, planProblems: [], standard: true, aiBlocked: [], renderVerified: true, qa: { avg: 2.5, blocks: 0 }, review: 'pass', funnelOk: true, audioProblems: [] };
   assert.equal(evaluateGate(good, policy, now).ok, true);
   assert.equal(evaluateGate({ ...good, audioProblems: audioProblems(undefined, 'a', policy) }, policy, now).ok, false);
   assert.equal(evaluateGate({ ...good, review: 'none' }, policy, now).ok, false);
+  // 運営者が出すと決めていない作品は、ほかが全部そろっていても承認しない（2026-12-27）
+  assert.equal(evaluateGate({ ...good, released: false }, policy, now).ok, false);
   assert.equal(evaluateGate({ ...good, planProblems: ['計画にない動画: x'] }, policy, now).ok, false);
   assert.equal(evaluateGate({ ...good, planProblems: undefined }, policy, now).ok, false);
   assert.equal(evaluateGate({ ...good, funnelOk: false }, policy, now).ok, false);

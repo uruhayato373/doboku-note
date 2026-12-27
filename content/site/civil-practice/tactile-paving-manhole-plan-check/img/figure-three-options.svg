@@ -21,7 +21,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <circle class="r" cx="200" cy="150" r="18"/>
 <rect class="w" x="30" y="108" width="340" height="20" rx="0"/>
 <line class="d" x1="30" y1="150" x2="370" y2="150"/>
-<text class="s" x="378" y="154" text-anchor="end">元</text>
+<text class="s" x="378" y="154" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">元</text>
 <text class="b" x="20" y="210" text-anchor="start">案2 蓋の上に敷く</text>
 <text class="s" x="20" y="228" text-anchor="start">蓋の構造と点検時の扱いを確認</text>
 <circle class="g" cx="200" cy="262" r="26"/>

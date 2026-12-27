@@ -27,6 +27,36 @@
       }
     },
     {
+      "id": "c1-genba-audit-records",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-audit-records"
+    },
+    {
+      "id": "c1-genba-formwork",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-formwork"
+    },
+    {
+      "id": "c1-genba-hydration",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-hydration"
+    },
+    {
+      "id": "c1-genba-inspector",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-inspector"
+    },
+    {
+      "id": "c1-genba-rating",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-rating"
+    },
+    {
+      "id": "c1-genba-rebar-cover",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-rebar-cover"
+    },
+    {
       "id": "c1-ichiji-derujun-tokuten",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-derujun-tokuten",
@@ -36,6 +66,19 @@
         "at": "2026-12-26",
         "by": "Claude Code video-content-qa",
         "inputSha256": "19f0b415a3dea1a8407638f9e7923881d23699bf9fa1fade79c06afcf55cf027"
+      }
+    },
+    {
+      "id": "c1-ichiji-doko-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-doko-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "a65ae92efe114ce7b878b23dffa68ba16e8cac828aafebb702393b8db8897cf4"
       }
     },
     {

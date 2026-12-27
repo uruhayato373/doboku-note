@@ -66,11 +66,14 @@ function sortDocs(docs: DocMeta[], group: DocGroupKey, category: string) {
         if (orderA !== orderB) return orderA - orderB;
         return (a.title || '').localeCompare(b.title || '', 'ja');
       });
-    } else if (group === 'primary' || group === 'textbook') {
+    } else {
       docs.sort((a, b) => {
+        // 年度のある過去問は新しい年度から（行政書士・情報処理は古い年度が先頭だった・2026-12-27）。同じ年度の中は節の順
+        const byYear = (slugYearRank(b.slug) ?? -1) - (slugYearRank(a.slug) ?? -1);
+        if (byYear !== 0) return byYear;
         const sa = parseFloat((a.section as string | undefined) ?? '99');
         const sb = parseFloat((b.section as string | undefined) ?? '99');
-        return sa - sb;
+        return sa - sb || a.slug.localeCompare(b.slug);
       });
     }
   } else if (sort === 'pe-first-stage') {

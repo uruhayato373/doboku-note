@@ -23,8 +23,8 @@
  *   npm run video-factory -- retire-superseded --pub <旧通常動画の公開 ID>    改訂版が予約・公開へ進んだ旧行（まだ非公開）を方針で superseded として止める
  *   npm run video-factory -- unapprove --pack <exam>/<work>              予約へ進んでいない承認を外し、wire で日時を付け直せるようにする
  *   npm run video-factory -- produce --pack <exam>/<work>                採用・音声・動画・AI 台帳を続けて回す
- *   npm run video-factory -- finish --packs <a,b>                        音声照合・方針の承認・コミットを 1 本ずつ回す
- *   npm run video-factory -- schedule --packs <a,b>                      在庫へ空き枠を入れ、関門を通し直す
+ *   npm run video-factory -- finish --packs <a,b>                        音声照合・関門・コミットを 1 本ずつ回す（出すと決めた作品だけ承認まで。ほかは保管）
+ *   npm run video-factory -- schedule --packs <a,b>                      出すと決めた作品へ空き枠を入れ、関門を通し直す
  *   npm run video-factory -- publish --packs <a,b>                       台帳を develop へ出し、転送して予約を流す（要 R2 の環境変数）
  *   npm run video-factory -- cleanup --packs <a,b>                       予約済みの転送用ファイルを消す（要 R2 の環境変数）
  *
@@ -35,12 +35,12 @@
  *
  * npm run video-factory -- preflight|qa-check|save|unapprove --pack <exam>/<work> — 画像の前の無料の検査・台帳の QA が今の原稿で合格か・止まったパックの記録の commit・予約へ進んでいない承認を外す。record-qa は --file <採点 JSON> で平均と件数をコマンドが数え、原稿の digest を付ける。plan --retry <項目|all> で上限の回数を戻す
  */
-import { execFileSync, spawnSync } from 'node:child_process';
+import { execFile, execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
-import { parseArgs } from 'node:util';
+import { parseArgs, promisify } from 'node:util';
 import { canTransition, loadRegistry, loadRegistryConfig } from '../lib/content-registry.mjs';
 import { upsertPublications, upsertWorks } from '../lib/content-registry-write.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
@@ -52,12 +52,13 @@ import { ensureVoicevox, readingOf } from '../lib/voicevox-engine.mjs';
 import { approvalState, reviewIsCurrent } from '../lib/media-review.mjs';
 import { recordYoutubeRevisionQa } from '../lib/registry-youtube-revision.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
-import { todayJst } from '../lib/jst-date.mjs';
+import { jstDayOf, todayJst } from '../lib/jst-date.mjs';
 import { applyReadingDict } from '../lib/sns-common/reading-dict.mjs';
 import { stagedRenderWorks } from '../lib/youtube-single-r2.mjs';
 import { assertCleanTree, dispatchAndWatch, pullRebaseResolvingManifest } from '../lib/publish-sync.mjs';
 import { audioProblems, evaluateGate, nextSlot, planProblems, readPolicy, readingRiskTokens, sceneSimilarity, speechSimilarity, supersededRetirement, tokenMisreads } from '../lib/video-publish-gate.mjs';
-import { slotProblems, weekLimit } from '../lib/youtube-longform-audit.mjs';
+import { weekLimit } from '../lib/youtube-longform-audit.mjs';
+import { mayRelease, releaseOf } from '../lib/video-stock.mjs';
 import { loadPlanAudit, loadScriptQueue } from '../lib/youtube-longform-plan.mjs';
 import { loadSiteRoutes, siteArticleUrl } from '../lib/site-links.mjs';
 import { adoptPlan, auditQueue, buildPlan, generatePlan, hydrateAdopted, ledgerVerdicts, nextStage, packDirOf, readPlan, qaInputDigest, qaState, preflightProblems, recordAudit, retryItems, summarize, unapprovedRow } from '../lib/video-factory.mjs';
@@ -103,6 +104,7 @@ function factsOf(reg, pack, reviews, mediaById, staged = null) {
     delivering: Boolean(pub.delivery?.uploadRequestedAt),
     pastPublishAt: Boolean(pub.publishAt) && Date.parse(pub.publishAt) < Date.now(),
     r2Staged: staged?.has(work) ?? false,
+    released: mayRelease(readPolicy(ROOT), pub),
     slotExpired: !pub.publishAt || Date.parse(pub.publishAt) - Date.now() < leadMs,
     pub: pub.id, status: pub.status, standard, plan: readPlan(ROOT, pack) ? summarize(readPlan(ROOT, pack)) : null,
     rendered: video?.provenance?.specSha256 === boardSha,
@@ -135,7 +137,7 @@ async function status() {
   const counts = {};
   for (const r of rows) counts[r.stage] = (counts[r.stage] ?? 0) + 1;
   const checked = rows.filter((r) => r.stage !== 'unregistered').length;
-  // 最上流の「次にどの台本を書くか」。パックがまだ無い企画の行は上の走査に出ないので、年間計画から出す（DN-1069）
+  // 最上流の「次にどの台本を書くか」。パックがまだ無い企画の行は上の走査に出ないので、企画の一覧から出す（DN-1069）
   const { plan, publications } = loadPlanAudit(ROOT);
   const queue = loadScriptQueue(ROOT, plan, publications).filter((r) => !args.exam || r.exam === args.exam);
   if (args.json) { console.log(JSON.stringify({ scanned, checked, counts, rows, scriptQueue: queue }, null, 2)); return; }
@@ -147,8 +149,8 @@ async function status() {
     for (const [id, why] of Object.entries(r.plan?.reasons ?? {})) console.log(`  ${id}: ${why}`);
   }
   const shown = args.all ? queue : queue.slice(0, 5);
-  console.log(`台本待ち ${queue.length} 本（確認期限の近い順${args.all ? '' : `・先頭 ${shown.length} 本。全部は --all`}・期限超過 ${queue.filter((r) => r.overdue).length} 本）`);
-  for (const r of shown) console.log(`${r.state === 'script' ? 'script' : 'fix-script'}\t${r.id}\tready ${r.ready}${r.overdue ? '（超過）' : ''}\t${r.title}`);
+  console.log(`台本待ち ${queue.length} 本（期限のある企画 → 優先度の順${args.all ? '' : `・先頭 ${shown.length} 本。全部は --all`}・期限が近い ${queue.filter((r) => r.overdue).length} 本）`);
+  for (const r of shown) console.log(`${r.state === 'script' ? 'script' : 'fix-script'}\t${r.id}\t${r.priority}${r.deadline ? `・期限 ${r.deadline}${r.overdue ? '（近い）' : ''}` : ''}\t${r.title}`);
 }
 
 async function render() {
@@ -292,15 +294,19 @@ async function audioCheck() {
   // 全編を 1 回で渡すと whisper が途中を飛ばす（2026-11-05 に場面単体では聞き取れた箇所が欠けた）。
   // 一定秒数で切っても文の途中で飛ぶ（同日 takuitsu-keyword が 0.62、場面ごとなら 0.85）ので、文の間で 12 秒以上ごとに切る
   const chunks = join(out, 'audio-chunks');
-  rmSync(chunks, { recursive: true, force: true });
-  mkdirSync(chunks, { recursive: true });
   const pauses = spawnSync('ffmpeg', ['-hide_banner', '-i', abs, '-af', 'silencedetect=noise=-35dB:d=0.25', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
-  const cuts = [];
-  for (const [, end] of pauses.matchAll(/silence_end: ([\d.]+)/g)) if (Number(end) - (cuts.at(-1) ?? 0) >= 12) cuts.push(Number(end));
-  execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', abs, '-ar', '16000', '-ac', '1', '-f', 'segment', '-segment_times', cuts.join(',') || '30', join(chunks, 'part-%03d.wav')]);
-  const wavs = readdirSync(chunks).filter((f) => f.endsWith('.wav')).sort().map((f) => join(chunks, f));
-  execFileSync('whisper-cli', ['-m', model, '-l', policy.audio.language, '-nt', '-otxt', ...wavs.flatMap((f) => ['-f', f])], { stdio: 'ignore' });
-  const heard = wavs.map((f) => readFileSync(`${f}.txt`, 'utf8')).join('。').replace(/\s+/g, '、');
+  const transcribe = async (minSec) => {
+    rmSync(chunks, { recursive: true, force: true });
+    mkdirSync(chunks, { recursive: true });
+    const cuts = [];
+    for (const [, end] of pauses.matchAll(/silence_end: ([\d.]+)/g)) if (Number(end) - (cuts.at(-1) ?? 0) >= minSec) cuts.push(Number(end));
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', abs, '-ar', '16000', '-ac', '1', '-f', 'segment', '-segment_times', cuts.join(',') || '30', join(chunks, 'part-%03d.wav')]);
+    const wavs = readdirSync(chunks).filter((f) => f.endsWith('.wav')).sort().map((f) => join(chunks, f));
+    // 同期で待つと、その間に VOICEVOX が閉じた接続に気付けない
+    await promisify(execFile)('whisper-cli', ['-m', model, '-l', policy.audio.language, '-nt', '-otxt', ...wavs.flatMap((f) => ['-f', f])], { maxBuffer: 64 * 1024 * 1024 });
+    return wavs.map((f) => readFileSync(`${f}.txt`, 'utf8')).join('。').replace(/\s+/g, '、');
+  };
+  const heard = await transcribe(12);
   const board = JSON.parse(readFileSync(join(ROOT, packDirOf(pack), 'storyboard.json'), 'utf8'));
   // 一問一答は画面の文字（〇〇など）と読み上げの表記が違う。描画と同じく speech を優先する
   const narrations = board.scenes.map((s) => s.speech ?? s.narration ?? '');
@@ -317,7 +323,11 @@ async function audioCheck() {
     const heardReading = await readingOf(heard);
     similarity = Number(speechSimilarity(await toReading(expected), heardReading).toFixed(3));
     // 場面ごとの欠落と、数字・英字・ローマ数字の読み（DN-1071）。期待の読みは合成と同じ読み辞書を通す
-    scene = sceneSimilarity(await Promise.all(narrations.map(toReading)), heardReading);
+    const sceneReadings = await Promise.all(narrations.map(toReading));
+    scene = sceneSimilarity(sceneReadings, heardReading);
+    // whisper は文の間で切っても塊の途中を飛ばすことがある（2026-12-27 に 114 場面中 1 場面。単体では全文聞き取れた）。
+    // 基準を割ったときだけ切り方を変えて聞き直す。基準は変えない
+    const retryReading = scene.min < policy.audio.minSceneSimilarity ? await readingOf(await transcribe(6)) : null;
     misreads = [];
     for (const [sceneIndex, text] of narrations.entries()) {
       for (const sentence of text.split(/(?<=[。？！])/).filter((x) => x.trim())) {
@@ -328,6 +338,8 @@ async function audioCheck() {
         misreads.push(...tokenMisreads(items, heardReading));
       }
     }
+    // 数秒かかる計算なので、VOICEVOX への問い合わせがすべて済んでから行う（間に挟むと閉じた接続を使い ECONNRESET で落ちる）
+    if (retryReading) scene = sceneSimilarity(sceneReadings, [heardReading, retryReading]);
   } finally { engine?.kill(); }
   const row = {
     videoSha256: video.sha256, at: new Date().toISOString(), similarity,
@@ -348,15 +360,17 @@ function wire() {
   const reg = loadRegistry(ROOT);
   const pub = targetPub(reg, exam, work);
   const future = reg.publications.filter((p) => p.channel === 'youtube' && p.publishAt && p.status !== 'stopped' && p.id !== pub?.id && Date.parse(p.publishAt) > Date.now());
-  // 空き枠は年間計画の週の上限を守り、計画の目標日より前に置かない。前倒しの期間（cycle.frontLoad）は目標日を待たない
+  // 出すと決めていない作品は保管のまま。公開日時を付けない（改訂版は公開済みの動画の差し替えで、承認の関門が止める）
+  const decided = releaseOf(policy, pack);
+  if (args['publish-at'] && !decided) throw new Error(`${pack}: 出すと決めた作品ではない。台帳 config.video-auto-publish の release.packs に書いてから日時を付ける`);
+  const stock = args.stock || (!decided && !pub?.revisionOf);
+  // 空き枠は年間計画の週の上限を守る。計画の公開日は目安で、待つ日は運営者が決めた notBefore だけ
   const plan = readDataset(ROOT, 'config.channel-annual-plan');
-  const target = pub ? slotProblems(plan, pub).entry?.target ?? null : null;
-  // 前倒しの期間の中か、これから始まる（今日より後に終わる）なら目標日を待たない。始まる前日に 2027 年の目標日へ置いた（2026-11-12）
   const frontLoadAhead = Boolean(plan.cycle.frontLoad && todayJst() <= plan.cycle.frontLoad.to);
   // 付けてあった日時は残す。ただし前倒しの間は、承認の前の行の日時を空き枠から付け直す（目標日に置いた日時が期間の中に残った・2026-11-12）
-  const keep = Date.parse(pub?.publishAt) > Date.now() && !frontLoadAhead;
+  const keep = Date.parse(pub?.publishAt) > Date.now() && !frontLoadAhead && !(decided?.notBefore && jstDayOf(pub.publishAt) < decided.notBefore);
   const publishAt = args['publish-at'] ?? (keep ? pub.publishAt : nextSlot(future.filter((p) => p.format === 'longform').map((p) => p.publishAt), policy.slot, Date.now(), {
-    weekLimit: (monday) => weekLimit(plan.cycle, monday), notBefore: frontLoadAhead ? null : target,
+    weekLimit: (monday) => weekLimit(plan.cycle, monday), notBefore: decided?.notBefore ?? null,
     leadHours: policy.minLeadHours, allTaken: future.map((p) => p.publishAt), dayTotal: policy.maxPublishPerDay,
   }));
   if (pub?.revisionOf) {
@@ -375,13 +389,13 @@ function wire() {
   writeFileSync(file, `${JSON.stringify({
     ...release, channel: { id: channel.id, title: channel.title },
     longform: {
-      ...release.longform, categoryId: release.longform.categoryId ?? '27', publishAt: args.stock ? undefined : publishAt,
+      ...release.longform, categoryId: release.longform.categoryId ?? '27', publishAt: stock ? undefined : publishAt,
       r2Key: `video/render/${work}/video.mp4`, thumbnailR2Key: `video/render/${work}/img/00-cover.png`,
       sha256: mediaById.get(pub.media.video).sha256, thumbnailSha256: mediaById.get(pub.media.cover).sha256,
     },
   }, null, 2)}\n`);
-  upsertPublications(ROOT, 'youtube', exam, [{ ...stripRow(pub), copy: `${packDirOf(pack)}/youtube.json#longform`, publishAt: args.stock ? undefined : publishAt }]);
-  console.log(JSON.stringify({ pub: pub.id, publishAt: args.stock ? null : publishAt }));
+  upsertPublications(ROOT, 'youtube', exam, [{ ...stripRow(pub), copy: `${packDirOf(pack)}/youtube.json#longform`, publishAt: stock ? undefined : publishAt }]);
+  console.log(JSON.stringify({ pub: pub.id, publishAt: stock ? null : publishAt }));
 }
 
 /** 改訂版は予定だけを変える。文面と素材は同じなので、下書きへ戻った行に同じ QA を記録し直す */
@@ -421,7 +435,7 @@ function gateFacts(pack) {
   return {
     policy, reg, mediaById,
     facts: {
-      pub, planProblems: planProblems(ROOT, pub), standard: facts.standard, aiBlocked, renderVerified: verify.status === 0, qa: reg.works.find((w) => w.id === work && w.exam === exam)?.qa, qaStale: facts.qa === 'stale',
+      pub, released: mayRelease(policy, pub), planProblems: planProblems(ROOT, pub), standard: facts.standard, aiBlocked, renderVerified: verify.status === 0, qa: reg.works.find((w) => w.id === work && w.exam === exam)?.qa, qaStale: facts.qa === 'stale',
       review: facts.review, funnelOk: funnel.status === 0, funnelDetail: funnel.status === 0 ? '' : (funnel.stderr || funnel.stdout).trim().split('\n').slice(0, 3).join(' / '),
       audioProblems: audioProblems(readAudio().checks[pub.id], video?.sha256, policy),
     },
@@ -498,14 +512,15 @@ async function produce() {
 function finish() {
   const rows = [];
   for (const pack of requirePacks()) {
-    // 在庫は関門を検査するだけで承認を書かない。日時を決める予約のときに auto-approve する
-    const steps = [['audio-check', '--pack', pack], args.stock ? ['gate', '--pack', pack, '--stock'] : ['auto-approve', '--pack', pack], ['commit', '--pack', pack]];
+    // 保管（出すと決めていない作品）は関門を検査するだけで承認を書かない。日時を決める予約のときに auto-approve する
+    const stock = args.stock || !releaseOf(readPolicy(ROOT), pack);
+    const steps = [['audio-check', '--pack', pack], stock ? ['gate', '--pack', pack, '--stock'] : ['auto-approve', '--pack', pack], ['commit', '--pack', pack]];
     let failed = null;
     for (const step of steps) {
       const r = self(...step);
       if (r.status !== 0) { failed = `${step[0]}: ${(r.stderr || r.stdout).trim().slice(0, 1000)}`; break; }
     }
-    rows.push({ pack, ok: !failed, ...(failed ? { failed } : {}) });
+    rows.push({ pack, ok: !failed, stock, ...(failed ? { failed } : {}) });
   }
   console.log(JSON.stringify(rows, null, 2));
 }

@@ -17,5 +17,19 @@
     "想定工事 完成答案集",
     "8工事×5管理の記入例"
   ],
-  "brand": "doboku-note"
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "civil-construction-1",
+    "kicker": "1級土木施工管理技士 第2次検定",
+    "title": "施工経験記述",
+    "titleSub": "橋梁維持更新編",
+    "badge": [
+      "8工事",
+      "完成答案"
+    ],
+    "redBand": "5管理すべての記入例",
+    "navyBand": "品質・安全・工程・施工計画・環境",
+    "scene": "吊り足場を設けて既設橋の床版と桁を補修している現場",
+    "reference": "scripts/kindle-dist/c-05.jpg"
+  }
 }

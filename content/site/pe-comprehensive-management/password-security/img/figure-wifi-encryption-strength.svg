@@ -68,8 +68,8 @@
 
   <!-- 強度ラベル（左側） -->
   <line class="axis" x1="14" y1="44" x2="14" y2="200"/>
-  <text class="t-axis" x="14" y="56" text-anchor="middle">強</text>
-  <text class="t-axis" x="14" y="195" text-anchor="middle">弱</text>
+  <text class="t-axis" x="14" y="56" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">強</text>
+  <text class="t-axis" x="14" y="195" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">弱</text>
 
   <!-- サマリー -->
   <line stroke="#d7d7d7" stroke-width="1" x1="20" y1="230" x2="380" y2="230"/>

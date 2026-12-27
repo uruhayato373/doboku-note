@@ -11,7 +11,7 @@
  */
 import Link from 'next/link';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
-import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
+import MetaListItem, { META_ROW_LINK } from '@/components/ui/MetaListItem/MetaListItem';
 import PolicyList from '@/components/laws/PolicyList';
 import type { LawPageData } from '@/lib/law-wiring';
 import { topicPath } from '@/lib/route-paths';
@@ -53,10 +53,10 @@ export default function LawPageSections({ data }: { data: LawPageData }) {
           {(['practice', 'exam'] as const).map((area) => docsByArea[area].length > 0 && (
             <div key={area} className="mb-4 last:mb-0">
               <h3 className="mb-2 text-px-15 font-bold text-(--ink)">{area === 'practice' ? '土木施工の実務' : '資格試験'}（{docsByArea[area].length}件）</h3>
-              <ul className="space-y-1.5">
+              <ul className="sm:space-y-1.5">
                 {docsByArea[area].map((doc) => (
                   <li key={doc.slug}>
-                    <Link href={doc.href} className="block group">
+                    <Link href={doc.href} className={META_ROW_LINK}>
                       <MetaListItem title={doc.title} source={doc.categoryLabel} />
                     </Link>
                   </li>

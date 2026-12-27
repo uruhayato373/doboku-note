@@ -1688,6 +1688,35 @@ export const ConfigSiteCtaSurfaces = z
   })
   .strict();
 
+// ---- 買う前に試せる無料の見本（config/material-samples.json・DN-1563） ------------------------------
+
+/** 商品 id の型 → 無料の見本。記事・見出しの実在と販売中の商品の網羅は check-learning-entry が見る */
+export const ConfigMaterialSamples = z
+  .object({
+    schemaVersion: z.literal(1),
+    _doc: text,
+    rules: z
+      .array(
+        z
+          .object({
+            match: text.describe('商品 id の正規表現。上から最初に当たった行を使う'),
+            doc: text.describe('見本を置いた記事の slug'),
+            hash: text.optional().describe('記事の見出しの id'),
+            kind: z.enum(['choice', 'written', 'oral', 'revision', 'figure']),
+            label: text,
+            fit: z.enum(['same', 'example']).describe('same=商品と同じ範囲の問題・解説、example=商品には入っていない練習例'),
+            sample: text.optional().describe('src/lib/practice-samples.ts の ID'),
+          })
+          .strict()
+          .superRefine((r, ctx) => {
+            if (r.hash && r.sample) flag(ctx, ['hash'], '行き先は hash か sample のどちらか一方');
+            try { new RegExp(r.match); } catch { flag(ctx, ['match'], '正規表現として読めない'); }
+          }),
+      )
+      .min(1),
+  })
+  .strict();
+
 // ---- 売上の商品名 → productId の対応表（config/sales-product-map.json） --------------------------
 
 const salesMapEntry = z

@@ -34,10 +34,10 @@
 
   <!-- arrows in -->
   <line x1="97" y1="192" x2="190" y2="220" stroke="#222" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <text x="132" y="196" text-anchor="middle" class="label">B</text>
+  <text x="150" y="193" text-anchor="middle" class="label">B</text>
 
   <line x1="97" y1="278" x2="190" y2="250" stroke="#222" stroke-width="2.5" marker-end="url(#arrow)"/>
-  <text x="132" y="278" text-anchor="middle" class="label">C</text>
+  <text x="150" y="290" text-anchor="middle" class="label">C</text>
 
   <!-- arrow out -->
   <line x1="252" y1="235" x2="322" y2="235" stroke="#222" stroke-width="2.5" marker-end="url(#arrow)"/>

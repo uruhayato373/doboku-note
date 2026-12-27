@@ -61,7 +61,7 @@
   <!-- モデル受け渡し（縦の矢印） -->
   <line class="arrow-em" x1="343" y1="84" x2="343" y2="148" marker-end="url(#ml-arr-em)"/>
   <text class="t-bridge" x="343" y="118" text-anchor="middle">モデル</text>
-  <text class="t-bridge" x="343" y="132" text-anchor="middle">活用</text>
+  <text class="t-bridge" x="343" y="132" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">活用</text>
 
   <!-- 推論プロセス -->
   <text class="t-section" x="200" y="120" text-anchor="middle">推論のプロセス</text>

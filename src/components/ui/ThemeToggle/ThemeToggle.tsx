@@ -20,15 +20,16 @@ export default function ThemeToggle() {
   );
 
   // 読込み前の枠は、読込み後のボタンと同じ大きさにする（PC は文字の行のぶん高い。44px 角の枠だとヘッダーが 20px 伸びて CLS になる）
+  // focus-ring は読込み前から付ける（後から付けると、枠の色が文字色から透明へ変わる 0.2 秒だけ黒い枠が見える）
   if (!mounted) {
     return (
       <button
-        className="flex min-h-11 min-w-11 flex-col items-center justify-center space-y-1 rounded-card-inline px-3 py-2"
+        className="focus-ring flex min-h-11 min-w-11 flex-col items-center justify-center space-y-1 rounded-card-inline px-3 py-2"
         disabled
         aria-label="読み込み中..."
       >
         <span className="block h-5 w-5 animate-pulse rounded-card-inline bg-(--rule-soft)" />
-        <span className="invisible hidden md:block text-xs font-medium" aria-hidden="true">light</span>
+        <span className="invisible hidden md:block text-xs font-medium" aria-hidden="true" data-pagefind-ignore>light</span>
       </button>
     );
   }

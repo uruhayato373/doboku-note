@@ -1,3 +1,4 @@
+import { adGuard } from '@/config/ad-guard';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
 import { questionHeadings } from '@/lib/exam-question-number';
 import { QuestionChipList, isGrouped, type QuestionNextLinks } from './QuestionChips';
@@ -25,7 +26,7 @@ export default function QuestionJumpNav({ headings, older, newer, quiz }: { head
       aria-label="問題番号へ移動"
       data-cta="nav"
       data-cta-label="question-jump"
-      className="mb-6 rounded-card-section border border-(--rule-soft) border-l-4 border-l-(--accent) bg-(--paper) p-3 dark:border-(--rule-soft) dark:border-l-(--accent)"
+      className={`${adGuard('questions')} mb-6 rounded-card-section border border-(--rule-soft) border-l-4 border-l-(--accent) bg-(--paper) p-3 dark:border-(--rule-soft) dark:border-l-(--accent)`}
     >
       <Disclosure
         variant="plain"

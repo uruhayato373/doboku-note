@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 3,
-  "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/05_動画コンテンツ運用設計.md（動画）。チャネルの年間の枠と型の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
-  "updatedAt": "2026-12-26",
+  "schemaVersion": 4,
+  "_doc": "docs/marketing/02_チャネル動線設計.md（チャネル横断の役割）・docs/marketing/05_動画コンテンツ運用設計.md（動画）・.claude/knowledge/reference/make-and-schedule.md（作ると予約の分離）。チャネルの棚と型、通常動画の企画の一覧の正本。slots・entries・cycle・metrics は YouTube、channels は X・Instagram の枠と型を持つ。通常動画の企画（entries）は日付を持たず、時期を外せない企画だけ deadline を持つ。棚（slots）の window は向く時期の目安で、出す日は運営者が週次で決める（予約の事実は公開台帳）。枠の stance は config.competitor-positions の立ち位置を指す。materials は entries と primaryCta に無い材料だけを持ち、写さない。編集後は check-channel-plan・check-youtube-plan・check-competitor-positions を通す",
+  "updatedAt": "2026-12-27",
   "cycle": {
     "id": "2026-11_2027-10",
     "window": {
@@ -60,8 +60,8 @@
     ],
     "target": "目標値は決めない。2027-02-05 の見直し（DN-1006）で 3 か月の実測から決める。欠測は 0 として扱わない"
   },
-  "cadence": "通常動画の公開は週 2 本まで、山場の週で 3 本まで（cycle）。全 74 本は月 6〜8 本で、在庫に頼らず作れる量に絞った（2026-11-07）。実予約は公開台帳の日程を参照する。",
-  "productionRule": "次に公開する枠の分を先行して台本・内容QA、POP表紙・図解、レンダー、画面・最終承認まで進める。台本・内容QAはClaude Code、画像の新規生成はCodex ImageGenを担当する。既存の品質・承認・予約ゲートは維持する。変更のない音声・字幕は再利用。R8予想と年度依存箇所は実質改稿して再QA。目標日と予定は公開承認や外部予約を意味しない。",
+  "cadence": "通常動画の公開は週 2 本まで、山場の週で 3 本まで（cycle）。上限は公開・予約した本数に掛け、企画の本数は縛らない（2026-12-27）。実予約は公開台帳の日程を参照する。",
+  "productionRule": "企画の一覧（entries）から、期限のある企画・優先度の順に、台本・内容QA、POP表紙・図解、レンダー、画面確認まで進めて保管する。台本・内容QAはClaude Code、画像の新規生成はCodex ImageGenを担当する。既存の品質・承認・予約ゲートは維持する。変更のない音声・字幕は再利用。R8予想と年度依存箇所は実質改稿して再QA。作る作業は日付を持たない。出す日は週次レビューで保管中から選び、運営者が出すと決めた作品だけを予約する（2026-12-27）。",
   "reviewRule": "毎月最初の営業日に翌2か月の公式試験日・教材・制作余力を再確認。公開28日後の視聴維持・教材クリック・受取・制作時間を記録し、欠測は0にしない。2027年度日程は公式発表後に改訂し、未確認の日付を試験日として確定しない。 優先度はP1＝受験期限が近い主軸の制作、P2＝季節集中・既存資産の再活用、P3＝試行。試験日は既存の試験日程台帳、表示期間は年間ロードマップの設定を参照する。 2027-02-05 に枠・本数・成功指標の目標を見直す。",
   "shortsRule": {
     "parentStatus": [
@@ -1388,7 +1388,7 @@
       "operation": {
         "status": "active",
         "since": "2026-12-09",
-        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3組（カルーセル＋リール）、週1組×6週だけ試行する。他の枠・リールは保留を継続。6組後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md"
+        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3組（カルーセル＋リール）、週1組×6週だけ試行する。他の枠・リールは保留を継続。6組後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md。2026-12-27 の運営者決定で、「現場の実務」の枠 ig-genba-2027 だけを追加で動かす（6本の試行・方針は config/ig-genba-reels.json）"
       },
       "enforceFrom": "2026-12-01",
       "weeklyMax": 1,
@@ -1424,7 +1424,7 @@
           "decidedAt": "2026-12-18"
         }
       ],
-      "planRule": "資格の入口をig-c1-start-2027の6本に限定して試す。型①と型⑤を各3本、週1本。作品はimport-instagram --slotで個別登録。W1・W3・W2を固定に使っても6本に含め、固定専用の追加制作はしない。旧profile-pinnedの3件は枠の外。対象外の枠は承認しない",
+      "planRule": "資格の入口をig-c1-start-2027の6本に限定して試す。型①と型⑤を各3本、週1本。作品はimport-instagram --slotで個別登録。W1・W3・W2を固定に使っても6本に含め、固定専用の追加制作はしない。旧profile-pinnedの3件は枠の外。「現場の実務」の枠 ig-genba-2027 は、config/ig-genba-reels.json の規則で週1本ずつ投稿待ちへ自動で入れる（2026-12-27）。対象外の枠は承認しない",
       "metrics": {
         "primary": [
           "instagramUsers",
@@ -1480,6 +1480,20 @@
             "docs/marketing/12_Instagram戦略_資格の入口.md"
           ],
           "decision": "2026-12-09 運営者決定（資格の入口6組）"
+        },
+        {
+          "id": "ig-reel-genba",
+          "label": "現場の実務リール（文字と先生の絵・無音）",
+          "status": "trial",
+          "role": "attract",
+          "ctaKinds": [
+            "links-hub"
+          ],
+          "publicationFormat": "reel",
+          "evidence": [
+            "docs/marketing/12_Instagram戦略_資格の入口.md"
+          ],
+          "decision": "2026-12-27 運営者決定（自動化）"
         }
       ],
       "slots": [
@@ -1524,6 +1538,50 @@
             "packs": [],
             "products": [],
             "make": "型①この資格、何のために取る？と型⑤受けようと思った週にすることを各3組。公開資料をもとに各6枚のカルーセルと、同じPOP表紙・本文から作る無音リールを1組にする",
+            "angles": [
+              "howto",
+              "conclusion"
+            ]
+          }
+        },
+        {
+          "id": "ig-genba-2027",
+          "exam": "civil-construction-1",
+          "formats": [
+            "ig-reel-genba"
+          ],
+          "title": "現場の実務（現場のなぜ・発注者はここを見ている）6本の試行",
+          "stance": "beyond-owner-eye",
+          "role": "attract",
+          "window": {
+            "from": "2027-02",
+            "to": "2027-04"
+          },
+          "anchors": [
+            "first"
+          ],
+          "primaryCta": {
+            "kind": "links-hub",
+            "targets": []
+          },
+          "count": 6,
+          "salesMax": 0,
+          "parents": [],
+          "reason": {
+            "reader": "土木・建設の仕事に関わっているが、資格はまだ考えていない人が、現場の決まりの理由を知る機会が無い",
+            "harm": "A（仕事の成長）。資格の話は最後の1行だけ",
+            "value": "現場の疑問1つに根拠で答え、同じ題材の無料の実務記事へ案内する",
+            "demand": "未検証。Instagram からサイトに来た人の週平均で確かめる",
+            "evidence": [
+              "docs/marketing/12_Instagram戦略_資格の入口.md"
+            ],
+            "next": "3本を出した後に GA4 の instagram の利用者の週平均を見て、基準に届かなければ自動で止める"
+          },
+          "materials": {
+            "status": "accepted",
+            "packs": [],
+            "products": [],
+            "make": "content/sns/instagram/civil-1/genba-*/reels/ の台本から scripts/instagram/genba-reel.mjs が描画する",
             "angles": [
               "howto",
               "conclusion"
@@ -1896,7 +1954,6 @@
           "essay-complete-pack"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -1941,7 +1998,6 @@
           "pe-construction-required-magazine"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -1983,7 +2039,6 @@
           "pe-construction-required-magazine"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2034,7 +2089,6 @@
           "tradeoff-5kanri"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2082,7 +2136,6 @@
           "essay-complete-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2121,7 +2174,6 @@
           "pe-construction-required-magazine"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2162,7 +2214,6 @@
           "r8-essay-forecast"
         ]
       },
-      "count": 4,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2205,7 +2256,6 @@
           "r8-essay-forecast"
         ]
       },
-      "count": 4,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2254,7 +2304,6 @@
           "tankan-takuitsu-reiwa-pdf"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫は無い。1級土木の一問一答（DN-0600）の仕組みをキーワードページに当てて作る",
       "reason": {
@@ -2296,7 +2345,6 @@
           "essay-complete-pack"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2346,7 +2394,6 @@
           "pe-construction-power-civil-magazine"
         ]
       },
-      "count": 3,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2396,7 +2443,6 @@
           "pe-construction-power-civil-magazine"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2446,7 +2492,6 @@
           "pe-construction-power-civil-magazine"
         ]
       },
-      "count": 6,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2493,7 +2538,6 @@
           "pe-construction-required-magazine"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2542,7 +2586,6 @@
           "pe-construction-required-magazine"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2583,7 +2626,6 @@
           "civil-1-ichiji-ronten"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2625,7 +2667,6 @@
           "civil-2-takuitsu-pdf"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2666,7 +2707,6 @@
           "civil-1-ichiji-ronten"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2715,7 +2755,6 @@
           "civil-2-takuitsu-pdf"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2757,7 +2796,6 @@
           "civil-1-takuitsu-pdf"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2798,7 +2836,6 @@
           "civil-1-ichiji-ronten"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2839,7 +2876,6 @@
           "civil-1-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2880,7 +2916,6 @@
           "civil-2-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2921,7 +2956,6 @@
           "civil-1-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -2962,7 +2996,6 @@
           "civil-1-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3003,7 +3036,6 @@
           "civil-1-experience-essay"
         ]
       },
-      "count": 5,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3053,7 +3085,6 @@
           "coconala-tensaku-4theme"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3094,7 +3125,6 @@
           "civil-1-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3135,7 +3165,6 @@
           "civil-2-niji-marugoto-pack"
         ]
       },
-      "count": 5,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3185,7 +3214,6 @@
           "cce-marugoto-pack"
         ]
       },
-      "count": 3,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3233,7 +3261,6 @@
           "ce-mix-jis-practice"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3283,7 +3310,6 @@
           "rccm-mondai1-template"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3324,7 +3350,6 @@
           "cd-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3365,7 +3390,6 @@
           "pe1-takuitsu-pdf"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3407,7 +3431,6 @@
           "content/site/civil-practice/cost-and-design-change/article.mdx"
         ]
       },
-      "count": 5,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3448,7 +3471,6 @@
           "content/site/civil-practice/owner-safety-responsibility/article.mdx"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3488,7 +3510,6 @@
           "content/site/civil-construction-1/guide-career-path/article.mdx"
         ]
       },
-      "count": 2,
       "reuse": "new",
       "reuseNote": "在庫を前提にせず、立ち位置から新しく作る",
       "reason": {
@@ -3528,7 +3549,6 @@
           "civil-1-keiken-complete-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、サイトの分析を素材に新しく作る",
       "reason": {
@@ -3569,7 +3589,6 @@
           "civil-1-keiken-complete-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、サイトの分析を素材に新しく作る",
       "reason": {
@@ -3610,7 +3629,6 @@
           "civil-1-ichiji-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、サイトの分析を素材に新しく作る",
       "reason": {
@@ -3651,7 +3669,6 @@
           "civil-2-niji-marugoto-pack"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、サイトの分析を素材に新しく作る",
       "reason": {
@@ -3692,7 +3709,6 @@
           "content/site/civil-construction-1/guide-vs-pe/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、サイトの分析を素材に新しく作る",
       "reason": {
@@ -3733,7 +3749,6 @@
           "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "公開済みの集計記事を素材に新しく作る。既存の口頭・筆記の動画と中身を重ねない",
       "reason": {
@@ -3774,7 +3789,6 @@
           "assistant-surveyor-tekeisan-48"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "在庫は無い。記事の練習問題から作る",
       "reason": {
@@ -3816,7 +3830,6 @@
           "content/site/civil-construction-1/guide-study-plan/article.mdx"
         ]
       },
-      "count": 3,
       "reuse": "new",
       "reuseNote": "実画面と架空の例で新しく作る",
       "reason": {
@@ -3856,7 +3869,6 @@
           "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
       "reason": {
@@ -3899,7 +3911,6 @@
           "content/site/civil-practice/board-of-audit-inspection/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "工事検査の動画（owner-eye-kouji-kensa）は完成検査が主題で、会計検査は扱っていない",
       "reason": {
@@ -3940,7 +3951,6 @@
           "content/site/civil-construction-1/guide-goukaku-pattern-koumuin/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
       "reason": {
@@ -3980,7 +3990,6 @@
           "content/site/pe-comprehensive-management/public-engineer-qualification-map/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "一般論の順序を説明する civil-license-ladder-order と違い、本人の経験を主題にする",
       "reason": {
@@ -4022,7 +4031,6 @@
           "content/site/civil-practice/construction-performance-rating/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "発注者の目の5本（工事検査・設計図書・設計変更・数量・監督員）では評定を扱っていない",
       "reason": {
@@ -4063,7 +4071,6 @@
           "content/site/pe-construction/required-exam-themes/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "テーマの準備の順序を説明する pe-hissu1-theme-junbi と違い、全問の履歴を見せる。的中や予想は語らない",
       "reason": {
@@ -4104,7 +4111,6 @@
           "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
       "reason": {
@@ -4145,7 +4151,6 @@
           "content/site/pe-construction/guide-required-essay/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "既存の単論点の動画と中身を重ねず、公開済みの記事を素材に新しく作る",
       "reason": {
@@ -4186,7 +4191,6 @@
           "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "的中の帰属は設問3の施策バンクだけ。予想問題集が的中したとは言わない",
       "reason": {
@@ -4226,7 +4230,6 @@
           "content/site/concrete-chief-engineer/guide-essay/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "書き方の動画（shunin-shouronbun-kousei ほか）と違い、出題の履歴を見せる。出典が1つだけの年度は断る",
       "reason": {
@@ -4267,7 +4270,6 @@
           "content/site/pe-construction/koutou-shiken/article.mdx"
         ]
       },
-      "count": 1,
       "reuse": "new",
       "reuseNote": "質問ごとの既存の動画（pe-kojutsu-fukabori ほか）と違い、20分を通して見せる",
       "reason": {
@@ -4290,9 +4292,6 @@
       "publicationId": "civil-construction-2/anzen-touan-gutaika-kaitei/youtube.longform",
       "title": "① 安全管理｜現場条件から答案を具体化する",
       "action": "revise",
-      "start": "2026-10-15",
-      "ready": "2026-10-16",
-      "target": "2026-10-17",
       "priority": "P1",
       "note": "2級土木3テーマの1番目。改訂版 GCyAWGoJthU を残す。内容が旧10場面中9場面重複する旧版 auR8P0pvmlU はユーザーの削除指示を受け、2026-10-18にStudioの削除完了表示と旧公開URLの「アップロードしたユーザーにより削除されました」を確認した。台帳は superseded で停止し、旧版併存の方針を撤回（DN-0764対応済み）。履歴と共用素材は保持。送客先 civil-2-experience-essay。SNSの新規展開・追加予約は保留。"
     },
@@ -4301,9 +4300,6 @@
       "exam": "civil-construction-2",
       "title": "② 品質管理｜試験をした、だけで終わらせない",
       "action": "new",
-      "start": "2026-10-16",
-      "ready": "2026-10-16",
-      "target": "2026-10-19",
       "priority": "P1",
       "note": "2級土木3テーマの2番目。管理項目→現場条件→確認方法を、夏季コンクリートの温度管理の例で説明。総監・元発注者・1級/2級土木合格者の訴求を反映。実予約と動画IDは公開台帳を参照。通常動画の次はShorts1本／Reels1本→カルーセル1投稿→X1〜2投稿。送客先 civil-2-experience-essay。旧 keiken-hinshitsu-kakikata は停止を維持。",
       "publicationId": "civil-construction-2/hinshitsu-touan-gutaika/youtube.longform"
@@ -4313,9 +4309,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-zentaizou/youtube.longform",
       "action": "finish",
-      "start": "2026-10-11",
-      "ready": "2026-10-27",
-      "target": "2026-10-30",
       "note": "既存台本を精査し、POP表紙・画像確認、レンダー、主CTA確認を終える。",
       "priority": "P1"
     },
@@ -4324,9 +4317,6 @@
       "exam": "pe-comprehensive-management",
       "publicationId": "pe-comprehensive-management/sokan-kojutsu-kangaekata/youtube.longform",
       "action": "finish",
-      "start": "2026-10-13",
-      "ready": "2026-10-31",
-      "target": "2026-11-03",
       "note": "既存台本を精査し、POP表紙・画像確認、レンダー、主CTA確認を終える。",
       "priority": "P1"
     },
@@ -4335,9 +4325,6 @@
       "exam": "pe-construction",
       "title": "技術士建設部門の口頭対策 — 業務経歴とコンピテンシーを結ぶ",
       "action": "new",
-      "start": "2026-10-11",
-      "ready": "2026-11-03",
-      "target": "2026-11-06",
       "note": "現行制度・一次資料と既存教材を確認して新規台本を制作。図解・POP表紙の確認後に動画QAと主CTAを確認。",
       "priority": "P1",
       "publicationId": "pe-construction/pe-kojutsu-keireki/youtube.longform"
@@ -4347,9 +4334,6 @@
       "exam": "pe-construction",
       "publicationId": "pe-construction/kaitourei-tsukaikata/youtube.longform",
       "action": "finish",
-      "start": "2026-12-22",
-      "ready": "2027-01-09",
-      "target": "2027-01-12",
       "note": "既存台本を精査し、POP表紙・画像確認、レンダー、主CTA確認を終える。",
       "priority": "P1"
     },
@@ -4358,9 +4342,6 @@
       "exam": "pe-comprehensive-management",
       "publicationId": "pe-comprehensive-management/sanso-kozo/youtube.longform",
       "action": "finish",
-      "start": "2026-12-25",
-      "ready": "2027-01-12",
-      "target": "2027-01-15",
       "note": "既存台本を精査し、POP表紙・画像確認、レンダー、主CTA確認を終える。",
       "priority": "P1"
     },
@@ -4369,9 +4350,6 @@
       "exam": "pe-construction",
       "publicationId": "pe-construction/toan-kousei-template/youtube.longform",
       "action": "finish",
-      "start": "2026-12-29",
-      "ready": "2027-01-16",
-      "target": "2027-01-19",
       "note": "既存台本を精査し、POP表紙・画像確認、レンダー、主CTA確認を終える。",
       "priority": "P1"
     },
@@ -4380,9 +4358,6 @@
       "exam": "pe-construction",
       "publicationId": "pe-construction/hissu1-infra-roukyuuka/youtube.longform",
       "action": "revise",
-      "start": "2027-04-20",
-      "ready": "2027-05-08",
-      "target": "2027-05-11",
       "note": "最新の国家施策・白書と2026年問題を照合。",
       "priority": "P1"
     },
@@ -4391,9 +4366,6 @@
       "exam": "pe-construction",
       "publicationId": "pe-construction/hissu1-kensetsu-dx/youtube.longform",
       "action": "revise",
-      "start": "2027-04-27",
-      "ready": "2027-05-15",
-      "target": "2027-05-18",
       "note": "最新の施策・基準と2026年問題を照合。",
       "priority": "P1"
     },
@@ -4402,9 +4374,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-chokuzen-senryaku/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "11/29の試験に向けて制作・確認を優先する。停止済みの公開行は再利用前に内容・権利・公開日時を確認する。",
       "priority": "P1"
     },
@@ -4413,9 +4382,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-hinshutsu-yusen/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "develop で追加された通常動画（#967 のマージ時に試験日の直前へ仮配分）。YouTube の一時停止中（#1044）は再開時に日程を見直す。",
       "priority": "P3"
     },
@@ -4424,9 +4390,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-ochiru-shouronbun/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "develop で追加された通常動画（#967 のマージ時に試験日の直前へ仮配分）。YouTube の一時停止中（#1044）は再開時に日程を見直す。",
       "priority": "P3"
     },
@@ -4435,9 +4398,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-r8-juuten/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "develop で追加された通常動画（#967 のマージ時に試験日の直前へ仮配分）。YouTube の一時停止中（#1044）は再開時に日程を見直す。",
       "priority": "P3"
     },
@@ -4446,9 +4406,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-shiken-zentaizou/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "develop で追加された通常動画（#967 のマージ時に試験日の直前へ仮配分）。YouTube の一時停止中（#1044）は再開時に日程を見直す。",
       "priority": "P3"
     },
@@ -4457,9 +4414,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-shouronbun-kousei/youtube.longform",
       "action": "finish",
-      "start": "2026-10-20",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "note": "develop で追加された通常動画（#967 のマージ時に試験日の直前へ仮配分）。YouTube の一時停止中（#1044）は再開時に日程を見直す。",
       "priority": "P3"
     },
@@ -4469,9 +4423,6 @@
       "publicationId": "civil-construction-2/keiken-daizai-erabi/youtube.longform",
       "title": "題材選び｜規模より自分の経験",
       "action": "new",
-      "start": "2026-10-16",
-      "ready": "2026-10-16",
-      "target": "2026-10-25",
       "priority": "P1",
       "note": "ユーザーの追加5本予約依頼。内容QA・画像QA・完成動画確認を経て予約。実日時・動画IDは公開台帳を参照。送客先 civil-2-experience-essay。Shorts・Reels・カルーセル・Xへの派生は別工程。"
     },
@@ -4480,9 +4431,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-cement-4kagoubutsu/youtube.longform",
       "action": "finish",
-      "start": "2026-10-28",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "priority": "P1",
       "note": "2026-10-28 に Codex のセッションが追加した日次動画（内容・画像の確認済み・qa_passed）。予約日が未定のため試験日の直前へ仮配分した（予約の事実ではない）。予約したら公開台帳を正とし、この行の日付を見直す。"
     },
@@ -4491,9 +4439,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-rekka-taio/youtube.longform",
       "action": "finish",
-      "start": "2026-10-28",
-      "ready": "2026-10-28",
-      "target": "2026-11-09",
       "priority": "P1",
       "note": "2026-10-28 に Codex のセッションが描画し、見た目の承認まで済ませた日次動画。公開日案（youtube.json の publishAt）に合わせた目標日で、予約の事実ではない。予約したら公開台帳を正とする。"
     },
@@ -4502,9 +4447,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-kiso-kairo-setsuten/youtube.longform",
       "action": "finish",
-      "start": "2026-10-28",
-      "ready": "2026-10-28",
-      "target": "2026-11-10",
       "priority": "P1",
       "note": "2026-10-28 に Codex のセッションが描画し、見た目の承認まで済ませた日次動画。公開日案（youtube.json の publishAt）に合わせた目標日で、予約の事実ではない。予約したら公開台帳を正とする。"
     },
@@ -4513,9 +4455,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-kiso-newton-hou/youtube.longform",
       "action": "finish",
-      "start": "2026-10-28",
-      "ready": "2026-10-28",
-      "target": "2026-11-12",
       "priority": "P1",
       "note": "2026-10-28 に Codex のセッションが描画し、見た目の承認まで済ませた日次動画。公開日案（youtube.json の publishAt）に合わせた目標日で、予約の事実ではない。予約したら公開台帳を正とする。"
     },
@@ -4524,9 +4463,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-kiso-2s-complement/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-10-29",
-      "target": "2026-11-04",
       "priority": "P1",
       "note": "POP表紙・全場面図解・音声付き完成動画。11月4日08:30 JSTに予約予定。予約結果は公開台帳を正とする。"
     },
@@ -4535,9 +4471,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-kiso-2of3-reliability/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-11-03",
-      "target": "2026-11-05",
       "priority": "P1",
       "note": "Claudeの台本QA済み。画像・音声・完成動画の制作と画面監査を経て予約する。"
     },
@@ -4546,9 +4479,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-shoki-3kyokusen/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-11-03",
-      "target": "2026-11-05",
       "priority": "P1",
       "note": "Claudeの台本QA済み。3曲線の図解画像・音声・完成動画の制作と画面監査を経て予約する。"
     },
@@ -4557,9 +4487,6 @@
       "exam": "pe-first-stage",
       "publicationId": "pe-first-stage/pe1-kiso-gradient-length/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-11-04",
-      "target": "2026-11-06",
       "priority": "P1",
       "note": "勾配ベクトルと長さの独自例。画像・音声・完成動画の制作と画面監査を経て予約する。"
     },
@@ -4568,9 +4495,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-chinka-hibiware-genin/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-11-04",
-      "target": "2026-11-06",
       "priority": "P1",
       "note": "沈下ひび割れと乾燥収縮の違い。出典確認と画像・音声・完成動画の制作後に予約する。"
     },
@@ -4579,9 +4503,6 @@
       "exam": "concrete-chief-engineer",
       "publicationId": "concrete-chief-engineer/shunin-kyoudo-hantei-2jouken/youtube.longform",
       "action": "new",
-      "start": "2026-10-29",
-      "ready": "2026-11-17",
-      "target": "2026-11-20",
       "priority": "P2",
       "note": "JIS A 5308の現行条文を一次資料で確認できるまで保留。確認後に画像・音声・完成動画を制作する。"
     },
@@ -4592,9 +4513,6 @@
       "title": "総監 口頭｜5管理のトレードオフを自分の経験で語る",
       "action": "new",
       "slot": "cm-oral-2026",
-      "start": "2026-11-08",
-      "ready": "2026-11-15",
-      "target": "2026-11-18",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4605,9 +4523,6 @@
       "title": "建設部門 口頭｜深掘りの質問に事実で答える",
       "action": "new",
       "slot": "pc-oral-2026",
-      "start": "2026-11-15",
-      "ready": "2026-11-22",
-      "target": "2026-11-25",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4618,9 +4533,6 @@
       "title": "工事検査で発注者が見るところ",
       "action": "new",
       "slot": "owner-eye-2027",
-      "start": "2026-11-21",
-      "ready": "2026-11-28",
-      "target": "2026-12-01",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4631,9 +4543,6 @@
       "title": "建設部門 口頭｜改訂コンピテンシーで変わる質問",
       "action": "new",
       "slot": "pc-oral-2026",
-      "start": "2026-11-28",
-      "ready": "2026-12-05",
-      "target": "2026-12-08",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4644,9 +4553,6 @@
       "title": "総監 口頭｜立場ごとに聞かれることと答え方",
       "action": "new",
       "slot": "cm-oral-2026",
-      "start": "2026-12-05",
-      "ready": "2026-12-12",
-      "target": "2026-12-15",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4657,9 +4563,6 @@
       "title": "建設部門｜不合格の答案はどこで落ちるか",
       "action": "new",
       "slot": "pc-restart-2027",
-      "start": "2026-12-12",
-      "ready": "2026-12-19",
-      "target": "2026-12-22",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4670,9 +4573,6 @@
       "title": "1級土木｜2027 年度の受検の順序",
       "action": "new",
       "slot": "c1-start-2027",
-      "start": "2026-12-22",
-      "ready": "2026-12-29",
-      "target": "2027-01-01",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4683,9 +4583,6 @@
       "title": "監督員とのやり取りで押さえること",
       "action": "new",
       "slot": "owner-eye-2027",
-      "start": "2026-12-26",
-      "ready": "2027-01-02",
-      "target": "2027-01-05",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4696,9 +4593,6 @@
       "title": "2級土木｜2027 年度の受検の順序",
       "action": "new",
       "slot": "c2-start-2027",
-      "start": "2027-01-02",
-      "ready": "2027-01-09",
-      "target": "2027-01-12",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4709,9 +4603,6 @@
       "title": "発注者の目で読む設計図書",
       "action": "new",
       "slot": "owner-eye-2027",
-      "start": "2027-01-05",
-      "ready": "2027-01-12",
-      "target": "2027-01-15",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4722,9 +4613,6 @@
       "title": "発注者の仕事の中身",
       "action": "new",
       "slot": "owner-career-2027",
-      "start": "2027-01-12",
-      "ready": "2027-01-19",
-      "target": "2027-01-22",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4735,21 +4623,16 @@
       "title": "総監｜落ちた原因を点検して学習を始め直す",
       "action": "new",
       "slot": "cm-restart-2027",
-      "start": "2027-01-16",
-      "ready": "2027-01-23",
-      "target": "2027-01-26",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
     {
       "id": "y27-c1-listen-1",
       "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform",
       "title": "1級土木 第一次検定｜土工の総まとめ",
       "action": "new",
       "slot": "c1-listen-2027",
-      "start": "2027-01-23",
-      "ready": "2027-01-30",
-      "target": "2027-02-02",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4760,9 +4643,6 @@
       "title": "2級から1級、技術士へ進む順序",
       "action": "new",
       "slot": "next-license-2027",
-      "start": "2027-01-26",
-      "ready": "2027-02-02",
-      "target": "2027-02-05",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4773,9 +4653,6 @@
       "title": "建設部門｜業務内容の詳細 720 字の組み立て",
       "action": "new",
       "slot": "pc-application-2027",
-      "start": "2027-01-30",
-      "ready": "2027-02-06",
-      "target": "2027-02-09",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4786,9 +4663,6 @@
       "title": "建設部門 道路｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-02-02",
-      "ready": "2027-02-09",
-      "target": "2027-02-12",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4799,9 +4673,6 @@
       "title": "設計変更を発注者はどう判断するか",
       "action": "new",
       "slot": "owner-eye-2027",
-      "start": "2027-02-06",
-      "ready": "2027-02-13",
-      "target": "2027-02-16",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4812,9 +4683,6 @@
       "title": "総監｜業務経歴の書き方",
       "action": "new",
       "slot": "cm-application-2027",
-      "start": "2027-02-09",
-      "ready": "2027-02-16",
-      "target": "2027-02-19",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4825,9 +4693,6 @@
       "title": "建設部門｜Ⅱ-1 の書き方",
       "action": "new",
       "slot": "pc-split-2027",
-      "start": "2027-02-13",
-      "ready": "2027-02-20",
-      "target": "2027-02-23",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4838,9 +4703,6 @@
       "title": "数量と積算を発注者の目で見る",
       "action": "new",
       "slot": "owner-eye-2027",
-      "start": "2027-02-20",
-      "ready": "2027-02-27",
-      "target": "2027-03-02",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4850,9 +4712,6 @@
       "title": "2級土木 第一次検定｜総まとめ",
       "action": "new",
       "slot": "c2-listen-2027",
-      "start": "2027-02-23",
-      "ready": "2027-03-02",
-      "target": "2027-03-05",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4863,9 +4722,6 @@
       "title": "総監 記述｜白書から課題を選ぶ",
       "action": "new",
       "slot": "cm-hakusho-2027",
-      "start": "2027-02-27",
-      "ready": "2027-03-06",
-      "target": "2027-03-09",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4876,9 +4732,6 @@
       "title": "建設部門｜Ⅲ の書き方",
       "action": "new",
       "slot": "pc-split-2027",
-      "start": "2027-03-02",
-      "ready": "2027-03-09",
-      "target": "2027-03-12",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4889,9 +4742,6 @@
       "title": "発注者側へ移る前に知ること",
       "action": "new",
       "slot": "owner-career-2027",
-      "start": "2027-03-06",
-      "ready": "2027-03-13",
-      "target": "2027-03-16",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4902,9 +4752,6 @@
       "title": "総監 記述｜白書の読み方と読む深さ",
       "action": "new",
       "slot": "cm-hakusho-2027",
-      "start": "2027-03-09",
-      "ready": "2027-03-16",
-      "target": "2027-03-19",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4915,9 +4762,6 @@
       "title": "建設部門｜Ⅱ-2 の書き方",
       "action": "new",
       "slot": "pc-split-2027",
-      "start": "2027-03-13",
-      "ready": "2027-03-20",
-      "target": "2027-03-23",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4928,9 +4772,6 @@
       "title": "建設部門 トンネル｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-03-16",
-      "ready": "2027-03-23",
-      "target": "2027-03-26",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4940,9 +4781,6 @@
       "title": "1級土木 第一次検定｜施工管理の総まとめ",
       "action": "new",
       "slot": "c1-listen-2027",
-      "start": "2027-03-23",
-      "ready": "2027-03-30",
-      "target": "2027-04-02",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4953,9 +4791,6 @@
       "title": "総監 記述｜白書の論点を答案へつなぐ実演",
       "action": "new",
       "slot": "cm-hakusho-2027",
-      "start": "2027-03-27",
-      "ready": "2027-04-03",
-      "target": "2027-04-06",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4965,9 +4800,6 @@
       "title": "建設部門｜Ⅱ-1・Ⅱ-2・Ⅲの書き分けを通して見る",
       "action": "new",
       "slot": "pc-long-2027",
-      "start": "2027-03-30",
-      "ready": "2027-04-06",
-      "target": "2027-04-09",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4978,9 +4810,6 @@
       "title": "建設部門 土質及び基礎｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-04-03",
-      "ready": "2027-04-10",
-      "target": "2027-04-13",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -4991,9 +4820,6 @@
       "title": "総監 記述｜白書の施策を解決策へつなぐ",
       "action": "new",
       "slot": "cm-hakusho-2027",
-      "start": "2027-04-06",
-      "ready": "2027-04-13",
-      "target": "2027-04-16",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5004,9 +4830,6 @@
       "title": "総監 記述｜問題文の読み方",
       "action": "new",
       "slot": "cm-essay-2027",
-      "start": "2027-04-10",
-      "ready": "2027-04-17",
-      "target": "2027-04-20",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5017,9 +4840,6 @@
       "title": "建設部門 都市及び地方計画｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-04-13",
-      "ready": "2027-04-20",
-      "target": "2027-04-23",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5030,9 +4850,6 @@
       "title": "建設部門 必須Ⅰ｜テーマの読み方と準備の順序",
       "action": "new",
       "slot": "pc-hissu-2027",
-      "start": "2027-04-17",
-      "ready": "2027-04-24",
-      "target": "2027-04-27",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5043,9 +4860,6 @@
       "title": "1級土木 第一次検定｜一問一答",
       "action": "new",
       "slot": "c1-quiz-2027",
-      "start": "2027-04-23",
-      "ready": "2027-04-30",
-      "target": "2027-05-03",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5056,9 +4870,6 @@
       "title": "総監 記述｜設問3の将来のリスクと克服策",
       "action": "new",
       "slot": "cm-essay-2027",
-      "start": "2027-04-25",
-      "ready": "2027-05-02",
-      "target": "2027-05-05",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5069,9 +4880,6 @@
       "title": "建設部門 河川、砂防及び海岸・海洋｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-04-30",
-      "ready": "2027-05-07",
-      "target": "2027-05-10",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5081,9 +4889,6 @@
       "title": "総監 択一｜キーワード一問一答（聞き流し）",
       "action": "new",
       "slot": "cm-quiz-2027",
-      "start": "2027-05-06",
-      "ready": "2027-05-13",
-      "target": "2027-05-17",
       "priority": "P2",
       "note": "戦略文書の聞き流しの柱（05 P3）を一問一答の型で起こした企画。台本から作る"
     },
@@ -5094,9 +4899,6 @@
       "title": "総監 記述｜5管理のトレードオフを答案に書く",
       "action": "new",
       "slot": "cm-essay-2027",
-      "start": "2027-05-09",
-      "ready": "2027-05-16",
-      "target": "2027-05-19",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5107,9 +4909,6 @@
       "title": "建設部門 建設環境｜出題の読み方",
       "action": "new",
       "slot": "pc-sentaku-2027",
-      "start": "2027-05-14",
-      "ready": "2027-05-21",
-      "target": "2027-05-24",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5120,9 +4919,6 @@
       "title": "建設部門 必須Ⅰ｜答案の組み立て",
       "action": "new",
       "slot": "pc-hissu-2027",
-      "start": "2027-05-18",
-      "ready": "2027-05-25",
-      "target": "2027-05-28",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5132,9 +4928,7 @@
       "title": "1級土木 第一次検定｜無料模試",
       "action": "new",
       "slot": "c1-moshi-2027",
-      "start": "2027-05-23",
-      "ready": "2027-05-30",
-      "target": "2027-06-02",
+      "deadline": "2027-06-02",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5145,9 +4939,6 @@
       "title": "総監 記述｜落ちる答案の直し方",
       "action": "new",
       "slot": "cm-essay-2027",
-      "start": "2027-05-25",
-      "ready": "2027-06-01",
-      "target": "2027-06-04",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5157,9 +4948,7 @@
       "title": "総監 記述｜白書の改訂の差分を確認する",
       "action": "new",
       "slot": "cm-final-2027",
-      "start": "2027-05-30",
-      "ready": "2027-06-06",
-      "target": "2027-06-09",
+      "deadline": "2027-06-09",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5170,9 +4959,6 @@
       "title": "RCCM｜問題Ⅰの業務経験の書き方",
       "action": "new",
       "slot": "rc-2027",
-      "start": "2027-06-04",
-      "ready": "2027-06-11",
-      "target": "2027-06-14",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5183,9 +4969,6 @@
       "title": "コンクリート診断士｜問題Bの書き方",
       "action": "new",
       "slot": "cd-2027",
-      "start": "2027-06-08",
-      "ready": "2027-06-15",
-      "target": "2027-06-18",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5196,9 +4979,6 @@
       "title": "建設部門 必須Ⅰ｜時間配分",
       "action": "new",
       "slot": "pc-final-2027",
-      "start": "2027-06-18",
-      "ready": "2027-06-25",
-      "target": "2027-06-28",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5209,9 +4989,6 @@
       "title": "1級土木｜第一次検定のあとにやる二次の準備",
       "action": "new",
       "slot": "c1-bridge-2027",
-      "start": "2027-06-22",
-      "ready": "2027-06-29",
-      "target": "2027-07-02",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5222,9 +4999,6 @@
       "title": "1級土木 経験記述｜工事概要の書き方",
       "action": "new",
       "slot": "c1-keiken-2027",
-      "start": "2027-06-26",
-      "ready": "2027-07-03",
-      "target": "2027-07-06",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5234,9 +5008,7 @@
       "title": "総監 記述｜試験前の確認と時間配分",
       "action": "new",
       "slot": "cm-final-2027",
-      "start": "2027-07-03",
-      "ready": "2027-07-10",
-      "target": "2027-07-13",
+      "deadline": "2027-07-13",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5247,9 +5019,6 @@
       "title": "1級土木 経験記述｜発注者はどこを読むか",
       "action": "new",
       "slot": "c1-keiken-2027",
-      "start": "2027-07-06",
-      "ready": "2027-07-13",
-      "target": "2027-07-16",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5260,9 +5029,6 @@
       "title": "コンクリート技士｜令和形式の配合計算",
       "action": "new",
       "slot": "ce-2027",
-      "start": "2027-07-13",
-      "ready": "2027-07-20",
-      "target": "2027-07-23",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5273,9 +5039,6 @@
       "title": "建設部門｜答案のリスクの確認",
       "action": "new",
       "slot": "pc-final-2027",
-      "start": "2027-07-17",
-      "ready": "2027-07-24",
-      "target": "2027-07-27",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5286,9 +5049,6 @@
       "title": "1級土木 経験記述｜安全管理の書き方",
       "action": "new",
       "slot": "c1-keiken-2027",
-      "start": "2027-07-24",
-      "ready": "2027-07-31",
-      "target": "2027-08-03",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5299,9 +5059,6 @@
       "title": "1級・2級土木 経験記述｜診断と添削の流れ・見本・申し込み方",
       "action": "new",
       "slot": "c1-tensaku-2027",
-      "start": "2027-07-27",
-      "ready": "2027-08-03",
-      "target": "2027-08-06",
       "priority": "P1",
       "note": "DN-1405。架空の答案の添削の見本を兼ねる"
     },
@@ -5312,9 +5069,6 @@
       "title": "1級土木 第二次検定｜無料模試",
       "action": "new",
       "slot": "c1-moshi-niji-2027",
-      "start": "2027-08-17",
-      "ready": "2027-08-24",
-      "target": "2027-08-27",
       "priority": "P1",
       "note": "DN-1405。案内する模試が令和9年度版に変わってから公開する"
     },
@@ -5325,9 +5079,6 @@
       "title": "2級土木 第二次検定｜無料模試",
       "action": "new",
       "slot": "c2-moshi-niji-2027",
-      "start": "2027-09-21",
-      "ready": "2027-09-28",
-      "target": "2027-10-01",
       "priority": "P1",
       "note": "DN-1405。案内する模試が令和9年度版に変わってから公開する"
     },
@@ -5337,9 +5088,6 @@
       "title": "2級土木 経験記述｜題材の選び方",
       "action": "new",
       "slot": "c2-keiken-2027",
-      "start": "2027-07-31",
-      "ready": "2027-08-07",
-      "target": "2027-08-10",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5349,9 +5097,6 @@
       "title": "主任技士 小論文｜項目と行数から骨子を作る",
       "action": "new",
       "slot": "cc-2027",
-      "start": "2027-08-03",
-      "ready": "2027-08-10",
-      "target": "2027-08-13",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5362,9 +5107,6 @@
       "title": "1級土木 経験記述｜品質管理の書き方",
       "action": "new",
       "slot": "c1-keiken-2027",
-      "start": "2027-08-07",
-      "ready": "2027-08-14",
-      "target": "2027-08-17",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5375,9 +5117,6 @@
       "title": "1級の次に取る資格",
       "action": "new",
       "slot": "next-license-2027",
-      "start": "2027-08-10",
-      "ready": "2027-08-17",
-      "target": "2027-08-20",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5388,9 +5127,6 @@
       "title": "2級土木 経験記述｜工事概要の書き方",
       "action": "new",
       "slot": "c2-keiken-2027",
-      "start": "2027-08-14",
-      "ready": "2027-08-21",
-      "target": "2027-08-24",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5401,9 +5137,6 @@
       "title": "RCCM｜問題Ⅲの論文の型",
       "action": "new",
       "slot": "rc-2027",
-      "start": "2027-08-17",
-      "ready": "2027-08-24",
-      "target": "2027-08-27",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5414,9 +5147,6 @@
       "title": "1級土木 経験記述｜落ちる答案の直し方",
       "action": "new",
       "slot": "c1-keiken-2027",
-      "start": "2027-08-22",
-      "ready": "2027-08-29",
-      "target": "2027-09-01",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5427,9 +5157,6 @@
       "title": "2級土木 経験記述｜安全管理の書き方",
       "action": "new",
       "slot": "c2-keiken-2027",
-      "start": "2027-08-24",
-      "ready": "2027-08-31",
-      "target": "2027-09-03",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5440,9 +5167,6 @@
       "title": "主任技士 小論文｜テーマの傾向と立場の選び方",
       "action": "new",
       "slot": "cc-2027",
-      "start": "2027-08-29",
-      "ready": "2027-09-05",
-      "target": "2027-09-08",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5452,9 +5176,6 @@
       "title": "技術士 第一次試験｜基礎科目の総まとめ",
       "action": "new",
       "slot": "pe1-2027",
-      "start": "2027-09-03",
-      "ready": "2027-09-10",
-      "target": "2027-09-13",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5464,9 +5185,7 @@
       "title": "1級土木 第二次検定｜出題予想の導き方",
       "action": "new",
       "slot": "c1-yosou-2027",
-      "start": "2027-09-07",
-      "ready": "2027-09-14",
-      "target": "2027-09-17",
+      "deadline": "2027-09-17",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5477,9 +5196,6 @@
       "title": "2級土木 経験記述｜品質管理の書き方",
       "action": "new",
       "slot": "c2-keiken-2027",
-      "start": "2027-09-12",
-      "ready": "2027-09-19",
-      "target": "2027-09-22",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5489,9 +5205,6 @@
       "title": "主任技士 小論文｜落ちる答案の直し方",
       "action": "new",
       "slot": "cc-2027",
-      "start": "2027-09-17",
-      "ready": "2027-09-24",
-      "target": "2027-09-27",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5502,9 +5215,6 @@
       "title": "2級土木 経験記述｜提出前の点検",
       "action": "new",
       "slot": "c2-keiken-2027",
-      "start": "2027-09-21",
-      "ready": "2027-09-28",
-      "target": "2027-10-01",
       "priority": "P1",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5514,9 +5224,6 @@
       "title": "技術士 第一次試験｜適性科目の総まとめ",
       "action": "new",
       "slot": "pe1-2027",
-      "start": "2027-10-05",
-      "ready": "2027-10-12",
-      "target": "2027-10-15",
       "priority": "P2",
       "note": "競合の立ち位置から起こした企画。台本から作る"
     },
@@ -5527,9 +5234,6 @@
       "title": "経験記述で落ちる人の思い込みTOP3",
       "action": "new",
       "slot": "c1-mindset-keiken-2027",
-      "start": "2026-12-08",
-      "ready": "2026-12-15",
-      "target": "2026-12-22",
       "priority": "P2",
       "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
@@ -5540,9 +5244,6 @@
       "title": "2級二次 学科記述の出題履歴と1問の見本",
       "action": "new",
       "slot": "c2-kanban-niji-2027",
-      "start": "2026-12-14",
-      "ready": "2026-12-21",
-      "target": "2026-12-29",
       "priority": "P2",
       "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
@@ -5553,9 +5254,6 @@
       "title": "1級 経験記述の出題全履歴",
       "action": "new",
       "slot": "c1-kanban-keiken-2027",
-      "start": "2026-12-16",
-      "ready": "2026-12-26",
-      "target": "2027-01-05",
       "priority": "P2",
       "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
@@ -5566,9 +5264,6 @@
       "title": "1級一次 出る順と得点の組み立て",
       "action": "new",
       "slot": "c1-kanban-ichiji-2027",
-      "start": "2027-01-11",
-      "ready": "2027-01-19",
-      "target": "2027-01-26",
       "priority": "P2",
       "note": "docs/marketing/10 の骨子から起こした企画。章立ては video-pack.json の outline。台本から作る"
     },
@@ -5579,9 +5274,6 @@
       "title": "1級の次に技術士を受ける前に（候補）",
       "action": "new",
       "slot": "c1-mindset-next-pe-2027",
-      "start": "2027-01-25",
-      "ready": "2027-02-01",
-      "target": "2027-02-23",
       "priority": "P3",
       "note": "候補。先の 4 本の結果を見てから採否を決める。章立ては未着手（video-pack.json の outline）"
     },
@@ -5592,9 +5284,6 @@
       "title": "公務員技術者の技術士合格体験記80本を読んで数えた",
       "action": "new",
       "slot": "pc-kanban-goukaku-2027",
-      "start": "2026-12-26",
-      "ready": "2027-01-08",
-      "target": "2027-01-22",
       "priority": "P2",
       "note": "信頼を築く長尺の1本目（2026-12-26 運営者の決定）。2026-12-26 に 2027-01-22 12:15 JST の公開で予約済み"
     },
@@ -5605,9 +5294,6 @@
       "title": "1級土木 経験記述｜架空の答案を直す前と後の実演",
       "action": "new",
       "slot": "c1-demo-2027",
-      "start": "2027-03-23",
-      "ready": "2027-03-30",
-      "target": "2027-04-02",
       "priority": "P2",
       "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
     },
@@ -5618,9 +5304,6 @@
       "title": "1級土木｜無料の過去問演習と練習用紙の使い方",
       "action": "new",
       "slot": "c1-demo-2027",
-      "start": "2027-04-20",
-      "ready": "2027-04-27",
-      "target": "2027-04-30",
       "priority": "P2",
       "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
     },
@@ -5631,9 +5314,6 @@
       "title": "1級土木｜3問解いて復習日を決めるまで",
       "action": "new",
       "slot": "c1-demo-2027",
-      "start": "2027-06-01",
-      "ready": "2027-06-08",
-      "target": "2027-06-11",
       "priority": "P2",
       "note": "K8・K9（2026-12-26）の実演の見本。日付は仮。PR 2111 の反映・撮り直し・在庫の標準を満たしてから予約する"
     },
@@ -5644,9 +5324,6 @@
       "title": "測量士補 角度の誤差は何mm｜秒に直してから計算する",
       "action": "new",
       "slot": "as-keisan-2027",
-      "start": "2026-12-26",
-      "ready": "2027-01-12",
-      "target": "2027-02-26",
       "priority": "P2",
       "note": "K9（2026-12-26）の測量士補の短尺をつなぐ親動画。短尺は親を予約した後に作る"
     },
@@ -5657,9 +5334,6 @@
       "title": "コンクリートの合格発表のあと 主任技士と診断士のどちらへ進むか",
       "action": "new",
       "slot": "cd-kanban-next-2027",
-      "start": "2026-12-26",
-      "ready": "2027-01-12",
-      "target": "2027-01-19",
       "priority": "P1",
       "note": "信頼を築く長尺の2本目。技士・主任技士の合格発表の後、診断士の講習の申込締切の前に出す。過ぎたら出す意味が薄れるので日程を優先する。音声・画像・公開は別の承認"
     },
@@ -5669,9 +5343,6 @@
       "title": "会計検査で見られる書類と記録",
       "action": "new",
       "slot": "owner-kaikei-kensa-2027",
-      "start": "2027-01-18",
-      "ready": "2027-02-05",
-      "target": "2027-02-12",
       "priority": "P2",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。公表資料だけで作れる。立ち会いの経験を話すなら運営者に確かめる"
     },
@@ -5681,9 +5352,6 @@
       "title": "1級土木 合格体験記24本の集計",
       "action": "new",
       "slot": "c1-kanban-goukaku-2027",
-      "start": "2027-02-08",
-      "ready": "2027-03-02",
-      "target": "2027-03-09",
       "priority": "P2",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。受検申込の開始前に出す"
     },
@@ -5693,9 +5361,6 @@
       "title": "元発注者が資格を取った順番と、今なら変えること",
       "action": "new",
       "slot": "owner-license-history-2027",
-      "start": "2027-02-01",
-      "ready": "2027-03-12",
-      "target": "2027-03-19",
       "priority": "P2",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。取った理由・落ちた経験・やり直すなら変えることは運営者への聞き取りが要る。推測で書かない"
     },
@@ -5705,9 +5370,6 @@
       "title": "工事成績評定は65点から何で動くか",
       "action": "new",
       "slot": "owner-seiseki-hyoutei-2027",
-      "start": "2027-02-22",
-      "ready": "2027-03-16",
-      "target": "2027-03-23",
       "priority": "P3",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5717,9 +5379,6 @@
       "title": "必須科目Ⅰ 令和元〜8年度の全問を並べる",
       "action": "new",
       "slot": "pc-kanban-hissu-2027",
-      "start": "2027-03-08",
-      "ready": "2027-04-06",
-      "target": "2027-04-13",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5729,9 +5388,6 @@
       "title": "総監 記述式 20年分のテーマはどう変わったか",
       "action": "new",
       "slot": "cm-kanban-kijutsu-2027",
-      "start": "2027-03-15",
-      "ready": "2027-04-16",
-      "target": "2027-04-23",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5741,9 +5397,6 @@
       "title": "必須科目Ⅰを1問、問題文から骨子まで考える",
       "action": "new",
       "slot": "pc-mindset-hissu-2027",
-      "start": "2027-04-05",
-      "ready": "2027-05-07",
-      "target": "2027-05-14",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5753,9 +5406,6 @@
       "title": "令和8年度の総監で、準備した教材は何が当たり何が外れたか",
       "action": "new",
       "slot": "cm-mindset-kotaeawase-2027",
-      "start": "2027-04-12",
-      "ready": "2027-05-18",
-      "target": "2027-05-25",
       "priority": "P2",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5765,9 +5415,6 @@
       "title": "主任技士 小論文 14年分のテーマと問われ方",
       "action": "new",
       "slot": "cc-kanban-essay-2027",
-      "start": "2027-07-12",
-      "ready": "2027-08-24",
-      "target": "2027-08-31",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     },
@@ -5777,9 +5424,6 @@
       "title": "技術士 口頭試験の20分を最初から最後まで",
       "action": "new",
       "slot": "pc-mindset-kojutsu-2027",
-      "start": "2027-09-13",
-      "ready": "2027-10-19",
-      "target": "2027-10-26",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
     }

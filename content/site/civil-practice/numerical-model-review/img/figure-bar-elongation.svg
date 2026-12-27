@@ -18,7 +18,7 @@
 <rect x="44" y="266" width="230" height="20" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
 <rect x="274" y="246" width="8" height="60" fill="#f5f5f5" stroke="#555"/><path d="M274 258L282 250M274 270L282 262M274 282L282 274M274 294L282 286M274 306L282 298" stroke="#555" stroke-width="1" fill="none"/>
 <path d="M110 256H170" stroke="#2e6da4" stroke-width="2" fill="none" marker-end="url(#m)"/>
-<text x="180" y="260" font-size="12" fill="#222">F（軸方向の荷重）</text>
+<text x="180" y="260" font-size="12" fill="#222" paint-order="stroke" stroke="#f8d7da" stroke-width="5" stroke-linejoin="round">F（軸方向の荷重）</text>
 <text x="27" y="322" font-size="12" fill="#222">伸びは1 mmにならない。想定と条件が違う</text>
 <rect x="15" y="342" width="370" height="146" rx="8" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
 <text x="27" y="368" font-size="13" font-weight="700" fill="#1a3a5c">解析で10 mmと出たとき</text>

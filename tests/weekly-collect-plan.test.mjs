@@ -31,11 +31,12 @@ test('note のアクセスはレビューと同じ期間（前の完了週）を
   assert.match(cmds[1], /--from 2026-10-12 --to 2026-10-18/);
 });
 
-test('KDP は取る月が無ければ skip・前と後の段が分かれ、SNS の段は無い', () => {
+test('KDP は取る月が無ければ skip・前と後の段が分かれ、SNS の段は投稿待ちへ入れる ig-genba だけ', () => {
   const stages = buildStages({ today: '2026-10-24', kdpMonths: [] });
   assert.match(stages.find((s) => s.id === 'kdp').skip, /0 件/);
   assert.deepEqual(stages.filter((s) => s.phase === 'post').map((s) => s.id), ['note-live', 'note-sync', 'note-sync-check']);
-  assert.equal(stages.some((s) => /instagram|^x$|ig/.test(s.id)), false);
+  // Instagram は投稿待ちへ入れる段だけ（投稿・反応の取得はしない）
+  assert.deepEqual(stages.filter((s) => /instagram|^x$|ig/.test(s.id)).map((s) => s.id), ['ig-genba']);
   // ログインの確認は export も CI の起動もしない
   assert.equal(argvOf(stages, 'auth')[0].includes('--export') || argvOf(stages, 'auth')[0].includes('--dispatch-due'), false);
 });

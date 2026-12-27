@@ -124,13 +124,13 @@ text.h{paint-order:stroke;stroke:#fff;stroke-width:3px}
 <polygon points="945,63.5 955,61 955,66" fill="#1f2937" stroke="none"/>
 <polygon points="1083,63.5 1073,61 1073,66" fill="#1f2937" stroke="none"/>
 <polygon points="1097,63.5 1107,61 1107,66" fill="#1f2937" stroke="none"/>
-<text x="805" y="57" text-anchor="middle">100</text>
+<text x="805" y="57" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">100</text>
 <text x="852" y="57" text-anchor="middle">250</text>
 <text x="904" y="57" text-anchor="middle">200</text>
 <text x="1014" y="57" text-anchor="middle">4×250=1 000</text>
-<text x="1113" y="57" text-anchor="middle">100</text>
-<text x="880" y="82" text-anchor="middle" class="h">50</text>
-<text x="931" y="82" text-anchor="middle" class="h">200</text>
+<text x="1113" y="57" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">100</text>
+<text x="880" y="82" text-anchor="middle" class="h" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">50</text>
+<text x="931" y="82" text-anchor="middle" class="h" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">200</text>
 <line x1="796.5" y1="703" x2="1111" y2="703" stroke-width="1.2"/>
 <polygon points="821,703 811,700.5 811,705.5" fill="#1f2937" stroke="none"/>
 <polygon points="835,703 845,700.5 845,705.5" fill="#1f2937" stroke="none"/>
@@ -140,11 +140,11 @@ text.h{paint-order:stroke;stroke:#fff;stroke-width:3px}
 <polygon points="945,703 955,700.5 955,705.5" fill="#1f2937" stroke="none"/>
 <polygon points="1083,703 1073,700.5 1073,705.5" fill="#1f2937" stroke="none"/>
 <polygon points="1097,703 1107,700.5 1107,705.5" fill="#1f2937" stroke="none"/>
-<text x="805" y="728" text-anchor="middle">100</text>
+<text x="805" y="728" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">100</text>
 <text x="852" y="728" text-anchor="middle">250</text>
 <text x="904" y="728" text-anchor="middle">200</text>
 <text x="1014" y="728" text-anchor="middle">4×250=1 000</text>
-<text x="1113" y="728" text-anchor="middle">100</text>
+<text x="1113" y="728" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">100</text>
 <text x="880" y="751" text-anchor="middle" class="h">50</text>
 <text x="931" y="751" text-anchor="middle" class="h">200</text>
 <line x1="821" y1="785" x2="1097" y2="785" stroke-width="1.2"/>

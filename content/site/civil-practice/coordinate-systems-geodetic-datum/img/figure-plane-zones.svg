@@ -50,15 +50,15 @@
   <circle cx="204.5" cy="160.0" r="6" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
   <text class="b" x="204.5" y="149.0" text-anchor="middle">VIII</text>
   <circle cx="219.2" cy="160.0" r="6" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/>
-  <text class="b" x="219.2" y="179.0" text-anchor="middle">IX</text>
+  <text class="b" x="219.2" y="179.0" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">IX</text>
   <circle cx="230.2" cy="106.0" r="6" fill="#f5f5f5" stroke="#555" stroke-width="2"/>
-  <text class="b" x="241.2" y="110.0" text-anchor="start">X</text>
+  <text class="b" x="241.2" y="110.0" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">X</text>
   <circle cx="223.8" cy="52.0" r="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
-  <text class="b" x="223.8" y="71.0" text-anchor="middle">XI</text>
+  <text class="b" x="223.8" y="71.0" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">XI</text>
   <circle cx="245.8" cy="52.0" r="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
   <text class="b" x="245.8" y="41.0" text-anchor="middle">XII</text>
   <circle cx="267.8" cy="52.0" r="6" fill="#e8f0fe" stroke="#2e6da4" stroke-width="2"/>
-  <text class="b" x="267.8" y="71.0" text-anchor="middle">XIII</text>
+  <text class="b" x="267.8" y="71.0" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">XIII</text>
   <circle cx="243.0" cy="295.0" r="6" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/>
   <text class="b" x="243.0" y="314.0" text-anchor="middle">XIV</text>
   <circle cx="83.5" cy="295.0" r="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="2"/>
@@ -68,7 +68,7 @@
   <circle cx="122.0" cy="295.0" r="6" fill="#d0e8d0" stroke="#3a7d44" stroke-width="2"/>
   <text class="b" x="122.0" y="314.0" text-anchor="middle">XVII</text>
   <circle cx="177.0" cy="376.0" r="6" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/>
-  <text class="b" x="188.0" y="380.0" text-anchor="start">XVIII</text>
+  <text class="b" x="188.0" y="380.0" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">XVIII</text>
   <circle cx="375.0" cy="295.0" r="6" fill="#fff3cd" stroke="#d4a017" stroke-width="2"/>
   <text class="b" x="375.0" y="314.0" text-anchor="middle">XIX</text>
   <text class="m" x="386" y="18" text-anchor="end">点は系の原点。系の適用範囲ではない</text>

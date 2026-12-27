@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import DraftForm from '@/components/ui/DraftForm/DraftForm';
 import Link from "next/link";
 import { TOOL_INPUT, TOOL_LABEL, ToolLayout, ToolPanel, ToolSources } from '@/components/tools/ToolParts';
 import ShareResult, { useInitialSearch } from '@/components/tools/ShareResult';
@@ -106,12 +107,12 @@ function Sheet({ initial }: { readonly initial: ReturnType<typeof readShareParam
             const id = `note-${sheet}-${f.key}`;
             const value = notes[id] ?? '';
             return (
-              <div key={id} className="mt-3 break-inside-avoid text-sm text-(--ink-body) print:mt-2">
+              <DraftForm key={id} className="mt-3 break-inside-avoid text-sm text-(--ink-body) print:mt-2">
                 <label htmlFor={id} className="font-bold text-(--ink)">{f.label}</label>
                 <textarea id={id} rows={2} autoComplete="off" value={value} onChange={(e) => setNotes({ ...notes, [id]: e.target.value })} className={`${TOOL_INPUT} mt-1 print:hidden`} />
                 {/* 紙は入力した全文を出す（入力欄は行が切れるため）。空なら手書きの枠 */}
                 <div className="hidden min-h-12 break-words whitespace-pre-wrap border border-(--rule) p-2 print:block">{value}</div>
-              </div>
+              </DraftForm>
             );
           })}
           <p className="mt-1 text-px-12 text-(--ink-muted) print:hidden">記入した内容はこの画面の中だけに残り、再読み込みすると消えます。</p>

@@ -11,6 +11,7 @@ import Arrow from '@/components/ui/Arrow/Arrow';
 import { AFFILIATE_LINK_REFERRER_POLICY, AFFILIATE_LINK_REL, AffiliatePrBadge, TrackingPixel } from '@/components/ui/AffiliateParts';
 import { COCONALA_A8_PIXEL } from '@/config/affiliate-creatives';
 import { buildLearningCatalog, type LearningProduct, type LearningQualification } from '@/lib/learning-catalog';
+import { sampleGroups } from '@/lib/material-samples';
 import { buildPageMetadata } from '@/lib/metadata';
 import { externalLinkRel } from '@/lib/external-link-rel';
 
@@ -42,13 +43,42 @@ function ProductRow({ product, image }: { product: LearningProduct; image?: Lead
       {image && <LeadThumb image={image} />}
       <span className="min-w-0 flex-1">
         <span className="mb-1 flex items-center gap-2 text-xs text-(--ink-muted)">
-          {CHANNELS[product.channel]}{affiliate && <AffiliatePrBadge />}
+          <span>{CHANNELS[product.channel]}・{product.form}</span>{affiliate && <AffiliatePrBadge />}
         </span>
+        {product.audience && <span className="block text-xs font-bold text-(--ink-body)">{product.audience}</span>}
         <span className="block text-sm font-medium leading-relaxed text-(--ink)">{product.title}</span>
         {product.deadline && <span className="mt-1 block text-xs text-(--ink-muted)">{product.deadline}</span>}
       </span>
       <ArrowUpRight className="h-4 w-4 shrink-0 text-(--accent)" aria-hidden="true" />
     </a>
+  );
+}
+
+/** 買う前に試せる無料の見本。主な行は増やさず、開閉の中に置く */
+function FreeSamples({ exam }: { exam: LearningQualification }) {
+  const groups = sampleGroups([...exam.materials, ...exam.support]);
+  if (!groups.length) return null;
+  return (
+    <Disclosure variant="plain" chevron="start" className="border-t border-(--rule-soft) dark:border-(--rule-soft)"
+      summaryClassName="px-4 py-3 text-sm text-(--accent) transition-colors hover:bg-(--accent-fill)"
+      summary={`買う前に無料で試す（${groups.length}種類）`}>
+      <ul className="divide-y divide-(--rule-soft) border-t border-(--rule-soft) dark:border-(--rule-soft)">
+        {groups.map((group) => (
+          <li key={group.href + group.label}>
+            <Link href={group.href} data-cta="nav" data-cta-label={`sample-${exam.id}`} data-cta-placement="links-hub" className={ROW_CLASS}>
+              <span className="min-w-0 flex-1">
+                <span className="mb-1 block text-xs text-(--ink-muted)">{group.kind}・{group.fit === 'same' ? '教材と同じ範囲' : '教材には入っていない練習例'}</span>
+                <span className="block text-sm font-medium leading-relaxed text-(--ink)">{group.label}</span>
+                <span className="mt-1 block text-xs leading-relaxed text-(--ink-muted)">
+                  形を確かめられる教材：{group.products.slice(0, 2).join('、')}{group.products.length > 2 ? ` ほか${group.products.length - 2}点` : ''}
+                </span>
+              </span>
+              <Arrow />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </Disclosure>
   );
 }
 
@@ -109,7 +139,7 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
             data-cta="note" data-cta-label={`mokuji-${exam.id}`} data-cta-placement="links-hub" className={ROW_CLASS}>
             {mokujiImage && <LeadThumb image={mokujiImage} />}
             <span className="min-w-0 flex-1">
-              <span className="mb-1 block text-xs text-(--ink-muted)">note</span>
+              <span className="mb-1 block text-xs text-(--ink-muted)">note・教材一覧</span>
               <span className="block text-sm font-medium leading-relaxed text-(--ink)">{exam.featured ? '全教材の目次を見る' : '教材の目次を見る'}</span>
             </span>
             <ArrowUpRight className="h-4 w-4 shrink-0 text-(--accent)" aria-hidden="true" />
@@ -119,6 +149,7 @@ function QualificationCard({ exam }: { exam: LearningQualification }) {
         <SupportGuide support={exam.support} />
         {exam.support.map((product) => <ProductRow key={product.id} product={product} />)}
       </div>
+      <FreeSamples exam={exam} />
       {remaining.length > 0 && (
         <Disclosure variant="plain" chevron="start" className="border-t border-(--rule-soft) dark:border-(--rule-soft)"
           summaryClassName="px-4 py-3 text-sm text-(--accent) transition-colors hover:bg-(--accent-fill)"

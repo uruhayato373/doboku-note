@@ -13,7 +13,7 @@ import type { ReferenceItem } from '@/lib/extract-references';
 import { externalLinkRel } from '@/lib/external-link-rel';
 import InlineParts, { resolveHref } from '@/components/ui/InlineParts/InlineParts';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
-import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
+import MetaListItem, { META_ROW_LINK } from '@/components/ui/MetaListItem/MetaListItem';
 
 interface ExternalReferencesProps {
   references: ReferenceItem[];
@@ -25,7 +25,7 @@ export default function ExternalReferences({ references }: ExternalReferencesPro
   return (
     <MetaCard ariaLabel="参考資料" title="参考資料" lead={<>公的資料・解説記事への外部リンク（{references.length} 件）</>}>
       {/* 題が URL そのものの行はスマホ幅で折り返さずページを横にはみ出させる */}
-      <ul className="space-y-2 wrap-anywhere">
+      <ul className="wrap-anywhere sm:space-y-2">
         {references.map((item, i) => (
           <li key={`${item.url || 'no-url'}-${i}`}>
             {item.parts ? (
@@ -37,7 +37,7 @@ export default function ExternalReferences({ references }: ExternalReferencesPro
                 href={resolveHref(item.url)}
                 target="_blank"
                 rel={externalLinkRel(resolveHref(item.url))}
-                className="block group"
+                className={META_ROW_LINK}
               >
                 <MetaListItem title={item.title} source={item.source} />
               </a>
