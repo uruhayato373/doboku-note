@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { auditChannel, igPostsOf, igSlotProblems, tweetsOutsidePlan, xPostsOf } from '../scripts/lib/channel-plan-audit.mjs';
-import { loadChannelPlan, loadChannelPlanAudit } from '../scripts/lib/channel-plan.mjs';
+import { examMatches, loadChannelPlan, loadChannelPlanAudit } from '../scripts/lib/channel-plan.mjs';
 import { ConfigChannelAnnualPlan } from '../scripts/lib/dataset-schemas-content.mjs';
 import { readDataset } from '../scripts/lib/dataset-io.mjs';
 import { REPO_ROOT as root } from '../scripts/lib/repository-paths.mjs';
@@ -31,6 +31,11 @@ test('正しい投稿は通り、実際に照合した本数を返す', () => {
   assert.equal(a.checked, 2);
   assert.equal(a.fill.s1, 2);
   assert.equal(a.sales.s1, 1);
+});
+
+test('投稿の資格は、id が同じか別名の行き先が枠の資格なら合う', () => {
+  for (const [post, slot] of [['surveyor', 'surveyor'], ['civil-1', 'civil-construction-1'], ['civil-1+2', 'civil-construction-2']]) assert.ok(examMatches(post, slot), `${post} → ${slot}`);
+  for (const [post, slot] of [['surveyor', 'assistant-surveyor'], ['civil-1', 'civil-construction-2']]) assert.ok(!examMatches(post, slot), `${post} → ${slot}`);
 });
 test('枠の検査を始める前の投稿は数えない', () => {
   assert.equal(audit([post({ date: '2026-12-31', frame: undefined })]).targets, 0);
