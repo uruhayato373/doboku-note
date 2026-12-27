@@ -2,6 +2,7 @@ import images from '../../content/site/pe-first-stage/_shared/pop-image.json';
 import sharedImages from '../../content/site/_shared/pop-image.json';
 import { getMagazine, type MagazineId } from './note-magazines';
 import { classifyNoteProduct } from './note-product-classification';
+import { materialIdentity } from './material-identity';
 import { qualificationShortLabel } from './qualification-names';
 
 interface ImageVariant {
@@ -59,7 +60,9 @@ export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surfa
     width: variant.format.width,
     height: variant.format.height,
     alt: `${product.title}。${product.shortDescription || product.description} 教材の内容を見る（note）`,
+    // 画像は資格共通のことがあるので、対象の資格・部門と教材の形を文字で添える（画像だけにある識別の情報を作らない）
     caption: {
+      ...materialIdentity(id),
       title: product.title,
       description: product.shortDescription || product.description,
     },

@@ -15,7 +15,7 @@ test('1 文字の語は前の語へつなぎ、「受験ガ／イド」「科目
 test('学習を始めるのタイルは区切りの間だけで折り返す（keep-all と <wbr>）', () => {
   const src = readFileSync(new URL('../src/components/category/CategoryJumpNav.tsx', import.meta.url), 'utf8');
   assert.match(src, /\[word-break:keep-all\]/);
-  assert.match(src, /phraseSegments\(item\.label\)/);
+  assert.match(src, /phrases\(/);
   assert.match(src, /<wbr \/>/);
   assert.match(src, /data-cta-label="category-jump-nav"/);
 });

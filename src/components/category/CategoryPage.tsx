@@ -35,6 +35,8 @@ import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 import ResponsiveAffiliateBanner from '@/components/ui/SidebarAdBanner/ResponsiveAffiliateBanner';
 import ProgramSplitBanner from '@/components/ui/SidebarAdBanner/ProgramSplitBanner';
 import { pixelFor, resolvePlacements } from '@/lib/affiliate-placement';
+import ResumeSlot from '@/components/resume/ResumeSlot';
+import { resumeQuizzes } from '@/lib/resume/quizzes';
 import CategoryJumpNav from '@/components/category/CategoryJumpNav';
 import CategoryStudyNav from '@/components/category/CategoryStudyNav';
 import CategoryTopics from '@/components/category/CategoryTopics';
@@ -189,6 +191,7 @@ export default async function CategoryPage({
               </h1>
               <p className="text-px-15 leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
             </div>
+            {cat.area === 'exam' && <ResumeSlot category={slug} quizzes={resumeQuizzes(slug)} className="pt-4" />}
             <CategoryJumpNav category={slug} />
             <StudyRoutes category={slug} />
             {hubCtaMobile && (

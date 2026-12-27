@@ -1,5 +1,6 @@
 "use client";
 
+import { adGuard } from '@/config/ad-guard';
 import { useId, useState, type FormEvent } from "react";
 import Link from "next/link";
 import Button from "@/components/ui/Button/Button";
@@ -55,7 +56,7 @@ export default function MailSignup({
           確認メールを送りました。メールのボタンを押すと登録が完了します。
         </p>
       ) : (
-        <form noValidate onSubmit={onSubmit}>
+        <form className={adGuard("mail")} noValidate onSubmit={onSubmit}>
           <label htmlFor={`${id}-email`} className="block text-sm font-bold text-(--ink)">
             メールアドレス
           </label>

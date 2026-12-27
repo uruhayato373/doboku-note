@@ -1,4 +1,5 @@
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
+import type { ThumbTile } from '@/lib/thumb-tile';
 import { expandAbbreviations } from './query-alias';
 
 /**
@@ -14,6 +15,8 @@ export interface SearchIndexEntry {
   category: string;
   tags: string[];
   excerpt: string; // HTML (<mark> ハイライト付き)
+  /** 記事の意味タイル（年度・用語の節・法令など）。索引を作り直す前の結果には無い */
+  tile?: ThumbTile;
 }
 
 export interface SearchQuery {
@@ -46,7 +49,7 @@ type PagefindModule = {
 type PagefindData = {
   url: string;
   excerpt: string;
-  meta: { title?: string; image?: string };
+  meta: { title?: string; image?: string; tile?: string };
   word_count: number;
 };
 
@@ -78,11 +81,24 @@ function stripMark(html: string): string {
   return html.replace(/<\/?mark>/g, "");
 }
 
+const TILE_KINDS = new Set<string>(['year', 'compare', 'rate', 'steps', 'calendar', 'law', 'mark'] satisfies ThumbTile['kind'][]);
+
+function toTile(value: string | undefined): ThumbTile | undefined {
+  if (!value) return undefined;
+  try {
+    const tile = JSON.parse(value) as ThumbTile;
+    return TILE_KINDS.has(tile?.kind) ? tile : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 function toEntry(data: PagefindData): SearchIndexEntry {
   // 静的出力の .html は検索結果の表示用URLに持ち込まない。
   // 正規URLへ揃えることでdevでの遷移とサムネイル索引の照合も成立する。
   const url = new URL(data.url, SITE_ORIGIN);
   const path = (url.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/\/$/, '') || '/') + url.hash;
+  const tile = toTile(data.meta.tile);
   return {
     id: path.replace(/^\//, ""),
     title: data.meta.title ?? "",
@@ -91,6 +107,7 @@ function toEntry(data: PagefindData): SearchIndexEntry {
     category: categoryFromPath(path),
     tags: [],
     excerpt: data.excerpt,
+    ...(tile ? { tile } : {}),
   };
 }
 

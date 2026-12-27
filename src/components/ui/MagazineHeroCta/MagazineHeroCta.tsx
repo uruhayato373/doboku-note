@@ -7,6 +7,7 @@ import {
   buildMagazineUrl,
   type MagazineId,
 } from "@/lib/note-magazines";
+import { materialIdentity } from "@/lib/material-identity";
 import { brandOf } from "@/lib/exam-brand";
 import { NOTE_LINK_REL } from "@/lib/external-link-rel";
 import { CTA_STACK_WIDTH } from '@/lib/cta-stack';
@@ -48,6 +49,7 @@ export default function MagazineHeroCta({
 
   const image = noteCtaImage(id, 'body');
   const brand = brandOf(id);
+  const identity = materialIdentity(id);
   const catchCopy = magazine.ctaCatch ?? magazine.shortTitle ?? magazine.title;
   const sub = magazine.shortDescription ?? magazine.description;
   const button = magazine.ctaButton ?? "note で詳しく見る";
@@ -88,12 +90,14 @@ export default function MagazineHeroCta({
         >
           {magazine.badge}
         </span>
-        <span className="mt-3 text-balance text-px-18 font-black leading-snug text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.35)] sm:text-px-22">
+        {identity && <span className="mt-3 text-px-13 font-bold text-white">{identity.audience}</span>}
+        <span className="mt-1 text-balance text-px-18 font-black leading-snug text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.35)] sm:text-px-22">
           {catchCopy}
         </span>
         <span className="mt-2.5 rounded-[3px] bg-white/95 px-4 py-1 text-px-12 font-bold text-(--hero-cta-sub-ink) sm:text-px-13">
           {sub}
         </span>
+        {identity && <span className="mt-2 text-px-12 text-white">{identity.form}</span>}
         <Image
           src={`/images/character/avatar-${pose}.webp`}
           alt=""

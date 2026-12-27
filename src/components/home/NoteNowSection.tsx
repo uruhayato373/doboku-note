@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import HubCtaBanner from '@/components/ui/HubCtaBanner/HubCtaBanner';
 import Arrow from '@/components/ui/Arrow/Arrow';
+import SectionHeading from './SectionHeading';
 import { resolveHubCta } from '@/lib/hub-cta';
 import { WIDE_CONTAINER } from '@/components/layout/container';
 import businessDirection from '../../../config/business-direction.json';
@@ -22,11 +23,9 @@ export default function NoteNowSection() {
   if (ctas.length === 0) return null;
   return (
     <section className={`${WIDE_CONTAINER} py-8 sm:py-10`} aria-labelledby="home-note-now">
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-3 sm:mb-8">
-        <div>
-          <h2 id="home-note-now" className="font-serif text-2xl font-black text-(--ink) sm:text-3xl">いまの教材</h2>
-          <p className="mt-2 text-px-14 leading-relaxed text-(--ink-body)">試験の時期に合わせて、いま読むべき note の教材を資格ごとに案内しています。</p>
-        </div>
+      <SectionHeading id="home-note-now">いまの教材</SectionHeading>
+      <div className="mb-4 flex flex-wrap items-center justify-between gap-x-3">
+        <p className="text-px-14 leading-relaxed text-(--ink-body)">試験の時期に合わせて、いま読む note の教材を資格ごとに案内しています。</p>
         <Link
           href="/links"
           data-cta="note"

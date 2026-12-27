@@ -67,6 +67,10 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
     navigate({ q, category: newCategory, page: 1 });
   };
 
+  const announcement = isLoading || results.query !== q
+    ? (error ? "" : "検索しています")
+    : results.total > 0 ? `${results.total}件の記事が見つかりました` : "一致する記事はありません";
+
   // 右の欄の広告は、検索語があり結果が 1 件以上のときだけ（SearchRailAd）
   const showRailAd = !!q && !isLoading && results.query === q && results.total > 0;
 
@@ -79,7 +83,6 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
         <SearchBox
           value={query}
           onChange={setQuery}
-          placeholder="キーワードを入力して検索..."
           onSearch={handleSearch}
         />
       </div>
@@ -99,6 +102,8 @@ export default function SearchPageClient({ images, examCards, otherCategories, p
         /* Pagefind の遅延ロード中はスピナー → 結果でレイアウトが伸びる（PSI 実測 CLS 0.58）ため、
            結果領域の高さを先に確保して下のフッターが跳ねないようにする。 */
         <div className="min-h-[60vh]">
+          {/* 結果の件数・失敗は、表示が入れ替わっても読み上げが続くよう、常に置いた 1 か所で伝える */}
+          <p className="sr-only" role="status">{announcement}</p>
           <SearchResults images={images}
             results={results}
             isLoading={isLoading}
@@ -141,8 +146,13 @@ export function SearchPageFallback({ examCards, otherCategories, popular, header
     <TwoColumnShell as="div" stretchAside aside={aside}>
       {header}
       <div className="mb-4">
-        <SearchBox value="" onChange={noop} placeholder="キーワードを入力して検索..." onSearch={noop} />
+        <SearchBox />
       </div>
+      <noscript>
+        <p className="mb-6 text-sm text-(--ink-body)">
+          検索結果の表示には JavaScript が必要です。JavaScript を使えない環境では、下の資格・分野の一覧から記事を探せます。
+        </p>
+      </noscript>
       <div className="mb-8">
         <SearchFilters category="" onCategoryChange={noop} hasQuery={false} onReset={noop} />
       </div>

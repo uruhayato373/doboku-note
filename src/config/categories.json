@@ -563,6 +563,7 @@
     "order": 50,
     "visible": false,
     "layout": {
+      "view": "concrete",
       "sort": "concrete",
       "groupLabels": {
         "guide": "受験ガイド",
@@ -571,7 +572,19 @@
       "groupDescriptions": {
         "guide": "第二次検定の経験記述の書き方・過去問の傾向",
         "primary": "令和4〜8年度の問題番号に沿った公式正答と独自解説（問題文は公式PDFで開く）"
-      }
+      },
+      "jumps": [
+        {
+          "href": "#sec-guide",
+          "label": "受験ガイド",
+          "goal": "試験を知る"
+        },
+        {
+          "href": "#sec-primary",
+          "label": "第一次検定 過去問",
+          "goal": "過去問を解く"
+        }
+      ]
     }
   },
   {

@@ -44,7 +44,7 @@ export default function MagazineTopBanner({
   ].includes(trackLabel ?? '');
   if (image) return <NoteImageCta href={url} image={compact ? { ...image, caption: { ...image.caption, title } } : image} scopeNotice={scopeNotice}
     trackLabel={`${magazineId}:${trackLabel ?? "unknown"}`} placement={"article-top"} compact={compact} showDescription={showDescription}
-    actionLabel={compact || showDescription ? '教材の内容を見る（note） →' : undefined} className={`mb-8 ${CTA_STACK_WIDTH}`} />;
+    className={`mb-8 ${CTA_STACK_WIDTH}`} />;
   const brand = brandOf(magazineId);
 
   return (

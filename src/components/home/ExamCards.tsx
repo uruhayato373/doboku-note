@@ -1,3 +1,4 @@
+import { adGuard } from '@/config/ad-guard';
 import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 import { BookOpen, BookOpenCheck, Box, Boxes, CodeXml, Cpu, DraftingCompass, Fish, Landmark, Monitor, Network, Route, ScanSearch, ScrollText, TrafficCone, Waves, Wrench } from "lucide-react";
@@ -143,7 +144,7 @@ export function ExamList({ exams, className = '', fit = 'page', ctaLabel }: { ex
 
 export default function ExamCards({ exams, variant = 'tile' }: ExamCardsProps) {
   return (
-    <section id="exams" className={`scroll-mt-24 ${WIDE_CONTAINER} py-8 sm:py-10`}>
+    <section id="exams" className={`${adGuard('exams')} scroll-mt-24 ${WIDE_CONTAINER} pb-8 pt-5 sm:pb-10 sm:pt-8`}>
       <SectionHeading href="/exam" aside={`${exams.length}資格`}>資格を選んで学ぶ</SectionHeading>
       {variant === 'list'
         ? <ExamList exams={exams} ctaLabel="home-exams" />
