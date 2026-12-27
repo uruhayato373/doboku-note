@@ -40,7 +40,7 @@
       "status": "trial",
       "role": "発見",
       "lengthMinutes": { "min": 20, "max": 60 },
-      "ctaKinds": ["note-magazine", "links-hub"],
+      "ctaKinds": ["note-magazine", "links-hub", "site-article"],
       "producedBy": "承認済みパックがあるとき: compilation.json（章立てと冒頭・章の区切り・締めの語り）→ npm run build-video-compilation が場面から storyboard.json を生成 → render-longform（新しい台本は書かない）。つなぐ元が無いとき: video-pack.json の outline.format を compilation にし、章の区切り場面（cNN-title）つきの台本を新しく書く",
       "evidence": ["docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"],
       "packIds": ["c1-ichiji-doko-soumatome"],
