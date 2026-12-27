@@ -405,6 +405,8 @@
 
 完了の条件: npm run stock に4本が保管で出る。npm run video-factory -- gate --pack <作品> --stock が4本とも ok。
 
+**観測（2026-12-27）**　pe1-kiso-keisan-matome が images-exhausted と出るのは、Codex の上限のエラーで生成の回数を使い切ったため（図の誤りではない）。解除後は npm run video-factory -- plan --pack pe-first-stage/pe1-kiso-keisan-matome --retry c05-newton,c03-table,c03-end で回数を戻してから流す。ce-haigou と c1-kouzou も同じ表示なら、未生成の場面を --retry で戻す
+
 
 
 
