@@ -200,34 +200,34 @@
       "pages": 2,
       "pass": 2,
       "fail": 0
+    },
+    {
+      "runId": "20261227T052435Z",
+      "at": "2026-12-27T05:31:40.605Z",
+      "base": "http://localhost:3025",
+      "pages": 22,
+      "pass": 22,
+      "fail": 0
     }
   ],
   "pages": {
     "about": {
-      "layoutSha256": "0edc8151ffd0842e33517bed1299747f1af931e11e2581d92d226ddb79203817",
+      "layoutSha256": "5b532b56579ee12cfc44ad87870424826382feccacdd5e1cab8c8458a5bf0d21",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T00:40:10.212Z",
-      "runId": "20261117T003743Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/about",
       "findings": [
         {
           "severity": "minor",
-          "type": "typography",
-          "detail": "パンくず（HOME › ABOUT）が 11px で小さく、押す範囲も 31×17px と狭い。",
-          "viewport": "w375",
-          "shot": "w375-01.png"
+          "type": "content",
+          "detail": "冒頭で 18 資格と書く一方、「対応試験」「学習を始める」には 2〜3 資格しか出ず、他の資格の受験者は入口が分からない。",
+          "shot": "w375-03.png"
         },
         {
           "severity": "minor",
-          "type": "cta",
-          "detail": "「X @doboku373」「運営者について →」が薄く小さい文字だけのリンクで、ボタンのように見えず押す範囲も狭い。",
-          "shot": "w375-02.png"
-        },
-        {
-          "severity": "minor",
-          "type": "layout",
-          "detail": "「学習を始める」の 3 つ目のカードが 2 行目に 1 枚だけ残る。お問い合わせのボタン（青の塗り・白の枠）の形・大きさは揃っていて崩れなし。",
-          "viewport": "w1440",
+          "type": "consistency",
+          "detail": "サイトコンセプトと対応試験の見出しだけ中央寄せで、前後の左寄せの区画と揃わない。",
           "shot": "w1440-02.png"
         }
       ],
@@ -235,23 +235,29 @@
       "ticket": null
     },
     "exam-hub-cem": {
-      "layoutSha256": "f9f254ab7be0b962112d2601bfc9164d574dfab08c1faf7981be034ae58d6dc5",
+      "layoutSha256": "9741ee6c129eeb8e26519d8b8eeffe6fd66787366b6899b7f048a589cbd3a24d",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T09:32:15.941Z",
-      "runId": "20261117T092839Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/pe-comprehensive-management",
       "findings": [
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "5 管理学習ガイドのカードが 2 列で最後の 1 枚だけ行に残る。",
-          "viewport": "w768",
-          "shot": "w768-04.png"
+          "type": "content",
+          "detail": "試験が終わった時期（12 月）にも「R8 予想問題」「記述式直前対策2026」が現役の対策として中段に並び、次年度の受験者が迷う。",
+          "shot": "w768-02.png"
         },
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "右の欄に広告枠の空白の箱が単独で残る（開発用の代替表示）。転職バナー（Groovement）は PC の右の欄で 1 回のみで重複はない。",
+          "detail": "タブレット幅の 5 管理カードは 2 列で、社会環境管理が 1 枚だけ残る。",
+          "viewport": "w768",
+          "shot": "w768-03.png"
+        },
+        {
+          "severity": "minor",
+          "type": "consistency",
+          "detail": "PC 幅の 5 管理カードは情報管理だけ高さと見出しの位置が隣とずれる。",
           "viewport": "w1440",
           "shot": "w1440-03.png"
         }
@@ -260,140 +266,215 @@
       "ticket": null
     },
     "exam-hub-civil1": {
-      "layoutSha256": "2b976845263704aa9f47e5477ce01ae585a968de6f43ac0c33eac18c47e818d3",
+      "layoutSha256": "9b9bfd5ec81eddec148b185fa8f728c4ce9596330c340b743019811ca261776c",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T09:32:15.941Z",
-      "runId": "20261117T092839Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/civil-construction-1",
       "findings": [
         {
           "severity": "minor",
+          "type": "typography",
+          "detail": "スマホ幅で章名「施工管理・施…」「環境保全・建設…」や受験ガイドの説明文が「…」で切れ、全体が読めない。",
+          "viewport": "w375",
+          "shot": "w375-03.png"
+        },
+        {
+          "severity": "minor",
           "type": "cta",
-          "detail": "PC の右の欄では転職バナー（ビルドジョブ）が 1 回だけになり、人気記事を挟んだ近接の重複は解消している。",
-          "viewport": "w1440",
-          "shot": "w1440-02.png"
+          "detail": "最初の画面付近で教材カードの「note で一覧を見る」と「この資格の教材一覧を見る」が近接し、同じ行き先に見える導線が重なる。",
+          "shot": "w768-01.png"
         },
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "右の欄の下部に広告枠の空白の箱が単独で残り、ほかの欄から離れて浮いて見える（開発用の代替表示）。",
-          "viewport": "w1440",
-          "shot": "w1440-03.png"
+          "detail": "キャリア・転職の横送りで 3 枚目のカードだけ背が高く、送りボタンがカードの文字に重なる。",
+          "viewport": "w768",
+          "shot": "w768-05.png"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "exam-hub-gyosei": {
+      "layoutSha256": "1d675c9574752b30a98f1a98fec0c14f76a7adbfa66c5b240aaa5243acd2f686",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/exam/administrative-scrivener",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "cta",
+          "detail": "スマホ・タブレット幅では有料教材のカードがページの8割前後の位置にあり、上部は「教材一覧を見る」の文字リンクだけになる。",
+          "viewport": "w375",
+          "shot": "w375-02.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "exam-overview": {
-      "layoutSha256": "1c2bd327db5c1850749dbc1401693e41dc9e75e68c5f821604846edaf47d08b2",
+      "layoutSha256": "cc27c7aff7f7ab0f2b1714ac9ab4b05aed83224ffe182512d12dcf2a733cc20f",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T00:15:43.374Z",
-      "runId": "20261117T000950Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/civil-construction-1/guide/exam-overview",
       "findings": [
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "「受験ガイドの続き」の枠は次の記事 1 枚だけで、左半分が空いて見える。枠の内側の余白が本文の端より約 8px 内側にある。",
-          "viewport": "w1440",
-          "shot": "w1440-05.png"
+          "detail": "記事末でPR広告と「教材一覧」のカードは左右に16px内側、上下の参考資料の箱と「この資格の記事一覧を開く」は画面の端までで、区画の左右の端が揃っていない。",
+          "viewport": "w375",
+          "shot": "w375-cta-01.png"
         },
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "記事末の「受験ガイドの続き」「参考資料」「執筆者」の枠が画面の左右いっぱいに広がり、本文の左右 16px の余白と揃っていない。見出し・影の崩れはない。",
+          "type": "cta",
+          "detail": "関連キーワードのリンク行が高さ20px前後で詰まっていて、指で押し分けにくい。",
           "viewport": "w375",
-          "shot": "w375-05.png"
+          "shot": "w375-04.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "guide": {
-      "layoutSha256": "acf6f3a7727ef61232c8a16e90299b869e2c090c05fbd3c6242470a4b8196a64",
+      "layoutSha256": "dac88c6224b15f74c40648a17c2e13d5ac902efcf610670cb9a91240903c13a3",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T00:40:10.212Z",
-      "runId": "20261117T003743Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/civil-construction-1/guide/strategy",
       "findings": [
         {
           "severity": "minor",
-          "type": "cta",
-          "detail": "パンくず（ホーム › 資格試験 › …）が 11px・高さ 17px で、スマホでは押しにくい。折り返さず 1 行に収まり崩れはない",
-          "viewport": "w375",
-          "shot": "w375-01.png"
+          "type": "typography",
+          "detail": "スマホ幅では専門土木の帯の図の最小文字が約9.4pxになる（この図はスマホの撮影区間に入っていないため、SVG の文字指定と表示幅からの計算）。768px の撮影でも図中の注記は小さい。",
+          "viewport": "w375"
         },
         {
           "severity": "minor",
-          "type": "content",
-          "detail": "「AdSense doboku-end-multiplex」と書かれた破線の仮枠が記事末や右側・本文中に出る（ローカル配信の代替表示と思われ、本番では広告が入る想定）",
-          "shot": "w375-06.png"
+          "type": "cta",
+          "detail": "第1次検定の得点戦略の記事の途中に、第2次の経験記述（完成答案）の導線が出て、前後の文脈とつながらない。",
+          "shot": "w375-cta-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "layout",
+          "detail": "「この資格のほかの学習先」のカードが2列で、3枚目が1つだけ次の行に残る。",
+          "viewport": "w768",
+          "shot": "w768-05.png"
+        },
+        {
+          "severity": "minor",
+          "type": "typography",
+          "detail": "パンくずの文字が 11px で、どの画面幅でも補助の文字として小さい。"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "home": {
-      "layoutSha256": "9cab02825686a529d502080bf59d06a412bf66a447b320732f77927697d207fd",
+      "layoutSha256": "904303dba775f73809411c1fecb248442251f377a4aadb1f84ad457df3b77f94",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T00:40:10.212Z",
-      "runId": "20261117T003743Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/",
       "findings": [
         {
           "severity": "minor",
-          "type": "typography",
-          "detail": "記事カードの資格ピル・タグ・日付が 10px 台で小さいが、読み取れる範囲で主導線ではない",
-          "viewport": "w375",
-          "shot": "w375-02.png"
-        },
-        {
-          "severity": "minor",
-          "type": "cta",
-          "detail": "フッターや「運営者について →」「X @doboku373」の押す範囲が高さ 20px 前後で小さい",
-          "viewport": "w375",
-          "shot": "w375-03.png"
+          "type": "hierarchy",
+          "detail": "18資格が同じ大きさ・同じ形のカードで並び、主な資格が目立たない。スマホ幅ではこの一覧が長く、教材の案内まで約1.7画面分送る必要がある。"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "keyword": {
-      "layoutSha256": "2ff4cfe61429f1e139073c8384287b957e7c3ad6677d9ed88c70d6082fe4f287",
+      "layoutSha256": "197c149335004e048c23b1f26955fde4273aa79227db3fcffdbf48dfebc40117",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T04:59:33.545Z",
-      "runId": "20261117T045600Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/pe-comprehensive-management/keywords/alarp-principle",
       "findings": [
         {
           "severity": "minor",
           "type": "hierarchy",
-          "detail": "右の欄の上から広告・運営者カード・広告・教材バナーが続き、カードの枠・角丸・影・題名は揃っているが、広告が運営者カードを挟んで 3 枚あり、右の欄の主役が分かりにくい。",
+          "detail": "「キーワードの続き」の分類タイル（安全の概念 用語など）が本文の見出しより大きな文字で表示され、記事名より分類名が目立つ。",
+          "viewport": "w768",
+          "shot": "w768-03.png"
+        },
+        {
+          "severity": "minor",
+          "type": "typography",
+          "detail": "本文中のリンク「残留リスク」が折り返して最後の行が「ク」1文字になる。",
           "viewport": "w1440",
-          "shot": "w1440-01.png"
+          "shot": "w1440-02.png"
+        },
+        {
+          "severity": "minor",
+          "type": "typography",
+          "detail": "パンくずの文字が 11px で、どの画面幅でも補助の文字として小さい。"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "laws": {
+      "layoutSha256": "1581942c663476ef45e28a6a3b864e351bdf35c81039ac9d19504fee8b4172e4",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/laws",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "hierarchy",
+          "detail": "スマホ幅で2万px を超える長いページで、冒頭に分野や「法令と分野の対応」へ飛ぶ目次がなく、目的の法令まで送り続けることになる。",
+          "viewport": "w375",
+          "shot": "w375-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "同じ法令のカードが複数の分野の区画に繰り返し出て、一覧が長くなっている。",
+          "shot": "w768-04.png"
+        },
+        {
+          "severity": "minor",
+          "type": "other",
+          "detail": "「法令と分野の対応」の分野リンクは文字の高さしかなく（約20px）、スマホでは隣を押しやすい。",
+          "viewport": "w375",
+          "shot": "w375-04.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "links": {
-      "layoutSha256": "d3f19741754d9fabc3015f29bc800a7ff3fbcf15ead5292bfbe75e912af8d2ba",
+      "layoutSha256": "e255a2028da84c8ed1f6128129a5f759542c7e8870535fcb980d130767ecb2cb",
       "verdict": "pass",
-      "reviewedAt": "2026-11-16T04:22:37.289Z",
-      "runId": "20261116T041539Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/links",
       "findings": [
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "2 列で教材の件数が違うカードが並ぶため、短いカードの下に大きな空白が残る（技術士 第一次試験の右・コンクリート技士の下など）。内容は読める。",
-          "viewport": "w768",
-          "shot": "w768-01.png"
+          "type": "content",
+          "detail": "同じ「答案を人に見てもらうか迷ったら」の説明が資格カードごとに繰り返され、特にスマホ幅で一覧が長くなる。",
+          "viewport": "w375",
+          "shot": "w375-02.png"
         },
         {
           "severity": "minor",
           "type": "typography",
-          "detail": "PR 表記が 10px と小さい。ヘッダーのロゴなど押せる範囲が 32px 未満のものがある。",
+          "detail": "PR の表示が10px と小さく、広告の区別に気づきにくい。",
+          "shot": "w375-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "hierarchy",
+          "detail": "資格の切り替えボタンが横に切れ、スマホ幅では1級土木のカードがページの中ほど以降になって見つけにくい。",
           "viewport": "w375",
           "shot": "w375-01.png"
         }
@@ -402,219 +483,312 @@
       "ticket": null
     },
     "past-exam": {
-      "layoutSha256": "26e5c5ba47407a35e045518196643745ec0c5b2264d4c9c9691bf3d751d06c43",
+      "layoutSha256": "8cfabea5a804fe5b1e2477a60c8687a533b59763bc9de962d82b2550b59c9ddb",
       "verdict": "pass",
-      "reviewedAt": "2026-11-24T08:25:23.485Z",
-      "runId": "20261124T082315Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/civil-construction-1/secondary/r06",
-      "findings": [
-        {
-          "severity": "minor",
-          "type": "cta",
-          "detail": "スマホ幅の転職バナーのうち RSG は「年収1000万を目指せる 建設専門の転職サイト／まずは転職無料相談」と読め、何のサービスか分かる（前回の指摘は解消）。一方コンストワークの 320x50 は「施工管理職／詳しくはこちら」だけで、転職サービスだと分かる語が無く、得られるものが読み取りにくい（w768 も同じ素材。PC 幅の大きい素材は「土日休み・研修充実」まで読める）。",
-          "viewport": "w375",
-          "shot": "w375-03.png"
-        },
-        {
-          "severity": "minor",
-          "type": "cta",
-          "detail": "1級土木 教材パックの note 導線が記事冒頭・問題7の後・記事末尾の 3 回出る。連続はしていないが、スマホ幅では同じ画像バナーが何度も目に入る。",
-          "viewport": "w375",
-          "shot": "w375-cta-01.png"
-        },
-        {
-          "severity": "minor",
-          "type": "typography",
-          "detail": "パンくず（11px）など補助の文字が 12px 未満。",
-          "shot": "w375-01.png"
-        }
-      ],
+      "findings": [],
       "deterministic": [],
       "ticket": null
     },
     "pillar": {
-      "layoutSha256": "7d8f669288d97105f0729cd32fa73dcc3e84df7abc151f1a9399070bb822de73",
+      "layoutSha256": "59d347465d07868d063cfc8bab6f5bd7e290291b747ac9f7aa6ae7e929c89787",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T04:59:33.545Z",
-      "runId": "20261117T045600Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/pe-comprehensive-management/pillar/economic-management-pillar",
       "findings": [
         {
           "severity": "minor",
-          "type": "cta",
-          "detail": "右の欄に転職系の PR バナーが 3 つ（Groovement・MyVision・NewMA）と note 教材バナーが並び、カードの並びが広告寄りで重い。創作は別々で重複ではない。",
-          "viewport": "w1440",
-          "shot": "w1440-01.png"
+          "type": "consistency",
+          "detail": "冒頭の note カードだけ題名と補足に下線が付き、同じページの他の note カードと見た目が食い違う。",
+          "shot": "w768-01.png"
         },
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "「5 管理学習ガイドの続き」の箱は左半分が空白で、次へのカードが右に 1 枚だけ寄る。読めない崩れではない。",
-          "viewport": "w1440",
-          "shot": "w1440-05.png"
+          "type": "content",
+          "detail": "本文と「よくある質問」に「PDF写し」という制作側の言い方が出ており、初めて読む受験者には意味が伝わりにくい。",
+          "viewport": "w375",
+          "shot": "w375-05.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "practice": {
-      "layoutSha256": "83abaaf282960e0600845781b4a2d8f05bcc6c92f2ac1f6263aaa070054a15f7",
+      "layoutSha256": "ec3944e93032b405e66c48cba5f061bc028c5afdfff412d20dd4d674e4251d07",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T04:59:33.545Z",
-      "runId": "20261117T045600Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/practice/oshms-pdca-site-operation",
       "findings": [
         {
           "severity": "minor",
+          "type": "typography",
+          "detail": "本文の図の凡例・注記（「右の矢印：実績を次期の目標へ戻す」など）が本文よりかなり小さい約9pxで、スマホでは拡大しないと読みにくい。",
+          "viewport": "w375",
+          "shot": "w375-02.png"
+        },
+        {
+          "severity": "minor",
+          "type": "typography",
+          "detail": "ページの題名が「方／針」と語の途中で改行され、題名が一目で読み取りにくい（w1440でも同じ、w1440-01.png）。",
+          "viewport": "w768",
+          "shot": "w768-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "パンくずの最後が英語の「GUIDE」だけで、読者には何の階層か分からない。",
+          "shot": "w375-01.png"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "practice-index": {
+      "layoutSha256": "c0e9f50b65d32a39fa5eaed0faa01b1af966e2b3e68d10aac65890ba8415e27a",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/practice",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "cta",
+          "detail": "運営者欄の「note で土木系資格の対策を発信中」は w1024 以上の右列にだけ出て、w375・w640・w768 には note への導線が無い。個別商品ではなく運営者の発信先の案内なので minor とした。",
+          "viewport": "w375",
+          "shot": "w375-05.png"
+        },
+        {
+          "severity": "minor",
+          "type": "consistency",
+          "detail": "同じ「公物の管理」の区画で、手引き2件は角丸・影・説明つきのカード、続く分類は角ばった枠の太字の行と、同じ役割の入口の形が食い違う。",
+          "shot": "w375-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "typography",
+          "detail": "「よく読まれている記事」1件目の説明が「土木は強度、建築は日数で決…」と途中で切れる。",
+          "viewport": "w375",
+          "shot": "w375-04.png"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "primary-paper": {
+      "layoutSha256": "14dd1ca2dd24dc3f266ab0025507a26ef840ca4f22925017bdf2c32bc4932228",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/exam/civil-construction-1/primary/r08-a",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "問題 No.2 の問題文の空欄が枠のない空白になっていて、「文章中の　の（イ）～（ニ）」と文字が抜けたように見える。",
+          "shot": "w768-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "cta",
+          "detail": "教材の導線は全66問の後（ページの9割より下）にしかなく、スマホ幅では途中で離れる読者の目に入らない。",
+          "viewport": "w375",
+          "shot": "w375-cta-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "cta",
+          "detail": "1級土木の過去問を解き終えた位置に第二新卒向けの転職広告が出て、前後の内容とつながらない。",
+          "viewport": "w375",
+          "shot": "w375-cta-02.png"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "quiz": {
+      "layoutSha256": "69d3af9138cbb4316df82b47a78ddf4fbad6429eae0148a81a720c9910bff82a",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/tools/kakomon-quiz",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "見出し下の説明と、その直下の段落がほぼ同じ内容を繰り返し、演習の開始が下がる。",
+          "shot": "w375-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "hierarchy",
+          "detail": "年度別の一覧が古い順で、最新の令和8年度が最後にある。",
+          "shot": "w375-02.png"
+        },
+        {
+          "severity": "minor",
           "type": "layout",
-          "detail": "右の欄は記事の中ほどで終わり、以降は広告の枠だけが離れて残る（開発サーバーの代替表示）。カードの揃い・はみ出し・空の箱は無い。",
-          "viewport": "w1440",
-          "shot": "w1440-03.png"
+          "detail": "タブレット・PC 幅の教材カードは 2 列で文字の欄が狭く、題名が 5 行前後に折り返して読みにくい。",
+          "viewport": "w768",
+          "shot": "w768-02.png"
+        }
+      ],
+      "deterministic": [],
+      "ticket": null
+    },
+    "search": {
+      "layoutSha256": "bf33588f94550ab5db2095e9cc168ac6a58945893728f4b04d62ab572f6a75a0",
+      "verdict": "pass",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/search?q=%E7%9B%9B%E5%9C%9F",
+      "findings": [
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "検索結果の抜粋が「note.」「.」「）」で始まるものがあり、本文と関係ない文字が混じって読みにくい。",
+          "shot": "w375-01.png"
+        },
+        {
+          "severity": "minor",
+          "type": "content",
+          "detail": "「第2章 土工」という同じ題名の基準資料が並び、どの機関の文書か一覧では区別できない。",
+          "shot": "w768-02.png"
+        },
+        {
+          "severity": "minor",
+          "type": "cta",
+          "detail": "PC幅にある転職バナーと note への導線が、スマホ・タブレット幅では出ない。"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "standards-chapter": {
-      "layoutSha256": "f3ec548d1c2899b8faf68309bfb4bc98c3ca5a1469471748447212acdbd2eb21",
+      "layoutSha256": "7885ee6bb1a5e0c26d87867d6c7331973615eb99ba3cc32dfe162335b647e6d4",
       "verdict": "pass",
-      "reviewedAt": "2026-11-24T08:25:23.485Z",
-      "runId": "20261124T082315Z",
-      "path": "/standards/kinki/common/chapters/1-3",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
+      "path": "/standards/mlit/common/1-3",
       "findings": [
         {
           "severity": "minor",
           "type": "cta",
-          "detail": "スマホ幅の転職バナーは RSG（「建設専門の転職サイト／転職無料相談」）・ビルドジョブ（「建設業界に特化した転職支援サービス」）は何のサービスか読める。コンストワークは「施工管理職／詳しくはこちら」で転職と分かる語が無く、やや分かりにくい。",
+          "detail": "ページ末で建設業向けの転職広告が2枚続けて縦に並び、画面1つ分を超えて広告だけになって出典やデータの欄が遠くなる。",
           "viewport": "w375",
-          "shot": "w375-cta-02.png"
-        },
-        {
-          "severity": "minor",
-          "type": "cta",
-          "detail": "最初の画面にビルドジョブ系のバナーが、右上のサイドバー・本文中・目次下の建設JOBs の 3 つ同時に見え、同じ転職導線が重なって見える。",
-          "viewport": "w1440",
-          "shot": "w1440-01.png"
-        },
-        {
-          "severity": "minor",
-          "type": "typography",
-          "detail": "パンくずなど補助の文字が 12px 未満。",
-          "shot": "w375-01.png"
+          "shot": "w375-cta-01.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "standards-index": {
-      "layoutSha256": "49657bbf6a07a38bb836019a29d8ba356e9c10f39ae02ca82153abf42d752dec",
+      "layoutSha256": "43ff0d00f0c5d968f1b584a11ff11761e5d33b609cf3b296aab97c8058a25628",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T05:04:01.200Z",
-      "runId": "20261117T050221Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/standards",
       "findings": [
         {
           "severity": "minor",
-          "type": "consistency",
-          "detail": "右の欄で「共通仕様書を章から読む」「実務・比較・データ」の行は矢印が無く、「テーマから読む」の行は右端に矢印があり、同じ一覧でも行の形が少し違う",
+          "type": "layout",
+          "detail": "PC 幅では本文の列が先に終わり、右の列だけが長く続いて左側に大きな余白が残る。",
           "viewport": "w1440",
-          "shot": "w1440-01.png"
+          "shot": "w1440-02.png"
         },
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "発行機関の一覧で、四国地方整備局の隣など空の枠が残る（w1440 も同様）",
-          "viewport": "w768",
-          "shot": "w768-01.png"
+          "type": "cta",
+          "detail": "スマホ幅の上側の広告は高さ 50px 前後に縮み中の文字が読みにくい。基準書のページに就活の広告が続き、文脈ともつながらない。",
+          "viewport": "w375",
+          "shot": "w375-03.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "textbook": {
-      "layoutSha256": "e24df0d9a0bfe291e53565296a372b08ad5652ba47f39957291ba8a25d3feff9",
+      "layoutSha256": "16e6c06c9004d992e55965b1e631ad678242017431dc595236afefe5b9e8852a",
       "verdict": "pass",
-      "reviewedAt": "2026-11-24T06:48:13.562Z",
-      "runId": "20261124T064636Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/exam/civil-construction-1/textbook/network-schedule",
       "findings": [
         {
           "severity": "minor",
           "type": "typography",
-          "detail": "スマホ幅で「ネットワーク計算の演習」や EST の図が縮小され、図中の文字（A=4・手順の囲み）が 7px 前後でかなり小さい。本文は読めるが図の細部は拡大しないと読みにくい。",
+          "detail": "スマホ幅では本文の図の最小文字が約9.4px（11px の図を 343px に縮小）になり、CP の特定方法や4時刻の定義の行は拡大なしでは読みにくい（判読は可能）。",
           "viewport": "w375",
-          "shot": "w375-04.png"
+          "shot": "w375-03.png"
         },
         {
           "severity": "minor",
           "type": "layout",
-          "detail": "最後の区画とフッターの間に約 500px の空のグレー余白が続く（768 では約 200px、1440 では約 80px）。",
-          "viewport": "w375",
-          "shot": "w375-06.png"
+          "detail": "最遅開始時刻の数式の箱が右端で切れ、横に送れることが画面から分からない。スマホでは式の前半しか見えない。",
+          "shot": "w375-03.png"
         },
         {
           "severity": "minor",
-          "type": "cta",
-          "detail": "記事内の PR バナー（Constwork・RSG）が横長を切り詰めて表示され、訴求文言の一部が見えない。",
+          "type": "layout",
+          "detail": "「先行作業の完了依存」の図で矢線が作業名 C の文字に重なる。",
           "viewport": "w768",
-          "shot": "w768-cta-02.png"
+          "shot": "w768-02.png"
         },
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "結合点の図で矢線 C のラベルが線に重なり気味に見える（意味は読み取れる）。前回の LFT 計算ルール図・EST/LFT 併記図の重なり（③の 16 と 12）は、今回撮影した範囲では解消している。",
-          "viewport": "w1440",
-          "shot": "w1440-02.png"
+          "type": "typography",
+          "detail": "パンくずの文字が 11px で、どの画面幅でも補助の文字として小さい。"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "tools": {
-      "layoutSha256": "7b8d71799bf7a9c81b9ef7641fb3d3d1a4327c82368366ece2eec84f53e7bb63",
+      "layoutSha256": "c606c774af9fdb55adc3885432fb9f8fe9ec20c3c65fa2db0de143dd82360624",
       "verdict": "pass",
-      "reviewedAt": "2026-11-17T00:40:10.212Z",
-      "runId": "20261117T003743Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/tools/keiken-charcount",
       "findings": [
         {
           "severity": "minor",
-          "type": "typography",
-          "detail": "題名「施工経験記述 文字数チェッカー」の最後の「ー」だけが 3 行目に折り返されている。",
-          "viewport": "w375",
-          "shot": "w375-01.png"
-        },
-        {
-          "severity": "minor",
-          "type": "typography",
-          "detail": "パンくず（HOME / TOOLS）と「無料ツール」のピルが 11px で小さく、押す範囲も 17px と低い。表示・配置の崩れはない。",
-          "viewport": "w375",
-          "shot": "w375-01.png"
+          "type": "cta",
+          "detail": "「完成答案集」の 2 枚は note の有料教材だと画面から分からず、無料の解説記事の続きに見える。",
+          "shot": "w375-02.png"
         }
       ],
       "deterministic": [],
       "ticket": null
     },
     "topics": {
-      "layoutSha256": "d3355707dc8574426f3f18a52f3314a87dabf70ab76932996db7bd76308ad17e",
+      "layoutSha256": "2fe338e51e1d1b88e9a2647e4e521e00b07ac7b974f00ca6d45f5f337633b907",
       "verdict": "pass",
-      "reviewedAt": "2026-11-16T23:56:18.583Z",
-      "runId": "20261116T235434Z",
+      "reviewedAt": "2026-12-27T05:31:40.604Z",
+      "runId": "20261227T052435Z",
       "path": "/topics/safety-laws",
       "findings": [
         {
           "severity": "minor",
           "type": "cta",
-          "detail": "有料教材の導線がページ終盤にあり、長い法令の一覧を読み進めないと届かない。",
-          "viewport": "w375",
+          "detail": "有料教材と関連テーマが長い法令一覧の後ろ（ページの約 9 割の深さ）にあり、多くの読者はそこまで届かない。",
           "shot": "w375-cta-01.png"
         },
         {
           "severity": "minor",
-          "type": "layout",
-          "detail": "有料教材のカードとビルドジョブのバナーが本文幅の左半分ほどで止まり、右が空いている。",
-          "viewport": "w1440",
-          "shot": "w1440-06.png"
+          "type": "hierarchy",
+          "detail": "ページ後半の法令一覧が非常に長く（スマホ幅で全体が約 23,000px）、同じ重さの行が続いて目が止まらない。",
+          "viewport": "w375",
+          "shot": "w375-04.png"
+        },
+        {
+          "severity": "minor",
+          "type": "other",
+          "detail": "スマホ幅で法令名や記事名の行が高さ 18px 前後と詰まり、押し間違えやすい。記事名や分野名は本文と同じ黒字で、押せると分かりにくい。",
+          "viewport": "w375",
+          "shot": "w375-02.png"
         }
       ],
       "deterministic": [],
