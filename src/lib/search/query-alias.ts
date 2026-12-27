@@ -13,3 +13,11 @@ export function expandAbbreviations(q: string): string {
     return qualificationLabel(`${GRADED[match[2]!]}-${grade}`);
   }).join(' ');
 }
+
+/** 語に含まれる年度を、過去問のページが持つ年度の印（R6・H30）で返す。無ければ null */
+export function examYearInQuery(q: string): string | null {
+  const match = q.match(/(令和|平成)\s?(元|\d{1,2})\s?年/) ?? q.match(/(?:^|\s)([RH])(\d{1,2})(?=\s|年|$)/i);
+  if (!match) return null;
+  const era = match[1] === '令和' || match[1]!.toUpperCase() === 'R' ? 'R' : 'H';
+  return `${era}${match[2] === '元' ? 1 : Number(match[2])}`;
+}

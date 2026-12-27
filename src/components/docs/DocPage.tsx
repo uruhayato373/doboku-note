@@ -390,7 +390,7 @@ export async function renderDocPage(slugStr: string) {
                 ≤576px は角丸・左右枠を外し px = var(--article-gutter-sp)（設問カード details のフルブリード相殺と連動） */}
             <article data-question-column={isQuestionSeries || undefined} className="bg-(--paper) border border-(--rule-soft) rounded-card-section shadow-soft py-12 px-(--article-pad) overflow-hidden transition-colors duration-300 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:py-[35px] max-zenn-sp:px-(--article-gutter-sp)">
               {/* 検索結果の行に描く意味タイル（検索の索引へ持たせる。/search のページには積まない） */}
-              {searchTile && <span hidden data-thumb-meta={JSON.stringify(searchTile)} data-pagefind-meta="tile[data-thumb-meta]" />}
+              {searchTile && <span hidden data-thumb-meta={JSON.stringify(searchTile)} data-pagefind-meta="tile[data-thumb-meta]" data-pagefind-filter={searchTile.kind === 'year' ? `year:${searchTile.year}` : undefined} />}
               {/* 記事ヘッダー: breadcrumb + H1 + description リード + byline を集約 */}
               <ArticleHeader
                 title={doc.meta.title}

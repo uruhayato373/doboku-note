@@ -1,7 +1,7 @@
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
 import type { ThumbTile } from '@/lib/thumb-tile';
 import { trimExcerpt } from './excerpt';
-import { expandAbbreviations } from './query-alias';
+import { examYearInQuery, expandAbbreviations } from './query-alias';
 
 /**
  * Pagefind ベースのクライアントサイド検索クライアント
@@ -41,7 +41,7 @@ export interface SearchResult {
 
 type PagefindModule = {
   init(): Promise<void>;
-  search(q: string): Promise<{
+  search(q: string, options?: { filters: { year: string } }): Promise<{
     results: Array<{ id: string; data(): Promise<PagefindData> }>;
     unfilteredResultCount: number;
   }>;
@@ -126,7 +126,16 @@ export async function search(query: SearchQuery): Promise<SearchResult> {
   // 資格切替・ページ送りで同じ結果を再取得しない。
   // 保持は直近1検索だけ。失敗した取得は次の操作で再試行できる。
   if (cachedQuery?.q !== q) {
-    const results = (async () => (await (await getPagefind()).search(q)).results)();
+    const results = (async () => {
+      const engine = await getPagefind();
+      const all = (await engine.search(q)).results;
+      // 年度を指定した検索は、その年度の過去問を先に並べる（本文に年度を何度も書く章に埋もれるため・DN-1568）
+      const year = examYearInQuery(q);
+      if (!year) return all;
+      const papers = (await engine.search(q, { filters: { year } })).results;
+      const ids = new Set(papers.map((r) => r.id));
+      return [...papers, ...all.filter((r) => !ids.has(r.id))];
+    })();
     const cached = { q, results, entryAt: new Map<number, Promise<SearchIndexEntry>>() };
     cachedQuery = cached;
     void results.catch(() => { if (cachedQuery === cached) cachedQuery = null; });
