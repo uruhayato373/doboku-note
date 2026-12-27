@@ -214,7 +214,7 @@ test('実務 → 基準の原文 → 戻って確認問題: 実務の記事か�
   await page.goBack();
   await expect(page).toHaveURL(/\/practice\/asphalt-pavement-control/);
   // 確認問題は設問の見出しへ着く（年度のページの先頭ではない）
-  const question = article.locator('a[href^="/exam/pavement/past-exams/"][href*="#"]').first();
+  const question = article.locator('a[href*="pavement/past-exams/"][href*="#"]').first();
   await question.scrollIntoViewIfNeeded();
   const id = decodeURIComponent((await question.getAttribute('href'))!.split('#')[1]!);
   await question.click();
