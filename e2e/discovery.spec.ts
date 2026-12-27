@@ -51,10 +51,13 @@ test('追加した技術士2資格で検索結果を絞り込める', async ({ p
 test('写真が読めないときは記事の OGP の縮小 → 原本の順に代わり、題名とリンクは残る', async ({ page }) => {
   await page.route('**/site-thumb*', (route) => route.fulfill({ status: 404, body: '' }));
   await page.route('**/ogp-thumb-*.webp', (route) => route.fulfill({ status: 404, body: '' }));
+  // 最後の候補は配信元の都合で落ちないよう、手元の画像を返す
+  await page.route('**/ogp.png', (route) => route.fulfill({ path: 'public/logo.png' }));
   await page.goto('/exam/civil-construction-1');
   const card = page.locator('a[data-thumb="photo"]').first();
   const image = card.locator('img');
-  await image.scrollIntoViewIfNeeded();
+  // 画像の要素は代わりへ進むときに作り直されるので、動かない行のほうへスクロールする
+  await card.scrollIntoViewIfNeeded();
   await expect(image).toHaveAttribute('src', /\/ogp\.png$/);
   await expect(image).not.toHaveAttribute('srcset', /webp/);
   await expect(card).toHaveAttribute('href', /^\/exam\/civil-construction-1\//);
