@@ -24989,6 +24989,22 @@
       "delivery": "implemented",
       "effectDue": "2027-01-31",
       "plan": null
+    },
+    {
+      "id": "DN-1568",
+      "at": "2026-12-27",
+      "task": "本番反映の前に、検索の抜粋と基準書の描画を確かめる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude-code",
+      "session": "fda48d0b8dd2cc0524df62fc",
+      "outcome": "done",
+      "note": "",
+      "verification": "作り直した索引で検索画面の抜粋 800 件（PC・スマホ 各400件）に記号始まり 0 件。手元のビルドで E2E 全件 704 件が失敗 0（基準書の描画 358 件を含む。クラウドから手動 E2E を起動できないため同じ組を手元で実行）。途中で見つけた抜粋の先頭の矢印は #2140、年度の検索は #2141 で直し、本番の検索でも確認",
+      "commit": "e0628453162d",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
