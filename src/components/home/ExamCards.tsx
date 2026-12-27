@@ -10,7 +10,7 @@ import SectionHeading from '@/components/home/SectionHeading';
 /**
  * 資格の入口。A（tile）はトップ、B（list）は資格試験の一覧と検索の未入力時（2026-12-21 運営者決定・場所ごとの使い分けで実験ではない）。
  * 名前・順序・行き先は buildExamCards（home-exam-cards.json × categories.json）と getCategoryHubPath の 1 実装で、A と B は表示だけが違う。
- * 読み上げ名は元の完全な資格名を 1 回（aria-label）。見た目は級や部門を分けて折り返すが、級を飾りだけにしない。
+ * 読み上げ名は完全な資格名を 1 回（aria-label）。部門・試験は見えている文字と同じ区切り（WCAG 2.5.3）。見た目は級や部門を分けて折り返すが、級を飾りだけにしない。
  */
 export type ExamCardVariant = 'tile' | 'list';
 
@@ -70,7 +70,7 @@ const examColor = (slug: string) => EXAM_COLOR[slug] ?? FALLBACK_COLOR;
 // 名前の意味の切れ目（ここでだけ折り返す。keep-all と組で使う）。長い順に照合する
 const BREAK_AFTER = ['コンクリート', '土木', '管工事', '舗装', '測量士・', '基本情報', '応用情報'];
 
-/** A の表示用に名前を分ける。級（1級・2級）・本体・2 段目（技術士の部門・試験）。読み上げ名は分けずに元の label を使う */
+/** A の表示用に名前を分ける。級（1級・2級）・本体・2 段目（技術士の部門・試験）。読み上げ名は級と本体を分けない */
 function splitExamLabel(label: string): { grade: string | null; main: string[]; sub: string | null } {
   const grade = label.match(/^([12])級(.+)$/);
   const body = grade?.[2] ?? label;
@@ -109,7 +109,7 @@ export function ExamCard({ e, variant = 'tile' }: { e: ExamData; variant?: ExamC
   return (
     <Link
       href={href}
-      aria-label={e.label}
+      aria-label={sub ? `${main[0]} ${sub}` : e.label}
       style={style}
       className="exam-tile nav-tile focus-ring"
     >

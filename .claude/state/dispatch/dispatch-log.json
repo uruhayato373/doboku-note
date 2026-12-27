@@ -24918,6 +24918,46 @@
       "note": "2026-12-26 夜: 残り3点の修正を PR 2128 に出した。(1) 収集は新しい画面（/i/history のブックマーク）から読む。読み取り部品を実画面で動かし、新着15件の全文を取れた。(2) スレッド投稿は使う下書きが無いので撤去。(3) auth:status は X だけ画面を出し、セッション開始時の x-sync は外した。残り: PR の統合後に運営者が端末で node scripts/ops/weekly-collect.mjs --only x-bookmarks を動かし、台帳に新しい行が足されるか見る（1/2 の土曜の収集でも可）。",
       "verification": null,
       "commit": "60fa2ba54c98"
+    },
+    {
+      "id": "DN-1562",
+      "at": "2026-12-27",
+      "task": "見えている文字と読み上げ用の名前が合わない部品を直す（a11y 24件）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "done",
+      "note": "",
+      "verification": "e2e.yml の手動実行 52042256489 で a11y を含む 648 件が合格・本番のトップで新しい名前を確認",
+      "commit": "6cd03fa14688",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "test:e2e:a11y"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1556",
+      "at": "2026-12-27",
+      "task": "ココナラの取引 room 18788264 が orders.json に無く、土曜の収集の記録が退避されたまま",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "claude",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "done",
+      "note": "",
+      "verification": "check-coconala-orders が終了コード 0・受注と集計 6 ファイルを develop に保存（76338b28a）。運営者の指示で閉じる。次の土曜（2027-01-02）の収集の結果は未確認",
+      "commit": "76338b28a3ef",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-coconala-orders"
+      },
+      "plan": null
     }
   ]
 }
