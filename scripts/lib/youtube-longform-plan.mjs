@@ -1,16 +1,16 @@
-/** 通常動画の編集予定を公開IDで台帳へ結ぶ。試験日・対象期間・実予約は複製しない。 */
+/** 通常動画の企画の一覧を公開IDで台帳へ結ぶ。企画は日付を持たず、日付は台帳の予約・公開から出す。試験日・対象期間・実予約は複製しない。 */
 import { loadRegistry, resolveCopy } from './content-registry.mjs';
 import { readDataset } from './dataset-io.mjs';
 import { readJson } from './json-io.mjs';
 import { loadRoadmap } from './annual-roadmap.mjs';
 import { ConfigChannelAnnualPlan } from './dataset-schemas-content.mjs';
 import { jstDayOf, jstLabel, todayJst } from './jst-date.mjs';
-import { auditLongformPlan, scriptQueue, summarizeInventory } from './youtube-longform-audit.mjs';
+import { auditLongformPlan, DEADLINE_LABEL, deadlineState, scriptQueue, summarizeInventory } from './youtube-longform-audit.mjs';
 import { loadStockIds } from './video-stock.mjs';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
-export const PLAN_ACTIONS = { finish: '既存を仕上げる', revise: '年度・内容を更新', new: '新規制作', reuse: '既存を再案内', scheduled: '予約済み', library: '公開済み', unplanned: '日程未設定' };
+export const PLAN_ACTIONS = { finish: '既存を仕上げる', revise: '年度・内容を更新', new: '新規制作', reuse: '既存を再案内', scheduled: '予約済み', library: '公開済み', unplanned: '企画の一覧に無い' };
 
 /** 純粋な join。参照切れ・資格取り違えを黙って除外しない。 */
 export function joinLongformPlan(plan, publications, period, today = todayJst()) {
@@ -19,15 +19,19 @@ export function joinLongformPlan(plan, publications, period, today = todayJst())
   const rows = [];
   const rowOf = (entry, p) => {
     const actual = p?.status === 'published' ? p.platform?.publishedAt ?? p.publishAt : p?.status === 'scheduled' ? p.publishAt : null;
-    const date = entry.action === 'reuse' ? entry.target : actual ? jstDayOf(actual) : entry.target ?? null;
+    // 日付は予約・公開の事実だけ（再案内の行は案内の日）。企画の段階では空
+    const date = entry.action === 'reuse' ? entry.target : actual ? jstDayOf(actual) : null;
     const blocked = entry.action === 'reuse' && p?.status !== 'published';
+    const deadline = entry.deadline ?? null;
+    const late = deadlineState(entry, { stocked: p?.stocked, actual }, today);
     return {
       ...entry, title: entry.title ?? p?.title ?? p?.work ?? entry.id,
       publicationId: p?.id ?? null, status: p?.status ?? 'proposal', stocked: p?.stocked === true, date,
       actual: actual ? jstLabel(actual) : null,
       href: p ? `/content/items/${encodeURIComponent(p.exam)}/${encodeURIComponent(p.work)}` : null,
       url: p?.platform?.url ?? null,
-      warning: blocked ? '元動画が未公開。再案内は保留' : ['stopped', 'failed', 'qa_blocked'].includes(p?.status) ? '台帳の停止・失敗・QAを解消するまで保留' : entry.action === 'unplanned' ? '制作・公開日を設定する' : !actual && !p?.stocked && entry.action !== 'reuse' && entry.ready < today ? '確認期限超過・公開準備を確認' : null,
+      deadline,
+      warning: blocked ? '元動画が未公開。再案内は保留' : ['stopped', 'failed', 'qa_blocked'].includes(p?.status) ? '台帳の停止・失敗・QAを解消するまで保留' : entry.action === 'unplanned' ? '企画の一覧に足す' : late ? DEADLINE_LABEL[late] : null,
       inPeriod: !!date && date.slice(0, 7) >= period.start && date.slice(0, 7) <= period.end,
     };
   };
@@ -42,9 +46,10 @@ export function joinLongformPlan(plan, publications, period, today = todayJst())
   }
   for (const p of publications) {
     if (planned.has(p.id)) continue;
-    rows.push(rowOf({ id: p.id, exam: p.exam, action: p.status === 'published' ? 'library' : p.status === 'scheduled' ? 'scheduled' : 'unplanned', priority: null, start: null, ready: null, target: null, note: p.status === 'scheduled' ? '公開台帳の予約日。公開前に表紙・動画・教材導線を確認。' : p.status === 'published' ? '既存動画の資産。台帳から最新状態を表示。' : '年間計画への配分が必要。' }, p));
+    rows.push(rowOf({ id: p.id, exam: p.exam, action: p.status === 'published' ? 'library' : p.status === 'scheduled' ? 'scheduled' : 'unplanned', priority: null, note: p.status === 'scheduled' ? '公開台帳の予約日。公開前に表紙・動画・教材導線を確認。' : p.status === 'published' ? '既存動画の資産。台帳から最新状態を表示。' : '年間計画への配分が必要。' }, p));
   }
-  rows.sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999') || a.id.localeCompare(b.id));
+  // 日付のある行（予約・公開）が先。次に保管中（出す候補）。企画は、期限の近い順 → 優先度 → id
+  rows.sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999') || Number(b.stocked) - Number(a.stocked) || (a.deadline ?? '9999').localeCompare(b.deadline ?? '9999') || (a.priority ?? 'P9').localeCompare(b.priority ?? 'P9') || a.id.localeCompare(b.id));
   return { plan, period, rows, inventory: publications.length, scheduled: publications.filter((p) => p.status === 'scheduled').length, published: publications.filter((p) => p.status === 'published').length };
 }
 

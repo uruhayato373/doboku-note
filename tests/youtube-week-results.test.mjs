@@ -84,11 +84,11 @@ test('保管中の動画: 試験の近い順に並べ、全行に推すか保管
     { id: 'b/z/youtube.longform', exam: 'b', work: 'z', title: '作りかけ', stocked: false },
   ];
   const calendar = { exams: { a: { events: { e: { kind: 'exam', label: '本試験', date: '2027-07-04' }, old: { kind: 'exam', label: '前回', date: '2026-07-05' } } }, b: { events: { e: { kind: 'exam', label: '一次', date: '2027-03-01' } } } } };
-  const stock = stockCandidates({ publications, entries: [{ publicationId: 'a/x/youtube.longform', action: 'new', target: '2027-02-02' }], calendar, today: '2027-01-02' });
-  assert.deepEqual(stock.map((s) => [s.pack, s.next.date, s.next.weeks, s.target]), [['b/y', '2027-03-01', 8, null], ['a/x', '2027-07-04', 26, '2027-02-02']]);
+  const stock = stockCandidates({ publications, entries: [{ publicationId: 'a/x/youtube.longform', action: 'new', slot: 's', deadline: '2027-06-01' }], slots: [{ id: 's', window: { from: '2027-04', to: '2027-06' } }], calendar, today: '2027-01-02' });
+  assert.deepEqual(stock.map((s) => [s.pack, s.next.date, s.next.weeks, s.deadline, s.season]), [['b/y', '2027-03-01', 8, null, null], ['a/x', '2027-07-04', 26, '2027-06-01', '2027-04〜2027-06']]);
   const draft = renderYoutubeResultsSection(cur, prev, { stock }).join('\n');
   assert.match(draft, /保管中の動画 2 本/);
-  assert.match(draft, /候補［a\/x］題A（a・本試験 2027-07-04 まで 26 週・計画の目安 2027-02-02・同じ資格の通常動画の再生 90 回）/);
+  assert.match(draft, /候補［a\/x］題A（a・本試験 2027-07-04 まで 26 週・期限 2027-06-01・向く時期 2027-04〜2027-06・同じ資格の通常動画の再生 90 回）/);
   const stockOnly = (t) => youtubeSectionGaps(t, ctx).filter((g) => g.startsWith('保管中'));
   assert.equal(stockOnly(draft).length, 2);
   const done = draft.replace(/^(- 候補［b\/y］.*回）): $/m, '$1: 推す — 同じ資格の再生が多い（90 回）: 試験まで 8 週').replace(/^(- 候補［a\/x］.*回）): $/m, '$1: 保管 — 申込の後に出す');

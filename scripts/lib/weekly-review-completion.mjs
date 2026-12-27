@@ -8,6 +8,7 @@ import { checksRouting } from './review-wiring.mjs';
 import { parseBacklog, TODO_DIR } from './backlog-lib.mjs';
 import { selectBacklogVerification } from './backlog-verification.mjs';
 import { SEARCH_SECTION, searchSectionGaps } from './search-review-section.mjs';
+import { STOCK_SECTION, stockSectionGaps } from './channel-stock.mjs';
 import { YOUTUBE_SECTION, youtubeSectionGaps } from './youtube-week-results.mjs';
 import { buildDnIndex, ISSUE_MAP_SECTION, issueMapRouting } from './issue-map.mjs';
 
@@ -93,5 +94,12 @@ export function weeklyReviewCompletion(week, reader) {
     const dates = reader.list(datasetDir('youtube.analytics')).map((f) => /\/(\d{4}-\d{2}-\d{2})\.json$/.exec(f)?.[1]).filter(Boolean);
     missing.push(...youtubeSectionGaps(report, { dates, recordOf: (date) => readJson(datasetPath('youtube.analytics', { date })), period: weekPeriod(week) }));
   }
-  return { week, complete: missing.length === 0, checked: checked.length, expected: 5 + (issueStep && (!issueStep.since || week >= issueStep.since) ? 1 : 0) + (searchDue ? 1 : 0) + (youtubeDue ? 1 : 0), missing, provisional: record?.status === 'provisional' };
+  // 保管と予約（同じく since の週から）。チャネルごとに、今週出すか出さないかを書く
+  const stockStep = config?.cadences?.weekly?.procedure?.find((p) => p.sections?.includes(STOCK_SECTION));
+  const stockDue = Boolean(stockStep && (!stockStep.since || week >= stockStep.since));
+  if (stockDue) {
+    checked.push('channelStock');
+    missing.push(...stockSectionGaps(report));
+  }
+  return { week, complete: missing.length === 0, checked: checked.length, expected: 5 + (issueStep && (!issueStep.since || week >= issueStep.since) ? 1 : 0) + (searchDue ? 1 : 0) + (youtubeDue ? 1 : 0) + (stockDue ? 1 : 0), missing, provisional: record?.status === 'provisional' };
 }

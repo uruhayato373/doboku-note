@@ -8,7 +8,7 @@ title: 動画の量産工程（通常動画・ショート）
 
 ## 今どの工程か
 
-`npm run video-factory -- status` が全パックの次の工程を出す。推測せずここから始める。末尾には、パックがまだ無い企画（台本待ち）と内容QAで止まった行を、確認期限の近い順に出す（`--all` で全部。期限超過は `check-youtube-plan --due` が週次で赤にする・DN-1069）。状態は台帳と実ファイルから毎回作るので、別の台帳は持たない。
+`npm run video-factory -- status` が全パックの次の工程を出す。推測せずここから始める。末尾には、パックがまだ無い企画（台本待ち）と内容QAで止まった行を、期限のある企画（期限の近い順）→ 優先度の順に出す（`--all` で全部。期限まで 21 日を切った企画は `check-youtube-plan --due` が週次で赤にする・DN-1069）。企画は日付を持たない（[make-and-schedule.md](./make-and-schedule.md)）。状態は台帳と実ファイルから毎回作るので、別の台帳は持たない。
 
 | 工程 | やること | 担当 |
 |---|---|---|
@@ -94,7 +94,8 @@ node --env-file=<.env.local> scripts/youtube/video-factory.mjs cleanup --packs <
 
 - 出す候補は週次レビューの「YouTube の成績と判断」に毎週並べる。推すか保管かの理由をエージェントが書き、出すと決めるのは運営者。
 - 運営者が決めたら、`release.packs` に `{ pack, decidedAt, notBefore, note }` を足す。`notBefore` はこの日より前に公開しない日（JST）で、`null` なら最初の空き枠に入る。運営者の言葉が無いまま足さない。公開されたら行を消す。
-- 年間計画の公開日（`target`）は目安。過ぎても予約せず、保管中の動画は遅れに数えない。出した日が枠の時期の外でも違反にしない（`check-youtube-plan` は要対応に出す）。週の上限は公開・予約した本数で止める。
+- 企画の一覧（`config/channel-annual-plan.json` の `entries`）は日付を持たない。保管中の動画は遅れに数えず、棚の時期（`window`）は出す日を縛らない。時期を外せない企画だけ `deadline` を持ち、過ぎた・間に合わないものを `check-youtube-plan` が要対応に出す。週の上限は公開・予約した本数で止める。
+- ショートも同じで、出すと決めた作品だけを `release.shorts` に `{ pack, decidedAt, note }` で足す。無い作品の在庫は保管のまま、`prepare-short` が日時を付けない。全チャネルの保管中は `npm run stock`。
 - 管理画面 `/sns/youtube/longform` は、画面確認と音声の照合が今の動画で合格したものを「保管中」と出す。
 
 出すと決めた作品は、次で予約する（`youtube-daily run` も同じ作品だけを進める）。画面確認の判定は公開日時に左右されないので、やり直しは要らない。
@@ -156,7 +157,7 @@ npm run shorts-factory -- restore --pack <資格>/<作品> --key <key>       # �
 
 ## 毎日の予約
 
-通常動画は出すと決めた作品（`release.packs`）だけを出す（2026-12-27・運営者の決定。2026-11-12 からの「在庫を前倒しで全部出す」は終了）。通常動画は 1 日 2 本（12:15・20:30）、ショートは 1 日 2 本（7:30・17:30）、合わせて 1 日 4 本まで。時刻と本数は `config/video-auto-publish.json`（`slot`・`shorts`・`maxPublishPerDay`）、前倒しの期間は `config/channel-annual-plan.json` の `cycle.frontLoad`（この間は枠の時期を問わず、週の上限を `weeklyMax` にする）。
+通常動画は出すと決めた作品（`release.packs`）、ショートは出すと決めた作品（`release.shorts`）だけを出す（2026-12-27・運営者の決定。2026-11-12 からの「在庫を前倒しで全部出す」は終了）。通常動画は 1 日 2 本（12:15・20:30）、ショートは 1 日 2 本（7:30・17:30）、合わせて 1 日 4 本まで。時刻と本数は `config/video-auto-publish.json`（`slot`・`shorts`・`maxPublishPerDay`）、前倒しの期間は `config/channel-annual-plan.json` の `cycle.frontLoad`（この間は週の上限を `frontLoad.weeklyMax` にする）。出していない完成品の本数は `queue` の `remaining.notReleased`（通常動画）・`remaining.shortsNotReleased`（ショート）。
 
 ```bash
 npm run youtube-daily -- queue   # 今日の作業（通常動画・ショートの候補、関連動画の設定待ち、予約待ち）。書かない
@@ -175,7 +176,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 ## 罠
 
 - 会社の Windows PC では画像の工程が通らない（2026-11-10）。参照画像は Drive の `制作物/コンテンツ/` にあり、Google ドライブのアプリが起動していないと `plan` が「参照画像が無い」で止まる。Codex はプロキシを越えて届くが、`~/.codex/config.toml` の既定のモデル（`gpt-6.1-sol`）は ChatGPT アカウントでは使えず、画像が出ない（`generate` は回数を使わず exit 2）。会社 PC は台本・QA・台帳まで、画像から先は Mac で回す。
-- `wire` の空き枠は年間計画の週の上限を守る。計画の目標日は待たず、待つのは `release.packs` の `notBefore` だけ（2026-12-27）。在庫を前倒しするときは `cycle.frontLoad` に期間を書く（この間は目標日を待たない・2026-11-06、2026-11-12）。
+- `wire` の空き枠は年間計画の週の上限を守る。待つのは `release.packs` の `notBefore` だけ（2026-12-27）。在庫を前倒しするときは `cycle.frontLoad` に期間を書く（2026-11-06、2026-11-12）。
 
 - 予約の検査に要る `channel`・`r2Key`・`thumbnailR2Key` は `wire` が入れる。手で足さない（2026-11-05）。
 - 予約後に概要欄を直すと digest が変わり、承認が無効になる。承認の前に関門で導線を見る（2026-11-05）。

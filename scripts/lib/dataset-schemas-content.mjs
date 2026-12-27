@@ -11,7 +11,7 @@ const sha256 = z.string().regex(/^[0-9a-f]{64}$/, 'sha256（小文字 16 進 64 
 const repoPath = (what) => z.string().min(1).describe(`${what}（リポジトリ相対のパス）`);
 const STATUS = ['draft', 'qa_blocked', 'qa_passed', 'approved', 'rendered', 'uploaded_private', 'scheduled', 'published', 'failed', 'refresh_due', 'stopped'];
 
-/** 編集上の目標。公開・予約の事実は RegistryPublications から解決する。 */
+/** 企画の一覧（作る側）。日付は持たない。予約・公開の事実は RegistryPublications から解決する（作ると予約の分離・2026-12-27）。 */
 const planMonth = z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/, 'YYYY-MM');
 const planWindow = z.object({ from: planMonth, to: planMonth }).strict().refine((w) => w.from <= w.to, '開始月 ≤ 終了月');
 const repoRef = z.string().regex(/^[^\s:]+(:\d+)?$/, 'リポジトリの相対パス（:行番号は任意）');
@@ -27,10 +27,9 @@ const slotMaterials = z.object({
 const longformSlot = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/), exam: z.string().min(1), format: z.string().min(1).describe('台帳 config.youtube-formats の型 id'),
   title: z.string().min(1), role: z.enum(['attract', 'sell']).describe('attract＝集客・sell＝販売'),
-  window: planWindow.describe('公開する月の範囲。2027 年度は 2026 年度の実績を目安にした仮の月'),
+  window: planWindow.describe('この棚の動画が向く時期（目安）。週次で出す候補を挙げる材料で、予約の日も本数も縛らない'),
   anchors: z.array(z.string().min(1)).min(1).describe('台帳 config.exam-calendar の events・periods のキー。日付は写さない'),
   primaryCta: z.object({ kind: z.enum(['note-magazine', 'coconala-service', 'site-article', 'links-hub']), targets: z.array(z.string().min(1)) }).strict(),
-  count: z.number().int().positive().describe('この枠で公開してよい本数の上限'),
   shorts: z.object({
     count: z.number().int().positive().describe('この枠の通常動画を親にするショートの上限'),
     types: z.array(z.string().regex(/^[a-z0-9-]+$/)).min(1).optional().describe('この枠で使うショートの型（台帳 config.youtube-shorts-formats の types の id）'),
@@ -104,7 +103,7 @@ const channelPlan = z.object({
 });
 
 export const ConfigChannelAnnualPlan = z.object({
-  schemaVersion: z.literal(3),
+  schemaVersion: z.literal(4),
   _doc: z.string().min(1),
   updatedAt: jstDate('計画の更新日'),
   cycle: z.object({
@@ -147,15 +146,15 @@ export const ConfigChannelAnnualPlan = z.object({
     id: z.string().min(1), exam: z.string().min(1), publicationId: z.string().optional(),
     title: z.string().min(1).optional(), action: z.enum(['finish', 'revise', 'new', 'reuse']),
     slot: z.string().min(1).optional().describe('入る年間の枠。今の期より前に公開した行と再案内は持たない'),
-    start: jstDate('制作・改訂の着手日'), ready: jstDate('画像・動画確認完了の目標日'),
-    target: jstDate('公開または再案内の目標日（予約の事実ではない）'),
+    deadline: jstDate('この日までに公開する期限。時期を外すと意味がなくなる企画だけに書く（模試・直前・出題予想など）').optional(),
+    target: jstDate('再案内の日（action が reuse の行だけ）').optional(),
     priority: z.enum(['P1', 'P2', 'P3']),
     note: z.string().min(1),
   }).strict()).min(1).superRefine(uniqueBy('id')),
 }).strict().superRefine((v, ctx) => {
   v.entries.forEach((e, i) => {
-    if (e.start > e.ready || e.ready >= e.target)
-      ctx.addIssue({ code: 'custom', path: ['entries', i], message: '着手 ≤ 確認完了 < 公開目標' });
+    if ((e.action === 'reuse') !== Boolean(e.target))
+      ctx.addIssue({ code: 'custom', path: ['entries', i], message: '日付（target）を持つのは再案内の行だけ。制作する企画は日付を持たず、期限があれば deadline に書く' });
     if (!e.publicationId && (e.action !== 'new' || !e.title))
       ctx.addIssue({ code: 'custom', path: ['entries', i], message: '既存動画は公開IDが必要。新規企画はタイトルが必要' });
   });
