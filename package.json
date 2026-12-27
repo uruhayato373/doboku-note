@@ -361,6 +361,7 @@
     "video-review": "node scripts/youtube/video-agent-review.mjs",
     "video-factory": "node scripts/youtube/video-factory.mjs",
     "youtube-daily": "node scripts/youtube/youtube-daily-release.mjs",
+    "stock": "node scripts/reports/channel-stock.mjs",
     "shorts-factory": "node scripts/youtube/shorts-factory.mjs",
     "image-rules": "node scripts/storage/image-rules.mjs",
     "check-main-workflow-paths": "node scripts/checks/check-main-workflow-paths.mjs",

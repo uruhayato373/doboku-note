@@ -137,7 +137,7 @@ async function status() {
   const counts = {};
   for (const r of rows) counts[r.stage] = (counts[r.stage] ?? 0) + 1;
   const checked = rows.filter((r) => r.stage !== 'unregistered').length;
-  // 最上流の「次にどの台本を書くか」。パックがまだ無い企画の行は上の走査に出ないので、年間計画から出す（DN-1069）
+  // 最上流の「次にどの台本を書くか」。パックがまだ無い企画の行は上の走査に出ないので、企画の一覧から出す（DN-1069）
   const { plan, publications } = loadPlanAudit(ROOT);
   const queue = loadScriptQueue(ROOT, plan, publications).filter((r) => !args.exam || r.exam === args.exam);
   if (args.json) { console.log(JSON.stringify({ scanned, checked, counts, rows, scriptQueue: queue }, null, 2)); return; }
@@ -149,8 +149,8 @@ async function status() {
     for (const [id, why] of Object.entries(r.plan?.reasons ?? {})) console.log(`  ${id}: ${why}`);
   }
   const shown = args.all ? queue : queue.slice(0, 5);
-  console.log(`台本待ち ${queue.length} 本（確認期限の近い順${args.all ? '' : `・先頭 ${shown.length} 本。全部は --all`}・期限超過 ${queue.filter((r) => r.overdue).length} 本）`);
-  for (const r of shown) console.log(`${r.state === 'script' ? 'script' : 'fix-script'}\t${r.id}\tready ${r.ready}${r.overdue ? '（超過）' : ''}\t${r.title}`);
+  console.log(`台本待ち ${queue.length} 本（期限のある企画 → 優先度の順${args.all ? '' : `・先頭 ${shown.length} 本。全部は --all`}・期限が近い ${queue.filter((r) => r.overdue).length} 本）`);
+  for (const r of shown) console.log(`${r.state === 'script' ? 'script' : 'fix-script'}\t${r.id}\t${r.priority}${r.deadline ? `・期限 ${r.deadline}${r.overdue ? '（近い）' : ''}` : ''}\t${r.title}`);
 }
 
 async function render() {

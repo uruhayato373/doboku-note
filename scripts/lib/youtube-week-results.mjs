@@ -58,12 +58,14 @@ export function pickYoutubeWeek(dates, period) {
   return { current, previous };
 }
 
-/** 保管中の動画の判断材料。次の試験までの週数と計画の目安は並べるだけで、出す順は決めない */
-export function stockCandidates({ publications, entries, calendar, today }) {
+/** 保管中の動画の判断材料。次の試験までの週数・期限・棚の向く時期は並べるだけで、出す順は決めない */
+export function stockCandidates({ publications, entries, slots = [], calendar, today }) {
   return publications.filter((p) => p.stocked).map((p) => {
     const next = Object.values(calendar.exams[p.exam]?.events ?? {}).filter((e) => e.kind === 'exam' && e.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
+    const entry = entries.find((e) => e.publicationId === p.id && e.action !== 'reuse');
+    const window = slots.find((s) => s.id === entry?.slot)?.window ?? null;
     return {
-      pack: `${p.exam}/${p.work}`, exam: p.exam, title: p.title, target: entries.find((e) => e.publicationId === p.id && e.action !== 'reuse')?.target ?? null,
+      pack: `${p.exam}/${p.work}`, exam: p.exam, title: p.title, deadline: entry?.deadline ?? null, season: window ? `${window.from}〜${window.to}` : null,
       next: next ? { label: next.label, date: next.date, weeks: Math.floor((Date.parse(next.date) - Date.parse(today)) / (7 * 86_400_000)) } : null,
     };
   }).sort((a, b) => (a.next?.date ?? '9999').localeCompare(b.next?.date ?? '9999') || a.pack.localeCompare(b.pack));
@@ -74,7 +76,7 @@ function stockLines(stock, record, labelOf) {
   const views = record ? new Map(youtubeUnits(record).map((u) => [u.key, u.views])) : null;
   return [
     `保管中の動画 ${stock.length} 本（今週出す候補を選ぶ。推す・保管 — 理由。出すと決めるのは運営者）:`,
-    ...stock.map((s) => `- 候補［${s.pack}］${s.title}（${labelOf(s.exam)}・${s.next ? `${s.next.label} ${s.next.date} まで ${s.next.weeks} 週` : 'これからの試験日が台帳に無い'}・計画の目安 ${s.target ?? 'なし'}・同じ資格の通常動画の再生 ${int(views?.get(s.exam))} 回）: `), '',
+    ...stock.map((s) => `- 候補［${s.pack}］${s.title}（${labelOf(s.exam)}・${s.next ? `${s.next.label} ${s.next.date} まで ${s.next.weeks} 週` : 'これからの試験日が台帳に無い'}・期限 ${s.deadline ?? 'なし'}・向く時期 ${s.season ?? 'なし'}・同じ資格の通常動画の再生 ${int(views?.get(s.exam))} 回）: `), '',
   ];
 }
 

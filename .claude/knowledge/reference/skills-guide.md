@@ -81,7 +81,7 @@ SNSの人物・見出しを改修するときは [SNS画像ポリシー §0・§
 | `/audit-note-funnel` | product | note 導線の3層（L1 サイトマップ / L2 もくじ / L3 記事内 CTA）のドリフトをソース・ライブ両面で監査し、配線コマンドで修復する。Use when user says "note導線の見直し", "もくじ整備", "CTA配線", "ファネル監査". |
 | `/create-pop-image` | product | 承認済みのキャラクターPOP意匠で、ココナラ商品画像・note表紙・SNSサムネイルを制作する（Kindle の表紙は担当外＝npm run kindle-pop-cover）。Use when user asks to [POP画像, キャッチーなサムネイル, 画像を展開, /create-pop-image]. |
 | `/ig-figure-pack` | sns | サイトSVGを、総監・1級土木・技術士建設部門・技術士一次の図解カルーセル下書き（表紙/図/要点/CTA）へ展開する。資格別ラベル・白背景・元図参照・各スライド目視を必須とし、投稿状態は既存SNS台帳で管理する。投稿は /ig-muse-queue で Muse のキューに置く。 |
-| `/ig-muse-queue` | sns | Instagram の投稿をMuseのキューに置くまでを行う（構成・キャプション・post.json、Codexへの画像・動画の依頼、Driveへの配置、投稿済みの記録）。Use when user asks to [Instagram に投稿, IG 投稿の準備, ストーリーズを作って, Muse のキュー, 投稿済みにして, /ig-muse-queue]. |
+| `/ig-muse-queue` | sns | Instagram の投稿を作って保管し、出すと決めたものを Muse のキューに置く（構成・キャプション・post.json、Codexへの画像・動画の依頼、Driveへの配置、日時を付ける、投稿済みの記録）。Use when user asks to [Instagram に投稿, IG 投稿の準備, ストーリーズを作って, Muse のキュー, 投稿済みにして, /ig-muse-queue]. |
 | `/note-attach-pdf` | product | note 記事の本文末尾（有料記事は有料エリア内）に印刷用 PDF を添付するブラウザ CLI（既定 dry/probe・更新は --commit）。Use when user says "note記事にPDFを添付", "マガジンのPDFが未添付", "/note-attach-pdf". |
 | `/note-edit-magazine` | product | note 有料マガジンの設定と収録記事の単品価格を、note掲載文.txt（単一SoT）の値へ反映するブラウザ CLI（初回は --dry-run・保存後に API 検証）。Use when user says "note マガジン編集", "note 価格変更", "マガジン設定更新". |
 | `/note-hashtags` | product | note 公開用ドラフトからハッシュタグ（上限30個）を生成し hashtags.txt に保存する。Use when user asks to [note ハッシュタグ生成, note タグ作成, /note-hashtags]. |
