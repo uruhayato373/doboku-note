@@ -65,7 +65,7 @@ export default function MagazineHeroCta({
       data-cta="note"
       data-cta-label={ctaLabel}
       data-cta-placement={placement}
-      className={`focus-ring not-prose group relative my-6 block ${CTA_STACK_WIDTH} overflow-hidden rounded-card-content shadow-card-content transition-shadow hover:shadow-card-hover`}
+      className={`focus-ring not-prose group relative my-6 block ${CTA_STACK_WIDTH} overflow-hidden rounded-card-content bg-(--hero-cta-band-ink) shadow-card-content transition-shadow hover:shadow-card-hover`}
     >
       {/* 背景: 資格別ブランドイラスト（未整備の資格はテーマ色ベタ塗りにフォールバック） */}
       {brand.ctaBg ? (
