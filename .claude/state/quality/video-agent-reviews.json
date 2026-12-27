@@ -942,6 +942,70 @@
       "visualDigest": "a33c67d5c412c1b00bc3277dc7119c62d721ad473f73b29934d40db3e6fb9f6e",
       "finalDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d",
       "contentDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d"
+    },
+    "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
+      "verdict": "fail",
+      "note": "場面22「水の量の見方」: 画面が「土木は175程度/建築は185程度」だけで「上限の目安」と単位(kg)が無く、標準的な水量と読める(台本は上限の目安)。場面63「前後の合計」: 誤り/正しいの表で示方配合の誤りが「合計が減る」となり、補正前の示方配合が減るという比較が意味を成さない。示方配合2266kg→現場配合2266kgで同じ、と示す形に直す。表紙・題名・計算値・場面順・CTA・説明文は確認して他の指摘なし。場面は一覧画像と一部の原寸で確認。音声は未確認。",
+      "at": "2026-12-27T10:48:25.867Z",
+      "visualDigest": "41aa83f631c4224e50eb270d7de3e99b5657bc6155cc4a394bf039635cd5c183",
+      "finalDigest": "b765861f65d22bb8eed6a1d961f9f3edc451204d64f13a132e192d10883a37de",
+      "contentDigest": "b765861f65d22bb8eed6a1d961f9f3edc451204d64f13a132e192d10883a37de"
+    },
+    "pe-construction/pe-fugoukaku-ichinen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全76場面のシートを確認。一部の場面と章の開始位置は動画(sha ac070036)のコマで照合。章順は台本と一致、有料CTAは必須I模範解答集の1本(ほかに無料解説リンク1本)、日程は例年表現で exam-calendar と矛盾なし。表紙に建設部門の表記は無い(題名にはある)。音声は未確認。",
+      "at": "2026-12-27T10:24:05.555Z",
+      "visualDigest": "9616ed47eb8b1cd56cdff064a64601cc980d989b06a7c72ac641c7edd4b773c4",
+      "finalDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4",
+      "contentDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4"
+    },
+    "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名は中身と一致。場面一覧108枚と動画から約20秒ごとに抜いた画面で、切れ・重なり・誤字は見当たらず、順序は台本と一致。主CTAはnote択一過去問PDF(令和元〜7年度)の1つで、無料解説は補助リンク(動画方針どおり)。試験日の記述は無く、合格の約束も無い。年数と合計307/720は台本の集計表と整合(問題ごとの分類は未再集計)。音声は未確認、リンクの到達確認も未実施。",
+      "at": "2026-12-27T10:45:26.011Z",
+      "visualDigest": "7f1dd5cf3b35863cf796c4da5fa544cade7ec217fd3e60c0b36680ecb37d0806",
+      "finalDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913",
+      "contentDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913"
+    },
+    "civil-construction-1/owner-shinro-hikaku/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全105場面・台本・説明文を確認。文字切れ・重なり・誤字は見当たらず、章順は台本・字幕と一致、CTAはサイト記事1本。給与表・年収・受験者数はサイト記事の値と一致。軽微: 給与と幅/深さの場面で『三つ目』の札が2つ並ぶ(台本どおり3問目の両面)。音声は未確認、完成mp4は尺と字幕の章頭のみ確認",
+      "at": "2026-12-27T09:54:35.928Z",
+      "visualDigest": "684ed651163f6c9b54d9d273cb84fc6806ccc23408a9be059747cd7e485f9ba9",
+      "finalDigest": "1b3900fb615a0bad6e120312867a92fd4a18014da484f8f872436c3d285bd828",
+      "contentDigest": "1b3900fb615a0bad6e120312867a92fd4a18014da484f8f872436c3d285bd828"
+    },
+    "pe-construction/pe-sentaku-11-erabikata/youtube.longform": {
+      "verdict": "fail",
+      "note": "説明文の無料リンクが施工計画1科目の出題テーマ(construction-planning-exam-themes)で、11科目の選び方という中身に合わない。gyoumu-keireki-hyou か nanido-goukakuritsu など科目選びに使える解説へ差し替えて再確認する。表紙・題名・場面一覧91枚と台本の順序に問題は見つからない。音声は未確認。動画は抜き出した8コマのみ確認",
+      "at": "2026-12-27T10:22:36.690Z",
+      "visualDigest": "172af8b61f6fd1a549076655a3108bab7807c8a98643190484e0382cf302afbe",
+      "finalDigest": "3189adf96743e80124241732254b05cd9218a1abad3cd626803d6bc62744f3d1",
+      "contentDigest": "3189adf96743e80124241732254b05cd9218a1abad3cd626803d6bc62744f3d1"
+    },
+    "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
+      "verdict": "fail",
+      "note": "youtube.json のタグに、診断士のひび割れ解説と合わない「施工経験記述」「答案診断」が入っている(scripts/youtube/prepare-youtube-longforms.mts:379 の intent=diagnosis の固定タグ)。2語を外すようメタデータを作り直してから再判定。表紙と場面画像には切れ・重なり・誤字を見つけていない(軽微: 「取り違え」の場面の矢印ラベル「原因」は意味が取りにくい)。動画の再生と音声は確認していない。",
+      "at": "2026-12-27T10:29:49.540Z",
+      "visualDigest": "e0b256c2daffd8b4847924195a2bd52d64f59030ade0becd3fb64c0da34f6c0b",
+      "finalDigest": "0af67a04c828bc2c50d1f4324705a562adc9f955e7109e5c9a1f29b82217a122",
+      "contentDigest": "0af67a04c828bc2c50d1f4324705a562adc9f955e7109e5c9a1f29b82217a122"
+    },
+    "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全90場面の一覧を確認。表紙・題名と中身が一致し、場面順は台本どおり。一覧の解像度で切れ・重なり・誤字は見当たらない。概要欄のチャプター時刻はレンダーマニフェスト(28:46)と一致、主CTAはnote教材1本(ce-mix-jis-practice)と無料の解説リンク。試験日の記述なし。軽微:タグの「答案の書き方」は四肢択一の技士と合いにくい。未確認:音声・動画の再生、基準値の原典照合",
+      "at": "2026-12-27T10:35:38.008Z",
+      "visualDigest": "8b9389674184afb245e3c8a315facd8ec352dd34449223f5ee43bad788c881b0",
+      "finalDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e",
+      "contentDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e"
+    },
+    "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
+      "verdict": "fail",
+      "note": "youtube.json のタグに、診断士の劣化解説と合わない「施工経験記述」「答案診断」が入っている(scripts/youtube/prepare-youtube-longforms.mts:379 の intent=diagnosis の固定タグ。cd-hibiware-mitame と同じ原因)。2語を外すようメタデータを作り直してから再判定。表紙と全101場面(9枚並べ)に切れ・重なり・誤字は見つからず、場面順は台本どおり、章時刻はレンダーマニフェストと一致。軽微: 「最初に壊れるもので分ける」の場面の「反応・凍結・侵食」は台本の「凍害」とそろえるのが望ましい。未確認: 動画の再生と音声、基準値の原典照合。",
+      "at": "2026-12-27T10:42:39.428Z",
+      "visualDigest": "367602e93c2869f9d7f7040254a946937bf22018c3de431ff34814ce4eb00f66",
+      "finalDigest": "615fe5bb3781c38ecb5d834dbee504a252ca9a2d6558c6bb36158fde68c9692e",
+      "contentDigest": "615fe5bb3781c38ecb5d834dbee504a252ca9a2d6558c6bb36158fde68c9692e"
     }
   }
 }
