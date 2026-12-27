@@ -1426,7 +1426,13 @@
    - overflow-x: auto でモバイル幅の長い式（分数行列等）に対応
    背景: Issue #52 継続改善 */
 .katex-display {
-  background: var(--color-surface);
+  /* 画面より長い式は、続きのある側の端にだけ影を出す（.table-scroll と同じ仕組み。端まで送ると消える） */
+  background:
+    linear-gradient(to right, var(--color-surface) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--color-surface) 30%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to right, rgba(0, 0, 0, 0.22), transparent) left / 16px 100% no-repeat scroll,
+    linear-gradient(to left, rgba(0, 0, 0, 0.22), transparent) right / 16px 100% no-repeat scroll,
+    var(--color-surface);
   border-radius: var(--radius-card-content);
   padding: 1rem 1.25rem;
   margin: 1.5em 0;
