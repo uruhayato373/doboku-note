@@ -52,7 +52,7 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <circle cx="197.0" cy="168.8" r="5" fill="#fff" stroke="#b22234" stroke-width="2"/>
 <line x1="302.0" y1="70" x2="302.0" y2="330" stroke="#d4a017" stroke-width="2"/>
 <line x1="338.0" y1="70" x2="338.0" y2="330" stroke="#d4a017" stroke-width="2"/>
-<text class="s" x="298.0" y="82" text-anchor="end">閉め始め 14:35</text>
+<text class="s" x="298.0" y="82" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">閉め始め 14:35</text>
 <text class="s" x="340.0" y="66" text-anchor="middle">全閉 14:41</text>
 <line x1="30" y1="372" x2="60" y2="372" stroke="#2e6da4" stroke-width="2.5"/>
 <text class="s" x="68" y="376" text-anchor="start">川側の水位</text>

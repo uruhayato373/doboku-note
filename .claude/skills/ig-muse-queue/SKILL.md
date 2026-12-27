@@ -11,6 +11,8 @@ domain: sns
 
 作る作業と予約の作業は分ける（[make-and-schedule.md](../../knowledge/reference/make-and-schedule.md)）。作る作業は手順 1〜7 で、日時を付けずに保管（`status: "stock"`）で止める。日時を付けて Muse に渡すのは手順 8 で、運営者が出すと決めたものだけ。
 
+「現場の実務」のリール（`genba-*`）はこの手順を使わない。土曜の収集が `config/ig-genba-reels.json` の規則で自動で回す。状態は `npm run ig-genba` で見る。台本を足すときは `content/sns/instagram/civil-1/genba-<slug>/reels/` に `storyboard.json`（`evidence` に元記事の文をそのまま写す）と `caption.txt` を書き、`npm run registry -- import-instagram --folder civil-1/genba-<slug> --slot ig-genba-2027 --commit` で登録して、`items` に足す。
+
 ## 分担
 
 | 役 | 担当 | 成果物 |
@@ -49,4 +51,4 @@ domain: sns
 - 投稿・予約・ブラウザでの Meta の操作（運営者か Muse が行う）
 - いいね・フォロー・フォロー解除・コメントの自動化
 - `posted` の `post.json` を `queued` へ戻すこと（二重投稿になる。直すなら新しいフォルダを作る）
-- 運営者が出すと決める前に `plannedAt` を書いて `queued` にすること（作る作業は保管まで）
+- 運営者が出すと決める前に `plannedAt` を書いて `queued` にすること（作る作業は保管まで。自動で入る `genba-*` だけが例外）

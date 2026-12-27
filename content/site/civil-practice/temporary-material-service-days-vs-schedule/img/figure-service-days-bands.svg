@@ -16,16 +16,16 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <line x1="214" y1="48" x2="214" y2="340" stroke="#d7d7d7" stroke-width="1"/>
 <line x1="316" y1="48" x2="316" y2="340" stroke="#d7d7d7" stroke-width="1"/>
 <line x1="357" y1="48" x2="357" y2="340" stroke="#d7d7d7" stroke-width="1"/>
-<text class="b" x="24" y="76" text-anchor="start">設問1　当初の工程表</text>
+<text class="b" x="24" y="76" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">設問1　当初の工程表</text>
 <text class="s" x="24" y="96" text-anchor="start">工程表の暦日 73日（両端を含む）</text>
 <rect x="24" y="102" width="244.8" height="20" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
 <rect x="268.8" y="102" width="3.4" height="20" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
-<text x="282" y="117" text-anchor="start">差 1日</text>
+<text x="282" y="117" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">差 1日</text>
 <text class="s" x="24" y="142" text-anchor="start">積算の供用日数 72日（実日数40＋不稼働40）</text>
 <rect x="24" y="148" width="244.8" height="20" fill="#fff3cd" stroke="#d4a017" stroke-width="1.5"/>
-<text class="s" x="24" y="192" text-anchor="start">数え方の端数。不一致の根拠にしない</text>
-<text class="b" x="24" y="232" text-anchor="start">設問2　撤去が7月12日に延びた工程表</text>
-<text class="s" x="24" y="252" text-anchor="start">工程表の暦日 98日</text>
+<text class="s" x="24" y="192" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">数え方の端数。不一致の根拠にしない</text>
+<text class="b" x="24" y="232" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">設問2　撤去が7月12日に延びた工程表</text>
+<text class="s" x="24" y="252" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">工程表の暦日 98日</text>
 <rect x="24" y="258" width="244.8" height="20" fill="#e8f0fe" stroke="#2e6da4" stroke-width="1.5"/>
 <rect x="268.8" y="258" width="88.4" height="20" fill="#f8d7da" stroke="#b22234" stroke-width="1.5"/>
 <text x="313" y="273" text-anchor="middle">差 26日</text>

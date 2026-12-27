@@ -24,7 +24,7 @@
 //       },
 //       "textbookToQuestions": {
 //         "textbook-leveling": [
-//           { "examSlug": "primary-r07-a", "section": "問題-1", "examTitle": "..." }
+//           { "examSlug": "primary-r07-a", "section": "問題-1", "anchor": "問題-no1", "examTitle": "..." }
 //         ]
 //       },
 //       "meta": { ... }
@@ -45,6 +45,7 @@ import matter from 'gray-matter';
 import { writeJsonIfChanged } from '../lib/write-generated.mjs';
 import { isUnpublishedMdx } from '../lib/mdx-published.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
+import { generateHeadingId } from '../../src/lib/heading-id.mjs';
 
 const VERBOSE = process.argv.includes('--verbose');
 const DRY_RUN = process.argv.includes('--dry-run');
@@ -149,7 +150,8 @@ function parseExamQuestions(examFile) {
     const h2Match = line.match(/^##\s+問題\s*(?:No\.?\s*)?([\d.]+)/);
     if (h2Match) {
       if (current) sections.push(current);
-      current = { id: `問題-${h2Match[1]}`, text: '' };
+      // anchor は記事に実際に出る見出しの ID（用紙ごとに「問題-no11」「問題-11」「問題-no66-共通工学…」と形が違う）
+      current = { id: `問題-${h2Match[1]}`, anchor: generateHeadingId(line.replace(/^##\s+/, '')), text: '' };
     } else if (current) {
       current.text += line + '\n';
     }
@@ -215,6 +217,7 @@ function buildIndex(base, categoryLabel) {
             examSlug: exam.slug,
             examTitle: exam.title,
             section: section.id,
+            anchor: section.anchor,
             score: m.score,
           });
         }

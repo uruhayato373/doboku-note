@@ -32,7 +32,7 @@
   <line x1="352" y1="232" x2="352" y2="339" stroke="#2e6da4" stroke-width="1"/>
   <path d="M352 232 l-3 6 h6 z" fill="#2e6da4"/>
   <path d="M352 339 l-3 -6 h6 z" fill="#2e6da4"/>
-  <text x="357" y="290" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222" transform="rotate(-90 357 290)">中桟 35〜50cm</text>
+  <text x="357" y="290" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222" transform="rotate(-90 357 290)" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">中桟 35〜50cm</text>
 
   <!-- 幅40cm（下） -->
   <line x1="74" y1="368" x2="326" y2="368" stroke="#2e6da4" stroke-width="1"/>

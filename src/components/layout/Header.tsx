@@ -1,5 +1,6 @@
 'use client';
 
+import { adGuard } from '@/config/ad-guard';
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import ThemeToggle from "../ui/ThemeToggle/ThemeToggle";
@@ -223,8 +224,9 @@ export default function Header({ practice = false }: { readonly practice?: boole
   return (
     <>
       <header
+        data-pagefind-ignore
         data-site-header
-        className="bg-(--paper) border-b border-(--rule-soft) transition-colors duration-300"
+        className={`${adGuard('header')} bg-(--paper) border-b border-(--rule-soft) transition-colors duration-300`}
       >
         <div className={WIDE_CONTAINER}>
           <div className="flex flex-wrap justify-between items-center min-h-16 sm:min-h-[72px]">
@@ -384,8 +386,8 @@ export default function Header({ practice = false }: { readonly practice?: boole
       <div
         id="mobile-drawer-menu"
         ref={drawerRef}
-        className={`fixed top-0 right-0 h-dvh w-64 overflow-y-auto overscroll-contain bg-(--paper) shadow-lift z-70 transform transition-transform duration-300 ease-in-out md:hidden ${
-          isMenuOpen ? 'translate-x-0' : 'translate-x-full'
+        className={`fixed top-0 right-0 h-dvh w-64 overflow-y-auto overscroll-contain bg-(--paper) z-70 transform transition-transform duration-300 ease-in-out md:hidden ${
+          isMenuOpen ? 'translate-x-0 shadow-lift' : 'translate-x-full'
         }`}
         role={isMenuOpen ? 'dialog' : undefined}
         aria-modal={isMenuOpen ? true : undefined}

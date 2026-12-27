@@ -18,7 +18,6 @@
   <text x="55" y="65" font-size="11" fill="#555" text-anchor="middle">山積容量</text>
   <polygon points="15,120 55,83 95,120" class="top-hashes"/>
   <text x="8"  y="100" class="ratio">1</text>
-  <text x="22" y="127" class="ratio">1</text>
   <text x="90" y="100" class="ratio">1</text>
   <text x="104" y="127" class="ratio">1</text>
   <path d="M 15 120 L 15 175 Q 55 193 95 175 L 95 120 L 15 120" class="bucket"/>
@@ -79,4 +78,5 @@
 
   <!-- サマリー -->
   <text x="200" y="455" font-size="11" fill="#8a8a8a" text-anchor="middle">バケット容量は機械の掘削・積込み能力を示す基本指標</text>
+  <text x="22" y="127" class="ratio" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">1</text>
 </svg>

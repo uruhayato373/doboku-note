@@ -26,12 +26,12 @@
   <!-- center: compression arrows -->
   <line class="line-main" x1="150" y1="122" x2="182" y2="122" marker-end="url(#ar)"/>
   <line class="line-main" x1="250" y1="122" x2="218" y2="122" marker-end="url(#ar)"/>
-  <text class="t-label" x="200" y="140" text-anchor="middle">圧縮</text>
+  <text class="t-label" x="200" y="140" text-anchor="middle" paint-order="stroke" stroke="#e8f0fe" stroke-width="5" stroke-linejoin="round">圧縮</text>
 
   <!-- surface: tension arrows -->
   <line class="line-main" x1="140" y1="55" x2="112" y2="55" marker-end="url(#ar)"/>
   <line class="line-main" x1="260" y1="55" x2="288" y2="55" marker-end="url(#ar)"/>
-  <text class="t-label" x="200" y="59" text-anchor="middle">表面付近：引張</text>
+  <text class="t-label" x="200" y="59" text-anchor="middle" paint-order="stroke" stroke="#e8f0fe" stroke-width="5" stroke-linejoin="round">表面付近：引張</text>
 
   <line class="line-dash" x1="60" y1="170" x2="340" y2="170"/>
   <text class="t-desc" x="200" y="188" text-anchor="middle">軟弱地盤</text>

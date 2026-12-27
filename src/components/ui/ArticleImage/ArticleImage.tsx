@@ -44,7 +44,8 @@ export default function ArticleImage({
   // 縦横比は実物に合わせる（指定が無い・違うと、読み込んだ時に下の本文が動く）
   const actual = figureSize(src);
   const isSvg = src.endsWith(".svg");
-  const containerClass = isSvg ? "w-full max-w-2xl mx-auto px-6" : sizeClasses[size];
+  // SVG の文字は幅 375px で 0.94 倍までの縮小を前提に決めている（create-svg）。スマホで左右に余白を足すと 0.74 倍まで縮んで読めない
+  const containerClass = isSvg ? "w-full max-w-2xl mx-auto sm:px-6" : sizeClasses[size];
 
   const cap = isSvg ? undefined : Number(maxDisplayWidth) || DISPLAY_WIDTHS[src];
   return (

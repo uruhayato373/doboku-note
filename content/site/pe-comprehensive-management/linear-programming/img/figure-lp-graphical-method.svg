@@ -13,8 +13,6 @@
   <!-- 実行可能領域 -->
   <polygon points="60,270 228,270 172,120 60,70"
            fill="#2e6da4" fill-opacity="0.12" stroke="#2e6da4" stroke-width="1.5"/>
-  <text x="120" y="205" fill="#2e6da4" font-size="11" font-weight="bold">実行可能</text>
-  <text x="125" y="220" fill="#2e6da4" font-size="11" font-weight="bold">領域</text>
 
   <!-- 軸 -->
   <line x1="60" y1="270" x2="345" y2="270" stroke="#222" stroke-width="1.5" marker-end="url(#lp-ax)"/>
@@ -47,7 +45,6 @@
 
   <!-- 制約線1: 3x₁ + x₂ = 9  (0,9)→(3,0) clipped -->
   <line x1="135" y1="20" x2="228" y2="270" stroke="#d4a017" stroke-width="1.8"/>
-  <text x="240" y="258" fill="#d4a017" font-size="10">3x₁+x₂=9</text>
 
   <!-- 制約線2: x₁ + 2x₂ = 8  (0,4)→(8,0) clipped -->
   <line x1="60" y1="70" x2="330" y2="195" stroke="#3a7d44" stroke-width="1.8"/>
@@ -92,4 +89,7 @@
   <text x="297" y="438" text-anchor="middle" font-size="11" fill="#1a3a5c" font-weight="bold">シンプレックス法</text>
   <text x="297" y="454" text-anchor="middle" font-size="11" fill="#222">多変数・多制約条件</text>
   <text x="297" y="468" text-anchor="middle" font-size="11" fill="#555">コンピュータで計算</text>
+  <text x="120" y="205" fill="#2e6da4" font-size="11" font-weight="bold" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">実行可能</text>
+  <text x="125" y="220" fill="#2e6da4" font-size="11" font-weight="bold" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">領域</text>
+  <text x="240" y="258" fill="#d4a017" font-size="10" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">3x₁+x₂=9</text>
 </svg>

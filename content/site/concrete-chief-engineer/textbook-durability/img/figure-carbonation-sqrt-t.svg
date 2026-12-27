@@ -24,7 +24,7 @@
   <!-- axes: origin (40,290) x-right y-up -->
   <line class="axisline" x1="40" y1="290" x2="370" y2="290" />
   <line class="axisline" x1="40" y1="40" x2="40" y2="290" />
-  <text class="t-axis" x="370" y="294" text-anchor="end">経過年数</text>
+  <text class="t-axis" x="370" y="294" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">経過年数</text>
   <text class="t-axis" x="46" y="36">深さ</text>
 
   <!-- かぶり厚さの水平線 -->

@@ -1,3 +1,4 @@
+import TitleText from '@/components/ui/TitleText/TitleText';
 import StudyRoutes from './StudyRoutes';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
@@ -35,6 +36,8 @@ import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 import ResponsiveAffiliateBanner from '@/components/ui/SidebarAdBanner/ResponsiveAffiliateBanner';
 import ProgramSplitBanner from '@/components/ui/SidebarAdBanner/ProgramSplitBanner';
 import { pixelFor, resolvePlacements } from '@/lib/affiliate-placement';
+import ResumeSlot from '@/components/resume/ResumeSlot';
+import { resumeQuizzes } from '@/lib/resume/quizzes';
 import CategoryJumpNav from '@/components/category/CategoryJumpNav';
 import CategoryStudyNav from '@/components/category/CategoryStudyNav';
 import CategoryTopics from '@/components/category/CategoryTopics';
@@ -184,11 +187,12 @@ export default async function CategoryPage({
                   { label: cat.label },
                 ]}
               />
-              <h1 className="font-serif font-bold tracking-tight text-(--ink) text-px-24 sm:text-px-28 leading-[1.3] mb-2">
-                {cat.label}
+              <h1 className="font-serif font-bold text-balance [word-break:auto-phrase] tracking-tight text-(--ink) text-px-24 sm:text-px-28 leading-[1.3] mb-2">
+                <TitleText>{cat.label}</TitleText>
               </h1>
-              <p className="text-px-15 leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
+              <p className="text-px-15 leading-[1.8] text-pretty [word-break:auto-phrase] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
             </div>
+            {cat.area === 'exam' && <ResumeSlot category={slug} quizzes={resumeQuizzes(slug)} className="pt-4" />}
             <CategoryJumpNav category={slug} />
             <StudyRoutes category={slug} />
             {hubCtaMobile && (

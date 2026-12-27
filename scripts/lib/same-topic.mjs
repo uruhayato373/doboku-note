@@ -37,7 +37,8 @@ export function stemOf(asked) {
     .find((l) => l && !/^(?:[<|!#$\[>-]|\*\*[^*]{0,20}\*\*$|出典|問題\d+〜)/.test(l)) ?? '';
 }
 
-export const plain = (text) => stripTags(text.normalize('NFKC')
+// 空欄の枠（［ア］・［　］・（　　））は年度ごとの書き方の違いなので、主題を比べる前に外す
+export const plain = (text) => stripTags(text.replace(/［\s*([ア-コ]?)\s*］|[（(]\s+[）)]/g, (_, label) => label ?? '').normalize('NFKC')
   .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1'))
   .replace(/[*_「」『』“”"'\s]/g, '')
   .replace(/，/g, ',').replace(/、/g, ',');

@@ -4,6 +4,8 @@ Muse（Meta の AI エージェント）が読んで Instagram へ投稿する�
 
 作る作業と予約の作業は分ける（2026-12-27 決定・[make-and-schedule.md](../../../../.claude/knowledge/reference/make-and-schedule.md)）。作った投稿は日時を付けずに保管（`status: "stock"`）し、運営者が出すと決めたものだけに日時を付けて投稿待ち（`status: "queued"`）にする。Muse が読むのは `queued` だけ。
 
+例外は「現場の実務」のリール（フォルダ名 `genba-*`）で、土曜の収集が週 1 本、描画から `queued` までを自動で行う（2026-12-27 決定・`config/ig-genba-reels.json`）。Muse の下書きと運営者の承認は同じ。
+
 > ブラウザで Instagram・Facebook・Business Suite を操作する旧経路（`publish-ig-bs` など）は 2026-12-18 に削除した（Issue #1984）。Business Suite に予約済みの W1〜W5（2026-12-22〜2027-01-14）は Meta 側の予約のまま公開される。台帳で予約済み・公開済みの作品はこのキューに入れない（二重投稿になる）。
 
 ## 流れ（1 枚）
@@ -94,7 +96,7 @@ Muse（Meta の AI エージェント）が読んで Instagram へ投稿する�
 3. **二重投稿の確認**: Instagram コネクターで @dobokunotecom の最近の投稿を読み、同じキャプションの 1 行目で始まる投稿が既にあれば投稿せず、運営者に知らせる。
 4. **下書きをチャットに出す**: 画像（全枚・順番どおり）・キャプション全文・投稿日時・`checkBeforeApproval` を運営者に見せる。
 5. **承認後に投稿**: 運営者がチャットで「投稿して」と明示したときだけ投稿し、投稿の URL（permalink）を返す。直しの指示があれば投稿せず、リポ側で素材を直して置き直す（Muse は素材を書き換えない）。
-6. **posted に印**: 運営者が URL をリポの作業セッションへ渡し、セッションが `post.json` の `status` を `posted` にし、`posted` に日時と URL を書いて commit する。
+6. **posted に印**: `genba-*` は、Muse の「Instagram 週次まとめ」の Issue に載った URL を土曜の収集が読み、自動で記録する。ほかの投稿は、運営者が URL をリポの作業セッションへ渡し、セッションが `post.json` の `status` を `posted` にし、`posted` に日時と URL を書いて commit する。
 
 いいね・フォロー・フォロー解除・コメントの自動化はしない。投稿の頻度は年間の枠（`config/channel-annual-plan.json` の `channels.instagram.slots`）に従う。
 
@@ -112,13 +114,14 @@ Muse（Meta の AI エージェント）が読んで Instagram へ投稿する�
 ## Muse の予定タスク（文面案・週 1 回）
 
 ```text
-毎週月曜 9:00（JST）に、GitHub の uruhayato373/doboku-note の content/sns/instagram/muse-queue/ を読んでください。
+毎週月曜 9:00（JST）に、GitHub の uruhayato373/doboku-note の develop ブランチの content/sns/instagram/muse-queue/ を読んでください。
 1. 各フォルダの post.json のうち、status が "queued" のものを plannedAt の早い順に最大 3 件選ぶ。"stock"（保管中）と "posted" と、_ で始まるフォルダは見ない。
 2. 選んだ投稿ごとに、post.json の media（Google ドライブの driveFileId。読めなければ folder と name）から画像・動画を読み、caption.txt を読む。
 3. Instagram の @dobokunotecom の最近の投稿を読み、caption.txt の 1 行目で始まる投稿が既にあれば、その投稿は出さずに「投稿済みの可能性」と知らせる。
 4. 残りを 1 件ずつ、画像（全枚・順番どおり）・キャプション全文・投稿予定日時・checkBeforeApproval・（ストーリーズなら）linkSticker と highlight をチャットに出し、承認を待つ。
 5. 「投稿して」と言われたものだけを投稿し、投稿の URL と投稿日時を返す。直しを言われたら投稿しない。
 6. いいね・フォロー・フォロー解除・コメントはしない。素材やリポのファイルは書き換えない。
+7. 週次の「Instagram週次まとめ」の Issue の投稿の表では、投稿日・形式・「キャプションの 1 行目」・投稿の URL を今までと同じ書き方で載せる（リポ側がこの行から投稿済みを記録する）。
 キューに queued が無ければ「今週の投稿待ちはありません」とだけ知らせる。
 ```
 

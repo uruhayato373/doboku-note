@@ -1,0 +1,413 @@
+{
+  "$comment": "資格トップの「学習を始める」（CategoryJumpNav）に出す、目的ごとの入口。first=初めて受ける / past・past2=問題を解く / written=記述・論文 / review=直前の復習・仕上げ。na は、その段階の行き先が無い理由（検査 check-learning-entry.ts が資格×段階の全組を照合する）。",
+  "goals": {
+    "civil-construction-1": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと学習の順番",
+        "href": "/exam/civil-construction-1/guide/exam-overview"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "第1次は平成18〜令和8年度",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "第2次の記述対策",
+        "note": "施工経験記述と学科記述",
+        "href": "/exam/civil-construction-1/secondary/getting-started"
+      },
+      "review": {
+        "label": "直前に復習する",
+        "note": "間違えた問題をその場で演習",
+        "href": "/tools/kakomon-quiz"
+      }
+    },
+    "civil-construction-2": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと学習の順番",
+        "href": "/exam/civil-construction-2/guide/exam-overview"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "第1次は前期・後期を年度別に",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "第2次の記述対策",
+        "note": "施工経験記述と学科記述",
+        "href": "/exam/civil-construction-2/secondary/getting-started"
+      },
+      "review": {
+        "label": "直前に復習する",
+        "note": "第2次の直前2週間の進め方",
+        "href": "/exam/civil-construction-2/guide/secondary-last-two-weeks-plan"
+      }
+    },
+    "pe-comprehensive-management": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと合格までの流れ",
+        "href": "/exam/pe-comprehensive-management/guide/exam-index"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "択一式と記述式を年度別に",
+        "href": "#sec-pastExam"
+      },
+      "written": {
+        "label": "記述式の対策",
+        "note": "論文の組み立て方と論点",
+        "href": "#sec-fields"
+      },
+      "review": {
+        "label": "用語を復習する",
+        "note": "キーワードを5管理から探す",
+        "href": "#sec-keyword"
+      }
+    },
+    "pe-first-stage": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと科目",
+        "href": "/exam/pe-first-stage/guide/overview"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "基礎・適性・専門を年度別に",
+        "href": "#sec-primary"
+      },
+      "review": {
+        "label": "直前に復習する",
+        "note": "間違えた問題をその場で演習",
+        "href": "/tools/kakomon-quiz/pe-first-stage"
+      }
+    },
+    "pe-construction": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "申込みから口頭試験までの地図",
+        "href": "#sec-roadmap"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "必須科目と選択11科目",
+        "href": "#sec-pastExam"
+      },
+      "written": {
+        "label": "答案の書き方",
+        "note": "構成・書き分け・推敲の手順",
+        "href": "#sec-fields"
+      },
+      "review": {
+        "label": "口頭試験の準備",
+        "note": "聞かれることと準備の順",
+        "href": "/exam/pe-construction/guide/koutou-shiken"
+      }
+    },
+    "concrete-engineer": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと12週間の計画",
+        "href": "/exam/concrete-engineer/guide/overview"
+      },
+      "past": {
+        "label": "練習問題を解く",
+        "note": "分野別のオリジナル問題",
+        "href": "#sec-primary"
+      },
+      "review": {
+        "label": "要点を復習する",
+        "note": "分野別のテキスト",
+        "href": "#sec-textbook"
+      }
+    },
+    "concrete-chief-engineer": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと受験資格",
+        "href": "/exam/concrete-chief-engineer/guide/overview"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "四肢択一を分野別に",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "小論文の対策",
+        "note": "出題の型と書き方",
+        "href": "/exam/concrete-chief-engineer/guide/essay"
+      },
+      "review": {
+        "label": "要点を復習する",
+        "note": "章別のテキスト",
+        "href": "#sec-textbook"
+      }
+    },
+    "concrete-diagnostician": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "講習・試験・登録の手順",
+        "href": "/exam/concrete-diagnostician/guide/juken-tejun"
+      },
+      "past": {
+        "label": "演習問題を解く",
+        "note": "四肢択一の全8回",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "記述式の対策",
+        "note": "出題の型と書き方",
+        "href": "/exam/concrete-diagnostician/guide/essay"
+      },
+      "review": {
+        "label": "要点を復習する",
+        "note": "劣化・調査・補修のテキスト",
+        "href": "#sec-textbook"
+      }
+    },
+    "rccm": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと受験資格",
+        "href": "/exam/rccm/guide/overview"
+      },
+      "written": {
+        "label": "論文の対策",
+        "note": "問題I 経験論文の書き方",
+        "href": "/exam/rccm/guide/mondai1-keiken-ronbun"
+      },
+      "review": {
+        "label": "択一の範囲を絞る",
+        "note": "問題II・IV の対策マップ",
+        "href": "/exam/rccm/guide/mondai2-4-takuitsu"
+      }
+    },
+    "surveyor": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "測量士と測量士補の始め方",
+        "href": "/exam/surveyor/guide/start-study"
+      },
+      "past": {
+        "label": "測量士の過去問",
+        "note": "午前の択一と午後の記述",
+        "href": "#sec-pastExam"
+      },
+      "past2": {
+        "label": "測量士補の過去問",
+        "note": "択一式28問を年度別に",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "測量士 午後の対策",
+        "note": "必須と選択4分野の答え方",
+        "href": "/exam/surveyor/guide/gogo-kotaekata"
+      }
+    },
+    "pavement": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "1級・2級の試験の仕組み",
+        "href": "/exam/pavement/guide/overview"
+      },
+      "past": {
+        "label": "一般試験の過去問",
+        "note": "1級・2級を年度別に",
+        "href": "#sec-pastExam"
+      },
+      "written": {
+        "label": "応用試験の対策",
+        "note": "経験記述と選択問題の答え方",
+        "href": "/exam/pavement/guide/ouyou-kotaekata"
+      },
+      "review": {
+        "label": "計算を復習する",
+        "note": "令和の計算問題を1問ずつ",
+        "href": "#pavement-drill"
+      }
+    },
+    "building-construction": {
+      "past": {
+        "label": "第一次の過去問",
+        "note": "1級・2級を年度別に",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "第二次の記述対策",
+        "note": "経験記述の答え方と時間配分",
+        "href": "/exam/building-construction/guide/niji-kotaekata"
+      }
+    },
+    "pipe-work": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "1級・2級の試験の仕組み",
+        "href": "/exam/pipe-work/guide/overview"
+      },
+      "past": {
+        "label": "第一次の過去問",
+        "note": "1級・2級を年度別に",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "第二次の記述対策",
+        "note": "施工記述の書き方",
+        "href": "/exam/pipe-work/guide/sekou-kijutsu"
+      },
+      "review": {
+        "label": "工程表を復習する",
+        "note": "日数と余裕の求め方",
+        "href": "/exam/pipe-work/guide/kotei-hyo"
+      }
+    },
+    "pe-water-supply": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと受験資格",
+        "href": "/exam/pe-water-supply/guide/overview"
+      },
+      "written": {
+        "label": "必須科目I の対策",
+        "note": "記述式の取り組み方",
+        "href": "/exam/pe-water-supply/guide/hissu-kamoku"
+      },
+      "review": {
+        "label": "学習計画を立てる",
+        "note": "筆記試験から逆算する",
+        "href": "/exam/pe-water-supply/guide/study-plan"
+      }
+    },
+    "pe-fisheries": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと受験資格",
+        "href": "/exam/pe-fisheries/guide/overview"
+      },
+      "written": {
+        "label": "必須科目I の対策",
+        "note": "記述式の取り組み方",
+        "href": "/exam/pe-fisheries/guide/hissu-kamoku"
+      },
+      "review": {
+        "label": "学習計画を立てる",
+        "note": "筆記試験から逆算する",
+        "href": "/exam/pe-fisheries/guide/study-plan"
+      }
+    },
+    "it-passport": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと合格の基準",
+        "href": "/exam/it-passport/guide/overview"
+      },
+      "past": {
+        "label": "公開問題を解く",
+        "note": "令和元〜8年度を分野別に",
+        "href": "#sec-primary"
+      },
+      "review": {
+        "label": "分野を絞って復習する",
+        "note": "分野別の出題傾向",
+        "href": "/exam/it-passport/guide/bunya"
+      }
+    },
+    "fundamental-information-engineer": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと合格の基準",
+        "href": "/exam/fundamental-information-engineer/guide/overview"
+      },
+      "past": {
+        "label": "過去問を解く",
+        "note": "公開問題と平成の午前",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "科目B の対策",
+        "note": "アルゴリズムの解き方",
+        "href": "/exam/fundamental-information-engineer/guide/kamoku-b"
+      }
+    },
+    "applied-information-engineer": {
+      "first": {
+        "label": "初めて受ける",
+        "note": "試験の仕組みと合格の基準",
+        "href": "/exam/applied-information-engineer/guide/overview"
+      },
+      "past": {
+        "label": "午前の過去問",
+        "note": "分野別に解く",
+        "href": "#sec-primary"
+      },
+      "written": {
+        "label": "午後の過去問",
+        "note": "問ごとに記述で解く",
+        "href": "#sec-secondary"
+      },
+      "review": {
+        "label": "午後の問題を選ぶ",
+        "note": "分野の選び方",
+        "href": "/exam/applied-information-engineer/guide/gogo-erabikata"
+      }
+    },
+    "administrative-scrivener": {
+      "first": {
+        "label": "科目別に学ぶ",
+        "note": "全14章のテキストと確認問題",
+        "href": "#sec-textbook"
+      },
+      "past": {
+        "label": "法令等を解く",
+        "note": "五肢択一・令和3〜7年度",
+        "href": "/exam/administrative-scrivener/primary/r07-houreitou"
+      },
+      "written": {
+        "label": "記述式を練習する",
+        "note": "40字の答えを根拠条文から",
+        "href": "/exam/administrative-scrivener/primary/r07-tashi-kijutsu"
+      },
+      "past2": {
+        "label": "基礎知識を解く",
+        "note": "令和3〜7年度",
+        "href": "/exam/administrative-scrivener/primary/r07-kiso"
+      },
+      "review": {
+        "label": "年度別に復習する",
+        "note": "令和3〜7年度の過去問と解説",
+        "href": "#sec-primary"
+      }
+    }
+  },
+  "na": {
+    "pe-first-stage": {
+      "written": "第一次試験は全問が択一式で、記述の段階が無い"
+    },
+    "concrete-engineer": {
+      "written": "コンクリート技士の試験は四肢択一だけで、記述の段階が無い"
+    },
+    "rccm": {
+      "past": "過去問は転載しない方針で、サイトに設問のページが無い"
+    },
+    "surveyor": {
+      "review": "復習用の演習・直前対策のページが無い（計算の解き直しは受ける区分の一問から）"
+    },
+    "building-construction": {
+      "first": "試験概要のページが無い",
+      "review": "復習用の演習・直前対策のページが無い"
+    },
+    "pe-water-supply": {
+      "past": "過去問のページが無い"
+    },
+    "pe-fisheries": {
+      "past": "過去問のページが無い"
+    },
+    "it-passport": {
+      "written": "全問が四肢択一で、記述の段階が無い"
+    },
+    "fundamental-information-engineer": {
+      "review": "復習用の演習・直前対策のページが無い"
+    }
+  }
+}

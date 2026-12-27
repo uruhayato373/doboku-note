@@ -48,7 +48,7 @@ export default function Disclosure({
   const shape = variant === 'card' ? RADIUS[radius] : undefined;
   const icon = <DisclosureChevron className={`h-4 w-4 text-(--ink-muted)${chevron === 'start' ? ' mt-1' : ''}`} />;
   return (
-    <details {...rest} className={['group', variant === 'card' ? `${CARD} ${shape?.details}` : '', className].filter(Boolean).join(' ')}>
+    <details {...rest} data-disclosure="" className={['group', variant === 'card' ? `${CARD} ${shape?.details}` : '', className].filter(Boolean).join(' ')}>
       <summary
         className={[
           'focus-ring disclosure-summary min-h-11',

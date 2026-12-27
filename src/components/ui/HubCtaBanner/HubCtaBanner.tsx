@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { type ResolvedHubCta } from '@/lib/hub-cta';
 import { NOTE_LINK_REL } from '@/lib/external-link-rel';
 import { noteCtaImage, noteCtaQualificationTile } from '@/lib/note-cta-images';
+import { materialAudience, materialIdentity } from '@/lib/material-identity';
 import NoteImageCta from '@/components/ui/NoteImageCta/NoteImageCta';
 import { CTA_STACK_WIDTH } from '@/lib/cta-stack';
 
@@ -20,16 +21,14 @@ export default function HubCtaBanner({
   /** 記事末など本文の幅いっぱいに出す面（既定は 360px まで） */
   wide?: boolean;
 }) {
-  const qualificationTile = noteCtaQualificationTile(cta.qualification);
-  const image = cta.productId ? noteCtaImage(cta.productId, 'tile', 'lead') : qualificationTile;
-  // 商品専用のタイルが無く資格共通のタイルになる商品（建設部門の口頭試験対策など）は、もくじのタイルと見分けが付かないので商品名と中身を下に添える
-  const genericProductTile = Boolean(cta.productId && image && image.src === qualificationTile?.src);
+  const image = cta.productId ? noteCtaImage(cta.productId, 'tile', 'lead') : noteCtaQualificationTile(cta.qualification);
+  // 商品は「単品・セット」、もくじは「教材一覧」と形を分けて書く（資格共通の画像では見分けが付かない）
   if (image) return <NoteImageCta href={cta.url}
-    image={cta.productId ? (genericProductTile ? { ...image, caption: { title: cta.title1, description: cta.sub } } : image) : { ...image, caption: {
-      title: `${cta.qual} 教材一覧`, description: `${cta.title1}・${cta.title2}。${cta.sub}`,
-    } }}
-    // 横長（wide）は画像の右が空かないよう、中身の説明と「教材の内容を見る」を添える
-    showDescription={genericProductTile || wide} actionLabel={wide ? '教材の内容を見る（note） →' : undefined}
+    image={{ ...image, caption: cta.productId
+      ? { ...materialIdentity(cta.productId), title: cta.title1, description: cta.sub }
+      : { audience: materialAudience(cta.qualification), title: '教材一覧', form: [cta.title1, cta.title2].filter(Boolean).join('・'), description: cta.sub } }}
+    // 横長（wide）は画像の右が空かないよう、中身の説明を添える
+    showDescription={wide} actionLabel={cta.productId ? undefined : 'note で一覧を見る'}
     trackLabel={cta.trackLabel} placement={placement} className={wide ? 'w-full' : 'w-full max-w-[360px]'} />;
   return (
     <a

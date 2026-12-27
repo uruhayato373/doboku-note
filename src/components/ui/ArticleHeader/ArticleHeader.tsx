@@ -9,6 +9,7 @@
  * 重複するメタチップ行は置かない（リード文を主役にする）。
  */
 
+import TitleText from '@/components/ui/TitleText/TitleText';
 import Breadcrumb from '@/components/ui/Breadcrumb/Breadcrumb';
 import MetaRow from '@/components/ui/MetaRow/MetaRow';
 import { getCategoryHubPath } from '@/lib/categories';
@@ -59,7 +60,7 @@ export default function ArticleHeader({
         className="font-sans font-bold text-px-26 sm:text-px-28 text-(--ink) leading-[1.4] text-balance [word-break:auto-phrase] m-0"
         style={{ letterSpacing: '0.02em', fontFeatureSettings: '"palt" 1' }}
       >
-        {title}
+        <TitleText>{title}</TitleText>
       </h1>
 
       {description && (
