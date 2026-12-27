@@ -13,6 +13,19 @@
         "by": "Claude Code video-content-qa",
         "inputSha256": "47651f3d1a1a3a09b4820d7e60ffdf5a1228a675a892fb53b16399e6c8bb4028"
       }
+    },
+    {
+      "id": "as-keisan-tekeisan-tooshi",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "d4bf1db5c6064c44457dfd4dcab3e0a9821f8b16a1424c343607f5a3d9325140"
+      }
     }
   ]
 }

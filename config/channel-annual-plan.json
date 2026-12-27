@@ -4283,6 +4283,411 @@
         ],
         "next": "10分級の試行と、平均視聴時間とサイトへの流入を比べる"
       }
+    },
+    {
+      "id": "ce-kiso-long-2027",
+      "exam": "concrete-engineer",
+      "format": "compilation",
+      "title": "コンクリートを基礎から通す長い講義（試行）",
+      "stance": "ce-kiso-long",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-04",
+        "to": "2027-09"
+      },
+      "anchors": [
+        "exam",
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "ce-mix-jis-practice"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "単論点の動画（配合計算）はあるが、材料から劣化までを通した長い講義は無い。テキストの記事から新しく書く",
+      "reason": {
+        "reader": "用語は覚えたが、材料・配合・施工・劣化がどうつながるのか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "理由からつなげた説明を無料で通しで聞き、計算の反復は note で買う",
+        "demand": "技士の記事は検索表示が 28 日で 75,843 回と資格別で最多だが、多くは解答速報。競合の 30〜60 分は再生中央値が最も高い。自社の長い講義の実績は未検証",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md",
+          "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "cd-shoujou-long-2027",
+      "exam": "concrete-diagnostician",
+      "format": "compilation",
+      "title": "変状の見た目から原因を絞る長い講義（試行）",
+      "stance": "cd-symptom-video",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-03",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "exam",
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "cd-marugoto-pack"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "進路の動画（cd-goukaku-go-shunin-shindanshi）と違い、劣化と変状の中身を扱う。テキストの記事から新しく書く",
+      "reason": {
+        "reader": "ひび割れの写真を見ても、どの劣化なのか絞れない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "見た目から原因を絞る順番を無料で見せ、記述式の答案は note で買う",
+        "demand": "未検証。診断士の一問一答は先行者が押さえている。症状から入る長い講義の需要は 1 本で確かめる",
+        "evidence": [
+          "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md",
+          "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "as-keisan-long-2027",
+      "exam": "assistant-surveyor",
+      "format": "compilation",
+      "title": "測量士補 計算を手で通す長い講義（試行）",
+      "stance": "as-keisan",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "assistant-surveyor-tekeisan-48"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "間違え方の 1 本（as-keisan-2027）と違い、計算の型を最初から最後まで通す。記事の途中式から新しく書く",
+      "reason": {
+        "reader": "関数表と電卓なしの計算を、どの順で練習すればよいか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "計算の型を通しで見せ、反復の問題は note で買う",
+        "demand": "測量士補の動画の検索で、計算問題の解き方の動画が最も再生されている（2026-12-11 の取得）。自社の長い講義の実績は未検証",
+        "evidence": [
+          "data/analysis/qualification-market/2026-12-11.json",
+          "content/site/surveyor/guide-assistant-keisan/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "owner-zumen-long-2027",
+      "exam": "civil-construction-1",
+      "format": "compilation",
+      "title": "図面の読み方を最初から通す長い講義（試行）",
+      "stance": "beyond-owner-eye",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-practice/reading-civil-drawings/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "設計図書の短い動画（owner-eye-sekkei-tosho）は契約上の位置づけが主題。平面・縦断・横断の読み方は扱っていない",
+      "reason": {
+        "reader": "図面を渡されたが、平面・縦断・横断をどうつないで読むのか分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "測点でつなぐ読み方を順に見せ、詳しい手順はサイトの記事で読む",
+        "demand": "実務の記事は検索表示が 28 日で 22,349 回と資格別で 2 位。図面の読み方を主題にした動画の需要は未検証",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "content/site/civil-practice/reading-civil-drawings/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "c1-kiso-rikigaku-2027",
+      "exam": "civil-construction-1",
+      "format": "compilation",
+      "title": "構造力学と水理の基礎を式の意味から（試行）",
+      "stance": "civil-listen",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "civil-1-ichiji-ronten"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "在庫に構造力学・水理を通した動画は無い。ガイド 2 本から新しく書く",
+      "reason": {
+        "reader": "工学基礎の計算を、式の暗記のまま解いていて応用が利かない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "式の意味と手順を通しで見せ、論点集と過去問は note で買う",
+        "demand": "競合の 30〜60 分は再生中央値が最も高い。工学基礎の長い講義の需要は未検証",
+        "evidence": [
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md",
+          "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx",
+          "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "pe1-kiso-keisan-2027",
+      "exam": "pe-first-stage",
+      "format": "compilation",
+      "title": "技術士一次 基礎科目の計算だけを集めて解く（試行）",
+      "stance": "pe1-practice",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-06",
+        "to": "2027-10"
+      },
+      "anchors": [
+        "exam",
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "pe1-takuitsu-pdf"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "総まとめの枠（pe1-2027）とは別に、基礎科目の計算問題だけを型で集める。過去問の解説から新しく書く",
+      "reason": {
+        "reader": "基礎科目の計算問題を捨てるか拾うか決められない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "計算の型を通しで解いて見せ、択一の反復は note で買う",
+        "demand": "未検証。売り手は多く、自社の需要は無料の演習で確かめる段階",
+        "evidence": [
+          "content/site/pe-first-stage/guide-basic-subject/article.mdx",
+          "docs/marketing/06c_YouTube競合動画の画面分析_2026-10.md"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "cm-long-lecture-2027",
+      "exam": "pe-comprehensive-management",
+      "format": "compilation",
+      "title": "総監 5 つの管理と択一の出題を通しで見せる（試行）",
+      "stance": "cm-long-lecture",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "written"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "tradeoff-5kanri",
+          "tankan-takuitsu-reiwa-pdf"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "単論点の動画（記述式の型・択一 1 問）はある。5 つの管理を 1 つの工事で通す説明と、全年度の出題の集計は無い",
+      "reason": {
+        "reader": "5 つの管理をばらばらに覚えていて、1 つの事業でどうぶつかるのか説明できない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "通しの説明と出題の集計を無料で見せ、答案と択一の教材は note で買う",
+        "demand": "受取の 64% が 6〜7 月に集中する。総監は note の主力の一つ。長い講義の再生の需要は未検証",
+        "evidence": [
+          "docs/strategy/03_収益化戦略.md:122",
+          "docs/marketing/04a_YouTube競合分析_技術士総監_2026-06.md"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "pc-sentaku-erabikata-2027",
+      "exam": "pe-construction",
+      "format": "compilation",
+      "title": "建設部門 11 の選択科目の選び方（試行）",
+      "stance": "pc-subject",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "pe-construction-required-magazine"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "科目ごとの動画の枠（pc-sentaku-2027）は科目の中身。申込の前に科目を選ぶ判断は扱っていない",
+      "reason": {
+        "reader": "自分の業務がどの選択科目に当たるのか、申込の前に決められない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "11 科目の範囲と出題の違いを並べて見せ、どの科目でも要る必須科目の答案は note で買う",
+        "demand": "動画で全科目を揃えた連載は検索に見当たらない（立ち位置 pc-subject）。選び方の動画の需要は未検証",
+        "evidence": [
+          "docs/marketing/07a_YouTube競合分析_技術士建設部門_2026-09.md"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "pc-restart-long-2027",
+      "exam": "pe-construction",
+      "format": "compilation",
+      "title": "技術士 不合格からの 1 年の組み直し方（試行）",
+      "stance": "pc-restart",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "finalResult",
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "note-magazine",
+        "targets": [
+          "pe-construction-required-magazine"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "落ちる答案の直し方（pc-restart-2027）は答案の中身。1 年の学習の順番と時期は扱っていない",
+      "reason": {
+        "reader": "不合格の通知を受け取ったが、次の 1 年を何から始めるか決められない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "結果の読み方から申込・筆記までの順番を示し、必須科目の答案は note で買う",
+        "demand": "未検証。再挑戦を始める時期に順序を示す",
+        "evidence": [
+          "docs/marketing/07_YouTube戦略_技術士建設部門.md:42"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
+    },
+    {
+      "id": "owner-career-long-2027",
+      "exam": "civil-construction-1",
+      "format": "compilation",
+      "title": "公務員土木・建設会社・発注者支援を仕事の中身で比べる（試行）",
+      "stance": "beyond-owner-career",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "短い動画（owner-career-shigoto・owner-career-before-moving）は発注者の仕事だけ。3 つの働き方を並べた比較は無い",
+      "reason": {
+        "reader": "転職を考えているが、発注者・施工者・発注者支援の仕事の違いが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "仕事の中身と公表されている給与の統計を並べて見せ、詳しい比較はサイトの記事で読む",
+        "demand": "未検証。転職の案内は多いが、仕事の中身を元発注者が比べる形は少ない",
+        "evidence": [
+          "docs/reviews/competitors/2026-11_試験の外.md",
+          "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
+      }
     }
   ],
   "entries": [
@@ -5426,6 +5831,136 @@
       "slot": "pc-mindset-kojutsu-2027",
       "priority": "P1",
       "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+    },
+    {
+      "id": "y27-ce-kiso-long-1",
+      "exam": "concrete-engineer",
+      "publicationId": "concrete-engineer/ce-kiso-ippon/youtube.longform",
+      "title": "コンクリートの基礎を1本で 材料・配合・施工・劣化",
+      "action": "new",
+      "slot": "ce-kiso-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-ce-kiso-long-2",
+      "exam": "concrete-engineer",
+      "title": "打込みの前日から型枠を外すまで",
+      "action": "new",
+      "slot": "ce-kiso-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-ce-kiso-long-3",
+      "exam": "concrete-engineer",
+      "title": "配合計算を最初から最後まで手で解く",
+      "action": "new",
+      "slot": "ce-kiso-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-cd-shoujou-long-1",
+      "exam": "concrete-diagnostician",
+      "title": "ひび割れの原因を見た目から絞る",
+      "action": "new",
+      "slot": "cd-shoujou-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-cd-shoujou-long-2",
+      "exam": "concrete-diagnostician",
+      "title": "診断士 症状から劣化の原因を見分ける",
+      "action": "new",
+      "slot": "cd-shoujou-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-as-keisan-long-1",
+      "exam": "assistant-surveyor",
+      "publicationId": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform",
+      "title": "測量の計算を手計算で通す",
+      "action": "new",
+      "slot": "as-keisan-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-zumen-long-1",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-zumen-yomikata/youtube.longform",
+      "title": "図面の読み方 若手が最初に覚える見方",
+      "action": "new",
+      "slot": "owner-zumen-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-c1-kiso-rikigaku-1",
+      "exam": "civil-construction-1",
+      "title": "構造力学と水理の基礎を式の意味から",
+      "action": "new",
+      "slot": "c1-kiso-rikigaku-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-pe1-kiso-keisan-1",
+      "exam": "pe-first-stage",
+      "title": "技術士一次 基礎科目の計算だけを集めて解く",
+      "action": "new",
+      "slot": "pe1-kiso-keisan-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-cm-long-lecture-1",
+      "exam": "pe-comprehensive-management",
+      "publicationId": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform",
+      "title": "総監の5つの管理を1つの工事で通して説明する",
+      "action": "new",
+      "slot": "cm-long-lecture-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-cm-long-lecture-2",
+      "exam": "pe-comprehensive-management",
+      "title": "総監の択一 全年度の出題で繰り返し問われたこと",
+      "action": "new",
+      "slot": "cm-long-lecture-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-pc-sentaku-erabikata-1",
+      "exam": "pe-construction",
+      "title": "建設部門 11の選択科目をどう選ぶか",
+      "action": "new",
+      "slot": "pc-sentaku-erabikata-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-pc-restart-long-1",
+      "exam": "pe-construction",
+      "title": "技術士 不合格からの1年の組み直し方",
+      "action": "new",
+      "slot": "pc-restart-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-career-long-1",
+      "exam": "civil-construction-1",
+      "title": "公務員土木・建設会社・発注者支援を仕事の中身で比べる",
+      "action": "new",
+      "slot": "owner-career-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
     }
   ]
 }

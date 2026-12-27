@@ -34,6 +34,18 @@ test('buildLongformAss: 字幕の行頭に句読点を置かず、句読点の�
   assert.ok(rows.includes('本文と食い違わないように書きます。書いたら、'), rows.join('|'));
 });
 
+test('buildLongformAss: 考える間の秒数は、一問一答以外の画面では字幕の帯（下端 13%）に描く', () => {
+  const pos = (scene, opts) => buildLongformAss([{ sceneId: 'q', start: 0, end: 10, narration: '問いです。', thinkSec: 3, ...scene }], undefined, opts)
+    .split('\n').filter((line) => line.startsWith('Dialogue: 1')).map((line) => line.match(/pos\((\d+),(\d+)\)\\fs(\d+)/).slice(1).map(Number));
+  // 生成画像の画面: 図と文字は下端 13% より上にあるので、数字の上端（中心 − 大きさの半分）も帯の中に収める
+  const band = pos({ visual: { kind: 'points', heading: '問い1' } });
+  assert.equal(band.length, 3);
+  for (const [x, y, size] of band) { assert.equal(x, LONGFORM_W / 2); assert.ok(y - size / 2 >= LONGFORM_H * 0.87 && y + size / 2 <= LONGFORM_H); }
+  // 一問一答の画面と、版 2 までの描画は元の位置のまま（描画済みの字幕と一致させる）
+  assert.deepEqual(pos({ visual: { kind: 'quiz' } })[0], [960, 795, 190]);
+  assert.deepEqual(pos({ visual: { kind: 'points', heading: '問い1' } }, { subtitleVersion: 2 })[0], [960, 795, 190]);
+});
+
 test('buildLongformAss: PlayRes 1920×1080・設計尺で連続タイミング', () => {
   const ass = buildLongformAss(SCENES);
   assert.ok(ass.includes(`PlayResX: ${LONGFORM_W}`));

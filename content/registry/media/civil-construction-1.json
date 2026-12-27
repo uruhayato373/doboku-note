@@ -3969,11 +3969,11 @@
       "id": "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/subtitles",
       "role": "subtitles",
       "type": "text/x-ssa",
-      "sha256": "65fe25829789f4b790ee1398af848d145055e74f1b7e663a89cd2251f6d2f032",
-      "bytes": 52203,
+      "sha256": "c4919fd0fd97cc400d8b03fe2c9f3186dd6d27230413dc7f34e0760d20d11a98",
+      "bytes": 52233,
       "store": {
         "tier": "drive",
-        "path": ".tmp/media/civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/subtitles.65fe2582.ass"
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/subtitles.c4919fd0.ass"
       },
       "provenance": {
         "kind": "render",
@@ -3985,11 +3985,11 @@
       "id": "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/video",
       "role": "video",
       "type": "video/mp4",
-      "sha256": "d3cdafe3c90642705b49ae7614e2466f957f704c2d4cc6d9b0b631d460472707",
-      "bytes": 184144788,
+      "sha256": "6d861428fb7bd849c508127509ab170209e8e942239b804f1505f42be5757f99",
+      "bytes": 184119715,
       "store": {
         "tier": "drive",
-        "path": ".tmp/media/civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/video.d3cdafe3.mp4"
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/video.6d861428.mp4"
       },
       "provenance": {
         "kind": "render",
@@ -15113,6 +15113,1609 @@
         }
       },
       "durationSec": 314
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "6c1bd2d9478dc3bd3c5658db179c18cf17fa2027af0bd48a48d36e182e892c95",
+      "bytes": 675277,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/cover.6c1bd2d9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『土木図面の』『読み方』を大きく配置。上部の黄色帯に小さく『元発注者が解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "0195dbc8126ae5b16859c3eccc8fe63888e9164d5c0936a63851527f488515e6",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/civil-construction-1/owner-zumen-yomikata/work/cover-pop.6c1bd2d9.png"
+      ]
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "6c1bd2d9478dc3bd3c5658db179c18cf17fa2027af0bd48a48d36e182e892c95",
+      "bytes": 675277,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-001.6c1bd2d9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『土木図面の』『読み方』を大きく配置。上部の黄色帯に小さく『元発注者が解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "0195dbc8126ae5b16859c3eccc8fe63888e9164d5c0936a63851527f488515e6",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "89b3b6dae5f2c6f98a61ed80e6876da3450e02a4842d9c1a575621066f164e73",
+      "bytes": 1787059,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-002.89b3b6da.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画で分かること』。 図に入れる文字: 『三つの図を測点でつなぐ』 『構造図と数量に照らす』 『章ごとに戻れる』。 この場面の説明（文字にしない）: 目的は、平面図、縦断図、横断図を測点でつなぎ、構造図や数量と照らす順番が分かることです。入社や入庁から数年の方を想定しました。章ごとに戻れます。途中で迷った章だけを見直せます。手元に図面があれば、並べて聞いてください。",
+        "promptSha256": "7d01e1f07ab85163a52bf7a7e16f1d72bb97c8c953ae18e783d7e26da2175721",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "156e9eb988be37c909f2c94d60193470670645d5d4bf9a56817846fbb5ee784d",
+      "bytes": 1914084,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-003.156e9eb9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読み進め方の違い』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『進め方』 左『1枚を全部読む』 右『同じ測点を追う』。 この場面の説明（文字にしない）: ありがちなのは、平面図を隅まで読んでから、次の図へ移る進め方です。三つの図は同じ中心線を別の向きから見たもの。同じ測点を3枚で追うと、話がつながります。読む順の軸を、図の順から場所の順へ変えます。",
+        "promptSha256": "8ebdea0ca71b702151c0d176059603204e1e68d1f7050f0bb4d0fd42c438e5e5",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "be6c1d4f11d6d9654df8657316eb437115272fd0850c80a70321fdc22bac6c3d",
+      "bytes": 1944083,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-004.be6c1d4f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 図面の種類と順番』。 図に入れる文字: 『どれを先に開くか』。 この場面の説明（文字にしない）: 第1章は、図面の種類と、最初に見る順番です。束を渡されたら、どれから開けばよいのかを整理します。順番が決まると、どの図に何を尋ねるのかがはっきりし、行き来しても迷いにくくなります。まず一式の中身を見渡すところから始めます。",
+        "promptSha256": "3cfe0b8ad32502e9420cc4a055c9f06ba196bf457386e4f8949873ceceb6d502",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "cca92f5305fd6ddf4c8e123f1478da4a81186626084095fc061ba951b01ec763",
+      "bytes": 2031340,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-005.cca92f53.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『広い範囲から狭い範囲へ』。 図に入れる文字: 『位置図で場所』 『平面・縦断・横断で全体』 『構造図と詳細図で形』。 この場面の説明（文字にしない）: 順番は、広い範囲から狭い範囲へです。まず位置図で工事の場所をつかみます。次に、全体の形を示す説明図。そのあと、個々の構造物を示す構造図や詳細図へ進みます。先に全体を知ると、細かい寸法がどの部分の話なのかを見失いません。",
+        "promptSha256": "40b98a9003934b6dd8efe97c8ff6f4fdbf64a6dc2cff657229b534d7bd7bb449",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "8623bf2878c7dfce4b7840e70df0f99292534cebd7f7c6e38facb9184cb613b9",
+      "bytes": 1546942,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-006.8623bf28.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三つの図の役割』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平面図』 『どこを通るか』、2行目 『縦断図』 『どの高さか』、3行目 『横断図』 『幅方向の形』。 この場面の説明（文字にしない）: 全体の形を示すのが、三つの図です。平面図は、どこを通るか。縦断図は、どの高さで通るか。横断図は、その場所の幅方向の形はどうか。一枚ごとに答える問いが違います。知りたいことを先に決めて、答えられる図を開きます。",
+        "promptSha256": "c563766d77b3af946d0219f1a4f375b41ece19c59767a2e7fe85a67abee457fe",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "25756325e2928b894f5f422952f67864a97ab0f30d598b3552f1f1da9d48245c",
+      "bytes": 1195936,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-007.25756325.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じ中心線の三つの見方』。 図に入れる文字: 『真上から見る』 『線に沿って縦に切る』 『線と直角に切る』。 この場面の説明（文字にしない）: 道路や水路のように細長いものは、中心線を基準にします。真上から見たのが平面図。中心線に沿って縦に切ったのが縦断図。中心線と直角に切ったのが横断図です。切る向きが違うので、見える情報も違います。三つを重ねて、立体の形を組み立てます。",
+        "promptSha256": "bdb600ff026bcbaf40e3bf13d6ec3a30ed6277ec66f30765f998b8c6bca325c9",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "c7cfaff7e2f862a42588d347314d76cf679e41d47392205d4746df8afb5d307d",
+      "bytes": 1407195,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-008.c7cfaff7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最初に見る三つ』。 図に入れる文字: 『凡例の記号』 『縮尺』 『図面の版と日付』。 この場面の説明（文字にしない）: どの図でも、開いたら最初に凡例と縮尺を見ます。記号や略号の流儀は、図面ごとに違うためです。あわせて版の番号と日付も確かめると、古い図面を読み進めずに済みます。国の基準に沿った電子の図面では、ファイル名の改訂の記号も手がかりになります。自治体の指定は別に確かめます。",
+        "promptSha256": "b03a01630e59ffd35703846ec93d7b2ca2fb068821e129e9afb261e61b5a29ff",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "c288f93bcb34c3a491660c6e0bb8080d3dae162802e8b095f2cadb8c527142a8",
+      "bytes": 1017857,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-009.c288f93b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章の要点』。 図に入れる文字: 『凡例と版を先に』 『位置図から説明図へ』 『最後に構造図』。 この場面の説明（文字にしない）: 第1章をまとめます。凡例と版を確かめてから、位置図、三つの図、構造図の順に絞ります。三つの図は、同じ中心線を別の向きから見ています。次の章からは、三つの図を一枚ずつ見ていきます。順番に迷ったら、場所、全体、細部と唱えてみてください。",
+        "promptSha256": "4e587ae97efbaae221c1f5252538166d12f31f76a3f2849615b66b729c1cc566",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "9ec0b151ad2bbe3066389f94ff34fe1e088ba3456837a21aaaa17b8127fd3925",
+      "bytes": 1093227,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-010.9ec0b151.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 平面図』。 図に入れる文字: 『分かること・分からないこと』。 この場面の説明（文字にしない）: 第2章は平面図です。真上から見た図で何が分かり、何がほかの図を開かないと分からないのかを分けます。できることの境目を知っておくと、次にどの図を開けばよいかが自然に決まります。上から眺めた地図のような図だと考えてください。",
+        "promptSha256": "94a77adb921be7c793b9a2dbfca21e9f7fa0616742a23ec57681380e1fec0f4e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "9c41800a6f7ea3fe42d57e0fc811c0b60d7f1895cbdb6e79900fc2ae9e8088fe",
+      "bytes": 1597753,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-011.9c41800a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最初に押さえる範囲』。 図に入れる文字: 『工事の起点』 『工事の終点』 『前後の状況』。 この場面の説明（文字にしない）: 平面図を開いたら、細部より先に、工事区間の起点と終点を押さえます。どこからどこまでが今回の工事なのか。区間の前後の状況も、ここで一緒に見ておきます。位置の全体が分かると、あとの図で出てくる番号が、区間のどのあたりかを想像できます。",
+        "promptSha256": "c2542ff8acbe28bdd8ddff2b9473199884790b01a7a5bf9d7eb2d25277c059ea",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "da817871f2b20fd37e89dbe8c5f15d5169b36114f44d4de746574dd42b2bc105",
+      "bytes": 1570452,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-012.da817871.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『道路線形の記号』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『BP・EP』 『起点・終点』、2行目 『BC・EC』 『曲線の始点・終点』、3行目 『IP』 『直線の延長の交点』。 この場面の説明（文字にしない）: 曲がる区間には英字の記号が並びます。ビーピーは起点、イーピーは終点。ビーシーは円曲線の始まり、イーシーは終わりです。アイピーは、手前と先の直線を延ばして交わる点を指します。起点から終点へ向かって、記号を順にたどると区間の流れがつかめます。",
+        "promptSha256": "c44f4eb4f45e087a216f06fffbba9691bd389c7b15b4643939088b4678e1deff",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-013",
+      "role": "scene-013",
+      "type": "image/png",
+      "sha256": "f4fac87934a5aa82153d6787f797cc2a734c8bc70a8fba91c13e9a2829b36612",
+      "bytes": 1752440,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-013.f4fac879.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『交点の位置の思い込み』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『交点』 左『道路の中心線の上』 右『曲線の外側』。 この場面の説明（文字にしない）: つまずきやすいのは、アイピーの位置です。道路の上の点だと思いがちですが、曲線の外側にあります。現場で曲線の上を探しても、その点は通っていません。設計で線の形を決める基準の点です。平面図には、曲線ごとの半径や、直線どうしが交わる角度も記入されます。",
+        "promptSha256": "975ad7c236145587a33c8b8e4c1c1f17498b0c665ddd6d0c5c0d761a51734b7e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-014",
+      "role": "scene-014",
+      "type": "image/png",
+      "sha256": "c9b824513bab89bf3aac0f7b3fa034d0af957eb6cf22a2f815d90b15618c3286",
+      "bytes": 1734278,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-014.c9b82451.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測点の読み方』。 図に入れる文字: 『中心杭は20mごと』 『ナンバーは起点から』 『端数は足して表す』。 この場面の説明（文字にしない）: 位置の住所になるのが測点です。道路の実施設計では、中心杭を20メートルごとに打つのが標準です。起点から順に番号がつきます。調査や計画の段階では、間隔がもっと広い場合もあります。番号が分かれば、ほかの図でも同じ場所を開けます。これが突き合わせの土台です。",
+        "promptSha256": "a09f1abc35d98d71569617893210a295b55381cdf6ee1146ca0978e6e237bf53",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-015",
+      "role": "scene-015",
+      "type": "image/png",
+      "sha256": "88f21575df79cdbd7168d4f802782d5fea8b72067e473a3626aa80a810e744b6",
+      "bytes": 1275628,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-015.88f21575.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ナンバー4プラス12.5』。 図に入れる文字: 『4区間で80m』 『12.5mを足す』 『起点から92.5m』。 この場面の説明（文字にしない）: 仮の例です。ナンバー4プラス12.5メートルは、20メートルの4つ分の80メートルに、12.5メートルを足した位置。起点から92.5メートルです。曲線の端や構造物の位置に、こうした端数がつきます。番号の間にある点も、この書き方で位置を一つに決められます。 前回の不合格の理由を直す: 構造: 12.5mの区間が20mの1区間より長く描かれ(端数が20mを超えて見える)、80mの寸法線も4本目の目盛の手前で切れて寸法端が二重になっている",
+        "promptSha256": "4fcb01ffdcd5ff58c15df9549cdaf349105f51a4143952fd13be628dacfad14a",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-016",
+      "role": "scene-016",
+      "type": "image/png",
+      "sha256": "049d6cfd05515afcc41101da50c48e8c27cb779f1c8c55476020b068cd7657fb",
+      "bytes": 1618966,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-016.049d6cfd.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平面図で見落としやすい点』。 図に入れる文字: 『仮水準点の位置』 『その高さ』 『現地の杭と合うか』。 この場面の説明（文字にしない）: 見落としやすいのが、仮水準点の位置と高さです。高さを測るときの足場になる点で、仮ビーエムとも書きます。図面の値が現地の杭と合うかが、高さを読む前提になります。高さの話が合わないときは、まずこの点の位置と値に戻ると手がかりになります。",
+        "promptSha256": "3f6013bd610d42c8d3a946a1d5d16bf85d90bfdece7689cea91bd0f28c17bf39",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-017",
+      "role": "scene-017",
+      "type": "image/png",
+      "sha256": "f1d9c4e7e472fdef2900accfc706a68e6d54f87bb19cc4484b756761dc2681d8",
+      "bytes": 1857071,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-017.f1d9c4e7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平面図の守備範囲』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『位置』 左『高さや土の量まで』 右『通る位置と曲がり』。 この場面の説明（文字にしない）: 平面図で分かるのは、通る位置や曲がり、区間の広がりです。一方、どれだけ土を盛るのか、断面がどんな形かは、平面図だけでは決まりません。高さは縦断図、幅の形は横断図へ進みます。曲線の範囲がどこまでかは、この図で押さえてから持ち出します。",
+        "promptSha256": "5c6f48c24a21818532a35245dae28180ddfbbb9df7f381ebe05311c7657049b2",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-018",
+      "role": "scene-018",
+      "type": "image/png",
+      "sha256": "2a59e7b3135c9ba7241b27b073b1fe9933e38d505c67f3feedc819d66ffa1b2a",
+      "bytes": 1861580,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-018.2a59e7b3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章の要点』。 図に入れる文字: 『起点と終点』 『曲線の始まりと終わり』 『測点を持ち出す』。 この場面の説明（文字にしない）: 第2章をまとめます。起点と終点、曲線の始まりと終わり、仮水準点を押さえます。そして測点の番号を手に持って、次の縦断図へ移ります。平面で決めた場所を、次は高さの目で見直します。ここで決めた場所が、次の章の出発点になります。 前回の不合格の理由を直す: 構造: 直線と曲線がBC・ECの位置で折れ角をもって接続し、円曲線が直線に接して始まり終わる道路線形になっていない",
+        "promptSha256": "0d038e87313c2964162d4eb7fe28472fb3ed15974e1dd87c10003f776e2d50c1",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-019",
+      "role": "scene-019",
+      "type": "image/png",
+      "sha256": "f31fc95403d9c4dd8df5aec802cec4725ba360def55794a2ef87b861327883f9",
+      "bytes": 1181564,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-019.f31fc954.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 縦断図』。 図に入れる文字: 『高さと勾配を読む』。 この場面の説明（文字にしない）: 第3章は縦断図です。中心線に沿って縦に切り、横に距離、縦に高さをとった図です。高さと勾配を読みます。平面図で決めた測点の番号を横に並べ、その場所が高いのか低いのかを追っていきます。道路なら、走る方向に沿って見た起伏にあたります。",
+        "promptSha256": "d0a324aea0fd2126f08a7be1222fef978bcff25cbffe61d7b01a5990bbbc8306",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-020",
+      "role": "scene-020",
+      "type": "image/png",
+      "sha256": "ccfd504b76c7fa861403fd73114d162badd9044de10e8d351983452f29dd3bcf",
+      "bytes": 1563205,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-020.ccfd504b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『帯の項目の分け方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『位置』 『測点と距離』、2行目 『高さ』 『地盤と計画、切り盛り』、3行目 『形』 『勾配と曲がり』。 この場面の説明（文字にしない）: 図の下には、数字を並べた表のような欄があり、帯と呼びます。帯の項目は多く見えますが、目的で三つに分けられます。どの場所かを決める位置の欄。地面と計画の差を示す高さの欄。道がどう曲がり、傾くかを表す形の欄です。最初は位置の欄で場所を決め、次に高さ、最後に形の順で読むと混乱しません。",
+        "promptSha256": "8f328b1adb07a53b590c293c839ded3288949ee483e3371b261141907fb8b4d0",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-021",
+      "role": "scene-021",
+      "type": "image/png",
+      "sha256": "f0245524c099ac335046776cc843ce890c81d5878b793c9aa0aa67e670b1f798",
+      "bytes": 1601016,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-021.f0245524.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『切り盛りの判定』。 図に入れる文字: 『計画が高いと盛土』 『計画が低いと切土』 『差が高さになる』。 この場面の説明（文字にしない）: 高さの欄は引き算でつながります。図面では計画の高さをエフエイチ、地面の高さをジーエイチと書くことがあります。計画が地面より高ければ盛土、低ければ切土です。地面の高さは、ジーエルと書く図面もあるので、略号は凡例で確かめます。",
+        "promptSha256": "f4c678341f60f66af23d07c09e16a5f03417fcc51f056657433e4c1bfdd8d699",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-022",
+      "role": "scene-022",
+      "type": "image/png",
+      "sha256": "008e8e53e5ceb51586adb5834b41ec6f2684bb4ce4d1e42bc389bdbcf395df52",
+      "bytes": 832889,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-022.008e8e53.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測点ナンバー4の例』。 図に入れる文字: 『地盤12.0m』 『計画13.5m』 『1.5mの盛土』。 この場面の説明（文字にしない）: 仮の数値で確かめます。ある測点の地面の高さが12.0メートル、計画の高さが13.5メートルなら、引いた値は1.5メートル。計画のほうが高いので、その場所は盛土です。数値は説明のためのもので、実在の工事ではありません。",
+        "promptSha256": "411f2176128db24c865b2a2f8290af5da494be300633b2d3cabe7f5ff9198ccb",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-023",
+      "role": "scene-023",
+      "type": "image/png",
+      "sha256": "cd4fec47a598b7076a55ca4d5cac99336c84cef52fa8a071f213ab2a8417ec9a",
+      "bytes": 1178680,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-023.cd4fec47.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勾配の出し方』。 図に入れる文字: 『計画の高さの差』 『水平の距離で割る』 『百分率で表す』。 この場面の説明（文字にしない）: 勾配は、隣り合う測点の計画の高さの差を、水平の距離で割り、百分率にします。仮の例で、20メートル進んで0.4メートル上がるなら、2パーセントの上り勾配です。距離は、斜面に沿った長さではなく、水平の長さを使う点にも注意します。",
+        "promptSha256": "236b3a7e32b096b9fad77fc53e7086e7710cce951e27963b235e69b5f06dc78c",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-024",
+      "role": "scene-024",
+      "type": "image/png",
+      "sha256": "6e67612aa3a15137d36c1df58e698bd9b2fb8e23b704bbf56b14edf039fdbf33",
+      "bytes": 1609459,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-024.6e67612a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『傾きの見え方』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『勾配』 左『線の傾きで判断』 右『帯の数字で読む』。 この場面の説明（文字にしない）: 注意したいのは、縦断図が高さを距離より引き伸ばして描くことです。縦の縮尺が横の5倍なら、線の傾きは実際の5倍に見えます。勾配は見た目ではなく、帯の数字で読みます。急に見える区間があっても、まず数字を見てから判断します。",
+        "promptSha256": "6d12e1ceaeffc90d3f97698c5f08b9a33ee3db1194cf046e7bf2d4cb1e965214",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-025",
+      "role": "scene-025",
+      "type": "image/png",
+      "sha256": "2bd6c6ab81f7530080506302244008b93359f9aa7f92199265b27246c8b9b0c2",
+      "bytes": 1041559,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-025.2bd6c6ab.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『高さの基準』。 図に入れる文字: 『標高は東京湾平均海面』 『河川は別の面もある』 『凡例で確かめる』。 この場面の説明（文字にしない）: 高さは、何を0にしたかも大切です。日本の標高は、東京湾の平均海面が基準。ところが河川には、利根川水系や淀川水系のように独自の基準面もあります。凡例で、どの面の値かを読みます。道路側の値と川の水位を、そのまま並べて比べないようにします。",
+        "promptSha256": "e78c4e5103f20c64345d216fc8d3db9597d316dcad9f8a5e6ea327a7bc96d21d",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-026",
+      "role": "scene-026",
+      "type": "image/png",
+      "sha256": "ade3b6e89adbff39e5472a383deffb2f5d292976671f2599dcf270903f5de1e2",
+      "bytes": 1403093,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-026.ade3b6e8.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『現地は変わりうる』。 図に入れる文字: 『設計時の測量値』 『着工まで間が空く』 『現地で確かめる』。 この場面の説明（文字にしない）: もう一つ、帯の地面の高さは、設計のために測った時点の値です。測量から着工まで時間が空けば、現地が変わっていることもあります。数字が正しく写っていても、現地の確認は別に要ります。掘る前の調査と組み合わせて、図面の値を現場で確かめていきます。",
+        "promptSha256": "5a24e0a8f2e3bcb26c598e492d77e787a188a475634df81fd02e12f45c7b6f3f",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-027",
+      "role": "scene-027",
+      "type": "image/png",
+      "sha256": "94e6e7067a9a53a99ab9132fdf205e35a611dc5c3da3ae1ea14bfc36c25f469b",
+      "bytes": 1748848,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-027.94e6e706.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章の要点』。 図に入れる文字: 『計画と地盤の差』 『勾配は数字で』 『基準面を確かめる』。 この場面の説明（文字にしない）: 第3章をまとめます。計画と地面の差で切り盛りを判断し、勾配は帯の数字で読みます。高さの基準面の名前も、一緒に確かめます。次は、その場所を中心線と直角に切った形を見ます。帯の値は、番号とセットで拾うと取り違えを防げます。",
+        "promptSha256": "3376ff349da2eca4f6888a93ecd82fc86e88493d1dca8d5b47cc99628319334e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-028",
+      "role": "scene-028",
+      "type": "image/png",
+      "sha256": "48ca07b14e3b3057b1e50431119fb9a6f6d3a027da9f01f135f8b7b657dfd136",
+      "bytes": 1242570,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-028.48ca07b1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 横断図』。 図に入れる文字: 『幅と切り盛りを読む』。 この場面の説明（文字にしない）: 第4章は横断図です。中心線と直角に切った断面で、幅の構成と、切土や盛土の形を読みます。縦断図が中心の高さを示したのに対して、横断図は道の外側まで含めた形を教えてくれます。用地の端まで含めて、その場所の収まりを見ます。",
+        "promptSha256": "daed6a8581a12e3432cf69adcb6fb7f32058906f6247b617bfce4d916dac066f",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-029",
+      "role": "scene-029",
+      "type": "image/png",
+      "sha256": "b8c58cf067aec73031a67fc06e6959ba0e4e625bd80db74da7e0992c7fcf16c6",
+      "bytes": 1583642,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-029.b8c58cf0.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『横断図に描かれるもの』。 図に入れる文字: 『地面と計画の形』 『のり勾配と長さ』 『用地の境界』。 この場面の説明（文字にしない）: 横断図は、測点ごとの断面です。地面の形と計画の形に加えて、のり面の勾配と長さ、用地の境界、舗装の構成、排水や擁壁の外形などが記入されます。どの測点の図なのかを、番号で確かめてから読み始めます。",
+        "promptSha256": "2521ff0fe083222fe3c08e633741ca540976c2c6d35e7d78caa2cf8b53ac8a6b",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-030",
+      "role": "scene-030",
+      "type": "image/png",
+      "sha256": "7291bb8df7cf3eb33247efb870b63c14d1320517c55b9ca1d82bb440d3b4a270",
+      "bytes": 1752019,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-030.7291bb8d.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの横断図の役割』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『標準横断図』 左『全測点の実際の形』 右『代表の決まり』。 この場面の説明（文字にしない）: 似た名前に、標準横断図があります。代表的な箇所を選んで、道の幅や傾き、のり面の勾配などの決まりを示す図です。すべての測点の実際の形を描いたものではありません。決まりを先に知り、そのあと各測点の横断図で、切土と盛土の境や、のり面の下の端の移り方を追います。",
+        "promptSha256": "1fc209aa994f43bd40acf89671a8b8eae8ee8f130b286eddd6be1bcd0edb3604",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-031",
+      "role": "scene-031",
+      "type": "image/png",
+      "sha256": "fef5518a7d1a1019c2c6452a7d15886abbb0c206856a75bd2ec92021d6acdd74",
+      "bytes": 1822592,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-031.fef5518a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『斜面の道の断面』。 図に入れる文字: 『山側は切土』 『谷側は盛土』 『中心だけで決めない』。 この場面の説明（文字にしない）: 斜面に道を通すと、一つの断面で、山側は切土、谷側は盛土になることがあります。中心の高さの差だけで、断面全体を決めつけないようにします。左右の端まで目を動かしてください。どこから切土が盛土に変わるのか、その境目も測点ごとに追っていきます。",
+        "promptSha256": "55b661180efc8b1c2c55474f258bdefadf24218657c70025c80391df1ad455cf",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-032",
+      "role": "scene-032",
+      "type": "image/png",
+      "sha256": "7daf719e31baa581d195f3e6298335fff9f17cc9c8e5df48f2927fb916c726c0",
+      "bytes": 1384370,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-032.7daf719e.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勾配の書き方の違い』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『のり面』 左『1.5パーセント』 右『1対1.5』。 この場面の説明（文字にしない）: 勾配の書き方は二通りあります。道の路面の傾きは百分率。のり面は、1対1.5のように、垂直1に対して水平がどれだけかで書きます。数字が似ていても、意味はまったく違います。単位の記号があるか、比の形かを、値の前に確かめます。 前回の不合格の理由を直す: 構造: 右の「1対1.5」の三角形が高さ約150に対し底辺約440で約1対2.9に描かれ、垂直1に対して水平1.5というのり面の形と合わず、勾配の読み方を誤らせる。文字は指示と一致",
+        "promptSha256": "0a53be4ba7ed24e139bbbaa30837873d9fa63ee4aa1b01fbfd151ce5e84bf4b0",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-033",
+      "role": "scene-033",
+      "type": "image/png",
+      "sha256": "3cbf6db3da44b74fa848d524f302a25eba93486a6b7b908d9bee98e2d135a1fc",
+      "bytes": 1423386,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-033.3cbf6db3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『片勾配の追い方』。 図に入れる文字: 『平面の曲線』 『縦断の帯の欄』 『横断の傾きの値』。 この場面の説明（文字にしない）: 曲がる区間では、路面を片側へ傾ける片勾配がつきます。平面図で曲線の範囲を確かめます。次に同じ測点で、縦断図の帯の片勾配の欄と、横断図の傾きの値を比べます。二つの値が違うときは、確かめる対象です。",
+        "promptSha256": "fde036f67061f849bc10c2c3fb17df078fe7fc3c2e96f6dfb9e0e61d9741bda3",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-034",
+      "role": "scene-034",
+      "type": "image/png",
+      "sha256": "1e9e001492e080d38dfe5305b4b07430cab420e60cae8fc93d373cbc3317c4ac",
+      "bytes": 1826409,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-034.1e9e0014.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平均断面法の考え方』。 図に入れる文字: 『二つの断面積を足す』 『2で割る』 『距離をかける』。 この場面の説明（文字にしない）: 横断図の断面積は、土の量の計算にも使います。代表的な方法が平均断面法です。二つの測点の断面積を足して2で割り、間の距離をかけます。仮の例で、10平方メートルと14平方メートル、距離20メートルなら、240立方メートルです。横断図に記入された断面積を使います。切土と盛土は混ぜずに、別々に計算します。数値は仮のものです。 前回の不合格の理由を直す: 構造: 二つの断面を結ぶ立体の稜線が成り立たない。上の稜線は手前断面の角でなく上辺の途中から出ており、右上の角どうしを結ぶ稜線が欠けている。文字は指示と一致",
+        "promptSha256": "586fb06be5e47a6544d4b7cfa5fcd5b5e983cb87f1ce4df3fb849bb07d878416",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-035",
+      "role": "scene-035",
+      "type": "image/png",
+      "sha256": "523c00e94224ddeb19b75896d479b92f7298d7924187035e922e739097280f71",
+      "bytes": 1660098,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-035.523c00e9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『分野で変わる軸』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『道路』 『道路中心線』、2行目 『河川』 『河心線と堤防』、3行目 『砂防』 『渓流と堆砂の範囲』。 この場面の説明（文字にしない）: 分野が変わると、主役も変わります。河川では、川の中心を通る河心線や、堤防の線が軸で、水位と堤防の高さの関係を読みます。左岸と右岸は下流を向いて決めます。砂防では渓流の形と、土砂をためる範囲の断面も見ます。道路の感覚のまま開くと、見るべき線を取り違えることがあります。",
+        "promptSha256": "afe786b3a88f12fbde6b9fc904754c1d2c1fba8606b8282873feaaf84f894c6e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-036",
+      "role": "scene-036",
+      "type": "image/png",
+      "sha256": "324e37fe20a47d54e356a7ad5502d22431ed5a467276c16eb125ddda2b7429a9",
+      "bytes": 1041771,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-036.324e37fe.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章の要点』。 図に入れる文字: 『標準と各測点を分ける』 『左右の端まで見る』 『断面積は切り盛り別』。 この場面の説明（文字にしない）: 第4章をまとめます。標準横断図で決まりを知り、各測点の横断図で実際の形を見ます。勾配の書き方を取り違えず、断面積は切土と盛土に分けます。ここまでで三つの図がそろいました。次は、重ねて確かめます。気になる区間は、隣の測点と続けて見比べてください。 前回の不合格の理由を直す: 本文: 「断面積は切り盛り別」の図で、色分けした2つの面がどちらも破線の同じ側(上側)にあり、切土と盛土の区別になっていない",
+        "promptSha256": "65c4c5f9f4a2aaf80f9f9622ede968e98d0d8c1a21d6150136a77cd17938e567",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-037",
+      "role": "scene-037",
+      "type": "image/png",
+      "sha256": "e95bd2f2d08374ff30557c0962bd510768df89970daf2ab75cff84c87caf4315",
+      "bytes": 1696075,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-037.e95bd2f2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 測点でつなぐ』。 図に入れる文字: 『突き合わせの五点』。 この場面の説明（文字にしない）: 第5章は、三つの図を測点でつなぎます。着工前に突き合わせるときの見どころを、五つに分けて順に見ます。ばらばらに読んだ情報を、同じ番号の上に並べ直す作業です。合わないところが、ここで見えてきます。ここが、この動画の中心になる章です。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 24.8）",
+        "promptSha256": "5a890e58a1298fd0ae768776fe928f52e7f38c3dfccca53f032731b94490ca24",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-038",
+      "role": "scene-038",
+      "type": "image/png",
+      "sha256": "a96dba0807e3384bfdcdcd2c4f3987a5fa900e54e9b080d5a824b6598b43e6e4",
+      "bytes": 1302196,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-038.a96dba08.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『追い方の手順』。 図に入れる文字: 『平面で場所を決める』 『縦断で高さを拾う』 『横断で形を見る』。 この場面の説明（文字にしない）: 手順は簡単です。まず平面図で、見たい測点の場所を決めます。次に縦断図で、同じ番号の地面と計画の高さを拾います。最後に、その番号の横断図を開き、断面の形を確かめます。一つの測点で通せるようになれば、区間全体も同じ手順の繰り返しです。",
+        "promptSha256": "c476512fb85b9c3c8deb63a2f4b4ced1c674ea2f4cdbc8dfd4fab3dcc3ede436",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-039",
+      "role": "scene-039",
+      "type": "image/png",
+      "sha256": "0bf3c156508b2a55105733e29f53a04e1edc7882a745238df3258b643e57c646",
+      "bytes": 1893377,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-039.0bf3c156.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『突き合わせの一つ目』。 図に入れる文字: 『平面の起点と終点』 『縦断の両端』 『同じ測点か』。 この場面の説明（文字にしない）: 一つ目は、起点と終点、そして延長です。平面図に書かれた起点と終点の測点が、縦断図の両端の測点と同じかを見ます。ここがずれていると、以降の突き合わせの土台が崩れます。延長の数字が別の表にもあれば、あわせて並べておきます。",
+        "promptSha256": "4cff7a8cf2aafd0aa2fb7fa330ac8dc5583979037aa048ed9bd3c9d0c960a17d",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-040",
+      "role": "scene-040",
+      "type": "image/png",
+      "sha256": "4e86d2be3abdb364712d04ec84296397c152e1c14c0301d077f17fe4b5d8b1c9",
+      "bytes": 1616165,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-040.4e86d2be.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『突き合わせの二つ目』。 図に入れる文字: 『平面の曲線の始終点』 『縦断の曲線の欄』 『同じ区間か』。 この場面の説明（文字にしない）: 二つ目は曲線の位置です。平面図の円曲線の始まりと終わりの測点が、縦断図の帯にある平面線形の欄の曲線区間と、同じ範囲になっているかを確かめます。半径や曲線の長さの記載があれば、一緒に照らすと気づきやすくなります。",
+        "promptSha256": "45acd6ed1f6d88aa88178dc9c0d3b20143c96dedc742fa99b59e4ad789edc54b",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-041",
+      "role": "scene-041",
+      "type": "image/png",
+      "sha256": "01cf9b87e9d1f53695a51049816ac5cd21d223d78c85654fb8980fcf0420e7ca",
+      "bytes": 1640931,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-041.01cf9b87.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『突き合わせの三つ目』。 図に入れる文字: 『縦断の計画と地盤』 『横断の中心の値』 『同じ番号で比べる』。 この場面の説明（文字にしない）: 三つ目は高さです。縦断図の計画と地面の高さが、同じ測点の横断図に書かれた計画の高さ、中心の地面の高さと一致するか。同じ番号の数字を二つ並べて比べます。わずかな差でも、丸め方の違いなのか、版の違いなのかを確かめます。",
+        "promptSha256": "be811f1aa39d89a5b7b7c6bc07d3cff90de7fc35a4b6ff5b8fad214b5f8745d4",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-042",
+      "role": "scene-042",
+      "type": "image/png",
+      "sha256": "d93810aefc7b9fa5ed02937a02555b1be7c00e4e8c1f41e8ced205c0edebe8c7",
+      "bytes": 1408138,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-042.d93810ae.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向きの食い違い』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『中心』 左『縦断は盛土で横断は切土』 右『どちらも盛土』。 この場面の説明（文字にしない）: 四つ目は切り盛りの向きです。縦断図で盛土になる測点なら、横断図の中心でも盛土の断面になっているはず。向きが逆なら、数字の写し間違いや版の違いを疑います。ただし、斜面では左右で切土と盛土が分かれることもあるので、比べるのは中心の位置です。 前回の不合格の理由を直す: 本文: つまずき側は「横断は切土」と書きながら中心が盛り上がった盛土状の形で描かれ、切土の断面も計画線と地盤線の区別も無く、見方側との向きの違いが読めない",
+        "promptSha256": "0b597940d8061d390a2dde4a526aa43aa028dc12428049655d13205f90a8a623",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-043",
+      "role": "scene-043",
+      "type": "image/png",
+      "sha256": "81564f36109bb7fae470a5a083fc7847a055ad193161215a0b9195c137689ee0",
+      "bytes": 1670258,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-043.81564f36.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『突き合わせの五つ目』。 図に入れる文字: 『図面どうしの仮水準点』 『同じ値か』 『現地の杭とも合うか』。 この場面の説明（文字にしない）: 五つ目は基準の高さです。仮水準点の高さが図面どうしで同じか、現地の杭とも合うかを見ます。ここが違えば、ほかの高さがそろって見えても、全体がずれている恐れがあります。現地で確かめる際は、誰がいつ測った値なのかも控えておきます。",
+        "promptSha256": "2cb71586e2ca15e1aff3fa5cda885bc44e84293b45000604378a67fa9b691b29",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-044",
+      "role": "scene-044",
+      "type": "image/png",
+      "sha256": "61ee5e82e0ec9fa11b174c21b69dffb1b342d7291de2b7adeb38db38b96c4b25",
+      "bytes": 1765667,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-044.61ee5e82.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『端数の測点の扱い』。 図に入れる文字: 『前後の測点を開く』 『変化の位置を確かめる』 『図がなければ問う』。 この場面の説明（文字にしない）: 構造物や勾配の変わり目は、20メートルの杭の間に来ることがあります。そのときは前後の測点の図も開き、どこで変わるかを確かめます。断面が用意されていなければ、推測で埋めずに尋ねます。途中の形が直線でつながるとは限らないためです。根拠のある図を探します。 前回の不合格の理由を直す: 本文: 「前後の測点を開く」の矢印が変化点の手前側の2測点を指し、変化点(黄色の点)を挟む前後の測点になっていない",
+        "promptSha256": "9d30d07ffb2cbf981ad8ff449688120386a4ca460897286602f5fa3e7ab0f493",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-045",
+      "role": "scene-045",
+      "type": "image/png",
+      "sha256": "1664ea39d2fb7b8d98887895099595a4a52daca8dce0fa07cd78d9024254c317",
+      "bytes": 1033690,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-045.1664ea39.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『メモの残し方』。 図に入れる文字: 『どの図面か』 『どの測点か』 『どの数値が違うか』。 この場面の説明（文字にしない）: 突き合わせた結果は、どの図面の、どの測点の、どの数値が、何と違うかで書き残します。合わないとだけ書くと、受け取った人は場所を探すところから始めることになります。図面の版と日付を添えると、あとから同じ資料を開き直せます。",
+        "promptSha256": "c25bab846d84b617e4de1941d787b3debcac02585b1a108ebebdcdbf9d108a78",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-046",
+      "role": "scene-046",
+      "type": "image/png",
+      "sha256": "02c4b55a69aae4c6f06d6fe571692cc08844f78e9a31fdb3dd96d88d00a6db32",
+      "bytes": 1813793,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-046.02c4b55a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章の要点』。 図に入れる文字: 『延長と曲線』 『高さと切り盛り』 『基準の水準点』。 この場面の説明（文字にしない）: 第5章をまとめます。延長、曲線の位置、中心の高さ、切り盛りの向き、基準の高さ。この五つを、同じ測点で順に比べます。つながったら、次は細かい図と数字へ進みます。手元の図面でも、同じ順で試せます。",
+        "promptSha256": "278456b7096f58abc3c153d96cd78ab70fe52db982c40c0695c7e372a7bac218",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-047",
+      "role": "scene-047",
+      "type": "image/png",
+      "sha256": "edcb28158c85d2398fe49fbfc770878773b25292df67d2014d5080d01c1b5aaf",
+      "bytes": 1461359,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-047.edcb2815.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 構造図と数量』。 図に入れる文字: 『位置と版をそろえる』。 この場面の説明（文字にしない）: 第6章は、構造図や配筋図と、数量を照らします。全体の図で位置を決めたら、細かい図へ降りていきます。まず構造物がどの測点のどの区間にあるかを確かめ、区間で高さや鉄筋が変わらないかを見ます。そのうえで、版と数字をそろえていきます。",
+        "promptSha256": "7919eb8179f26953b37ce39043dfbedef4d0ca35834a84f0f78a2eac26069666",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-048",
+      "role": "scene-048",
+      "type": "image/png",
+      "sha256": "ff205d3c8d0b4d62981a363b2e53781126eee2766dd28a9c47841206414fd552",
+      "bytes": 1640785,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-048.ff205d3c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『版の確認』。 図に入れる文字: 『計算書の版と日付』 『配筋図の改訂日』 『鉄筋表の版』。 この場面の説明（文字にしない）: 比べる前に、資料の版をそろえます。構造計算書の版と日付、配筋図の各図の改訂日、鉄筋の一覧表と数量の版。版が混ざると、正しい図どうしでも食い違って見えます。改訂の理由が書かれていれば、その項目を一つずつ図面の修正に当てはめていきます。",
+        "promptSha256": "7da5ee0929e6cc404133e72fee9a5649042566d156f8a46f12a4aaf72eee4b0e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-049",
+      "role": "scene-049",
+      "type": "image/png",
+      "sha256": "1b2d94e5c92cf8d8482f1adc29c61126fd28b0d02bd8e3be20676d10d1600d08",
+      "bytes": 1969665,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-049.1b2d94e5.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『位置を分けて番号を振る』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『縦壁』 『背面と前面』、2行目 『底版』 『上面と下面』、3行目 『表示』 『径・間隔・段数』。 この場面の説明（文字にしない）: 配筋図は、部材の名前だけでなく、面と位置まで分けて読みます。擁壁なら、壁の背中側と前側。底版、つまり底の板の、上面と下面。それぞれで、鉄筋の太さ、間隔、段の数を拾います。部材の名前だけで結ぶと、前と後ろを取り違えることがあります。",
+        "promptSha256": "3bca0c05c45aef19340a46502767ac501f9810757570ae00ebf72a0bb52a1ff7",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-050",
+      "role": "scene-050",
+      "type": "image/png",
+      "sha256": "e4cb46ecd04bc43f9f1e03ac5f8ce7eda67ed81b4092d8d33cb195386d73d972",
+      "bytes": 1442070,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-050.e4cb46ec.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『鉄筋の表示の読み方』。 図に入れる文字: 『太さが同じでも』 『間隔が2倍なら』 『配筋量は半分』。 この場面の説明（文字にしない）: 鉄筋は、太さだけを見て安心しないでください。太さが同じでも、間隔が2倍になれば、幅1メートル当たりの鉄筋の量は半分です。太さと間隔は、いつも組で比べます。段の数が違う場合も、全体の量が変わるので、一緒に書き出します。",
+        "promptSha256": "39de2a6c8b28c6d05b4adeee26ccd61303b0c87415ad8ebe392c0073cfb8bc85",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-051",
+      "role": "scene-051",
+      "type": "image/png",
+      "sha256": "c4b264d105e008e4031901939ed2943fcb78e96e0a16c946312d64ce10cb6cfc",
+      "bytes": 1484748,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-051.c4b264d1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じ間隔で比べた量』。 図に入れる文字: 『呼び19が計算の値』 『図は呼び16』 『量は約7割』。 この場面の説明（文字にしない）: 仮の例です。同じ間隔で、計算書が呼び名ディー19、配筋図がディー16なら、鉄筋の量は約7割になります。どちらが正しいかは自分で決めず、設計した側に確かめます。量だけで安全かどうかは決まらないため、再計算は設計の側の仕事になります。 前回の不合格の理由を直す: 本文: 「同じ間隔で比べた量」なのに、呼び19側は8本・呼び16側は7本で、並びの間隔も右が明らかに狭い",
+        "promptSha256": "c8161d664958b088d253a2506b1e79916218f18cd24ede382f126a3beea22c6d",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-052",
+      "role": "scene-052",
+      "type": "image/png",
+      "sha256": "63f87ce9d9cf2db8308eec27e61ea39a228186af60f1151179b60be575d3dcce",
+      "bytes": 1338782,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-052.63f87ce9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三つを並べる』。 図に入れる文字: 『計算書の決定値』 『配筋図の表示』 『鉄筋表の行』。 この場面の説明（文字にしない）: 配筋図が計算書と合っていても、鉄筋の一覧表だけが違うことがあります。表は材料の手配に使うので、見逃すと違う太さが届くおそれがあります。計算書、図、表の三つを並べます。数量の総括表まで直っているかも、続けて確かめます。",
+        "promptSha256": "f6e93ead70a43c0407f3992b3ccf6ef135d3f043dff12d5eb40766e61d08619d",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-053",
+      "role": "scene-053",
+      "type": "image/png",
+      "sha256": "b65d9493289013d214ca97b0ce52e40e97c4a6b3e34946a46b89f5f89b300a5f",
+      "bytes": 1563152,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-053.b65d9493.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『照合の結果の残し方』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『図が無い』 左『一致とみなす』 右『未確認と書く』。 この場面の説明（文字にしない）: 該当の位置が図に描かれていないこともあります。そのときは一致とせず、未確認と書いて残します。結果を一致、不一致、未確認の三つに分けておくと、引き継いだ人が迷いません。未確認の位置は、追加の図を依頼する対象になります。",
+        "promptSha256": "95b1f34900fc0759e451debbc41dafc4f9a5d1a2d4307abfaff98b0329702998",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-054",
+      "role": "scene-054",
+      "type": "image/png",
+      "sha256": "69082b34000c6c7510c2484d6a02410a20818ee6cb36e6899d019fae89984756",
+      "bytes": 1050977,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-054.69082b34.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『数量の確かめ方』。 図に入れる文字: 『図面の寸法を拾う』 『計算の式を追う』 『何箇所か照合する』。 この場面の説明（文字にしない）: 数量は、数量計算書の何箇所かを、図面の寸法から自分で拾い直して確かめます。国の数量算出の要領では、長さ、面積、体積を、数学の公式や平均断面法などで求めます。図面を描くソフト、キャドで算出した値は、結果を確かめたうえで使える扱いです。",
+        "promptSha256": "6f2580ab46092b04bd5c32bd11613cff853690a0355e96cda44c5afba47faecf",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-055",
+      "role": "scene-055",
+      "type": "image/png",
+      "sha256": "a4b2acf7825f97c7accc1565f2c957411d52480cd8dd4e893051589b604a7e9a",
+      "bytes": 1175379,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-055.a4b2acf7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合わないときの確認』。 図に入れる文字: 『引かない小さな部分』 『端数の丸め方』 『使う要領の版』。 この場面の説明（文字にしない）: 合わないときは、計算違いのほかに、控除と端数の扱いも疑います。国の要領では、コンクリート中の鉄筋や水抜き孔など、量がごくわずかなものは、構造物の数量から引きません。使う版は指定を確かめます。自分の拾い直しも、同じ約束にそろえてから比べます。そろえないと、差の理由が分かりません。",
+        "promptSha256": "31183adab87f037a29196bc989ca4e289836ac0da3d7feef08371c5e407b19f1",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-056",
+      "role": "scene-056",
+      "type": "image/png",
+      "sha256": "fd63af9628d586c38a068364f3733fba99a14eb0432efdd6406c21af79dbd308",
+      "bytes": 1493035,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-056.fd63af96.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『寸法を読む画面』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『寸法』 左『斜めの立体表示』 右『正対した投影と図面』。 この場面の説明（文字にしない）: 立体の設計モデルを受け取る場合もあります。斜めから見た画面や、写真を貼った見た目は、寸法の根拠にしません。寸法は、図面や、正面に向けた平行投影の図で確かめます。画面の見え方は、形を理解するための助けと考えます。",
+        "promptSha256": "802007b68f3a4749863fd8dda51b5abb0ebd12b3cac583fd6ea6251be6ffcfbd",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-057",
+      "role": "scene-057",
+      "type": "image/png",
+      "sha256": "5ec96159e4df2c437e99033ea63266ec237ff8e92f316aa7e2b86c881e353eb8",
+      "bytes": 1142229,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-057.5ec96159.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章の要点』。 図に入れる文字: 『版をそろえる』 『位置ごとに並べる』 『未確認を分ける』。 この場面の説明（文字にしない）: 第6章をまとめます。版をそろえ、部材の位置ごとに、計算書、図、表を並べます。数量は拾い直し、控除の約束まで確かめます。食い違いが見つかったときの動き方を、次の章で整理します。照らした結果は、あとで見直せる形で残します。",
+        "promptSha256": "e4051b9ae9b244ee154d24b2fba4b3a899fd52539397db2d14431476456de216",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-058",
+      "role": "scene-058",
+      "type": "image/png",
+      "sha256": "f4f9d959c4605c1ec5e7ca24558f463c2cbc3599b301bc9c4d47103d265895ed",
+      "bytes": 1866796,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-058.f4f9d959.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 食い違いの確かめ方』。 図に入れる文字: 『決めつけずに順に』。 この場面の説明（文字にしない）: 第7章は、図面と図面、図面と現場が食い違ったときの確かめ方です。どちらかに決めてしまう前の順番を示します。見つけた瞬間に結論を出さず、確かめる順番を持っておくと、説明がしやすくなります。読みと場所の確認、種類分け、資料の順に進みます。",
+        "promptSha256": "8c0d2178636ca84efc2a86185bf6054043eda5559d41e1df1c3884320124f52a",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-059",
+      "role": "scene-059",
+      "type": "image/png",
+      "sha256": "5de3b2c86146eadafc53472df61eb17e07e7f63d993a9872af721d77c6ed3687",
+      "bytes": 1574197,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-059.5de3b2c8.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『自分の読みを確かめる』。 図に入れる文字: 『凡例と略号』 『高さの基準面』 『版と日付』。 この場面の説明（文字にしない）: 最初は、読み違いと場所の取り違えを除きます。略号を凡例どおりに読んでいるか。高さの基準面は同じか。開いている図面の版は新しいものか。ここで解ける食い違いもあります。あわせて、比べた数字が同じ測点、同じ面のものかも見直します。",
+        "promptSha256": "7169102cfb3b3f0d20a6ffd7832e079e76163e60c65e652345f729fa3aea87c9",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-060",
+      "role": "scene-060",
+      "type": "image/png",
+      "sha256": "5d76f28beec9113e657d3091f5a408c4602416275c732ef943323746eea7ebc7",
+      "bytes": 1616122,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-060.5d76f28b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『食い違いの分け方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『図書どうし』 『記載が合わない』、2行目 『図面の中』 『誤りや抜け』、3行目 『現地』 『条件が違う』。 この場面の説明（文字にしない）: そのうえで、種類を分けます。図面や仕様書どうしの記載が合わないのか。図面の中の誤りや抜けなのか。図面の条件と実際の現場が違うのか。分けると、集める資料が決まります。一つの食い違いに、二つの原因が重なることもあります。",
+        "promptSha256": "c90aed7b8abcd5f45fb190e1cd848c3047cb73f775f845f0550376b4ef938618",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-061",
+      "role": "scene-061",
+      "type": "image/png",
+      "sha256": "84641fc7eb98c3bce7e3ed5484fbcb640880f6e23f36e5b8f757806766cf38c5",
+      "bytes": 1778068,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-061.84641fc7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『そろえる資料の例』。 図に入れる文字: 『現地の地形図』 『設計との対比図』 『取合い図や施工図』。 この場面の説明（文字にしない）: 続いて、事実が分かる資料をそろえます。現地の地形図、設計図と現地を並べた対比図、部材どうしの取り合いの図、施工図などです。写真には、測点が分かるようにします。どの図の値と、現地のどの状態を比べたのかが、一目で分かる形にします。",
+        "promptSha256": "b554b0b05f2cf137d7e1ea6f68c59537c759c7c8afacf35660b9b6887f2de1a7",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-062",
+      "role": "scene-062",
+      "type": "image/png",
+      "sha256": "d5b496ea09bf6f250d6a6b0df729fcac6c5c498ba9ab3c927d19b071eb62eb74",
+      "bytes": 1110260,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-062.d5b496ea.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『公共工事の約款の扱い』。 図に入れる文字: 『直ちに監督員へ通知』 『確認を請求する』 『契約書の条を確かめる』。 この場面の説明（文字にしない）: 公共工事の標準の約款では、こうした食い違いを受注者が見つけたら、直ちに監督員へ通知し、確認を求める定めがあります。ただし、図書の間の優先順位が定められている食い違いは、扱いが別です。条の中身と番号は、自分の工事の契約書で確かめてください。口頭で伝えて終わりにせず、何を確認してほしいのかを形に残します。",
+        "promptSha256": "3b59e6bf1a5a72eb3773613cb4ece8828f4c4cb7ca4243d9b15d9d5ccff68329",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-063",
+      "role": "scene-063",
+      "type": "image/png",
+      "sha256": "a6dac0da030eaba426f205a95043326e70169f9422d88429b0a9c9067538fae4",
+      "bytes": 1454184,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-063.a6dac0da.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『判断の持ち方』。 左の列の見出し『つまずき』、右の列の見出し『見方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『延長の不一致』 左『多い方を採って進む』 右『指示を受けて進む』。 この場面の説明（文字にしない）: 急いでいても、図面どうしのどちらが正しいかを、現場の判断だけで決めないでください。該当する部分の扱いは、確認の結果と指示を受けてから進めます。関係する作業を進めてよいかも、あわせて確かめます。",
+        "promptSha256": "df2d2e93804fb6a08a585dd8b642897ad7f78f7d4cda978631283b6b80045f05",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-064",
+      "role": "scene-064",
+      "type": "image/png",
+      "sha256": "cc261fbefee476b4d69e1b7a444399718efb43135c369b15dd7c2475d5e9e507",
+      "bytes": 1679118,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-064.cc261fbe.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『あとで戻れる記録』。 図に入れる文字: 『確認した日』 『指示の内容』 『打合せ簿の番号』。 この場面の説明（文字にしない）: 回答を受けたら、日付、指示の内容、打合せ記録の番号を残します。変更後の図が出たら、古い版は消さず、有効でなくなった日を添えます。あとで数量の根拠をたどれます。記憶に頼らず、異動した後の担当者にも分かる形で残します。",
+        "promptSha256": "3ccda7db63656b27533d84e81cf53e5a47204bb21a4e6ca8a28a064f4902eb0f",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-065",
+      "role": "scene-065",
+      "type": "image/png",
+      "sha256": "bbd94e53f8553ee732d0d71cf15bbd778d6ed3b87abc06d4a95c23696184180e",
+      "bytes": 1788070,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-065.bbd94e53.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認の依頼と見直し』。 図に入れる文字: 『どの資料の何頁か』 『何がどう違うか』 『直す図の範囲』。 この場面の説明（文字にしない）: 発注者の側から見ると、確認の依頼は、どの資料の何頁で何が違うかがそろうほど動きやすくなります。依頼に一件ずつ番号をつけておくと、回答の抜けに気づけます。図が直って戻ったら、直した図だけでなく、直さないはずの図も見直します。",
+        "promptSha256": "fba166be949cca16718e662fb29ec06ddbceae93d70420e7d29be6823420335a",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-066",
+      "role": "scene-066",
+      "type": "image/png",
+      "sha256": "c8f52416bc4d4fdb1e79b3b179596880fb294e3fc1ad954d973e8aac9eb5c2b2",
+      "bytes": 1658750,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-066.c8f52416.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章の要点』。 図に入れる文字: 『読みと場所を確かめる』 『種類を分けて資料』 『通知して指示を待つ』。 この場面の説明（文字にしない）: 第7章をまとめます。読み違いと場所の取り違えを除き、種類を分けて資料をそろえ、通知して指示を受けます。記録は日付と番号で残します。最後の章で、ここまでを問いで確かめます。順番があれば、初めての食い違いでも落ち着いて動けます。",
+        "promptSha256": "b2d61291218cbf6bd32aa9d38e8fa132dca440d74192c0df0f3d33ff31dd4272",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-067",
+      "role": "scene-067",
+      "type": "image/png",
+      "sha256": "c36e0586e98bb542f2ec1f25965a6efd50046028594115690e80e159e435c106",
+      "bytes": 1180707,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-067.c36e0586.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 通しの確認』。 図に入れる文字: 『問いを聞いて考える』。 この場面の説明（文字にしない）: 第8章は通しの確認です。問いのあと、短い間をおいて答えを言います。先に自分の答えを決めてください。耳だけでも考えられるように、仮の値は読み上げます。間違えた問いは、その章へ戻ってください。",
+        "promptSha256": "fda677da340efc662a5c372815bb6613263a0da1bb161efe007508ae4ece5f4d",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-068",
+      "role": "scene-068",
+      "type": "image/png",
+      "sha256": "4bd660b6f45afa3342287288420a67cc72ea6d9027f4447a8b9f2b87a1899c08",
+      "bytes": 1353937,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-068.4bd660b6.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い1』。 図に入れる文字: 『三つの図の共通の鍵』 『答えを考える』。 この場面の説明（文字にしない）: 問いの1です。平面図、縦断図、横断図をつなぐ、共通の鍵は何でしょう。少し考えてみてください。第2章で、位置の住所と呼んだものです。",
+        "promptSha256": "25515d483270ea7e481006b4a7bfc953af7d75c9e39f50f2c234a5904434f297",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-069",
+      "role": "scene-069",
+      "type": "image/png",
+      "sha256": "fba0ce723cf6c7501bc91b30a98febea08c91049360e60b98cf85e1da7e86e54",
+      "bytes": 1515358,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-069.fba0ce72.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1』。 図に入れる文字: 『測点でつなぐ』 『河川は距離標も使う』。 この場面の説明（文字にしない）: 答えは測点です。同じ番号を3枚で追えば、場所、高さ、形がそろいます。河川では、距離標という目印も手がかりになります。この鍵があるから、場所を取り違えずに図を行き来できます。手元のメモにも、この番号を書き添えてください。 前回の不合格の理由を直す: 種別: 3枚目が横断図ではなく等高線の地形図で、平面図・縦断図・横断図を測点でつなぐという内容と合わない",
+        "promptSha256": "2fcbdc4ca235d238908c9a01bcf7bfc06feaa087171fc573009b9b76cb940b3e",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-070",
+      "role": "scene-070",
+      "type": "image/png",
+      "sha256": "c63641e02cde35cc3d6ba1fd434a3f8e8537b415cb9d8c6b96b65e23b7f86d3c",
+      "bytes": 1726603,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-070.c63641e0.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い2』。 図に入れる文字: 『地盤18.0m』 『計画16.5m』 『どちらでしょう』。 この場面の説明（文字にしない）: 問いの2は仮の値です。ある測点の地面の高さが18.0メートル、計画の高さが16.5メートル。中心では切土でしょうか、盛土でしょうか。何メートルかも考えてください。引き算の順番を思い出してから、答えを決めてください。",
+        "promptSha256": "30d64f8c0aebc4417a2e8aac7d976f7cf2171a28ccd06eb8fd6c9e93bb7d29fd",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-071",
+      "role": "scene-071",
+      "type": "image/png",
+      "sha256": "50a4bc9a15be91466fdbe19590ea5411da059541924ef4d9a2a7938bd1bd7d25",
+      "bytes": 1626755,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-071.50a4bc9a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2』。 図に入れる文字: 『計画が低い』 『1.5mの切土』 『中心の話に限る』。 この場面の説明（文字にしない）: 答えは、1.5メートルの切土です。計画の高さが地面より低いためです。ただし、これは中心線の位置の話。左右の形は、横断図で別に確かめます。問いを取り違えた方は、第3章の帯の読み方に戻ると整理できます。",
+        "promptSha256": "c633b90d5599af6065e5b9a83d26a674ff823cb7a12d063c41d34eae194e6c7a",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-072",
+      "role": "scene-072",
+      "type": "image/png",
+      "sha256": "2e48f11df93c169e4c07af448722c52473d8fd4a7411984e1266eaedb7103b78",
+      "bytes": 1210185,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-072.2e48f11d.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い3』。 図に入れる文字: 『線の傾きが急に見える』 『何で確かめるか』。 この場面の説明（文字にしない）: 問いの3です。縦断図の線が、ずいぶん急な坂に見えます。本当の勾配を知りたいとき、何を見ればよいでしょうか。さて、どこでしょう。縦の引き伸ばしを思い出すと、手がかりになります。図の中の、別の場所に答えがあります。",
+        "promptSha256": "ebdbfb58cae5a7e04c41dc2f43f755f385888d03177816c7ddaffd546793c503",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-073",
+      "role": "scene-073",
+      "type": "image/png",
+      "sha256": "936aa0f1365833f11046bfcea5a6646de4ef2f53691179fb580d0d491212ab6f",
+      "bytes": 1142525,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-073.936aa0f1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3』。 図に入れる文字: 『帯の勾配の値』 『高さの差と距離』 『縮尺も確かめる』。 この場面の説明（文字にしない）: 答えは、下の帯の数字です。勾配の欄を読み、必要なら高さの差と距離から確かめます。縦と横で縮尺が違うので、見た目の角度はあてにしません。分からなくなったら、第3章に戻ってください。数字の欄が、判断のよりどころです。 前回の不合格の理由を直す: 構造: 高さの差の縦矢印が右の測点から距離の寸法線まで伸び、左の測点の高さで止まっていないため、二点の高さの差より大きい値を示している。文字は指示と一致",
+        "promptSha256": "a8a0bf7a71a2af72368ff3ab9ab13a74866563efcaee884aa8587f1574f86389",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-074",
+      "role": "scene-074",
+      "type": "image/png",
+      "sha256": "36bbf389a091eae6acbee40e1bafb1ea780a4bcda99e2fe703ce8a38f79bbf25",
+      "bytes": 1374910,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-074.36bbf389.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い4』。 図に入れる文字: 『太さは計算どおり』 『間隔は2倍』 『合っているか』。 この場面の説明（文字にしない）: 問いの4です。配筋図の鉄筋の太さは計算書と同じ。けれども間隔が2倍でした。この配筋は、合っていると言えるでしょうか。第6章で扱った、太さと間隔の組を思い出してください。一メートルの幅に何本並ぶかを想像してください。",
+        "promptSha256": "3c40ff389fd5b499c1f803768b20afc0fa6586f0138b0a5c3aaff19761439abd",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-075",
+      "role": "scene-075",
+      "type": "image/png",
+      "sha256": "0068ae28c32e161589c27a932d9a6bf2e771e66b0ebe25108cf5c3d9a0553501",
+      "bytes": 898537,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-075.0068ae28.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え4』。 図に入れる文字: 『量は半分』 『不一致として残す』 『設計の側へ確かめる』。 この場面の説明（文字にしない）: 答えは、合っていません。幅1メートル当たりの量が半分になります。不一致として、どの図の、どの位置かを書き、設計した側に確かめます。正しい値がどちらかは、自分では決めません。第6章と第7章の流れです。",
+        "promptSha256": "df34690575cdfd8bb947d30dfc9c6bd3cc3f8ef24b04abb893f7c2c9927b36bf",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-076",
+      "role": "scene-076",
+      "type": "image/png",
+      "sha256": "52f31eacae90c5d9cacc3fbc630085ca5eb2a2bd8dd0be345b0e030be3d69d39",
+      "bytes": 1359286,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-076.52f31eac.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『測点を1つ選ぶ』 『3枚の図を開く』 『違いを数値でメモ』。 この場面の説明（文字にしない）: 次の行動は一つです。手元の図面で測点を一つ選び、平面図、縦断図、横断図を順に開いてください。高さと形が合うかを確かめ、気づいたことを数値でメモします。一つの測点で通せたら、区間の起点から終点へ広げていきます。",
+        "promptSha256": "d8902b64c188eb066a4238fc0a44c251bde8a36dda1125193e5a8c90b5e4e907",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-077",
+      "role": "scene-077",
+      "type": "image/png",
+      "sha256": "898977f87aff7f6a0219f1b0b6d011f8b68e63a7ef057fea9a720c764866ed8b",
+      "bytes": 1470839,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-077.898977f8.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『続きは記事で』。 図に入れる文字: 『記号と帯の項目』 『突き合わせの確認点』 『概要欄のリンク』。 この場面の説明（文字にしない）: 記号の意味や、帯に並ぶ項目、突き合わせで見る点は、サイトの記事に整理してあります。概要欄のリンクから、手元の図面と並べて確かめてください。最初の一枚を開く前の、確認用として使えます。",
+        "promptSha256": "8cbd6bcbc7172d5e47bbbed13c59fde3bc636e05d5dc8b3eb7cd21ef25fa43c6",
+        "generatedAt": "2026-12-27T07:59:01.316Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "a85e27c965c6c75d30df4c96599481bc073d3b20bbe555f65953af53913aab0f",
+      "bytes": 47677,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/subtitles.a85e27c9.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata/storyboard.json"
+      }
+    },
+    {
+      "id": "civil-construction-1/owner-zumen-yomikata/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "46664bae6809b04c9756452558322cb32b876cc1839ab09e3f453531c1d4192d",
+      "bytes": 147162656,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/youtube.longform/video.46664bae.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata/storyboard.json",
+        "specSha256": "269e21630f143563942a10f4b690d8e1a057f122717af71c3334c3a8aa0d40eb",
+        "renderInputSha256": "3dd562371022cd75756df208635dd1b3a42f087024d4c5293d5f3a48342e764c",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 1462.3
     }
   ]
 }

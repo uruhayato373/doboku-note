@@ -284,6 +284,2509 @@
         }
       },
       "durationSec": 208.3
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/cover",
+      "role": "cover",
+      "type": "image/png",
+      "sha256": "d633b1dd43b9a8d2b67f43af97109e7a6402ec765ffdcf3d4f274f3ec375402d",
+      "bytes": 723372,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/cover.d633b1dd.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1F5F8B と濃色 #164566、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『測量士補』『計算問題を』『手計算で通す』を大きく配置。上部の黄色帯に小さく『測量士が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "c6757fa1182f5ba828e17ee9536cc1ae8cf42106b619237c14a333fe405e953f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080,
+      "legacyPaths": [
+        ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/cover-pop.d633b1dd.png"
+      ]
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-001",
+      "role": "scene-001",
+      "type": "image/png",
+      "sha256": "d633b1dd43b9a8d2b67f43af97109e7a6402ec765ffdcf3d4f274f3ec375402d",
+      "bytes": 723372,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-001.d633b1dd.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1F5F8B と濃色 #164566、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『測量士補』『計算問題を』『手計算で通す』を大きく配置。上部の黄色帯に小さく『測量士が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "promptSha256": "c6757fa1182f5ba828e17ee9536cc1ae8cf42106b619237c14a333fe405e953f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-002",
+      "role": "scene-002",
+      "type": "image/png",
+      "sha256": "cb11d8965d7f77294a396f183c7057a66018dcf68b54f0458034dbe70ad756d3",
+      "bytes": 1130032,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-002.cb11d896.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『式は合うのに外れる』。 図に入れる文字: 『分と秒の取り違え』 『メートルとミリの混在』 『足し引きの向き』。 この場面の説明（文字にしない）: 手が止まる原因は、式を知らないことだけではありません。分と秒、メートルとミリ、足すと引く。桁や単位や符号を取り違えると、式が合っていても答えは外れます。この動画では、数字を入れる前に何を確かめるかを、型ごとに順番にしていきます。",
+        "promptSha256": "fdc04ed52ff39921b5447e62bad8c1c78bc837cf709d929654d526b4f463c19f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-003",
+      "role": "scene-003",
+      "type": "image/png",
+      "sha256": "584c7786d315b8351ca316406b6eba5e601249d040bd9db76a3992cb44020513",
+      "bytes": 1332299,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-003.584c7786.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の順番』。 図に入れる文字: 『分野と関数表』 『角度・距離・高低』 『座標・面積・縮尺』 『通しの確認』。 この場面の説明（文字にしない）: 進め方は、出題の分野、関数表と桁、角度、距離と高低、座標と方向角、面積と土量、縮尺と写真、最後に通しの確認です。章の目次から、苦手なところだけ聞き直せます。前の章で決めた手順を後の章でも使うので、初めて聞くなら順番どおりがおすすめです。",
+        "promptSha256": "624ea30d8bf7cff46336a54a30fe0cedecd047372a49e8d5d4af3d4021ad9536",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-004",
+      "role": "scene-004",
+      "type": "image/png",
+      "sha256": "0ecece442b0dc1516734c4ceeaa84c7cba52830f2b7d2933fd7d2664764ab477",
+      "bytes": 1319690,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-004.0ecece44.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『聞き方』。 図に入れる文字: 『例は架空の値』 『式は言葉で読む』 『手を動かして追う』。 この場面の説明（文字にしない）: 数値の例は、説明のために作った架空の値で、過去の試験の問題ではありません。画面を見なくても追えるように、式は言葉で読み上げます。紙と鉛筆があれば、一緒に手を動かしてください。途中で分からなくなったら、止めて書き直してから続けて構いません。",
+        "promptSha256": "7f2bf27fe619fd43b2c7fdc80653b019f79bfac060506150ff115011e7b95bfd",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-005",
+      "role": "scene-005",
+      "type": "image/png",
+      "sha256": "322994cb29b9a66ad3461eff494526f68547124faacae4473a6128b71b653b44",
+      "bytes": 1410761,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-005.322994cb.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 出題の分野』。 図に入れる文字: 『計算はどこから出るか』。 この場面の説明（文字にしない）: 第1章は、計算がどの分野から出るかです。練習の順番を決める地図になるので、先に押さえておきます。どこに何問あるかが分かると、時間の使い方を決められます。",
+        "promptSha256": "3aabdc81d0a95759daac85c5d8f764de1bae1ac02d7913eb4fd94201e2db6512",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-006",
+      "role": "scene-006",
+      "type": "image/png",
+      "sha256": "0fef93d489baefb3c840dc3e891b37da7da653c7fcaba2945da742bc7478e032",
+      "bytes": 1602546,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-006.0fef93d4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『点数の枠組み』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『問題数』 『28問』、2行目 『配点』 『1問25点・700点』、3行目 『基準』 『450点＝18問以上』。 この場面の説明（文字にしない）: 測量士補の試験は、五つの中から選ぶ形式で28問です。1問25点で700点満点、合格の基準は450点ですから、18問以上の正解が必要になります。全部を取る必要はなく、取れる問題を落とさないことが大切です。計算問題は、手順が決まっていれば得点を積みやすい部分になります。",
+        "promptSha256": "729b13b9dc1769a9e3e478db328f526736f1a505c2520927de9abb5f9d9c2785",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-007",
+      "role": "scene-007",
+      "type": "image/png",
+      "sha256": "6e8515afc65f036d87aa83c7f6c6612c3752d013b5ab44e0803b35064664eefd",
+      "bytes": 1723785,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-007.6e8515af.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『5年分を数えた結果』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『5年の合計』 『51問』、2行目 『年ごと』 『9〜12問』、3行目 『28問に対して』 『約3分の1』。 この場面の説明（文字にしない）: このサイトは過去問ページで、解説に数式を立てて解いている問題を数えました。令和4年から8年までの5年分で、計算問題は51問です。1年あたりおよそ10問にあたります。年ごとに見ると、令和4年が10問、5年が11問、6年が12問、7年と8年が9問ずつです。数え方の基準が変われば1問か2問は動きますから、目安として受け取ってください。",
+        "promptSha256": "d1e6b51c921846ce5fb3d4fd3c514a06e8e1607db451cc1bda11bbbded10383e",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-008",
+      "role": "scene-008",
+      "type": "image/png",
+      "sha256": "804fa2484166d423716fa0ff9ab9dba45873f901dc9e26de06e9689ac792db9a",
+      "bytes": 1761500,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-008.804fa248.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『分野別の計算問題』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『測地測量』 『20問』、2行目 『地形・写真』 『13問』、3行目 『応用測量』 『10問』、4行目 『誤差基準・地図』 『5問・3問』。 この場面の説明（文字にしない）: 分野で一番多いのは、測地測量の20問です。多角測量や水準測量など、角度と距離と高さを扱う範囲です。次が地形と写真の13問、応用測量の10問と続きます。残りは、誤差と基準に関わる問題が5問、地図編集とGISが3問です。GISは、地理の情報を重ねて扱う仕組みのことです。法規と倫理の問題には、5年とも計算問題がありませんでした。",
+        "promptSha256": "9d0c72ba668d0e898601e6eb6acd4c22ed9ff2357ba812dc2e01b30d76fef2a1",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-009",
+      "role": "scene-009",
+      "type": "image/png",
+      "sha256": "09bb1574c798a6ecd35404a104716f5e54349176e0fb7e9991edfd0fff5dd418",
+      "bytes": 1244700,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-009.09bb1574.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『毎年見かける型』。 図に入れる文字: 『3番は誤差が中心』 『12番は水準』 『曲線と面積』。 この場面の説明（文字にしない）: 出る場所がほぼ決まった型もあります。3番は5年とも数値を求める問題で、誤差の計算が中心です。ただし令和8年は、三角形の角度と面積でした。12番は水準測量の計算が、5年とも出ています。応用測量の曲線と土地の面積も、5年とも出ています。同じ場所に同じ型が来るなら、過去問を解くときに番号を目印にして、型ごとにまとめて練習できます。",
+        "promptSha256": "44a4147ae0d79cc13525fb0694341a7bc5bcffe050a28235d9328362e3f6f097",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-010",
+      "role": "scene-010",
+      "type": "image/png",
+      "sha256": "884f7f927a667eb5e4053b93dc458d53151dbb8c05a67b8cf7b843f04eef2666",
+      "bytes": 1507776,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-010.884f7f92.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『古い名前と今の名前』。 左の列の見出し『旧』、右の列の見出し『今』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『測地』 左『多角・GNSS・水準』 右『測地測量』、2行目 項目『測図』 左『地形・写真・地図』 右『測図測量』。 この場面の説明（文字にしない）: 令和7年度からは科目の名前も変わりました。多角測量、GNSS測量、水準測量は、まとめて測地測量です。地形、写真、地図編集は測図測量です。古い過去問はこの対応で読みます。新しい科目の名前で整理された案内と、古い年度の問題を行き来するときに、この対応表が役に立ちます。",
+        "promptSha256": "1f3418796ef2a2ebdd6f1352e72ceef5df38fba9b215f6d1334190a298a02d6b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-011",
+      "role": "scene-011",
+      "type": "image/png",
+      "sha256": "88fbfe656c3791fc2dd7bfa519cd605d5f8b3d8166ed939d54449f5e86b26b37",
+      "bytes": 1101372,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-011.88fbfe65.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章の要点』。 図に入れる文字: 『年に約10問』 『測地測量が中心』 『型から反復』。 この場面の説明（文字にしない）: 第1章の要点です。計算は年に約10問で、中心は測地測量です。場所の決まった型から回数を重ね、次に地形と写真、応用測量へ広げると、練習の順番に迷いません。法規と倫理は計算がないので、文章の知識として別に時間を取りましょう。",
+        "promptSha256": "456571ab4fc5fb1698634336d6a034d27ef91d8a7cc1b89a92d7fa5ff3f3b0cf",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-012",
+      "role": "scene-012",
+      "type": "image/png",
+      "sha256": "fad66f2ece92c315b6e13c61e3d51ac7c658df00570a84c55187165fc1c5e302",
+      "bytes": 1688914,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-012.fad66f2e.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 関数表と桁』。 図に入れる文字: 『電卓の代わりの道具』。 この場面の説明（文字にしない）: 第2章は、関数表の読み方と、桁をそろえる工夫です。電卓の代わりになる道具なので、試験の前から使い慣れておきます。道具の扱いに迷わなければ、残る時間を式の組み立てに回せます。",
+        "promptSha256": "8dddd0c53f1e156bf890c111e21d33ac95d4aa72a88856be5b4bd25b5cddd4c3",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-013",
+      "role": "scene-013",
+      "type": "image/png",
+      "sha256": "fc9f8bd2189b73391349beedc0afce26672825ef97e3370e32dfa01c90c74cf8",
+      "bytes": 1637133,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-013.fc9f8bd2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『持ち物の確認（令和8年）』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『計算』 左『電卓』 右『鉛筆で筆算』、2行目 項目『定規』 左『三角定規・三角スケール』 右『直定規』。 この場面の説明（文字にしない）: 令和8年の受験案内では、測量士補の試験で電卓は使えないと示されています。定規は直定規が使えますが、三角定規や三角スケールは使えません。受ける年の案内も確かめてください。筆算で進める前提なので、計算しやすい数に整えられた問題が多いのも特徴です。桁の扱いを丁寧にすれば、手で十分に追えます。",
+        "promptSha256": "90f386630b5379c227881487dcc297b63ebf2b767614f8c5e4fa6b85a75fd68d",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-014",
+      "role": "scene-014",
+      "type": "image/png",
+      "sha256": "884f73833e71876a74d990881a82ae9e2af2bccf4eee3755dea1251e0b957894",
+      "bytes": 2105617,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-014.884f7383.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『巻末の関数表』。 図に入れる文字: 『平方根の表』 『三角関数の表』 『行と欄を確かめる』。 この場面の説明（文字にしない）: 関数表は、問題冊子の巻末に付いています。公表されている令和4年の冊子では、平方根の表と、サイン、コサイン、タンジェントの表を確かめられます。練習にも同じ表を使いましょう。表を引くときは、まず角度の行を指で押さえ、次にサインかコサインかタンジェントかの欄を確かめます。欄の見間違いは、式が正しくても答えを外します。",
+        "promptSha256": "2cecf8845bece02a6201ebf25383ca68407e99a8c6e813af40176ab7fff90e96",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-015",
+      "role": "scene-015",
+      "type": "image/png",
+      "sha256": "f673b1b5d42be92a682834134b0b54a072b099ba9182b86e0f2b790583792da6",
+      "bytes": 1718899,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-015.f673b1b5.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『関数表の使い方』。 図に入れる文字: 『値は5桁のまま』 『角度から値』 『値から角度』。 この場面の説明（文字にしない）: 解説で使う三角関数の値は、小数点以下5桁です。たとえばタンジェント30度は0.57735、コサイン40度は0.76604です。表の値をそのまま掛け算に使います。関数表は、角度から値を引くだけではありません。値から角度を逆に探す使い方もあります。コサインが0.5になる角度を表でたどると、60度だと分かります。",
+        "promptSha256": "cfcfa7887f7ad84aed70fca578500967ad3e0015315c42ed7d1f13e56b25b6a5",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-016",
+      "role": "scene-016",
+      "type": "image/png",
+      "sha256": "76f05fa2e03e2cd4edaa3e63b2f5f7fbb2b0305d2c436364c55b1f4ee06334ea",
+      "bytes": 1443904,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-016.76f05fa2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『覚えておく値』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『サイン30度』 『2分の1』、2行目 『コサイン60度』 『2分の1』、3行目 『サイン45度』 『ルート2の半分』。 この場面の説明（文字にしない）: よく使う角は、表を引かずに置けます。サイン30度とコサイン60度は2分の1です。サイン45度は、ルート2を2で割った値です。特別な角は覚えておくと手が速くなります。",
+        "promptSha256": "953931270a87fed3435748432d001a5180a534cd752117cdecd362796700066b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-017",
+      "role": "scene-017",
+      "type": "image/png",
+      "sha256": "51b28ec0fc71d75fc1b01c23f623a6efd620b2c5d2ad631a42127d2b47604ca3",
+      "bytes": 1397610,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-017.51b28ec0.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『足して90度の角』。 左の列の見出し『迷う』、右の列の見出し『同じ値』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『70度のサイン』 左『別の値と考える』 右『20度のコサイン』、2行目 項目『70度のコサイン』 左『別の値と考える』 右『20度のサイン』。 この場面の説明（文字にしない）: 足して90度になる角の関係も使えます。サイン70度はコサイン20度と同じ値です。コサイン70度は、サイン20度と同じです。表のどちらの欄を見るか迷ったら、この関係で確かめます。",
+        "promptSha256": "6c8191df98211eaa6dd20ffaa07cb6ec54d24dfd5876a5baa9902be56a71a12d",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-018",
+      "role": "scene-018",
+      "type": "image/png",
+      "sha256": "79a102c36659c50d88057237ef936c83ca1e7f4b8969e2fd15b448e81128bf80",
+      "bytes": 1064322,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-018.79a102c3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『混ざった単位』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『長さ』 左『mとmmが混在』 右『どちらかにそろえる』、2行目 項目『角度』 左『分と秒が混在』 右『秒にそろえる』。 この場面の説明（文字にしない）: 桁をそろえる一つ目の工夫は、単位を最初に合わせることです。メートルとミリ、分と秒が混ざっていたら、式を書く前に一つの単位へ直します。答えの単位も先に決めておきます。たとえば位置のずれをミリで問われるなら、最初から距離もミリに直すと、最後の変換で桁を落としません。",
+        "promptSha256": "64aa9ae66b2a91dc57b12a113c9ef678af073f98522b957d55c5c43f36db6dae",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-019",
+      "role": "scene-019",
+      "type": "image/png",
+      "sha256": "d2b16ffc8f650d872e323de50f971512bd178b5c365fd120e3fa0f96d0b6c03c",
+      "bytes": 1814947,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-019.d2b16ffc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ゼロの数を減らす』。 図に入れる文字: 『20万は2×10⁵』 『約分してから掛ける』 『ゼロを数え直さない』。 この場面の説明（文字にしない）: 二つ目は、大きな数を10の累乗にまとめることです。20万は2かける10の5乗と書けます。分子と分母を約分してから掛けると、ゼロの数を数え間違えにくくなります。掛け算の順番を入れ替えて、割り切れる組を先に作るのも、手計算では大きな助けになります。 前回の不合格の理由を直す: 構造・本文: ゼロを表す丸が5個2段の計10個で、波括弧でまとめて10の5乗へ矢印を引いている。10の5乗のゼロは5個なので、10個のゼロが10の5乗になると読める。文字は指示どおり",
+        "promptSha256": "ecd866321a372fc166ac6224f4f8cbcaf2d793a3224557e77fb9a68147ac5e4e",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-020",
+      "role": "scene-020",
+      "type": "image/png",
+      "sha256": "9604029910875d7d9d5ac79eb1d270ca297e66d90bb34d7f1fac408e7ad89d0c",
+      "bytes": 1393925,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-020.96040299.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『端数だけで平均』。 図に入れる文字: 『共通の桁を除く』 『端数を足して割る』 『最後に戻す』。 この場面の説明（文字にしない）: 三つ目は、基準の値を引いて端数だけで計算することです。41.311と41.317の平均なら、41を除いて311と317を足し、半分の314にしてから41を戻します。標高のように上の桁がそろう数では特に効果があります。大きな数を何度も足し引きする手間が減り、写し間違いも起きにくくなります。",
+        "promptSha256": "d3454575a3ece140a2de27060cb65bd44d7333abff3cc75a24ca2d1bc0635897",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-021",
+      "role": "scene-021",
+      "type": "image/png",
+      "sha256": "66469c3f9d847a76d5a2fcd3a2ccf7699f7873a2aac34534b83eb563e32eebda",
+      "bytes": 1395350,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-021.66469c3f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割り算と桁』。 図に入れる文字: 『約分を先に』 『丸めは最後に1回』 『選択肢の刻みを見る』。 この場面の説明（文字にしない）: 四つ目は、割り算を最後に回すことです。分数のまま約分できる部分を約分し、小数にするのは最後の1回だけにします。途中で丸めると、近い選択肢の差に埋もれてしまいます。五つ目は、選択肢の間隔から必要な桁を決めることです。選択肢が5ミリ刻みなら、答えの1ミリの位まで出せば足ります。必要以上の桁は、時間と間違いの元になります。 前回の不合格の理由を直す: 本文: 約分の図が6個/8個から4分の3を消して最後に1個/2個になっており、6/8=1/2という誤った約分に読める",
+        "promptSha256": "af3581437a50fc0684eece3bed0fa924c7d4cac1d429dec0d68210b2405a2511",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-022",
+      "role": "scene-022",
+      "type": "image/png",
+      "sha256": "83e3ecf3da4ad83717bfb336fa8e9b9931a40367e8831e5ced7de2eeeb620e12",
+      "bytes": 908000,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-022.83e3ecf3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ルート200』。 図に入れる文字: 『100と2に分ける』 『10×1.41421』 『約14.14』。 この場面の説明（文字にしない）: 平方根は、大きな数を分けると手早くなります。ルート200は、ルート100とルート2の掛け算なので、10かける1.41421で、約14.14です。ルート2やルート3の値は、平方根の表で確かめられます。分け方は、二乗の数を見つけるのがこつです。",
+        "promptSha256": "517023725caa782f6ea8a76bec855aa6f209d11f80672246985449f149cca184",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-023",
+      "role": "scene-023",
+      "type": "image/png",
+      "sha256": "5b60d3d2de3fb27226b948c7e55de5134d1836d2572a2ab0c7c2f0e1d261f0f6",
+      "bytes": 1126962,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-023.5b60d3d2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『検算の目安』。 図に入れる文字: 『標高が極端でないか』 『距離が負でないか』 『予想と桁が合うか』。 この場面の説明（文字にしない）: 六つ目は、出た値を疑う検算です。標高が桁違いに大きい、距離が負になる、といった結果は、手順のどこかで取り違えた合図です。大まかな予想を先に持つと気づけます。予想は細かくなくて構いません。数十メートル程度のはず、という見当だけで、桁の外れはたいてい目に入ります。",
+        "promptSha256": "8c65c089a43f419b97e58c5863eee7e6221ff1fd9a5c3e7e8e2c2cda621d42b5",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-024",
+      "role": "scene-024",
+      "type": "image/png",
+      "sha256": "0a7c63154486ae6bc9429b604e3527acb45ecc0b1ab62a11745225b617660d35",
+      "bytes": 1081008,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-024.0a7c6315.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章の要点』。 図に入れる文字: 『行と欄を確認』 『単位を先にそろえる』 『丸めは最後に1回』。 この場面の説明（文字にしない）: 第2章のまとめです。電卓のない試験では、関数表の行と欄を正確に読み、単位をそろえ、割り算と丸めを最後に回します。次の章から、この決まりを実際の計算で使います。慣れるまでは、解いた後に、どの工夫を使ったかを一つだけ書き留めると定着します。",
+        "promptSha256": "2dfa5ad311d0efcf4081d269bf6e88bf0a257158d9f4f5eb6de4a078e8391643",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-025",
+      "role": "scene-025",
+      "type": "image/png",
+      "sha256": "15cfad663090e993a62b5e9bef796bda7269d11a1740f663cb3578e9e943417d",
+      "bytes": 1201527,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-025.15cfad66.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 角度の計算』。 図に入れる文字: 『度分秒・ラジアン・誤差』。 この場面の説明（文字にしない）: 第3章は角度の計算です。度、分、秒の足し引きから、ラジアンへの直し方、観測の誤差の出し方までを順に通します。同じ角度でも、求められる量によって使う形が変わります。何を聞かれているかを、最初に文章で確かめましょう。",
+        "promptSha256": "b06ba45d04ef84b043915fd90eadf8332a2179d7f1c91a885c5d466414824989",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-026",
+      "role": "scene-026",
+      "type": "image/png",
+      "sha256": "6d3bb1a9a97a13483000695e5fb3adbc6d591a652e9fb6e55b673772e3537cd3",
+      "bytes": 1811505,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-026.6d3bb1a9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『角度の単位』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『1度』 『60分』、2行目 『1分』 『60秒』、3行目 『1度』 『3600秒』。 この場面の説明（文字にしない）: 角度は、60で繰り上がります。1度は60分、1分は60秒です。ふつうの10で繰り上がる計算と混ぜると、位が足りないときの借り方で間違えます。秒に直してから計算すると、借りる操作が不要になる場面もあります。どちらで進めるかを最初に決めてください。",
+        "promptSha256": "6f71454566d0748d80bfe0be925a0bc25d87f98f6b36459bc6d8e8ab1c6f3b43",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-027",
+      "role": "scene-027",
+      "type": "image/png",
+      "sha256": "bf739cc661b32bb1665cce30f3572eff0537459f60736818dbbdd864c27fb379",
+      "bytes": 1641747,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-027.bf739cc6.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『度分秒の引き算（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『秒』 『85−40＝45』、2行目 『分』 『71−47＝24』、3行目 『答え』 『74度24分45秒』。 この場面の説明（文字にしない）: 例です。143度12分25秒から68度47分40秒を引きます。秒は25から40を引けないので、分から1を借りて85から40を引き、45秒です。分は、借りた残りの11から47を引けないので、度から1を借りて71から47を引き、24分です。度は142から68で74度。答えは74度24分45秒です。",
+        "promptSha256": "2839dd1859ad375f48ebbaf5d9a1f308f8beaa0781c7fbd2992af3b7206f1e77",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-028",
+      "role": "scene-028",
+      "type": "image/png",
+      "sha256": "a394dc781c62a7eeb8453e16897aa655a4ad32d07807e4cfa4561be34419ffd4",
+      "bytes": 1421433,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-028.a394dc78.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『十進の度へ』。 図に入れる文字: 『74度はそのまま』 『24分は0.4度』 『45秒は0.0125度』。 この場面の説明（文字にしない）: 十進の度に直すときは、分を60で、秒を3600で割って足します。74度24分45秒は、74たす0.4たす0.0125で、74.4125度です。戻すときは小数の部分に60を掛けます。割り切れない秒の場合は、途中で丸めず、分数のまま持ち続けるほうが安全です。",
+        "promptSha256": "702c13e960b30b031123fe7a4fe2af310ce39de19b5599091879909a9f79620c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-029",
+      "role": "scene-029",
+      "type": "image/png",
+      "sha256": "45544b7cb508474845f3ca3c8ce8ccedc425c63accb548145b3eed63b5473725",
+      "bytes": 1841897,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-029.45544b7c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『どの値を使うか』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『指定あり』 左『覚えた値で計算』 右『問題の値を使う』、2行目 項目『指定なし』 左『度のまま掛ける』 右『約206265で割る』。 この場面の説明（文字にしない）: ラジアンは、半径と同じ長さの弧に対応する角度の単位です。1ラジアンは約206265秒です。問題文が20万秒と指定する場合もあるので、与えられた値を使います。ラジアンは、式に角度そのものを掛ける場面で必要になります。度のままの値を掛けると、答えの桁が大きく外れます。",
+        "promptSha256": "ecd22de26be3c1f31c2da96e9339a86e77118ea78a1d9d753adcf0824e21423e",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-030",
+      "role": "scene-030",
+      "type": "image/png",
+      "sha256": "c89a736c7fb7ec6f3c1741925f5a0661f30c0e5b4c35b93dbde303d67d9f6679",
+      "bytes": 1418813,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-030.c89a736c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ずれの考え方』。 図に入れる文字: 『角度を秒にする』 『1ラジアンの秒数で割る』 『距離を掛ける』。 この場面の説明（文字にしない）: 小さな角度が生む横のずれは、距離に、ラジアンにした角度を掛けて求めます。秒で与えられたら、秒を1ラジアンの秒数で割ります。遠いほど、同じ角度でもずれは大きくなります。距離はミリに直しておくと、答えもミリで出るので、そのまま選択肢と比べられます。",
+        "promptSha256": "f2dd3279ae83ffdaf6fe53c52487a83c29b309de090fdc5a06d4f13cac9efff0",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-031",
+      "role": "scene-031",
+      "type": "image/png",
+      "sha256": "2417272f928864b51f528a0dd15f14dd4e572ce2ecabbbf060b7781defa31fe3",
+      "bytes": 1299024,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-031.2417272f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ずれの計算（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『距離』 『350m＝350,000mm』、2行目 『角度』 『70秒』、3行目 『ずれ』 『122.5mm』。 この場面の説明（文字にしない）: 架空の例です。350メートル先の方向に、1分10秒の誤差があります。秒は70秒です。1ラジアンを20万秒とすると、35万ミリに70を掛けて20万で割り、122.5ミリです。",
+        "promptSha256": "d24b2eb1b003e1a370859aedbdcc3983cec80d95a6d51fe9d317804b52b3f196",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-032",
+      "role": "scene-032",
+      "type": "image/png",
+      "sha256": "3c2d41ac8317208be79bbb309a0ad9700d5060f221bb93a84351d09b2ae6df4d",
+      "bytes": 872856,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-032.3c2d41ac.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『検算』。 図に入れる文字: 『60秒で105mm』 『70秒はその7/6倍』 『122.5mmで一致』。 この場面の説明（文字にしない）: 検算は別の道筋で行います。1分、つまり60秒のずれは、35万に60を掛けて20万で割り、105ミリです。70秒はその6分の7倍なので、122.5ミリとなり一致します。",
+        "promptSha256": "c475f8b35b8ecc49922626300d46235b61a0058847f253051defff41b101f479",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-033",
+      "role": "scene-033",
+      "type": "image/png",
+      "sha256": "6067ee6060e1baeda6e8b7750960b18858dfdf29375cb15386b9a3341d1feb27",
+      "bytes": 956663,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-033.6067ee60.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『短い距離と長い距離』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『ずれ2mm・40m』 『約10秒』、2行目 『ずれ2mm・200m』 『約2秒』。 この場面の説明（文字にしない）: 似た型に、器械の中心がずれた影響があります。ずれの長さを距離で割ると、角度の影響がラジアンで出ます。2ミリのずれで40メートルなら、約10秒、200メートルなら約2秒です。秒にするには、1ラジアンの約20万秒を掛けます。短い距離ほど中心のずれが角度に大きく響くので、近い点を測るときは、器械の中心合わせを丁寧に行います。",
+        "promptSha256": "87fe962e586b0b481f6238c8d75e02c44c99557a91495539c01559ce1608d4be",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-034",
+      "role": "scene-034",
+      "type": "image/png",
+      "sha256": "7e8eed3be2aaa57ab4630f8213df2f638ffbe6e795cfed0db1e979dfc44168b7",
+      "bytes": 781499,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-034.7e8eed3b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『偏心の手順』。 図に入れる文字: 『外した距離×サイン』 『点までの距離で割る』 『秒に直す』。 この場面の説明（文字にしない）: 偏心観測の型も押さえます。器械や目標を中心から外して観測したときは、外した距離に、直したい視準方向と偏心の方向がはさむ角のサインを掛けて、点までの距離で割ると、補正の大きさがおよそのラジアンで出ます。はさむ角は、偏心角をそのまま使えるとは限りません。図で確かめます。",
+        "promptSha256": "462c1bd03a240ea85144aba8227a780334096c04870c369398d59b82dec7d13c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-035",
+      "role": "scene-035",
+      "type": "image/png",
+      "sha256": "4207cd0b0e0bc26cb16c92a29dcbff03c941f981c413193ba14385231d1b9a0c",
+      "bytes": 1476875,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-035.4207cd0b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『偏心補正（架空の例）』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『偏心距離』 『0.5m・はさむ角30度』、2行目 『距離』 『1000m』、3行目 『大きさ』 『50秒』。 この場面の説明（文字にしない）: 例です。偏心の距離0.5メートル、視準方向と偏心の方向がはさむ角30度、点までの距離1000メートルとします。1ラジアンを20万秒とします。0.5に、サイン30度の0.5を掛けて、1000で割り、20万を掛けると50秒です。足すか引くかは、位置関係の図で判断します。",
+        "promptSha256": "0a8514c54052b59c836d0b40369afe1310ccbbfbabf78edfa7b6436cb1ca5fab",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-036",
+      "role": "scene-036",
+      "type": "image/png",
+      "sha256": "f2bacf596f583b0c153bf7b473c694153e02df7605fc18e88273f41d597e3757",
+      "bytes": 1795910,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-036.f2bacf59.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『正位の計算（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『A』 『0度2分10秒』、2行目 『B』 『68度15分40秒』、3行目 『差』 『68度13分30秒』。 この場面の説明（文字にしない）: 水平角は、望遠鏡をふつうの向きにした正位と、ひっくり返した反位で読みます。正位は目標Aが0度2分10秒、目標Bが68度15分40秒です。同じ向きの読みで引くと、68度13分30秒になります。",
+        "promptSha256": "308b646c974c0166800be61fb2cc9f0c14575364756dc82562bd1db71cca70b2",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-037",
+      "role": "scene-037",
+      "type": "image/png",
+      "sha256": "bb8cd499c5d4530bbb261cbb7d013f635655fc5821f4862e903692f40abc0e8e",
+      "bytes": 1834382,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-037.bb8cd499.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平均の順番』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『順番』 左『読みを先に丸める』 右『差を出して平均』、2行目 項目『向き』 左『正位と反位を混ぜる』 右『同じ向きで引く』。 この場面の説明（文字にしない）: 反位は、Aが180度2分25秒、Bが248度16分1秒で、差は68度13分36秒です。正位との平均は68度13分33秒です。丸めが必要なときも、平均を出した後に一度だけにします。",
+        "promptSha256": "0eebb623ce066a489a391f3c1c57bf10ca82ae5d28b606ac6d3bf218071b4486",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-038",
+      "role": "scene-038",
+      "type": "image/png",
+      "sha256": "5f25c8d0d23b88b8436f995441cd8cf488898336fcf36d27175fb5b5db86a0ab",
+      "bytes": 915351,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-038.5f25c8d0.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『鉛直角（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『天頂角』 『84度20分6秒』、2行目 『高度定数』 『12秒』、3行目 『高低角』 『5度39分54秒』。 この場面の説明（文字にしない）: 鉛直角は、真上を0度とする天頂角で考えます。正位の読みが84度20分12秒、反位が275度40分0秒なら、正位から反位を引いて360度を足し、半分にすると84度20分6秒です。同じ二つの読みを足して360度を引くと、高度定数の12秒が出ます。水平面からの角度が必要なら、90度から天頂角を引きます。この例では5度39分54秒です。",
+        "promptSha256": "9a564100da68804167a019a8a4655bbeff65490a23f73b244e075c9f6b7f9dad",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-039",
+      "role": "scene-039",
+      "type": "image/png",
+      "sha256": "238b105106d71915d7fa17804b38c28eb8d00898d948a5cd9648a0a5a8656d2e",
+      "bytes": 1564764,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-039.238b1051.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平均の取り方』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『方法』 左『値をそのまま平均』 右『0度からの差で平均』。 この場面の説明（文字にしない）: 0度をまたぐ平均は注意が要ります。359度59分46秒、0度0分8秒、0度0分12秒をそのまま平均すると、大きく外れます。0度からの差にすると、マイナス14、プラス8、プラス12秒です。差の合計はプラス6秒なので、平均はプラス2秒です。答えは0度0分2秒になります。結果がマイナスになったときは、360度を足して元の形へ戻します。",
+        "promptSha256": "2cc111ab4f8e224321e8415cbbc42e51010e1e53f40c6a9029eb19332ad88be1",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-040",
+      "role": "scene-040",
+      "type": "image/png",
+      "sha256": "a98b567ace67e1c3335fe6407fb4aaf5a9c14bab3f1e64c49d5f63b8b80e7a86",
+      "bytes": 1407120,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-040.a98b567a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『標準偏差の手順』。 図に入れる文字: 『平均との差を二乗』 『足して個数−1で割る』 『平方根を取る』。 この場面の説明（文字にしない）: ばらつきは標準偏差で表します。測定値が平均より4ミリ短い、0ミリ、4ミリ長いという三つなら、差の二乗の合計は32です。個数の3から1を引くと2です。32を2で割って16。その平方根は4ミリです。残差は、測った値から平均を引いた値です。引いた残差の合計がゼロに近いかを確かめると、平均の計算違いに気づけます。",
+        "promptSha256": "d9975162ee1b1e579fd0ed779e5565048b60de85f90b3dfe55ca5d61666226e0",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-041",
+      "role": "scene-041",
+      "type": "image/png",
+      "sha256": "86b5de166fbe2e6e9b1f7c987a8dce8252e080c952665abdfa29a9d11ca56568",
+      "bytes": 1355159,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-041.86b5de16.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2つの指標』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『標準偏差』 『平均からの差・個数−1で割る』、2行目 『二乗平均平方根』 『検証値との差・個数で割る』。 この場面の説明（文字にしない）: 似た指標に、二乗平均平方根があります。真値や検証値との差を二乗し、個数で割って平方根を取ります。差が2、4、6ミリなら、約4.3ミリです。偏りも含む点が標準偏差と違います。問題文が求めている指標の名前を読み取ってから、割る数を決めましょう。名前が似ていても、答えは一致しません。",
+        "promptSha256": "a5975f8b3cef469f9f312d8d7fafa65286d8e42243ae61f9a2fb65d964a27cc3",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-042",
+      "role": "scene-042",
+      "type": "image/png",
+      "sha256": "f2439d1569c0e14449ea38e9307ecfd8106c6a3fc2e3cc7343fd88c495a8436b",
+      "bytes": 1469990,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-042.f2439d15.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『五角形の調整（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『理論値』 『540度』、2行目 『観測の合計』 『539度59分45秒』、3行目 『各角への補正』 『＋3秒』。 この場面の説明（文字にしない）: 閉じた多角形の内角の合計は、角の数から2を引き、その値に180度を掛けます。五角形なら540度です。観測の合計が539度59分45秒なら15秒足りないので、各角に3秒ずつ足します。誤差が均等な観測なら、各角へ同じ量を配ります。配った後に合計を取り直して、理論値に戻ることを確かめます。",
+        "promptSha256": "f63fadfef888f398100e0665de0030373dff1e58774540405a4a09c305a7f3dd",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-043",
+      "role": "scene-043",
+      "type": "image/png",
+      "sha256": "dff6bc42b9ebccbde02ba8d11b98cc2fdae1d18a7517a71a989badb7d71b81fb",
+      "bytes": 1634546,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-043.dff6bc42.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章の要点』。 図に入れる文字: 『借りは60』 『秒にそろえる』 『0度は差で平均』。 この場面の説明（文字にしない）: 角度の章を締めます。60進で借りること、秒にそろえて距離に掛けること、平均は0度の扱いに注意すること。この三つを式の前に一度確かめると、大きな外れを防げます。次の章では、角度が距離や高さの計算にどうつながるかを見ていきます。",
+        "promptSha256": "d4d5ac9690c4152e11fde14bd503735b0c41b292ceba9fab1ca6cb59a6825497",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-044",
+      "role": "scene-044",
+      "type": "image/png",
+      "sha256": "2170534660e54aedd62533ef653cbe23a0532bf02ef9b41e18a906b0dddfcca3",
+      "bytes": 736523,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-044.21705346.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 距離と高低』。 図に入れる文字: 『水準・斜距離・曲線』。 この場面の説明（文字にしない）: 第4章は、距離と高低の計算です。水準測量の読み、斜めの距離からの高さ、そして曲線の長さを扱います。どれも、基準の点から順に値を積み上げる考え方が共通しています。",
+        "promptSha256": "c28098995aa6bd43ee93398d8ad8103f06f4fc90a2218834b00bd55670a031c7",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-045",
+      "role": "scene-045",
+      "type": "image/png",
+      "sha256": "49ee557e5ffd5cf93f4e42e43a3c3554ef276b7888df4a359dd559ef89c48ed3",
+      "bytes": 1739448,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-045.49ee557e.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読みの決まり』。 図に入れる文字: 『後視は分かる点』 『前視は新しい点』 『差がプラスなら高い』。 この場面の説明（文字にしない）: 水準測量の高低差は、後視の読みから前視の読みを引きます。後視は高さの分かる点の標尺、前視はこれから高さを出す点の標尺です。符号がプラスなら、前視の点の方が高くなります。読みは標尺の下からの高さなので、高い点ほど小さく読めます。向きの感覚を持つと、引く順番を間違えにくくなります。",
+        "promptSha256": "b6e60fc88e133a10d75e7f623505e79acc9c3c1c3ad7f2ea1e2fcab25facda14",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-046",
+      "role": "scene-046",
+      "type": "image/png",
+      "sha256": "a6ed2807690d486ee0d5a100aa73b6873f61de1558a4db7f9fe367509034ea12",
+      "bytes": 1760706,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-046.a6ed2807.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2回の据付け（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『出発の標高』 『12.500m』、2行目 『1回目の次』 『13.045m』、3行目 『2回目の次』 『12.284m』。 この場面の説明（文字にしない）: 架空の例です。標高12.500メートルの点から、後視1.482、前視0.937を読みました。高低差は0.545で、次の点の標高は13.045メートルです。器械を移して、後視1.105、前視1.866を読みます。差はマイナス0.761なので、次の標高は12.284メートルです。高低差がマイナスなら、下がったと読みます。",
+        "promptSha256": "9314bc3e388523efae1f5689e576095cacde1966f01d40840441e0bc0e3213a7",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-047",
+      "role": "scene-047",
+      "type": "image/png",
+      "sha256": "74cf29a353e0decd37cfa609df117186aca019ef006bcdb6fee214f0c7d71e66",
+      "bytes": 1123024,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-047.74cf29a3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合計で確かめる』。 図に入れる文字: 『後視の合計』 『前視の合計』 『差を出発点に足す』。 この場面の説明（文字にしない）: 検算です。後視の合計は2.587、前視の合計は2.803で、差はマイナス0.216です。出発の12.500に足すと12.284になり、順に計算した結果と一致します。合計の確認は、途中の一点で計算違いをしていないかを調べる手段です。合わなければ、据付けごとの引き算を見直します。",
+        "promptSha256": "9814a3d420307ee8c0c1c4200183276dc455a8d1922daea07aa42315ae5c9d48",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-048",
+      "role": "scene-048",
+      "type": "image/png",
+      "sha256": "157542937efb2ff522c2c6089ccd5c5c6bf16e8b613b475cabb73c35cbaaae6c",
+      "bytes": 2008763,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-048.15754293.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『転点の扱い』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『標尺の位置』 左『途中で動かす』 右『同じ位置のまま』、2行目 項目『読みの役割』 左『前視だけ』 右『前視の次に後視』。 この場面の説明（文字にしない）: 器械を移すときに高さを引き継ぐ点が、転点です。前の据付けでは前視、次の据付けでは後視として同じ位置を読みます。標尺が沈んだり動いたりすると、後の標高がすべてずれます。器械を移す間は、標尺を持つ人にも、その位置を保つように声をかけておくと安心です。",
+        "promptSha256": "23ecf9028db8fed5935c5f93baf941892abde81793cd5a290b6571d612a6b9bf",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-049",
+      "role": "scene-049",
+      "type": "image/png",
+      "sha256": "7cc3418cdc37cced89ffdeb6cbfdbcb5cee209d2419ebbea5940683671ba7b29",
+      "bytes": 1368264,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-049.7cc3418c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『逆標尺の計算』。 図に入れる文字: 『後視1.350』 『前視は−1.150』 『差は2.500m』。 この場面の説明（文字にしない）: 天井や橋の下面を測るときは、標尺を逆さに当てます。この読みはマイナスの値として扱います。後視1.350、逆さの前視1.150なら、差は2.500メートルです。引く数がマイナスなので、結果は足し算になります。符号を先に書いておくと、うっかり引いてしまう間違いが減ります。",
+        "promptSha256": "8eb661a4d85fe8c2e8f7a4801fdd3873bfce4ee418154ecc31b20f07b273e03a",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-050",
+      "role": "scene-050",
+      "type": "image/png",
+      "sha256": "bc7ab9b257fecf58e0900f355ac6ad28ce92142b0762d88d4a0067a0c20fc84c",
+      "bytes": 1869087,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-050.bc7ab9b2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『新点の観測（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『25.314（3km）』 『重み2』、2行目 『25.320（1km）』 『重み6』、3行目 『25.311（2km）』 『重み3』。 この場面の説明（文字にしない）: 複数の既知点から新点の標高を出すときは、路線が短い結果ほど重く扱います。重みは距離の逆数です。2キロと4キロの路線なら、重みの比は2対1になります。架空の例です。三つの路線から求めた新点の標高が25.314、25.320、25.311メートル、距離が順に3、1、2キロです。重みの比は2、6、3になります。",
+        "promptSha256": "c5d881d0f7cd07ca9eb33f6f2d5f43f633721fd2e0334f6c45d8c8a840182d96",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-051",
+      "role": "scene-051",
+      "type": "image/png",
+      "sha256": "47b02b1b65d69c31bf592b948d66516f553ef479913a2c4d17a1751d421d32f9",
+      "bytes": 1750929,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-051.47b02b1b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『端数だけで計算』。 図に入れる文字: 『基準は25.311』 『60÷11＝約5.45mm』 『短い路線へ寄る』。 この場面の説明（文字にしない）: 一番小さい25.311を基準に、端数はプラス3、プラス9、0ミリです。重みを掛けた合計は60で、重みの合計11で割ると約5.45ミリ。標高は25.316メートルです。重みをつけずに平均すると25.315メートルです。重みをつけた値は、距離の短い路線の25.320に寄っています。寄る向きが合っているかが、手軽な検算になります。",
+        "promptSha256": "a8d9b7d68a40d7eab85620cd48630a909053bc0074454e1daa898bc4caba3a48",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-052",
+      "role": "scene-052",
+      "type": "image/png",
+      "sha256": "9e8a69dece9883b6929c65a9695195662322842b575c4239880928c737692813",
+      "bytes": 1587492,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-052.9e8a69de.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『往復の整理（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『往路』 『＋1.2345m』、2行目 『復路（反転）』 『＋1.2375m』、3行目 『平均』 『＋1.2360m』。 この場面の説明（文字にしない）: 往復で観測したときは、復路の符号が逆になる点に注意します。往路が1.2345、復路がマイナス1.2375なら、向きをそろえて1.2345と1.2375を比べます。差は3ミリで、平均は1.2360です。",
+        "promptSha256": "1c7df95ed352cf394077f655d4fe949b9909af76f7bce90378e09af3e5ed2174",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-053",
+      "role": "scene-053",
+      "type": "image/png",
+      "sha256": "2a8250cc90ff4c0c6313aad57594f7d85f2f39cb61d1fed01092902a264ae5c4",
+      "bytes": 1195309,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-053.2a8250cc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『判定の手順』。 図に入れる文字: 『差を出す』 『条件を読み取る』 『範囲内かを判断』。 この場面の説明（文字にしない）: 往復の差が許される範囲かどうかは、問題文が示す許容の条件で判断します。覚えた数字を当てはめる前に、問題がどの式や値を使うかを読み取ってください。",
+        "promptSha256": "4c2559ce91c440b470b902adb54a960f2a5ccd3db7625746dcbcda7d79984c57",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-054",
+      "role": "scene-054",
+      "type": "image/png",
+      "sha256": "858967838191adb8c249b0c96775cf259024c6ef5a91e05c48248070612c2ddc",
+      "bytes": 939293,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-054.85896783.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『配分の手順』。 図に入れる文字: 『閉合差を出す』 『逆符号にする』 『距離の比で累積』。 この場面の説明（文字にしない）: 路線が出発点に戻ると、観測した値から既知の値を引いた差が閉合差です。補正は逆の符号で、区間の距離に比例させて配ります。各点には出発点からの累積を当てるのがこつです。配った補正の合計が、閉合差と大きさが同じで符号が逆になっていれば、配り方が合っています。",
+        "promptSha256": "9ad55d003cee9cbb1735801c680469328b8b5a55064b29204b86b0eafad9a544",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-055",
+      "role": "scene-055",
+      "type": "image/png",
+      "sha256": "b90713c73f7c264d3b6f6279a1feb4270aef2213ddd501041d9f0b132d64ce2c",
+      "bytes": 1501438,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-055.b90713c7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『区間ごとの補正（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2km』 『−6mm』、2行目 『3km』 『−9mm』、3行目 『1km』 『−3mm』。 この場面の説明（文字にしない）: 例です。標高30.000の点に戻る路線で、区間が2キロ、3キロ、1キロ、戻った観測値が30.018です。閉合差は18ミリなので、補正は区間順にマイナス6、マイナス9、マイナス3ミリです。",
+        "promptSha256": "852fafc0432f1a8b6ae629c9767797c7cd25abe5dedcf763c474142fb3afe38d",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-056",
+      "role": "scene-056",
+      "type": "image/png",
+      "sha256": "a6c36b9367fe8eff853809abec564644c7d8dc18bd9328a7f635dfd313437d94",
+      "bytes": 898433,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-056.a6c36b93.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『補正のかけ方』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『途中の点』 左『区間の補正だけ』 右『出発点からの累積』。 この場面の説明（文字にしない）: 途中の点の観測値が32.457と35.103なら、累積の補正6ミリと15ミリを引いて、32.451と35.088です。最後の点は18ミリ引いて30.000に戻り、配り方が合っています。",
+        "promptSha256": "6f4f9bad7368f0d18d77aab9d91bb493eda363af7c330d8542176092352028c3",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-057",
+      "role": "scene-057",
+      "type": "image/png",
+      "sha256": "dcbd9f33aec61cca70c310afe3da9a89903270a09a1d4aee31964f6783f448d1",
+      "bytes": 1717626,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-057.dcbd9f33.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『高低差の手順』。 図に入れる文字: 『90度−天頂角』 『斜距離×サイン』 『符号を確かめる』。 この場面の説明（文字にしない）: 次は器械で斜めの距離と天頂角を測る型です。天頂角は真上からの角度なので、90度から引いて高低角にします。高低差は、斜距離に高低角のサインを掛けます。真上が0度なので、天頂角が90度なら水平です。90度より大きければ下向きになり、高低差の符号がマイナスになります。 前回の不合格の理由を直す: 本文軸: 『90度−天頂角』の引き出し線が、鉛直軸と斜距離の線の間の扇形（天頂角そのもの）を指している。高低角は斜距離の線と水平の破線の間の角なので、天頂角と高低角を取り違えて覚える図になっている。指定文字の誤字は無い",
+        "promptSha256": "41f2ccde71d727d651ccad78dbf3e4a42aa310445c9f51e1a75ca82cf27cffb4",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-058",
+      "role": "scene-058",
+      "type": "image/png",
+      "sha256": "1edfa5af3718b57dc9f45c0a1348586806f0b86887020f496150bf277a69ba34",
+      "bytes": 1791736,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-058.1edfa5af.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『標高の式の順番』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『足す』 『既知の標高』、2行目 『足す』 『器械の高さと高低差』、3行目 『引く』 『目標の高さ』。 この場面の説明（文字にしない）: 標高は、器械を置いた点の標高に器械の高さを足し、高低差を足して、目標の高さを引きます。言葉の順番で覚えると、図がなくても符号を間違えにくくなります。足す量と引く量を、一度だけ紙に並べて書くと、次の問題でもそのまま使えます。",
+        "promptSha256": "bd77091aa1c648901f711acd5a1bebef1d42c1a17413993e28ade5efca970a25",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-059",
+      "role": "scene-059",
+      "type": "image/png",
+      "sha256": "9290faf92b83017d7789c6f9309f3d094dcb3f89c685861f25a90a6da51d513c",
+      "bytes": 983053,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-059.9290faf9.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『高低差の計算』。 図に入れる文字: 『高低角は30度』 『80.0×0.5』 『40.000m』。 この場面の説明（文字にしない）: 架空の例です。既知点の標高42.000、器械の高さ1.45、目標の高さ1.60、斜距離80.0メートル、天頂角60度とします。高低角は30度で、高低差は40.000メートルです。",
+        "promptSha256": "f453bb0d62f8c93bf09969ffa60b90a6c22777ca1b400eb284c6f0aff3979d3d",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-060",
+      "role": "scene-060",
+      "type": "image/png",
+      "sha256": "dcfe94c24d019b1f038bf8366d124acadb9bc268d47561d656c891049b2ee781",
+      "bytes": 1327702,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-060.dcfe94c2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『取り違えの例』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『使う角』 左『天頂角60度のサイン』 右『高低角30度のサイン』。 この場面の説明（文字にしない）: 標高は42.000に1.45を足し、40.000を足して1.60を引くので、81.850メートルです。天頂角60度のサインをそのまま掛けると、高低差が大きく違ってしまいます。",
+        "promptSha256": "a47932e591af9f60f61ae94f4f2825bd99aadab8af7c27d92aff36e4cb7feba8",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-061",
+      "role": "scene-061",
+      "type": "image/png",
+      "sha256": "590f880dcb6d54ca714198d4c7a15e2e9945ad3dc843cef1d838563a98daa240",
+      "bytes": 1133727,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-061.590f880d.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『サインとコサイン』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『高低差』 左『コサインを掛ける』 右『サインを掛ける』、2行目 項目『水平距離』 左『サインを掛ける』 右『コサインを掛ける』。 この場面の説明（文字にしない）: 同じ観測から水平距離も出せます。斜距離80.0にコサイン30度の0.86603を掛けて、約69.282メートルです。高さはサイン、水平の距離はコサインと組にします。斜距離より水平距離が長くなることはありません。出た値が斜距離を超えていたら、取り違えを疑ってください。",
+        "promptSha256": "6cb8245be0ab617a788625ddb6acca590a4e6ba43867cead601c5276151b6279",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-062",
+      "role": "scene-062",
+      "type": "image/png",
+      "sha256": "580cc942f9aad0e554e114bf3fa99fdcb2b9958cd7eba8ef4a3d96fc78832e04",
+      "bytes": 986374,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-062.580cc942.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『単曲線の式』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『曲線長』 『半径×交角（ラジアン）』、2行目 『接線長』 『半径×半角のタンジェント』。 この場面の説明（文字にしない）: 応用測量の曲線も距離の型です。円曲線の長さは半径に交角を掛けますが、交角はラジアンにします。接線の長さは、半径に交角の半分のタンジェントを掛けます。 前回の不合格の理由を直す: 構造: 交点の接線の内側の角(180度−交角)を中心角と同じ黄色で塗っており、交角の位置を取り違えて読める",
+        "promptSha256": "4b0d389248f1cca29a82b7119a7a8117ebb2c4bf329900eba0f950853c9bdbd2",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-063",
+      "role": "scene-063",
+      "type": "image/png",
+      "sha256": "fef4f6ab9596b5244137431c22b5b5697e78bb49b5a5c9b1c5b681f471cbef80",
+      "bytes": 1094283,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-063.fef4f6ab.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『曲線の結果（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『曲線長』 『約157.08m』、2行目 『接線長』 『約86.60m』。 この場面の説明（文字にしない）: 半径150メートル、交角60度の例です。交角は約1.04720ラジアンなので、曲線長は約157.08メートルです。接線長は150かけるタンジェント30度で、約86.60メートルになります。",
+        "promptSha256": "04a2cc5bf5af79ddbe8816aa69d4edc359352cb99e2beef5e3bde7557a5b8d59",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-064",
+      "role": "scene-064",
+      "type": "image/png",
+      "sha256": "1e1a6d3f69d255e30a7b743909c8cd9ca21a362f6af8be24763fd721405a11e8",
+      "bytes": 1028922,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-064.1e1a6d3f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『中心角と偏角』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『中心角』 『弧÷半径』、2行目 『偏角』 『弧÷（半径×2）』。 この場面の説明（文字にしない）: 偏角は、接線と弦がはさむ角で、弦に対する中心角の半分です。弧の長さを半径の2倍で割ります。弧20メートル、半径200なら、0.05ラジアンで、約2度51分53秒です。弧の長さと弦の長さも別の量です。問題がどちらを与えているかを先に書き分けておくと安心です。 前回の不合格の理由を直す: 文字は指示どおり。構造: 接線のはずの水平線が左の点で半径に直交せず、円を横切る割線になっている。弦は左の点から右の円周点に届かず右の半径の途中で止まる。偏角(接線と弦のはさむ角、中心角の半分)の図として誤り",
+        "promptSha256": "55c90cbbea41c060587be71e6bfb2df1061f6160c9fc3dcaafa8898fcd17c709",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-065",
+      "role": "scene-065",
+      "type": "image/png",
+      "sha256": "97a0fbc19ae181d37f985e1b5d0ae68bd761838733ab2d35e311dc6ad9a6219d",
+      "bytes": 1447429,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-065.97a0fbc1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章の要点』。 図に入れる文字: 『後視−前視』 『重みは距離の逆数』 『90度から引く』。 この場面の説明（文字にしない）: 高低の章では、後視から前視を引く向き、重みは距離の逆数、天頂角は90度から引く、の三つを持ち帰ってください。どれも符号と向きの確認が中心です。曲線では、交角をラジアンにすることも忘れないでください。次は座標の章です。",
+        "promptSha256": "edc880194a885cb5f93fcb1720e9c2b37e17d5671a127e30e4cf2557a370559b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-066",
+      "role": "scene-066",
+      "type": "image/png",
+      "sha256": "5166f7ccd87c1d6e0c940dd5c5232f81917411ddddfbcd5f0471c45573c4e465",
+      "bytes": 1243167,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-066.5166f7cc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 座標と方向角』。 図に入れる文字: 『多角測量の計算』。 この場面の説明（文字にしない）: 第5章は、座標と方向角の計算です。多角測量の中心で、符号と象限の扱いが鍵になります。数字を入れる前に、向きを決める習慣をつけておきます。 前回の不合格の理由を直す: 本文: 右向きの軸から反時計回りに角を取る数学の座標の図で、北から時計回りに測る方向角と矛盾する(次の場面で誤りとする描き方)",
+        "promptSha256": "dd63f9665218f0445073536bf2959e7abb64c8d2fa358713bfd8ee8d1fbae5cc",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-067",
+      "role": "scene-067",
+      "type": "image/png",
+      "sha256": "9be0cc4fb314104aff1b2795c187d62f1aa50772db73e81ef82f1366207f4487",
+      "bytes": 910445,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-067.9be0cc4f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『軸の向き』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『エックス』 左『右向き（数学の習慣）』 右『北向き』、2行目 項目『角の向き』 左『反時計回り』 右『北から時計回り』。 この場面の説明（文字にしない）: 平面直角座標系では、エックスが北向き、ワイが東向きです。数学の座標とは軸の役割が入れ替わっています。方向角は北から時計回りに測る角度です。エックスは右、と学校の数学のまま図を描くと、北と東が入れ替わって、向きを読み違えます。図では、上にエックス、右にワイを書きます。",
+        "promptSha256": "508708d0d5668136299e844212a95357a7ae64aad8d5eaf2a1b6d02255c3662c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-068",
+      "role": "scene-068",
+      "type": "image/png",
+      "sha256": "49b865713ca661e85b49b8c77b7a00622deca1001f910580b14b7005e24c918f",
+      "bytes": 1731454,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-068.49b86571.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『座標差の出し方』。 図に入れる文字: 『終点の値』 『始点を引く』 『北と東の動き』。 この場面の説明（文字にしない）: 二点間の向きを求めるときは、終点から始点を引きます。始点から見てどれだけ北へ、どれだけ東へ動くかを出すと考えます。引く順番を逆にすると、向きが180度ひっくり返ります。二点の名前と引く向きを式の左に書いておくと、後で見直すときにも迷いません。",
+        "promptSha256": "5f001d9f95937d47f19a88f15416bac0125e4ae80ae66076028038ecd892879c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-069",
+      "role": "scene-069",
+      "type": "image/png",
+      "sha256": "340663bc995ffa2155205eb9adac278933fd46810ce90eacc1710ef014b87ccd",
+      "bytes": 1833852,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-069.340663bc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『象限の決め方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『北＋・東＋』 『鋭角のまま』、2行目 『北−・東＋』 『180度−鋭角』、3行目 『北−・東−』 『180度＋鋭角』、4行目 『北＋・東−』 『360度−鋭角』。 この場面の説明（文字にしない）: 次に、東の差の大きさを、北の差の大きさで割ります。その値がタンジェントになる角を、関数表で逆に探すと、鋭角が出ます。そのうえで、北と東の符号から象限を選びます。北がプラスで東がプラスならそのまま、北がマイナスで東がプラスなら180度から引きます。残りの二つです。北も東もマイナスなら180度に足します。北がプラスで東がマイナスなら360度から引きます。紙の端に簡単な十字を書くと、確認が早くなります。 前回の不合格の理由を直す: 本文: 黄色の鋭角が東西の軸から取られており、表の式の鋭角(南北の軸から東西へ測る角)と合わず90度の補角になる",
+        "promptSha256": "3b889cb0010a1ab0c8544a4d8dd41b3cabab6aa497fa5c6a9d69dda4c3913511",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-070",
+      "role": "scene-070",
+      "type": "image/png",
+      "sha256": "7187c4a3b6a975003d73fee2dd9458adcb0ec97df8e16a3b5c0741154f592aa2",
+      "bytes": 866205,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-070.7187c4a3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『差と比』。 図に入れる文字: 『北は−30.00』 『東は＋51.96』 『大きさの比 51.96÷30＝約1.732』。 この場面の説明（文字にしない）: 架空の例です。始点がエックス100、ワイ200、終点がエックス70、ワイ251.96メートルです。北の差はマイナス30、東の差はプラス51.96。51.96を30で割ると約1.732。表でタンジェントがこの値になる角は60度です。 前回の不合格の理由を直す: 文字と数値は指示どおり。本文: 北の差は−30(南向き)なのに北の辺の矢印が上(北)向きで、終点が始点の北東に描かれている。正しくは東へ+51.96、南へ30の南東向きで、符号と図の向きが矛盾する",
+        "promptSha256": "d916e5022699d8f62f93c2af6cabcd9cd4eca88687fbae41e231d3e95589597c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-071",
+      "role": "scene-071",
+      "type": "image/png",
+      "sha256": "96df193ffa981c352e18939844c217f06816aac4d2bc561c168d08f86173f8f6",
+      "bytes": 1483331,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-071.96df193f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『方向角と距離』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『北−・東＋』 『60度のままは誤り』、2行目 『方向角』 『180度−60度＝120度』、3行目 『距離』 『30÷0.5＝約60m』。 この場面の説明（文字にしない）: 北がマイナスで東がプラスなので、180度から60度を引いて方向角は120度です。距離は、30をコサイン60度の0.5で割って、約60メートルになります。 前回の不合格の理由を直す: 本文・構造の軸: 文字は指示と一致するが、2行目の角度図が右向きの基線から左上への矢印になっている。北がマイナス・東がプラスの方向角120度は北(X軸正)から右回りに南東を向くので、北西向きの図は行見出しと矛盾し誤解を招く。3行目の三角形も黒点の角が約30度に見え、cos60度=0.5の計算と合わない",
+        "promptSha256": "dff036590c4084b120c8806acdd103fb152480c700e56aeb6279f41fd211142b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-072",
+      "role": "scene-072",
+      "type": "image/png",
+      "sha256": "9a8cc6e593a92ff39ec89eef75774696cd10d28fede53d8a76530d834d9d9d13",
+      "bytes": 1106954,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-072.9a8cc6e5.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『増分の式』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『北の増分』 『距離×コサイン』、2行目 『東の増分』 『距離×サイン』。 この場面の説明（文字にしない）: 逆の向きもあります。出発点の座標、方向角、距離から次の点を出す型です。北の増分は距離にコサイン、東の増分は距離にサインを掛けます。出発点にこの増分を足せば、次の点の座標になります。引き算になるか足し算になるかは、三角関数の符号に任せます。 前回の不合格の理由を直す: 本文: 角が東の軸(横)から取られており、この角では北=距離×サイン・東=距離×コサインとなり式と逆になる",
+        "promptSha256": "49dc83958abf23b14eafa3c4f63b68c26d99298cb351425cd58bd7817eb0b49c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-073",
+      "role": "scene-073",
+      "type": "image/png",
+      "sha256": "de683e35147b608217697e2a189c65f8aa35faac15b55b0a079aafa05fd26bf4",
+      "bytes": 1658793,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-073.de683e35.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の点の座標（架空の例）』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『始点』 『エックス500・ワイ800』、2行目 『方向角と距離』 『210度・40m』、3行目 『エックス』 『500−34.641＝約465.359』、4行目 『ワイ』 『800−20.000＝780.000』。 この場面の説明（文字にしない）: 例です。始点がエックス500、ワイ800、方向角210度、距離40メートルとします。210度は、180度に30度を足した向きです。30度のコサインは0.86603、サインは0.5です。210度では、どちらにもマイナスが付きます。40を掛けて、北は約34.641、東は20.000減ります。次の点は、エックスが約465.359、ワイが780.000です。210度は南西の向きなので、二つとも減るのは自然です。向きを頭に浮かべて符号を確かめましょう。",
+        "promptSha256": "633b2824e0c64f972039cc2c839a2b17ad2850147029c98936a8272bfa33ee87",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-074",
+      "role": "scene-074",
+      "type": "image/png",
+      "sha256": "8a915ec5ec61966ba5b8ce2f2c7cbd98fa4a972caa49393248915d5d9590320e",
+      "bytes": 1675829,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-074.8a915ec5.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『方向角の引き継ぎ（架空の例）』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『前の方向角』 『120度』、2行目 『戻る向きにする』 『＋180度』、3行目 『観測角を足す』 『＋95度』、4行目 『次の方向角』 『395度−360度＝35度』。 この場面の説明（文字にしない）: 多角測量では、測線の方向角を順に引き継ぎます。前の測線の方向角に180度を足すと、戻る向きになります。そこから時計回りに測った観測角を足すと、次の方向角です。前の方向角が120度、観測角が95度の例です。120に180と95を足すと395度で、360を引いて35度になります。観測角をどちら回りに、どの線から測ったかは、問題の図で確かめてください。",
+        "promptSha256": "05641675f6944a291424589617f8577f3ef3cf82b34101c9305a63fcd68204c9",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-075",
+      "role": "scene-075",
+      "type": "image/png",
+      "sha256": "ffab14fc55149c431df09694652e838f01f183d4fb6aa02e86036b094fa51d26",
+      "bytes": 1308716,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-075.ffab14fc.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『特別な向き』。 図に入れる文字: 『北の差0は90か270度』 『比1は鋭角45度』 『南西は225度』。 この場面の説明（文字にしない）: 北の差がゼロのときは、比が割れないので向きから決めます。東の差がプラスなら90度、マイナスなら270度です。表を引かずに済む特別な場合です。北が25減り、東も25減る場合は、比が1なので鋭角は45度です。どちらもマイナスなので方向角は225度、距離は25にルート2を掛けて約35.355メートルです。",
+        "promptSha256": "fdd31aefb24f73ae7b43a2dd4785478b255094db4fbe0bf9335e75ae673a53b8",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-076",
+      "role": "scene-076",
+      "type": "image/png",
+      "sha256": "0df731bf2a742ece575055f329d8307a61041d369edddcc53d5bd36bd3d346b9",
+      "bytes": 1548837,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-076.0df731bf.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『閉合差（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『北の残り』 『＋0.012m』、2行目 『東の残り』 『−0.016m』、3行目 『閉合差』 『0.020m』。 この場面の説明（文字にしない）: 閉合トラバースは、多角形を一周して出発点へ戻る路線です。まず内角の合計を確かめ、次に北の増分の合計と東の増分の合計を調べます。本来はどちらもゼロになります。北の残りがプラス0.012、東の残りがマイナス0.016メートルとします。二乗して足して平方根を取ると、閉合差の大きさは0.020メートルです。",
+        "promptSha256": "bd713baecd452324ee289bd42329bc156a84198324cf293ac53d81b98ddc5366",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-077",
+      "role": "scene-077",
+      "type": "image/png",
+      "sha256": "f25079320d472831d63340ae18ba8492508787c15f5b03de6beec6faaa674b67",
+      "bytes": 1039434,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-077.f2507932.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『閉合比』。 図に入れる文字: 『閉合差÷全長』 『0.020÷400』 『2万分の1』。 この場面の説明（文字にしない）: 閉合比は、閉合差を測線の長さの合計で割った値です。合計400メートルなら、0.020を400で割って2万分の1です。分母が大きいほど、精度が良いことを表します。問題がどの形で閉合比を答えさせるかも確かめます。分数の分子を1にそろえる形なら、比べやすくなります。",
+        "promptSha256": "6d8506e6f68d7f6a021aa721d577445d758f6cb419bb8ad08d6cb3638d118be6",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-078",
+      "role": "scene-078",
+      "type": "image/png",
+      "sha256": "415cc11b24e0616fb18eb0b294146ab2b85019f4539bd0fe7b9ca29e4875df0c",
+      "bytes": 916754,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-078.415cc11b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『100mの測線の補正』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『北の補正』 『−0.003m』、2行目 『東の補正』 『＋0.004m』。 この場面の説明（文字にしない）: 残りを配る方法の一つがコンパス法則です。各測線の長さに比例して、残りと逆の符号の補正を配ります。全長400メートルのうち長さ100メートルの測線は、全体の4分の1を受け持ちます。北の残りがプラスなら補正はマイナス、東の残りがマイナスなら補正はプラスになり、符号を反転させるのがこつです。この例の100メートルの測線では、北がマイナス0.003メートル、東がプラス0.004メートルです。",
+        "promptSha256": "0f52de5ea40f4bdf2b8b67490016904324f586bc6c2a59edf4741f1aa2496f80",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-079",
+      "role": "scene-079",
+      "type": "image/png",
+      "sha256": "39cafe97ba61b40bc62ed05adca779dc20c9eb6930ade5071085995778007a0a",
+      "bytes": 1910270,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-079.39cafe97.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『閉合差の基準』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『閉じた路線』 左『終点の座標差』 右『増分の和が基準』、2行目 項目『結合路線』 左『増分の和がゼロ』 右『終点の差が基準』。 この場面の説明（文字にしない）: 始点と終点がどちらも既知の路線では、一周の和ではなく、計算した終点と既知の終点の差が閉合差です。閉じた多角形との違いを、式を立てる前に確かめます。この違いを取り違えると、残りの計算全体がずれます。始点と終点の座標が与えられているかを読み取りましょう。",
+        "promptSha256": "a40ab7a765fdb5337da03fc35e0fbe80045438a4c7f902841c1767e433c8fd1a",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-080",
+      "role": "scene-080",
+      "type": "image/png",
+      "sha256": "857f7c193b11e074cd0b94fa00485523f56ee8008dbb12d196bf03e73b4e4d2c",
+      "bytes": 1676856,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-080.857f7c19.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『距離と丸め』。 図に入れる文字: 『576＋1024』 『平方根は40m』 『丸めは最後に』。 この場面の説明（文字にしない）: 二点の距離は、北の差と東の差をそれぞれ二乗して足し、平方根を取ります。24と32なら、576たす1024で1600、平方根は40メートルです。座標は、途中で丸めず、最後にミリの位へそろえます。丸めた値を何度も足すと、合計が1ミリずれることがあります。元の値を残したまま足すのが安全です。",
+        "promptSha256": "47fc038f1502e6ea35448e8051bfe57d51be755c7ad5398866324f82ec053eb7",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-081",
+      "role": "scene-081",
+      "type": "image/png",
+      "sha256": "a5660c8eea94afda8fea39efe21957e3f3b6908530a44125bef047c8d3d4eebd",
+      "bytes": 1673955,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-081.a5660c8e.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章の要点』。 図に入れる文字: 『終点−始点』 『符号で象限』 『北コサイン東サイン』。 この場面の説明（文字にしない）: 座標の章の要点は、終点引く始点、象限は符号で決める、北はコサインで東はサイン、の三つです。向きの取り違えは、十字の簡単な図を書けば見つかります。座標の問題は行が多いので、値を表の形に並べて書くと、写し間違いが減ります。",
+        "promptSha256": "52e23b7abf109e01bf912b132435bfb201d0a64cdabc40c3146205c5ef4a1eb6",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-082",
+      "role": "scene-082",
+      "type": "image/png",
+      "sha256": "6edc2541aacc1e8be220820f3d7509d4ec79d005dad933ff52729807e8124473",
+      "bytes": 1881943,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-082.6edc2541.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 面積と土量』。 図に入れる文字: 『三角形・座標法・断面』。 この場面の説明（文字にしない）: 第6章は面積と土量です。三角形の二つの公式と座標法、そして断面から土の量を出す方法を通します。面積も土量も、何を分かっているかで道筋が決まります。",
+        "promptSha256": "fb9e4a4bb4617fc862e6f878b5032cdd5e1800c6ce0975681e5a88f8f997f132",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-083",
+      "role": "scene-083",
+      "type": "image/png",
+      "sha256": "cdb68f235ce4ded38d97b6a634b1e8f504de1ae1f1b38759feb2cbaf0f66279e",
+      "bytes": 1481099,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-083.cdb68f23.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『公式の選び分け』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『2辺と間の角』 左『ヘロンの公式』 右『積の半分×サイン』、2行目 項目『3辺だけ』 左『サインの公式』 右『ヘロンの公式』。 この場面の説明（文字にしない）: 三角形の面積は、何が分かっているかで式を選びます。二つの辺とその間の角が分かるなら、二つの辺を掛けて2で割り、間の角のサインを掛けます。三辺だけならヘロンの公式を使います。どの辺がどの角を挟んでいるかを、簡単な三角形を描いて確かめてから、数字を入れましょう。",
+        "promptSha256": "7ee4b9524f528ed655432a86e5059c8ced4ee2d8fbac829e943a1d6b51987fc5",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-084",
+      "role": "scene-084",
+      "type": "image/png",
+      "sha256": "ecdc7626c0f348a7977328e374ddcf1bb91999d5ce49ae048b4a3909c0528d19",
+      "bytes": 1348179,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-084.ecdc7626.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2辺と間の角』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2辺』 『24mと35m』、2行目 『間の角』 『30度』、3行目 『面積』 『210m²』。 この場面の説明（文字にしない）: 架空の例です。二辺が24メートルと35メートル、間の角が30度なら、24かける35に、サイン30度の0.5を掛けて、さらに2で割ると、面積は210平方メートルです。角は二辺にはさまれた角を使います。半分にする操作を忘れると、ちょうど二倍の答えになり、選択肢に紛れやすくなります。",
+        "promptSha256": "a03df0fb3765bcbc7ed42d39a0eb69ddeee3afa26c5b53b1be715ec80ad9049b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-085",
+      "role": "scene-085",
+      "type": "image/png",
+      "sha256": "6fcc768b4da86737664a1ce8a28ebf168906330c897caa63b8961df731afa4e8",
+      "bytes": 1516364,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-085.6fcc768b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ヘロンの手順』。 図に入れる文字: 『半分の和は21』 『21×8×7×6』 『84の二乗にまとめる』。 この場面の説明（文字にしない）: 三辺が13、14、15メートルなら、まず和の半分を出します。21です。21と、21から各辺を引いた8、7、6を掛け合わせて平方根を取ると、84平方メートルです。平方根の中の掛け算は、すぐに掛け合わせず、同じ数の組に分けると楽です。21かける8かける7かける6は、84の二乗にまとまります。約数の組を探す癖が役立ちます。",
+        "promptSha256": "ed14c1bbf060b0e4cc364bb79f04239333f15f3ac70bcecb181cfc57709f4885",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-086",
+      "role": "scene-086",
+      "type": "image/png",
+      "sha256": "1b03892b16ed475c72afd1fe701f6b3df758d9e6a5b0e2dfe10f7618a0b1975e",
+      "bytes": 1738925,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-086.1b03892b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『座標法の手順』。 図に入れる文字: 『周の順に並べる』 『たすき掛けの差』 『合計の半分』。 この場面の説明（文字にしない）: 多角形の土地は座標法が使えます。頂点を周りの順に並べ、ある点の北に次の点の東を掛け、反対の組を引きます。全部足して絶対値を取り、半分にします。座標は北の値と東の値の組です。掛ける相手を入れ違えないように、点ごとに二つの値を縦に並べて書くと進めやすくなります。",
+        "promptSha256": "14e239b4e201345748cfb7789728d06f1abc9a16cf58f0392cdd213b0e28812f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-087",
+      "role": "scene-087",
+      "type": "image/png",
+      "sha256": "e4759d19e9b328f61769197b387f47ba5ec6115ef0744fc415945ce756630cb3",
+      "bytes": 1723405,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-087.e4759d19.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『座標法（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『辺の値』 『−200・1400・800・−300』、2行目 『合計』 『1700』、3行目 『面積』 『850m²』。 この場面の説明（文字にしない）: 架空の四角形で、点は順に北10東10、北40東20、北30東50、北5東35です。各辺の値は、マイナス200、1400、800、マイナス300になります。四つを足すと1700です。半分にして、面積は850平方メートルになります。最後の辺は、4番目の点から最初の点へ戻る組を忘れないようにします。",
+        "promptSha256": "c2b41c2ee45e8daf296f2322fa65966e138cba9481a8e30146330fa87df8208b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-088",
+      "role": "scene-088",
+      "type": "image/png",
+      "sha256": "34321a449c8605305042a99eb0d413d7f52caab15bd6c1b0bb66a868764fba32",
+      "bytes": 1683514,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-088.34321a44.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『頂点の並べ方』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『順番』 左『番号を飛ばして結ぶ』 右『周に沿って結ぶ』。 この場面の説明（文字にしない）: 頂点の順を入れ違えると、辺が交差して面積が打ち消し合います。結果が小さすぎると感じたら、番号の順が周りに沿っているかを確かめてください。点の番号が周りの順とは限らない問題では、まず簡単な配置図を描いて、順番を確かめるのが安全です。",
+        "promptSha256": "6069d6f82e8785fc6cac2e461391992364db2c01dd22b2a52e12eaf96f2a4fab",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-089",
+      "role": "scene-089",
+      "type": "image/png",
+      "sha256": "75e3c7146ac52448e5ce76e2190d794a159f582c90acbd046c6353ad76e89a84",
+      "bytes": 953775,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-089.75e3c714.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『土量の手順』。 図に入れる文字: 『2断面を平均』 『距離を掛ける』 『切土と盛土は別』。 この場面の説明（文字にしない）: 土の量は、二つの断面の面積を平均して、断面の間の距離を掛けます。平均断面法と呼びます。切土と盛土は、分けて合計します。同じ断面が続くとは限らないので、距離は区間ごとに読み取ります。区間の長さが違えば、それぞれに掛けてください。",
+        "promptSha256": "cafbb15b77afeee4ca0d0382bbde1725b98560e8e2533b0681f65e173a885982",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-090",
+      "role": "scene-090",
+      "type": "image/png",
+      "sha256": "2f78e65fdec8f7a5f9e050e69cdc801057d22eea82329139c76e5edea25cce6e",
+      "bytes": 1286170,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-090.2f78e65f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『土量（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2断面の例』 『400m³』、2行目 『3断面の例』 『220＋260』、3行目 『3断面の合計』 『480m³』。 この場面の説明（文字にしない）: 例です。断面が15平方メートルと25平方メートル、距離が20メートルなら、平均20に20を掛けて400立方メートルです。面積は平方、量は立方と、単位を書き添えます。断面が8、14、12平方メートルで、間隔が20メートルずつの場合は、区間ごとに求めて足します。前半が220、後半が260で、合わせて480立方メートルです。",
+        "promptSha256": "abb71834829dfb0f659a84708175edfbce5faeffa53ba8001ffcf9d1a3df0c14",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-091",
+      "role": "scene-091",
+      "type": "image/png",
+      "sha256": "7eaa3ac24f71b0a6633315bcd1081a578883d43c965dc044932e44aa01475ed4",
+      "bytes": 1093891,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-091.7eaa3ac2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『計画高の考え方』。 図に入れる文字: 『始点の高さ』 『勾配×距離』 『変化分は二乗』。 この場面の説明（文字にしない）: 縦断曲線の計画高も、高さの型として見ておきます。二段で考えます。一段目は、始点の高さに、前の勾配と始点からの距離の積を足します。二段目は、後の勾配から前の勾配を引き、曲線長の2倍で割り、距離の二乗を掛けます。この二段目を、一段目に足します。勾配は百分率を小数にします。",
+        "promptSha256": "4c38f0d75bb8ce686d1e55b1ce0daad2c79cc2bae9eb6d1edbe311d72448ecef",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-092",
+      "role": "scene-092",
+      "type": "image/png",
+      "sha256": "e4dce5dd1b400d247ecd7400975e31dfaa1ee2655a8413f254c4067a2b4ec00f",
+      "bytes": 1762810,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-092.e4dce5dd.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『縦断曲線の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『直線で伸ばすと』 『21.000m』、2行目 『曲線の補正』 『−0.500m』、3行目 『計画高』 『20.500m』。 この場面の説明（文字にしない）: 始点20.000メートル、勾配はプラス2%からマイナス2%へ、曲線長100メートルの例で、中央の50メートル地点を求めます。勾配0.02に距離50を掛けると1です。始点の20に足して、21になります。勾配の変化マイナス0.04を、曲線長の2倍の200で割り、50の二乗2500を掛けるとマイナス0.5。計画高は20.500メートルです。 前回の不合格の理由を直す: 構造軸: 縦断曲線と両側の直線勾配の接続点が折れていて接していない。曲線は始端で直線より急に立ち上がり、勾配線の延長より上に出るため、接線から補正0.500mを引く説明と矛盾する。文字と数値は指定どおり",
+        "promptSha256": "0b72a07269229ba97d31b83b82f442f6945e45ff618f014f3e4cd88b046cf945",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-093",
+      "role": "scene-093",
+      "type": "image/png",
+      "sha256": "cc53495e3d00429f5210a63fa61756827a6187b52d3f9123e9f9aa9abba6d039",
+      "bytes": 1784515,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-093.cc53495e.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章の要点』。 図に入れる文字: 『公式を選ぶ』 『周の順に並べる』 『平方と立方を区別』。 この場面の説明（文字にしない）: 面積と土量は、分かっている値で公式を選ぶこと、頂点の順、単位の書き添えが要です。三角形の公式は手を動かして、座標法は表に並べて練習すると定着します。次の章の縮尺でも、面積の扱いがもう一度出てきます。",
+        "promptSha256": "7489806752618ec2e065777374d82744158db17c1ed41f756711a64347914c91",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-094",
+      "role": "scene-094",
+      "type": "image/png",
+      "sha256": "19a9ea51536e22211562db2d1d4f7c99d4b5d324f94b5a01888b40b3a324276f",
+      "bytes": 1708949,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-094.19a9ea51.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 縮尺と写真』。 図に入れる文字: 『長さ・面積・高さ』。 この場面の説明（文字にしない）: 第7章は、縮尺と写真測量の計算です。長さと面積で掛け方が違うこと、写真の高さと画面の距離の関係を押さえます。縮尺は掛け算の回数、写真は高さと焦点距離の関係が要になります。",
+        "promptSha256": "c1e751db02306c7e4502f792970b44ecf55b1ab50da7841a29fd3e9c845fc959",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-095",
+      "role": "scene-095",
+      "type": "image/png",
+      "sha256": "fcf69e63f2f1224897d32beb715486968cd32745b3c97026a8b185a945986aa5",
+      "bytes": 891889,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-095.fcf69e63.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『長さの換算』。 図に入れる文字: 『4.6cm×2500』 『11500cm』 『115m』。 この場面の説明（文字にしない）: 地図上の長さに縮尺の分母を掛けると、実際の距離になります。2500分の1の地図で4.6センチなら、1万1500センチ、つまり115メートルです。逆に、実際の距離を地図上の長さにするときは、分母で割ります。掛けるか割るかは、結果が大きくなるべきかで判断できます。",
+        "promptSha256": "c02c5813fa0738e91665e8b3c4af17bcf35dcbeb60a0df0dbc2449ebda238896",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-096",
+      "role": "scene-096",
+      "type": "image/png",
+      "sha256": "d3a2c79ca8bd2f928274ee7a643c9d031df5f529d73d98d09e38cc28715f05f6",
+      "bytes": 1245767,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-096.d3a2c79c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『面積の換算』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『掛ける数』 左『分母を1回』 右『分母を2回』。 この場面の説明（文字にしない）: 面積は分母を二回掛けます。500分の1の図面で、縦2センチ、横3センチの区画は、実際には10メートルと15メートルです。面積は150平方メートルになります。確かめ方は、先に縦と横を実際の長さに直すことです。10かける15で150。地図上の6平方センチに25万を掛けて平方メートルに直しても、同じ値になります。二通りで合えば安心です。",
+        "promptSha256": "27e20efefc19fe7d212af553478665c5c53291ebdb6811cd6f0fca7e041ca04c",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-097",
+      "role": "scene-097",
+      "type": "image/png",
+      "sha256": "ae32667f6172bb3c3f588c1f55d8c7228ca5478724da5ecdc0cd290543e529d9",
+      "bytes": 1776100,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-097.ae32667f.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『写真の縮尺』。 図に入れる文字: 『焦点距離÷高さ』 『1万5千分の1』 『写真4mmは60m』。 この場面の説明（文字にしない）: 鉛直に撮った空中写真では、写真の縮尺は、焦点距離を撮影の高さで割った値です。焦点距離12センチ、高さ1800メートルなら、同じ単位にそろえて1万5千分の1です。その写真で4ミリに写った長さは、4ミリに1万5千を掛けて6万ミリ、つまり60メートルです。写真の長さから地上の長さへは掛け算、逆向きは割り算です。",
+        "promptSha256": "d4a09e2f53b055c053618890650cadef21b5406c5ebf2f4fa25c85c4db7223c0",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-098",
+      "role": "scene-098",
+      "type": "image/png",
+      "sha256": "633b4ed2e96f47ca03d6b0deb9c2de7c139b4f286e2d501ab50c267b223e0754",
+      "bytes": 1023084,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-098.633b4ed2.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『高さの確認』。 図に入れる文字: 『海面からの値か』 『地面からの値か』 『単位はそろうか』。 この場面の説明（文字にしない）: 問題の高さの定義も読み取ります。撮影の高度が海面からか地面からかで、使う値が変わります。縮尺の計算に使うのは、地面からの高さです。海面からの高度が与えられたら、地面の標高を引いてから使ってください。高低差のある地形では、地面の高さが場所で違うので、問題が基準面をどこに置くかも大切です。",
+        "promptSha256": "30a6cac2bc32823bb7c12f2840a2b300f254c9ad5cbf798641ebe319e1d9702a",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-099",
+      "role": "scene-099",
+      "type": "image/png",
+      "sha256": "f7cdfc5a360f2ed7f550aa35e59b39b48cb483149944077a41d5732214e57292",
+      "bytes": 1700755,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-099.f7cdfc5a.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『地上の画素寸法（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『縮尺』 『2万分の1』、2行目 『画素』 『4μm』、3行目 『地上の大きさ』 『8cm』。 この場面の説明（文字にしない）: デジタル写真では、撮像素子の1画素の大きさに、縮尺の分母を掛けると地上の大きさが出ます。画素4マイクロメートル、焦点距離80ミリ、高さ1600メートルとします。80ミリを1600メートルで割ると、縮尺は2万分の1です。4マイクロメートルに2万を掛けて、8センチです。画素の大きさの単位はとても小さいので、焦点距離と高さを同じ単位にそろえてから、最後に掛けるのが安全です。",
+        "promptSha256": "f1471dfdafebc92f75335135f3cceb998056029893d6f6491d7cc91270b58080",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-100",
+      "role": "scene-100",
+      "type": "image/png",
+      "sha256": "595456d1f868b2c5a28b5d48953f1c58bca210479f7609b763021bdb294b9858",
+      "bytes": 1846565,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-100.595456d1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『比高の計算（架空の例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『式』 『高度×視差差÷（基線長＋視差差）』、2行目 『高度』 『1500m』、3行目 『基線長と視差差』 『72mm・3mm』、4行目 『比高』 『60m』。 この場面の説明（文字にしない）: 重ねて撮った二枚の写真では、高い所ほど、写る位置の差が大きくなります。この差の違いが、視差の差です。基準面からの撮影高度と、主点基線長、つまり写真上で測った基線の長さが分かれば、比高、つまり高さの差が出せます。これは、鉛直に撮り、二枚の撮影高度が同じという前提の式です。比高は、撮影高度に視差の差を掛けて、主点基線長と視差の差の合計で割ります。例です。高度1500メートル、主点基線長72ミリ、視差差3ミリなら、1500かける3を、72と3を足した75で割ります。比高は60メートルです。基線長と視差差は同じミリでそろえます。",
+        "promptSha256": "2e4a423445f7196f5a3ce9a7aad548c665c7fc912a87a703fdb794999ffbcdc2",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-101",
+      "role": "scene-101",
+      "type": "image/png",
+      "sha256": "7082f535036ca705757b7c35618eddee4bd407b27acde9c44070f69a66d362e4",
+      "bytes": 1594515,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-101.7082f535.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ずれの向き』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『向き』 左『どの向きでもよい』 右『鉛直点から外向き』。 この場面の説明（文字にしない）: 高い建物などは、カメラの真下にあたる鉛直点から外向きに、放射状にずれて写ります。鉛直写真では、鉛直点は写真の中心です。どちら向きにずれるかを問う文章では、この放射の向きを思い出してください。建物の根元と上端がずれて写るのは、この影響です。鉛直点から離れた位置ほど、ずれは目立ちます。",
+        "promptSha256": "e5693da9d128b690718c8d154c7c4e9c91f9f4d8f389ec2c1d3e5ce41da5662f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-102",
+      "role": "scene-102",
+      "type": "image/png",
+      "sha256": "bcb590a7e2f145725eb8228c4ed4ae53c1d3e9caf6fc16577fd5a59f8692a2ee",
+      "bytes": 1505005,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-102.bcb590a7.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章の要点』。 図に入れる文字: 『長さは分母1回』 『面積は分母2回』 『単位をそろえる』。 この場面の説明（文字にしない）: 縮尺と写真の章は、長さは一回、面積は二回、写真は焦点距離と高さの比、と覚えておきます。単位をそろえれば、手順はそのまま使い回せます。次の章では、ここまでの型をまとめて確認します。",
+        "promptSha256": "efb2312c9ac169bdee67a8879523d18c1b6731b64530a1574f01b60ba0f8e9ba",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-103",
+      "role": "scene-103",
+      "type": "image/png",
+      "sha256": "d6f3fa355fb0ee292d3887b1e9898fa7a6f184e5d649ae679140211b8d05d71d",
+      "bytes": 972419,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-103.d6f3fa35.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 通しの確認』。 図に入れる文字: 『間違え方と問い』。 この場面の説明（文字にしない）: 第8章は総仕上げです。よくある間違え方を並べた後、問いを出して、短い間を取り、答えを確かめます。答えの前に、自分の言葉で理由を言えるかを試してください。",
+        "promptSha256": "2ba5dbb0a88db831e88712e73ae77d1f23689940129e33ff26d63dd91f4314ee",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-104",
+      "role": "scene-104",
+      "type": "image/png",
+      "sha256": "31bd738d09ae76c135e75f11ff23ee7aa00164c4ddca0fc69258e5143aed57b3",
+      "bytes": 1597886,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-104.31bd738d.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『単位の取り違え』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『角度』 左『分と秒を続けて読む』 右『秒に直して書く』、2行目 項目『長さ』 左『mとmmを混ぜる』 右『そろえて計算』。 この場面の説明（文字にしない）: 一つ目の間違いは単位と桁です。2分30秒のような角度を230秒と読む、メートルとミリを混ぜる、などです。式の前に換算の一行を書くと防げます。特に分と秒は、書き方が似ているので、一度、秒の合計を書き出してから使ってください。",
+        "promptSha256": "77fb73ecfcd8e7e2f0033f48e6a72561c4ae59d2ec8b16f0c982a554e9d8de14",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-105",
+      "role": "scene-105",
+      "type": "image/png",
+      "sha256": "f0ce273d97314fd38597c9a8c7ee10f20b229541a40c3074bfcc9e9c56646b27",
+      "bytes": 1059288,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-105.f0ce273d.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向きの確認』。 図に入れる文字: 『後視−前視』 『終点−始点』 『閉合差と逆の符号』。 この場面の説明（文字にしない）: 二つ目は向きと符号です。水準の後視と前視、座標の終点引く始点、補正の逆符号です。何から何を引くかを、言葉で口にしてから数字を入れます。式が同じでも、引く順番が逆だと答えの符号が反転します。結果の向きが想像と合うかも確かめます。",
+        "promptSha256": "1bc40e7d52f2ad183131a6eb48c87fdc20ec254f608a4e525f00cb5de27e975b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-106",
+      "role": "scene-106",
+      "type": "image/png",
+      "sha256": "d0c9b493a2e258c139ecc610390318943c2c2187fa8c7894e1aea70520338287",
+      "bytes": 1250520,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-106.d0c9b493.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『似た角の区別』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『高さ』 左『天頂角をそのまま』 右『90度から引いた角』、2行目 項目『向き』 左『鋭角をそのまま』 右『象限で直した方向角』。 この場面の説明（文字にしない）: 三つ目は角度の種類です。天頂角と高低角、鋭角と方向角、中心角と偏角。同じ数字でも役割が違うので、名前を式の横に書いておくと取り違えにくくなります。問題文の角がどの基準から測られたのかを、線を引いて確かめるのもよい方法です。 前回の不合格の理由を直す: 本文: 「象限で直した方向角」の図が西向きの軸からの鋭角を塗っており、北から時計回りの方向角になっていない",
+        "promptSha256": "40a2420cf6fbcf74d0698ae28ec4201f6e38cf41e84ae8b55283d1d9add63793",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-107",
+      "role": "scene-107",
+      "type": "image/png",
+      "sha256": "762635cf58325107b74831f6804992d993205745090426f220ccbb10504e70c9",
+      "bytes": 1117905,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-107.762635cf.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『桁の見当』。 図に入れる文字: 『分母は二乗』 『桁違いに注意』 『実際の広さを想像』。 この場面の説明（文字にしない）: 四つ目は、面積の縮尺を一回しか掛けないことです。分母を二乗したかを、答えの桁で確かめます。大きさの見当がつけば、百倍や千倍の外れに気づけます。面積は縦と横の両方が縮尺の分だけ変わる、と理由で覚えると忘れにくくなります。",
+        "promptSha256": "3745efeb26442fe45592968deff88d6e01c9f26cab503aec6e44722905c5f4ee",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-108",
+      "role": "scene-108",
+      "type": "image/png",
+      "sha256": "581cbc96b64931c35456d8a7bb0ea2a94777a4ee82b6289ab98e9a494f12fdfe",
+      "bytes": 722912,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-108.581cbc96.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『一問目』。 図に入れる文字: 『1分30秒は何秒？』。 この場面の説明（文字にしない）: ここから問いです。一問目。1分30秒は何秒でしょうか。声に出してから、答えを待ってください。",
+        "promptSha256": "08792c931bc584a72d40f17eaff127ea64dd4d07370b663d2bf601b9e1f552b1",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-109",
+      "role": "scene-109",
+      "type": "image/png",
+      "sha256": "118432558ca7d552c65d131db7b7553ae6c6c866f01edde4f323b5c4662bfb1e",
+      "bytes": 1115473,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-109.11843255.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 90秒』。 図に入れる文字: 『60＋30』 『130ではない』。 この場面の説明（文字にしない）: 答えは90秒です。1分が60秒なので、30秒を足します。130秒と読んでしまうと、距離を掛けた結果が大きく外れます。秒に直せば、後の計算はふつうの掛け算と割り算になります。",
+        "promptSha256": "37873448a304bc674284a2d8cfb0be0cd86fa2fff7c4c251dffd86b1d8754265",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-110",
+      "role": "scene-110",
+      "type": "image/png",
+      "sha256": "ddc649f4cb00782ecc1b100dbac9f07658df62f630ac5ade6f9cb605f087d001",
+      "bytes": 1318842,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-110.ddc649f4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二問目』。 図に入れる文字: 『後視1.600・前視2.100』。 この場面の説明（文字にしない）: 二問目です。後視が1.600、前視が2.100でした。前視の点は、後視の点より高いでしょうか、低いでしょうか。",
+        "promptSha256": "f3a31f4b8c190ecd7b5bfa811d44271fc4a1f330a1d6ec9d108fc4b35fc47b06",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-111",
+      "role": "scene-111",
+      "type": "image/png",
+      "sha256": "2984c8247d813daed6d1a7b3e2cda4edfcd317a94ab9cb1df2bef7a08e8e8d67",
+      "bytes": 987705,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-111.2984c824.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 低い』。 図に入れる文字: 『差は−0.500m』 『前視が大きいと低い』。 この場面の説明（文字にしない）: 低い、が答えです。1.600から2.100を引くとマイナス0.500なので、0.5メートル下がっています。前視の読みが大きければ、低い点です。後視は分かる点、前視は新しい点、という役割も合わせて思い出してください。 前回の不合格の理由を直す: 本文: 後視1.600・前視2.100(新点が低い)の問いなのに、右側の点が高い地面に描かれ答えと逆になる",
+        "promptSha256": "6bcf17f2f3e00d9b792c6ca6f46f4b97224b202923ab93bbee753eaadb34d430",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-112",
+      "role": "scene-112",
+      "type": "image/png",
+      "sha256": "6f2e976b052cdc0aeaba9986f3d23765f4ee292047736ee56c477d410060a858",
+      "bytes": 1055186,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-112.6f2e976b.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三問目』。 図に入れる文字: 『北−10・東−10』。 この場面の説明（文字にしない）: 三問目は方向角です。北の差がマイナス10、東の差がマイナス10でした。方向角は何度になるでしょうか。 前回の不合格の理由を直す: 構造: 「差は−0.500m」の矢印が視準線から左の地面の高さまで(読み値に相当)を指し、2点の高低差になっていない。器械も2本の標尺の間にない",
+        "promptSha256": "2eb10867e25170e2ee25563586e97a4fefa24e7ef024cee46b87539033a58dd0",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-113",
+      "role": "scene-113",
+      "type": "image/png",
+      "sha256": "ac408d757653500bb25be271eeeadb980e36aece4d0e11ab45bcaa6ba0e529f2",
+      "bytes": 719272,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-113.ac408d75.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 225度』。 図に入れる文字: 『鋭角45度』 『180度＋45度』。 この場面の説明（文字にしない）: 答えは225度です。比が1なので鋭角は45度、北も東もマイナスなので180度に45度を足します。南西の向きだと頭に描ければ、180度と270度の間の値になることも確かめられます。 前回の不合格の理由を直す: 本文: 225度の弧が東の軸から反時計回りに描かれ、北から時計回りに測る方向角と矛盾する",
+        "promptSha256": "61e792d5c8f2e8b4baacc6e650e7f60a6aabb39ba87a2a6e25958df96bf3f30d",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-114",
+      "role": "scene-114",
+      "type": "image/png",
+      "sha256": "2eec08f1caf851b5c13f3bffde338a1e5fef1054ea90195463c6798704a0c875",
+      "bytes": 1468410,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-114.2eec08f1.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『四問目』。 図に入れる文字: 『1000分の1で1cm×2cm』。 この場面の説明（文字にしない）: 四問目は面積です。1000分の1の図面で、縦1センチ、横2センチの区画は、実際には何平方メートルでしょうか。",
+        "promptSha256": "91f4e530b3008128892e17835867af7cc43ea4c0b0e8f319317af1ab4358f71f",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-115",
+      "role": "scene-115",
+      "type": "image/png",
+      "sha256": "3678127c4cbce8b65aba8eabfc542eb227dd464efc970736e6942854366fdddd",
+      "bytes": 877203,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-115.3678127c.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 200m²』。 図に入れる文字: 『縦10m・横20m』 『掛けて200m²』。 この場面の説明（文字にしない）: 答えは200平方メートルです。縦は10メートル、横は20メートルになります。先に辺を直すと、掛け忘れを防げます。",
+        "promptSha256": "10f14866efeb8ad345d7ab9e3b974df18d246f4cc6abde158a406168693b3349",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-116",
+      "role": "scene-116",
+      "type": "image/png",
+      "sha256": "ef82c4592561d8a04c076d82662db247d16cac76f76583145fb51989bbbd9f11",
+      "bytes": 783565,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-116.ef82c459.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『五問目』。 図に入れる文字: 『1km・4km、閉合差＋10mm』。 この場面の説明（文字にしない）: 五問目は閉合差の配分です。距離1キロと4キロの路線で、戻りの閉合差がプラス10ミリでした。1キロの区間の補正は何ミリでしょうか。",
+        "promptSha256": "202b12111548a559709e86811b51a4c1defe84842fd99c621989c579daaaeec0",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-117",
+      "role": "scene-117",
+      "type": "image/png",
+      "sha256": "e4b919efdde28df1d3563a3f6e93725ae5c473e6d496dc8d4dd7845f5dfe4631",
+      "bytes": 961906,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-117.e4b919ef.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え −2mm』。 図に入れる文字: 『10mmの5分の1』 『逆の符号で配る』。 この場面の説明（文字にしない）: 答えはマイナス2ミリです。距離の比は1対4なので、全体の5分の1を、閉合差と逆の符号で配ります。残りの区間はマイナス8ミリです。二つの補正を足すとマイナス10ミリになり、閉合差を打ち消せていることが確認できます。",
+        "promptSha256": "c918b9e87aeda4dfb60be65a9b34cd14f31876a17b1a116d18b4acb368461d4b",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-118",
+      "role": "scene-118",
+      "type": "image/png",
+      "sha256": "6bcfb4252c59f7cb92a156e55b5ae8fd9f5904225abe85ccd7e18b856d4fa88c",
+      "bytes": 1362672,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-118.6bcfb425.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『六問目』。 図に入れる文字: 『断面10と30・距離15m』。 この場面の説明（文字にしない）: 六問目は土量です。断面が10平方メートルと30平方メートル、距離は15メートルです。土の量はいくらでしょうか。",
+        "promptSha256": "f427036e4377ed8ba0a8160964c3c7d71ca754598da085e3d738d4ba2f56d69e",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-119",
+      "role": "scene-119",
+      "type": "image/png",
+      "sha256": "31f418d33c3a79e493578389c4124d92d39824ae1b0b9c177071a8df87a135b2",
+      "bytes": 1104002,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-119.31f418d3.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 300m³』。 図に入れる文字: 『平均20m²』 『×15m』。 この場面の説明（文字にしない）: 答えは300立方メートルです。二つの断面の平均は20で、距離15を掛けます。単位は立方メートルです。面積に距離を掛けると体積になるので、単位が変わる点も見落とさないでください。",
+        "promptSha256": "50540c9c6d88057ee36f25c5ea756bcd489c272ec20abba5ab5bb7c1a86337e8",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-120",
+      "role": "scene-120",
+      "type": "image/png",
+      "sha256": "c473fbfa4032b32fcd83966def8e991e697eb6e77488a09a87197c8cebc651d4",
+      "bytes": 928301,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-120.c473fbfa.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『戻る先』。 図に入れる文字: 『角度は第3章』 『高低は第4章』 『座標は第5章』 『面積6章・縮尺7章』。 この場面の説明（文字にしない）: 外れた問いがあれば、その章に戻って聞き直してください。角度は第3章、高低は第4章、座標は第5章、面積と土量は第6章、縮尺は第7章です。同じ型は数字を変えて解き直すと身につきます。",
+        "promptSha256": "07065e7f34d465ba27c788a1e249561702ff573d73ce784ec6980d518d25c280",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-121",
+      "role": "scene-121",
+      "type": "image/png",
+      "sha256": "57abd3b48ebb7ffbc01f056840a1e949fced0529387f97c8ba6a685de205f540",
+      "bytes": 1006178,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-121.57abd3b4.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『過去問を1問選ぶ』 『換算の行から書く』 『止まった段を記録』。 この場面の説明（文字にしない）: 次の行動は一つです。過去問を一問選び、関数表を引きながら、単位の換算の行から紙に書いて解いてください。解いた後に、どの段で止まったかを一行残します。同じ型で止まるようなら、その章に戻り、単位と向きの決まりを声に出してから、もう一度解きましょう。",
+        "promptSha256": "b96c00a576a8542a7bc54e8f156f7edb8abdfc31ec4901d26345202a7d273928",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-122",
+      "role": "scene-122",
+      "type": "image/png",
+      "sha256": "7d5a89def93f1ec9a368a7ecc3e625cf91bd6ed36217e03ca9d848dbed3773a0",
+      "bytes": 1770842,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-122.7d5a89de.png"
+      },
+      "provenance": {
+        "kind": "ai-generated",
+        "tool": "codex",
+        "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『練習を続ける』。 図に入れる文字: 『手計算ドリル（有料）は概要欄』 『無料の解き方の記事』。 この場面の説明（文字にしない）: 同じ型を数字を変えて繰り返したい方には、符号と桁と単位のミスを見つける手計算ドリルの有料教材があります。概要欄の先頭から確かめてください。無料の計算問題の解き方の記事も案内しています。",
+        "promptSha256": "509c9c6ddfaa54939b1ceb7b55c8355c7f3a11e960a7d5fa424c320f1b3a72fd",
+        "generatedAt": "2026-12-27T08:40:31.899Z"
+      },
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/subtitles",
+      "role": "subtitles",
+      "type": "text/x-ssa",
+      "sha256": "a79f2b881ac8332853f8942039f170653045e7a356b978b95062e221b582b1de",
+      "bytes": 79689,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/subtitles.a79f2b88.ass"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/storyboard.json"
+      }
+    },
+    {
+      "id": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/video",
+      "role": "video",
+      "type": "video/mp4",
+      "sha256": "fb36bbdc2d07ea5a39bc3c46d32c6654c5868783b7b20a20e99ed13d269ff51a",
+      "bytes": 234592952,
+      "store": {
+        "tier": "drive",
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/video.fb36bbdc.mp4"
+      },
+      "provenance": {
+        "kind": "render",
+        "by": "render-longform",
+        "spec": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/storyboard.json",
+        "specSha256": "b92f189ebab3d5dc4b18cd4ca9d32c645d1d75a845d97537c87bc0f600cf8994",
+        "renderInputSha256": "1a00a27701a7c64e0a6d79bf9ef50b8a4e93fe30a6af6091b5d13826ad875845",
+        "tts": {
+          "engine": "VOICEVOX",
+          "speaker": 13,
+          "credit": "VOICEVOX:青山龍星"
+        }
+      },
+      "durationSec": 2588.2
     }
   ]
 }

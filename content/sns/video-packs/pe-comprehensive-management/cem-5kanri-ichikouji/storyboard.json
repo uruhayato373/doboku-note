@@ -1,0 +1,2290 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 17,
+      "narration": "5つの管理は、別々に覚えるだけでは答案になりません。一つの対策が、別の管理に負担を移すからです。この動画は、一つの工事でそのつながりを追います。経済性、人的資源、情報、安全、社会環境を順に見ます。",
+      "caption": "5つの管理は、別々に覚えても答案にならない",
+      "visual": {
+        "kind": "cover",
+        "heading": "5つの管理を1つの工事で",
+        "items": [
+          "技術士 総合技術監理部門"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "hook",
+      "start": 17,
+      "end": 37.2,
+      "narration": "たとえば安全対策を厚くすると、費用と作業日数が増えます。夜に作業を回せば、働く人と近所の負担が増えます。答案で問われるのは、この移り方を見て決める力です。同じ知識でも、つなぎ方を知っていると、問われた場面に合わせて使い分けられます。",
+      "caption": "点の知識を、判断の筋道に変える",
+      "visual": {
+        "kind": "compare",
+        "heading": "覚え方の違い",
+        "ngLabel": "別々に覚える",
+        "okLabel": "つなげて考える",
+        "rows": [
+          {
+            "ng": "用語の一覧",
+            "ok": "対策の波及"
+          },
+          {
+            "ng": "管理ごとの暗記",
+            "ok": "衝突と折り合い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "who",
+      "start": 37.2,
+      "end": 57.7,
+      "narration": "総合技術監理部門を初めて受ける人と、5つの管理を別々に覚えてきた人に向けて話します。画面を見なくても筋が追えるように、言葉で順に説明します。専門の分野がどれでも追えるように、身近な橋の工事を題材にします。用語は出てきた所で言い直します。",
+      "caption": "初めての人と、暗記で止まっている人へ",
+      "visual": {
+        "kind": "points",
+        "heading": "こんな人に向けて",
+        "items": [
+          "総監を初めて受ける",
+          "5つを別々に覚えた",
+          "答案につなげたい"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "map",
+      "start": 57.7,
+      "end": 78.4,
+      "narration": "順番は、総監という仕事、事例の設定、5つの管理、ぶつかる場面、答案への使い方です。最後に問いで確かめます。章ごとに分けるので、苦手な所へは目次から戻れます。急ぐ人は衝突の章から聞き始め、言葉が分からなくなったら前の章に戻っても構いません。",
+      "caption": "章は概要欄の目次から戻れます",
+      "visual": {
+        "kind": "sheet",
+        "heading": "この動画の地図",
+        "sheetTitle": "この動画の地図",
+        "rows": [
+          {
+            "label": "前半",
+            "value": "総監と事例の設定"
+          },
+          {
+            "label": "中盤",
+            "value": "5つの管理"
+          },
+          {
+            "label": "後半",
+            "value": "衝突と答案"
+          },
+          {
+            "label": "最後",
+            "value": "通しの確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 78.4,
+      "end": 98.4,
+      "narration": "第1章は、総合技術監理とは何をする仕事かです。ひとことで言うと、業務全体を見渡して、5つの管理を組み合わせる仕事です。専門の技術を深める話とは、見る向きが少し違います。何が違うのかを先に押さえておくと、後の章が聞きやすくなります。",
+      "caption": "第1章 総合技術監理とは何をする仕事か",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 総監という仕事",
+        "items": [
+          "全体を見渡して調整する"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c01-def",
+      "start": 98.4,
+      "end": 127.9,
+      "narration": "総合技術監理の監理は、監督の監と書きます。個々の管理を束ねて見る、という意味で聞いてください。俯瞰とは、高い所から全体を見ることです。一つの分野だけを最良にするのではなく、全体として一番よい形を探します。これを全体最適化と呼びます。ある対策が費用には良くても、人や環境には重い負担になることがあります。その出入りをまとめて見るのが役割です。",
+      "caption": "全体を俯瞰し、全体の最適化を図る",
+      "visual": {
+        "kind": "points",
+        "heading": "総合技術監理",
+        "items": [
+          "業務全体を俯瞰する",
+          "5つの管理を組み合わせる",
+          "全体の最適化を図る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c01-five",
+      "start": 127.9,
+      "end": 151,
+      "narration": "5つとは、経済性管理、人的資源管理、情報管理、安全管理、社会環境管理です。お金と仕事の進め方、人、情報、事故の防止、そして周りへの影響と考えると入りやすくなります。どれも現場では日常的に出てくる話です。名前が硬いだけで、中身は身近な判断の寄せ集めと考えて構いません。",
+      "caption": "経済性、人的資源、情報、安全、社会環境",
+      "visual": {
+        "kind": "points",
+        "heading": "5つの管理",
+        "items": [
+          "経済性",
+          "人的資源・情報",
+          "安全・社会環境"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c01-diff",
+      "start": 151,
+      "end": 174.8,
+      "narration": "一般の部門は、専門技術の深さを問います。総監は、管理技術の広さと、まとめる力を問います。技術として正しい提案でも、他への影響を見ていなければ評価されにくくなります。どちらが上という話ではなく、問われる向きが違います。一般の部門で合格した人ほど、この切り替えに意識が要ります。",
+      "caption": "一般部門は深さ、総監は広さと統合力",
+      "visual": {
+        "kind": "compare",
+        "heading": "一般部門との違い",
+        "ngLabel": "一般部門",
+        "okLabel": "総監部門",
+        "rows": [
+          {
+            "ng": "専門技術の深さ",
+            "ok": "管理の広さと統合力"
+          },
+          {
+            "ng": "工法が妥当か",
+            "ok": "波及まで判断する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-ex",
+      "start": 174.8,
+      "end": 198.2,
+      "narration": "たとえば橋の地震対策を提案するとします。工法が適切かで止まらず、費用、人の手配、通行規制が暮らしに与える影響まで見ます。そのうえで、何を優先するかを示します。工法の比較表に強さの数字だけが並んでいたら、総監としてはまだ半分です。誰にどんな負担が行くかの欄を足してみます。",
+      "caption": "技術の正しさの先まで考える",
+      "visual": {
+        "kind": "points",
+        "heading": "橋の耐震補強を例に",
+        "items": [
+          "費用が増える",
+          "施工の体制が要る",
+          "交通規制の影響が出る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-misread",
+      "start": 198.2,
+      "end": 221.6,
+      "narration": "ここで多い誤解は、5つの管理を全部満点にすることが総監だ、という考えです。時間もお金も人も限られます。限られた条件の中で、調整した理由を説明できることが大切です。どこかに手を厚くすれば、どこかが薄くなります。薄くなる所を知っていて、手当てを用意しているかが分かれ目です。",
+      "caption": "全部を満点にする仕事ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "よくある誤解",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "ng": "5つを全部満点に",
+            "ok": "条件の中で調整する"
+          },
+          {
+            "ng": "知識を並べる",
+            "ok": "判断の理由を示す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 221.6,
+      "end": 241.9,
+      "narration": "この章の要点です。総監は、全体を見渡して管理どうしを調整する仕事です。覚える対象は用語だけでなく、管理と管理のつながりです。この考え方を、次の章からは一つの工事に当てはめていきます。抽象的な話は、場面に置くと急に分かりやすくなります。",
+      "caption": "全体を見て、理由を示して決める",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "全体を見渡す",
+          "管理をつなぐ",
+          "理由を示して決める"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 241.9,
+      "end": 262.6,
+      "narration": "第2章では、舞台を決めます。これから使う工事は、説明のために作った架空の例です。実在の工事や、誰かの体験ではありません。舞台を一つに固定すると、5つの管理が同じ物を別の角度から見ていることが分かります。まず、橋と周りの様子から説明します。",
+      "caption": "第2章 事例は架空の橋の架け替え",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 事例の設定",
+        "items": [
+          "架空の橋の架け替え"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c02-site",
+      "start": 262.6,
+      "end": 285.4,
+      "narration": "町の中心を流れる川に、古くなった道路橋があります。点検で傷みが進んでいると分かり、架け替えることになりました。朝と夕方は、通勤や通学の人と車が集中します。橋は毎日の暮らしに組み込まれた道です。止めれば遠回りが生まれ、止めなければ工事と通行が同じ場所で重なります。",
+      "caption": "市街地の古い道路橋を架け替える",
+      "visual": {
+        "kind": "points",
+        "heading": "舞台となる橋",
+        "items": [
+          "市街地の川にかかる",
+          "古くなった道路橋",
+          "通勤と通学で使われる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c02-around",
+      "start": 285.4,
+      "end": 308.2,
+      "narration": "橋の近くには住宅と学校があり、商店の客もこの橋を通ります。川には魚などの生き物がいます。雨で水かさが増える時期は、川の中の作業に気を配る必要があります。工事の影響を受けるのは、橋を使う人だけではありません。囲いのすぐ外にいる人と自然も、条件の一部として数えます。",
+      "caption": "住宅、学校、商店、川の生き物",
+      "visual": {
+        "kind": "points",
+        "heading": "周りの条件",
+        "items": [
+          "住宅と学校が近い",
+          "商店の客も通る",
+          "川に生き物がいる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c02-role",
+      "start": 308.2,
+      "end": 331.5,
+      "narration": "あなたは、この工事全体を取りまとめる立場だとします。予算には上限があり、完成してほしい時期も決まっています。技術者にも作業員にも、余裕は多くありません。設計や施工の一部を受け持つのではなく、全体の段取りと優先順位を決める役です。だから5つの管理が全部手元に集まります。",
+      "caption": "取りまとめ役として考える",
+      "visual": {
+        "kind": "points",
+        "heading": "あなたの立場",
+        "items": [
+          "工事全体を取りまとめる",
+          "予算と期日に限りがある",
+          "人手に余裕がない"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c02-scope",
+      "start": 331.5,
+      "end": 354.1,
+      "narration": "立場を決めると、打てる手も決まります。工事の進め方は自分で決められます。通行規制や予算の変更は関係先との相談が要ります。町全体の交通政策は範囲の外です。この線を引かないと、町の政策を変えるといった、実行できない対策が並びます。答案でも同じ失敗が起こりがちです。",
+      "caption": "自分が管理できる範囲をはっきりさせる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "立場で決まる範囲",
+        "sheetTitle": "立場で決まる範囲",
+        "rows": [
+          {
+            "label": "決められる",
+            "value": "工事の進め方と体制"
+          },
+          {
+            "label": "相談が要る",
+            "value": "通行規制や予算の変更"
+          },
+          {
+            "label": "決められない",
+            "value": "町全体の交通政策"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c02-goal",
+      "start": 354.1,
+      "end": 376.3,
+      "narration": "目的も言葉にします。安全に使える橋を届けること、工事中の暮らしへの影響を抑えること、そして長く維持できる橋にすることです。迷ったときは、この目的に戻ります。目的がなければ、安いほう、早いほうに流れます。目的があれば、どちらを先に守るかを言葉で説明できます。",
+      "caption": "目的を先に言葉にしておく",
+      "visual": {
+        "kind": "points",
+        "heading": "この工事の目的",
+        "items": [
+          "安全な橋を届ける",
+          "暮らしへの影響を抑える",
+          "長く維持できる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 376.3,
+      "end": 394,
+      "narration": "ここまでで舞台が整いました。条件を先に置くのは、後で選ぶ対策に理由を持たせるためです。では、この橋を5つの管理で順番に見ていきます。最初は経済性管理です。品質、費用、工程という、工事の骨組みから始めます。",
+      "caption": "条件を決めると、判断の根拠ができる",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "架空の架け替え工事",
+          "制約は金・時間・人",
+          "立場で打ち手が変わる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 394,
+      "end": 404.6,
+      "narration": "第3章は経済性管理です。節約の話だけだと思われがちですが、橋の工事では、品質を満たしながら費用と日数を組み立てる役目です。",
+      "caption": "第3章 経済性管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 経済性管理",
+        "items": [
+          "品質・コスト・工程"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-def",
+      "start": 404.6,
+      "end": 424.9,
+      "narration": "経済性管理は、人、物、お金、情報という資源を、むだなく、目的に合うように配分して使う管理です。業務を進めるうえでの骨組みを受け持ちます。資源には限りがあるので、一つの所に多く回すと、別の所が不足します。配分を決めること自体が調整です。",
+      "caption": "資源を効率的、効果的に配分する",
+      "visual": {
+        "kind": "points",
+        "heading": "経済性管理とは",
+        "items": [
+          "人・物・金・情報を",
+          "効率よく効果的に",
+          "配分して使う"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-range",
+      "start": 424.9,
+      "end": 446.3,
+      "narration": "範囲は広く、事業の企画、品質、工程、原価、財務、設備、数を使った判断の手法の7つに分かれます。橋の工事なら、まず品質、費用、工程の3つから見ます。択一式でも、この管理には計算が混じる分野があります。ここでは計算には入らず、判断の考え方を追います。",
+      "caption": "事業企画から数理的手法まで7分野",
+      "visual": {
+        "kind": "points",
+        "heading": "扱う範囲は広い",
+        "items": [
+          "事業企画と品質",
+          "工程と原価と財務",
+          "設備と数理的手法"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-quality",
+      "start": 446.3,
+      "end": 468,
+      "narration": "品質では、橋に何が求められるかを決めます。必要な強さ、長持ちする性能、決めた形です。そして、どの段階で何を確かめ、どう記録するかまで決めておきます。品質の目標があいまいなまま費用を削ると、何を削ったのかが分からなくなります。先に合格の基準を置きます。",
+      "caption": "何ができていれば合格かを決める",
+      "visual": {
+        "kind": "points",
+        "heading": "この橋の品質",
+        "items": [
+          "必要な強さと耐久性",
+          "決めた形と出来ばえ",
+          "確かめた記録"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/quality-assurance/article.mdx"
+    },
+    {
+      "sceneId": "c03-qcqa",
+      "start": 468,
+      "end": 491.4,
+      "narration": "似た言葉を区別します。品質管理は、現場で品質を作り込む活動です。品質保証は、要求を満たしていると相手が確信できるように示す活動です。作ることと、示すことです。橋の例では、現場で締め固めや寸法を確かめるのが作り込みで、その記録を見せて説明できる状態にするのが保証の側です。",
+      "caption": "作り込む活動と、確信を与える活動",
+      "visual": {
+        "kind": "compare",
+        "heading": "品質の2つの言葉",
+        "ngLabel": "品質管理",
+        "okLabel": "品質保証",
+        "rows": [
+          {
+            "ng": "品質を作り込む",
+            "ok": "品質を示して信頼を得る"
+          },
+          {
+            "ng": "製造や施工の活動",
+            "ok": "根拠を残し説明する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/quality-assurance/article.mdx"
+    },
+    {
+      "sceneId": "c03-cost",
+      "start": 491.4,
+      "end": 513.3,
+      "narration": "費用は、造るときだけで比べません。点検、補修、最後の撤去まで含めた合計を、ライフサイクルコストと呼びます。初めが安い案が、長い目では高くつくことがあります。見積もりの欄に建設費しかないと、後の世代の負担が見えません。比べる期間をそろえることが大切です。",
+      "caption": "安く造って高くつくこともある",
+      "visual": {
+        "kind": "points",
+        "heading": "コストは一生で見る",
+        "items": [
+          "造る費用",
+          "点検と補修の費用",
+          "撤去の費用"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/lifecycle-costing-method/article.mdx"
+    },
+    {
+      "sceneId": "c03-costex",
+      "start": 513.3,
+      "end": 535.5,
+      "narration": "橋で言えば、造る費用は低いが塗り直しが多い案と、初めは高いが手入れが少ない案があります。どちらが得かは、使う年数と維持の体制まで置いて比べます。どちらが正しいと決まっているわけではありません。手入れできる人が将来いるかという、人的資源の条件も効いてきます。",
+      "caption": "建設費だけで決めない",
+      "visual": {
+        "kind": "compare",
+        "heading": "2つの案を比べる",
+        "ngLabel": "案A",
+        "okLabel": "案B",
+        "rows": [
+          {
+            "ng": "建設費が低い",
+            "ok": "建設費が高い"
+          },
+          {
+            "ng": "手入れが多い",
+            "ok": "手入れが少ない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/lifecycle-costing-method/article.mdx"
+    },
+    {
+      "sceneId": "c03-schedule",
+      "start": 535.5,
+      "end": 558.1,
+      "narration": "工程では、作業の順番と、同時に進められる作業を整理します。古い橋を撤去しないと始められない作業もあります。順番の関係を図にすると、手戻りを防ぎやすくなります。仮の橋を架ける、撤去する、新しい橋を造る。大きな順番を置いてから、その中の作業を細かく分けていきます。",
+      "caption": "順番と重なりを見える形にする",
+      "visual": {
+        "kind": "points",
+        "heading": "工程を組む",
+        "items": [
+          "作業の順番を決める",
+          "並行できる作業を探す",
+          "遅れが響く道を知る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-critical",
+      "start": 558.1,
+      "end": 580.3,
+      "narration": "作業のつながりのうち、合計の日数が一番長い道を、クリティカルパスと呼びます。ここが一日遅れると、完成も一日遅れます。短くしたいなら、まずこの道に手を打ちます。逆に、余裕のある作業に人を足しても、完成は早くなりません。お金を使う場所を選ぶ手がかりになります。",
+      "caption": "クリティカルパスが全体の期間を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "全体を決める作業の道",
+        "items": [
+          "つながりを追う",
+          "一番長い道を見る",
+          "そこに手を打つ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/pert-cpm/article.mdx"
+    },
+    {
+      "sceneId": "c03-river",
+      "start": 580.3,
+      "end": 602.7,
+      "narration": "この橋では、川の水が増える時期が工程の条件になります。川の中の作業は、水が落ち着いた時期に置きます。遅れた場合にどの作業を動かすかも、前もって考えます。自然の条件は、相手を説得して動かせるものではありません。動かせない条件を先に置き、ほかの作業を合わせます。",
+      "caption": "川の条件は工程の条件になる",
+      "visual": {
+        "kind": "points",
+        "heading": "雨の時期を織り込む",
+        "items": [
+          "川の中の作業を分ける",
+          "水が増える前に終える",
+          "遅れの逃げ道を持つ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-three",
+      "start": 602.7,
+      "end": 624.6,
+      "narration": "経済性の中でも引き合いがあります。急げば人や機械が増えて費用が上がります。費用を削れば品質が心配です。丁寧に作れば日数が延びます。内部でも調整が要るのです。だから、どれか一つを上げると言うときは、残り2つに何が起こるかを続けて言えるようにしておきます。",
+      "caption": "品質、コスト、工程は引き合う",
+      "visual": {
+        "kind": "points",
+        "heading": "3つは互いに引き合う",
+        "items": [
+          "急ぐと費用が増える",
+          "削ると品質が心配",
+          "丁寧にすると日数増"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-trap",
+      "start": 624.6,
+      "end": 646.1,
+      "narration": "答案では、用語を並べるだけでは理解が伝わりにくくなります。どの場面で、誰が、何を見て、何を決めるのか。そこまで書くと、知識が判断に変わります。橋なら、取りまとめ役が、費用の見積もりと工程表を並べて、仮の橋を使う案の是非を決める、という形になります。",
+      "caption": "誰が、何を見て、何を決めるか",
+      "visual": {
+        "kind": "compare",
+        "heading": "答案の書き方",
+        "ngLabel": "用語を並べる",
+        "okLabel": "場面につなぐ",
+        "rows": [
+          {
+            "ng": "原価を管理する",
+            "ok": "誰が何を比べるか"
+          },
+          {
+            "ng": "工程を短縮する",
+            "ok": "どの作業を組み替えるか"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 646.1,
+      "end": 666.8,
+      "narration": "要点は、経済性管理が仕事の骨組みを作ることです。ただし、費用を下げることだけを追うと、安全や周りの環境にしわ寄せが出ます。そこから次の管理へつなぎます。そして、骨組みに人を当てはめないと、計画は絵のままです。次は、人的資源管理に移ります。",
+      "caption": "ただし、経済性だけで走らせない",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "資源の配分を決める",
+          "品質・費用・工程を調整",
+          "他の管理の土台"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 666.8,
+      "end": 686.3,
+      "narration": "第4章は人的資源管理です。よくできた工程表があっても、動かす人がそろわず、意欲もなければ、工事は進みません。ここでは、必要な力をどう見積もり、どう集めて、どう育てるかを順に見ます。橋の工事の現場を思い浮かべて聞いてください。",
+      "caption": "第4章 人的資源管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 人的資源管理",
+        "items": [
+          "確保し、育て、活かす"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-def",
+      "start": 686.3,
+      "end": 707.1,
+      "narration": "人的資源管理は、組織の人を計画して確保し、活かし、育てて、組織と本人の両方が成長できるようにする管理です。頭数をそろえるだけの仕事ではありません。人は材料のように置き換えられません。疲れもすれば、意欲が落ちることもあり、学べば力が伸びます。",
+      "caption": "確保・活用・育成で、組織と個人が伸びる",
+      "visual": {
+        "kind": "points",
+        "heading": "人的資源管理とは",
+        "items": [
+          "計画して確保する",
+          "活用して育てる",
+          "組織と個人が伸びる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-range",
+      "start": 707.1,
+      "end": 728.5,
+      "narration": "分野は4つです。人の行動と組織、労働の法律と労務の管理、人材の活用の計画、そして人材の開発です。この橋の工事にも、4つとも関わってきます。名前は難しそうですが、誰に何を任せ、どう働いてもらい、どう伸ばすか、という問いに分かれていると考えられます。",
+      "caption": "行動と組織、法律と労務、活用、開発",
+      "visual": {
+        "kind": "sheet",
+        "heading": "4つの分野",
+        "sheetTitle": "4つの分野",
+        "rows": [
+          {
+            "label": "組織と行動",
+            "value": "動機づけと指導"
+          },
+          {
+            "label": "労働の法律",
+            "value": "労働時間と健康"
+          },
+          {
+            "label": "人材の活用",
+            "value": "配置と仕事の設計"
+          },
+          {
+            "label": "人材の開発",
+            "value": "評価と教育"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-need",
+      "start": 728.5,
+      "end": 750,
+      "narration": "最初に、どんな力がいつ必要かを書き出します。川の中の作業、古い橋の撤去、住民への説明。必要な力と手元の人を並べると、足りない所が見えてきます。人数が足りていても、水の中の作業を指揮できる人がいなければ、計画は止まります。数と能力は別々に確かめます。",
+      "caption": "誰が何をできる必要があるか",
+      "visual": {
+        "kind": "points",
+        "heading": "まず必要な力を書き出す",
+        "items": [
+          "川の中の作業",
+          "古い橋の撤去",
+          "住民との対話"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-secure",
+      "start": 750,
+      "end": 771.4,
+      "narration": "足りないときの手は、協力会社に頼む、社内の配置を替える、育てる、の3つが考えられます。頼めば早い代わりに費用がかかり、育てるには時間がかかります。どれを選ぶかは、必要になる時期と、その力を今後も使うかどうかで変わります。一回きりか、続くのかです。",
+      "caption": "集める、動かす、育てる",
+      "visual": {
+        "kind": "points",
+        "heading": "足りない力の埋め方",
+        "items": [
+          "協力会社に依頼する",
+          "配置を組み替える",
+          "時間をかけて育てる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-ojt",
+      "start": 771.4,
+      "end": 794.8,
+      "narration": "教育は大きく2つです。仕事をしながら教わる訓練をオージェーティー、職場を離れた研修をオフジェーティーと呼びます。片方に偏らず、往復させると身につきやすくなります。橋の撤去なら、手順の意味を研修で学んでから、経験のある人のそばで作業する、といった組み合わせが考えられます。",
+      "caption": "OJTとOFF-JTは補い合う",
+      "visual": {
+        "kind": "compare",
+        "heading": "2つの教育訓練",
+        "ngLabel": "職場内で学ぶ",
+        "okLabel": "職場を離れて学ぶ",
+        "rows": [
+          {
+            "ng": "実務を通じて教わる",
+            "ok": "講習や研修で学ぶ"
+          },
+          {
+            "ng": "現場の勘どころ",
+            "ok": "体系的な知識"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/ojt-off-jt/article.mdx"
+    },
+    {
+      "sceneId": "c04-tacit",
+      "start": 794.8,
+      "end": 817,
+      "narration": "経験のある人の頭の中にある勘は、そのままでは伝わりません。どこを見て判断したかを聞き取り、手順や写真に残します。言葉にできた知識を、形式知と呼びます。この工事で得た経験も、次の架け替えでは大切な財産です。引き継ぎを工事の終わりにまとめると、抜けが増えます。",
+      "caption": "暗黙知を、伝わる形にする",
+      "visual": {
+        "kind": "points",
+        "heading": "熟練の技を残す",
+        "items": [
+          "判断の理由を聞き取る",
+          "写真や手順に残す",
+          "若手が現場で試す"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-law",
+      "start": 817,
+      "end": 838.9,
+      "narration": "工期が迫っても、労働の法律は守る条件です。休みを削って進めれば、疲れから判断の誤りが増えます。健康の確認や、相談できる窓口も、工程と一緒に考えます。守れない計画を立ててしまうと、後で人を足すか、期日を動かすしかありません。最初の見積もりの問題なのです。",
+      "caption": "急いでいても、法律と健康は条件",
+      "visual": {
+        "kind": "points",
+        "heading": "働く時間と健康",
+        "items": [
+          "労働時間の上限を守る",
+          "休みと健康の確認",
+          "急ぎを理由にしない"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c04-motive",
+      "start": 838.9,
+      "end": 863,
+      "narration": "意欲を支えるのは、役割がはっきりしていること、成長を感じられること、そして話しやすさです。ミスや疑問を口にしても責められないと思える状態を、心理的安全性と呼びます。親しさやぬるさのことではありません。高い目標と組み合わせると、遠慮なく指摘し合いながら成果を目指す現場になります。",
+      "caption": "心理的安全性は、異論を言える状態",
+      "visual": {
+        "kind": "points",
+        "heading": "やる気と話しやすさ",
+        "items": [
+          "役割と目標を示す",
+          "成長を感じられる",
+          "不安を口にできる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/psychological-safety/article.mdx"
+    },
+    {
+      "sceneId": "c04-voice",
+      "start": 863,
+      "end": 885.2,
+      "narration": "撤去の途中で、若手が何かおかしいと感じたとします。言い出せる現場なら、早いうちに確かめられます。話しやすさは、人の問題にとどまらず、安全と品質にも効きます。取りまとめ役にできるのは、指摘した人に礼を言うことや、朝の打ち合わせで疑問を聞く時間を作ることです。",
+      "caption": "言える空気は、安全と品質にも効く",
+      "visual": {
+        "kind": "compare",
+        "heading": "現場の一言",
+        "ngLabel": "言えない現場",
+        "okLabel": "言える現場",
+        "rows": [
+          {
+            "ng": "おかしくても黙る",
+            "ok": "その場で声が出る"
+          },
+          {
+            "ng": "後で手戻り",
+            "ok": "早く直せる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/psychological-safety/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 885.2,
+      "end": 904.1,
+      "narration": "要点は、必要な力を見える形にし、集め方と育て方を選ぶことです。人に無理をさせる計画は、費用の問題と事故の問題を後から呼び込みます。人がそろったら、次は、その人たちが同じ事実を見て動けるかどうかです。情報管理へ進みます。",
+      "caption": "人の体制は、他の管理を支える",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "必要な力を書き出す",
+          "集め方と育て方を選ぶ",
+          "時間と健康は条件"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 904.1,
+      "end": 923.7,
+      "narration": "第5章は情報管理です。情報は、他の4つの管理が判断するときの材料です。言わば体の神経のような役割を持っています。古い図面を見ている人と、新しい図面を見ている人がいる現場を想像してください。それだけで手戻りと事故の種になります。",
+      "caption": "第5章 情報管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 情報管理",
+        "items": [
+          "集める・伝える・守る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-def",
+      "start": 923.7,
+      "end": 948.5,
+      "narration": "情報管理は、業務で使う情報を集め、分析し、伝え、守る管理です。分野は、情報の分析と活用、コミュニケーション、知的財産と個人情報、情報通信の技術、情報セキュリティの5つです。活用と保護は、どちらか片方ではありません。使えなければ意味がなく、漏れれば信頼を失います。両方を一緒に設計します。",
+      "caption": "活用と保護の両方を扱う",
+      "visual": {
+        "kind": "points",
+        "heading": "情報管理とは",
+        "items": [
+          "収集して分析する",
+          "必要な人に伝える",
+          "守りながら活かす"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-collect",
+      "start": 948.5,
+      "end": 971.6,
+      "narration": "まず、何の判断に使うかを決めて集めます。地盤と川の状態、作業の進み具合、近所から寄せられた声。使い道のない情報を増やすと、整理の手間だけが残ります。地盤の情報は設計の判断に、進み具合は工程の手当てに、住民の声は作業の時間帯の見直しに、というように使い道が決まります。",
+      "caption": "目的から逆算して集める",
+      "visual": {
+        "kind": "points",
+        "heading": "この橋で集める情報",
+        "items": [
+          "地盤と川の状態",
+          "工事の進み具合",
+          "住民からの声"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-share",
+      "start": 971.6,
+      "end": 993.7,
+      "narration": "共有は、送り手、受け手、経路の3つで考えます。作業員には今日の危険、発注する側には変更点、住民には通行の案内。相手が違えば、言葉も手段も変わります。難しい専門の言葉を並べた案内は、住民には届きません。いつ、どこが、どう変わるのかを、短くはっきり伝えます。",
+      "caption": "相手ごとに、内容と手段を変える",
+      "visual": {
+        "kind": "sheet",
+        "heading": "誰に何を伝えるか",
+        "sheetTitle": "誰に何を伝えるか",
+        "rows": [
+          {
+            "label": "作業員",
+            "value": "その日の危険と手順"
+          },
+          {
+            "label": "発注する側",
+            "value": "進み具合と変更"
+          },
+          {
+            "label": "住民",
+            "value": "時間帯と通行の案内"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-urgent",
+      "start": 993.7,
+      "end": 1014.9,
+      "narration": "大雨で川の水が急に増えた、という場面を考えます。誰が最初に誰へ知らせるか。電話が通じないときはどうするか。非常時の流れは、落ち着いているうちに決めます。連絡先の一覧を作るだけでは足りません。実際に連絡がつくかを試し、担当が交代したら更新します。",
+      "caption": "非常時の伝達は、平時に決める",
+      "visual": {
+        "kind": "points",
+        "heading": "緊急のときの流れ",
+        "items": [
+          "最初に知らせる先",
+          "代わりの連絡手段",
+          "誰が発表するか"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-record",
+      "start": 1014.9,
+      "end": 1040.1,
+      "narration": "記録は置き場を決め、全員が同じ最新の版、つまり同じ新しさの図面を見るようにします。古い図面で作業すると手戻りが起きます。変えた理由も残します。完成後の点検や補修で、次の担当者が読む材料になります。紙でも電子でも、どれが最新かが一目で分かることが肝心です。誰が更新してよいかも決めておきます。",
+      "caption": "古い図面で作業しないために",
+      "visual": {
+        "kind": "points",
+        "heading": "記録は一か所に",
+        "items": [
+          "図面の版をそろえる",
+          "変更の理由を残す",
+          "後の点検に引き継ぐ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-cia",
+      "start": 1040.1,
+      "end": 1060.6,
+      "narration": "情報の安全は、3つの性質で考えます。許可された人だけが見られる機密性。正しく、書き換えられていない完全性。必要なときに使える可用性です。現場の図面で言えば、部外者に見せない、勝手に書き換えられない、朝の作業前に開ける、の3つになります。",
+      "caption": "機密性、完全性、可用性",
+      "visual": {
+        "kind": "sheet",
+        "heading": "守る3つの性質",
+        "sheetTitle": "守る3つの性質",
+        "rows": [
+          {
+            "label": "機密性",
+            "value": "許可された人だけ"
+          },
+          {
+            "label": "完全性",
+            "value": "正確で改ざんがない"
+          },
+          {
+            "label": "可用性",
+            "value": "必要なときに使える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/confidentiality/article.mdx"
+    },
+    {
+      "sceneId": "c05-ciatrade",
+      "start": 1060.6,
+      "end": 1082.8,
+      "narration": "3つは引き合うことがあります。閲覧を厳しくすると、現場で必要な図面がすぐ開けなくなります。役割ごとの権限と、非常時の手順を組み合わせて、つり合いを取ります。守りを強くした結果、写しが勝手に出回るようになっては逆効果です。現場で実際に続けられる形を選びます。",
+      "caption": "守りと使いやすさも引き合う",
+      "visual": {
+        "kind": "compare",
+        "heading": "守りすぎの影響",
+        "ngLabel": "締めすぎる",
+        "okLabel": "つり合わせる",
+        "rows": [
+          {
+            "ng": "現場で図面が開けない",
+            "ok": "役割ごとに権限"
+          },
+          {
+            "ng": "確認が遅れる",
+            "ok": "非常時の手順を用意"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/confidentiality/article.mdx"
+    },
+    {
+      "sceneId": "c05-personal",
+      "start": 1082.8,
+      "end": 1103.8,
+      "narration": "住民の連絡先、作業員の健康の記録、現場の映像に映る人。これらは個人の情報です。何のために集め、誰が見て、いつ消すのかを決めてから扱います。カメラは安全確認の道具ですが、通る人から見れば撮られる側です。設置の目的を知らせる配慮も必要になります。",
+      "caption": "集めるなら目的と扱いを決める",
+      "visual": {
+        "kind": "points",
+        "heading": "個人の情報に注意",
+        "items": [
+          "住民の連絡先",
+          "作業員の健康の記録",
+          "映像に映る通行人"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-misread",
+      "start": 1103.8,
+      "end": 1124.5,
+      "narration": "便利な道具を入れれば情報管理ができる、というのは誤解です。データを誰が見て、どの値で何を決めるのかまで決めて、初めて役に立ちます。値が基準を超えたのに、誰も気づかない、気づいても動けない、という状態では、機器がないのとあまり変わりません。",
+      "caption": "道具を入れることが目的ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "情報管理の誤解",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "ng": "機器を入れれば終わり",
+            "ok": "使う判断まで設計"
+          },
+          {
+            "ng": "多く集めるほど良い",
+            "ok": "目的に絞る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1124.5,
+      "end": 1138.8,
+      "narration": "要点は3つです。使い道から逆算して集め、相手に合わせて伝え、守りと使いやすさをつり合わせる。次は、事故を防ぐ管理に進みます。働く人と通る人の体を守る、安全管理です。",
+      "caption": "情報は、他の4つの判断材料",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "使い道から集める",
+          "相手に合わせて伝える",
+          "守りと使いやすさ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1138.8,
+      "end": 1156.7,
+      "narration": "第6章は安全管理です。働く人だけでなく、橋の近くを通る人や、地域と組織を守る仕組みを扱います。橋の架け替えでは、高い所や水の上の作業があり、すぐそばを人が通ります。危険をどう見つけるかから順に見ていきます。",
+      "caption": "第6章 安全管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 安全管理",
+        "items": [
+          "リスクを見つけて下げる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-def",
+      "start": 1156.7,
+      "end": 1177.7,
+      "narration": "安全管理は、事故や災害、健康の被害を前もって防ぎ、起きてしまったときは被害を最小にする管理です。防ぐ備えと、起きた後の備えの両方が必要です。防ぐだけを考えていると、起きた瞬間に誰も動けません。起こさない備えと、起きた後の備えを一対で考えます。",
+      "caption": "防ぐことと、被害を小さくすること",
+      "visual": {
+        "kind": "points",
+        "heading": "安全管理とは",
+        "items": [
+          "事故を未然に防ぐ",
+          "健康の被害を防ぐ",
+          "起きたら小さくする"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-process",
+      "start": 1177.7,
+      "end": 1201.1,
+      "narration": "リスクは順番に扱います。まず危険を洗い出し、次に起こりやすさと影響の大きさを見積もり、基準と比べて許せるかを判断します。この3段階をリスクアセスメントと呼びます。順番を飛ばして、思いついた対策から始めると、目立つ危険ばかりに手をかけ、大きな危険を見落とすことがあります。",
+      "caption": "特定、分析、評価の3段階",
+      "visual": {
+        "kind": "sheet",
+        "heading": "リスクを扱う順",
+        "sheetTitle": "リスクを扱う順",
+        "rows": [
+          {
+            "label": "特定",
+            "value": "危険を洗い出す"
+          },
+          {
+            "label": "分析",
+            "value": "起こりやすさと影響"
+          },
+          {
+            "label": "評価",
+            "value": "許せるか基準と比較"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/risk-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-list",
+      "start": 1201.1,
+      "end": 1221.1,
+      "narration": "この橋なら、古い部材を外すときの落下、川の増水、狭くなった道での通行人と車の接触などが挙がります。働く人と、第三者の両方を見るのが要点です。洗い出しは、担当者一人の机の上では不十分です。現場の人、通行の実情を知る人の声も集めます。",
+      "caption": "作業員、通行人、川の条件を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "この橋の危険の例",
+        "items": [
+          "撤去中の部材の落下",
+          "増水による被害",
+          "通行人と車の接触"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-matrix",
+      "start": 1221.1,
+      "end": 1243,
+      "narration": "危険は、起こりやすさと影響の大きさの2つの軸で並べます。まれでも重大な事故は後回しにできません。軽くても何度も起きるものは、日々の対策で減らします。順位を付けるのは、手間と費用に限りがあるからです。どこから手を付けるかの理由を、この2軸で説明できます。",
+      "caption": "起こりやすさと影響の2軸で考える",
+      "visual": {
+        "kind": "compare",
+        "heading": "並べ方の例",
+        "ngLabel": "起こりやすいが軽い",
+        "okLabel": "まれだが重い",
+        "rows": [
+          {
+            "ng": "小さなつまずき",
+            "ok": "部材の落下"
+          },
+          {
+            "ng": "日々の対策",
+            "ok": "先に備えを固める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/risk-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-order",
+      "start": 1243,
+      "end": 1270.9,
+      "narration": "対策は順番が大切です。まず危険そのものを無くせないかを考えます。次に設備の仕組みで守り、残る危険は手順と訓練で管理し、最後に保護具で備えます。注意を呼びかけるだけにしないことです。撤去する部材の下に人が入らない順番と立入禁止を決めるのは、手順で守る対策です。注意の看板を足す前に、この上の段で打てる手がないかを確かめます。",
+      "caption": "まず危険を除き、残りを仕組みと人で",
+      "visual": {
+        "kind": "sheet",
+        "heading": "対策を考える順",
+        "sheetTitle": "対策を考える順",
+        "rows": [
+          {
+            "label": "1",
+            "value": "危険そのものを除く"
+          },
+          {
+            "label": "2",
+            "value": "設備の仕組みで守る"
+          },
+          {
+            "label": "3",
+            "value": "手順・訓練・保護具"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-failsafe",
+      "start": 1270.9,
+      "end": 1294.9,
+      "narration": "機械や設備が故障しても安全な側に動く設計を、フェールセーフと呼びます。止まるのが安全な設備もあれば、止まると危ないので代わりが働くようにする設備もあります。鉄道の信号機が、故障したときに赤の停止を示すのが分かりやすい例です。壊れないことを祈るのではなく、壊れた後を設計します。",
+      "caption": "フェールセーフという考え方",
+      "visual": {
+        "kind": "points",
+        "heading": "故障しても安全側へ",
+        "items": [
+          "故障は起こると考える",
+          "壊れたら安全な側に",
+          "停止か代替かを選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/fail-safe/article.mdx"
+    },
+    {
+      "sceneId": "c06-alarp",
+      "start": 1294.9,
+      "end": 1318.5,
+      "narration": "危険を全くのゼロにするのは現実的ではありません。合理的に実行できる限り低くする考え方を、アラープの原則と呼びます。どうしても受け入れられない危険は、活動を止めます。危険が十分に小さい領域でも、何もしなくてよいわけではありません。対策を保ち、状況が変わらないかを見直します。",
+      "caption": "合理的に実行できる限り低くする",
+      "visual": {
+        "kind": "sheet",
+        "heading": "アラープの3つの領域",
+        "sheetTitle": "アラープの3つの領域",
+        "rows": [
+          {
+            "label": "許容できない",
+            "value": "中止か禁止"
+          },
+          {
+            "label": "中間の領域",
+            "value": "合理的な限り下げる"
+          },
+          {
+            "label": "広く受け入れられる",
+            "value": "対策を保ち監視"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/alarp-principle/article.mdx"
+    },
+    {
+      "sceneId": "c06-alarp2",
+      "start": 1318.5,
+      "end": 1340.4,
+      "narration": "中間の領域では、費用や手間が効果に比べて著しく不釣り合いでない限り、対策をとります。少し費用が高いという理由だけでは、見送る根拠になりません。橋なら、通行人の上に物が落ちる恐れに対して、防護の設備を省く理由が費用だけでは足りない、ということになります。",
+      "caption": "お金がかかる、だけでは断れない",
+      "visual": {
+        "kind": "points",
+        "heading": "中間の領域の考え方",
+        "items": [
+          "費用と効果を比べる",
+          "著しく不釣合でなければ",
+          "対策を実施する"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/alarp-principle/article.mdx"
+    },
+    {
+      "sceneId": "c06-daily",
+      "start": 1340.4,
+      "end": 1363,
+      "narration": "毎日の活動も欠かせません。作業前の打ち合わせ、どこが危ないかを皆で考える訓練、事故にならずに済んだ出来事の共有です。気づいたことを次の手順に反映します。小さな出来事を報告した人が責められると、次から報告が消えます。第4章の話しやすさと、ここはつながっています。",
+      "caption": "現場の活動で危険に気づく",
+      "visual": {
+        "kind": "points",
+        "heading": "日々の予防活動",
+        "items": [
+          "作業前の打ち合わせ",
+          "危険を予知する訓練",
+          "ヒヤリとした経験の共有"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-crisis",
+      "start": 1363,
+      "end": 1387,
+      "narration": "大きな災害では、平時と同じ決め方では間に合いません。どの状態で作業をやめるか、誰が決めるか、仕事をどう続けるかを用意します。続けるための計画は、事業継続計画と呼びます。作業をやめる基準は、空を見てから相談していては遅くなります。水位や予報を目安にして、前もって決めておきます。",
+      "caption": "平時と非常時は、決め方が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "想定を超える事態",
+        "items": [
+          "中止を決める基準",
+          "避難と立入禁止",
+          "続けるための計画"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1387,
+      "end": 1402.5,
+      "narration": "要点は、危険を洗い出して優先順位をつけ、根本から下げることです。それでも残る危険は消えたことにせず、監視して見直します。安全の話は、橋の外側にも広がります。次は社会環境管理です。",
+      "caption": "残る危険は、監視して見直す",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "洗い出して比べる",
+          "除く、守る、補う",
+          "残る危険を見続ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1402.5,
+      "end": 1420.9,
+      "narration": "第7章は社会環境管理です。工事の囲いの外にいる人や自然、そして将来の世代への影響に目を向けます。工事は町の中で行われます。どれほど良い橋でも、造る途中の暮らしや自然を大きく傷つければ、受け入れられにくくなります。",
+      "caption": "第7章 社会環境管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 社会環境管理",
+        "items": [
+          "地球・地域・社会への影響"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-def",
+      "start": 1420.9,
+      "end": 1444.2,
+      "narration": "社会環境管理は、事業が地球や地域や社会に与える影響を調べ、減らし、補って、長く続けられる状態を保つ管理です。お願いされたら対応する、という受け身の仕事ではありません。苦情が出てから音の対策を考えると、打てる手は少なくなります。計画の段階で影響を見積もることが大切です。",
+      "caption": "影響を評価し、減らし、補う",
+      "visual": {
+        "kind": "points",
+        "heading": "社会環境管理とは",
+        "items": [
+          "影響を評価する",
+          "低減し、補う",
+          "持続可能性を保つ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-range",
+      "start": 1444.2,
+      "end": 1464.9,
+      "narration": "分野は、地球規模の問題、地域の問題、環境を守る基本の原則、組織の社会的な責任の4つです。橋の工事では、地域の問題が最初に目に入ります。橋の材料づくりで出る温室効果ガスは、地球規模の話にもつながります。身近な影響と大きな影響の両方を見ます。",
+      "caption": "地球、地域、原則、組織の責任",
+      "visual": {
+        "kind": "points",
+        "heading": "4つの分野",
+        "items": [
+          "地球規模の環境問題",
+          "地域の環境問題",
+          "保全の原則と社会的責任"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-local",
+      "start": 1464.9,
+      "end": 1484.7,
+      "narration": "影響は、誰に、何が、いつ起きるかで整理します。撤去の音と振動は住宅と学校へ、川の濁りは生き物へ、通行の規制は通学と商店の客へ届きます。同じ音でも、授業の時間の学校と、昼間は留守の家とでは重さが違います。時間帯まで分けて考えます。",
+      "caption": "誰に、何が、いつ影響するか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "この橋の影響",
+        "sheetTitle": "この橋の影響",
+        "rows": [
+          {
+            "label": "音と振動",
+            "value": "住宅と学校"
+          },
+          {
+            "label": "水の濁り",
+            "value": "川の生き物"
+          },
+          {
+            "label": "通行の規制",
+            "value": "通学と商店"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-mitigate",
+      "start": 1484.7,
+      "end": 1509.2,
+      "narration": "対策は、避ける、小さくする、代わりを用意する、埋め合わせる、の順で考えます。これをミティゲーションの階層と呼びます。最初から、お金などで埋め合わせて終わりにしないのが要点です。後の手段ほど、影響そのものは残っています。だから、まず避けられないかを問い、無理な分だけ次の段へ進みます。",
+      "caption": "回避、低減、代替、補償の順",
+      "visual": {
+        "kind": "sheet",
+        "heading": "対策を考える順",
+        "sheetTitle": "対策を考える順",
+        "rows": [
+          {
+            "label": "回避",
+            "value": "影響を出さない"
+          },
+          {
+            "label": "低減",
+            "value": "小さくする"
+          },
+          {
+            "label": "代替",
+            "value": "別の形で置き換える"
+          },
+          {
+            "label": "補償",
+            "value": "残る分を埋め合わせる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c07-mitex",
+      "start": 1509.2,
+      "end": 1531.3,
+      "narration": "たとえば生き物の繁殖の時期に川の中の作業を避けるのが回避です。音の小さい機械を使うのは低減。通れなくなる歩道の代わりを用意するのは、代替の考え方です。生き物の調査をしてから作業の時期を決めるので、工程の組み方も変わります。経済性の章の話とつながる所です。",
+      "caption": "順に当てると、案が具体的になる",
+      "visual": {
+        "kind": "points",
+        "heading": "橋に当てはめる",
+        "items": [
+          "繁殖期の作業を避ける",
+          "低騒音の機械を使う",
+          "仮の歩道を確保する"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c07-principle",
+      "start": 1531.3,
+      "end": 1556.3,
+      "narration": "似た原則を区別します。起こる影響が分かっていて前もって防ぐのが未然防止です。因果関係が十分に証明されていなくても、深刻で取り返せないおそれがあれば手を打つのが予防原則です。橋の撤去の騒音は、起こることが分かっているので前もって防ぎます。影響が読み切れない新しい材料は、慎重さが問われます。",
+      "caption": "分かっている影響と、不確かな影響",
+      "visual": {
+        "kind": "compare",
+        "heading": "2つの原則",
+        "ngLabel": "未然防止",
+        "okLabel": "予防原則",
+        "rows": [
+          {
+            "ng": "影響が分かっている",
+            "ok": "因果関係が未解明"
+          },
+          {
+            "ng": "前もって防ぐ",
+            "ok": "深刻なら先に手を打つ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/precautionary-principle/article.mdx"
+    },
+    {
+      "sceneId": "c07-lca",
+      "start": 1556.3,
+      "end": 1578.4,
+      "narration": "環境への負荷も、造る瞬間だけでは測れません。材料づくりから使用、撤去と処分まで通して評価する手法を、ライフサイクルアセスメントと呼びます。ある段階で負荷を減らしても、別の段階で増えることがあります。全体の合計で比べるという点は、費用の考え方と似ています。",
+      "caption": "ライフサイクルアセスメント",
+      "visual": {
+        "kind": "points",
+        "heading": "一生の環境負荷",
+        "items": [
+          "材料をつくる段階",
+          "造って使う段階",
+          "壊して処分する段階"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-circle",
+      "start": 1578.4,
+      "end": 1602.2,
+      "narration": "古い橋を壊すと、コンクリートや鋼の材料が出ます。分けて取り出し、再び使えるものは資源に回します。残りは法律に沿って処理します。行き先まで決めて、初めて計画になります。分別の場所や運搬の車も必要になるので、狭い現場では工程と安全の調整が出てきます。ここでも管理はつながります。",
+      "caption": "撤去で出る物の行き先まで決める",
+      "visual": {
+        "kind": "points",
+        "heading": "古い橋の材料",
+        "items": [
+          "分けて取り出す",
+          "再び資源にする",
+          "廃棄物は法に沿って処理"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c07-consent",
+      "start": 1602.2,
+      "end": 1623.7,
+      "narration": "合意は、工事の直前に説明して終わりではありません。早い段階で案をいくつか示し、費用や影響を比べて見せます。いただいた意見をどう扱ったかも返します。全員が賛成することを約束するのではありません。何を比べ、なぜその案にしたのかが見える状態を目指します。",
+      "caption": "決まった後の説明会だけにしない",
+      "visual": {
+        "kind": "points",
+        "heading": "合意をつくる",
+        "items": [
+          "早い段階で説明する",
+          "複数の案を示す",
+          "意見の反映を返す"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1623.7,
+      "end": 1639.5,
+      "narration": "要点は、影響を受ける人と自然を先に見ること、回避から順に対策を考えること、早くから対話することです。これで5つの管理がそろいました。ここからは、この5つを同じ橋の上でぶつけてみます。",
+      "caption": "影響を早く見て、早く話す",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "誰に何が起きるか",
+          "回避から順に考える",
+          "早く開いて対話する"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1639.5,
+      "end": 1657.7,
+      "narration": "第8章が、この動画の中心です。5つの管理を同じ橋の上に置いて、ぶつかる場面を3つ考えます。知識を並べる段階から、選んで理由を言う段階へ進みます。正解が一つに決まる話ではないので、理由の付け方に注目してください。",
+      "caption": "第8章 ぶつかる場面と折り合いのつけ方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 5つがぶつかる",
+        "items": [
+          "3つの場面で折り合う"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-how",
+      "start": 1657.7,
+      "end": 1679.6,
+      "narration": "手順は4つにまとめます。何と何がぶつかるかを言う。譲れない条件を先に決める。案を同じ軸で比べる。選んだ後に残る危険を見張る。これは動画用の整理です。順番が大切です。条件を決める前に案を比べると、安い案や早い案に条件のほうを合わせてしまいがちになります。",
+      "caption": "衝突、条件、比較、監視の順",
+      "visual": {
+        "kind": "sheet",
+        "heading": "折り合いの4つの手順",
+        "sheetTitle": "折り合いの4つの手順",
+        "rows": [
+          {
+            "label": "1",
+            "value": "何と何が衝突するか"
+          },
+          {
+            "label": "2",
+            "value": "譲れない条件を決める"
+          },
+          {
+            "label": "3",
+            "value": "案を同じ軸で比べる"
+          },
+          {
+            "label": "4",
+            "value": "残る危険を見張る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1679.6,
+      "end": 1702.9,
+      "narration": "場面の1つ目です。橋を全面的に止めて一気に架け替えるか、車や人を通しながら、仮の橋や片側ずつの施工で段階的に進めるか。皆さんなら、何を先に確かめますか。どちらにも長所があります。ここで好みで選ばず、4つの手順に沿って考えていきます。まず、衝突している中身をほどきます。",
+      "caption": "場面1　止めるか、通しながら造るか",
+      "visual": {
+        "kind": "points",
+        "heading": "場面1　通行をどうするか",
+        "items": [
+          "全面通行止めで造る",
+          "通しながら段階的に造る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 1702.9,
+      "end": 1726,
+      "narration": "全面通行止めは、作業が進めやすい代わりに、通学路と商店に遠回りの負担がかかります。通しながら造る案は暮らしを守れますが、日数と費用が増え、作業のすぐ脇を人が通ります。暮らしを守る代わりに、費用と危険の近さを引き受ける。その交換を、はっきり言葉にすることが出発点です。",
+      "caption": "どちらの案にも負担がある",
+      "visual": {
+        "kind": "compare",
+        "heading": "2つの案の負担",
+        "ngLabel": "全面通行止め",
+        "okLabel": "通しながら段階施工",
+        "rows": [
+          {
+            "ng": "迂回の負担が大きい",
+            "ok": "工期と費用が増える"
+          },
+          {
+            "ng": "作業場所が広い",
+            "ok": "第三者と接する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 1726,
+      "end": 1754.8,
+      "narration": "ここでは、経済性、安全、社会環境がぶつかっています。さらに、監視の情報を共有する仕組みと、判断できる技術者も要ります。結局、5つ全部が顔を出すのです。古い橋を片側ずつ使いながら通すなら、その状態を見守る必要が生まれます。仮の橋を使う場合は、仮の橋の点検と出入り口の安全が条件です。見守る人と仕組みがなければ、その案は成り立ちません。",
+      "caption": "中心は3つ、残る2つも関わる",
+      "visual": {
+        "kind": "points",
+        "heading": "衝突する管理",
+        "items": [
+          "経済性　工期と費用",
+          "安全　第三者の被害",
+          "社会環境　迂回の負担",
+          "情報・人的資源　監視と技術者"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a4",
+      "start": 1754.8,
+      "end": 1776.7,
+      "narration": "先に安全の最低条件を固定します。通行を続けてよい状態は何か。どの値を超えたら止めるか。誰が確かめるか。条件を満たせない案は、安くても選びません。安全が第一、と言うだけでは条件になりません。何を測り、どうなったら止めるのかまで決めて、初めて線が引けます。",
+      "caption": "安全の最低条件を先に固定する",
+      "visual": {
+        "kind": "points",
+        "heading": "先に決める条件",
+        "items": [
+          "通行を許せる状態",
+          "中止に切り替える値",
+          "確認する担当者"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a5",
+      "start": 1776.7,
+      "end": 1799.3,
+      "narration": "条件を満たす案どうしを比べます。仮の施設まで含めた費用と日数、人と作業の離し方、遠回りの影響、監視できる人数。同じ物差しで並べると、理由が説明できます。片方の案だけ費用を細かく数え、もう片方は印象で語る、という比べ方は避けます。同じ軸を使うから公平になります。",
+      "caption": "費用、安全、暮らし、体制の軸で",
+      "visual": {
+        "kind": "sheet",
+        "heading": "同じ軸で比べる",
+        "sheetTitle": "同じ軸で比べる",
+        "rows": [
+          {
+            "label": "費用と工期",
+            "value": "仮の施設を含む"
+          },
+          {
+            "label": "安全",
+            "value": "第三者との離隔"
+          },
+          {
+            "label": "暮らし",
+            "value": "迂回と店への影響"
+          },
+          {
+            "label": "体制",
+            "value": "監視できる人"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-a6",
+      "start": 1799.3,
+      "end": 1829.5,
+      "narration": "この例で段階施工を選ぶなら、歩行者の通路を作業から分けます。通行に使う古い橋の状態を測り続け、基準を超えたら通行止めに切り替える。切り替えの手順まで決めて、折り合いになります。逆に、古い橋の傷みがひどく通行に使えないと分かれば、仮の橋の案で条件を満たせるかを確かめます。どの通し方でも満たせなければ、全面通行止めを選び、迂回の手当てに力を注ぎます。",
+      "caption": "選んで終わりにしない",
+      "visual": {
+        "kind": "points",
+        "heading": "選んだ後にすること",
+        "items": [
+          "歩行者の通路を分ける",
+          "状態を測り続ける",
+          "超えたら通行止め"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-b1",
+      "start": 1829.5,
+      "end": 1850.2,
+      "narration": "2つ目の場面です。雨が続き、作業が遅れました。完成の時期を守るために、夜の作業を増やす案が出ます。費用を足せば解決するでしょうか。期日には、町の人との約束という重みもあります。一方で、夜に働けば別の所に負担が移ります。移る先を確かめます。",
+      "caption": "場面2　夜間作業を増やすか",
+      "visual": {
+        "kind": "points",
+        "heading": "場面2　遅れを取り戻す",
+        "items": [
+          "増水で作業が遅れた",
+          "夜間作業で取り戻すか"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-b2",
+      "start": 1850.2,
+      "end": 1872.3,
+      "narration": "夜に作業を移すと、働く人は疲れ、見落としが起きやすくなります。近所には夜の音と光が届きます。割増の賃金もかかります。工程の問題が、他の管理へ移るのです。疲れた人が暗い所で作業すると、事故の危険が重なります。費用を足せば消える問題ではないことに気づきます。",
+      "caption": "工程の問題が、人と地域の問題になる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "夜間作業が移す負担",
+        "sheetTitle": "夜間作業が移す負担",
+        "rows": [
+          {
+            "label": "働く人",
+            "value": "疲れと生活の乱れ"
+          },
+          {
+            "label": "安全",
+            "value": "見落としの増加"
+          },
+          {
+            "label": "住民",
+            "value": "夜の音と光"
+          },
+          {
+            "label": "費用",
+            "value": "割増と追加の手配"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-b3",
+      "start": 1872.3,
+      "end": 1893.5,
+      "narration": "条件は、労働時間の法律を守ること、勤務と勤務の間に休息をとること、住民と約束した音の扱いを守ること。休みの間隔を確保する仕組みを、勤務間インターバルと呼びます。急ぐときほど、この条件を削る誘惑が出ます。最初に固定しておけば、案の段階で外せます。",
+      "caption": "法律と休息と地域の約束は条件",
+      "visual": {
+        "kind": "points",
+        "heading": "譲れない条件",
+        "items": [
+          "労働時間の法律",
+          "休息をとる間隔",
+          "夜の音の約束"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-b4",
+      "start": 1893.5,
+      "end": 1915.9,
+      "narration": "そこで、まず順番の組み替えを考えます。全体の期間を決めている作業を見つけ、そこに人と機械を寄せます。工場で先に部材を作るなど、現場の作業を減らす手もあります。夜にしかできない作業があるなら、その日に絞り、交代の人員を確保します。残る負担は、狭く小さくします。",
+      "caption": "まず順番の組み替えを探す",
+      "visual": {
+        "kind": "compare",
+        "heading": "取り戻し方を比べる",
+        "ngLabel": "夜間を一律に増やす",
+        "okLabel": "組み替えて絞る",
+        "rows": [
+          {
+            "ng": "疲れが積み重なる",
+            "ok": "重なる作業を探す"
+          },
+          {
+            "ng": "苦情が広がる",
+            "ok": "夜間は必要な所だけ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-b5",
+      "start": 1915.9,
+      "end": 1939.3,
+      "narration": "夜の作業が残るなら、日を事前に知らせ、体調と苦情を記録します。悪くなる兆しがあれば、完成の時期の見直しを発注する側に相談します。期日も、調整の対象に入れるのです。期日を守ることは大切ですが、守るために安全を削ってよいわけではありません。相談は早いほど打てる手が残ります。",
+      "caption": "期日の見直しも選択肢に入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "説明と見直し",
+        "items": [
+          "夜間の日を事前に知らせる",
+          "体調と苦情を記録",
+          "悪化したら期日を相談"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-c1",
+      "start": 1939.3,
+      "end": 1961.4,
+      "narration": "3つ目は情報の場面です。橋の傾きや川の水位を測る機器と、現場を見るカメラを入れる案があります。安全には役立ちそうですが、ただ入れればよいのでしょうか。安全の道具に見えても、費用、人、情報の扱いが一緒についてきます。何を判断するための道具かから確かめます。",
+      "caption": "場面3　デジタル機器を入れるか",
+      "visual": {
+        "kind": "points",
+        "heading": "場面3　監視の仕組み",
+        "items": [
+          "センサーで橋と水位を測る",
+          "カメラで現場を見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-c2",
+      "start": 1961.4,
+      "end": 1983.3,
+      "narration": "導入にも運用にも費用がかかります。扱う人を育てる必要があります。カメラには通行人が映り、情報の守りが要ります。その代わり、異常に早く気づける可能性があります。効果と負担が別の管理に出るので、担当ごとに考えると話がかみ合いません。全体を見る人の出番です。",
+      "caption": "便利な道具にも負担がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "何がぶつかるか",
+        "sheetTitle": "何がぶつかるか",
+        "rows": [
+          {
+            "label": "経済性",
+            "value": "導入と運用の費用"
+          },
+          {
+            "label": "人的資源",
+            "value": "扱える人の育成"
+          },
+          {
+            "label": "情報",
+            "value": "映像と漏えい対策"
+          },
+          {
+            "label": "安全",
+            "value": "異常の早い発見"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-c3",
+      "start": 1983.3,
+      "end": 2005.7,
+      "narration": "折り合いの手は、目的を絞ることと、小さく試すことです。危険が大きい場所にだけ置き、誤った警報の多さや手間を確かめてから広げます。やめる条件も決めておきます。一度に全部の場所へ入れると、直すのも戻すのも大変です。小さく始めれば、合わなかったときに引き返せます。",
+      "caption": "目的を絞り、段階的に入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "小さく試して広げる",
+        "items": [
+          "危険が大きい箇所に絞る",
+          "短い期間で試す",
+          "効果を見て広げる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-c4",
+      "start": 2005.7,
+      "end": 2028.1,
+      "narration": "映像を誰が見て、いつ消すか。警報が出たら誰がどう動くか。機器が止まったときは、人の見回りでどう補うか。ここまで決めて、安全に役立つ仕組みになります。人の見回りを完全になくすかどうかは、別の判断です。機器と人の役割を分け、どちらかが欠けても気づける形にします。",
+      "caption": "機械が止まったときの代わりも",
+      "visual": {
+        "kind": "points",
+        "heading": "運用の決め事",
+        "items": [
+          "映像を見る人と消す時期",
+          "警報が出たら誰が動く",
+          "機器停止時の代わり"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-pairs",
+      "start": 2028.1,
+      "end": 2051.9,
+      "narration": "管理を2つずつ組むと、10通りになります。費用はどの判断にも跳ね返るので、経済性との衝突は目につきます。一方、防災と環境のように、費用を挟まない衝突もあります。どの組が重要かは、事業の条件で変わります。組の名前を覚えるより、場面の中で何が引き合うかを言えることが役立ちます。",
+      "caption": "組み合わせは10通り考えられる",
+      "visual": {
+        "kind": "points",
+        "heading": "ほかの組み合わせ",
+        "items": [
+          "2つずつで10通り",
+          "経済性との衝突が目につく",
+          "防災と環境もぶつかる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 2051.9,
+      "end": 2070.7,
+      "narration": "3つの場面に共通する型は、衝突を言葉にし、譲れない条件を固定し、案を比べ、残る危険を見張ることです。全部が丸く収まると言い切らないのが、総監らしい答え方です。次の章では、この型を記述式の答案へどう移すかを確認します。",
+      "caption": "優先の理由と、残る危険を言う",
+      "visual": {
+        "kind": "points",
+        "heading": "第8章の要点",
+        "items": [
+          "衝突を名前で言う",
+          "条件を先に固定する",
+          "残る危険を見張る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 2070.7,
+      "end": 2089.3,
+      "narration": "第9章は、ここまでの考え方を記述式の答案へ移す話です。完成した答案は示さず、組み立ての型だけを確認します。考え方が分かっていても、紙の上で順序よく書くには練習が要ります。まず試験の枠を確かめ、次に組み立てを見ます。",
+      "caption": "第9章 記述式の答案でどう使うか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 記述式で使う",
+        "items": [
+          "答案の型"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-exam",
+      "start": 2089.3,
+      "end": 2112.7,
+      "narration": "記述式は、3時間30分で、600字詰めの用紙を5枚書く試験です。必須科目は、択一と記述を合わせた得点で判定されます。条件や基準は、受ける年度の案内で確かめてください。長い分量なので、書き始める前に骨組みを作る時間が大切です。時間の割り振りは、自分の練習で決めておきます。",
+      "caption": "3時間30分で600字詰め5枚",
+      "visual": {
+        "kind": "sheet",
+        "heading": "記述式の枠",
+        "sheetTitle": "記述式の枠",
+        "rows": [
+          {
+            "label": "時間",
+            "value": "3時間30分"
+          },
+          {
+            "label": "分量",
+            "value": "600字詰め5枚"
+          },
+          {
+            "label": "合否",
+            "value": "必須は択一と合算"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-three",
+      "start": 2112.7,
+      "end": 2137.5,
+      "narration": "整理法の一つが3層構造です。管理の対象と前提条件を置き、その条件から施策を選び、施策を進めた先の課題へつなぎます。設問の指定があるときは、問題文が優先です。3つが別々の作文になっていないかを確かめます。2層目の施策は1層目の条件から出て、3層目の課題は2層目の施策の結果から出る形です。",
+      "caption": "前提、施策、将来を因果でつなぐ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3層で組み立てる",
+        "sheetTitle": "3層で組み立てる",
+        "rows": [
+          {
+            "label": "1層目",
+            "value": "管理対象と前提条件"
+          },
+          {
+            "label": "2層目",
+            "value": "施策と衝突"
+          },
+          {
+            "label": "3層目",
+            "value": "将来の展望とリスク"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-layer1",
+      "start": 2137.5,
+      "end": 2158.7,
+      "narration": "1層目では、対象を自分が管理できる範囲に絞り、立場を示し、人手や予算などの制約を置きます。今回の橋なら、通学路、増水、技術者の不足が、後で効いてくる条件です。条件がないまま書き出すと、後で都合のよい制約を足すことになり、筋が通りにくくなります。",
+      "caption": "前提は、後の施策の設計図",
+      "visual": {
+        "kind": "points",
+        "heading": "1層目　前提を置く",
+        "items": [
+          "対象を自分の範囲に",
+          "立場を明示する",
+          "後で使う制約を置く"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-layer2",
+      "start": 2158.7,
+      "end": 2180.4,
+      "narration": "2層目では、方針と施策を区別します。安全を徹底する、は方針です。歩行者の通路を分けて、監視の基準値を決める、まで書くと、誰が何をするかが伝わります。見分けるこつは、翌日から担当者が動けるかどうかです。何をするかが読み取れなければ、まだ方針の段階です。",
+      "caption": "方針ではなく、実行できる施策を書く",
+      "visual": {
+        "kind": "compare",
+        "heading": "方針と施策",
+        "ngLabel": "方針",
+        "okLabel": "施策",
+        "rows": [
+          {
+            "ng": "安全を徹底する",
+            "ok": "通路を分け監視値を決める"
+          },
+          {
+            "ng": "情報を共有する",
+            "ok": "相手と頻度を決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-pair",
+      "start": 2180.4,
+      "end": 2202.5,
+      "narration": "施策を一つ書いたら、効く管理と、負担が出る管理と、両立の方法を一組で考えます。橋の例なら、通しながら造る施策が暮らしを守り、費用と工程の管理を重くします。効果だけを並べた答案は、負の側面を見落としたように読めます。負担まで見えていることを文章で示します。",
+      "caption": "施策には、効果と負担を一組で",
+      "visual": {
+        "kind": "points",
+        "heading": "効果と負担を一組で",
+        "items": [
+          "どの管理に効くか",
+          "どの管理に負担が出るか",
+          "どう両立させるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-wording",
+      "start": 2202.5,
+      "end": 2224.9,
+      "narration": "問題点を書くときは、施策を否定する形にしないでください。費用が高いから問題だ、ではなく、増える費用をどう管理するかが課題だ、と書きます。解く対象を示すのです。負担を隠すのでも、施策を取り下げるのでもありません。扱うべき対象として名前を付けるのがポイントです。",
+      "caption": "問題点は、管理すべき課題として書く",
+      "visual": {
+        "kind": "compare",
+        "heading": "問題点の書き方",
+        "ngLabel": "施策を否定する",
+        "okLabel": "管理の課題にする",
+        "rows": [
+          {
+            "ng": "費用が高く問題だ",
+            "ok": "費用の管理が課題"
+          },
+          {
+            "ng": "人がいないので無理",
+            "ok": "教育負荷の管理が課題"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-layer3",
+      "start": 2224.9,
+      "end": 2247.3,
+      "narration": "3層目では、施策が定着した後を想像します。負担が別の管理へ移らないか。担当者が欠けても続くか。対象が増えても対応できるか。残る危険と、見直す時期まで書きます。橋の例なら、監視の仕組みを扱える人が異動したらどうするか。手順と育成を用意しておく、という具合です。",
+      "caption": "進めた先に起こる課題を考える",
+      "visual": {
+        "kind": "points",
+        "heading": "3層目　先の姿",
+        "items": [
+          "別の管理へ負担が移る",
+          "担当が欠けると止まる",
+          "対象が増えて追いつかない"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c09-practice",
+      "start": 2247.3,
+      "end": 2267.5,
+      "narration": "練習は短くて構いません。身近な業務を一つ選び、ぶつかる管理、先に守る条件、選ぶ対応を3行で書きます。慣れてから、字数と時間を本番に近づけます。書いた3行は、人に読んで説明してみます。理由を聞かれて詰まる所が、次に調べる所になります。",
+      "caption": "短い3行から始められる",
+      "visual": {
+        "kind": "points",
+        "heading": "身近な業務で練習する",
+        "items": [
+          "業務を一つ選ぶ",
+          "衝突を一つ言う",
+          "3行で条件と対応"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 2267.5,
+      "end": 2282.8,
+      "narration": "型の要点は、前提から施策を導き、効果と負担を一組で書き、残る危険の扱いで締めることです。では、ここまでを問いで確かめましょう。画面を見ていない人も、頭の中で答えてみてください。",
+      "caption": "つながりが読める答案にする",
+      "visual": {
+        "kind": "points",
+        "heading": "第9章の要点",
+        "items": [
+          "前提から施策へ",
+          "効果と負担を一組で",
+          "残る危険と見直し"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 2282.8,
+      "end": 2300.4,
+      "narration": "第10章は確認です。問いのあとに短い間を置きます。自分の言葉で答えてから、続きを聞いてください。問いは5つです。言葉の確認と、橋の事例の判断を混ぜて出します。答えに詰まったら、その章に戻れば大丈夫です。",
+      "caption": "第10章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "問いと答えで振り返る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 2300.4,
+      "end": 2310.5,
+      "narration": "問い1です。総合技術監理は、ひとことで言うと、何をする仕事でしょうか。",
+      "caption": "問い1　総監の仕事をひとことで",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "総監が求めるものは？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a1",
+      "start": 2310.5,
+      "end": 2327,
+      "narration": "答えは、業務全体を見渡して、5つの管理を調整し、全体の最適化を図る仕事です。一つだけを最良にする仕事ではありません。第1章の内容です。迷った人は、全体を見渡すという言葉を思い出してください。",
+      "caption": "答え　全体を見て、管理を調整する",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "全体を見渡す",
+          "5つを調整する"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 2327,
+      "end": 2335.9,
+      "narration": "問い2です。情報の安全を考える3つの性質は、何でしたか。",
+      "caption": "問い2　情報を守る3つの性質",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "情報の安全の3要素は？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/confidentiality/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a2",
+      "start": 2335.9,
+      "end": 2350.3,
+      "narration": "答えは、機密性、完全性、可用性です。見せてよい人だけ、正しいまま、必要なときに使える、と言い換えて覚えます。第5章の内容です。守ることは、隠すことだけではありません。",
+      "caption": "答え　機密性、完全性、可用性",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "機密性",
+          "完全性",
+          "可用性"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/confidentiality/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 2350.3,
+      "end": 2362.3,
+      "narration": "問い3です。撤去作業に危険が見つかりました。注意を呼びかける前に、何を考えるべきでしょうか。",
+      "caption": "問い3　安全対策の順番",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "対策を考える最初の一手は？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a3",
+      "start": 2362.3,
+      "end": 2377.6,
+      "narration": "危険そのものを無くせないかを考えます。次に設備の仕組みで守り、残る分を手順と訓練、保護具で補います。第6章の内容です。呼びかけは大切ですが、それだけに頼らないことが要点でした。",
+      "caption": "答え　まず危険を除けないか",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "危険そのものを除く",
+          "次に仕組み",
+          "最後に手順・訓練・保護具"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 2377.6,
+      "end": 2389.3,
+      "narration": "問い4です。通行を止めるか、通しながら造るかを比べる前に、先に決めるものは何でしょうか。",
+      "caption": "問い4　案を比べる前に",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "全面通行止めか段階施工か",
+          "先に決めるものは？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c10-a4",
+      "start": 2389.3,
+      "end": 2404.4,
+      "narration": "安全の最低条件です。通行を続けてよい状態と、止める基準を先に固定してから、費用や暮らしへの影響を比べます。第8章の場面の1つ目です。条件を満たさない案は、比べる前に外します。",
+      "caption": "答え　譲れない安全の条件",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "安全の最低条件",
+          "超えたら止める基準"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 2404.4,
+      "end": 2419.1,
+      "narration": "問い5です。遅れを夜の作業で取り戻すと、負担はどの管理に移るでしょうか。思いつくだけ挙げてください。",
+      "caption": "問い5　負担はどこへ移るか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5",
+        "items": [
+          "夜間作業を増やす案",
+          "移る負担は？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c10-a5",
+      "start": 2419.1,
+      "end": 2439.1,
+      "narration": "働く人の疲れは人的資源管理、事故の危険は安全管理、近所の音と光は社会環境管理、割増の費用は経済性管理です。工程の手当てが、4つの管理に響きます。第8章の場面の2つ目です。一つの管理の手当てが、別の管理に効くことを確かめてください。",
+      "caption": "答え　人的資源、安全、社会環境、経済性",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "items": [
+          "人の疲れと健康",
+          "事故の危険",
+          "住民の音と光",
+          "割増の費用"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "c10-next",
+      "start": 2439.1,
+      "end": 2459.9,
+      "narration": "次の行動は一つです。身近な業務を一つ選び、5つの管理の欄を作って、影響を一言ずつ書いてください。埋まらない欄が、次に調べる所です。書けたら、影響の大きい2つを選び、守る条件と対応を一文ずつ足します。それが、答案の骨組みの最初の形になります。",
+      "caption": "まず身近な業務を5つの欄に書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動は1つ",
+        "items": [
+          "身近な業務を1つ選ぶ",
+          "5つの欄に影響を書く",
+          "衝突を1組選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2459.9,
+      "end": 2482.3,
+      "narration": "5つの管理それぞれを軸にした衝突の組み合わせをもっと練習したい人には、記述式のトレードオフをまとめた有料の記事集を用意しています。概要欄の先頭から確認できます。この動画の内容だけでも、今日の練習は始められます。最後まで聞いていただき、ありがとうございました。",
+      "caption": "記述式の衝突パターンは概要欄のマガジンで",
+      "visual": {
+        "kind": "points",
+        "heading": "組み合わせを広げる",
+        "items": [
+          "5管理の衝突を整理",
+          "記述式向けのマガジン",
+          "概要欄の先頭から"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
+}

@@ -473,6 +473,19 @@
       }
     },
     {
+      "id": "owner-zumen-yomikata",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "545785b03f474bba1d2a1acafaabf40e817be4726fef2868333dd1261d7dc130"
+      }
+    },
+    {
       "id": "public-questions",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/124-public-questions-2027",
