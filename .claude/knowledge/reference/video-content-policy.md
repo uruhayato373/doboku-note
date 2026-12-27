@@ -180,6 +180,7 @@ YouTube の stage スクリプトはローカル実体が無くても、`video-r
 
 承認済みパックを束ねた20〜60分の通常動画（型は `config/youtube-formats.json` の `compilation`）。正本はパックの `compilation.json`（章立て `parts[].chapters[]`、冒頭 `opening`・後半の前置き `parts[].intro`・締め `closing` の語り）で、元パックの場面は写さない。`npm run build-video-compilation -- --pack-dir <パック>` が、同じ試験の元パックから表紙と締め（`dropSceneIds`）を外した場面を読み、章の区切り画面（第N章）を挟んだ `storyboard.json` を生成する（`--check` は一致の確認だけ）。場面別の画面指定は `compilation.json.visuals[組み立て後のsceneId]` に保存する。指定値を `scene.visual` にコピーし、語り・字幕・時間は変更しない。不明なsceneIdはエラーになる。
 
+- つなぐ元の承認済みパックが無い分野は、`compilation.json` を置かずに台本から新しく書く。`video-pack.json` の `outline.format` を `compilation` にすると、尺の範囲（20〜60分）・音量・概要欄のチャプターが総まとめの扱いになる（`isCompilationPack`）。章の頭は sceneId `cNN-title`・caption `第N章 題` の場面にする（チャプターはここから作る）。表紙と本文の画像・QA・承認は通常動画と同じ
 - 元パックは通常動画をユーザーが承認したもの（state の `longform.approvedBy: 'user'`）だけ
 - 場面は `c{NN}-{元の sceneId}` と `from: {packId, sceneId}` を持ち、ラベル（押さえるポイント・まとめ）は元の sceneId で決まる
 - 設計尺は語りの字数を1秒5.77字（2026-09-09 版の実尺）で割った見積もりで、無音プレビューが実尺に近い。描画は `render-longform` のまま、音声は今の読み辞書で読み直す（Drive の元パックの wav は版がずれていることがある）

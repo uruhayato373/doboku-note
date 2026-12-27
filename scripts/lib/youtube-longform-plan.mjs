@@ -6,6 +6,7 @@ import { loadRoadmap } from './annual-roadmap.mjs';
 import { ConfigChannelAnnualPlan } from './dataset-schemas-content.mjs';
 import { jstDayOf, jstLabel, todayJst } from './jst-date.mjs';
 import { auditLongformPlan, scriptQueue, summarizeInventory } from './youtube-longform-audit.mjs';
+import { loadStockIds } from './video-stock.mjs';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -22,11 +23,11 @@ export function joinLongformPlan(plan, publications, period, today = todayJst())
     const blocked = entry.action === 'reuse' && p?.status !== 'published';
     return {
       ...entry, title: entry.title ?? p?.title ?? p?.work ?? entry.id,
-      publicationId: p?.id ?? null, status: p?.status ?? 'proposal', date,
+      publicationId: p?.id ?? null, status: p?.status ?? 'proposal', stocked: p?.stocked === true, date,
       actual: actual ? jstLabel(actual) : null,
       href: p ? `/content/items/${encodeURIComponent(p.exam)}/${encodeURIComponent(p.work)}` : null,
       url: p?.platform?.url ?? null,
-      warning: blocked ? '元動画が未公開。再案内は保留' : ['stopped', 'failed', 'qa_blocked'].includes(p?.status) ? '台帳の停止・失敗・QAを解消するまで保留' : entry.action === 'unplanned' ? '制作・公開日を設定する' : !actual && entry.action !== 'reuse' && entry.ready < today ? '確認期限超過・公開準備を確認' : null,
+      warning: blocked ? '元動画が未公開。再案内は保留' : ['stopped', 'failed', 'qa_blocked'].includes(p?.status) ? '台帳の停止・失敗・QAを解消するまで保留' : entry.action === 'unplanned' ? '制作・公開日を設定する' : !actual && !p?.stocked && entry.action !== 'reuse' && entry.ready < today ? '確認期限超過・公開準備を確認' : null,
       inPeriod: !!date && date.slice(0, 7) >= period.start && date.slice(0, 7) <= period.end,
     };
   };
@@ -50,11 +51,12 @@ export function joinLongformPlan(plan, publications, period, today = todayJst())
 /** 動画パックの情報を足した通常動画の行。改訂版は同じ動画の差し替えなので別に返す */
 function loadPublications(root) {
   const registry = loadRegistry(root);
+  const stocked = loadStockIds(root, registry);
   const works = new Map(registry.works.map((w) => [`${w.exam}/${w.id}`, w]));
   const rows = registry.publications.filter((p) => p.channel === 'youtube' && p.format === 'longform').map((p) => {
     const work = works.get(`${p.exam}/${p.work}`);
     const manifest = work?.definition ? readJson(root, `${work.definition}/video-pack.json`) : null;
-    return { ...p, title: manifest?.title ?? resolveCopy(root, p.copy)?.title ?? p.work, intent: manifest?.intent ?? null, primaryCta: manifest?.primaryCta ?? null };
+    return { ...p, title: manifest?.title ?? resolveCopy(root, p.copy)?.title ?? p.work, intent: manifest?.intent ?? null, primaryCta: manifest?.primaryCta ?? null, stocked: stocked.has(p.id) };
   });
   if (!rows.length) throw new Error('通常動画の台帳を1件も読み取れていません');
   return { publications: rows.filter((p) => !p.revisionOf), revisions: rows.filter((p) => p.revisionOf) };

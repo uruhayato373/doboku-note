@@ -107,3 +107,12 @@ test('方針で止める: 改訂版が予約・公開済みで、旧通常動画
   assert.ok(!supersededRetirement([old, { ...rev, account: 'youtube:other' }], old.id, policy).ok);
   assert.ok(!supersededRetirement([old, rev], 'missing', policy).ok);
 });
+
+test('聞き直しは片方の読み飛ばしだけを救い、どちらにも無い場面は欠落のまま', () => {
+  const drop = (n) => heardOf(SCENES.filter((_, i) => i !== n));
+  assert.ok(sceneSimilarity(SCENES, drop(3)).min < 0.6);
+  assert.ok(sceneSimilarity(SCENES, [drop(3), drop(1)]).min >= 0.6);
+  const both = sceneSimilarity(SCENES, [drop(3), drop(3)]);
+  assert.ok(both.min < 0.6);
+  assert.equal(both.minScene, 3);
+});

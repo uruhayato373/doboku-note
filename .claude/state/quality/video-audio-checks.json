@@ -1693,6 +1693,117 @@
         "expected": 3173,
         "heard": 3059
       }
+    },
+    "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
+      "videoSha256": "d3cdafe3c90642705b49ae7614e2466f957f704c2d4cc6d9b0b631d460472707",
+      "at": "2026-12-27T03:37:44.262Z",
+      "similarity": 0.929,
+      "sceneSimilarityMin": 0.68,
+      "sceneSimilarityMinScene": 14,
+      "sceneCount": 114,
+      "tokenMisreads": [
+        {
+          "scene": 4,
+          "token": "2問",
+          "expected": "ニモン"
+        },
+        {
+          "scene": 7,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 7,
+          "token": "2問",
+          "expected": "ニモン"
+        },
+        {
+          "scene": 23,
+          "token": "N値",
+          "expected": "エヌチ"
+        },
+        {
+          "scene": 30,
+          "token": "CBR",
+          "expected": "シイビイアアル"
+        },
+        {
+          "scene": 33,
+          "token": "N値",
+          "expected": "エヌチ"
+        },
+        {
+          "scene": 39,
+          "token": "1000立",
+          "expected": "センダテ"
+        },
+        {
+          "scene": 39,
+          "token": "900立",
+          "expected": "キュウヒャクダテ"
+        },
+        {
+          "scene": 40,
+          "token": "900立",
+          "expected": "キュウヒャクダテ"
+        },
+        {
+          "scene": 40,
+          "token": "1200立",
+          "expected": "センニヒャクダテ"
+        },
+        {
+          "scene": 47,
+          "token": "TS",
+          "expected": "ティイエス"
+        },
+        {
+          "scene": 47,
+          "token": "GNSS",
+          "expected": "ジイエヌエスエス"
+        },
+        {
+          "scene": 53,
+          "token": "TS",
+          "expected": "ティイエス"
+        },
+        {
+          "scene": 53,
+          "token": "GNSS",
+          "expected": "ジイエヌエスエス"
+        },
+        {
+          "scene": 98,
+          "token": "500立",
+          "expected": "ゴヒャクダテ"
+        },
+        {
+          "scene": 98,
+          "token": "600立",
+          "expected": "ロッピャクダテ"
+        },
+        {
+          "scene": 99,
+          "token": "600立",
+          "expected": "ロッピャクダテ"
+        },
+        {
+          "scene": 102,
+          "token": "TS",
+          "expected": "ティイエス"
+        },
+        {
+          "scene": 102,
+          "token": "GNSS",
+          "expected": "ジイエヌエスエス"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 9089,
+        "heard": 8809
+      }
     }
   }
 }
