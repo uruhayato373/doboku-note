@@ -604,6 +604,28 @@
       }
     },
     {
+      "id": "pe-construction/pe-construction-result/x.post.t01",
+      "work": "pe-construction-result",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/129-pe-construction-result-2027#1",
+      "copy": "content/sns/x/draft/129-pe-construction-result-2027/tweets.md#tweet/1",
+      "status": "draft",
+      "planSlot": "x-pc-restart-2027"
+    },
+    {
+      "id": "pe-construction/pe-construction-result/x.post.t02",
+      "work": "pe-construction-result",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/129-pe-construction-result-2027#2",
+      "copy": "content/sns/x/draft/129-pe-construction-result-2027/tweets.md#tweet/2",
+      "status": "draft",
+      "planSlot": "x-pc-restart-2027"
+    },
+    {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t01",
       "work": "pe-construction-textbook-diagrams",
       "account": "x:main",

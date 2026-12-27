@@ -1,20 +1,44 @@
 [
   {
     "tweet": "1",
-    "pack": "civil-1/keyword-packs/aggregate-moisture",
     "concept": "骨材の水はどこにある？",
-    "file": "img/tweet-01-aggregate-moisture.png"
+    "needs": "表乾と湿潤は、水のある場所がどう違うのか？",
+    "file": "img/tweet-01-aggregate-moisture.png",
+    "article": {
+      "path": "content/site/civil-construction-1/guide-concrete-key-points/article.mdx",
+      "sha256": "3f71f3a742ccd82b286d9ac911e6d7297926090f4e11d9df4ffa4ee5108b27f6"
+    },
+    "figure": {
+      "path": "content/site/civil-construction-1/guide-concrete-key-points/img/figure-aggregate-moisture.svg",
+      "sha256": "6e8f41ca2b9580ab31b907ccc5f34643b031f9d248989ab7b6def12e127a4969"
+    }
   },
   {
     "tweet": "2",
-    "pack": "civil-1/keyword-packs/leveling-principle",
     "concept": "後視から前視を引く",
-    "file": "img/tweet-02-leveling-principle.png"
+    "needs": "標尺の読みから、なぜ高低差が出るのか？",
+    "file": "img/tweet-02-leveling-principle.png",
+    "article": {
+      "path": "content/site/civil-construction-1/textbook-leveling/article.mdx",
+      "sha256": "f51b7e07285401d6653308514d2834d8758bb5a68c5d2d122147e3a474b0f1a6"
+    },
+    "figure": {
+      "path": "content/site/civil-construction-1/textbook-leveling/img/figure-leveling-principle.svg",
+      "sha256": "6fd7eb8c87e8e8ea680fc8dc2f5806d880e30112b1445e66c6c9b1c31b6da100"
+    }
   },
   {
     "tweet": "3",
-    "pack": "civil-1/keyword-packs/network-floats",
     "concept": "余裕5日を全部使うと？",
-    "file": "img/tweet-03-network-floats.png"
+    "needs": "TFを使い切ると、後続作業に何が起きるのか？",
+    "file": "img/tweet-03-network-floats.png",
+    "article": {
+      "path": "content/site/civil-construction-1/textbook-network-schedule/article.mdx",
+      "sha256": "f0dd4de08ffdffb518a2184877239649c0fd30d1b0afd1543ffbab715cc4070a"
+    },
+    "figure": {
+      "path": "content/site/civil-construction-1/textbook-network-schedule/img/figure-3-21-23.svg",
+      "sha256": "b95656676a9c28e06c67ea6f464e50260bdf88612854c93e9c9ee16f0ade7d91"
+    }
   }
 ]

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "channel": "x",
+  "exam": "pavement-2",
+  "publications": [
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t01",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/131-pavement-2-applied-2027#1",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/1",
+      "status": "draft",
+      "planSlot": "x-pv2-2027"
+    },
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t02",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/131-pavement-2-applied-2027#2",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/2",
+      "status": "draft",
+      "planSlot": "x-pv2-2027"
+    },
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t03",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t03",
+      "legacyKey": "draft/131-pavement-2-applied-2027#3",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/3",
+      "status": "draft",
+      "planSlot": "x-pv2-2027"
+    }
+  ]
+}

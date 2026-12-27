@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "channel": "x",
+  "exam": "surveyor",
+  "publications": [
+    {
+      "id": "surveyor/surveyor-pm/x.post.t01",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/128-surveyor-pm-2027#1",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/1",
+      "status": "draft",
+      "planSlot": "x-sv-2027"
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t02",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/128-surveyor-pm-2027#2",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/2",
+      "status": "draft",
+      "planSlot": "x-sv-2027"
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t03",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t03",
+      "legacyKey": "draft/128-surveyor-pm-2027#3",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/3",
+      "status": "draft",
+      "planSlot": "x-sv-2027"
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t04",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t04",
+      "legacyKey": "draft/128-surveyor-pm-2027#4",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/4",
+      "status": "draft",
+      "planSlot": "x-sv-2027"
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t05",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t05",
+      "legacyKey": "draft/128-surveyor-pm-2027#5",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/5",
+      "status": "draft",
+      "planSlot": "x-sv-2027"
+    }
+  ]
+}

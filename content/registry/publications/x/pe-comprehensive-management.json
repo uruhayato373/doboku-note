@@ -154,6 +154,28 @@
       "status": "draft"
     },
     {
+      "id": "pe-comprehensive-management/cem-restart/x.post.t01",
+      "work": "cem-restart",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/132-cem-restart-2027#1",
+      "copy": "content/sns/x/draft/132-cem-restart-2027/tweets.md#tweet/1",
+      "status": "draft",
+      "planSlot": "x-cm-restart-2027"
+    },
+    {
+      "id": "pe-comprehensive-management/cem-restart/x.post.t02",
+      "work": "cem-restart",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/132-cem-restart-2027#2",
+      "copy": "content/sns/x/draft/132-cem-restart-2027/tweets.md#tweet/2",
+      "status": "draft",
+      "planSlot": "x-cm-restart-2027"
+    },
+    {
       "id": "pe-comprehensive-management/cem-textbook-diagrams/x.post.t01",
       "work": "cem-textbook-diagrams",
       "account": "x:main",

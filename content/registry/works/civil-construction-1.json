@@ -310,10 +310,22 @@
       "legacyKey": "097-civil1-diagram-reuse"
     },
     {
+      "id": "civil1-gakka",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/125-civil1-gakka-2027",
+      "legacyKey": "125-civil1-gakka-2027"
+    },
+    {
       "id": "civil1-keiken-w2",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/073-civil1-keiken-w2",
       "legacyKey": "073-civil1-keiken-w2"
+    },
+    {
+      "id": "civil1-kijutsu-jitsumu",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027",
+      "legacyKey": "126-civil1-kijutsu-jitsumu-2027"
     },
     {
       "id": "civil1-pressure-correction",

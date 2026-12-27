@@ -27,7 +27,7 @@ https://doboku-note.com/exam/civil-construction-1/secondary/concrete-basics?utm_
 <!-- 画像: img/tweet-03-compaction-water-content.png -->
 
 水を増やせば土はよく締まる？
-同じ土・同じ締固めエネルギーでは、最適含水比で乾燥密度が最大になります。水が多すぎても少なすぎても密度は低下。現場では締固め度と施工含水比の両方を仕様書の基準と照合します。
+同じ土・同じ締固めエネルギーでは、最適含水比で乾燥密度が最大になります。水が多すぎても少なすぎても密度は低下。締固め度で管理する場合は、施工含水比も仕様書の基準と照合します。
 
 https://doboku-note.com/exam/civil-construction-1/secondary/quality-management-basics?utm_source=x&utm_medium=social&utm_campaign=civil1-figures-20261007&utm_content=compaction-water-content
 #1級土木施工管理技士 #施工管理技士

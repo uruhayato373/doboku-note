@@ -98,6 +98,13 @@
       "peaks": [
         {
           "window": {
+            "from": "2027-01",
+            "to": "2027-03"
+          },
+          "why": "2026-12-27 の運営者の決定。1/23〜3/31 を 1 日 2 本にして、来年度の学習の開始と申込の時期に土木を中心に出す。予約は 1 週間分ずつ。2/5 の見直し（DN-1006）で続けるか決める"
+        },
+        {
+          "window": {
             "from": "2027-05",
             "to": "2027-07"
           },
@@ -404,7 +411,7 @@
             "kind": "site-article",
             "targets": []
           },
-          "count": 30,
+          "count": 59,
           "salesMax": 0,
           "parents": [
             "c1-start-2027",
@@ -458,7 +465,7 @@
             "kind": "site-article",
             "targets": []
           },
-          "count": 18,
+          "count": 32,
           "salesMax": 0,
           "parents": [
             "c2-start-2027"
@@ -510,7 +517,7 @@
             "kind": "site-article",
             "targets": []
           },
-          "count": 10,
+          "count": 30,
           "salesMax": 0,
           "parents": [
             "cm-restart-2027",
@@ -563,7 +570,7 @@
             "kind": "site-article",
             "targets": []
           },
-          "count": 8,
+          "count": 17,
           "salesMax": 0,
           "parents": [
             "pc-restart-2027",

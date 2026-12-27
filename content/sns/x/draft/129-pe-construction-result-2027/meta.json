@@ -1,0 +1,22 @@
+[
+ {
+  "n": 1,
+  "exam": "pe-construction",
+  "type": "合格発表当日の案内",
+  "funnel": "linkless",
+  "topic": "第二次の合格発表の日",
+  "fixedDate": "2027-03-12",
+  "source": "config/exam-calendar.json",
+  "fact": "第二次試験合格者発表 2027-03-12"
+ },
+ {
+  "n": 2,
+  "exam": "pe-construction",
+  "type": "期日案内",
+  "funnel": "site",
+  "topic": "業務内容の詳細の下準備",
+  "fixedDate": "2027-03-29",
+  "source": "config/exam-calendar.json",
+  "fact": "申込 2027-04-01 から"
+ }
+]
