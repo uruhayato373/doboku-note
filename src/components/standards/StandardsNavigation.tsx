@@ -15,6 +15,7 @@ import {
 import {
   getStandardChapters,
   groupChaptersByBook,
+  isSameAsBook,
   standardChapterPath,
   type StandardChapter,
 } from '@/lib/standards-articles';
@@ -169,6 +170,22 @@ function DocumentTreeNav({
       >
         {books.map((book) => {
           const activeBook = book.chapters.some((chapter) => chapter.chapterId === currentChapter?.chapterId);
+          const only = book.chapters[0];
+          if (only?.sections.length === 0 && isSameAsBook(book.bookLabel, book.chapters)) {
+            // 編と章が同じ名前なら、開いても同じ名前しか無い枠にせず、そのまま章へのリンクにする
+            return (
+              <div key={book.bookNumber} data-tree-row data-tree-leaf>
+                <Link
+                  href={standardChapterPath(document, only)}
+                  className="focus-ring"
+                  aria-current={activeBook ? 'page' : undefined}
+                  data-active={activeBook ? '' : undefined}
+                >
+                  {book.bookLabel}
+                </Link>
+              </div>
+            );
+          }
           return (
             <Disclosure key={book.bookNumber} variant="plain" open={activeBook} data-tree-book summary={book.bookLabel}>
               <ul className="pb-1 pl-2">
