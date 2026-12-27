@@ -1008,20 +1008,20 @@
       "contentDigest": "1b3900fb615a0bad6e120312867a92fd4a18014da484f8f872436c3d285bd828"
     },
     "pe-construction/pe-sentaku-11-erabikata/youtube.longform": {
-      "verdict": "fail",
-      "note": "説明文の無料リンクが施工計画1科目の出題テーマ(construction-planning-exam-themes)で、11科目の選び方という中身に合わない。gyoumu-keireki-hyou か nanido-goukakuritsu など科目選びに使える解説へ差し替えて再確認する。表紙・題名・場面一覧91枚と台本の順序に問題は見つからない。音声は未確認。動画は抜き出した8コマのみ確認",
-      "at": "2026-12-27T10:22:36.690Z",
+      "verdict": "pass",
+      "note": "表紙・題名・場面91枚(欠け0、一覧と一部原寸)・台本の順序に問題なし。CTAは必須Iマガジン1件(ほかは無料解説リンク)。令和8年度の受付4月は試験カレンダーと一致。合格率・口頭試験の記述はサイト記事と一致。軽微: 合格率の場面の棒は右上がりの装飾で数値ではない、電力土木の場面の右の円は無ラベル。音声と動画の再生は未確認",
+      "at": "2026-12-27T11:11:59.247Z",
       "visualDigest": "172af8b61f6fd1a549076655a3108bab7807c8a98643190484e0382cf302afbe",
-      "finalDigest": "3189adf96743e80124241732254b05cd9218a1abad3cd626803d6bc62744f3d1",
-      "contentDigest": "3189adf96743e80124241732254b05cd9218a1abad3cd626803d6bc62744f3d1"
+      "finalDigest": "0682ac0e4ab98447d5dac20d20194752b9ec8f6b8d0ce206ee7b1543e0ec47aa",
+      "contentDigest": "0682ac0e4ab98447d5dac20d20194752b9ec8f6b8d0ce206ee7b1543e0ec47aa"
     },
     "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
       "verdict": "fail",
-      "note": "youtube.json のタグに、診断士のひび割れ解説と合わない「施工経験記述」「答案診断」が入っている(scripts/youtube/prepare-youtube-longforms.mts:379 の intent=diagnosis の固定タグ)。2語を外すようメタデータを作り直してから再判定。表紙と場面画像には切れ・重なり・誤字を見つけていない(軽微: 「取り違え」の場面の矢印ラベル「原因」は意味が取りにくい)。動画の再生と音声は確認していない。",
-      "at": "2026-12-27T10:29:49.540Z",
+      "note": "scene-048(取り違え)の中央の矢印に意味の通らないラベル「原因」がある。「ひびが原因」から「内部の腐食を調べる」へ向かう原因関係に読め、台本の趣旨(ひびを原因と取り違えず腐食を調べる)を崩す。ラベルを消して作り直す。表紙・題名・90場面の順序・章の時刻・CTA(note 1件)は一覧確認で他の問題を見つけていない。音声は未確認。",
+      "at": "2026-12-27T11:05:09.390Z",
       "visualDigest": "e0b256c2daffd8b4847924195a2bd52d64f59030ade0becd3fb64c0da34f6c0b",
-      "finalDigest": "0af67a04c828bc2c50d1f4324705a562adc9f955e7109e5c9a1f29b82217a122",
-      "contentDigest": "0af67a04c828bc2c50d1f4324705a562adc9f955e7109e5c9a1f29b82217a122"
+      "finalDigest": "07b5d9857dc53be378614571d98b46b9a0d03bd837c8d5887403a49948131f40",
+      "contentDigest": "07b5d9857dc53be378614571d98b46b9a0d03bd837c8d5887403a49948131f40"
     },
     "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform": {
       "verdict": "pass",
@@ -1032,12 +1032,12 @@
       "contentDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e"
     },
     "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
-      "verdict": "fail",
-      "note": "youtube.json のタグに、診断士の劣化解説と合わない「施工経験記述」「答案診断」が入っている(scripts/youtube/prepare-youtube-longforms.mts:379 の intent=diagnosis の固定タグ。cd-hibiware-mitame と同じ原因)。2語を外すようメタデータを作り直してから再判定。表紙と全101場面(9枚並べ)に切れ・重なり・誤字は見つからず、場面順は台本どおり、章時刻はレンダーマニフェストと一致。軽微: 「最初に壊れるもので分ける」の場面の「反応・凍結・侵食」は台本の「凍害」とそろえるのが望ましい。未確認: 動画の再生と音声、基準値の原典照合。",
-      "at": "2026-12-27T10:42:39.428Z",
+      "verdict": "pass",
+      "note": "表紙・題名は中身と一致。101場面(欠け0)を一覧で確認し、数値のある6場面は原寸で確認、切れ・重なり・誤字は見当たらない。場面順は台本と一致。概要欄のチャプター時刻はレンダーマニフェストと一致。有料CTAは診断士まるごとの1件(ほかは無料解説リンク1件)で台帳の noteUrl と一致。試験日の記述なし。1.2/2.0kg/m3・中性化残り10mmはサイト本文と整合。数例は架空と明示。音声は未確認。",
+      "at": "2026-12-27T11:05:11.820Z",
       "visualDigest": "367602e93c2869f9d7f7040254a946937bf22018c3de431ff34814ce4eb00f66",
-      "finalDigest": "615fe5bb3781c38ecb5d834dbee504a252ca9a2d6558c6bb36158fde68c9692e",
-      "contentDigest": "615fe5bb3781c38ecb5d834dbee504a252ca9a2d6558c6bb36158fde68c9692e"
+      "finalDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290",
+      "contentDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290"
     }
   }
 }

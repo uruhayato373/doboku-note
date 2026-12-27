@@ -2852,6 +2852,88 @@
         "expected": 10419,
         "heard": 10094
       }
+    },
+    "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
+      "videoSha256": "1f67cf9a29b175803aad0dfc2f44db38576cd487e26c57d4dcb18a0762edef32",
+      "at": "2026-12-27T11:13:44.268Z",
+      "similarity": 0.955,
+      "sceneSimilarityMin": 0.758,
+      "sceneSimilarityMinScene": 45,
+      "sceneCount": 101,
+      "tokenMisreads": [
+        {
+          "scene": 42,
+          "token": "AE剤",
+          "expected": "エエイイザイ"
+        }
+      ],
+      "maxVolumeDb": -1,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 11799,
+        "heard": 11379
+      }
+    },
+    "pe-construction/pe-sentaku-11-erabikata/youtube.longform": {
+      "videoSha256": "ecc1ea54def9d3ad8c3378ca0cb539485953d59f182e7e5725992a2e1733dfd3",
+      "at": "2026-12-27T11:15:04.649Z",
+      "similarity": 0.97,
+      "sceneSimilarityMin": 0.865,
+      "sceneSimilarityMinScene": 48,
+      "sceneCount": 91,
+      "tokenMisreads": [
+        {
+          "scene": 10,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 28,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 47,
+          "token": "4科",
+          "expected": "ヨンカ"
+        },
+        {
+          "scene": 57,
+          "token": "3件",
+          "expected": "サンゲン"
+        },
+        {
+          "scene": 61,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 63,
+          "token": "7",
+          "expected": "ナナ"
+        },
+        {
+          "scene": 68,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 87,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 90,
+          "token": "3件",
+          "expected": "サンゲン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 10497,
+        "heard": 10213
+      }
     }
   }
 }
