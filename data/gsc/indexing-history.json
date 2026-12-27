@@ -3867,6 +3867,46 @@
       "acceptedSlugs": [
         "/exam/civil-construction-2/primary/h25"
       ]
+    },
+    {
+      "runId": "2026-12-27T22-40-08Z",
+      "collectedAt": "2026-12-27T22:40:08.343Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 12,
+      "accepted": 10,
+      "alreadyIndexed": 2,
+      "unreadable": 0,
+      "slugs": [
+        "/standards/kyushu/hikkei-common-08/2-3",
+        "/exam/pe-comprehensive-management/keywords/hr-systems",
+        "/exam/pe-first-stage/primary/r02-management-engineering",
+        "/exam/pe-construction/guide/seismic-damage-lessons",
+        "/exam/pe-construction/past-exams/r08-construction-planning-iii-1",
+        "/practice/environment-neighborhood",
+        "/standards/mlit/common/3-2-13",
+        "/standards/hokkaido/appendix/15-1",
+        "/exam/concrete-chief-engineer/textbook/mix-design",
+        "/exam/pe-comprehensive-management/pillar/human-resource-management-pillar",
+        "/exam/civil-construction-1/primary/h27-a",
+        "/standards/mlit/sekou-kanri-kijun/8-5"
+      ],
+      "acceptedSlugs": [
+        "/standards/kyushu/hikkei-common-08/2-3",
+        "/exam/pe-construction/guide/seismic-damage-lessons",
+        "/exam/pe-construction/past-exams/r08-construction-planning-iii-1",
+        "/practice/environment-neighborhood",
+        "/standards/mlit/common/3-2-13",
+        "/standards/hokkaido/appendix/15-1",
+        "/exam/concrete-chief-engineer/textbook/mix-design",
+        "/exam/pe-comprehensive-management/pillar/human-resource-management-pillar",
+        "/exam/civil-construction-1/primary/h27-a",
+        "/standards/mlit/sekou-kanri-kijun/8-5"
+      ]
     }
   ]
 }
