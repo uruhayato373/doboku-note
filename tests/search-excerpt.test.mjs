@@ -22,4 +22,5 @@ test('一致した語の印は対のまま残り、全部が記号の抜粋は�
   const out = trimExcerpt('）。 <mark>盛土</mark>の<mark>締固め</mark>');
   assert.equal((out.match(/<mark>/g) ?? []).length, (out.match(/<\/mark>/g) ?? []).length);
   assert.equal(trimExcerpt('。）'), '。）');
+  assert.equal(trimExcerpt('。）<mark>）</mark>'), '。）<mark>）</mark>');
 });

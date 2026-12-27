@@ -6,11 +6,13 @@ const CLOSING = /^[^（(「『【〔［[<\s]{0,8}[）)」』】〕］\]][\s。�
 const SYMBOL = /^[\s。．.、，,・：:；;／/→←〜～\-−–—…？！?!＝=＋+×）)」』】〕］\]]+/u;
 /** 記号に直接つながる数字・単位（条番号や範囲の後ろ半分）。単独では意味が変わる */
 const TAIL = /^[0-9A-Za-z.,²³%‰〜～\-−–]+(?=[\s。．、，）)<])[\s。．.、，]*/u;
+/** タグの外に文字か数字がある */
+const HAS_TEXT = /(?:^|>)[^<]*[\p{L}\p{N}]/u;
 
 export function trimExcerpt(html: string): string {
   let s = html.replace(CLOSING, '');
   const cut = s.replace(SYMBOL, '');
   if (cut !== s) s = /[\s]$/u.test(s.slice(0, s.length - cut.length)) ? cut : cut.replace(TAIL, '');
   // 全部が記号だった・一致した語まで消えるときは元のまま返す
-  return s.replace(/<[^>]*>/g, '').trim() ? s : html;
+  return HAS_TEXT.test(s) ? s : html;
 }
