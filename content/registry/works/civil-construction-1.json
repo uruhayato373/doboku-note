@@ -39,6 +39,19 @@
       }
     },
     {
+      "id": "c1-ichiji-doko-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-doko-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "220a1a94ed2a52665d1cc3ce80eaa7cdb70d19bd002da0798140cd6c86708a5a"
+      }
+    },
+    {
       "id": "c1-ichiji-quiz-houki",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-quiz-houki",
