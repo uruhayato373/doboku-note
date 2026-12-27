@@ -161,7 +161,7 @@ function olderSitting(slug: string, bySlug: ReadonlyMap<string, DocMeta>): DocMe
 
 /** `*` を年度にした slug のうち、いちばん新しい回 */
 function newestPaper(pattern: string, usable: readonly DocMeta[]): DocMeta | undefined {
-  const re = new RegExp(`^${pattern.replace('*', '[rh]\\d{2}[ah]?')}$`);
+  const re = new RegExp(`^${pattern.replaceAll('*', '[rh]\\d{2}[ah]?')}$`);
   const rank = (d: DocMeta) => sittingRank(d.slug) ?? examYearOrder(d.slug) ?? 0;
   return usable.filter((d) => re.test(d.slug)).sort((a, b) => rank(b) - rank(a))[0];
 }
