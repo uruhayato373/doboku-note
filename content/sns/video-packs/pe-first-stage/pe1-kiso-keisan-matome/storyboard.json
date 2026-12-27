@@ -1,0 +1,2044 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8,
+      "narration": "基礎科目の計算問題は、全部解かなくても大丈夫です。型を覚えて、拾う問題を自分で決めましょう。",
+      "caption": "基礎科目の計算は型で拾う",
+      "visual": {
+        "kind": "cover",
+        "heading": "基礎科目の計算は型で拾う",
+        "items": [
+          "技術士 第一次試験｜基礎科目"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c00-intro",
+      "start": 8,
+      "end": 29.2,
+      "narration": "扱うのは、信頼度、2進数と論理、ベクトルと行列、数値計算、電気回路の五つの型です。それぞれ架空の数値で解き、なぜその式になるのかをつないで話します。どの型を拾うかは、最後に自分で決められます。苦手な章は、概要欄の目次から何度でも戻ってください。",
+      "caption": "拾うか後回しかを自分で決める",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で決められること",
+        "items": [
+          "型を1本で通す",
+          "拾う問題を選ぶ",
+          "章ごとに戻れる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 29.2,
+      "end": 39,
+      "narration": "第1章は、基礎科目のしくみです。計算問題がどこに置かれているかが分かると、捨てるか拾うかの悩みが小さくなります。",
+      "caption": "第1章 基礎科目のしくみ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 基礎科目のしくみ",
+        "items": [
+          "問題の数と選び方",
+          "計算はどこにあるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-groups",
+      "start": 39,
+      "end": 61.8,
+      "narration": "基礎科目は、五つの群でできています。1群は設計と計画、2群は情報と論理、3群は解析、4群は材料と化学とバイオ、5群は環境とエネルギーと技術です。各群に6問ずつ、全部で30問が出ます。解答は五肢択一のマークシートです。過去問の解説記事も、この群の順に並んでいます。",
+      "caption": "5つの群から出題される",
+      "visual": {
+        "kind": "points",
+        "heading": "5つの群",
+        "items": [
+          "1群 設計・計画",
+          "2群 情報・論理",
+          "3群 解析",
+          "4群・5群 材料と環境"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-select",
+      "start": 61.8,
+      "end": 81.6,
+      "narration": "解答するのは15問です。ただし、好きな15問を選べるわけではありません。5つの群それぞれで、6問のうち3問を選びます。裏を返すと、どの群にも、解かなくてよい問題が3問ずつあります。計算を全部解かなくてよい理由は、ここにあります。",
+      "caption": "各群6問から3問を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "30問から15問を解く",
+        "items": [
+          "各群6問が出る",
+          "各群で3問を選ぶ",
+          "合わせて15問"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-nodrop",
+      "start": 81.6,
+      "end": 105.2,
+      "narration": "一方で、ある群を丸ごと捨てて、得意な群で埋め合わせることはできません。一番苦手な群でも、3問は判断できる状態を作る必要があります。特に3群の解析は、計算問題の比重が5つの群の中で最も高い群です。計算を全部あきらめると、ここで行き詰まります。だから、群ごとに備えを作ります。",
+      "caption": "群を丸ごと捨てられない",
+      "visual": {
+        "kind": "points",
+        "heading": "群は丸ごと捨てられない",
+        "items": [
+          "得意な群では埋められない",
+          "苦手な群も3問必要"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-pass",
+      "start": 105.2,
+      "end": 124.8,
+      "narration": "合格の基準も押さえます。令和8年度の合否決定基準は、基礎、適性、専門の3科目それぞれで、50パーセント以上の得点でした。基礎科目だけ低くて、ほかで取り返す形は通りません。次の年度に受ける方は、最新の受験案内で確かめてください。",
+      "caption": "令和8年度は各科目50%以上",
+      "visual": {
+        "kind": "points",
+        "heading": "合格の基準",
+        "items": [
+          "基礎・適性・専門",
+          "各科目で50%以上",
+          "次の年度は案内で確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-where",
+      "start": 124.8,
+      "end": 151.5,
+      "narration": "計算は3群だけではありません。1群には信頼度や待ち行列、許容応力の計算があります。2群には基数の変換や論理式、伝送時間の計算があります。4群にも、質量の割合をモルの割合に直すような計算が出ています。群ごとの3問に、計算がどう混ざるかで考えます。どの群の3問に計算が入るかは、当日見渡して決めることになります。",
+      "caption": "計算は3群以外にもある",
+      "visual": {
+        "kind": "points",
+        "heading": "計算問題の置き場所",
+        "items": [
+          "1群 信頼度・待ち行列",
+          "2群 基数変換・論理",
+          "3群 解析と回路",
+          "4群 化学の換算"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-types",
+      "start": 151.5,
+      "end": 175.5,
+      "narration": "ここで言う型は、問題の答えを覚えることではありません。式を使ってよい条件、途中式の順番、答えを確かめる方法の三つがそろった手順のことです。数値が変わっても、同じ順番で進められます。次の章から、型を一つずつ組み立てます。暗記した答えは数値が変わると使えませんが、手順は使えます。",
+      "caption": "型で拾うとは手順を持つこと",
+      "visual": {
+        "kind": "points",
+        "heading": "型で拾う",
+        "items": [
+          "式を使う条件",
+          "途中式の順番",
+          "検算の方法"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c01-end",
+      "start": 175.5,
+      "end": 187.3,
+      "narration": "章の要点です。選ぶ余地は各群の中にだけあります。だから、どの群でも手順か根拠を説明できる問題を、3問ぶん持っておくことが目標になります。",
+      "caption": "30問から各群3問を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "各群3問・計15問",
+          "群は捨てられない",
+          "型で拾う問題を選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 187.3,
+      "end": 197.2,
+      "narration": "第2章は、信頼度です。1群でくり返し出ているテーマで、直列、並列、多数決の三つの形を見分ければ、手順が決まります。",
+      "caption": "第2章 信頼度の計算",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 信頼度の計算",
+        "items": [
+          "直列",
+          "並列",
+          "多数決"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c02-meaning",
+      "start": 197.2,
+      "end": 222,
+      "narration": "信頼度は、部品や装置が正常に動く確率のことです。0から1の数で表し、故障する確率は、1から信頼度を引いた残りです。この章の式は、部品がそれぞれ独立に故障する、という条件で使います。問題文にこの条件が書かれているかを、最初に確かめてください。条件が違えば、掛け算でまとめられないからです。",
+      "caption": "信頼度は正常に動く確率",
+      "visual": {
+        "kind": "points",
+        "heading": "信頼度とは",
+        "items": [
+          "正常に動く確率",
+          "故障する確率は1引く信頼度",
+          "要素は互いに独立"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-series",
+      "start": 222,
+      "end": 248,
+      "narration": "直列は、部品が一列に並んでいて、一つでも故障すると全体が止まる形です。全体が動くのは、全部の部品が動くときだけです。だから、信頼度を掛け合わせます。掛けるのは1より小さい数なので、部品を足すほど、全体の信頼度は下がります。鎖の一か所が切れれば全体が切れる、という形を思い浮かべると覚えやすくなります。",
+      "caption": "直列は全部が動くと動く",
+      "visual": {
+        "kind": "points",
+        "heading": "直列は掛け算",
+        "items": [
+          "一つ故障すると止まる",
+          "信頼度を掛ける",
+          "全体は部品より低い"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-series-ex",
+      "start": 248,
+      "end": 269,
+      "narration": "架空の数値で解きます。信頼度0.9の部品と、0.8の部品を直列につなぎます。0.9かける0.8で、全体は0.72です。低いほうの0.8より、さらに下がりました。もし答えが部品より高くなったら、足し算をしたか、並列と取り違えたと疑ってください。",
+      "caption": "直列の例 0.9と0.8で0.72",
+      "visual": {
+        "kind": "points",
+        "heading": "直列を計算する",
+        "items": [
+          "0.9の部品",
+          "0.8の部品",
+          "全体は0.72"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-parallel",
+      "start": 269,
+      "end": 294.4,
+      "narration": "並列は、どれか一つが動けば全体が動く形です。動く場合を一つずつ数えると大変なので、止まる場合から考えます。止まるのは、全部の部品が故障したときだけです。故障する確率を全部掛けて、1から引きます。この引き算を忘れないことが、並列の一番のこつです。予備の部品を置いて、止まりにくくする考え方です。",
+      "caption": "並列は全部故障で止まる",
+      "visual": {
+        "kind": "points",
+        "heading": "並列は余事象",
+        "items": [
+          "全部の故障確率を掛ける",
+          "1から引く",
+          "全体は部品より高い"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-parallel-ex",
+      "start": 294.4,
+      "end": 315.6,
+      "narration": "信頼度0.6の部品を二つ、並列につなぎます。一つが故障する確率は、1引く0.6で0.4です。二つとも故障する確率は、0.4かける0.4で0.16。1から引いて、全体は0.84です。答えを0.16のまま選ぶと、故障する確率を信頼度と取り違えます。",
+      "caption": "並列の例 0.6が2つで0.84",
+      "visual": {
+        "kind": "points",
+        "heading": "並列を計算する",
+        "items": [
+          "故障は0.4ずつ",
+          "同時故障は0.16",
+          "全体は0.84"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-mix",
+      "start": 315.6,
+      "end": 337.1,
+      "narration": "直列と並列が混ざった形は、内側のまとまりから一つの部品に置き換えていきます。さきほどの並列は0.84の部品一つと同じです。その後ろに、信頼度0.9の部品を直列につなぐと、0.84かける0.9で0.756です。置き換えてから掛ける、の順番を守ります。",
+      "caption": "組み合わせは内側からまとめる",
+      "visual": {
+        "kind": "points",
+        "heading": "直列と並列の組み合わせ",
+        "items": [
+          "並列の部分をまとめる",
+          "一つの部品とみなす",
+          "残りを直列で掛ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-order",
+      "start": 337.1,
+      "end": 359,
+      "narration": "同じ部品でも、どこに置くかで結果は変わります。令和3年度の基礎科目には、三つの要素を組んだ複数のシステムを、信頼度の高い順に並べる問題がありました。解き方は、システムごとに内側からまとめて数値を出し、大きさを比べるだけです。一つずつ同じ手順を回します。",
+      "caption": "置き方で全体の信頼度が変わる",
+      "visual": {
+        "kind": "points",
+        "heading": "構成を比べる",
+        "items": [
+          "直列の部分を先に計算",
+          "残りと並列でまとめる",
+          "並べる順を比べる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-order-ex",
+      "start": 359,
+      "end": 381.2,
+      "narration": "架空の例で比べます。信頼度0.95、0.8、0.6の部品があり、二つを直列にして、残り一つを並列に置くとします。単独に0.95を置くと、全体は0.974。単独に0.6を置くと0.904です。この比べ方では、信頼度の高い部品を単独の側に置くほうが有利でした。",
+      "caption": "直列2個と単独1個の並列",
+      "visual": {
+        "kind": "points",
+        "heading": "高い部品をどこに置くか",
+        "items": [
+          "単独に0.95を置くと0.974",
+          "単独に0.6を置くと0.904"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-need",
+      "start": 381.2,
+      "end": 402.7,
+      "narration": "目標の信頼度に届くのに、部品が何個必要かを聞かれることもあります。令和2年度には、並列の部分と直列の部品を組み合わせた形で出ました。式を作ったら、個数を2、3、4と順に入れて、初めて目標に届いたところが答えです。無理に対数を使わなくても解けます。",
+      "caption": "必要な個数は順に試す",
+      "visual": {
+        "kind": "points",
+        "heading": "何個必要かを求める",
+        "items": [
+          "並列の信頼度を式にする",
+          "目標の値と比べる",
+          "個数を1つずつ増やす"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-major",
+      "start": 402.7,
+      "end": 426.5,
+      "narration": "次は、三つのうち二つ以上が正常なら動く、多数決の形です。動くのは、ちょうど二個が正常な場合と、三個とも正常な場合です。この二つの確率を足し合わせます。三個とも正常な場合だけで答えを出すと、大事な半分を落とします。どちらか一方だけでは、系が動く場合を数え切れていないからです。",
+      "caption": "2/3多数決は2個と3個を足す",
+      "visual": {
+        "kind": "points",
+        "heading": "多数決の系",
+        "items": [
+          "ちょうど2個が正常",
+          "3個とも正常",
+          "二つを足し合わせる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-major-ways",
+      "start": 426.5,
+      "end": 445.3,
+      "narration": "二個だけ正常という状況は、一通りではありません。故障しているのが一番目、二番目、三番目のどれかで、三通りあります。どれも同じ確率なので、一通りを計算して3を掛けます。3倍を忘れるのが、この型で最も起きやすい抜けです。",
+      "caption": "2個正常の並びは3通り",
+      "visual": {
+        "kind": "points",
+        "heading": "二個正常は3通り",
+        "items": [
+          "故障が1番目",
+          "故障が2番目",
+          "故障が3番目"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-major-ex",
+      "start": 445.3,
+      "end": 465.1,
+      "narration": "部品の信頼度を0.9にします。二個正常の一通りは、0.81かける0.1で0.081。これを3倍して0.243です。三個正常は、0.9を三回掛けて0.729。足し合わせると0.972になります。部品一個の0.9より高くなりました。",
+      "caption": "0.9の部品3個で0.972",
+      "visual": {
+        "kind": "points",
+        "heading": "多数決を計算する",
+        "items": [
+          "2個正常は0.243",
+          "3個正常は0.729",
+          "全体は0.972"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-major-half",
+      "start": 465.1,
+      "end": 485.8,
+      "narration": "多数決は、いつでも信頼度を上げるわけではありません。部品の信頼度が0.5なら、三個のうち二個以上が正常な確率も、ちょうど0.5です。0.5より高い部品なら上がり、低い部品なら下がります。部品を並べれば必ず良くなる、とは考えないでください。",
+      "caption": "0.5より低い部品では逆効果",
+      "visual": {
+        "kind": "points",
+        "heading": "部品の信頼度の境目",
+        "items": [
+          "0.5なら結果も0.5",
+          "高い部品では上がる",
+          "低い部品では下がる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-check",
+      "start": 485.8,
+      "end": 506,
+      "narration": "検算は反対側から数えます。三個とも故障する確率は0.001。一個だけ正常な確率は、三通りで0.027です。合わせて0.028を1から引くと、0.972。同じ値になりました。二通りの計算で一致すれば、足し忘れや3倍の抜けに気づけます。",
+      "caption": "余りの確率で検算する",
+      "visual": {
+        "kind": "points",
+        "heading": "多数決の検算",
+        "items": [
+          "正常0個の確率",
+          "正常1個の確率",
+          "1から引いて確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-exam",
+      "start": 506,
+      "end": 525.6,
+      "narration": "過去の出題を形で並べると、令和2年度は直列と並列の組み合わせ、令和3年度は構成を比べる問題、令和5年度は多数決でした。次も同じ形が出るという予告ではありません。ただ、図や文章から形を見分ける練習は、三つの型をまとめてできます。",
+      "caption": "形を見分けてから式を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "過去の出題の形",
+        "items": [
+          "令和2年度は直列と並列",
+          "令和3年度は構成の比較",
+          "令和5年度は多数決"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c02-end",
+      "start": 525.6,
+      "end": 536.4,
+      "narration": "信頼度の型は、どんなときに全体が止まるかを言葉にできれば、式が自然に決まります。直列と並列と多数決の違いは、そこにあります。",
+      "caption": "止まる条件を言えれば解ける",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "直列は信頼度を掛ける",
+          "並列は故障を掛けて引く",
+          "多数決は2個と3個"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 536.4,
+      "end": 546.8,
+      "narration": "第3章は、2群の定番、2進数と補数、そして論理演算です。ここは公式よりも、手順を順番どおりに書くことが点につながります。",
+      "caption": "第3章 2進数と論理演算",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 2進数と論理",
+        "items": [
+          "基数の変換",
+          "補数",
+          "論理演算"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c03-weight",
+      "start": 546.8,
+      "end": 569.4,
+      "narration": "2進数は、0と1だけで数を表します。一番右の桁から順に、1、2、4、8と重みが倍になります。1が立っている桁の重みを足すと、ふだんの10進数になります。この重みを紙の端に書いておくと、変換で迷いません。桁が増えても、左へ行くたびに2倍になる規則は変わりません。",
+      "caption": "2進数は2のべきの重み",
+      "visual": {
+        "kind": "points",
+        "heading": "桁の重み",
+        "items": [
+          "右から1・2・4・8",
+          "1の桁の重みを足す",
+          "10進数になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r01-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-dec2bin",
+      "start": 569.4,
+      "end": 592.5,
+      "narration": "逆向きも同じ重みを使います。13を2進数にするなら、8と4と1に分けます。8の桁に1、4の桁に1、2の桁に0、1の桁に1。並べると、いち、いち、ぜろ、いちです。最後に重みを足し戻して13になれば、合っています。大きい重みから順に、入るかどうかを確かめていく方法です。",
+      "caption": "13は2進数で1101",
+      "visual": {
+        "kind": "points",
+        "heading": "10進数を2進数へ",
+        "items": [
+          "13を8と4と1に分ける",
+          "使う桁に1を立てる",
+          "1101になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r01-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-fraction",
+      "start": 592.5,
+      "end": 613.2,
+      "narration": "小数も同じ考え方です。小数点の右は、0.5、0.25、0.125と、半分ずつの重みになります。0.625は、0.5と0.125の組なので、小数点の右に、いち、ぜろ、いちと並びます。令和元年度には、整数と小数を分けて変換する問題が出ました。",
+      "caption": "小数は2分の1ずつの重み",
+      "visual": {
+        "kind": "points",
+        "heading": "小数部の重み",
+        "items": [
+          "0.5・0.25・0.125",
+          "整数部と分けて変換",
+          "0.625は0.101"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r01-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-comp-meaning",
+      "start": 613.2,
+      "end": 632.1,
+      "narration": "次は補数です。桁数を決めたうえで、元の数と足したときに決まった形になる相手の数のことです。2進数では、2の補数と1の補数の二つがあります。どちらも桁数が決まっていないと求められないので、問題文の桁数を最初に確認します。",
+      "caption": "補数は足すと決まった形になる相手",
+      "visual": {
+        "kind": "points",
+        "heading": "補数とは",
+        "items": [
+          "足すと決まった形になる",
+          "2の補数と1の補数",
+          "桁数が決まっている"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-comp-def",
+      "start": 632.1,
+      "end": 651.9,
+      "narration": "定義を言葉にします。k桁の2進数Xについて、2の補数は、2のk乗からXを引いた値です。1の補数は、2のk乗から1を引いて、そこからXを引いた値です。二つの違いは、ちょうど1です。この定義が分かっていれば、手順を忘れても戻れます。",
+      "caption": "2の補数と1の補数は1だけ違う",
+      "visual": {
+        "kind": "points",
+        "heading": "二つの補数の定義",
+        "items": [
+          "2の補数は2のk乗引くX",
+          "1の補数はさらに1引く",
+          "差はちょうど1"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-comp-step",
+      "start": 651.9,
+      "end": 670.7,
+      "narration": "実際の計算は、定義どおりに引かなくても構いません。全部の桁の0と1を入れ替えると、1の補数になります。そこに1を足すと、2の補数です。反転は1の補数、足し算まで済んだら2の補数、と名前を付けて書くと、取り違えません。",
+      "caption": "反転して1を足す",
+      "visual": {
+        "kind": "points",
+        "heading": "計算の手順",
+        "items": [
+          "全部の桁を反転する",
+          "1を足す",
+          "2の補数になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-comp-ex",
+      "start": 670.7,
+      "end": 690,
+      "narration": "6桁の例で確かめます。元は、ぜろ、ぜろ、いち、ぜろ、いち、いち。10進数の11です。反転すると、いち、いち、ぜろ、いち、ぜろ、ぜろ。これが1の補数で52。1を足した、いち、いち、ぜろ、いち、ぜろ、いちが2の補数で53です。",
+      "caption": "6桁の001011の補数",
+      "visual": {
+        "kind": "points",
+        "heading": "6桁の例",
+        "items": [
+          "元は001011（11）",
+          "1の補数は110100",
+          "2の補数は110101"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-comp-check",
+      "start": 690,
+      "end": 708.6,
+      "narration": "検算は定義に戻ります。2の補数53を元の11に足すと64、つまり2の6乗です。1の補数52を足すと63、6桁が全部1の状態になります。どちらの補数かを問う選択肢で、二つが入れ替わっていても、足し算一回で見抜けます。",
+      "caption": "元の数と足して確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "補数の検算",
+        "items": [
+          "11足す53は64",
+          "64は2の6乗",
+          "11足す52は63"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-logic",
+      "start": 708.6,
+      "end": 731.7,
+      "narration": "続いて論理演算です。入力が二つなら、組み合わせは4通りしかありません。論理積は両方が1のときだけ1。論理和はどちらかが1なら1。排他的論理和は、二つが違うときだけ1です。否定は、0と1を入れ替えます。この四つを言葉で言えるようにしておくと、長い式も一段ずつ読めます。",
+      "caption": "論理演算は4行の表で解く",
+      "visual": {
+        "kind": "points",
+        "heading": "論理演算",
+        "items": [
+          "ANDは両方1で1",
+          "ORはどちらか1で1",
+          "XORは違うとき1"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-or-xor",
+      "start": 731.7,
+      "end": 751.6,
+      "narration": "取り違えが起きやすいのは、論理和と排他的論理和です。この二つで結果が分かれるのは、入力が両方とも1の行だけです。論理和はここが1、排他的論理和は0になります。残りの三行は同じ結果です。迷ったら、両方1の行を最初に確かめてください。",
+      "caption": "ORとXORは両方1の行が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "二つの違い",
+        "items": [
+          "両方1でORは1",
+          "両方1でXORは0",
+          "他の3行は同じ"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-demorgan",
+      "start": 751.6,
+      "end": 777.6,
+      "narration": "長い否定の式には、ド・モルガンの法則を使います。全体の否定を内側に入れると、かつ、が、または、に入れ替わり、それぞれに否定が付きます。逆向きも同じです。覚えに自信がなければ、4行の表に代入して、両辺の結果が一致するかを見れば確かめられます。式を書き換えたら、片方の行だけでなく、全部の行で確かめます。",
+      "caption": "否定は積と和が入れ替わる",
+      "visual": {
+        "kind": "points",
+        "heading": "ド・モルガンの法則",
+        "items": [
+          "積の否定は否定の和",
+          "和の否定は否定の積",
+          "4行で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-table",
+      "start": 777.6,
+      "end": 796.7,
+      "narration": "真理値表から式を選ぶ問題は、式をいじるより代入が速くて確実です。結果が1になる行を見つけて、選択肢にその0と1を入れます。合わない選択肢を消し、残ったものは、表の全部の行で確かめます。令和2年度は3つの変数で8行、8年度は2つの変数で4行でした。",
+      "caption": "選択肢を表の全部の行に代入する",
+      "visual": {
+        "kind": "points",
+        "heading": "真理値表の問題",
+        "items": [
+          "結果が1の行を探す",
+          "選択肢に0と1を代入",
+          "全部の行が一致するか"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r08-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-table-ex",
+      "start": 796.7,
+      "end": 816.5,
+      "narration": "たとえば、入力が両方0の行だけ結果が1で、ほかの三行は0の表を考えます。この形は、片方の否定と、もう片方の否定の、論理積です。両方0のときは、否定がどちらも1になって成り立ちます。片方でも1があると0になるので、条件に合います。",
+      "caption": "00だけ1ならNOR",
+      "visual": {
+        "kind": "points",
+        "heading": "代入の例",
+        "items": [
+          "入力が両方0で出力1",
+          "他の3行は出力0",
+          "答えは否定どうしの積"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r08-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-bits",
+      "start": 816.5,
+      "end": 839.6,
+      "narration": "ビット列の排他的論理和は、同じ位置の桁ごとに計算します。いち、ぜろ、いち、いち、ぜろ、と、ぜろ、いち、いち、ぜろ、いちを比べます。違う桁に1を立てると、いち、いち、ぜろ、いち、いちです。令和5年度には、ビット列の排他的論理和と論理積を組み合わせた式の問題が出ました。",
+      "caption": "ビット列は桁ごとに計算する",
+      "visual": {
+        "kind": "points",
+        "heading": "ビット列の排他的論理和",
+        "items": [
+          "10110と01101",
+          "違う桁が1",
+          "結果は11011"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-exam",
+      "start": 839.6,
+      "end": 860.1,
+      "narration": "出題を形で並べると、令和元年度と6年度に基数の変換、令和2年度に補数と真理値表、令和3年度と5年度と8年度に論理の問題がありました。どれも、手順を紙に書いて順に進められる形です。計算に自信がない人が、最初に拾いやすい型の候補になります。",
+      "caption": "手順を紙に残せば拾いやすい",
+      "visual": {
+        "kind": "points",
+        "heading": "出題の形",
+        "items": [
+          "令和元・6年度は基数変換",
+          "令和2年度は補数と表",
+          "令和3・5・8年度は論理"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c03-end",
+      "start": 860.1,
+      "end": 871.8,
+      "narration": "この章の基数の変換、補数、論理式は、重み、反転、代入の三つの操作で書き出せます。途中を省かずに桁を揃えて書くと、写し間違いが減ります。",
+      "caption": "この章は重み・反転・代入",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "重みで変換する",
+          "反転して1を足す",
+          "全部の行に代入する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 871.8,
+      "end": 881.7,
+      "narration": "第4章は、ベクトル、行列、そして勾配です。3群で出るこの分野は、答えの形を先に決めると、式の迷いが大きく減ります。",
+      "caption": "第4章 ベクトル・行列・勾配",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 ベクトルと行列",
+        "items": [
+          "内積と射影",
+          "逆行列と行列式",
+          "勾配と発散"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-kind",
+      "start": 881.7,
+      "end": 905.7,
+      "narration": "最初に答えの形を区別します。内積は一つの数です。二つの変数の勾配は、二つの成分を持つベクトルです。逆行列は、元と同じ大きさの行列です。問題の最後の一文を先に読んで、求めるものを一語で余白に書いてから、式を立ててください。選択肢の形を見るだけで、除ける候補が出ることもあります。",
+      "caption": "数かベクトルか行列かを決める",
+      "visual": {
+        "kind": "points",
+        "heading": "答えの形",
+        "items": [
+          "内積は一つの数",
+          "勾配はベクトル",
+          "逆行列は行列"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-inner",
+      "start": 905.7,
+      "end": 932.8,
+      "narration": "内積は、同じ位置の成分どうしを掛けて、足した値です。たとえば、2と3の組と、4と1の組なら、2かける4と、3かける1を足して11です。もう一つ大事なのは、どちらも長さが0でないベクトルなら、内積が0のとき直角に交わる、ということ。これが検算の道具になります。向きが直角なら影が出ない、と考えると意味がつかめます。",
+      "caption": "内積は成分の積の合計",
+      "visual": {
+        "kind": "points",
+        "heading": "内積",
+        "items": [
+          "同じ位置を掛ける",
+          "全部を足す",
+          "0なら直交する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-projection",
+      "start": 932.8,
+      "end": 952.8,
+      "narration": "ベクトルを別の向きへ落とした影を、射影と言います。内積を、向きのベクトルどうしの内積、つまり長さの2乗で割ります。その値を向きのベクトルに掛けます。向きのベクトルの長さが1なら、割る必要はありません。長さを最初に確かめてください。",
+      "caption": "射影は内積を長さの2乗で割る",
+      "visual": {
+        "kind": "points",
+        "heading": "射影",
+        "items": [
+          "分子は内積",
+          "分母は向きの長さの2乗",
+          "向きのベクトルを掛ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-projection-ex",
+      "start": 952.8,
+      "end": 971.7,
+      "narration": "架空の例です。10と5の組を、3と4の向きへ射影します。内積は、30足す20で50。分母は、9足す16で25。割ると2なので、向きのベクトルを2倍して、射影は6と8の組です。内積の50は途中の値で、答えではありません。",
+      "caption": "10,5を3,4へ射影すると6,8",
+      "visual": {
+        "kind": "points",
+        "heading": "射影を計算する",
+        "items": [
+          "内積は50",
+          "分母は25",
+          "射影は6と8"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-projection-check",
+      "start": 971.7,
+      "end": 992,
+      "narration": "元のベクトルから射影を引くと、4とマイナス3の組が残ります。これと向きのベクトルの内積は、12引く12で0です。残りが直角になっていれば、射影は正しく求まっています。長さを聞かれたら、6と8の組の長さ、つまり10まで計算してください。",
+      "caption": "残りが直交するかで確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "射影の検算",
+        "items": [
+          "元から射影を引く",
+          "残りは4と-3",
+          "内積は0になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-identity",
+      "start": 992,
+      "end": 1012,
+      "narration": "公式が正しいかを問う問題もあります。令和4年度には、内積や外積の式のうち、必ずしも成り立たないものを選ぶ問題が出ました。文字の式で悩んだら、1と0だけの簡単な成分を入れて、左右を計算します。違う値になれば、その式は成り立ちません。",
+      "caption": "外積と内積の性質は成分で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "成分で試す",
+        "items": [
+          "式が成り立つかを問う",
+          "簡単な成分を入れる",
+          "左右が違えば不成立"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r04-basic/article.mdx"
+    },
+    {
+      "sceneId": "c04-inverse",
+      "start": 1012,
+      "end": 1036.3,
+      "narration": "逆行列は、元の行列に掛けると、単位行列になる行列です。単位行列は、対角が1で、ほかが0の行列です。行列式が0の場合は、逆行列がありません。選択式なら、候補を元の行列に掛けて、単位行列になるかを調べる方法も使えます。割り算の代わりに使う行列だと考えると、役割が分かりやすくなります。",
+      "caption": "逆行列は掛けて単位行列",
+      "visual": {
+        "kind": "points",
+        "heading": "逆行列",
+        "items": [
+          "掛けると単位行列",
+          "行列式が0なら存在しない",
+          "選択肢を掛けて確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-inverse-formula",
+      "start": 1036.3,
+      "end": 1053.3,
+      "narration": "2行2列なら公式が使えます。左上と右下を入れ替え、残る二つの符号を反転し、行列式で割ります。行列式は、左上かける右下から、右上かける左下を引いた値です。割る前に、行列式が0でないことを確かめます。",
+      "caption": "2行2列は入れ替えて符号を変える",
+      "visual": {
+        "kind": "points",
+        "heading": "2行2列の公式",
+        "items": [
+          "対角を入れ替える",
+          "残りの符号を反転",
+          "行列式で割る"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-inverse-ex",
+      "start": 1053.3,
+      "end": 1072.6,
+      "narration": "上の行が4と3、下の行が2と2の行列を使います。行列式は、8引く6で2です。対角を入れ替え、残りの符号を反転すると、上が2とマイナス3、下がマイナス2と4。全部を2で割ると、上が1とマイナス1.5、下がマイナス1と2です。",
+      "caption": "4,3,2,2の逆行列",
+      "visual": {
+        "kind": "points",
+        "heading": "逆行列を計算する",
+        "items": [
+          "行列式は2",
+          "入れ替えと符号反転",
+          "2で割る"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-inverse-check",
+      "start": 1072.6,
+      "end": 1092.6,
+      "narration": "元の行列に掛けて確かめます。左上は4引く3で1。右下はマイナス3足す4で1。右上はマイナス6足す6で0。左下は2引く2で0です。単位行列になりました。一つの成分だけが合っても決めずに、0になるはずの場所まで必ず見るくせを付けます。",
+      "caption": "掛けて4成分すべてを確認する",
+      "visual": {
+        "kind": "points",
+        "heading": "逆行列の検算",
+        "items": [
+          "左上と右下は1",
+          "右上と左下は0",
+          "1成分で決めない"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-det",
+      "start": 1092.6,
+      "end": 1118.6,
+      "narration": "令和8年度には、文字を含む3行3列の行列式が0になる組み合わせを選ぶ問題が出ました。1行目の成分ごとに、残りの2行2列の行列式を掛けて、符号を交互に付けます。整理すると文字の簡単な式になるので、選択肢を順に代入して、0になる組を選びます。展開の符号を書き忘れないように、先に三つの符号を書き込みます。",
+      "caption": "3行3列の行列式は展開する",
+      "visual": {
+        "kind": "points",
+        "heading": "行列式の条件",
+        "items": [
+          "第1行で展開する",
+          "文字の1次式になる",
+          "0になる組を代入で探す"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r08-basic/article.mdx"
+    },
+    {
+      "sceneId": "c04-triangular",
+      "start": 1118.6,
+      "end": 1139.4,
+      "narration": "令和5年度と7年度の逆行列の問題は、0が多い三角の形でした。0の成分があると、積の計算は大幅に減ります。選択肢どうしで違いが出る列を先に計算し、合わないものを消します。ただし、消去法で残っただけでは不十分です。残った候補も掛けて確かめます。",
+      "caption": "0の多い行列は計算が軽い",
+      "visual": {
+        "kind": "points",
+        "heading": "上三角と下三角",
+        "items": [
+          "0の成分を使う",
+          "違いが出る列から見る",
+          "残った候補も確認する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-gradient",
+      "start": 1139.4,
+      "end": 1162.2,
+      "narration": "勾配は、二つの変数の関数を、それぞれの変数で偏微分して、並べたベクトルです。xで偏微分するときは、yを定数とみなします。yで偏微分するときは、xを定数とみなします。点の座標は、偏微分が終わってから代入します。勾配は、値がいちばん急に増える向きを表すベクトルです。",
+      "caption": "勾配は偏微分を並べたもの",
+      "visual": {
+        "kind": "points",
+        "heading": "勾配",
+        "items": [
+          "xで微分はyを定数",
+          "yで微分はxを定数",
+          "並べて勾配"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-gradient-ex",
+      "start": 1162.2,
+      "end": 1180.6,
+      "narration": "関数は、xの2乗足す2xy。点は、xが3、yが1です。xで偏微分すると、2x足す2y。yで偏微分すると、2x。点を代入して、勾配は8と6の組です。もし先に座標を代入すると、定数だけが残って、微分できなくなります。",
+      "caption": "x²+2xyの3,1での勾配",
+      "visual": {
+        "kind": "points",
+        "heading": "勾配を計算する",
+        "items": [
+          "xの偏微分は2x+2y",
+          "yの偏微分は2x",
+          "点を代入して8と6"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-norm",
+      "start": 1180.6,
+      "end": 1199.7,
+      "narration": "長さを聞かれたら、成分をそれぞれ2乗して足し、平方根を取ります。64足す36で100、長さは10です。8足す6の14でも、8と6の組のままでもありません。令和2年度と7年度の勾配の問題は、この長さまで求めさせる形でした。",
+      "caption": "勾配の長さは2乗して足して根号",
+      "visual": {
+        "kind": "points",
+        "heading": "ベクトルか長さか",
+        "items": [
+          "成分は8と6",
+          "8足す6ではない",
+          "長さは10"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c04-divergence",
+      "start": 1199.7,
+      "end": 1219.2,
+      "narration": "似た名前の計算に、発散と回転があります。発散は、ベクトルの各成分を、対応する変数で偏微分して足した、一つの数です。回転は、結果がベクトルになります。令和2年度は発散、3年度は回転が出ました。答えの形で、選択肢を先に絞れます。",
+      "caption": "発散は各成分の偏微分の和",
+      "visual": {
+        "kind": "points",
+        "heading": "発散と回転",
+        "items": [
+          "発散は一つの数",
+          "回転はベクトル",
+          "答えの形で絞る"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c04-divergence-ex",
+      "start": 1219.2,
+      "end": 1237.1,
+      "narration": "発散の手順を架空の例で確かめます。成分が、xの2乗、3y、zの2乗のベクトルを、xが1、yが2、zが3の点で調べます。それぞれ対応する変数で微分して、2x、3、2z。点を代入して、2足す3足す6で11です。",
+      "caption": "発散の例は11",
+      "visual": {
+        "kind": "points",
+        "heading": "発散を計算する",
+        "items": [
+          "x²をxで微分して2x",
+          "3yをyで微分して3",
+          "z²をzで微分して2z"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c04-end",
+      "start": 1237.1,
+      "end": 1249.1,
+      "narration": "この章のつながりは、求める量の形を決め、計算し、元の関係へ戻して確かめることです。直交、単位行列、長さ。確かめ方があれば安心して拾えます。",
+      "caption": "形を決めてから計算し元に戻す",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "答えの形を先に書く",
+          "計算する",
+          "元の関係で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1249.1,
+      "end": 1259.2,
+      "narration": "第5章は数値計算です。ニュートン法と数値積分は、式が何を表しているかを図のイメージで理解すると、忘れにくくなります。",
+      "caption": "第5章 数値計算",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 数値計算",
+        "items": [
+          "ニュートン法",
+          "台形則とシンプソン則",
+          "誤差の知識"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-newton",
+      "start": 1259.2,
+      "end": 1284,
+      "narration": "ニュートン法は、方程式の答えを近似で探す方法です。今の値の位置で曲線に接線を引き、その接線が横軸と交わる点を、次の値にします。次は、その点で曲線の接線を引き直します。これをくり返すと、多くの場合は答えに近づいていきます。曲線のままでは解きにくいので、接線という直線に置き換えて考えます。",
+      "caption": "接線が横軸と交わる点へ移る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ニュートン法の考え方",
+        "sheetTitle": "ニュートン法の考え方",
+        "rows": [
+          {
+            "label": "手順1",
+            "value": "今の点で接線を引く"
+          },
+          {
+            "label": "手順2",
+            "value": "横軸との交点を次の値に"
+          },
+          {
+            "label": "手順3",
+            "value": "これを繰り返す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-formula",
+      "start": 1284,
+      "end": 1303.6,
+      "narration": "式で言えば、次の値は、今の値から、関数の値を導関数の値で割ったものを引きます。関数の値は、曲線の高さです。導関数の値は、接線の傾きです。高さを傾きで割ると、横にどれだけ動けば横軸に届くかが出ます。分母は傾き、と覚えてください。",
+      "caption": "次の値は今の値引く高さ割る傾き",
+      "visual": {
+        "kind": "points",
+        "heading": "更新の式",
+        "items": [
+          "高さは関数の値",
+          "傾きは導関数の値",
+          "引いて次の値"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-newton-ex1",
+      "start": 1303.6,
+      "end": 1323.2,
+      "narration": "架空の例として、xの2乗引く10が0、の正の答えを、3から始めて求めます。3を入れると、高さはマイナス1。導関数は2xなので、傾きは6です。3からマイナス6分の1を引くので、足し算になって、次の値は6分の19、約3.17です。",
+      "caption": "x²-10を3から1回更新",
+      "visual": {
+        "kind": "points",
+        "heading": "1回目の計算",
+        "items": [
+          "高さは-1",
+          "傾きは6",
+          "次の値は6分の19"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-newton-ex2",
+      "start": 1323.2,
+      "end": 1346.8,
+      "narration": "2回目は、6分の19を、関数と導関数の両方に入れます。高さは36分の1、傾きは3分の19です。高さを傾きで割ると228分の1。引くと、228分の721で、約3.1623です。10の平方根は約3.1623なので、2回で、かなり近づきました。分母に前の6を残さないでください。",
+      "caption": "2回目は新しい値を両方に入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "2回目の計算",
+        "items": [
+          "高さは36分の1",
+          "傾きは3分の19",
+          "約3.1623になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-stop",
+      "start": 1346.8,
+      "end": 1364.4,
+      "narration": "答えに近づいたかの測り方には、二つあります。前の値からの変化と、元の式に入れたときのずれ、つまり残差です。この二つは別の指標です。問題に、いつ止めるかの条件が書いてあれば、その指標としきい値を使います。",
+      "caption": "近さの測り方は問題で決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "止める条件",
+        "items": [
+          "値の変化を見る",
+          "残差を見る",
+          "問題の指定に従う"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-caution",
+      "start": 1364.4,
+      "end": 1384.2,
+      "narration": "ニュートン法は、いつでも答えに近づくわけではありません。傾きが0の点では、割り算ができません。傾きがとても小さいと、次の値が大きく離れることがあります。始める値によって、別の答えに向かったり、収束しなかったりする場合もあります。",
+      "caption": "傾きゼロでは計算できない",
+      "visual": {
+        "kind": "points",
+        "heading": "使えない場合",
+        "items": [
+          "傾き0は割れない",
+          "初期値で結果が変わる",
+          "収束しないこともある"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-flow",
+      "start": 1384.2,
+      "end": 1410,
+      "narration": "令和6年度には、ニュートン法の流れ図の空欄を埋める問題が出ました。初期値を置き、関数と導関数の値から更新の量を出して、止めるかを判定し、まだなら値を更新する順です。一周分を紙に書いて、各段階でどの値が残っているかを追うと、順番の誤りに気づけます。箱の順番が入れ替わると、古い値で判定してしまいます。",
+      "caption": "流れ図は1周を紙で追う",
+      "visual": {
+        "kind": "points",
+        "heading": "流れ図の問題",
+        "items": [
+          "初期値を置く",
+          "高さと傾きを求める",
+          "判定して、まだなら更新"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r06-basic/article.mdx"
+    },
+    {
+      "sceneId": "c05-integral",
+      "start": 1410,
+      "end": 1432.1,
+      "narration": "次は数値積分です。積分は、曲線の下の面積と考えられます。等間隔の点で関数の値を調べ、面積を近似します。台形則は、隣の点を直線で結びます。シンプソン則は、三つの点を通る2次式で曲線を近似します。どちらも、式の形を知らなくても、点の値が分かれば計算できます。",
+      "caption": "面積を関数の値で近似する",
+      "visual": {
+        "kind": "points",
+        "heading": "数値積分",
+        "items": [
+          "点を等間隔に取る",
+          "台形則は直線で結ぶ",
+          "シンプソン則は曲線で"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-h",
+      "start": 1432.1,
+      "end": 1448.3,
+      "narration": "ここでつまずくのが、刻み幅です。刻み幅は、隣り合う点の距離を表します。点が三つなら、積分する区間の全体の幅は、刻み幅の2倍です。全体の幅をそのまま刻み幅に入れると、答えは2倍になります。",
+      "caption": "刻み幅は隣の点の距離",
+      "visual": {
+        "kind": "points",
+        "heading": "hの意味",
+        "items": [
+          "点が3つ",
+          "全体の幅は2h",
+          "hは全体の幅ではない"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-weights",
+      "start": 1448.3,
+      "end": 1465.5,
+      "narration": "係数は組で覚えます。台形則は、刻み幅を2で割って、1、2、1の重みを掛けた合計です。シンプソン則は、刻み幅を3で割って、1、4、1の重みです。中央の重みが違うだけでなく、前に掛ける割り方も違います。",
+      "caption": "台形は1,2,1 シンプソンは1,4,1",
+      "visual": {
+        "kind": "points",
+        "heading": "係数の組",
+        "items": [
+          "台形は刻み幅の半分",
+          "シンプソンは3分の1",
+          "重みと分母を組で"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-int-ex",
+      "start": 1465.5,
+      "end": 1484.4,
+      "narration": "xの2乗足す2を、0から4まで積分します。点は0、2、4で、刻み幅は2、関数の値は2、6、18です。台形則は、1かける、2足す12足す18で32。シンプソン則は、3分の2かける44で3分の88、約29.33になります。",
+      "caption": "x²+2を0から4まで",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ関数で比べる",
+        "items": [
+          "値は2と6と18",
+          "台形則は32",
+          "シンプソンは約29.33"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-int-check",
+      "start": 1484.4,
+      "end": 1503.9,
+      "narration": "普通に積分すると、3分の64足す8で、3分の88です。2次の関数なので、シンプソン則は厳密な値と一致しました。台形則の32は大きめです。下に膨らんだ曲線では、点を結ぶ直線が曲線の上を通るからです。大小の向きも検算に使えます。",
+      "caption": "2次式ならシンプソンは一致する",
+      "visual": {
+        "kind": "points",
+        "heading": "厳密値と比べる",
+        "items": [
+          "厳密値は3分の88",
+          "台形則は大きめ",
+          "図形の形と対応する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-const",
+      "start": 1503.9,
+      "end": 1528.9,
+      "narration": "公式に自信がないときは、定数の関数で試します。高さが4の定数を、1から5まで積分すると、面積は16です。点は1、3、5で刻み幅は2。シンプソン則に入れると、3分の2かける、4足す16足す4で16。一致しなければ、係数か幅が違います。定数なら面積が長方形なので、答えを暗算で出せるからです。",
+      "caption": "定数関数で係数を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "係数の確認",
+        "items": [
+          "高さ4で幅4",
+          "面積は16",
+          "式も16になるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c05-exam",
+      "start": 1528.9,
+      "end": 1547.7,
+      "narration": "シンプソン則で定積分を計算する問題は令和元年度の再試験に、ニュートン法の流れ図は令和6年度に、シンプソン則の式を選ぶ問題は令和7年度に出ています。記号は年度で違うので、点の数と間隔を自分で書き直してから式を当てます。",
+      "caption": "出た年度と形を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "数値計算の出題",
+        "items": [
+          "令和元年度再試験は積分",
+          "令和6年度はニュートン法",
+          "令和7年度は公式の選択"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r07-basic/article.mdx"
+    },
+    {
+      "sceneId": "c05-error",
+      "start": 1547.7,
+      "end": 1566.8,
+      "narration": "計算しなくても答えられる数値の問題もあります。近似で生じるずれと、桁を丸めて生じるずれは別物です。値の近い二つの数を引くと、有効な桁が失われる、桁落ちも定番です。令和5年度や8年度には、こうした知識を問う問題が出ました。",
+      "caption": "誤差の知識問題は拾いやすい",
+      "visual": {
+        "kind": "points",
+        "heading": "誤差の種類",
+        "items": [
+          "近似による誤差",
+          "丸めによる誤差",
+          "桁落ちに注意"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
+    },
+    {
+      "sceneId": "c05-end",
+      "start": 1566.8,
+      "end": 1578.5,
+      "narration": "数値計算は、接線を使うのか、面積を近似するのかを先に決めれば、式の意味が思い出せます。迷う記号は、自分の言葉に直してから当てはめます。",
+      "caption": "何を近似するかが分かれば戻れる",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "接線の交点で更新",
+          "刻み幅は点の間隔",
+          "定数で検算"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1578.5,
+      "end": 1588.6,
+      "narration": "第6章は電気回路です。最初に見るのは線の形ではなく、どの点とどの点の間に抵抗がつながっているか、という点の関係です。",
+      "caption": "第6章 電気回路の計算",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 電気回路",
+        "items": [
+          "直列と並列",
+          "対称性",
+          "節点の式"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-node",
+      "start": 1588.6,
+      "end": 1613.1,
+      "narration": "抵抗を通らず導線だけでつながった点は、同じ電位の一つの点として扱います。これを節点と呼びます。線が長くても曲がっていても同じです。一方、紙の上で線が交わっていても、接続しているとは限りません。接続の印と問題文を確認してください。回路図の見た目に引っ張られないための、最初の準備です。",
+      "caption": "抵抗のない線でつながる点は同じ",
+      "visual": {
+        "kind": "points",
+        "heading": "節点の考え方",
+        "items": [
+          "導線でつながれば同じ点",
+          "線の長さは関係ない",
+          "交差は接続とは限らない"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-label",
+      "start": 1613.1,
+      "end": 1632.2,
+      "narration": "解く前に、二つの端をA、Bとし、間の点にC、Dと名前を付けます。AとCの間に何オーム、CとBの間に何オーム、と言葉で書き出してから描き直します。立体の図でも、平らな図に移せます。同じ点を別の点にしないことが一番大切です。",
+      "caption": "点に名前を付けて描き直す",
+      "visual": {
+        "kind": "points",
+        "heading": "最初の作業",
+        "items": [
+          "両端をAとBにする",
+          "間の点をCやDに",
+          "言葉で接続を書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-rule",
+      "start": 1632.2,
+      "end": 1655.3,
+      "narration": "直列は、途中で電流が分かれず、二つの抵抗に同じ電流が流れる形です。抵抗を足します。並列は、二つの抵抗の両端が同じ二つの点につながり、同じ電圧が掛かる形です。図で横に並んで見える、というだけで決めないでください。分かれ道があるかを、間の点ごとに指でたどって確かめます。",
+      "caption": "直列は同じ電流 並列は同じ電圧",
+      "visual": {
+        "kind": "points",
+        "heading": "直列と並列の条件",
+        "items": [
+          "直列は分かれ道がない",
+          "並列は両端が同じ",
+          "形で決めない"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-parallel",
+      "start": 1655.3,
+      "end": 1673.9,
+      "narration": "並列の合成抵抗は、逆数を足して、もう一度逆数にします。二つなら、掛けた値を足した値で割る形です。正の抵抗の並列は、どちらの抵抗よりも小さくなります。小さくなっていなければ、逆数のまま止めたか、式を取り違えています。",
+      "caption": "並列は積を和で割る",
+      "visual": {
+        "kind": "points",
+        "heading": "並列の式",
+        "items": [
+          "逆数を足して逆数に戻す",
+          "二つなら積割る和",
+          "答えは小さくなる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-example",
+      "start": 1673.9,
+      "end": 1692.1,
+      "narration": "架空の回路です。AからCへ4オーム。CからBへは枝が二本あります。一本は2オームと4オームを続けてつないだ枝、もう一本は3オームです。Cで電流が分かれるので、ここでは足し算を急がず、枝の中からまとめていきます。",
+      "caption": "4オームの後ろに2つの枝",
+      "visual": {
+        "kind": "points",
+        "heading": "例の回路",
+        "items": [
+          "AからCは4オーム",
+          "CからBは二つの枝",
+          "枝は2と4の直列と3"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-plan",
+      "start": 1692.1,
+      "end": 1708.4,
+      "narration": "この形は、三段階でまとめます。最初に枝の中の直列、次に二つの枝の並列、最後に手前の抵抗との直列です。順番を番号で書いておくと、途中で足し算と並列が混ざりません。では、数値を入れていきます。",
+      "caption": "解く前に順番を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "まとめる順番を決める",
+        "items": [
+          "枝の中の直列",
+          "二つの枝の並列",
+          "手前との直列"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-solve",
+      "start": 1708.4,
+      "end": 1727.9,
+      "narration": "まず一本目の枝の中は、直列なので6オーム。次に、6オームと3オームの並列は、18割る9で2オーム。最後に、4オームと直列にして、全体は6オームです。内側から外側へ、一段ずつ置き換える順番が崩れなければ、複雑な図でも同じです。",
+      "caption": "枝をまとめて全体は6オーム",
+      "visual": {
+        "kind": "points",
+        "heading": "順番にまとめる",
+        "items": [
+          "枝の中で2足す4は6",
+          "6と3の並列は2",
+          "4足す2で全体は6"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-check",
+      "start": 1727.9,
+      "end": 1746.7,
+      "narration": "18ボルトを掛けたと考えて検算します。全体の電流は、18割る6で3アンペア。AからCで12ボルト下がるので、CとBの間は6ボルトです。6オームの枝に1アンペア、3オームの枝に2アンペア。足すと3アンペアで一致します。",
+      "caption": "電流の和で検算する",
+      "visual": {
+        "kind": "points",
+        "heading": "18ボルトで確かめる",
+        "items": [
+          "全電流は3アンペア",
+          "枝は1と2アンペア",
+          "足すと3アンペア"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-bridge",
+      "start": 1746.7,
+      "end": 1769.1,
+      "narration": "次は対称性です。AからC、CからB、AからD、DからBを、どれも同じ3オームでつなぎ、CとDの間にも抵抗を置きます。上下の枝で電圧の分かれ方が同じなので、CとDは同じ電位になります。電位差がないので、中央の抵抗に電流は流れません。これを平衡の状態と言います。",
+      "caption": "対称な回路は中央の電流がゼロ",
+      "visual": {
+        "kind": "points",
+        "heading": "平衡ブリッジ",
+        "items": [
+          "上下の枝は同じ抵抗",
+          "中間点は同じ電位",
+          "中央に電流が流れない"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-bridge-ex",
+      "start": 1769.1,
+      "end": 1787.7,
+      "narration": "中央の抵抗に電流が流れないので、計算では外して考えられます。上の枝は3足す3で6オーム、下の枝も6オーム。二つを並列にして、全体は3オームです。抵抗が0になったのではなく、両端の電圧の差が0になったことが理由です。",
+      "caption": "中央を除いて全体は3オーム",
+      "visual": {
+        "kind": "points",
+        "heading": "対称性を使う",
+        "items": [
+          "上は3足す3で6",
+          "下も6",
+          "並列で3オーム"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-symmetry",
+      "start": 1787.7,
+      "end": 1812,
+      "narration": "中央だから消せる、と形だけで覚えないでください。抵抗の配置が対称でも、電圧を掛ける端子の位置が対称でなければ、同じ電位とは限りません。上下の枝の抵抗を一つ変えただけでも、根拠が失われることがあります。端子のAとBはそのままにして、CとDを入れ替えても同じ回路になるかを確認します。",
+      "caption": "対称性は端子の置き方まで見る",
+      "visual": {
+        "kind": "points",
+        "heading": "対称性の条件",
+        "items": [
+          "電源側も対称か",
+          "枝の抵抗が違うと崩れうる",
+          "根拠を一文で書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-nodeeq",
+      "start": 1812,
+      "end": 1834.6,
+      "narration": "直列と並列にまとめられないときは、点の電位を未知数に置きます。ある点に流れ込む電流の合計と、流れ出る電流の合計は等しい、という条件で式を立てます。電流は、両端の電位の差を抵抗で割った値です。流れる向きを先に仮に決め、答えが負になったら実際は逆向き、と読みます。",
+      "caption": "まとめられないときは節点の式",
+      "visual": {
+        "kind": "points",
+        "heading": "節点の電位",
+        "items": [
+          "未知の点の電位を置く",
+          "流入と流出を等しく",
+          "方程式を解く"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-nodeeq-ex",
+      "start": 1834.6,
+      "end": 1852.5,
+      "narration": "Aが10ボルト、Bが0ボルト。AからCへ2オーム、CからBへ4オームの枝を二本つなぎます。Cの電位をVと置くと、10引くVを2で割った値が、Vを4で割った値の2倍に等しくなります。解くと、Vは5ボルトです。",
+      "caption": "節点の式で電位は5ボルト",
+      "visual": {
+        "kind": "points",
+        "heading": "式を解く",
+        "items": [
+          "Aは10ボルト",
+          "流入は2オーム側",
+          "流出は4オーム2本"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-nodeeq-check",
+      "start": 1852.5,
+      "end": 1871.4,
+      "narration": "流れ込む電流は、5ボルトの差を2オームで割って2.5アンペアです。別の方法でも確かめます。4オーム二本の並列は2オーム、AからCの2オームを足して4オーム。10ボルト割る4オームで2.5アンペアと、同じ値になりました。",
+      "caption": "合成抵抗でも同じ電流になる",
+      "visual": {
+        "kind": "points",
+        "heading": "別の方法で確かめる",
+        "items": [
+          "流入は2.5アンペア",
+          "全体は4オーム",
+          "10割る4も2.5"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c06-exam",
+      "start": 1871.4,
+      "end": 1892.4,
+      "narration": "合成抵抗は、令和5年度に導線で作った回路、令和6年度に接続点を区別する回路、令和7年度に正四面体の回路が出ています。令和7年度の解析には、磁界の中を動く導体の問題もありましたが、こちらは合成抵抗とは別の式が要ります。型の範囲を分けて考えます。",
+      "caption": "回路は接続点の書き直しから",
+      "visual": {
+        "kind": "points",
+        "heading": "回路の出題",
+        "items": [
+          "令和5年度は導線の合成",
+          "令和6年度は接続点",
+          "令和7年度は正四面体"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r07-basic/article.mdx"
+    },
+    {
+      "sceneId": "c06-end",
+      "start": 1892.4,
+      "end": 1905.1,
+      "narration": "回路は、点の名前さえ正しく付けられれば、残りは、合成の式か節点の式に沿って計算を進めます。最後は電流の和か、別の方法で同じ値になるかを確かめます。",
+      "caption": "点の名前を付ければ型に乗る",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "節点に名前を付ける",
+          "条件で直列か並列か",
+          "電流で検算する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1905.1,
+      "end": 1916.2,
+      "narration": "第7章は、ここまでの型を使って、どれを拾うかを決める章です。これから話す分け方は、この動画の提案で、公式の決まりではありません。",
+      "caption": "第7章 拾う問題の決め方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 拾う問題の決め方",
+        "items": [
+          "拾う",
+          "練習すれば拾う",
+          "後回し"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-three",
+      "start": 1916.2,
+      "end": 1940.3,
+      "narration": "五つの型を、三つに分けてください。一つ目は、途中式を最後まで書ける型。二つ目は、少し練習すれば書ける型。三つ目は、今回は後回しにする型です。判断の基準は、答えが合うかではなく、途中式を自分の手で書き出せるかどうかです。同じ型でも、数値の扱いに慣れるほど、分類は上がっていきます。",
+      "caption": "型を3つに分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "3つの仕分け",
+        "items": [
+          "途中式を最後まで書ける",
+          "練習すれば書ける",
+          "今回は後回し"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-criteria",
+      "start": 1940.3,
+      "end": 1959.8,
+      "narration": "拾ってよい型の目安は三つです。式を使ってよい条件が分かる。計算の順番を書き出せる。答えの確かめ方がある。信頼度なら独立と止まる条件、行列なら掛けて単位行列、回路なら電流の和です。三つそろえば、本番で手が止まりにくくなります。",
+      "caption": "拾う目安は条件と手順と検算",
+      "visual": {
+        "kind": "points",
+        "heading": "拾うための3条件",
+        "items": [
+          "式を使う条件が分かる",
+          "順番を書き出せる",
+          "確かめ方がある"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-groups",
+      "start": 1959.8,
+      "end": 1983.4,
+      "narration": "群ごとに3問ずつなので、型も群の中で数えます。信頼度は1群、2進数と論理は2群、ベクトル、数値、回路は3群です。3群は3問を選ぶので、拾える型が一つだけだと心もとなくなります。二つか三つは書ける状態を目指してください。1群と2群も、知識問題と合わせて3問になれば足ります。",
+      "caption": "群ごとに3問をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "群の中で数える",
+        "items": [
+          "1群の信頼度",
+          "2群の2進数と論理",
+          "3群の行列と数値と回路"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-knowledge",
+      "start": 1983.4,
+      "end": 2002.9,
+      "narration": "3問は、計算だけで埋めなくて大丈夫です。用語の定義や、誤りの理由を自分の言葉で説明できる問題があれば、そちらが確実なこともあります。1群の用語や統計的検定、3群の誤差の知識は、その候補です。見渡してから、解く3問を決めます。",
+      "caption": "知識問題と組み合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "計算以外の問題",
+        "items": [
+          "用語の定義を説明する",
+          "誤りの理由を言う",
+          "3問の残りを埋める"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-extra",
+      "start": 2002.9,
+      "end": 2020.3,
+      "narration": "五つの型に入れなかった計算もあります。令和元年度と7年度の待ち行列、令和2年度や6年度の線形計画、8年度の利益を最大にする計算などです。五つが安定してから、余力で足すのが無理のない順番です。全部を一度に抱えないでください。",
+      "caption": "待ち行列などは追加の候補",
+      "visual": {
+        "kind": "points",
+        "heading": "ほかの計算",
+        "items": [
+          "待ち行列",
+          "線形計画",
+          "必要なら追加する"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r07-basic/article.mdx"
+    },
+    {
+      "sceneId": "c07-skip",
+      "start": 2020.3,
+      "end": 2043.7,
+      "narration": "公式が思い出せない、途中式が一行も書けない、という問題は、深追いせずに別の問題へ移ります。手順を再現できる問題を優先するほうが、点につながります。どのくらい考えたら移るかは、自分で過去問を解くときに決めておくと迷いません。その場の意地で粘るより、選ぶ権利を使いましょう。",
+      "caption": "手が止まったら別の問題へ",
+      "visual": {
+        "kind": "points",
+        "heading": "後回しの決め方",
+        "items": [
+          "公式が出ない",
+          "途中式が書けない",
+          "別の問題へ移る"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c07-record",
+      "start": 2043.7,
+      "end": 2062.8,
+      "narration": "練習では、正答の番号より、どの操作で崩れたかを残してください。掛ける順番、偏微分の前の代入、刻み幅の取り違え、のように一つに絞ります。次は数値を一つだけ変えて、もう一度解きます。これで、数値が違う問題への備えになります。",
+      "caption": "間違えた操作を一つ記録する",
+      "visual": {
+        "kind": "points",
+        "heading": "練習の仕方",
+        "items": [
+          "どの操作で崩れたか",
+          "数値を1つ変える",
+          "もう一度解く"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c07-end",
+      "start": 2062.8,
+      "end": 2072,
+      "narration": "後回しを決めることも、時間を守るための判断です。拾う型が決まれば、勉強の時間をどこに使うかも見えてきます。",
+      "caption": "拾うかは書けるかで決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "型を3つに分ける",
+          "群の中で3問",
+          "後回しも立派な判断"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 2072,
+      "end": 2085.4,
+      "narration": "第8章は、通しの確認です。問いを話したら、答えの前に自分で考えてください。手元で止めて解いてもかまいません。五つの問いは、ここまでの型を一つずつ使います。",
+      "caption": "第8章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 通しの確認",
+        "items": [
+          "問いを聞く",
+          "自分で考える",
+          "答えを確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 2085.4,
+      "end": 2103,
+      "narration": "一問目。信頼度0.7の部品と、0.5の部品を並列につなぎます。二つは独立に故障するとします。全体の信頼度はいくつでしょうか。故障する確率から考えるのがこつです。止めて、紙に書いてから先へ進んでください。",
+      "caption": "問1 並列の信頼度は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1 信頼度",
+        "items": [
+          "0.7と0.5の部品",
+          "並列につなぐ",
+          "全体の信頼度は"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 2103,
+      "end": 2119.5,
+      "narration": "答えは0.85です。故障する確率は、0.3と0.5。二つとも故障する確率は、掛けて0.15です。1から引くと0.85になります。二つの部品のどちらよりも高いので、並列の性質にも合っています。",
+      "caption": "答え1 全体は0.85",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "故障は0.3と0.5",
+          "掛けて0.15",
+          "1から引いて0.85"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r03-basic/article.mdx"
+    },
+    {
+      "sceneId": "c08-q2",
+      "start": 2119.5,
+      "end": 2135.7,
+      "narration": "二問目。6桁の2進数、ぜろ、いち、ぜろ、いち、ぜろ、ぜろ、の2の補数はどうなるでしょうか。10進数では20にあたる数です。反転と足し算の順番を声に出して、答えの6桁を書いてみてください。",
+      "caption": "問2 010100の2の補数は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2 補数",
+        "items": [
+          "6桁の010100",
+          "2の補数は",
+          "反転して1を足す"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 2135.7,
+      "end": 2153.3,
+      "narration": "答えは、いち、ぜろ、いち、いち、ぜろ、ぜろです。反転すると、いち、ぜろ、いち、ぜろ、いち、いち。1を足して、この答えになります。10進数では44で、元の20と足すと64、2の6乗になるので合っています。",
+      "caption": "答え2 101100で44",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "反転は101011",
+          "1を足して101100",
+          "20足す44は64"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
+    },
+    {
+      "sceneId": "c08-q3",
+      "start": 2153.3,
+      "end": 2172.9,
+      "narration": "三問目。上の行が5と2、下の行が10とkの2行2列の行列があります。この行列に逆行列がなくなるのは、kがいくつのときでしょうか。手がかりは、逆行列がなくなる条件です。2行2列の行列式の計算を思い出して、式を立ててみてください。",
+      "caption": "問3 行列式が0になるkは",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3 行列",
+        "items": [
+          "上の行は5と2",
+          "下の行は10とk",
+          "逆行列がない条件"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 2172.9,
+      "end": 2189.1,
+      "narration": "答えは4です。逆行列がないのは、行列式が0のときです。行列式は、5かけるk引く、2かける10なので、5k引く20。これを0と置くと、kは4になります。4のとき、下の行は上の行の2倍です。",
+      "caption": "答え3 kは4",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "行列式は5k引く20",
+          "0と置く",
+          "kは4"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-q4",
+      "start": 2189.1,
+      "end": 2207.7,
+      "narration": "四問目。xの2乗足す1を、0から2まで積分します。点は0、1、2の三つです。シンプソン則で求めると、いくつになるでしょうか。刻み幅が何かを、最初に決めてください。重みと割る数の組も、思い出してから計算してください。",
+      "caption": "問4 シンプソン則で面積は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4 数値積分",
+        "items": [
+          "関数はx²+1",
+          "0から2まで",
+          "点は0と1と2"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-a4",
+      "start": 2207.7,
+      "end": 2224.2,
+      "narration": "答えは3分の14です。関数の値は1、2、5、刻み幅は1です。3分の1かける、1足す8足す5で、3分の14になります。普通に積分しても3分の8足す2で同じです。2次の関数なので、一致しました。",
+      "caption": "答え4 3分の14",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "値は1と2と5",
+          "刻み幅は1",
+          "3分の14で一致"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-q5",
+      "start": 2224.2,
+      "end": 2239.8,
+      "narration": "五問目。6オームと12オームの抵抗を並列につなぎます。合成抵抗は何オームでしょうか。掛けた値を足した値で割る形を思い出してください。答えは、小さいほうの抵抗より小さくなるはずです。",
+      "caption": "問5 6と12の並列は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5 回路",
+        "items": [
+          "6オームと12オーム",
+          "並列につなぐ",
+          "合成抵抗は"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-a5",
+      "start": 2239.8,
+      "end": 2255.8,
+      "narration": "答えは4オームです。6かける12で72、6足す12で18。72割る18で4になります。6オームより小さいので、大小の確認にも合います。18と答えた方は、直列の足し算と取り違えています。",
+      "caption": "答え5 4オーム",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "items": [
+          "72を18で割る",
+          "合成抵抗は4オーム",
+          "6より小さい"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
+    },
+    {
+      "sceneId": "c08-next",
+      "start": 2255.8,
+      "end": 2279.4,
+      "narration": "次にやることは一つです。過去問を1年分開き、基礎科目の計算問題に、書ける、練習すれば書ける、後回し、の三つの印を付けてください。解いて崩れたら、どの操作で崩れたかを一行だけ書きます。印が、自分の拾う型の一覧になります。何度か繰り返すと、印の位置が少しずつ変わっていきます。",
+      "caption": "次は過去問1年分の計算に印を",
+      "visual": {
+        "kind": "points",
+        "heading": "次にやること",
+        "items": [
+          "1年分の基礎科目を開く",
+          "計算に3段階の印",
+          "崩れた操作を書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2279.4,
+      "end": 2296.6,
+      "narration": "過去問で手順を通して確かめたい方には、令和元年度から7年度の基礎、適性、専門の過去問PDF合本があります。専門科目は建設部門の収録です。概要欄のリンクからご覧ください。ご視聴ありがとうございました。",
+      "caption": "過去問は概要欄のPDF合本で",
+      "visual": {
+        "kind": "points",
+        "heading": "過去問で手順を確かめる",
+        "items": [
+          "令和元〜7年度の過去問",
+          "全選択肢の解説つきPDF",
+          "概要欄のリンクから"
+        ]
+      },
+      "sourceRef": "content/site/pe-first-stage/guide-basic-subject/article.mdx"
+    }
+  ]
+}

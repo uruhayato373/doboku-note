@@ -1,0 +1,1724 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8.7,
+      "narration": "コンクリートのひび割れは、形だけでは決めきれません。位置と出た時期を重ねると、原因の候補を絞れます。",
+      "caption": "ひび割れは、形と位置と時期で絞る",
+      "visual": {
+        "kind": "cover",
+        "heading": "ひび割れの原因を絞る",
+        "items": [
+          "見た目から候補へ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "intro-who",
+      "start": 8.7,
+      "end": 31.6,
+      "narration": "コンクリート診断士を受ける人にも、点検でひびを見つけて見当がつかず手が止まる人にも使える内容です。扱うのはひび割れだけで、はがれや白い析出物は、手がかりとして触れるだけにします。見ただけで答えを一つに決める方法ではなく、候補を減らしていく手順として聞いてください。",
+      "caption": "受験する人と点検する人へ",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の対象",
+        "items": [
+          "診断士を受ける人",
+          "点検でひびを見る人",
+          "扱うのはひび割れ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "intro-how",
+      "start": 31.6,
+      "end": 52.6,
+      "narration": "話は九つの章に分けました。最初に観察の軸をそろえ、次に原因を一つずつたどり、最後に問いで確かめます。章は概要欄の目次から戻れます。根拠は、当サイトの診断士向けの解説記事です。長い動画なので、知りたい原因の章だけ聞き直す使い方でもかまいません。",
+      "caption": "章ごとに戻れる九つの章",
+      "visual": {
+        "kind": "points",
+        "heading": "九章の流れ",
+        "items": [
+          "観察の軸",
+          "原因ごとの特徴",
+          "絞る順番と確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 52.6,
+      "end": 65,
+      "narration": "第1章は、最初に見る四つです。向き、位置、出た時期、そして一緒に現れている変状です。この四つがそろうと、後の章の話を同じ物差しで比べられます。",
+      "caption": "第1章 最初に見る4つ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 最初に見る4つ",
+        "items": [
+          "向き・位置",
+          "時期・伴う変状"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 65,
+      "end": 86.4,
+      "narration": "細かく見る前に、三つの系統に仕分けます。施工のときにできた初期欠陥、時間とともに進む劣化、そして荷重や地盤の動きによる構造の変状です。同じひびという言葉でも、どれにもなり得ます。名前だけで系統を決めず、いつ生じて、その後どう動くかを見ていきます。",
+      "caption": "三つの系統に仕分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "まず三つの系統",
+        "items": [
+          "初期欠陥",
+          "劣化",
+          "構造の変状"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-question",
+      "start": 86.4,
+      "end": 108.1,
+      "narration": "仕分けの問いは三つです。完成検査や初回の点検にも記録があるか。前回より増えたり広がったりしているか。向きや位置が、力のかかり方と合うか。順に、初期欠陥、劣化、構造の変状を疑います。ひとつに当てはまらないこともあるので、答えは仮の仕分けとして扱います。",
+      "caption": "三つの問いで系統を疑う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "問いと疑う系統",
+        "sheetTitle": "問いと疑う系統",
+        "rows": [
+          {
+            "label": "当初から記録がある",
+            "value": "初期欠陥"
+          },
+          {
+            "label": "前回より増えた",
+            "value": "劣化"
+          },
+          {
+            "label": "力の向きと合う",
+            "value": "構造の変状"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-direction",
+      "start": 108.1,
+      "end": 129.6,
+      "narration": "向きは、ひびの走り方です。一方向にそろう、網の目のように広がる、斜めに入る、一点から放射状に伸びる。この違いは、何がどちら向きに引っ張り、あるいは膨らんだかを映しています。まず全体を離れて眺め、模様の傾向をつかんでから、一本ずつ追うと整理できます。",
+      "caption": "向きは力と膨張の向きを映す",
+      "visual": {
+        "kind": "points",
+        "heading": "向きの4タイプ",
+        "items": [
+          "一方向",
+          "網目状",
+          "斜め",
+          "放射状"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-position",
+      "start": 129.6,
+      "end": 149.2,
+      "narration": "位置は、部材のどこに出たかです。鉄筋の真上、基礎や梁の近く、開口部の角、床版なら下の面か上の面か。配筋図や施工図と重ねると、ひびの理由になりそうな相手が見えてきます。同じ向きのひびでも、出た場所が違えば、疑う相手が変わります。",
+      "caption": "位置は図面と重ねて読む",
+      "visual": {
+        "kind": "points",
+        "heading": "位置で見る所",
+        "items": [
+          "鉄筋の真上",
+          "基礎や梁の近く",
+          "開口部の角",
+          "床版の上下"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-time",
+      "start": 149.2,
+      "end": 173.9,
+      "narration": "時期は、固まる前か、固まって間もない頃か、使い始めて年数がたってからかで分けます。注意したいのは、点検で見つけた日が、ひびが生じた日ではないことです。以前からあったのに気づかれなかった、ということも珍しくないと考えて、記録を当たります。発見の時期と発生の時期は、分けて書いてください。",
+      "caption": "発見した日は発生した日ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "時期の取り違え",
+        "ngLabel": "取り違え",
+        "okLabel": "確かめ方",
+        "rows": [
+          {
+            "label": "時期",
+            "ng": "発見日＝発生日",
+            "ok": "施工記録と点検の履歴で確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-record",
+      "start": 173.9,
+      "end": 194.4,
+      "narration": "根拠にするのは、打込みの日や天候の記録、過去の点検記録、補修の履歴です。記録がなければ時期は不明とし、ひびの形と、部材を押さえている相手から推定した、と調書に書き分けます。推定と事実を分けて書いておくと、後で情報が増えたときに直せます。",
+      "caption": "記録がなければ時期不明と書く",
+      "visual": {
+        "kind": "points",
+        "heading": "時期の根拠",
+        "items": [
+          "施工記録",
+          "過去の点検記録",
+          "補修の履歴",
+          "なければ不明"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-signs",
+      "start": 194.4,
+      "end": 214.2,
+      "narration": "伴う変状も一緒に拾います。さび汁があれば鉄筋の腐食、白いゲルのようなにじみがあれば骨材の反応、表面が薄くはがれていれば凍害。いずれも手がかりで、決め手とは限りません。変状が二つ三つ重なるときは、原因も一つではないかもしれません。",
+      "caption": "伴う変状は手がかりの一つ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "変状と疑う候補",
+        "sheetTitle": "変状と疑う候補",
+        "rows": [
+          {
+            "label": "さび汁",
+            "value": "鉄筋の腐食"
+          },
+          {
+            "label": "ゲル状のにじみ",
+            "value": "骨材の反応"
+          },
+          {
+            "label": "薄いはがれ",
+            "value": "凍害"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-width",
+      "start": 214.2,
+      "end": 235.7,
+      "narration": "幅、深さ、今も動いているかも記録します。原因の手がかりというより、放っておけるかの判断に効きます。貫通していたり開閉を繰り返したりするひびは、細くても有害と見ることがあります。測った日と場所を残しておけば、次の点検で、進んだかどうかを比べられます。",
+      "caption": "幅・深さ・動きは有害度の判断へ",
+      "visual": {
+        "kind": "points",
+        "heading": "有害かを見る3つ",
+        "items": [
+          "幅",
+          "深さ・貫通",
+          "今も動くか"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 235.7,
+      "end": 252.9,
+      "narration": "第1章の要点です。向きと位置と時期と伴う変状を、一組で書き留めます。次の章からは、打込みの直後に出るものを皮切りに、原因ごとに見ていきます。同じ書き方で残しておくと、次に見る人も比べやすくなります。",
+      "caption": "4つを一組で記録する",
+      "visual": {
+        "kind": "points",
+        "heading": "1章の要点",
+        "items": [
+          "向き・位置",
+          "時期・伴う変状"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 252.9,
+      "end": 269.2,
+      "narration": "第2章は、打込みの直後に出るひび割れです。コンクリートの沈みによるものと、表面の急な乾きによるものを分けます。どちらも、まだ固まりきらない時間に起こるので、当日の記録が手がかりになります。",
+      "caption": "第2章 打込み直後のひび割れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 打込みの直後",
+        "items": [
+          "沈み",
+          "急な乾き"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-bleeding",
+      "start": 269.2,
+      "end": 292.1,
+      "narration": "打ち込んだコンクリートは、固まる前に重い粒が沈み、水が表面へ浮いてきます。この水の浮き上がりをブリーディングと呼びます。沈みは固まり切るまで続きます。この動きが妨げられるかどうかが、次の話の分かれ目です。打ち込んでから固まるまでの、ほんの限られた時間の出来事です。",
+      "caption": "粒が沈み、水が浮く",
+      "visual": {
+        "kind": "points",
+        "heading": "固まる前の動き",
+        "items": [
+          "粒が沈む",
+          "水が上へ浮く",
+          "固まるまで続く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-settle",
+      "start": 292.1,
+      "end": 310.3,
+      "narration": "沈もうとする途中で、鉄筋などに引っかかると、そこだけ沈めません。周りとの差で表面が裂けます。これが沈みひび割れ、沈下ひび割れです。沈むこと自体は自然な動きで、問題になるのは、止められる所とそうでない所の差です。",
+      "caption": "引っかかった真上が裂ける",
+      "visual": {
+        "kind": "points",
+        "heading": "沈下ひび割れの流れ",
+        "items": [
+          "全体が沈む",
+          "鉄筋が止める",
+          "真上が裂ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c02-where",
+      "start": 310.3,
+      "end": 331.3,
+      "narration": "出る場所は、上面に近い水平の鉄筋の真上、壁と床の取合いのように断面が急に変わる所の上の面、型枠を締め付ける金物の並びの上です。部材の下の面の型枠に接する側には出ません。図面の鉄筋や金物の位置と重なるかを見れば、この候補を確かめやすくなります。",
+      "caption": "出るのは沈みが妨げられる所の上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "沈みひびが出る所",
+        "sheetTitle": "沈みひびが出る所",
+        "rows": [
+          {
+            "label": "鉄筋",
+            "value": "真上に沿う"
+          },
+          {
+            "label": "断面の急変部",
+            "value": "上の面"
+          },
+          {
+            "label": "締付け金物",
+            "value": "その上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c02-timing",
+      "start": 331.3,
+      "end": 352,
+      "narration": "時期は早く、打込みからおよそ数時間以内とされ、幅は比較的広いことが多いです。ブリーディングが多い配合ほど起こりやすく、水セメント比や単位水量が大きいと、浮く水が増えます。打ち込んだ日の配合と、仕上げの時刻が残っていれば、照らし合わせます。",
+      "caption": "数時間以内・水が多い配合で出やすい",
+      "visual": {
+        "kind": "points",
+        "heading": "時期と起こりやすさ",
+        "items": [
+          "打込み後数時間以内",
+          "幅は広めが多い",
+          "水が多い配合"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c02-plastic",
+      "start": 352,
+      "end": 376.5,
+      "narration": "もう一つは、プラスチック収縮ひび割れです。固まる前の軟らかい段階で、表面から逃げる水が、下から浮いてくる水より多くなると生じます。表面の浅いひび割れです。ブリーディングが少ないコンクリートでは、表面に補う水が足りず、起こりやすい方向になります。打込みの日の天候も、記録で確かめます。",
+      "caption": "逃げる水が浮く水を上回る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "表面の水の出入り",
+        "sheetTitle": "表面の水の出入り",
+        "rows": [
+          {
+            "label": "浮く水が多い",
+            "value": "表面に水が補われる"
+          },
+          {
+            "label": "蒸発が上回る",
+            "value": "表面が割れる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c02-compare",
+      "start": 376.5,
+      "end": 397.3,
+      "narration": "二つは時期が近くても、仕組みが違います。沈みは水が多い配合で起きやすく、急な乾きによるひびは、浮き上がる水が少ないコンクリートで起きやすい方向です。配合を読むと向きが反対になります。現場で区別に迷ったら、配合と天候の記録を一緒に確かめます。",
+      "caption": "沈みと乾きは配合の向きが反対",
+      "visual": {
+        "kind": "sheet",
+        "heading": "配合と出やすさ",
+        "sheetTitle": "配合と出やすさ",
+        "rows": [
+          {
+            "label": "沈み",
+            "value": "浮く水が多いと出やすい・鉄筋の上に沿う"
+          },
+          {
+            "label": "急な乾き",
+            "value": "浮く水が少ないと出やすい・表面の浅いひび"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c02-cold",
+      "start": 397.3,
+      "end": 419.9,
+      "narration": "紛らわしいのがコールドジョイントです。下の層が固まり始めてから次を重ねた境目で、水平や斜めの線に見えます。沈みひびのように鉄筋の上に沿うのではなく、打重ねの高さに沿います。こちらは割れたというより、層が一体になれなかった不連続の面です。水の通り道になり得ます。",
+      "caption": "打重ねの境目は別もの",
+      "visual": {
+        "kind": "sheet",
+        "heading": "似た線の区別",
+        "sheetTitle": "似た線の区別",
+        "rows": [
+          {
+            "label": "沈みひび",
+            "value": "鉄筋や段差の上"
+          },
+          {
+            "label": "打重ねの境目",
+            "value": "打重ねの層に沿う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 419.9,
+      "end": 438,
+      "narration": "打込み直後のひびは、施工記録と配筋図が味方です。何を打ち、いつ固まり始め、鉄筋がどこにあったかを照らせば、候補を確かめやすくなります。数年たってから気づいた場合も、当時の打込みの記録までさかのぼって考えます。",
+      "caption": "施工記録と配筋図で照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "2章の要点",
+        "items": [
+          "施工の記録",
+          "配筋の位置",
+          "出た時刻の早さ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 438,
+      "end": 452.4,
+      "narration": "第3章は、乾燥収縮によるひび割れです。固まった後に水分が抜けて縮み、その縮みを周りが押さえることで起こります。沈みや表面の乾きよりも、後の時期に目立ってくるひびです。",
+      "caption": "第3章 乾燥収縮のひび割れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 乾燥収縮",
+        "items": [
+          "縮み",
+          "押さえる相手"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-mechanism",
+      "start": 452.4,
+      "end": 478.3,
+      "narration": "縮むだけなら、割れるとは限りません。基礎や梁や鉄筋が動きを押さえると、部材の中に引っ張る力がたまり、コンクリートの引張の強さを超えた所が裂けます。この押さえを拘束と呼びます。自由に縮める部材と、両側を固められた部材とでは、結果が変わります。ですから、ひびを読むときは、縮みと押さえの両方を探します。",
+      "caption": "縮みを押さえると引張がたまる",
+      "visual": {
+        "kind": "points",
+        "heading": "割れる流れ",
+        "items": [
+          "水が抜けて縮む",
+          "周りが押さえる",
+          "引張で裂ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-pattern",
+      "start": 478.3,
+      "end": 497.4,
+      "narration": "よく出るのは壁と床の版です。ひびは、押さえる向きと直角に交わるように並びます。梁や基礎に下を押さえられた壁なら、縦のひびが、ほぼ同じ間隔で並びます。床の版でも、押さえの向きを図面で確かめると、並び方の理由が説明できます。",
+      "caption": "拘束と直角に、ほぼ等間隔",
+      "visual": {
+        "kind": "points",
+        "heading": "壁の乾燥収縮",
+        "items": [
+          "壁や床に多い",
+          "拘束と直角",
+          "ほぼ等間隔の縦"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-corner",
+      "start": 497.4,
+      "end": 520.7,
+      "narration": "開口の角や断面の変わる所のように、力が集まる場所にも出やすいとされます。また亀甲のような網目は、骨材の反応だけでなく、表面の乾燥収縮でも現れることがあります。形だけで乾燥か反応かを決めず、白いにじみや環境もあわせて見ます。場所の偏りは、原因を考える大事な手がかりです。",
+      "caption": "角や変化部、網目にも注意",
+      "visual": {
+        "kind": "points",
+        "heading": "出やすい場所と形",
+        "items": [
+          "隅角部",
+          "断面の変化部",
+          "表面の網目もある"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c03-autogenous",
+      "start": 520.7,
+      "end": 541.4,
+      "narration": "似た仲間に自己収縮があります。水セメント比の小さい高強度のコンクリートでは、水和反応で内部の水が使われ、外へ乾かなくても縮みます。早い段階から進むのが特徴です。水の出入りがないように見える部材でも、収縮が進むことがある、と覚えてください。",
+      "caption": "外へ乾かなくても縮む自己収縮",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの収縮",
+        "sheetTitle": "二つの収縮",
+        "rows": [
+          {
+            "label": "乾燥収縮",
+            "value": "水が外へ逃げる"
+          },
+          {
+            "label": "自己収縮",
+            "value": "内部の水が反応に使われる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-combined",
+      "start": 541.4,
+      "end": 558.6,
+      "narration": "二つは重なって進むことも多く、高強度の部材のひびを乾燥だけのせいにすると、判断を誤ります。配合報告書で水セメント比を確かめてから考えます。厚い部材では、次の章の熱の影響も重なっていないかを考えます。",
+      "caption": "乾燥だけに帰さない",
+      "visual": {
+        "kind": "points",
+        "heading": "高強度で確かめる",
+        "items": [
+          "配合の水セメント比",
+          "両方の収縮",
+          "養生の記録"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-time",
+      "start": 558.6,
+      "end": 578.9,
+      "narration": "時期の目安は、資料で書き方に幅があります。この動画では、打込み直後の沈みより後、固まって乾きが進んでから、と考えます。点検で見つけた日だけでは決めないでください。同じ壁でも、季節や環境で乾き方が違うので、期間を一律には決められません。",
+      "caption": "沈みより後、乾きが進んでから",
+      "visual": {
+        "kind": "points",
+        "heading": "時期の見方",
+        "items": [
+          "沈みより後",
+          "乾きが進む段階",
+          "記録で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 578.9,
+      "end": 597.1,
+      "narration": "乾燥収縮を疑うときは、押さえている相手を図面で探してください。梁、基礎、目地の間隔。ひびの間隔が目地の配置と対応するかも、手がかりになります。打継ぎの位置や、壁の端がどう固定されているかも、あわせて確かめます。",
+      "caption": "押さえる相手を図面で探す",
+      "visual": {
+        "kind": "points",
+        "heading": "3章の要点",
+        "items": [
+          "拘束体を特定",
+          "目地の間隔と対比",
+          "向きと間隔"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 597.1,
+      "end": 611.7,
+      "narration": "第4章は、温度によるひび割れです。大きな断面や厚い壁では、セメントが水と反応して出す熱、水和熱が効いてきます。固まり始めた頃からの温度の上がり下がりが、主役になります。",
+      "caption": "第4章 温度ひび割れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 温度",
+        "items": [
+          "水和熱",
+          "冷えて縮む"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-flow",
+      "start": 611.7,
+      "end": 638.2,
+      "narration": "打ち込むと内部の温度が上がり、その後は冷えながら縮みます。部材の大きい基礎や厚い壁のような、いわゆるマスコンクリートほど熱がこもり、温度の差が大きくなります。温度で伸び縮みしようとする動きが押さえられると、引張の力が生まれます。冷えて縮む場面が代表ですが、内側が膨らんで表面が引っ張られる場合もあります。",
+      "caption": "熱が上がり、冷えて縮む",
+      "visual": {
+        "kind": "points",
+        "heading": "温度の流れ",
+        "items": [
+          "水和熱で上がる",
+          "冷えて縮む",
+          "押さえで引張"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-two",
+      "start": 638.2,
+      "end": 662.7,
+      "narration": "押さえ方は二種類あります。部材の内側と外側の温度の差で生じる内部拘束と、地盤や先に打ったコンクリートが押さえる外部拘束です。二つは重なって働くこともあります。どちらの型かで、ひびの深さと並び方が変わるので、分けて考えます。名前は、どこに押さえがあるかで覚えると混同しにくくなります。",
+      "caption": "内部拘束と外部拘束",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの拘束",
+        "sheetTitle": "二つの拘束",
+        "rows": [
+          {
+            "label": "内部拘束",
+            "value": "内外の温度差"
+          },
+          {
+            "label": "外部拘束",
+            "value": "地盤や既設部が押さえる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-inner",
+      "start": 662.7,
+      "end": 680.8,
+      "narration": "内部拘束の型は、表面が先に冷えて縮もうとし、中が追いつかないために起こります。若い材齢のうちに、表面に浅く入り、断面を貫かないのが特徴です。中と表面の温度の差が大きい条件ほど、起こりやすくなると考えられます。",
+      "caption": "表面に浅く入る内部拘束型",
+      "visual": {
+        "kind": "points",
+        "heading": "内部拘束型",
+        "items": [
+          "表面が先に冷える",
+          "若い材齢",
+          "貫通しない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-outer",
+      "start": 680.8,
+      "end": 699.2,
+      "narration": "外部拘束の型は、全体の温度が下がる段階で現れます。下の拘束体から立ち上がるように、断面を貫くひびが入り、壁では縦に、ほぼ一定の間隔で並びます。押さえる相手がどの面に接しているかを見れば、立ち上がる向きが読めます。",
+      "caption": "拘束体から立ち上がる貫通ひび",
+      "visual": {
+        "kind": "points",
+        "heading": "外部拘束型",
+        "items": [
+          "温度が下がる頃",
+          "貫通する",
+          "壁は縦に等間隔"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-case",
+      "start": 699.2,
+      "end": 719.7,
+      "narration": "例えば、先に打ったコンクリートの上に新しい壁を打ち継ぎ、型枠を外した直後に縦のひびがほぼ等間隔で出た、という架空の例なら、水和熱による温度の応力を第一に考えます。ここで見るのは、形と時期と、打継ぎという条件の三つがそろっていることです。",
+      "caption": "脱型直後の縦ひび、例で考える",
+      "visual": {
+        "kind": "points",
+        "heading": "架空の例",
+        "items": [
+          "打ち継いだ壁",
+          "脱型直後",
+          "縦に等間隔"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    },
+    {
+      "sceneId": "c04-vs-dry",
+      "start": 719.7,
+      "end": 740,
+      "narration": "向きだけ見ると、乾燥収縮と同じ縦の並びです。下を押さえられて、押さえと直角に割れる理屈が同じだからです。分けるのは時期で、水和熱は早く現れ、乾燥は乾きが進んでからです。型枠を外した日の写真や記録があると、この二つは分けやすくなります。",
+      "caption": "形は似る、分けるのは時期",
+      "visual": {
+        "kind": "sheet",
+        "heading": "縦ひびの分け方",
+        "sheetTitle": "縦ひびの分け方",
+        "rows": [
+          {
+            "label": "温度",
+            "value": "早い時期に縦"
+          },
+          {
+            "label": "乾燥収縮",
+            "value": "乾きが進んで縦"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    },
+    {
+      "sceneId": "c04-weather",
+      "start": 740,
+      "end": 758.2,
+      "narration": "日射や寒暖の差による伸び縮みも、ひびの一因になり得ます。古い部材の調査では、初期の水和熱と、供用中の気温の変化を、時期で分けて考えます。繰り返す伸び縮みは、すでにあるひびを開いたり閉じたりさせることもあります。",
+      "caption": "供用中の温度変化も一因",
+      "visual": {
+        "kind": "sheet",
+        "heading": "温度の二場面",
+        "sheetTitle": "温度の二場面",
+        "rows": [
+          {
+            "label": "初期",
+            "value": "水和熱"
+          },
+          {
+            "label": "供用中",
+            "value": "日射や気温"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 758.2,
+      "end": 775.2,
+      "narration": "温度のひびを疑うなら、部材の厚さと打継ぎの相手、打込み時期の記録をそろえます。表面だけか貫いているかは、深さの調査で確かめます。打込みの日の気温や、養生の方法が残っていれば、判断の材料になります。",
+      "caption": "厚さ・打継ぎ・深さを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "4章の要点",
+        "items": [
+          "部材の大きさ",
+          "打継ぎの相手",
+          "深さの確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 775.2,
+      "end": 792.4,
+      "narration": "第5章は、鉄筋の腐食によるひび割れです。原因の代表は、中性化と塩害の二つです。どちらも、鉄筋を守る膜が壊れることから始まります。打込み直後や収縮のひびと違って、使い始めて年数がたってから目立ちます。",
+      "caption": "第5章 鉄筋の腐食",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 鉄筋の腐食",
+        "items": [
+          "中性化",
+          "塩害"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-shield",
+      "start": 792.4,
+      "end": 818.1,
+      "narration": "コンクリートの中はアルカリ性が強く、鉄筋の表面に薄い保護膜ができています。この膜があるうちは、さびが進みにくい状態です。中性化と塩害は、この守りを失わせます。ひびがその膜まで水や空気を届ける近道になれば、局所的にさびが進むこともあります。守りが残っているかどうかを、調査で確かめることになります。",
+      "caption": "アルカリが鉄筋を守っている",
+      "visual": {
+        "kind": "points",
+        "heading": "鉄筋の守り",
+        "items": [
+          "強いアルカリ性",
+          "表面の保護膜",
+          "失うと腐食へ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-carbonation",
+      "start": 818.1,
+      "end": 838.1,
+      "narration": "中性化は、空気中の二酸化炭素が入り込み、アルカリ性が下がる現象です。下がった範囲が鉄筋の位置まで届くと、保護膜が崩れます。外側を覆う厚さ、かぶりが薄いほど早く届きます。屋内の半ば乾いた環境は、意外にも中性化が進みやすいとされます。",
+      "caption": "二酸化炭素で守りが失われる",
+      "visual": {
+        "kind": "points",
+        "heading": "中性化の流れ",
+        "items": [
+          "二酸化炭素が入る",
+          "アルカリが下がる",
+          "鉄筋に届く"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-salt",
+      "start": 838.1,
+      "end": 860.3,
+      "narration": "塩害は、塩化物イオンが鉄筋の位置でたまり、膜を部分的に壊す現象です。アルカリ性が保たれたままでも腐食します。海の塩や凍結防止剤が外から入るほか、練り混ぜ時に混じる塩もあります。海の近くでは、波しぶきがかかって乾いたり濡れたりする部分が、特に厳しい条件です。",
+      "caption": "塩害はアルカリのままでも腐食する",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの腐食",
+        "sheetTitle": "二つの腐食",
+        "rows": [
+          {
+            "label": "中性化",
+            "value": "二酸化炭素でアルカリが下がる"
+          },
+          {
+            "label": "塩害",
+            "value": "塩化物イオン。アルカリが保たれても起こる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-expand",
+      "start": 860.3,
+      "end": 878.7,
+      "narration": "さびは、元の鉄よりおおむね二倍から四倍にかさが増えるとされます。内側から押されたかぶりは裂け、鉄筋の走る向きに沿った、直線のひびが現れます。はじめは細い線でも、さびが増えるほど押す力が増し、かぶりが浮いてきます。",
+      "caption": "さびの膨張で鉄筋に沿って割れる",
+      "visual": {
+        "kind": "points",
+        "heading": "割れるまで",
+        "items": [
+          "鉄がさびる",
+          "かさが増える",
+          "鉄筋に沿い裂ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c05-signs",
+      "start": 878.7,
+      "end": 900.1,
+      "narration": "さび汁がにじむ、浮きやはがれが進む、といった変状が続けば、かなり進んでいる恐れがあります。特に塩化物がある環境で、ひびとさび汁が同時に見えたら、急いで詳しく調べます。はがれ落ちた破片が人や車に当たる恐れがあれば、調査より先に安全の措置を考えます。",
+      "caption": "さび汁は進行を疑う合図",
+      "visual": {
+        "kind": "points",
+        "heading": "急ぐ合図",
+        "items": [
+          "さび汁",
+          "浮き・はく離",
+          "塩化物の環境"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c05-same",
+      "start": 900.1,
+      "end": 919.9,
+      "narration": "ただし、鉄筋に沿うひびは中性化でも塩害でも生じ、外観では分けられません。中性化の深さと、かぶりと、塩化物の量を測って初めて、どちらが主かを検討できます。海の近くか、凍結防止剤をまく区間かという環境の情報も、仮説を立てる材料です。",
+      "caption": "外観だけでは分けられない",
+      "visual": {
+        "kind": "points",
+        "heading": "分けるための測定",
+        "items": [
+          "中性化の深さ",
+          "かぶりの厚さ",
+          "塩化物の量"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c05-two-routes",
+      "start": 919.9,
+      "end": 937.6,
+      "narration": "もう一つの分かれ目は順番です。先にひびが入り、そこから水や塩分が入ってさびる型と、ひびがないうちにさびが進み、押し出されて割れる型があります。この順番が分かると、調べる項目と対策の考え方が変わってきます。",
+      "caption": "ひびが先か、さびが先か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "順番の二系統",
+        "sheetTitle": "順番の二系統",
+        "rows": [
+          {
+            "label": "ひびが先",
+            "value": "入口を塞ぐ検討"
+          },
+          {
+            "label": "さびが先",
+            "value": "腐食量の確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c05-pitfall",
+      "start": 937.6,
+      "end": 958,
+      "narration": "落とし穴は、鉄筋に沿うひびとさび汁を見て、ひびが原因だと取り違えることです。さびが先の型なら、ひびを塞いでも内部の塩分や腐食は残ります。かぶりと腐食の調査が必要です。ひび幅の限界値も、この型では判断の物差しになりにくいとされています。",
+      "caption": "塞いでも内部の腐食は残る",
+      "visual": {
+        "kind": "compare",
+        "heading": "取り違え",
+        "ngLabel": "誤った見方",
+        "okLabel": "調べ直し",
+        "rows": [
+          {
+            "label": "原因",
+            "ng": "ひびが原因",
+            "ok": "内部の腐食を調べる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 958,
+      "end": 973.5,
+      "narration": "鉄筋に沿う直線と、さび汁の組合せなら、腐食系を有力な候補にします。原因が中性化か塩分か、どちらが先かは、測って決めます。かぶりが小さい角や端に偏っていれば、施工の条件も疑います。",
+      "caption": "腐食系は候補まで、測って確定",
+      "visual": {
+        "kind": "points",
+        "heading": "5章の要点",
+        "items": [
+          "鉄筋に沿う直線",
+          "さび汁",
+          "測って判断"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 973.5,
+      "end": 990.2,
+      "narration": "第6章は、アルカリシリカ反応と凍害です。どちらも、鉄筋より先にコンクリート自体が傷みます。反応による膨張と、水の凍結が相手です。表面に網目のような模様や、はがれが出たときに思い出してください。",
+      "caption": "第6章 アルカリシリカ反応と凍害",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 中から傷む",
+        "items": [
+          "骨材の反応",
+          "水の凍結"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-asr-mech",
+      "start": 990.2,
+      "end": 1009.5,
+      "narration": "アルカリシリカ反応は、骨材に含まれる反応しやすいシリカが、コンクリート中のアルカリと反応してゲルを作る現象です。ゲルは水を吸って膨らみ、内側から割ります。骨材の種類によって、膨らみ方が早いものと、ゆっくりなものがあります。",
+      "caption": "ゲルが水を吸って膨らむ",
+      "visual": {
+        "kind": "points",
+        "heading": "反応の流れ",
+        "items": [
+          "シリカとアルカリ",
+          "ゲルができる",
+          "吸水して膨張"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-asr-cond",
+      "start": 1009.5,
+      "end": 1035.4,
+      "narration": "進むには、反応する骨材、十分なアルカリ、そして水の三つがそろう必要があるとされます。施工から数年たって見えてくることもあり、完成直後にひびがなくても反応なしとは言えません。水がかかり続ける面と乾いた面で、傷み方に差が出ていないかも見ます。逆に言えば、水の供給を断つことが、対策を考える軸になります。",
+      "caption": "骨材・アルカリ・水の三条件",
+      "visual": {
+        "kind": "points",
+        "heading": "そろう三条件",
+        "items": [
+          "反応する骨材",
+          "アルカリ",
+          "水の供給"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-asr-shape",
+      "start": 1035.4,
+      "end": 1055.2,
+      "narration": "外観は、方向のそろわない亀甲状、地図のような網目のひびが基本です。白いゲルのにじみや、表面の一部が円く飛び出したような欠け、ポップアウトを伴うことがあります。ゲルは、ひびの縁に沿ってにじむことがあります。位置も一緒に記録します。",
+      "caption": "方向のない網目と白いにじみ",
+      "visual": {
+        "kind": "points",
+        "heading": "外観の特徴",
+        "items": [
+          "亀甲状の網目",
+          "白いゲル",
+          "ポップアウト"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-asr-restraint",
+      "start": 1055.2,
+      "end": 1076.7,
+      "narration": "ただし、網目にならない場合があります。鉄筋の多い部材では鉄筋の向きに伸びた形になり、緊張材で圧縮をかけたプレストレストコンクリートでは、緊張の向きに沿うひびが目立ちます。部材が鉄筋コンクリートか、緊張材のある構造かを、先に確認してから形を読みます。",
+      "caption": "拘束があると形が変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "部材と形",
+        "sheetTitle": "部材と形",
+        "rows": [
+          {
+            "label": "拘束が小さい",
+            "value": "方向のない網目"
+          },
+          {
+            "label": "拘束が強い",
+            "value": "特定の向きに沿う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-asr-check",
+      "start": 1076.7,
+      "end": 1096,
+      "narration": "確かめるには、コアの観察や骨材の試験、今後どれだけ膨らむかの試験を使います。圧縮の強さより先に、変形しにくさを示す弾性係数が下がりやすいことも手がかりです。一つの試験結果だけで、今後は膨らまないと決めつけないようにします。",
+      "caption": "コアと膨張の試験で裏づける",
+      "visual": {
+        "kind": "points",
+        "heading": "確かめる調査",
+        "items": [
+          "コアの観察",
+          "膨張の試験",
+          "弾性係数の低下"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c06-frost-mech",
+      "start": 1096,
+      "end": 1114.1,
+      "narration": "次は凍害です。内部の水は凍ると体積がおよそ九パーセント増え、周りを押し広げます。凍って融けてを繰り返すと傷みがたまり、表面から弱っていきます。細かな気泡が適切に入っていると、凍るときの圧力の逃げ場になります。",
+      "caption": "凍結融解の繰返しで傷む",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害の流れ",
+        "items": [
+          "水が凍る",
+          "約9%膨張",
+          "繰返しで蓄積"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-frost-shape",
+      "start": 1114.1,
+      "end": 1136.7,
+      "narration": "外観の代表は、表面が薄くはがれるスケーリングと、粗い骨材が飛び出すポップアウトです。線のひびより、面の傷みとして現れることが多く、網目のように見えるひびでは、凍害も候補に入れる考え方があります。凍結防止剤をまく環境では、表面がはがれる傷みが進みやすくなります。",
+      "caption": "面のはがれと飛び出し",
+      "visual": {
+        "kind": "points",
+        "heading": "凍害の外観",
+        "items": [
+          "薄いはがれ",
+          "骨材の飛び出し",
+          "面の傷み"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c06-frost-where",
+      "start": 1136.7,
+      "end": 1157,
+      "narration": "起こる場所にも偏りがあります。日中に融けて夜に凍る南向きの面、水がたまる上の面、両側から冷える突出部や角。凍結防止剤をまく区間も要注意です。反対に、気温が同じでも日が当たりにくい面とは、傷み方が違うことがあります。比べて見てください。",
+      "caption": "南面・上面・突出部に出やすい",
+      "visual": {
+        "kind": "sheet",
+        "heading": "出やすい場所",
+        "sheetTitle": "出やすい場所",
+        "rows": [
+          {
+            "label": "南向きの面",
+            "value": "融解と凍結が増える"
+          },
+          {
+            "label": "上の面",
+            "value": "水がたまる"
+          },
+          {
+            "label": "突出部や角",
+            "value": "両面から冷える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c06-distinguish",
+      "start": 1157,
+      "end": 1177,
+      "narration": "二つを混同しないためには、にじむゲルと反応の跡があるか、寒さと水の条件があり表面からはがれているか、を見比べます。ただ似た形はほかにもあり、試験で裏づけます。水が集まる場所に出るという点は共通するので、水の経路は両方で確かめます。",
+      "caption": "ゲルか、表面のはがれか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの見分け",
+        "sheetTitle": "二つの見分け",
+        "rows": [
+          {
+            "label": "反応",
+            "value": "ゲルのにじみ・反応する骨材と水"
+          },
+          {
+            "label": "凍害",
+            "value": "表面のはがれ・寒さと水"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1177,
+      "end": 1193.3,
+      "narration": "網目を見たら即決せず、水の供給、気候、凍結防止剤の履歴、部材の拘束を順に重ねます。最後に、コアの調査で反応か凍結かを確かめます。複数の原因が同時に進んでいないかも、忘れずに考えてください。",
+      "caption": "網目は即断せず条件を重ねる",
+      "visual": {
+        "kind": "points",
+        "heading": "6章の要点",
+        "items": [
+          "水と気候",
+          "拘束の有無",
+          "コアで確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1193.3,
+      "end": 1207.6,
+      "narration": "第7章は、荷重や地盤の沈下などによる、構造のひび割れです。材料の傷みと違い、かかった力の向きを映すのが特徴です。地震や過大な荷重、支点の動きも、この仲間に入ります。",
+      "caption": "第7章 荷重と沈下のひび割れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 構造の力",
+        "items": [
+          "荷重",
+          "地盤の沈下"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-bend-shear",
+      "start": 1207.6,
+      "end": 1229.1,
+      "narration": "梁や柱で基本になるのは二つです。曲げでは、引っ張られる側の縁から、部材を横切るひびが入ります。せん断では、斜めのひびになります。向きから、働いた力の種類を推し量れます。どこに引張が生じる部材なのかを、構造の形から先に考えておくと読みやすくなります。",
+      "caption": "曲げは引張の縁、せん断は斜め",
+      "visual": {
+        "kind": "sheet",
+        "heading": "力と向き",
+        "sheetTitle": "力と向き",
+        "rows": [
+          {
+            "label": "曲げ",
+            "value": "引張側の縁から横切る"
+          },
+          {
+            "label": "せん断",
+            "value": "斜めに走る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-slab-fixed",
+      "start": 1229.1,
+      "end": 1250.3,
+      "narration": "床版は、ひびの出る面が要です。曲げで引っ張られる面に入るからです。四辺を梁や壁に固定した版に荷重が均等に乗ると、下の面では中央から隅へ、上の面では支えの部分に沿ってひびが出ます。下から見えるひびだけで終わらせず、上の面も確かめることが大切です。",
+      "caption": "固定版は下面と上面で位置が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "固定された床版",
+        "sheetTitle": "固定された床版",
+        "rows": [
+          {
+            "label": "下の面",
+            "value": "中央から隅へ"
+          },
+          {
+            "label": "上の面",
+            "value": "支えに沿う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-slab-cantilever",
+      "start": 1250.3,
+      "end": 1270.1,
+      "narration": "片側だけで支える片持ちの版は、付け根の上の面に大きな引張が働きます。上の面のひびは仕上げに隠れて見落としやすいので、先端の下がり方と合わせて調べます。上側の鉄筋が施工中に下がっていると、この部分の耐える力が落ちることがあります。",
+      "caption": "片持ち版は付け根の上面",
+      "visual": {
+        "kind": "points",
+        "heading": "片持ちの版",
+        "items": [
+          "付け根の上面",
+          "先端が下がる",
+          "仕上げに隠れる"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-wall",
+      "start": 1270.1,
+      "end": 1296.3,
+      "narration": "壁では、受ける力の向きで形が変わります。脚元を水平に横切るひびは面内の曲げ、斜めに交わるひびはせん断と見立てます。腰壁や垂れ壁が付く柱は、短い柱のように振る舞い、斜めに割れます。腰壁や垂れ壁で柱の動ける長さが短くなっていないかも、図面で確かめます。地震を受けた後の点検では、この読み方が特に役立ちます。",
+      "caption": "水平は曲げ、斜め交差はせん断",
+      "visual": {
+        "kind": "sheet",
+        "heading": "壁と柱の読み方",
+        "sheetTitle": "壁と柱の読み方",
+        "rows": [
+          {
+            "label": "脚元の水平",
+            "value": "曲げ"
+          },
+          {
+            "label": "斜めの交差",
+            "value": "せん断"
+          },
+          {
+            "label": "腰壁付きの柱",
+            "value": "斜めに注意"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-settlement",
+      "start": 1296.3,
+      "end": 1317.3,
+      "narration": "地盤や杭が一部だけ沈むと、建物に無理な変形が加わります。斜めのひびは、沈みの大きい側へ向かって高くなる向きに入りやすく、開口部の角は力が集まって、斜めのひびの起点になりがちです。杭や基礎の形、地盤の情報を合わせて、どこが沈んだのかを考えます。",
+      "caption": "不同沈下は斜めのひびが疑わしい",
+      "visual": {
+        "kind": "points",
+        "heading": "不同沈下の手がかり",
+        "items": [
+          "沈下側へ上がる斜め",
+          "開口部の角",
+          "沈む側を意識"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c07-settlement-width",
+      "start": 1317.3,
+      "end": 1336.6,
+      "narration": "全体が同じだけ沈むと、ひびは生じにくいものです。幅が片方に偏って、沈んだ側で広く反対側で狭いなら、不同沈下の手がかりです。水準の測量で高さの差を確かめます。幅の違いは、ひびの両端で測って記録しておくと説明しやすくなります。",
+      "caption": "幅の偏りと水準測量",
+      "visual": {
+        "kind": "points",
+        "heading": "沈下を確かめる",
+        "items": [
+          "一様な沈下は割れにくい",
+          "幅の偏り",
+          "水準測量"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c07-fatigue",
+      "start": 1336.6,
+      "end": 1359.7,
+      "narration": "道路の床版には、繰返し走る車による疲労があります。まず橋の進む向きに直角のひび、次に格子状、そして亀甲状へと進み、角が欠け落ちる流れで整理されます。点検では、ひびの密度と方向の変化を、前回の記録と比べます。水が入ると角がこすれて、傷みはさらに早く進むとされています。",
+      "caption": "疲労は格子状へ進む",
+      "visual": {
+        "kind": "points",
+        "heading": "床版の疲労",
+        "items": [
+          "直角のひび",
+          "格子状",
+          "亀甲状",
+          "角落ち"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-check",
+      "start": 1359.7,
+      "end": 1378.1,
+      "narration": "構造のひびを疑うときは、荷重の履歴、支え方、たわみの変化を確かめます。大型車の通行や防水の傷みがある床版は、水が入ると進み方が早くなります。設計で見込んでいた使い方と、今の使われ方がずれていないかも手がかりです。",
+      "caption": "荷重・支え・たわみを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "調べる情報",
+        "items": [
+          "荷重の履歴",
+          "支持の状態",
+          "たわみの変化",
+          "水の浸入"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1378.1,
+      "end": 1393.7,
+      "narration": "力によるひびは、向きと位置が、荷重や沈下の方向と合うかで考えます。合わないときは、温度や収縮、鉄筋の腐食に戻って考え直します。原因が力だと考えたら、安全性の確認も早めに検討します。",
+      "caption": "力の向きと合うかを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "7章の要点",
+        "items": [
+          "力の向き",
+          "支持の位置",
+          "合わなければ戻る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1393.7,
+      "end": 1406.1,
+      "narration": "第8章は、ここまでの手がかりを順番に並べます。見た目で絞った後に、調査で裏づける流れです。ここからは、個別の知識を一本の道筋につなぎ直します。",
+      "caption": "第8章 絞る順番と裏づけ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 絞る順番",
+        "items": [
+          "順番",
+          "裏づけ"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-order",
+      "start": 1406.1,
+      "end": 1430.6,
+      "narration": "順番は四つです。まず時期。次に形。三つ目に、動きを押さえている相手、つまり拘束。四つ目に、調査で仮説を確かめます。この順に進めると、根拠が筋道立てて残ります。途中で矛盾が出たら、前の段に戻って、記録を読み直してください。どの段で迷ったのかも書いておくと、調査の狙いがはっきりします。",
+      "caption": "時期、形、拘束、確認の順",
+      "visual": {
+        "kind": "points",
+        "heading": "絞り込みの順番",
+        "items": [
+          "時期",
+          "形",
+          "拘束",
+          "確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-map",
+      "start": 1430.6,
+      "end": 1450.4,
+      "narration": "時期ごとの代表を言い直します。固まる前後は沈みと表面の乾き、固まって間もない頃は温度と自己収縮、乾きが進んでからは乾燥収縮、使い続けてからは荷重や劣化です。これは代表の目安であり、時期がずれて現れることや、重なることもあります。",
+      "caption": "時期ごとの主な候補",
+      "visual": {
+        "kind": "sheet",
+        "heading": "時期と候補",
+        "sheetTitle": "時期と候補",
+        "rows": [
+          {
+            "label": "固まる前後",
+            "value": "沈み・急な乾き"
+          },
+          {
+            "label": "固まった直後",
+            "value": "温度・自己収縮"
+          },
+          {
+            "label": "乾きが進んで",
+            "value": "乾燥収縮"
+          },
+          {
+            "label": "使用後",
+            "value": "荷重・劣化"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-shape",
+      "start": 1450.4,
+      "end": 1469.7,
+      "narration": "形で言えば、等間隔で拘束と直角なら収縮系、方向のない網目なら膨張や表面の傷み、一点から放射状なら局所の荷重、斜めならせん断か沈下か開口の角が候補です。形は候補を挙げる入口で、同じ形が別の原因で出ることを忘れないでください。",
+      "caption": "形ごとの主な候補",
+      "visual": {
+        "kind": "sheet",
+        "heading": "形と候補",
+        "sheetTitle": "形と候補",
+        "rows": [
+          {
+            "label": "直角に等間隔",
+            "value": "収縮系"
+          },
+          {
+            "label": "方向のない網目",
+            "value": "膨張・表面"
+          },
+          {
+            "label": "放射状",
+            "value": "局所の荷重"
+          },
+          {
+            "label": "斜め",
+            "value": "せん断・沈下"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-compound",
+      "start": 1469.7,
+      "end": 1493.1,
+      "narration": "一つの部材に複数の原因が重なることもあります。収縮のひびから塩分が入り、腐食が加わるような形です。主な原因と、それを速めた原因を分けて記録します。対策を考えるときも、速めた要因を残したままでは、効果が続かない恐れがあります。重なりを疑う場合は、調査の項目も複数にします。",
+      "caption": "主因と促進の要因を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "重なりの例",
+        "items": [
+          "先のひび",
+          "塩分の浸入",
+          "腐食が追加"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c08-survey",
+      "start": 1493.1,
+      "end": 1512,
+      "narration": "裏づけの調査は、疑う原因で選びます。腐食なら中性化の深さと塩化物の量と自然電位、反応ならコアの観察と膨張の試験、凍害なら気泡の状態、沈下なら水準の測量です。何でも測るのではなく、立てた仮説を確かめられる項目に絞ります。",
+      "caption": "疑う原因で調査を選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "原因と調査",
+        "sheetTitle": "原因と調査",
+        "rows": [
+          {
+            "label": "腐食",
+            "value": "中性化・塩分・電位"
+          },
+          {
+            "label": "骨材の反応",
+            "value": "コアと膨張"
+          },
+          {
+            "label": "凍害",
+            "value": "気泡の状態"
+          },
+          {
+            "label": "沈下",
+            "value": "水準測量"
+          }
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c08-potential",
+      "start": 1512,
+      "end": 1532.3,
+      "narration": "自然電位は、表面に電極を当てて鉄筋の腐食の起こりやすさを面で見る方法です。腐食の速さまでは分からないので、速さを知りたいときは、分極抵抗を測る方法と組み合わせます。測った値は水分や温度の影響も受けるので、ほかの結果と合わせて読みます。",
+      "caption": "自然電位は可能性、速さは別",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの測定",
+        "sheetTitle": "二つの測定",
+        "rows": [
+          {
+            "label": "自然電位",
+            "value": "腐食の可能性"
+          },
+          {
+            "label": "分極抵抗",
+            "value": "腐食の速さ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c08-width-limit",
+      "start": 1532.3,
+      "end": 1555.7,
+      "narration": "幅の評価にも条件があります。土木学会の示方書では、鋼材の腐食に対する限界値を、かぶりの千分の五、上限〇・五ミリとする考え方です。かぶり四十ミリなら〇・二ミリ。適用する版と環境で確かめてください。ひびが先に入った型と、鉄筋のさびが先の型を分けてから、この物差しを使います。",
+      "caption": "かぶり40mmなら限界の目安0.2mm",
+      "visual": {
+        "kind": "points",
+        "heading": "幅の限界の考え方",
+        "items": [
+          "かぶり×0.005",
+          "上限0.5mm",
+          "40mmで0.2mm"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1555.7,
+      "end": 1571.7,
+      "narration": "裏づけまで取れて初めて、原因と呼べます。見た目の段階では「候補はこれで、次にこれを測る」と書けば、後の人が検証できます。分からない所は、分からないと書くほうが、次の調査につながります。",
+      "caption": "候補と次の調査を書く",
+      "visual": {
+        "kind": "points",
+        "heading": "8章の要点",
+        "items": [
+          "候補を書く",
+          "根拠を書く",
+          "次に測る項目"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1571.7,
+      "end": 1586,
+      "narration": "第9章は、通しの確認です。架空の場面を四つ出します。問いのあと少し考えてから、答えを聞いてください。答えだけでなく、どの手がかりで決めたかも口に出してみてください。",
+      "caption": "第9章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 問いで確認",
+        "items": [
+          "四つの架空の場面",
+          "考えてから答え"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 1586,
+      "end": 1600.6,
+      "narration": "一問目。打込みから数時間後、床の上の面に、鉄筋の並びに沿うひびが出ました。原因の第一候補は何でしょうか。少し考えてください。時期と位置と向きの三つを、組にして考えます。",
+      "caption": "問1 数時間後の鉄筋上のひび",
+      "visual": {
+        "kind": "points",
+        "heading": "問1",
+        "items": [
+          "打込み数時間後",
+          "上の面",
+          "鉄筋に沿う"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c09-a1",
+      "start": 1600.6,
+      "end": 1615.7,
+      "narration": "答えは、沈下ひび割れです。固まる前の沈みが、鉄筋に止められて裂けます。施工記録と配筋の位置で確かめてください。部材の下の面ではなく、上の面に出ている点も、この答えと合います。",
+      "caption": "答え1 沈下ひび割れ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "沈下ひび割れ",
+          "配筋と記録で確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 1615.7,
+      "end": 1629.6,
+      "narration": "二問目。壁を打ち継いで型枠を外した直後、縦のひびがほぼ等間隔で並びました。まず何を疑いますか。考えてみてください。形だけでなく、いつ現れたかに注目してください。",
+      "caption": "問2 脱型直後の等間隔の縦ひび",
+      "visual": {
+        "kind": "points",
+        "heading": "問2",
+        "items": [
+          "打ち継いだ壁",
+          "脱型直後",
+          "縦に等間隔"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    },
+    {
+      "sceneId": "c09-a2",
+      "start": 1629.6,
+      "end": 1648,
+      "narration": "答えは、水和熱による温度のひび割れです。下の既存部に押さえられ、冷えて縮むときに直角に割れます。部材の厚さと打継ぎの条件を確かめます。乾燥収縮も同じ向きになりますが、型枠を外した直後という早さが決め手の候補です。",
+      "caption": "答え2 温度ひび割れ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "水和熱と冷却",
+          "既設部の拘束"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 1648,
+      "end": 1664.7,
+      "narration": "三問目。供用して年数がたった部材に、鉄筋に沿う直線のひびと、さび汁が見えます。中性化と塩害のどちらかを、外観だけで決められるでしょうか。見える情報と、測らないと分からない情報を分けて考えます。",
+      "caption": "問3 さび汁は外観で決まるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問3",
+        "items": [
+          "鉄筋に沿う直線",
+          "さび汁",
+          "年数の経過"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c09-a3",
+      "start": 1664.7,
+      "end": 1681.7,
+      "narration": "答えは、決められません。腐食系が有力とまでは言えますが、中性化の深さ、かぶり、塩化物の量を測って、どちらが主かを検討します。調書には、外観から言えることと、まだ確かめていないことを分けて残します。",
+      "caption": "答え3 外観だけでは決めない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "腐食系が候補",
+          "深さ・かぶり・塩分"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 1681.7,
+      "end": 1697.7,
+      "narration": "四問目。橋脚のような圧縮を受ける部材に、縦の向きのひびがそろって出ています。網目でないから、骨材の反応は外してよいでしょうか。部材にかかる力が、形にどう影響するかを思い出してください。",
+      "caption": "問4 網目でなければ除外できるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問4",
+        "items": [
+          "圧縮を受ける部材",
+          "そろった縦向き",
+          "網目ではない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "sceneId": "c09-a4",
+      "start": 1697.7,
+      "end": 1714.9,
+      "narration": "答えは、外せません。圧縮や緊張の力で拘束されると、反応の膨張でも向きがそろうことがあります。ゲルの有無や、コアの調査で確かめます。形が典型から外れるときほど、部材の拘束条件を読むことが役に立ちます。",
+      "caption": "答え4 拘束で向きがそろう",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "拘束で向きがそろう",
+          "ゲルとコアで確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "sceneId": "c09-action",
+      "start": 1714.9,
+      "end": 1735.4,
+      "narration": "次の行動は一つです。身近なひび割れの写真か、演習の設問を一つ選び、向き、位置、時期、伴う変状の四つを書き出してみてください。候補と、次に測る項目も一行添えます。書き出したら、どの章の説明と合うかを照らし合わせると、理解が確かになります。",
+      "caption": "1枚選んで4つを書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "4つを書き出す",
+          "候補を挙げる",
+          "測る項目を添える"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1735.4,
+      "end": 1750.2,
+      "narration": "択一の演習と記述式の教材をまとめた有料のパックは、noteにあります。この動画は無料の解説で、答案の全文は扱っていません。収録内容は、概要欄のリンクから確認してください。",
+      "caption": "択一と記述式のパックはnoteへ",
+      "visual": {
+        "kind": "points",
+        "heading": "次の教材",
+        "items": [
+          "診断士 択一・記述式 まるごとパック",
+          "収録内容は概要欄から"
+        ]
+      },
+      "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
+}

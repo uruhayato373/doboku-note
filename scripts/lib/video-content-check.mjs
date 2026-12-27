@@ -346,6 +346,10 @@ export function internalRefsOnScreen(scene) {
     .filter((t) => typeof t === 'string' && INTERNAL_REF.test(t));
 }
 
+// 図の語を flow だけに書くと、画像の生成指示に入らない（指示が読むのは items と rows）。文字の無い図ができ、
+// 画像の照合は「指示どおりの文字か」を見るので通る（2026-12-27・1 本 13 場面）
+export const flowOnlyText = (scene) => Boolean(scene?.visual?.flow?.length) && !scene.visual.items?.length && !scene.visual.rows?.length;
+
 function checkStoryboard(pack, id, root, config, required, issues, compilation = false) {
   const sbPath = join(pack.dir, 'storyboard.json');
   if (!existsSync(sbPath)) {
@@ -402,6 +406,7 @@ function checkStoryboard(pack, id, root, config, required, issues, compilation =
     for (const text of internalRefsOnScreen(sc)) {
       issues.push(issue('FAIL', 'B21', id, `${label}: 画面に出る文字に内部の参照名がある: ${text}`));
     }
+    if (flowOnlyText(sc)) issues.push(issue('FAIL', 'B22', id, `${label}: 図の語が flow にしか無い（画像の生成指示に入らない）。items か rows に書く`));
     if (sc.sourceRef && !existsSync(join(root, sc.sourceRef))) {
       issues.push(issue('FAIL', 'B07', id, `${label}: sourceRef が実在しない: ${sc.sourceRef}`));
     }

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "packId": "cd-hibiware-mitame",
+  "exam": "concrete-diagnostician",
+  "title": "コンクリートのひび割れ｜見た目から原因を絞る",
+  "audience": "コンクリート診断士を受ける人と、点検でひび割れを見ても原因の見当がつかない技術者",
+  "pain": "ひび割れの写真や実物を前にして、どの原因なのか候補を絞れず手が止まる",
+  "promise": "ひび割れの向き・位置・出た時期・伴う変状から、原因の候補を順に絞れる",
+  "intent": "diagnosis",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/primary-exercise-01/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/primary-exercise-05/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "cd-marugoto-pack",
+    "campaign": "cd-hibiware-mitame"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 29,
+    "titleCandidates": [
+      "コンクリートのひび割れ｜見た目から原因を絞る",
+      "コンクリートのひび割れの原因を見分ける｜向き・位置・時期で絞る【診断士】",
+      "【診断士】ひび割れの種類と原因｜乾燥収縮・温度・塩害・ASR・凍害を順に絞る"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "形だけでなく位置と時期で絞る"
+      },
+      {
+        "at": "0:52",
+        "title": "最初に見る4つ",
+        "body": "向き・位置・出た時期・伴う変状"
+      },
+      {
+        "at": "4:12",
+        "title": "打込み直後のひび割れ",
+        "body": "沈みと表面の急な乾き"
+      },
+      {
+        "at": "7:18",
+        "title": "乾燥収縮のひび割れ",
+        "body": "拘束と直角の向きに並ぶ"
+      },
+      {
+        "at": "9:57",
+        "title": "温度によるひび割れ",
+        "body": "内部拘束と外部拘束"
+      },
+      {
+        "at": "12:55",
+        "title": "鉄筋の腐食によるひび割れ",
+        "body": "中性化と塩害"
+      },
+      {
+        "at": "16:13",
+        "title": "アルカリシリカ反応と凍害",
+        "body": "膨張と凍結で起こるひび割れ"
+      },
+      {
+        "at": "19:53",
+        "title": "荷重や沈下のひび割れ",
+        "body": "力の流れに沿って現れる"
+      },
+      {
+        "at": "23:13",
+        "title": "絞る順番と裏づけ",
+        "body": "時期・形・拘束・調査の順"
+      },
+      {
+        "at": "26:11",
+        "title": "通しの確認と次の一歩",
+        "body": "問いで振り返る"
+      }
+    ],
+    "free": [
+      "ひび割れの向き・位置・時期・伴う変状の見方",
+      "原因ごとの特徴と調査での裏づけ",
+      "架空の場面の確認問題4問"
+    ],
+    "paid": [
+      "択一の演習問題のPDF",
+      "記述式の答案"
+    ],
+    "beforeScript": [
+      "乾燥収縮の発生時期は記事内で書き方に幅があるため、動画では具体的な期間を言わない"
+    ]
+  }
+}

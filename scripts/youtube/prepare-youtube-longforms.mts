@@ -375,8 +375,9 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
     hashtags: exam.hashtags,
   });
   const intentTags: Record<string, string[]> = {
-    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '答案の書き方'],
-    diagnosis: ['施工経験記述', '答案診断'], roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
+    // 区分は資格と題材をまたぐ（howto は計算・科目選び、diagnosis は診断士の劣化にも付く）。特定の題材の語を固定で付けない
+    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '試験対策'],
+    roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
   };
   return {
     schemaVersion: 1,

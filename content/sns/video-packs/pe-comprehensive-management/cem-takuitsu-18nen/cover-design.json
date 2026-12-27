@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-comprehensive",
+      "headline": [
+        "総監 択一",
+        "18年分で",
+        "繰り返された所"
+      ],
+      "accentLine": 2,
+      "subtitle": "720問を数えた",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-takuitsu-18nen/work/cover-pop.b81143e4.png",
+        "sha256": "b81143e40b8ab9093a6a31d361d37b84df654328d842ec94fe78750526ec8031",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "8009339b8d54d880abe44cf3902aeacde194acb67dd122ddb69319c194335382"
+      }
+    }
+  }
+}

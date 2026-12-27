@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-fugoukaku-ichinen",
+  "exam": "pe-construction",
+  "title": "技術士二次｜不合格からの1年の組み直し方",
+  "audience": "技術士第二次試験 建設部門の筆記で不合格になり、次の1年を何から始めるか決められない人",
+  "pain": "不合格の後、次の1年を何から始めればよいか決められない",
+  "promise": "結果の受け止め方から原因の切り分け、申込・筆記までの1年の順番を自分で組める",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/shiken-toujitsu-tejun/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf",
+      "title": "日本技術士会 令和8年度技術士第二次試験 受験申込み案内（合格発表及び成績の通知）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "pe-construction-required-magazine",
+    "campaign": "pe-fugoukaku-ichinen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 25,
+    "titleCandidates": [
+      "技術士二次｜不合格からの1年の組み直し方",
+      "技術士第二次試験に落ちたら何から始める？成績の通知から1年の順番まで",
+      "技術士 建設部門 再受験の勉強法｜原因の切り分けと申込・筆記までの計画"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "落ちた場所を分ける"
+      },
+      {
+        "at": "0:41",
+        "title": "第1章 成績の通知から分かること",
+        "body": "結果の受け止め方"
+      },
+      {
+        "at": "3:14",
+        "title": "第2章 原因を四つに切り分ける",
+        "body": "知識・読み方・構成・時間"
+      },
+      {
+        "at": "7:25",
+        "title": "第3章 結果の後から筆記までの順番",
+        "body": "時期ごとにやること"
+      },
+      {
+        "at": "11:13",
+        "title": "第4章 申込書と業務経歴を見直す",
+        "body": "出し直す前の確認"
+      },
+      {
+        "at": "13:47",
+        "title": "第5章 必須科目の立て直し方",
+        "body": "分解から全文まで"
+      },
+      {
+        "at": "17:01",
+        "title": "第6章 選択科目の立て直し方",
+        "body": "区分ごとの力を分ける"
+      },
+      {
+        "at": "19:48",
+        "title": "第7章 答案を人に見てもらう時期と回数",
+        "body": "間隔と見てもらう点"
+      },
+      {
+        "at": "21:45",
+        "title": "第8章 通しの確認と次の行動",
+        "body": "問いで振り返る"
+      }
+    ],
+    "free": [
+      "合否の基準と通知から読めないこと",
+      "原因を四つに分ける手順",
+      "結果の後から筆記までの順番",
+      "申込書を出す前の確認"
+    ],
+    "paid": [
+      "必須科目の模範解答の本文"
+    ],
+    "beforeScript": [
+      "受ける年度の受験申込み案内で申込・筆記の日付と申込書の扱いを照合する"
+    ]
+  }
+}

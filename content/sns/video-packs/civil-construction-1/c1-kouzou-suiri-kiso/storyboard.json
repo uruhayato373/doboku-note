@@ -1,0 +1,2025 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 5.9,
+      "narration": "式を覚える前に、何と何がつり合っているかを見る。これが今日の軸です。",
+      "caption": "式の前に、つり合いを見る",
+      "visual": {
+        "kind": "cover",
+        "heading": "構造力学と水理の基礎",
+        "items": [
+          "1級土木施工管理｜第一次検定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 5.9,
+      "end": 25.5,
+      "narration": "はりの反力も、管を流れる水の速さも、もとは同じ発想です。入るものと出るもの、押す力と支える力が、どこで等しくなるのか。ここを押さえると、公式は覚え直せる道具に変わります。暗記が効かなくなる応用問題も、この見方で解きほぐします。",
+      "caption": "構造と水を一本の考え方で",
+      "visual": {
+        "kind": "points",
+        "heading": "一本の考え方",
+        "items": [
+          "力のつり合い",
+          "水の収支",
+          "エネルギーの保存"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "intro-use",
+      "start": 25.5,
+      "end": 45.5,
+      "narration": "前半は構造、後半は水を扱います。章の区切りは概要欄の目次に並べるので、苦手な所へ戻れます。数値はどれも説明用の架空の値です。紙を手元に置いて、いっしょに計算してみてください。途中で止めて、自分の手で式を書いてみるのがおすすめです。",
+      "caption": "章ごとに戻れます",
+      "visual": {
+        "kind": "points",
+        "heading": "使い方",
+        "items": [
+          "前半は構造",
+          "後半は水",
+          "章ごとに戻る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 45.5,
+      "end": 59.1,
+      "narration": "第1章は、工学基礎の出題の姿です。第一次検定の問題Aで、令和6年度から冒頭に加わった分野を確かめます。どの番号で何が問われたかを知ると、勉強の的が絞れます。",
+      "caption": "第1章 工学基礎はどう出るか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 工学基礎はどう出るか",
+        "items": [
+          "令和6年度からの出題",
+          "問題Aの冒頭"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-five",
+      "start": 59.1,
+      "end": 83.6,
+      "narration": "工学基礎は、問題Aの1番から5番の5問です。内訳は土質が2問、構造力学が2問、水理が1問。選んで飛ばすことができず、全部解答します。この動画は、構造の2問と水の1問の土台を扱います。問題数と範囲は年度で変わり得るので、2027年度の分は受検の手引で確かめてから計画を立ててください。",
+      "caption": "5問で全問必須",
+      "visual": {
+        "kind": "points",
+        "heading": "工学基礎の内訳",
+        "items": [
+          "土質2問",
+          "構造力学2問",
+          "水理1問"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-no3",
+      "start": 83.6,
+      "end": 103.8,
+      "narration": "構造の1問目、3番は、3年続けて曲げモーメントでした。令和6年度は単純ばりの最大値を表す式、令和7年度は図の形、令和8年度は片持ちばりに等しく分布する荷重がのる場合の式です。どれも、支点の力を出して切り口の力を考える流れで解けます。",
+      "caption": "3番は曲げモーメント",
+      "visual": {
+        "kind": "points",
+        "heading": "3番の出題",
+        "items": [
+          "令和6年度：最大の値",
+          "令和7年度：図の形",
+          "令和8年度：片持ちばり"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-no4",
+      "start": 103.8,
+      "end": 122.6,
+      "narration": "4番は断面の話です。令和6年度は図形の中心にあたる図心、令和7年度は丸い部材の引張の応力、令和8年度は断面の形が違う部材の、軸方向の応力の大小を比べる問いでした。どの問いも、断面の面積と形の扱いが手がかりになります。",
+      "caption": "4番は断面と応力",
+      "visual": {
+        "kind": "points",
+        "heading": "4番の出題",
+        "items": [
+          "令和6年度：図心",
+          "令和7年度：引張応力",
+          "令和8年度：軸方向の応力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-no5",
+      "start": 122.6,
+      "end": 142.2,
+      "narration": "5番は水理です。令和6年度は太さが変わる管の流速と流量、令和7年度は管の半分まで水が流れるときの流量、令和8年度は水槽の小さな穴から出る水の速さが問われました。水の問いは毎回姿を変えるので、式の意味を知っておくことが効きます。",
+      "caption": "5番は水の流れ",
+      "visual": {
+        "kind": "points",
+        "heading": "5番の出題",
+        "items": [
+          "令和6年度：流速と流量",
+          "令和7年度：半分の水深",
+          "令和8年度：小孔の流出"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 142.2,
+      "end": 155.6,
+      "narration": "第2章は、力のつり合いと支点の反力です。はりの問題は、ここで未知の数を出せるかどうかで決まります。ここで作る力の値が、次の章の曲げの計算の材料になります。",
+      "caption": "第2章 力のつり合いと反力",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 つり合いと反力",
+        "items": [
+          "力の矢印",
+          "支点の反力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-arrow",
+      "start": 155.6,
+      "end": 175.6,
+      "narration": "力は、大きさ、向き、働く点の3つで決まります。紙の上では矢印1本に置き換えます。長さが大きさ、矢の向きが力の向き、根元が働く点です。単位はニュートン、その千倍がキロニュートンです。どれか1つでも違えば、部材への効き方は変わります。",
+      "caption": "力は3つの要素で決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "力の3要素",
+        "items": [
+          "大きさ",
+          "向き",
+          "働く点"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-compose",
+      "start": 175.6,
+      "end": 200.8,
+      "narration": "直角に働く2つの力は、1本にまとめられます。架空の値で、横向き6キロニュートンと縦向き8キロニュートンなら、二乗して足して平方根を取り、合わせた力は10キロニュートンです。単純な足し算の14にはなりません。矢印を2辺にした平行四辺形の対角線が合力です。向きも変わることを忘れないでください。",
+      "caption": "2つの力は1つにまとまる",
+      "visual": {
+        "kind": "points",
+        "heading": "力の合成",
+        "items": [
+          "横に6",
+          "縦に8",
+          "合わせて10"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-resolve",
+      "start": 200.8,
+      "end": 223.4,
+      "narration": "反対に、斜めの力は水平と鉛直の2方向に分けます。水平から30度の向きに20キロニュートンなら、鉛直の分は10、水平の分は約17.3キロニュートンです。式を立てる前に分けておくと、迷いが減ります。分ける角度がどちらから測られているかを、問題文で確かめてください。",
+      "caption": "斜めの力は最初に分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "力の分解",
+        "items": [
+          "斜め20",
+          "縦は10",
+          "横は約17.3"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-moment",
+      "start": 223.4,
+      "end": 248.8,
+      "narration": "力には、物を回す効果もあります。その大きさがモーメントで、力に腕の長さをかけて求めます。腕の長さとは、回転の中心から力の作用する線まで、直角に測った距離のことです。単位はキロニュートンメートルです。同じ力でも、遠くに加えるほど大きく回そうとします。てこの端を押すほど動かしやすいのと同じです。",
+      "caption": "回す効果がモーメント",
+      "visual": {
+        "kind": "points",
+        "heading": "モーメント",
+        "items": [
+          "力 × 腕の長さ",
+          "腕は直角に測る",
+          "遠いほど大きく回る"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-seesaw",
+      "start": 248.8,
+      "end": 272.8,
+      "narration": "てこで確かめます。中心の左3メートルに4キロニュートン、右2メートルに6キロニュートンを下向きに載せた架空の例です。回す効果はどちらも12で、向きが逆なので、てこは動きません。軽くても遠ければ、重い力に負けないのです。複数の力の合わせ方も、この回す効果を足し合わせて考えます。",
+      "caption": "回す効果が等しいと回らない",
+      "visual": {
+        "kind": "points",
+        "heading": "てこのつり合い",
+        "items": [
+          "左：4キロニュートン×3メートル",
+          "右：6キロニュートン×2メートル",
+          "どちらも12"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-three",
+      "start": 272.8,
+      "end": 294.5,
+      "narration": "物が止まったままでいるには、3つがすべて成り立つ必要があります。水平方向の力の合計が0、鉛直方向の力の合計が0、そしてどこを中心にしても回す効果の合計が0です。はりの問題は、この3本の式の使い分けです。どれか1つが欠けると、部材は動くか回るかします。",
+      "caption": "静止には3つの条件",
+      "visual": {
+        "kind": "points",
+        "heading": "つり合いの3条件",
+        "items": [
+          "水平の合計が0",
+          "鉛直の合計が0",
+          "回転の合計が0"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-center",
+      "start": 294.5,
+      "end": 314.0,
+      "narration": "回転のつり合いは、中心をどこに選んでも成り立ちます。そこで、分からない力が通る点を中心にします。その力は腕の長さが0になり、式から消えます。残った1つの未知だけを解けるわけです。だから中心は、まず回転支点に取るのが定番です。",
+      "caption": "未知が集まる点を中心に",
+      "visual": {
+        "kind": "points",
+        "heading": "中心の選び方",
+        "items": [
+          "どの点でも成り立つ",
+          "未知の力が集まる点",
+          "式から消える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-support",
+      "start": 314.0,
+      "end": 339.0,
+      "narration": "支え方には3種類あります。回転支点は、水平と鉛直の2つの反力を持ち、回るのは自由です。可動支点は鉛直の1つだけで、横へ動けます。固定支点は水平、鉛直、回転を止める力の3つを持ちます。拘束するものが多いほど、反力の数が増えると考えてください。固定は回転まで抑える分、反力が1つ多くなります。",
+      "caption": "支点は反力の数で見分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "3つの支点",
+        "items": [
+          "回転支点：反力2つ",
+          "可動支点：反力1つ",
+          "固定支点：反力3つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-why",
+      "start": 339.0,
+      "end": 359.2,
+      "narration": "橋の桁は、温度で伸び縮みします。両端を横に動けなくすると、伸びを抑え込んで桁や橋脚に余計な力が生じます。そこで片側を可動支点にして逃がすのです。支承という部材がその役を受け持ちます。計算では、可動支点の水平の反力は0として扱います。",
+      "caption": "一端が動く理由",
+      "visual": {
+        "kind": "points",
+        "heading": "可動にする意味",
+        "items": [
+          "桁は温度で伸び縮み",
+          "両端固定は余分な力",
+          "一端を逃がす"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-simple",
+      "start": 359.2,
+      "end": 379.7,
+      "narration": "回転支点と可動支点で支えたはりを、単純ばりと呼びます。反力は合わせて3つで、つり合いの式も3本。だから式だけで解けます。横向きの荷重がなければ、水平の反力は0です。反力が4つ以上になるはりは不静定と呼び、つり合いの式だけでは解けません。",
+      "caption": "単純ばりは式だけで解ける",
+      "visual": {
+        "kind": "points",
+        "heading": "単純ばり",
+        "items": [
+          "反力は3つ",
+          "式も3本",
+          "水平荷重なしなら水平反力0"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-example",
+      "start": 379.7,
+      "end": 404.7,
+      "narration": "架空の例です。長さ6メートルの単純ばりで、左の回転支点エーから2メートルの位置に12キロニュートンが下向きにかかります。まずエーを中心にします。右の支点の反力かける6が、12かける2と等しくなり、右は4キロニュートンです。右の支点の反力を先に出すのは、左の支点の力が式に現れないからです。",
+      "caption": "例題：支点まわりから解く",
+      "visual": {
+        "kind": "points",
+        "heading": "例題の手順",
+        "items": [
+          "長さ6メートル",
+          "Aから2メートルに12",
+          "Aまわりで解く"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-vertical",
+      "start": 404.7,
+      "end": 425.7,
+      "narration": "次に鉛直の合計です。左と右の反力の和が荷重の12に等しいので、左は8キロニュートンになります。荷重は左の支点に近いので、左が大きいのは自然です。この感覚の確認を検算にします。逆の順で解いても同じ値になるので、時間があれば確かめてみてください。",
+      "caption": "鉛直の合計で残りを出す",
+      "visual": {
+        "kind": "points",
+        "heading": "検算",
+        "items": [
+          "右が4",
+          "左が8",
+          "近い支点ほど大きい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-load",
+      "start": 425.7,
+      "end": 446.9,
+      "narration": "はりに広くかかる荷重は、反力を出すときは1本の力にまとめます。大きさは荷重の図形の面積、位置はその図形の重心です。一様な荷重は中央に、三角形の荷重は大きい側の端から長さの3分の1の位置に集めます。分布荷重のまま回転の式に入れないことが肝心です。",
+      "caption": "分布荷重は1本にまとめる",
+      "visual": {
+        "kind": "points",
+        "heading": "合力の作り方",
+        "items": [
+          "大きさは面積",
+          "位置は重心",
+          "一様は中央",
+          "三角は大端から1/3"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-load-ex",
+      "start": 446.9,
+      "end": 472.3,
+      "narration": "数で確かめます。一様な荷重が1メートルあたり4キロニュートンで5メートルなら、合わせて20キロニュートン。最大が1メートルあたり6キロニュートンの三角形が3メートルなら9キロニュートンで、大きい端から1メートルの位置です。合力の位置が分かれば、後は集中荷重と同じように反力の式を立てられます。",
+      "caption": "面積で大きさを出す",
+      "visual": {
+        "kind": "points",
+        "heading": "2つの分布荷重",
+        "items": [
+          "一様：毎メートル4で5メートル→20",
+          "三角：最大6で3メートル→9"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 472.3,
+      "end": 485.9,
+      "narration": "反力は、矢印にまとめ、支点まわりの回転の式、鉛直の式の順に出します。単位がキロニュートンか、キロニュートンメートルかも見ておくと、式の立て間違いを拾えます。",
+      "caption": "第2章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "反力の出し方",
+        "items": [
+          "矢印に置き換える",
+          "回転の式",
+          "鉛直の式"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 485.9,
+      "end": 498.6,
+      "narration": "第3章は、せん断力と曲げモーメントです。支点の力が分かったら、次は部材の内側で何が起きているかを見ます。ここが、3番の問いの中心になる考え方です。",
+      "caption": "第3章 せん断力と曲げモーメント",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 せん断力と曲げ",
+        "rows": [
+          {
+            "label": "見るもの",
+            "value": "部材の内側の力"
+          },
+          {
+            "label": "描くもの",
+            "value": "断面力図の形"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-cut",
+      "start": 498.6,
+      "end": 522.0,
+      "narration": "はりを頭の中で切ると、切り口には内側の力が現れます。軸の向きの軸力、ずらそうとするせん断力、曲げようとする曲げモーメントです。鉛直の荷重だけなら軸力は0なので、後ろの2つを求めれば足ります。切り口の力は、切り取った片側を静止させるのに必要な力と考えると分かりやすいです。",
+      "caption": "切ると内側の力が現れる",
+      "visual": {
+        "kind": "points",
+        "heading": "切断面の力",
+        "items": [
+          "軸力：軸の向き",
+          "せん断力：ずらす",
+          "曲げモーメント：曲げる",
+          "鉛直荷重なら軸力0"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-sign",
+      "start": 522.0,
+      "end": 544.4,
+      "narration": "符号は約束事です。この動画では、切り口より左にある力の上下の合計をせん断力とし、上向きを正にします。曲げモーメントは、下に凸にたわませる向きが正です。問題の図に向きが添えられていれば、そちらに従います。大切なのは、1つの問題の中で向きをそろえて使うことです。",
+      "caption": "符号は約束で決める",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の約束",
+        "items": [
+          "せん断力は左側の力",
+          "上向きが正",
+          "下に凸の曲げが正"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-left",
+      "start": 544.4,
+      "end": 566.6,
+      "narration": "手順は、支点と荷重の位置で区間を分け、それぞれで切ることです。左端から切り口までの距離を置き、左側の力だけを数えます。右側は見なくてかまいません。左右で同じ値になるからこそ、片側で済みます。分布荷重があるときは、切り口より左の分だけを数える点が加わります。",
+      "caption": "左側だけ見て式にする",
+      "visual": {
+        "kind": "points",
+        "heading": "区間ごとに切る",
+        "items": [
+          "支点と荷重点で区切る",
+          "左の力を数える",
+          "位置の式にする"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-ac",
+      "start": 566.6,
+      "end": 589.9,
+      "narration": "先ほどの6メートルの例を続けます。左の支点から荷重までの区間では、左側にある力は反力8だけです。せん断力は8キロニュートンで一定。曲げモーメントは8に距離をかけた値で、荷重の位置では16キロニュートンメートルになります。ここでの8は、前の章で出した左の支点の反力です。",
+      "caption": "例題：荷重の手前",
+      "visual": {
+        "kind": "points",
+        "heading": "手前の区間",
+        "items": [
+          "せん断力は8",
+          "曲げは8×距離",
+          "荷重点で16"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-cb",
+      "start": 589.9,
+      "end": 615.4,
+      "narration": "荷重を過ぎると、左側に12の下向きが加わります。せん断力は8から12を引いて、マイナス4。曲げモーメントはここから4ずつ減り、右の支点では16から4かける4を引いて、ちょうど0に戻ります。右端で曲げが0になれば、反力と式の両方が正しいと確かめられます。端で0に戻らないときは、どこかの誤りです。",
+      "caption": "例題：荷重の先",
+      "visual": {
+        "kind": "points",
+        "heading": "先の区間",
+        "items": [
+          "せん断力は−4",
+          "曲げは減る",
+          "右端で0"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-slope",
+      "start": 615.4,
+      "end": 636.4,
+      "narration": "曲げモーメントの図の傾きは、その場所のせん断力に等しくなります。手前の区間は傾きがプラス8で上り、先の区間はマイナス4で下ります。荷重の位置で傾きが急に変わるので、図は折れて頂点ができます。図を見て傾きが分かれば、せん断力の値も読み戻せます。",
+      "caption": "図の傾きはせん断力",
+      "visual": {
+        "kind": "points",
+        "heading": "2つの図の関係",
+        "items": [
+          "傾きがせん断力",
+          "正なら増える",
+          "負なら減る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-max",
+      "start": 636.4,
+      "end": 657.1,
+      "narration": "せん断力がプラスからマイナスへ変わる場所で、曲げモーメントは最大になります。増えていた値が、減り始めるからです。最大値を聞かれたら、まずせん断力の符号が入れ替わる点を探してください。区間の途中で符号が変わるなら、その位置を式から求めます。",
+      "caption": "最大は符号が変わる点",
+      "visual": {
+        "kind": "points",
+        "heading": "最大の探し方",
+        "items": [
+          "せん断力が正から負へ",
+          "そこが曲げの最大"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-shape",
+      "start": 657.1,
+      "end": 678.8,
+      "narration": "集中荷重が1つなら、せん断力の図は荷重の位置で段差がつく階段の形、曲げモーメントの図は荷重点を頂点にした三角の山になります。階段の形の図が曲げモーメントの選択肢に並んでいたら、外してよい候補です。形の違いを覚えておくと、計算の前に選択肢を減らせます。",
+      "caption": "2つの図は形が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "集中荷重1つの形",
+        "items": [
+          "せん断力図：階段",
+          "曲げ図：三角の山",
+          "曲げの図に階段は×"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-uniform",
+      "start": 678.8,
+      "end": 701.6,
+      "narration": "荷重が全長に一様にかかると、せん断力は直線で減り、曲げモーメントは放物線を描きます。単純ばりでは中央が最大で、荷重の強さに長さの二乗をかけて8で割った値です。長さが2倍なら、最大値は4倍になります。図の形が直線ではなく曲線になる点が、集中荷重との大きな違いです。",
+      "caption": "一様な荷重は放物線",
+      "visual": {
+        "kind": "points",
+        "heading": "一様な荷重",
+        "items": [
+          "せん断力は直線で変化",
+          "曲げは放物線",
+          "中央が最大"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-uniform-ex",
+      "start": 701.6,
+      "end": 723.7,
+      "narration": "意味も確かめます。1メートルあたり4キロニュートンで長さ6メートルなら、支点の反力は12ずつ。中央で切ると、反力による36から、左半分の荷重12が中心から1.5メートルにある分の18を引いて、18キロニュートンメートルです。8で割る式と同じ値になります。",
+      "caption": "例題で式の意味を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "中央の値",
+        "items": [
+          "毎メートル4",
+          "長さ6",
+          "中央は18"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-point",
+      "start": 723.7,
+      "end": 741.3,
+      "narration": "中央に集中荷重が1つなら、最大の曲げモーメントは荷重かける長さを4で割った値です。8キロニュートンで4メートルなら8。一様な荷重の式と混同しやすいので、荷重がどう載っているかを先に見てから式を選びます。",
+      "caption": "中央の集中荷重との違い",
+      "visual": {
+        "kind": "points",
+        "heading": "中央で最大の値",
+        "items": [
+          "集中荷重：荷重×長さ÷4",
+          "一様な荷重：強さ×長さの二乗÷8"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-two",
+      "start": 741.3,
+      "end": 760.1,
+      "narration": "3番で令和6年度と7年度に出た形も整理します。長さの3分の1と3分の2の点に、同じ荷重がある単純ばりです。左右対称なので反力は荷重1つ分ずつ。中央の区間は、せん断力が0で図に傾きがないので、曲げモーメントは一定です。",
+      "caption": "2点の荷重は中央が平ら",
+      "visual": {
+        "kind": "points",
+        "heading": "3分の1点に2つ",
+        "items": [
+          "反力は荷重1つ分",
+          "中央はせん断力0",
+          "曲げは一定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-two-ex",
+      "start": 760.1,
+      "end": 782.2,
+      "narration": "架空の値なら、長さ9メートルで荷重6キロニュートンの場合、支点から3メートルで18キロニュートンメートル。荷重かける長さの3分の1です。図は左右の端から直線で立ち上がり、中央が平らな台形になります。全長が放物線の図や、両端が負の図は、この形と合いません。",
+      "caption": "値は荷重×長さの3分の1",
+      "visual": {
+        "kind": "points",
+        "heading": "台形の図",
+        "items": [
+          "端から直線で増える",
+          "中央は一定",
+          "直線で減る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-cant",
+      "start": 782.2,
+      "end": 806.2,
+      "narration": "片側を固定して、反対側を自由にしたのが片持ちばりです。先端に荷重があると、せん断力は一定で、曲げモーメントは固定端で最大になります。長さ2メートルに5キロニュートンなら大きさは10で、上側が引っ張られる向きです。固定端には、この回す効果を受け止める反力のモーメントが働きます。",
+      "caption": "片持ちばりは固定端が最大",
+      "visual": {
+        "kind": "points",
+        "heading": "片持ちばり",
+        "items": [
+          "一方は固定",
+          "先端は自由",
+          "固定端の曲げが最大"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-cant-ex",
+      "start": 806.2,
+      "end": 830.5,
+      "narration": "令和8年度に問われた一様な荷重の片持ちばりは、合力を強さかける長さにして、中央に置きます。固定端からの腕は長さの半分。毎メートル2キロニュートンで3メートルなら、大きさは6かける1.5で9キロニュートンメートルです。正の向きは問題ごとに違うので、符号は問題文を読んでから選びます。",
+      "caption": "合力と腕の長さで出す",
+      "visual": {
+        "kind": "points",
+        "heading": "一様な荷重の片持ち",
+        "items": [
+          "合力は強さ×長さ",
+          "位置は中央",
+          "腕は長さの半分"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-warn",
+      "start": 830.5,
+      "end": 852.0,
+      "narration": "分布荷重で間違えやすいのは、まとめる範囲です。反力を出すときは全体を1本にしますが、断面の力を出すときは、切り口より左にある分だけをまとめます。全体の合力を途中の式に入れると、値が合いません。切る位置が変われば、左にある分布荷重の長さも変わります。",
+      "caption": "反力と断面力で扱いが違う",
+      "visual": {
+        "kind": "points",
+        "heading": "分布荷重の扱い",
+        "items": [
+          "反力：全体を合力にする",
+          "断面力：切り口より左だけ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 852.0,
+      "end": 873.9,
+      "narration": "曲げモーメントの図は、形と傾きと端の値で読めます。集中荷重なら折れ線、一様な荷重なら放物線で、単純ばりの端は0です。せん断力の図は、集中荷重なら階段、一様な荷重なら斜めの直線です。上下の向きは問題ごとの約束で変わるので、形と最大の位置で判断しましょう。",
+      "caption": "第3章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "図を読むコツ",
+        "items": [
+          "形を見る",
+          "傾きを見る",
+          "端の値を見る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 873.9,
+      "end": 886.4,
+      "narration": "第4章は断面の性質と応力です。荷重が同じでも、断面の形と広さで、部材の中の力の集まり方が変わります。ここで使う計算は、かけ算と割り算が中心です。",
+      "caption": "第4章 断面の性質と応力",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 断面と応力",
+        "items": [
+          "図心",
+          "断面一次モーメント",
+          "応力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-centroid",
+      "start": 886.4,
+      "end": 908.5,
+      "narration": "図心は、図形の重心にあたる位置です。厚さと材質が均一な板なら、その1点で支えると傾きません。左右対称な長方形なら中央ですが、いくつかの形を組み合わせた断面では、どこになるかを計算で求めます。重心が図形のどこに寄るかは、面積が多い側を見れば見当がつきます。",
+      "caption": "図心は図形の重心の位置",
+      "visual": {
+        "kind": "points",
+        "heading": "図心とは",
+        "items": [
+          "形の重心",
+          "均一な板なら釣り合う点"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-first",
+      "start": 908.5,
+      "end": 928.8,
+      "narration": "その道具が断面一次モーメントです。面積に、基準の線から部分の中心までの距離をかけた値で、考え方は力のモーメントと同じです。複雑な形は、中心が分かる単純な形に分けて計算し、足し合わせます。部分に分けると、難しそうな形も足し算で扱えます。",
+      "caption": "面積×距離の合計",
+      "visual": {
+        "kind": "points",
+        "heading": "断面一次モーメント",
+        "items": [
+          "面積をかける",
+          "距離をかける",
+          "分けて足す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-example",
+      "start": 928.8,
+      "end": 952.2,
+      "narration": "架空の例です。下の部分は面積30平方センチで中心の高さ1センチ。上の部分は面積10平方センチで中心の高さ5センチ。かけて足すと80。全面積40で割ると、図心の高さは2センチです。広い下の部分に寄ります。一度、分け方を変えて同じ答えになるかを確かめると、理解が固まります。",
+      "caption": "例題：2枚の板を重ねた断面",
+      "visual": {
+        "kind": "points",
+        "heading": "図心の高さ",
+        "items": [
+          "下30の中心1",
+          "上10の中心5",
+          "合計80÷40"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-zero",
+      "start": 952.2,
+      "end": 968.5,
+      "narration": "図心を通る軸を基準にすると、片側の分と反対側の分が打ち消し合い、断面一次モーメントは0になります。0以外になるという選択肢は誤りです。てこが釣り合う中心と、同じ理屈だと考えると忘れません。",
+      "caption": "図心を通る軸では0",
+      "visual": {
+        "kind": "points",
+        "heading": "図心の性質",
+        "items": [
+          "軸が図心を通る",
+          "左右の分が打ち消し合う",
+          "一次モーメントは0"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-stress",
+      "start": 968.5,
+      "end": 990.1,
+      "narration": "次は応力です。引っ張る力や押す力を断面の面積で割った値で、単位面積あたりにかかる力の大きさです。同じ荷重なら、断面が広いほど小さくなります。1平方ミリメートルあたり何ニュートン、という単位で表します。力が同じでも面が狭ければ、負担は大きくなります。",
+      "caption": "応力は面積あたりの力",
+      "visual": {
+        "kind": "points",
+        "heading": "応力",
+        "items": [
+          "力を面積で割る",
+          "面が広いほど小さい",
+          "単位に注意"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-square",
+      "start": 990.1,
+      "end": 1019.1,
+      "narration": "架空の例で、10万ニュートンの力をかけます。一辺100ミリの正方形なら、面積1万平方ミリで割って、1平方ミリあたり10ニュートン。一辺200ミリなら面積は4万で、応力は1平方ミリあたり2.5ニュートンです。辺が2倍でも、応力は半分でなく4分の1になります。面積が辺の二乗で増えるからです。寸法の倍率をそのまま応力に当てないでください。",
+      "caption": "例題：辺を2倍にすると",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ10万ニュートン",
+        "items": [
+          "一辺100ミリ：10 N/mm²",
+          "一辺200ミリ：2.5 N/mm²"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-circle",
+      "start": 1019.1,
+      "end": 1039.3,
+      "narration": "丸い部材なら、面積は円周率に直径の二乗をかけて4で割ります。引張の応力は、力をその面積で割るので、4倍の力を円周率と直径の二乗で割る形です。分母が直径の1乗だけの式は、面積になっていません。令和7年度は、この形の式を選ぶ問いでした。",
+      "caption": "丸い部材の面積",
+      "visual": {
+        "kind": "points",
+        "heading": "円形断面",
+        "items": [
+          "面積は円周率×直径²÷4",
+          "力を面積で割る",
+          "4を忘れない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 1039.3,
+      "end": 1055.1,
+      "narration": "図心は面積の釣り合う位置、応力は力を面積で割った値です。形の違う断面の大小を問われたら、見た目にまどわされず、面積を計算して比べます。中が空いた断面は、外側から内側を引いてください。",
+      "caption": "第4章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "断面の見方",
+        "items": [
+          "図心は面積の釣り合い",
+          "応力は力÷面積",
+          "形より面積を比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1055.1,
+      "end": 1067.3,
+      "narration": "第5章は、構造の確認です。問いの後に短い間を置くので、答えを口に出してから次へ進んでください。式を見ずに、理由を言葉にすることを目指します。",
+      "caption": "第5章 構造の確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 構造の確認",
+        "items": [
+          "問いに答える",
+          "声に出す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c05-q1",
+      "start": 1067.3,
+      "end": 1091.4,
+      "narration": "問い1です。長さ10メートルの単純ばりで、左の支点から3メートルの位置に荷重があります。左と右のどちらの反力が大きいでしょうか。理由も考えてみてください。数字を出すだけでなく、近い側がどちらかを言えるかを試してください。",
+      "caption": "問1 反力はどちらが大きいか",
+      "visual": {
+        "kind": "points",
+        "heading": "問1",
+        "items": [
+          "長さ10メートル",
+          "左から3メートルに荷重",
+          "どちらが大きい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c05-a1",
+      "start": 1091.4,
+      "end": 1113.3,
+      "narration": "答えは左です。荷重に近い支点ほど多く受け持ちます。右の支点まわりで考えると、左の反力は荷重の10分の7、右は10分の3。荷重までの距離は左が3、右が7。反力の比はその逆で、左が7、右が3です。割合で考えると、荷重がどこにあっても同じ方法で求められます。",
+      "caption": "答え：左の支点",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "荷重まで左3・右7",
+          "反力は左7・右3",
+          "近い左が大きい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c05-q2",
+      "start": 1113.3,
+      "end": 1133.4,
+      "narration": "問い2です。せん断力が左側でプラス、途中からマイナスに変わりました。曲げモーメントが最大になるのは、どの場所でしょうか。区間の端の値だけでなく、途中の変化に注目してください。",
+      "caption": "問2 曲げが最大の場所は",
+      "visual": {
+        "kind": "points",
+        "heading": "問2",
+        "items": [
+          "左側はプラス",
+          "途中からマイナス",
+          "曲げが最大の場所は"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c05-a2",
+      "start": 1133.4,
+      "end": 1151.1,
+      "narration": "答えは、せん断力の符号が変わる点です。そこまでは曲げが増え続け、過ぎると減るので、境目が山の頂になります。荷重がある位置なら、図は折れた頂点になります。反対にマイナスからプラスへ変わる所は、谷になります。",
+      "caption": "答え：符号が変わる点",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "プラスからマイナス",
+          "そこで増加が止まる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c05-q3",
+      "start": 1151.1,
+      "end": 1172.8,
+      "narration": "問い3です。1メートルあたり4キロニュートンの一様な荷重が、長さ2メートルの片持ちばりにかかります。固定端の曲げモーメントの大きさはいくつでしょうか。合力の大きさと、働く位置の両方が必要です。",
+      "caption": "問3 片持ちの固定端の曲げ",
+      "visual": {
+        "kind": "points",
+        "heading": "問3",
+        "items": [
+          "毎メートル4",
+          "長さ2",
+          "固定端の大きさ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c05-a3",
+      "start": 1172.8,
+      "end": 1191.4,
+      "narration": "答えは8キロニュートンメートルです。合力は4かける2で8キロニュートン。それが中央、つまり固定端から1メートルの位置に働くので、8かける1で8になります。向きまで問われるときは、上側が引っ張られる負の値と答えます。",
+      "caption": "答え：8キロニュートンメートル",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "合力は8",
+          "腕は1メートル",
+          "積は8"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-q4",
+      "start": 1191.4,
+      "end": 1209.4,
+      "narration": "問い4です。丸い部材の直径を半分にして、同じ力で引っ張ります。断面に生じる応力は、もとの何倍になるでしょうか。面積がどう変わるかを先に考えてください。",
+      "caption": "問4 直径を半分にした応力",
+      "visual": {
+        "kind": "points",
+        "heading": "問4",
+        "items": [
+          "丸い部材",
+          "同じ力",
+          "直径は半分"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c05-a4",
+      "start": 1209.4,
+      "end": 1228.3,
+      "narration": "答えは4倍です。直径が半分になると面積は4分の1になり、同じ力を割る面が狭くなる分、応力は4倍になります。2倍と答えた場合は、面積が直径の二乗で決まることを思い出してください。太さの変化は、二乗で効くと覚えてください。",
+      "caption": "答え：4倍",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "面積は4分の1",
+          "応力は4倍",
+          "直径は二乗"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1228.3,
+      "end": 1244.1,
+      "narration": "4問の芯は、反力は荷重に近い支点ほど大きく、比は距離の逆、曲げの頂点はせん断力の符号、分布荷重は合力と位置、応力は面積です。迷った問いがあれば、対応する章へ戻って聞き直してください。",
+      "caption": "第5章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "構造の4つの確認",
+        "items": [
+          "反力は距離の逆比",
+          "曲げの頂点",
+          "合力の位置",
+          "面積"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1244.1,
+      "end": 1255.6,
+      "narration": "ここから水の話です。第6章は、止まっている水の圧力と、壁やゲートに働く力を扱います。壁の力の話は、前半の分布荷重とつながっています。",
+      "caption": "第6章 静水圧と面に働く力",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 静水圧",
+        "items": [
+          "深さで決まる圧力",
+          "壁にかかる力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-three",
+      "start": 1255.6,
+      "end": 1276.3,
+      "narration": "水の問題は、まず3つを確かめます。水は止まっているか、流れているか。流れているなら管いっぱいか、水面が空気に触れているか。そして求めるのは圧力か流量か流速か。これで使う道具がほぼ決まります。この順で読むと、式を選び間違えることが減ります。",
+      "caption": "最初に確かめる3つ",
+      "visual": {
+        "kind": "points",
+        "heading": "解く前の確認",
+        "items": [
+          "止まるか流れるか",
+          "満管か水面があるか",
+          "何を求めるか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-weight",
+      "start": 1276.3,
+      "end": 1295.2,
+      "narration": "止まった水のある点の圧力は、その上に載る水の重さで決まります。深く潜るほど載る水が増えるので、圧力は深さに比例して大きくなります。これが静水圧の式の意味です。水の量が多い池でも、深さが浅ければ底の圧力は小さいままです。",
+      "caption": "圧力は上の水の重さ",
+      "visual": {
+        "kind": "points",
+        "heading": "圧力の正体",
+        "items": [
+          "深いほど上の水が多い",
+          "重さが圧力になる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-formula",
+      "start": 1295.2,
+      "end": 1315.9,
+      "narration": "水1立方メートルの重さは9.8キロニュートンです。これに深さをかけると圧力になります。深さ5メートルなら49、つまり1平方メートルあたり49キロニュートンです。大気の圧力を0と数えた値で考えます。水深が2倍になれば、圧力も2倍になります。",
+      "caption": "水の重さは9.8",
+      "visual": {
+        "kind": "points",
+        "heading": "静水圧の式",
+        "items": [
+          "単位体積重量9.8",
+          "深さをかける",
+          "深さ5メートルで49"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-property",
+      "start": 1315.9,
+      "end": 1337.6,
+      "narration": "静水圧の性質は3つです。面に直角に働くこと。同じ深さならどの向きにも等しいこと。そして容器の形や水の量にはよらず、深さだけで決まること。細い管でも広い池でも、深さが同じなら底の圧力は同じです。面に直角に働くので、斜めの壁では力の向きも斜めになります。",
+      "caption": "静水圧の性質",
+      "visual": {
+        "kind": "points",
+        "heading": "3つの性質",
+        "items": [
+          "面に直角",
+          "同じ深さは同じ",
+          "形や量によらない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-triangle",
+      "start": 1337.6,
+      "end": 1356.9,
+      "narration": "深さに比例するので、垂直な壁の圧力は、水面で0、底で最大の三角形の形になります。前半で学んだ三角形の荷重と、まったく同じ扱いです。壁の長さ1メートル分を考えると、合力は、底辺に底の圧力、高さに水深をとった三角形の面積です。",
+      "caption": "壁には三角形の分布",
+      "visual": {
+        "kind": "points",
+        "heading": "壁の圧力分布",
+        "items": [
+          "水面で0",
+          "底で最大",
+          "合力は三角形の面積"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-force",
+      "start": 1356.9,
+      "end": 1377.2,
+      "narration": "合力は、9.8に深さの二乗をかけて半分にした値です。深さ5メートルなら9.8かける25の半分で、122.5キロニュートン。圧力は深さに比例しますが、力は深さの二乗で増える点が落とし穴です。深さを2回かけたか、半分にしたかを確かめます。",
+      "caption": "力は深さの二乗で増える",
+      "visual": {
+        "kind": "points",
+        "heading": "合力の式",
+        "items": [
+          "2分の1×9.8×深さ²",
+          "深さ5メートルで122.5"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-double",
+      "start": 1377.2,
+      "end": 1394.1,
+      "narration": "確かめます。深さ2メートルの壁なら19.6キロニュートン、4メートルなら78.4キロニュートンです。深さが2倍になると、力は4倍になります。圧力が2倍になり、受ける面の高さも2倍になるからです。",
+      "caption": "深さ2倍で力は4倍",
+      "visual": {
+        "kind": "points",
+        "heading": "壁1メートル分",
+        "items": [
+          "深さ2m：19.6kN",
+          "深さ4m：78.4kN",
+          "深さ2倍で力4倍"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-point",
+      "start": 1394.1,
+      "end": 1413.9,
+      "narration": "合力が働く位置は、底から深さの3分の1です。深さ6メートルなら、底から2メートルの高さ。中央ではありません。壁を倒そうとする回転の力を出すときは、この高さを腕の長さに使います。三角形の重心が、底から高さの3分の1にあるからです。",
+      "caption": "作用する位置は下寄り",
+      "visual": {
+        "kind": "points",
+        "heading": "力の位置",
+        "items": [
+          "底から深さの3分の1",
+          "深さ6メートルなら2メートル"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-gate",
+      "start": 1413.9,
+      "end": 1439.3,
+      "narration": "上端が水面より下にあるゲートは、上端にも圧力がかかるので台形の分布になります。合力は、下端と上端の深さの二乗の差に9.8をかけて半分にし、幅をかけます。上端の深さ1メートル、下端の深さ3メートルで幅1メートルなら39.2キロニュートンです。上端が水面にあれば、前の場面の三角形の式に戻ります。",
+      "caption": "沈んだゲートは台形",
+      "visual": {
+        "kind": "points",
+        "heading": "水面下のゲート",
+        "items": [
+          "上端にも圧力",
+          "台形の分布",
+          "深さの二乗の差"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-site",
+      "start": 1439.3,
+      "end": 1459.1,
+      "narration": "現場では、壁の内と外の水位の差が荷重になります。締切りの内側の水を抜くと、外との差が開き、同じ壁にかかる力は大きくなります。排水を進める場面で、壁の状態を確かめる理由はここにあります。逆に外の水位が下がれば、差は小さくなります。",
+      "caption": "現場では水位の差が荷重",
+      "visual": {
+        "kind": "points",
+        "heading": "現場の見方",
+        "items": [
+          "内外の水位差",
+          "排水で差が開く",
+          "壁の負担が増える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1459.1,
+      "end": 1473.0,
+      "narration": "静水圧は深さで決まり、壁の力は深さの二乗で増え、位置は下から3分の1。圧力と力は別の量なので、単位を見て、平方メートルあたりか、まとめた力かを区別してください。",
+      "caption": "第6章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "水圧の考え方",
+        "items": [
+          "圧力は深さ",
+          "力は二乗",
+          "位置は下から3分の1"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1473.0,
+      "end": 1485.5,
+      "narration": "第7章は、流れる水の量を扱います。出発点は、入った分だけ出ていくという、水の収支です。ここは、断面積と速さのかけ算という形がはっきりしています。",
+      "caption": "第7章 流量と連続の式",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 流量と連続の式",
+        "items": [
+          "水の収支",
+          "断面×流速"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-q",
+      "start": 1485.5,
+      "end": 1507.4,
+      "narration": "流量とは、ある断面を1秒間に通り抜ける水の体積で、単位は毎秒立方メートルです。断面積に、その断面の平均の速さをかけて求めます。幅の広い所をゆっくり進むのも、狭い所を速く進むのも、同じ量を運べます。単位を見れば、面積と速さのかけ算になる理由が分かります。",
+      "caption": "流量は1秒の体積",
+      "visual": {
+        "kind": "points",
+        "heading": "流量",
+        "items": [
+          "1秒に通る体積",
+          "断面積×流速"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-law",
+      "start": 1507.4,
+      "end": 1527.6,
+      "narration": "水はほとんど縮まないので、途中で湧いたり消えたりしなければ、時間とともに変わらない流れでは、どの断面でも流量が同じです。これが連続の式です。断面積と速さの積を、場所ごとに等しいと置きます。ここで水が縮まないという前提が効いています。",
+      "caption": "どの断面でも流量は同じ",
+      "visual": {
+        "kind": "points",
+        "heading": "連続の式",
+        "items": [
+          "水は縮みにくい",
+          "途中で増減しない",
+          "定常流"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-easy",
+      "start": 1527.6,
+      "end": 1548.8,
+      "narration": "架空の例で、0.6平方メートルの水路に水が毎秒1メートルで流れると、流量は0.6立方メートル毎秒です。これが0.2平方メートルに狭くなると、速さは3メートルになります。面積と速さは反比例するのです。速さが変わっても、運ぶ量はそのまま0.6です。",
+      "caption": "断面が3分の1で速さは3倍",
+      "visual": {
+        "kind": "points",
+        "heading": "単純な例",
+        "items": [
+          "0.6平方メートルで毎秒1メートル",
+          "0.2平方メートルで3メートル"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-circle",
+      "start": 1548.8,
+      "end": 1569.3,
+      "narration": "丸い管では、面積が直径の二乗に比例します。直径を半分にすると面積は4分の1になり、流速は4倍になります。2倍と考えてしまうのが典型的な失敗です。二乗を忘れないようにしてください。面積の式は、円周率に直径の二乗をかけて4で割ったものです。",
+      "caption": "円管は直径の二乗で効く",
+      "visual": {
+        "kind": "points",
+        "heading": "円の管",
+        "items": [
+          "面積は直径²に比例",
+          "直径半分で面積4分の1"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-example",
+      "start": 1569.3,
+      "end": 1590.5,
+      "narration": "直径40センチの管を毎秒0.5メートルで流れる水が、直径20センチの管へ入る例です。面積は4分の1なので、速さは毎秒2メートル。流量はどちらも約0.063立方メートル毎秒で、変わりません。どちらの断面で計算しても同じ値になれば、検算は完了です。",
+      "caption": "例題：40センチから20センチ",
+      "visual": {
+        "kind": "points",
+        "heading": "管の太さと速さ",
+        "items": [
+          "直径40センチ：毎秒0.5メートル",
+          "直径20センチ：毎秒2メートル"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-r6",
+      "start": 1590.5,
+      "end": 1611.0,
+      "narration": "令和6年度の問いは、太さが変わる管でした。まず流量を両方の断面で等しく置く。流量は同じ断面の面積と速さをかける。速さは直径の比の二乗で、面積の比とは逆向きになる。この3点で選べます。記号が並んでいても、順番どおりに確かめれば迷いません。",
+      "caption": "令和6年度の形を解く",
+      "visual": {
+        "kind": "points",
+        "heading": "解く順番",
+        "items": [
+          "流量を等しく置く",
+          "流量は同じ断面の値",
+          "面積の比は逆"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-trap",
+      "start": 1611.0,
+      "end": 1632.0,
+      "narration": "誤りの選択肢は、片方の断面の直径ともう片方の速さを混ぜたり、円の面積を4で割り忘れたり、直径の比を逆にしたりします。式が出たら、面積と速さが同じ場所のものか、単位が立方メートル毎秒かを確かめます。4で割り忘れた式は、値が4倍に大きくなります。",
+      "caption": "誤りの仕掛けを見抜く",
+      "visual": {
+        "kind": "points",
+        "heading": "よくある混ぜ方",
+        "items": [
+          "別の断面を混ぜる",
+          "4で割らない",
+          "比が逆"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-branch",
+      "start": 1632.0,
+      "end": 1649.9,
+      "narration": "管が枝分かれしても、考え方は同じです。入る流量の合計と、出る流量の合計が等しくなります。毎秒0.5立方メートルが2本に分かれ、片方が0.2なら、もう片方は0.3です。合流の場合も、向きを逆にして同じ式です。",
+      "caption": "分かれ道は足し合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "分岐の収支",
+        "items": [
+          "入る量の合計",
+          "出る量の合計",
+          "等しい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1649.9,
+      "end": 1664.0,
+      "narration": "流れの収支は、入った量がそのまま出ること。狭い所ほど速くなり、丸い管では直径の二乗が効きます。圧力がどう変わるかは、この式だけでは分かりません。それは次の章です。",
+      "caption": "第7章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "収支で考える",
+        "items": [
+          "入った量は出る",
+          "狭いほど速い",
+          "直径は二乗"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1664.0,
+      "end": 1674.3,
+      "narration": "第8章は、ベルヌーイの定理です。水が持つエネルギーを、高さの単位で数えます。前の章の速さに、圧力と高さを結びつけます。",
+      "caption": "第8章 ベルヌーイの定理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 ベルヌーイ",
+        "items": [
+          "水のエネルギー",
+          "3つの高さ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-head",
+      "start": 1674.3,
+      "end": 1696.4,
+      "narration": "水の頭と書いて水頭と読みます。水の重さ1単位あたりのエネルギーを、高さで表したものです。基準面からの高さが位置水頭、圧力から決まるのが圧力水頭、速さから決まるのが速度水頭です。3つとも単位はメートルです。そろっているかを見れば、式の取り違えに気づけます。",
+      "caption": "3つの高さに分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "水頭の3つ",
+        "items": [
+          "位置水頭",
+          "圧力水頭",
+          "速度水頭"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-sum",
+      "start": 1696.4,
+      "end": 1717.2,
+      "narration": "摩擦などの損失を無視できる流れでは、3つの合計がどこでも同じになります。合計を全水頭と呼びます。水のエネルギーの保存です。実際の流れでは損失があり、下流の合計はその分だけ小さくなります。条件なしに成り立つ式ではない点を覚えておいてください。",
+      "caption": "合計は変わらない",
+      "visual": {
+        "kind": "points",
+        "heading": "成り立つ条件",
+        "items": [
+          "損失を無視できる",
+          "3つの和が一定",
+          "流れに沿って"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-exchange",
+      "start": 1717.2,
+      "end": 1738.2,
+      "narration": "水平な管では、位置の高さが同じです。狭くなって速さが増せば、速度水頭が増え、合計を保つために圧力水頭が下がります。狭い所ほど圧力が低いという、直感と逆に見える結果が出ます。3つの高さの間で、エネルギーが受け渡されると考えると分かりやすいです。",
+      "caption": "速くなれば圧力が下がる",
+      "visual": {
+        "kind": "points",
+        "heading": "水平な管",
+        "items": [
+          "位置の高さは同じ",
+          "速度が増える",
+          "圧力が減る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-example",
+      "start": 1738.2,
+      "end": 1761.6,
+      "narration": "架空の例で、損失を無視した水平な管の速さが、毎秒1メートルから3メートルに上がるとします。速度水頭は約0.05から約0.46メートルに増えます。差の約0.41メートルが圧力の低下で、1平方メートルあたり約4キロニュートンです。速度水頭は、二乗の分だけ急に大きくなります。",
+      "caption": "例題：圧力はどれだけ下がるか",
+      "visual": {
+        "kind": "points",
+        "heading": "速さ1から3へ",
+        "items": [
+          "速度水頭が増える",
+          "約0.41メートル",
+          "圧力で約4"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-tank",
+      "start": 1761.6,
+      "end": 1781.8,
+      "narration": "水槽の側面の小さな穴から水が出る場合です。水槽が十分大きければ、水面はほぼ動きません。水面も出口も大気に開いているので、圧力は打ち消し合います。残るのは高さと速さだけです。このように消える項を先に見つけると、式はぐっと短くなります。",
+      "caption": "水槽の穴から出る水",
+      "visual": {
+        "kind": "points",
+        "heading": "穴からの流出",
+        "items": [
+          "水面の速さはほぼ0",
+          "大気圧は打ち消し合う",
+          "残るのは高さと速さ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-torricelli",
+      "start": 1781.8,
+      "end": 1799.5,
+      "narration": "水面が穴より高い分が、出口の速度水頭になります。だから流出の速さは、2と重力の加速度と高さをかけ、平方根を取った値です。高い所から物を落としたときの速さと同じ形で、これを問う出題が令和8年度にありました。",
+      "caption": "速さは高さの平方根",
+      "visual": {
+        "kind": "points",
+        "heading": "流出速度",
+        "items": [
+          "高さが速度水頭になる",
+          "2×重力加速度×高さの平方根"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-ex2",
+      "start": 1799.5,
+      "end": 1822.1,
+      "narration": "高さ2.5メートルなら毎秒7メートル、10メートルなら毎秒14メートルです。高さを4倍にしても、速さは2倍にしかなりません。実際の流量は、出口の損失や流れのくびれで、計算より少し小さくなります。第6章の圧力は深さに比例しますが、速さは深さの平方根に比例します。",
+      "caption": "高さ4倍で速さは2倍",
+      "visual": {
+        "kind": "points",
+        "heading": "流出の速さ",
+        "items": [
+          "高さ2.5メートル：毎秒7",
+          "高さ10メートル：毎秒14"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-re",
+      "start": 1822.1,
+      "end": 1842.3,
+      "narration": "管の流れには、筋のまま整って進む層流と、渦で混ざる乱流があります。分けるのがレイノルズ数で、速さと内径をかけて、水の粘りを表す動粘性係数で割ります。慣性の効きと粘りの効きの比です。レイノルズ数の値が大きいほど、乱れやすいと読みます。",
+      "caption": "流れの乱れ方を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "層流と乱流",
+        "items": [
+          "整った流れ",
+          "渦で混ざる流れ",
+          "レイノルズ数"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-re-num",
+      "start": 1842.3,
+      "end": 1862.6,
+      "narration": "円管では、おおむね2000以下が層流、4000を超えると乱流で、間は移り変わる範囲です。境の値は文献で少し違います。内径0.3メートルで毎秒1メートルの水なら約30万で、乱流になります。工事で扱う管や水路の流れは、ほとんどが乱流です。",
+      "caption": "境目の目安",
+      "visual": {
+        "kind": "points",
+        "heading": "円管の目安",
+        "items": [
+          "2000以下：層流",
+          "間は移り変わり",
+          "4000超：乱流"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-loss",
+      "start": 1862.6,
+      "end": 1885.0,
+      "narration": "摩擦による損失の出方も違います。層流では速さに比例しますが、乱流ではおおむね速さの二乗で増えます。流量を増やそうと速くすると、損失は大きくなる。ポンプの計画で管径を考える理由になります。土の中をゆっくり浸透する流れのように、層流の扱いが使える場面もあります。",
+      "caption": "乱流は損失が急に増える",
+      "visual": {
+        "kind": "points",
+        "heading": "管の摩擦の損失",
+        "items": [
+          "層流：流速に比例",
+          "乱流：おおむね流速の二乗"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1885.0,
+      "end": 1899.6,
+      "narration": "エネルギーは3つの高さで数え、損失を無視できるなら合計は同じ。水平の管では速い所の圧力が低い。実際の管では摩擦で合計が減ります。条件が何かを読んでから式を使いましょう。",
+      "caption": "第8章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "エネルギーで考える",
+        "items": [
+          "3つの高さの合計",
+          "速いほど圧力は低い",
+          "損失を忘れない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1899.6,
+      "end": 1911.6,
+      "narration": "第9章は、川や水路のように、水面が空気に触れる流れです。圧力の差より、重力と勾配が主役になります。満管の流れとは、式の選び方から違います。",
+      "caption": "第9章 開水路の流れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 開水路",
+        "items": [
+          "空気に触れる水面",
+          "波の速さと比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-manning",
+      "start": 1911.6,
+      "end": 1931.4,
+      "narration": "こうした流れで、流れが一様な等流の速さはマニング式で扱います。壁や底の粗さが大きいほど遅く、勾配が急なほど速く、次に説明する径深が大きいほど速くなります。水面や河床の勾配を使うのは、流れが一様な場合だという条件も覚えておきます。",
+      "caption": "マニング式で流速を出す",
+      "visual": {
+        "kind": "points",
+        "heading": "マニング式の要素",
+        "items": [
+          "粗さ",
+          "径深",
+          "勾配"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-radius",
+      "start": 1931.4,
+      "end": 1952.1,
+      "narration": "径深は、水が通る断面積を、水が触れている壁と底の長さで割った値です。この長さを潤辺と呼びます。幅4メートル、水深1メートルの長方形水路なら、面積4を長さ6で割って、約0.67メートルです。濡れた長さには、空気に触れる水面の幅は入れません。",
+      "caption": "径深は面積÷濡れた長さ",
+      "visual": {
+        "kind": "points",
+        "heading": "径深の意味",
+        "items": [
+          "断面積",
+          "潤辺",
+          "割り算"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-half",
+      "start": 1952.1,
+      "end": 1985.3,
+      "narration": "令和7年度は、管の半分まで水が入る流れでした。面積も潤辺も半分になるので、径深は満管と同じで直径の4分の1です。面積は円の半分。勾配と粗さが同じなら、流量は満管のちょうど半分になります。誤りの選択肢は、面積を直径の1乗にしたり、径深まで半分の8分の1にしたりします。面積が直径の1乗の式は単位で外せます。径深が8分の1の式は単位では分からないので、面積を潤辺で割り直して確かめます。",
+      "caption": "半分の水深の管",
+      "visual": {
+        "kind": "points",
+        "heading": "丸い管の径深",
+        "items": [
+          "満管：直径の4分の1",
+          "半分の水深：同じ4分の1"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-froude",
+      "start": 1985.3,
+      "end": 2005.6,
+      "narration": "水面がある流れでは、波の速さが手がかりです。浅い水の波は、重力の加速度と水深をかけた平方根の速さで進みます。流れの速さをこれで割った値がフルード数です。水深1メートルなら波は毎秒約3.1メートルです。水深が深いほど、波は速く進みます。",
+      "caption": "波の速さと比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "フルード数",
+        "items": [
+          "流れの速さ",
+          "浅い水の波の速さ",
+          "割り算"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-types",
+      "start": 2005.6,
+      "end": 2029.1,
+      "narration": "フルード数が1未満の流れを、常流と呼びます。日常の「常」の字を使います。波は川上へも伝わります。1を超えるのが射流で、流れが波より速いため、波は川下にしか進めません。ちょうど1が限界流です。常流は、川上を指す上流と読みが同じです。そこで、向きは川上、川下と呼び分けます。",
+      "caption": "2つの流れの型",
+      "visual": {
+        "kind": "points",
+        "heading": "フルード数と波",
+        "items": [
+          "常流：1未満、波は川上へも",
+          "限界流：ちょうど1",
+          "射流：1超、波は川下だけ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-ex",
+      "start": 2029.1,
+      "end": 2051.2,
+      "narration": "架空の例で判定します。水深1メートルで毎秒1.5メートルなら約0.48で、常流です。水深0.4メートルで毎秒4メートルなら約2で、射流になります。深さで波の速さが変わることに注意してください。計算の手順は、波の速さを出してから、流れの速さを割るだけです。",
+      "caption": "例題：型を判定する",
+      "visual": {
+        "kind": "points",
+        "heading": "2つの水路",
+        "items": [
+          "速さ1.5で水深1：約0.48で常流",
+          "速さ4で水深0.4：約2で射流"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-influence",
+      "start": 2051.2,
+      "end": 2067.0,
+      "narration": "常流では川下の水位の影響が川上へ届くので、堰で水をせき上げると川上の水位も上がります。射流では川下の影響が届かず、流れは川上側の条件で決まります。どこを起点に考えるかが変わるのです。",
+      "caption": "影響はどちらから来るか",
+      "visual": {
+        "kind": "points",
+        "heading": "水位の影響",
+        "items": [
+          "常流は川下の影響が届く",
+          "射流は川上の条件で決まる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-critical",
+      "start": 2067.0,
+      "end": 2092.4,
+      "narration": "型の境の深さが限界水深です。長方形の水路で幅3メートルに毎秒6立方メートルなら、幅1メートルあたりの流量は、6を3で割って2。その二乗を9.8で割り、3乗根をとると約0.74メートルです。実際の水深がこれより深ければ常流、浅ければ射流になります。このときの流速はおよそ毎秒2.7メートルです。",
+      "caption": "限界水深で型を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "限界水深",
+        "items": [
+          "長方形水路",
+          "幅あたりの流量",
+          "深ければ常流"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-jump",
+      "start": 2092.4,
+      "end": 2114.5,
+      "narration": "常流から射流へは、限界水深を通って滑らかにつながります。射流から常流へ戻る所では、水面が急に盛り上がる跳水が起こり、乱れでエネルギーを失います。ダムの放流設備で、この性質を利用する形式があります。落差の先で川底が洗われやすいのも、こうした流れが一因です。",
+      "caption": "跳水でエネルギーを失う",
+      "visual": {
+        "kind": "points",
+        "heading": "2つのつながり方",
+        "items": [
+          "常流から射流：滑らか",
+          "射流から常流：急な盛り上がり"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 2114.5,
+      "end": 2128.9,
+      "narration": "水面のある流れは、径深を使って速さを出し、波の速さとの比で型を見分けます。常流と射流では、影響の伝わる向きが逆になる点まで押さえると、選択肢を落ち着いて判断できます。",
+      "caption": "第9章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "水面のある流れ",
+        "items": [
+          "径深で流速",
+          "波と比べて型",
+          "川下の影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 2128.9,
+      "end": 2135.5,
+      "narration": "最後は通しの確認です。答える前の短い間で、理由まで言えるかを試してください。",
+      "caption": "第10章 通しの確認と次の一歩",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "水の問い",
+          "構造も少し"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 2135.5,
+      "end": 2156.5,
+      "narration": "問い1です。深さ3メートルの水が、壁の長さ1メートル分に及ぼす合力は、およそ何キロニュートンでしょうか。また、底からどの高さに働くでしょうか。式を思い浮かべてから、数を入れてください。",
+      "caption": "問1 壁にかかる力",
+      "visual": {
+        "kind": "points",
+        "heading": "問1",
+        "items": [
+          "深さ3メートル",
+          "壁1メートル分",
+          "合力は"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c10-a1",
+      "start": 2156.5,
+      "end": 2172.7,
+      "narration": "答えは約44.1キロニュートンで、底から1メートルの高さです。9.8に深さの二乗の9をかけて半分にします。位置は深さの3分の1なので1メートルです。単位は、壁の長さ1メートル分の力です。",
+      "caption": "答え：約44、底から1メートル",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "9.8×9の半分",
+          "約44",
+          "高さは1メートル"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 2172.7,
+      "end": 2187.8,
+      "narration": "問い2です。丸い管の直径が3分の1に細くなり、流量は同じです。流速は何倍になるでしょうか。面積の変化を先に考えます。",
+      "caption": "問2 狭くなると速さは",
+      "visual": {
+        "kind": "points",
+        "heading": "問2",
+        "items": [
+          "丸い管",
+          "直径が3分の1",
+          "流速の変化"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c10-a2",
+      "start": 2187.8,
+      "end": 2202.2,
+      "narration": "答えは9倍です。面積は直径の二乗に比例するので、9分の1になります。流量を保つには、速さが9倍必要です。3倍と考えないようにします。直径の倍率を二乗する、と覚えます。",
+      "caption": "答え：9倍",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "面積は9分の1",
+          "速さは9倍",
+          "二乗が効く"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 2202.2,
+      "end": 2217.6,
+      "narration": "問い3です。損失を無視した水平な管で、途中が細くなっています。細い所の圧力は、太い所より高いでしょうか、低いでしょうか。",
+      "caption": "問3 狭い所の圧力は",
+      "visual": {
+        "kind": "points",
+        "heading": "問3",
+        "items": [
+          "水平な管",
+          "断面が細い",
+          "圧力の変化"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c10-a3",
+      "start": 2217.6,
+      "end": 2235.2,
+      "narration": "答えは、低くなります。速さが増えた分、速度水頭が大きくなり、合計の水頭を保つために圧力水頭が下がるからです。位置の高さが同じという条件が前提です。直感と逆に見える場面なので、理由まで言えるようにします。",
+      "caption": "答え：低くなる",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "速度水頭が増える",
+          "圧力水頭が減る",
+          "合計は同じ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 2235.2,
+      "end": 2255.5,
+      "narration": "問い4です。水面から5メートル下の小さな穴から、水が大気中に出ます。損失を無視すると、速さはおよそ毎秒何メートルでしょうか。水面と出口が、どちらも大気に触れている点がかぎです。",
+      "caption": "問4 水槽の穴の速さ",
+      "visual": {
+        "kind": "points",
+        "heading": "問4",
+        "items": [
+          "穴は水面の下5メートル",
+          "流出の速さ",
+          "重力は9.8"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c10-a4",
+      "start": 2255.5,
+      "end": 2271.8,
+      "narration": "答えは毎秒約9.9メートルです。2と9.8と5をかけて98、その平方根を取ります。高さをそのまま速さにしたり、2を落としたりしないでください。実際の速さは、損失の分だけ少し小さくなります。",
+      "caption": "答え：毎秒約9.9メートル",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "2×9.8×5=98",
+          "平方根は約9.9"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 2271.8,
+      "end": 2293.5,
+      "narration": "問い5は構造です。長さ8メートルの単純ばりで、左の支点から2メートルに16キロニュートンが下向きに働きます。右の支点の反力はいくつでしょうか。どちらの支点を中心にするかを、先に決めてください。",
+      "caption": "問5 はりの反力",
+      "visual": {
+        "kind": "points",
+        "heading": "問5",
+        "items": [
+          "長さ8メートル",
+          "左から2メートルに16",
+          "右の反力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c10-a5",
+      "start": 2293.5,
+      "end": 2311.7,
+      "narration": "答えは4キロニュートンです。左の支点まわりで、右の反力かける8が16かける2に等しくなります。左の反力は残りの12です。荷重に近い左が大きいことも確かめます。2つの反力を足して16になることが、検算になります。",
+      "caption": "答え：4キロニュートン",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "items": [
+          "左の支点まわりで解く",
+          "16×2÷8",
+          "左は12"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
+    },
+    {
+      "sceneId": "c10-next",
+      "start": 2311.7,
+      "end": 2327.9,
+      "narration": "次の行動は一つです。令和8年度の問題Aの3番から5番を、自分で解いてみてください。答えを出したら、何がつり合い、何が保存されるのかを、声に出して説明します。言えなかった所が、戻る章です。",
+      "caption": "次の行動は一つ",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "令和8年度の3番から5番を解く",
+          "理由を声に出す",
+          "式の意味を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2327.9,
+      "end": 2344.2,
+      "narration": "施工管理法と法規を中心に、出題の頻度で学習の配分を整理した第一次検定の出る順ノートは、概要欄の先頭にあります。今日の計算を解けるようにした上で、残りの分野の順番を決める参考にしてください。",
+      "caption": "出る順ノートは概要欄の先頭",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "施工管理法と法規の出る順",
+          "概要欄の先頭",
+          "まずは今日の計算"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    }
+  ]
+}

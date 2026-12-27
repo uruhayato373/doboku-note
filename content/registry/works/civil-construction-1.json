@@ -191,6 +191,19 @@
       }
     },
     {
+      "id": "c1-kouzou-suiri-kiso",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-kouzou-suiri-kiso",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "ce3047633c7d16052a21305d239f023f66accf3f5d8364a8143978bae0b1910d"
+      }
+    },
+    {
       "id": "c1-kw-entry-w01-meaning",
       "kind": "ig-pack",
       "definition": "content/sns/instagram/civil-1/keyword-packs/entry-w01-meaning"
@@ -470,6 +483,19 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "b328632fac18ebe4f561ce40199bed9d61867e0932d252a5944c2963b4e52407"
+      }
+    },
+    {
+      "id": "owner-shinro-hikaku",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/owner-shinro-hikaku",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "746e6465bb626ebe134bc64144d80fdafdb458cc1d58712d5a3dd7961f03f312"
       }
     },
     {
