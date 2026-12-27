@@ -1,3 +1,5 @@
+import { quizStorageKeys } from '@/lib/quiz/storage';
+
 // 「前回の続き」の端末内記録（localStorage）。残すのは記事の ID・見出し（設問）の ID・版・時刻だけで、外部へは送らない。
 // URL・題名・検索した言葉・答案・正誤は入れない（題名と行き先は /resume/<資格>.json から引き直し、一覧に無い ID は開かない）。
 // 演習の正誤・復習の予定（src/lib/quiz/storage.ts の dnq:*）とは別の鍵で、履歴を消しても演習の記録は残る。
@@ -78,8 +80,11 @@ export function removeResume(storage: Store, slug: string): void {
   } catch { /* 消せない環境では画面の表示だけ消える */ }
 }
 
-export function clearResume(storage: Store): void {
-  try { storage().removeItem(RESUME_KEY); } catch { /* 同上 */ }
+/** 続きの記録を消す。途中で止めた演習も続きに出すので、その組（quizExams の試験）も一緒に消す。正誤と復習の記録は残す */
+export function clearResume(storage: Store, quizExams: readonly string[] = []): void {
+  for (const key of [RESUME_KEY, ...quizExams.map((exam) => quizStorageKeys(exam).quick)]) {
+    try { storage().removeItem(key); } catch { /* 同上 */ }
+  }
 }
 
 export function resumeEnabled(storage: Store): boolean {

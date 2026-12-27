@@ -14,7 +14,7 @@ export default function ResumeSlot({ category, quizzes, className = '' }: {
 }) {
   const id = `resume-${category ?? 'home'}`;
   const script = `(function(){try{var L=localStorage,o=L.getItem(${JSON.stringify(RESUME_OFF_KEY)}),n=Date.now(),r=o?[]:JSON.parse(L.getItem(${JSON.stringify(RESUME_KEY)})||"[]"),c=${JSON.stringify(category ?? '')},q=${JSON.stringify(quizzes.map((x) => x.exam))};
-var a=Array.isArray(r)&&r.some(function(e){return e&&typeof e.s==="string"&&(!c||e.c===c)&&e.t>n-${RESUME_DAYS}*864e5}),b=!o&&q.some(function(x){return L.getItem("dnq:"+x+":quick")});
+var a=Array.isArray(r)&&r.some(function(e){return e&&typeof e.s==="string"&&(!c||e.c===c)&&e.t>n-${RESUME_DAYS}*864e5}),b=!o&&q.some(function(x){try{var z=JSON.parse(L.getItem("dnq:"+x+":quick"));return z.ids.some(function(i){return !(i in z.answers)})}catch(e){return false}});
 if(a||b){var s=document.getElementById(${JSON.stringify(id)});if(s)s.hidden=false}}catch(e){}})()`.replace(/\n/g, '');
   return (
     <>

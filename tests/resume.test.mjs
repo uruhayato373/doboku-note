@@ -85,7 +85,8 @@ test('件数の上限と、別のタブの記録を消さないこと', () => {
 test('消す・止める: 演習の記録は残り、止めている間は保存も表示もしない', () => {
   const s = memory({ 'dnq:civil-1:wrong': '["q"]' });
   saveResume(s.open, entry(), NOW);
-  clearResume(s.open);
+  s.map.set('dnq:civil-1:quick', '{"ids":["q"],"answers":{}}');
+  clearResume(s.open, ['civil-1']);
   assert.deepEqual([...s.map.keys()], ['dnq:civil-1:wrong']);
   saveResume(s.open, entry(), NOW);
   assert.equal(setResumeEnabled(s.open, false), true);

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import studyGoals from '../src/config/study-goals.json' with { type: 'json' };
 
 // 学習者の一続きの操作（DN-1563 E2・E4）。離脱 → 再開 → 解説 → 次の問題、別の資格と混ざらない、保存できない端末でも学習できること。
 const KEY = 'dn:resume:v1';
@@ -57,6 +58,43 @@ test('最後の問題まで進んだら次の1件を出し、履歴を消すと�
   expect(await page.evaluate((k) => [localStorage.getItem(k), localStorage.getItem('dnq:civil-1:wrong')], KEY)).toEqual([null, '["x"]']);
   await page.reload();
   await expect(home(page)).toBeHidden();
+});
+
+test('同じ記事を開き直しただけでは、残した問題の位置を先頭で上書きしない', async ({ page }) => {
+  await page.goto(`${PAPER}#${Q12}`);
+  await openAnswer(page, Q12);
+  await expect.poll(() => saved(page)).toContain('no12');
+  await page.goto('/');
+  await page.goto(PAPER);
+  // 記録は 4 秒とどまると残る
+  await page.waitForTimeout(5000);
+  expect(await saved(page)).toContain('no12');
+});
+
+test('途中の演習も続きに出し、履歴を消すと一緒に消える。解き終えた組は出さない', async ({ page }) => {
+  await page.goto('/');
+  const set = (answers: object) => page.evaluate((a) => localStorage.setItem('dnq:civil-1:quick', JSON.stringify({ ids: ['a', 'b'], answers: a })), answers);
+  await set({ a: 1, b: 2 });
+  await page.reload();
+  await expect(home(page)).toBeHidden();
+  await set({ a: 1 });
+  await page.reload();
+  await expect(home(page)).toContainText('残り1問から再開する');
+  await home(page).locator('summary').click();
+  await page.getByRole('button', { name: '履歴を消す' }).click();
+  await page.reload();
+  await expect(home(page)).toBeHidden();
+});
+
+test('資格ページの目的別の入口は、同じページにある節へ着く', async ({ request }) => {
+  let checked = 0;
+  for (const [slug, stages] of Object.entries(studyGoals.goals)) {
+    const anchors = Object.values(stages).map((g) => g.href).filter((h) => h.startsWith('#'));
+    if (!anchors.length) continue;
+    const html = await (await request.get(`/exam/${slug}`)).text();
+    for (const anchor of anchors) { expect(html, `${slug} に ${anchor} が無い`).toContain(`id="${anchor.slice(1)}"`); checked += 1; }
+  }
+  expect(checked).toBeGreaterThan(10);
 });
 
 const DAY = 86_400_000;

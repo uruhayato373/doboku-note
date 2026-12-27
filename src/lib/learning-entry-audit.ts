@@ -55,7 +55,7 @@ function auditGoals(input: AuditInput): AuditRow[] {
       const path = goal.href.split('#')[0]!;
       const doc = path && !isExternalOrTool(path) ? findDocByPublicPath(path) : null;
       const hub = path.match(/^\/exam\/([^/]+)\/?$/u);
-      const known = !path || isExternalOrTool(path) || hub !== null || (doc !== null && input.docs.some((d) => d.slug === doc.slug && d.published !== false));
+      const known = !path || isExternalOrTool(path) || (hub !== null && exams.includes(hub[1]!)) || (doc !== null && input.docs.some((d) => d.slug === doc.slug && d.published !== false));
       rows.push({ unit: 'goal', id, state: known ? 'ok' : 'ng', detail: known ? goal.href : `行き先が無い: ${goal.href}` });
     }
   }

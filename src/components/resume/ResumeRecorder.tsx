@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
-import { saveResume } from '@/lib/resume/store';
+import { readResume, saveResume } from '@/lib/resume/store';
 
 /** 見出しに着いてからこの時間とどまったら「学習した」とみなす（目次から飛ぶ途中の一瞬の通過を記録しない） */
 const DWELL_MS = 4000;
@@ -46,7 +46,8 @@ export default function ResumeRecorder({ category, slug, version, lastQuestion }
       const before = headings.filter((h) => Boolean(h.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING)).at(-1);
       if (before) save(before.id);
     };
-    settle();
+    // 開いただけの記事は、残してある続きの位置を先頭で上書きしない。読み進めた（スクロールした・解答を開いた）ときに更新する
+    if (!readResume(storage).some((e) => e.s === slug)) settle();
     window.addEventListener('scroll', settle, { passive: true });
     article.addEventListener('click', act);
     return () => {

@@ -13,14 +13,13 @@ interface Quiz { readonly exam: string; readonly label: string; readonly href: s
 const storage = () => window.localStorage;
 const useClientLayoutEffect = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
-/** 途中で止めた 3 問など（演習の記録。src/lib/quiz）。finished は、記事の記録が無いときに解き終えた組の結果へ送る */
-function pausedQuiz(quizzes: readonly Quiz[], finished: boolean): ResumeTarget | null {
+/** 途中で止めた 3 問など（演習の記録。src/lib/quiz）。解き終えた組は続きではないので出さない */
+function pausedQuiz(quizzes: readonly Quiz[]): ResumeTarget | null {
   for (const quiz of quizzes) {
     const session = parseSession(readStored(storage, quizStorageKeys(quiz.exam).quick));
     if (!session) continue;
     const rest = session.ids.filter((id) => !(id in session.answers)).length;
-    if (rest === 0 && !finished) continue;
-    return { href: quiz.href, qualification: quiz.label, title: '過去問の演習', action: rest > 0 ? `残り${rest}問から再開する` : '解き終えた組の結果を見る', done: rest === 0 };
+    if (rest > 0) return { href: quiz.href, qualification: quiz.label, title: '過去問の演習', action: `残り${rest}問から再開する`, done: false };
   }
   return null;
 }
@@ -52,7 +51,7 @@ export default function ResumeCard({ slotId, category, quizzes }: { slotId: stri
   const load = useCallback(() => {
     if (readStored(storage, RESUME_OFF_KEY)) { show(false); return undefined; }
     const entries = readResume(storage).filter((e) => !category || e.c === category);
-    const quiz = pausedQuiz(quizzes, entries.length === 0);
+    const quiz = pausedQuiz(quizzes);
     if (!quiz && entries.length === 0) { show(false); return undefined; }
     show(true);
     let active = true;
@@ -72,7 +71,7 @@ export default function ResumeCard({ slotId, category, quizzes }: { slotId: stri
     return () => { stop?.(); window.removeEventListener('storage', onStorage); window.removeEventListener('pageshow', onShow); };
   }, [load]);
 
-  const clear = () => { clearResume(storage); setTarget(null); setNotice('続きの履歴を消しました。演習の正誤と復習の記録は残っています。'); };
+  const clear = () => { clearResume(storage, quizzes.map((quiz) => quiz.exam)); setTarget(null); setNotice('続きの履歴を消しました。演習の正誤と復習の記録は残っています。'); };
   const stop = () => {
     const ok = setResumeEnabled(storage, false);
     setTarget(null);
@@ -96,7 +95,7 @@ export default function ResumeCard({ slotId, category, quizzes }: { slotId: stri
             <p className="flex min-h-14 items-center text-sm text-(--ink-body)">前回の続きを確かめています</p>
           )}
           <Disclosure variant="plain" chevron="start" summary="この端末に保存しています" className="mt-1 text-xs text-(--ink-body)">
-            <p className="leading-5">読んだ記事と問題番号だけを、このブラウザに90日まで残します。この履歴はほかの端末やサイトの運営者に送りません。</p>
+            <p className="leading-5">読んだ記事と問題番号だけを、このブラウザに90日まで残します（途中の演習は解き終えるまで）。この履歴はほかの端末やサイトの運営者に送りません。</p>
             <div className="mt-1 flex flex-wrap gap-x-5">
               <button type="button" onClick={clear} className="focus-ring min-h-11 font-bold text-(--accent) underline underline-offset-4">履歴を消す</button>
               <button type="button" onClick={stop} className="focus-ring min-h-11 font-bold text-(--accent) underline underline-offset-4">再開履歴を保存しない</button>
