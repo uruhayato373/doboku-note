@@ -129,7 +129,7 @@ https://doboku-note.com/links?utm_source=instagram&utm_medium=social&utm_campaig
 
 ## ストーリーズハイライト構成（2026-12-09承認）
 
-資格別の5分類を採用する。2026-12-27 に、資格をまだ考えていない人向けの「現場の実務」を2番目に足した（中身と残りの作業は [入口リールの台本](_drafts/2027-02-entrance-reels.md)）。名称・順序は `config/ig-account.json` の `profile.highlights`、素材と実機での差し替えは [HOWTO](highlights/HOWTO.md) を参照する。用途別の「取る意味／最初の一週／無料ガイド」案は採用しない。無料学習ページと無料もくじを案内し、旧「無料教材」「答案・添削」は新しい入口の動作確認後に整理する。
+資格別の5分類を採用する。名称・順序は `config/ig-account.json` の `profile.highlights`、素材と実機での差し替えは [HOWTO](highlights/HOWTO.md) を参照する。用途別の「取る意味／最初の一週／無料ガイド」案は採用しない。無料学習ページと無料もくじを案内し、旧「無料教材」「答案・添削」は新しい入口の動作確認後に整理する。
 
 ## 旧ハイライト構想・運用メモ（履歴、再実行しない）
 

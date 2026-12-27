@@ -4,7 +4,7 @@
  * ログインが要る取得と書き込みは、土曜の週次レビュー（scripts/scheduled/weekly-review.sh）の前後でこの表の順に 1 本ずつ回す。
  * Claude Code の中（CLAUDECODE=1）では資格情報が読めないので、収集は必ず `claude -p` の外の bash から呼ぶ。
  * 前（pre）はレビューが読む記録、後（post）は時間がかかる照合と note への書き込み。
- * Instagram の投稿と反応の段は SNS 保留中なので置かない（再開時に足す）。X は、ブックマークの読み取り（x-bookmarks・2026-12-10）と、自分の投稿の取得→予約行の照合（x-own-metrics → x-reconcile・DN-1265）だけ置く。
+ * Instagram は「現場の実務」のリールを投稿待ちへ入れる段（ig-genba・2026-12-27）だけを置く。投稿と反応の取得はしない（Muse が行う）。X は、ブックマークの読み取り（x-bookmarks・2026-12-10）と、自分の投稿の取得→予約行の照合（x-own-metrics → x-reconcile・DN-1265）だけ置く。
  *
  * 段の項目:
  *   id・title・phase（pre|post）・timeoutMin・browser（起動前にブラウザの空きを待つ）・selfCommits（自分で commit・push する）
@@ -261,6 +261,13 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
       // X の公開の台帳は data/ の外にあるので addPaths に足す
       addPaths: [datasetDir('registry.x')],
       commands: [{ argv: ['npm', 'run', '-s', 'registry', '--', 'reconcile-x', '--commit'] }],
+    },
+    {
+      // Muse のまとめから投稿済みを記録し、規則に合えば次の 1 本を描画して Drive と投稿待ちへ置く。投稿はしない。
+      // exit 3 = 人が見る（承認待ちが長い・基準に届かず止めた・台本の不合格）。方針は config/ig-genba-reels.json（enabled: false の間は何もしない）
+      id: 'ig-genba', phase: 'pre', title: 'Instagram の実務リールを投稿待ちへ（週 1 本）', timeoutMin: 20, browser: false,
+      addPaths: ['content/sns/instagram/muse-queue', datasetDir('registry.instagram'), datasetPath('state.drive-manifest')],
+      commands: [{ argv: ['npm', 'run', '-s', 'ig-genba', '--', '--run', '--commit'], warn: [3] }],
     },
     {
       id: 'competitors', phase: 'pre', title: '競合の公開データ（四半期）', timeoutMin: 40, browser: true,
