@@ -57,15 +57,3 @@ export function examYearIn(text) {
   const m = YEAR_IN_TEXT.exec(text);
   return m ? `${m[1]}${m[2]}` : null;
 }
-
-/**
- * 検索語に含まれる年度（令和6年度・平成30年・R6）を、過去問のタイルと同じ書き方（'R6'・'H30'）で返す。無ければ null
- * @param {string} q
- * @returns {string | null}
- */
-export function examYearInQuery(q) {
-  const m = /(令和|平成)\s?(元|\d{1,2})\s?年/.exec(q) ?? /(?:^|\s)([RH])(\d{1,2})(?=\s|年|$)/i.exec(q);
-  if (!m) return null;
-  const era = m[1] === '平成' || /^h$/i.test(m[1]) ? 'H' : 'R';
-  return `${era}${m[2] === '元' ? 1 : Number(m[2])}`;
-}
