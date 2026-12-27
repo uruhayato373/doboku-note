@@ -17,5 +17,19 @@
     "想定工事 完成答案集",
     "10工事×品質・安全・工程の記入例"
   ],
-  "brand": "doboku-note"
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "civil-construction-2",
+    "kicker": "2級土木施工管理技士 第2次検定",
+    "title": "施工経験記述",
+    "titleSub": "地域道路・付帯施設編",
+    "badge": [
+      "10工事",
+      "完成答案"
+    ],
+    "redBand": "品質・安全・工程の記入例",
+    "navyBand": "施工計画・環境対策の備えつき",
+    "scene": "生活道路で縁石と防護柵を取り付けている現場",
+    "reference": "scripts/kindle-dist/c-05.jpg"
+  }
 }

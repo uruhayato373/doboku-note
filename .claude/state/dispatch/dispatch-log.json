@@ -24958,6 +24958,37 @@
         "ref": "check-coconala-orders"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1006",
+      "at": "2026-12-27",
+      "task": "YouTube・X・Instagram の年間計画を 3 か月の実測で見直す",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-11-06",
+      "executor": "claude",
+      "session": "c66c56ba",
+      "outcome": "observed",
+      "note": "作る作業と予約の作業を全チャネルで分けた。通常動画の企画から日付と棚の本数を外し、出す日は週次の保管と予約で決める。枠と週の上限と指標の実測での見直しは残る",
+      "verification": null,
+      "commit": "10b22b54d55d"
+    },
+    {
+      "id": "DN-1563",
+      "at": "2026-12-27",
+      "task": "学習の入口・検索・一覧の画像・教材・続きから学ぶを全ページで統一する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "uiux-learning",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 2136 を develop へマージ（ae9409386）。CI 10件合格・E2E 704件・3ブラウザ480件・単体5670件失敗0・代表22ページ目視合格。本番は未反映",
+      "commit": "ae9409386172",
+      "delivery": "implemented",
+      "effectDue": "2027-01-31",
+      "plan": null
     }
   ]
 }

@@ -15,6 +15,7 @@ export interface PopularLink {
   rank: number;
   href: string;
   title: string;
+  exam: string;
 }
 
 interface SearchZeroStateProps {
@@ -59,7 +60,7 @@ export function SearchZeroState({ examCards, otherCategories, popular }: SearchZ
           <p className="text-sm text-(--ink-muted) mb-4">アクセスの多い記事から</p>
           <LinkRowList as="ol" framed>
             {popular.map((item) => (
-              <LinkRow key={item.href} href={item.href} title={item.title} marker={<RankMarker rank={item.rank} />} serif tone="ink" />
+              <LinkRow key={item.href} href={item.href} title={item.title} description={item.exam} marker={<RankMarker rank={item.rank} />} serif tone="ink" />
             ))}
           </LinkRowList>
         </section>

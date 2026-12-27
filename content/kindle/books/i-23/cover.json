@@ -17,5 +17,19 @@
     "想定工事 完成答案集",
     "9工事×5管理の記入例"
   ],
-  "brand": "doboku-note"
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "civil-construction-1",
+    "kicker": "1級土木施工管理技士 第2次検定",
+    "title": "施工経験記述",
+    "titleSub": "港湾・空港・鉄道・農業編",
+    "badge": [
+      "9工事",
+      "完成答案"
+    ],
+    "redBand": "5管理すべての記入例",
+    "navyBand": "品質・安全・工程・施工計画・環境",
+    "scene": "岸壁のクレーン、空港の滑走路、鉄道の高架が見渡せる工事の現場",
+    "reference": "scripts/kindle-dist/c-05.jpg"
+  }
 }

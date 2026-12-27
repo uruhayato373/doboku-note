@@ -27,6 +27,7 @@ import {
 } from "@/lib/quiz/storage";
 import { readRecords, type QuizRecords } from "@/lib/quiz/backup";
 import { afterAnswer, markEntry, type ReviewEntry } from "@/lib/quiz/review";
+import { adGuard } from "@/config/ad-guard";
 import { parseSession, QUICK_COUNT, quickSet, restoreSession, retrySet, type QuickSession } from "@/lib/quiz/select";
 import { topicFromSearch, type QuizTopic } from "@/lib/quiz/topics";
 import AnswerMark from "@/components/quiz/AnswerMark";
@@ -782,7 +783,7 @@ function QuizRunner({
   if (finished) {
     const pct = scoredAnswered > 0 ? Math.round((score / scoredAnswered) * 100) : 0;
     return (
-      <div className={`${READING_CONTAINER} py-10`}>
+      <div className={`${adGuard('quiz')} ${READING_CONTAINER} py-10`}>
         <div className="card-surface-section p-6 text-center">
           <div className={TOOL_LABEL}>
             結果 — {title}
@@ -814,7 +815,7 @@ function QuizRunner({
   }
 
   return (
-    <ToolLayout>
+    <ToolLayout className={adGuard('quiz')}>
       <div className="flex items-center justify-between text-px-12 text-(--ink-muted) mb-3">
         <button type="button" onClick={onExit} className="focus-ring font-bold hover:text-(--accent)">
           ← モード選択

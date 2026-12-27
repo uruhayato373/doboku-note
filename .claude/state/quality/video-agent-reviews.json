@@ -934,6 +934,14 @@
       "visualDigest": "c5cdbd05459e1b491819bc5630862d012bcec7a5fb77db9bfc088d601e586068",
       "finalDigest": "02d75de22a4882a8d8673d5c466244e4a3fcb9928d846e10d2681a166a9266d4",
       "contentDigest": "02d75de22a4882a8d8673d5c466244e4a3fcb9928d846e10d2681a166a9266d4"
+    },
+    "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
+      "verdict": "pass",
+      "note": "youtube.json の題名・説明文を確認。題名は表紙と一致、章は0:00と第1〜9章が順番どおりで26:22に収まり字幕の章頭と一致、CTAの note（1級土木一次・公開中1480円）とサイト記事は実在（200）。誤字・言い過ぎ・年度の矛盾なし。画像と動画は前回合格から変化なし（sha一致）。公開日時は意図して未設定。音声と動画の再生は未確認。",
+      "at": "2026-12-27T04:08:13.869Z",
+      "visualDigest": "a33c67d5c412c1b00bc3277dc7119c62d721ad473f73b29934d40db3e6fb9f6e",
+      "finalDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d",
+      "contentDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d"
     }
   }
 }

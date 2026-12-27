@@ -63,7 +63,7 @@ export default function NoteLink({
   const isProduct = kind === "product";
   const image = isProduct && imageFamily ? noteCtaFamilyImage(imageFamily) : undefined;
   if (image) return <NoteImageCta href={url}
-    image={{ ...image, alt: `${title}。教材の内容を見る（note）`, caption: { title, description: description ?? '' } }}
+    image={{ ...image, alt: `${title}。教材の内容を見る（note）`, caption: { audience: image.audience, title, form: '有料記事・単品', description: description ?? '' } }}
     trackLabel={trackLabel ?? trackLabelFromUrl(url)} placement={placement} compact className={`my-6 ${CTA_STACK_WIDTH}`} />;
 
   const cover = variant === "cover";

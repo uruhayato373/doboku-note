@@ -61,7 +61,7 @@ export default function TopicArticles({ articles, areaLabels, featured: entry = 
         const rowCount = cats.reduce((n,[value])=>n + rowsOf(value).filter(match).length, 0);
         if (!cats.length) return null;
         return <section key={area} id={`area-${area}`} hidden={!rowCount} aria-labelledby={`area-${area}-heading`} className="scroll-mt-24">
-          <h3 id={`area-${area}-heading`} className="mb-3 text-lg font-bold text-(--ink)">{areaLabels[area]} <span className="text-sm font-normal text-(--ink-muted)">{areaCount}件</span></h3>
+          <h3 id={`area-${area}-heading`} className="mb-3 text-lg font-bold text-(--ink)">{areaLabels[area]} <span className="text-sm font-normal text-(--ink-muted)">{areaCount}件{areaCount > rowCount && `（うち${areaCount - rowCount}件は「はじめに読む」）`}</span></h3>
           <div className="space-y-3">
             {cats.map(([value,label])=>{
               const rows = rowsOf(value);

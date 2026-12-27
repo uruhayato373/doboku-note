@@ -4,6 +4,7 @@ import NoteImageCta from "@/components/ui/NoteImageCta/NoteImageCta";
 import { noteCtaImage } from "@/lib/note-cta-images";
 import Image from "next/image";
 import MagazineBadge from "@/components/ui/MagazineBadge/MagazineBadge";
+import { materialIdentity } from "@/lib/material-identity";
 import { brandOf } from "@/lib/exam-brand";
 import { NOTE_LINK_REL } from "@/lib/external-link-rel";
 import { CTA_STACK_WIDTH } from '@/lib/cta-stack';
@@ -43,6 +44,7 @@ export default function MagazineInlineCard({
 }: MagazineInlineCardProps) {
   const image = noteCtaImage(magazineId, 'body');
   const brand = brandOf(magazineId);
+  const identity = materialIdentity(magazineId);
   const ctaLabel = `${magazineId}:${trackLabel ?? "unknown"}`;
   const textCard = (
     <a
@@ -70,12 +72,14 @@ export default function MagazineInlineCard({
           <MagazineBadge>{badge}</MagazineBadge>
         </div>
         <div className="flex min-w-0 flex-1 flex-col justify-center p-3 sm:p-4">
+          {identity && <div className="mb-0.5 text-xs font-bold text-(--ink-body)">{identity.audience}</div>}
           <div className="text-px-14 sm:text-px-15 font-bold text-ink-strong leading-tight group-hover:text-brand-deep dark:group-hover:text-brand transition-colors line-clamp-2">
             {title}
           </div>
           <p className="mt-1 text-px-12 sm:text-px-13 leading-snug text-ink-body line-clamp-2 sm:line-clamp-3">
             {description}
           </p>
+          <div className="mt-1 text-px-12 text-(--ink-body)">{identity ? `${identity.form}・` : ''}<span className="font-bold text-(--accent)">note で内容を見る →</span></div>
         </div>
       </div>
     </a>

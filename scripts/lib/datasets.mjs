@@ -106,7 +106,7 @@ export const DATASETS = [
   d('config.competitor-positions', 'config/competitor-positions.json', 'config', 'strategy', '資格ごとの競合の立ち位置（押さえられた所・空き・勝負しない所。数字は取得物から読み、npm run check-competitor-positions が検査）', { schema: 'ConfigCompetitorPositions' }),
   d('config.issue-map', 'config/issue-map.json', 'config', 'strategy', '事業イシューマップ（全体・施工管理）。判定日は DN、現在値は指標 id で参照する', { schema: 'ConfigIssueMap', refs: [{ at: 'maps[].calendar.rows[].qualifications[]', to: 'qualification' }, { at: 'maps[].comparison.qualifications[]', to: 'qualification' }] }),
   // 計画
-  d('config.channel-annual-plan', 'config/channel-annual-plan.json', 'config', 'plan', 'チャネルの年間計画（YouTube・X・Instagram の年間の枠と型。通常動画は制作期限と公開目標も持つ。実予約は公開台帳）', { schema: 'ConfigChannelAnnualPlan', refs: [{ at: 'entries[].exam', to: 'qualification' }, { at: 'slots[].exam', to: 'qualification' }, { at: 'channels.x.slots[].exam', to: 'qualification' }, { at: 'channels.instagram.slots[].exam', to: 'qualification' }] }),
+  d('config.channel-annual-plan', 'config/channel-annual-plan.json', 'config', 'plan', 'チャネルの年間計画（YouTube・X・Instagram の棚と型、通常動画の企画の一覧。企画は日付を持たず、時期を外せないものだけ期限を持つ。実予約は公開台帳）', { schema: 'ConfigChannelAnnualPlan', refs: [{ at: 'entries[].exam', to: 'qualification' }, { at: 'slots[].exam', to: 'qualification' }, { at: 'channels.x.slots[].exam', to: 'qualification' }, { at: 'channels.instagram.slots[].exam', to: 'qualification' }] }),
   d('config.operating-costs', 'config/operating-costs.json', 'config', 'strategy', '運営の固定費の表（月額の行。土曜の収集が月の費用の計測記録を作る）', { schema: 'ConfigOperatingCosts' }),
   d('config.annual-roadmap', 'config/annual-roadmap.json', 'config', 'plan', '年間ロードマップの期間と買い場の週数', { schema: 'ConfigAnnualRoadmap' }),
   // 商品
@@ -116,6 +116,7 @@ export const DATASETS = [
   d('config.content-themes', 'config/content-themes.json', 'config', 'product', '制作物のテーマの語彙とチャネル→テーマの写し方', { schema: 'ConfigContentThemes' }),
   d('config.note-funnel', 'config/note-funnel.json', 'config', 'product', 'note 導線（ファネル）の構成', { schema: 'NoteFunnel' }),
   d('config.site-cta-surfaces', 'config/site-cta-surfaces.json', 'config', 'product', 'サイトの広い面（資格トップ・記事の横の欄・記事末のタイル・/links の先頭）から note のもくじ・パック・単品のどこへ案内するか（季節の切り替えを含む・DN-1223）', { schema: 'ConfigSiteCtaSurfaces' }),
+  d('config.material-samples', 'config/material-samples.json', 'config', 'product', '買う前に無料で試せる見本の対応表（商品 id の型 → 記事の無料ページ。全件の照合は check-learning-entry）', { schema: 'ConfigMaterialSamples' }),
   d('config.note-magazine-membership', 'config/note-magazine-membership.json', 'config', 'product', 'マガジン収録の期待値', { schema: 'ConfigNoteMagazineMembership' }),
   d('config.note-price-consistency', 'config/note-price-consistency.json', 'config', 'product', '単品価格のずれを止める検査の設定', { schema: 'ConfigNotePriceConsistency' }),
   d('config.note-intro-standard', 'config/note-intro-standard.json', 'config', 'product', 'note 記事の冒頭の標準（1級・2級・両方の型を variants に）', { schema: 'ConfigNoteIntroStandard', refs: [{ at: 'variants.*.magazines', to: 'product', keys: true, ignore: ['civil-mokuji'], copies: { url: 'catalog.noteUrl' } }] }),

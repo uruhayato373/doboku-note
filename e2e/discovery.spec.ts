@@ -47,16 +47,32 @@ test('追加した技術士2資格で検索結果を絞り込める', async ({ p
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
 
-test('OGP派生画像の取得失敗時も原本画像へ戻る', async ({ page }) => {
-  await page.route('**/ogp-thumb-*.webp', route => route.fulfill({ status: 404, body: '' }));
-  // 写真サムネイルのある資格のカードは OGP の派生を使わない（2026-11-13）。OGP の縮小を出し続ける総監（写真にしないと決めた）で確かめる
-  await page.goto('/exam/pe-comprehensive-management');
-  const card = page.locator('#sec-guide a[data-thumb="ogp"]').first();
+// 一覧の画像は意味タイル（読み込みの無い図）か写真。写真だけが読み込みに失敗しうる
+test('写真が読めないときは記事の OGP の縮小 → 原本の順に代わり、題名とリンクは残る', async ({ page }) => {
+  await page.route('**/site-thumb*', (route) => route.fulfill({ status: 404, body: '' }));
+  await page.route('**/ogp-thumb-*.webp', (route) => route.fulfill({ status: 404, body: '' }));
+  // 最後の候補は配信元の都合で落ちないよう、手元の画像を返す
+  await page.route('**/ogp.png', (route) => route.fulfill({ path: 'public/logo.png' }));
+  await page.goto('/exam/civil-construction-1');
+  const card = page.locator('a[data-thumb="photo"]').first();
   const image = card.locator('img');
-  await image.scrollIntoViewIfNeeded();
+  // 画像の要素は代わりへ進むときに作り直されるので、動かない行のほうへスクロールする
+  await card.scrollIntoViewIfNeeded();
   await expect(image).toHaveAttribute('src', /\/ogp\.png$/);
   await expect(image).not.toHaveAttribute('srcset', /webp/);
-  await expect(card).toHaveAttribute('href', /^\/exam\/pe-comprehensive-management\//);
+  await expect(card).toHaveAttribute('href', /^\/exam\/civil-construction-1\//);
+});
+
+test('写真も OGP も読めないときは空の枠を残さず、文字だけの行にする。意味タイルは欠けない', async ({ page }) => {
+  await page.route(/\/posts\/.*\.(webp|png)(\?|$)/, (route) => route.fulfill({ status: 404, body: '' }));
+  await page.goto('/exam/civil-construction-1');
+  const card = page.locator('a[data-thumb="photo"]').first();
+  await card.scrollIntoViewIfNeeded();
+  await expect(card.locator('[data-thumb-frame]')).toBeHidden();
+  await expect(card).toHaveText(/\S{4,}/);
+  const tile = page.locator('a[data-thumb="tile"] [data-thumb-tile]').first();
+  await tile.scrollIntoViewIfNeeded();
+  await expect(tile).toBeVisible();
 });
 
 test('記事末から同じテーマ・同じ法令の他の資格・実務へ移動できる', async ({ page }) => {
@@ -138,7 +154,7 @@ test('法令名は、法令ページが無ければ解説記事（explainsLaw）
 
 test('総監の大きなテーマは、記事の一覧をキーワード集の節で区切り、入口記事を「はじめに読む」に出す', async ({ page }, testInfo) => {
   await page.goto('/topics/economic-management');
-  await expect(page.getByRole('heading', { name: 'はじめに読む' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'はじめに読む', exact: true })).toBeVisible();
   await expect(page.locator('main ul.mb-6 a[href="/exam/pe-comprehensive-management/pillar/economic-management-pillar"]')).toBeVisible();
   await expect(page.locator('main details p', { hasText: '2.1 事業企画' })).toHaveCount(1);
   // ヘッダーから法令の一覧へ（法令はカテゴリとして資格一覧の「資格を問わない実務・法令」に並ぶ。スマホはメニューの中）

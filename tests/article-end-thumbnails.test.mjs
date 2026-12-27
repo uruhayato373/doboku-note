@@ -61,8 +61,12 @@ test('次のステップ: 過去問の代表は一覧の並びでなく最新の
   const html = render(`${HEAD} import NextStepNav from './src/components/ui/NextStepNav/NextStepNav';
     const docs=[${doc('civil-construction-1-primary-h18-a', 'civil-construction-1', 'primary')},${doc('civil-construction-1-primary-r08-a', 'civil-construction-1', 'primary')},${doc('civil-construction-1-primary-r05-a', 'civil-construction-1', 'primary')}];
     process.stdout.write(renderToStaticMarkup(<NextStepNav category="civil-construction-1" docs={docs} currentSlug="civil-construction-1-guide-x"/>));`);
-  const first = parse(html).querySelector('a[data-thumb] img');
-  assert.match(first.getAttribute('src'), /primary-r08-a/);
+  // 過去問の年度は写真でなく年度のタイル（文字の画像）で見分ける
+  // 行き先は資格トップの一覧、画像は最新の年度（R8）
+  const first = parse(html).querySelector('a[data-thumb]');
+  assert.equal(first.getAttribute('data-thumb'), 'tile');
+  assert.match(first.innerHTML, /R8/);
+  assert.doesNotMatch(first.innerHTML, /H18|R5/);
 });
 
 test('この記事のテーマ: テーマへのリンクは文字・記事のリンクはサムネイルつきで、リンクのラベルを保つ', () => {

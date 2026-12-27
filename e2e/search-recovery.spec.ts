@@ -66,7 +66,7 @@ test('「1土木」と略しても、1級土木の入口が先頭のページに
 
 test('続けて別の語を入れると、最後の語の結果だけが残る', async ({ page }) => {
   await page.goto('/search');
-  const box = page.locator('main input[type="text"]').first();
+  const box = page.locator('main input[role="combobox"]').first();
   await box.fill('スランプ');
   await box.fill('ブリーディング');
   await box.press('Enter');

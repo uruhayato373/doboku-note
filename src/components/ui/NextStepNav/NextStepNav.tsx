@@ -6,7 +6,7 @@ import { resolveNextSteps } from '@/lib/next-step';
 import { getCardImage } from '@/lib/site-thumbnail';
 
 /**
- * NextStepNav — guide（要点・概要）記事末の「次のステップ」導線。
+ * NextStepNav — guide（要点・概要）記事末の「この資格のほかの学習先」（本文の見出し「次のステップ」と重なるので 2026-12-27 に改名）。
  *
  * 要点をつかんだ読者を演習（過去問）・テキスト・分野へ送り、行き止まりを解消する。
  * リンク先はカテゴリページの sec-* アンカー（直前期 note CTA と同居＝回遊と収益導線が接続）。
@@ -16,11 +16,12 @@ import { getCardImage } from '@/lib/site-thumbnail';
  * サムネイル: 行き先は節のアンカーで記事ではないので、節の代表の記事（next-step.ts の representativeDoc）の画像を添える。
  * 代表の記事が見つからない行は従来の文字だけのリンク。
  */
-export default function NextStepNav({ category, docs = [], currentSlug }: { category: string; docs?: readonly DocMeta[]; currentSlug?: string | undefined }) {
-  const steps = resolveNextSteps(category, docs, currentSlug);
+export default function NextStepNav({ category, docs = [], currentSlug, omit }: { category: string; docs?: readonly DocMeta[]; currentSlug?: string | undefined; omit?: string | undefined }) {
+  // 上の「次に解く」（PrimaryNext）が同じ節の記事を出したときは、その節を重ねない
+  const steps = resolveNextSteps(category, docs, currentSlug).filter((s) => !omit || s.doc?.slug !== omit);
   if (steps.length === 0) return null;
   return (
-    <MetaCard ariaLabel="次のステップ" trackNav="next-step" title="次のステップ" lead="要点をつかんだら、演習と本文で定着させましょう。">
+    <MetaCard ariaLabel="この資格のほかの学習先" trackNav="next-step" title="この資格のほかの学習先">
       <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
         {steps.map((s) => (
           <li key={s.href}>

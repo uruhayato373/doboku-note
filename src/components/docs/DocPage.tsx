@@ -43,6 +43,10 @@ import rehypeMidCta from '@/lib/rehype-mid-cta';
 import rehypeScrollableFocus from '@/lib/rehype-scrollable-focus';
 import rehypeExternalLinks from 'rehype-external-links';
 import { MDXProvider } from '@mdx-js/react';
+import HashLanding from '@/components/docs/HashLanding';
+import ResumeRecorder from '@/components/resume/ResumeRecorder';
+import { getCardImage } from '@/lib/site-thumbnail';
+import { resumeRecord } from '@/lib/resume/index-data';
 import SafeMdx from '@/components/mdx/SafeMdx';
 import { resolveHubCta } from '@/lib/hub-cta';
 import { resolveOffsiteCta } from '@/lib/offsite-cta';
@@ -359,12 +363,18 @@ export async function renderDocPage(slugStr: string) {
   const images = articleImagePlacements(careerPlacements, inline.map(s => s.slot), Math.min(sidebarCards.length, RAIL_AFFILIATE_MAX));
   const pixels = articlePixelCandidates(careerPlacements, renderedCareerSlots, images);
 
+  // 「前回の続き」（この端末だけに残す）。資格試験の記事だけ
+  const resume = resumeRecord(doc.meta, doc.content);
+  const searchTile = getCardImage(doc.meta).tile;
+
   return (
     <PageShell
       variant="article"
       className="pb-16"
       beforeHeader={<StructuredData type="article" docMeta={doc.meta} />}
     >
+        {resume && <ResumeRecorder {...resume} />}
+        {isQuestionSeries && <HashLanding key={doc.meta.slug} />}
         {/* 2カラムシェル（max-w-1280 / gap-10 / サイドバー w-[316px] の真実源）。gutter=flush-mobile で
             ≤576px は外周 0（記事カードをフルブリードさせる）。サイドバーは aside prop へ集約。 */}
         <TwoColumnShell
@@ -379,6 +389,8 @@ export async function renderDocPage(slugStr: string) {
                 横 padding = --article-pad（577px・993px で 20px から本文幅に応じて 40／44px へ戻る・globals.css）。
                 ≤576px は角丸・左右枠を外し px = var(--article-gutter-sp)（設問カード details のフルブリード相殺と連動） */}
             <article data-question-column={isQuestionSeries || undefined} className="bg-(--paper) border border-(--rule-soft) rounded-card-section shadow-soft py-12 px-(--article-pad) overflow-hidden transition-colors duration-300 max-zenn-sp:rounded-none max-zenn-sp:border-x-0 max-zenn-sp:py-[35px] max-zenn-sp:px-(--article-gutter-sp)">
+              {/* 検索結果の行に描く意味タイル（検索の索引へ持たせる。/search のページには積まない） */}
+              {searchTile && <span hidden data-thumb-meta={JSON.stringify(searchTile)} data-pagefind-meta="tile[data-thumb-meta]" />}
               {/* 記事ヘッダー: breadcrumb + H1 + description リード + byline を集約 */}
               <ArticleHeader
                 title={doc.meta.title}

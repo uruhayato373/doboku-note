@@ -60,6 +60,8 @@ function channelBoard(root: string, calendar: Parameters<typeof examTimeline>[0]
       {
         id: 'youtube', label: 'YouTube', role: '検索と理解。通常動画で教材へ送り、ショートは通常動画へ案内する', state: '運用中',
         weekly: `平常 ${plan.cycle.weeklyMax} 本・山場 ${plan.cycle.peakWeeklyMax} 本`, planned: youtube.planned, capacity: youtube.capacity,
+        // 通常動画の企画は日付も本数の枠も持たない。出す日は週次で保管中から選ぶ
+        volume: `${plan.slots.length} 棚・企画 ${youtube.planned} 本（出す日は週次で決める。週の上限の合計 ${youtube.capacity} 本）`,
         metrics: metricsOf(plan.metrics.primary), slots: plan.slots.map(readable), pending: [...youtube.pending, ...youtubeMetrics.pending], errors: [...youtube.errors, ...youtube.warnings, ...youtubeMetrics.errors, ...youtubeMetrics.warnings],
       },
       social('x', x), social('instagram', instagram),

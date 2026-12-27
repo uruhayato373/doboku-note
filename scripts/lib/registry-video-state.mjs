@@ -13,6 +13,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { canonicalJson, idShapeIssues, loadRegistry, loadRegistryConfig, pubIdOf } from './content-registry.mjs';
 import { readJsonIf } from './json-io.mjs';
+import { isCompilationPack } from './video-compilation.mjs';
 
 /** 今の台帳の派生物の欄（この並びで書き出す）。ここに無い欄が来たら投げる */
 const DERIVATIVE_KEYS = [
@@ -109,7 +110,7 @@ export function videoPackRows(root, packDir, { state, rules, reg, evidence }) {
 
   const work = regWork ? strip(regWork) : { id: workId, kind: 'video-pack', definition: packDir };
   if (!regWork) {
-    if (existsSync(join(root, packDir, 'compilation.json'))) work.format = 'compilation';
+    if (isCompilationPack(join(root, packDir))) work.format = 'compilation';
     if (idShapeIssues('work', workId, rules).length) work.idException = 'imported-before-cutover';
   }
   if (d.longform?.qa) work.qa = d.longform.qa; else delete work.qa;

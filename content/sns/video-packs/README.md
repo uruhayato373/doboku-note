@@ -4,15 +4,16 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **106**（更新: 2026-12-26）
+パック数: **107**（更新: 2026-12-27）
 
-## 1級土木施工管理技士（26）
+## 1級土木施工管理技士（27）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `c1-after-ichiji-niji-junbi` | 1級土木｜第一次検定のあとにやる二次の準備 | 第一次検定のあと、第二次検定の準備を何から始めればよいか分からず、参考書を読み進めて書く材料が決まらない | roadmap | 公開 | 台本/構成 | `civil-1-niji-marugoto-pack` |
 | `c1-enshu-insatsu-tsukaikata` | 1級土木 一次｜無料演習と印刷する練習用紙の使い方 | 画面で解くと流し読みになりがちで、紙に書いて試す用意に手間がかかる | howto | 予約 | 台本/構成 | `site-article` |
 | `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-pack` |
+| `c1-ichiji-doko-soumatome` | 1級土木 第一次検定｜土工の総まとめ【聞き流し】 | 土工の範囲が広く、選択肢のどこが誤りになるのかを聞き分けられない | exam-point | 未登録 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-ichiji-quiz-houki` | 1級土木 第一次検定｜法規の一問一答20問（聞き流し） | 法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-juken-junjo-2027` | 1級土木｜2027 年度の受検の順序 | 2027 年度に1級土木を受けたいが、申込・第一次検定・第二次検定の時期と、それに合わせて何をどの順で準備すればよいか分からない | roadmap | 公開 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-keiken-anzen-kakikata` | 1級土木 経験記述｜安全管理の書き方 | 経験記述で安全管理が出たとき、危険予知活動や安全パトロールしか浮かばず、何を課題にして書けばよいか分からない | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
@@ -153,7 +154,7 @@
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
-| `cd-goukaku-go-shunin-shindanshi` | コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日） | 次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかが分からない | roadmap | レビュー | 台本/構成 | `site-article` |
+| `cd-goukaku-go-shunin-shindanshi` | コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日） | 次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかが分からない | roadmap | 予約 | 台本/構成 | `site-article` |
 | `cd-mondai-b-kakikata` | 診断士｜問題Bの書き方 — 変状から対策まで一本道で組む | 劣化した構造物の写真を前に、変状から原因、調査、対策へどうつなげて書けばよいか分からず、手が止まる | howto | 公開 | 台本/構成 | `cd-marugoto-pack` |
 
 ## 測量士補（1）
