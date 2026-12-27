@@ -1,12 +1,14 @@
 'use client';
 
-import { useId, useState } from 'react';
+import { useCallback, useId, useState } from 'react';
 import { countAnswerChars } from '@/lib/keiken-charcount.mjs';
+import { useClearOnRestore } from '@/hooks/useClearOnRestore';
 
 /** 下書き欄。入力は画面の中だけで使い、保存も送信もしない（form を作らず、URL にも解析にも渡さない） */
 export default function AnswerPad() {
   const [text, setText] = useState('');
   const id = useId();
+  useClearOnRestore(useCallback(() => setText(''), []));
   return (
     <div className="mt-3">
       <label htmlFor={id} className="block font-bold text-(--ink)">自分で書く</label>

@@ -10,6 +10,9 @@ const Q12 = '問題-no12';
 const home = (page: Page) => page.locator('#resume-home');
 const saved = (page: Page) => page.evaluate((k) => localStorage.getItem(k), KEY);
 
+// WebKit は、画面を移ると止まった先読みを「access control checks」の例外として出す。画面の不具合ではない
+const collectErrors = (page: Page, errors: string[]) => page.on('pageerror', (e) => { if (!e.message.includes('due to access control checks')) errors.push(e.message); });
+
 async function openAnswer(page: Page, id: string) {
   const summary = page.locator(`xpath=//*[@id="${id}"]/following::summary[contains(., "解答")][1]`);
   await summary.scrollIntoViewIfNeeded();
@@ -112,7 +115,7 @@ for (const [name, value] of [
 ] as const) {
   test(`続きを出さない: ${name}`, async ({ page }) => {
     const errors: string[] = [];
-    page.on('pageerror', (e) => errors.push(e.message));
+    collectErrors(page, errors);
     await page.goto('/');
     await page.evaluate(([k, v]) => localStorage.setItem(k!, v!), [KEY, value()]);
     await page.reload();
@@ -132,7 +135,7 @@ test('設問の並びが変わった記事は、違う問題を開かず記事�
 
 test('保存を拒否する端末でも、トップと過去問が使える', async ({ page }) => {
   const errors: string[] = [];
-  page.on('pageerror', (e) => errors.push(e.message));
+  collectErrors(page, errors);
   await page.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('denied', 'SecurityError'); } }); });
   await page.goto('/');
   await expect(home(page)).toBeHidden();
