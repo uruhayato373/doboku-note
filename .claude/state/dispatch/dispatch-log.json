@@ -24938,6 +24938,26 @@
         "ref": "test:e2e:a11y"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1556",
+      "at": "2026-12-27",
+      "task": "ココナラの取引 room 18788264 が orders.json に無く、土曜の収集の記録が退避されたまま",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "claude",
+      "session": "5a1082761b8aab14d577fa12",
+      "outcome": "done",
+      "note": "",
+      "verification": "check-coconala-orders が終了コード 0・受注と集計 6 ファイルを develop に保存（76338b28a）。運営者の指示で閉じる。次の土曜（2027-01-02）の収集の結果は未確認",
+      "commit": "76338b28a3ef",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "check-coconala-orders"
+      },
+      "plan": null
     }
   ]
 }
