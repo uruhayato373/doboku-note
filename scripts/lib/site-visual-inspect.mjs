@@ -96,10 +96,20 @@ export function inspectLayoutInPage() {
   // 基準はヘッダーの中身の端（サイトの外枠）。本文の区画は外枠より狭くてよいが、外へは出ない。
   // 多数派を基準にすると、記事ページでは本文の中の区画が多数派になり、ヘッダーとフッターが「広い」と誤って出る（2026-11-11）。
   const shell = blocks.find((b) => b.id === 'header');
+  // 記事の外枠は、右の欄が出る幅で本文が狭くならないよう余白を 16→40px と徐々に変える（globals.css の --shell-gutter・2026-12-21 表示監査）。
+  // その入れ物の中の区画だけは、余白の内側までを許す
+  const fluid = main?.closest('[class*="--shell-gutter"]');
+  const pad = fluid ? getComputedStyle(fluid) : null;
+  const fluidBox = fluid?.getBoundingClientRect();
+  const edge = !shell ? null : {
+    left: fluid ? Math.min(shell.left, round(fluidBox.left + parseFloat(pad.paddingLeft))) : shell.left,
+    right: fluid ? Math.min(shell.right, round(vw - fluidBox.right + parseFloat(pad.paddingRight))) : shell.right,
+  };
   if (shell) {
     for (const b of blocks) {
       if (b === shell) continue;
-      if (b.left < shell.left - TOL || b.right < shell.right - TOL) {
+      const limit = b.id.startsWith('main') ? edge : shell;
+      if (b.left < limit.left - TOL || b.right < limit.right - TOL) {
         issues.push({
           type: 'edge',
           detail: `${b.id}「${b.label}」の中身がヘッダーの端より外に出ている（左余白 ${b.left}px・右余白 ${b.right}px / ヘッダー 左 ${shell.left}px・右 ${shell.right}px）: ${b.tag}.${b.cls.split(/\s+/).slice(0, 4).join('.')}`,
