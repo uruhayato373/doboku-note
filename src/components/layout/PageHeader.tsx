@@ -54,7 +54,7 @@ function HeaderStack({
         </div>
       )}
       <h1
-        className={`font-serif font-black text-(--ink) tracking-[0.01em] ${TITLE_SIZES[titleSize]}`}
+        className={`font-serif font-black text-(--ink) tracking-[0.01em] text-balance [word-break:auto-phrase] ${TITLE_SIZES[titleSize]}`}
         style={{ fontFeatureSettings: '"palt" 1' }}
       >
         {title}

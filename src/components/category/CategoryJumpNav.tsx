@@ -17,7 +17,9 @@ const phrases = (text: string) => phraseSegments(text).map((part, i) => <Fragmen
 export default function CategoryJumpNav({ category }: { category: string }) {
   const goals = studyGoals(category);
   const taken = new Set(goals.map((g) => g.href));
-  const jumps = getCategoryJumps(category).filter((j) => !taken.has(j.href));
+  // 節が 1 つだけなら、すぐ下がその節なのでリンクを出さない（目的の入口がある資格だけ）
+  const rest = getCategoryJumps(category).filter((j) => !taken.has(j.href));
+  const jumps = goals.length > 0 && rest.length === 1 ? [] : rest;
   if (goals.length === 0 && jumps.length === 0) return null;
 
   return (
