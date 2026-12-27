@@ -246,7 +246,8 @@ test('検索から行政書士の過去問を開く: 年度を題名と図の両
     expect(title).toContain(`令和${year}年度`);
     expect(tile).toBe(`R${year}`);
   }
-  const target = results.filter({ hasText: '令和6年度' }).first();
+  const target = results.first();
+  await expect(target.locator('h3')).toContainText('令和6年度');
   await target.click();
   await expect(page).toHaveURL(/administrative-scrivener\/.*r06/);
   await expect(page.locator('main h1')).toContainText('令和6年度');
