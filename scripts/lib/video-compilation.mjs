@@ -11,8 +11,21 @@
  * 全体 5.77・p10 5.05・p50 5.84・p90 6.47。同じ台本の 2026-09-05 版は全体 4.47 と遅く、環境で速さが変わる。
  */
 
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { readJsonIf } from './json-io.mjs';
+
 export const CHARS_PER_SEC = 5.77;
 const MIN_SCENE_SEC = 2;
+
+/**
+ * 総まとめのパックか。承認済みパックをつないだもの（compilation.json）と、つなぐ元が無く台本から書いたもの
+ * （video-pack.json の outline.format が compilation）の両方。尺の範囲・音量・概要欄のチャプターはこの判定で決める。
+ */
+export function isCompilationPack(packDir) {
+  return existsSync(join(packDir, 'compilation.json'))
+    || readJsonIf(packDir, 'video-pack.json')?.outline?.format === 'compilation';
+}
 
 /** 語りの字数から設計尺（0.1秒単位・切り上げ）を見積もる */
 export function estimateSceneSec(narration) {

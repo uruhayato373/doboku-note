@@ -143,6 +143,31 @@ test('state の schemaVersion 違いは FAIL（T01）', () => {
   assert.ok(codesOf(r).has('T01'));
 });
 
+test('総まとめ: つなぐ元の無い台本は outline.format で 20〜60 分の範囲を使い、書かなければ通常動画の上限で止まる', () => {
+  const root = mkdtempSync(join(tmpdir(), 'vc-compilation-new-'));
+  try {
+    cpSync(join(FIXTURES, 'valid'), root, { recursive: true });
+    const dir = join(root, 'content', 'sns', 'video-packs', 'civil-construction-1', 'demo-keiken-overview');
+    const board = JSON.parse(readFileSync(join(dir, 'storyboard.json'), 'utf8'));
+    board.scenes.at(-1).end = 1800;
+    writeFileSync(join(dir, 'storyboard.json'), JSON.stringify(board));
+    const manifest = JSON.parse(readFileSync(join(dir, 'video-pack.json'), 'utf8'));
+    const codes = (outline) => {
+      writeFileSync(join(dir, 'video-pack.json'), JSON.stringify({ ...manifest, outline }));
+      return codesOf(checkAll(root, { config, state: stateOf(root) }));
+    };
+    assert.ok(codes({ format: 'kanban-survey' }).has('B05'));
+    const native = codes({ format: 'compilation' });
+    assert.ok(!native.has('B05'));
+    assert.ok(!native.has('K01'));
+    board.scenes.at(-1).end = 600;
+    writeFileSync(join(dir, 'storyboard.json'), JSON.stringify(board));
+    assert.ok(codes({ format: 'compilation' }).has('B05'));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
 test('総まとめ: 再組み立てと一致すれば K 系なし、ずれは K02、未承認の元パックは K01', () => {
   const root = mkdtempSync(join(tmpdir(), 'vc-compilation-'));
   try {
