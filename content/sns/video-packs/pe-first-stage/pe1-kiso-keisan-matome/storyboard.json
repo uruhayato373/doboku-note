@@ -827,7 +827,10 @@
           "内積は50",
           "分母は25",
           "射影は6と8"
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
     },
@@ -1093,13 +1096,26 @@
       "narration": "ニュートン法は、方程式の答えを近似で探す方法です。今の値の位置で曲線に接線を引き、その接線が横軸と交わる点を、次の値にします。次は、その点で曲線の接線を引き直します。これをくり返すと、多くの場合は答えに近づいていきます。曲線のままでは解きにくいので、接線という直線に置き換えて考えます。",
       "caption": "接線が横軸と交わる点へ移る",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "ニュートン法の考え方",
-        "items": [
-          "今の点で接線を引く",
-          "横軸との交点を次の値に",
-          "これを繰り返す"
-        ]
+        "sheetTitle": "ニュートン法の考え方",
+        "rows": [
+          {
+            "label": "手順1",
+            "value": "今の点で接線を引く"
+          },
+          {
+            "label": "手順2",
+            "value": "横軸との交点を次の値に"
+          },
+          {
+            "label": "手順3",
+            "value": "これを繰り返す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
     },
@@ -1133,7 +1149,10 @@
           "高さは-1",
           "傾きは6",
           "次の値は6分の19"
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx"
     },
