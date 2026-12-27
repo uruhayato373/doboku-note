@@ -89,3 +89,9 @@ test('唯一の中間枠を教材に使っていた一次では、note削除を�
   assert.equal(reservesPrimaryStudySlot(p, body), false, 'h2が4本以上なら既存の転職枠を維持');
   assert.equal(reservesPrimaryStudySlot(p, three + '<MagazineCard id="civil-1-reading-guide" placement="article-mid" />'), false);
 });
+
+test('総監の教材は総監のページだけに自動で出す（建設部門の用語・論点のページも docGroup は keyword）', () => {
+  const cards = slug => { const r = resolvePlacement(slug, 'keyword'); return [r.top, ...r.inline, r.end].filter(Boolean).map(s => s.magazineId); };
+  assert.ok(cards('pe-comprehensive-management-mbo').includes('tankan-reading-guide'));
+  for (const slug of ['pe-construction-kensetsu-dx', 'pe-construction-road-ronbun-keyword']) assert.ok(!cards(slug).includes('tankan-reading-guide'), slug);
+});

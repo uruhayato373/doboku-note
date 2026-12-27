@@ -129,7 +129,7 @@ export default function PavementTrainer({ questions }: { questions: Question[] }
   );
 
   return (
-    <section id="pavement-drill" className="my-6 scroll-mt-24 space-y-3 rounded-card-inline border border-(--rule-soft) p-4 text-(--ink)">
+    <section id="pavement-drill" className="ad-guard-quiz my-6 scroll-mt-24 space-y-3 rounded-card-inline border border-(--rule-soft) p-4 text-(--ink)">
       <h3 className="text-lg font-bold">一般試験を分野別に解く</h3>
       <p className="text-sm">原本PDFを別タブで開いて選択肢を確認し、1〜4の番号で答えてください。採点は当サイト独自の解答に基づくもので、公式の解答ではありません。回答はこのブラウザ内で記録します。保存を制限している場合は、ページを閉じると消えます。</p>
       <div className="grid gap-3 sm:grid-cols-3">

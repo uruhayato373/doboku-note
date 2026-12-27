@@ -6,7 +6,7 @@ import RankMarker from '@/components/ui/RankMarker/RankMarker';
 import RailArticleList from '@/components/ui/RelatedArticles/RailArticleList';
 import AuthorProfile from '@/components/ui/AuthorProfile/AuthorProfile';
 import ResponsiveAffiliateBanner from '@/components/ui/SidebarAdBanner/ResponsiveAffiliateBanner';
-import { getAllCategories, getCategoryHubPath } from '@/lib/categories';
+import { getAllCategories, getCategoryHubPath, getCategoryLabel } from '@/lib/categories';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { getAllDocsMeta, type DocMeta } from '@/lib/docs';
 import { getPopularDocs } from '@/lib/popular';
@@ -19,6 +19,8 @@ interface IndexRailPopular {
   rank: number;
   href: string;
   title: string;
+  /** 資格・分野の名前。「令和8年度 解答速報」のように題名だけでは資格が分からない記事がある */
+  exam: string;
 }
 
 const LATEST_COUNT = 4;
@@ -35,6 +37,7 @@ export function indexRailData() {
     rank: p.rank,
     href: getPublicDocPath(p.doc.slug),
     title: p.doc.shortTitle || p.doc.title,
+    exam: getCategoryLabel(p.doc.category ?? ''),
   }));
   // 新着は人気に出た記事を除いて公開日の新しい順（資格トップの rail-latest と同じ並べ方）
   const shown = new Set(popularDocs.map((p) => p.doc.slug));
@@ -75,7 +78,7 @@ export default function IndexRail({ ad, ad2, career, data, label }: {
           <MetaCard as="div" padding="compact" trackNav={`${label}-rail-popular`} title="よく読まれている記事">
             <LinkRowList as="ol">
               {popular.map((item) => (
-                <LinkRow key={item.href} href={item.href} title={item.title} marker={<RankMarker rank={item.rank} />} serif tone="ink" />
+                <LinkRow key={item.href} href={item.href} title={item.title} description={item.exam} marker={<RankMarker rank={item.rank} />} serif tone="ink" />
               ))}
             </LinkRowList>
           </MetaCard>

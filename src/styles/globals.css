@@ -287,6 +287,21 @@
   color: var(--hero-ink-soft);
 }
 
+/* トップのヒーローの覆い。文字の側（左）を地の色で隠し、人物の側（右）へ薄くする */
+@utility hero-scrim {
+  background: linear-gradient(to right, var(--hero-surface) 0%, color-mix(in srgb, var(--hero-surface) var(--hero-scrim-mid), transparent) 48%, color-mix(in srgb, var(--hero-surface) var(--hero-scrim-end), transparent) 78%);
+}
+
+/* 絵の左端を地へ溶かす（絵の幅は高さで決まり、画面の途中から始まるため、端の線が暗色で見える） */
+@utility hero-figure {
+  mask-image: linear-gradient(to right, transparent 4%, #000 46%);
+  /* 狭い画面では絵の下端が検索欄の高さで終わるので、下も溶かす */
+  @media (max-width: 639.98px) {
+    mask-image: linear-gradient(to right, transparent 4%, #000 46%), linear-gradient(to top, transparent, #000 24%);
+    mask-composite: intersect;
+  }
+}
+
 @utility prose-blog {
   /* ===== prose-blog: kakkom から継承 ===== */
   @apply prose prose-gray max-w-none;
@@ -581,32 +596,33 @@
     background: color-mix(in srgb, var(--accent-fill) 55%, transparent);
   }
 
-  /* ===== details: editorial accent ===== */
-  & details {
+  /* ===== details: editorial accent =====
+     本文に直接書いた details だけに当てる。共通部品 Disclosure（data-disclosure）は自分の形を持つので外す（矢印が左右に2つ出ていた・2026-12-27） */
+  & details:where(:not([data-disclosure])) {
     @apply mx-4 my-6 rounded-card-content overflow-hidden;
     border: 1px solid var(--rule-soft);
     background: var(--paper);
   }
 
-  & details[open] {
+  & details:where(:not([data-disclosure]))[open] {
     background: var(--paper);
   }
 
-  & details summary {
+  & details:where(:not([data-disclosure])) summary {
     @apply cursor-pointer select-none py-3.5 px-5 font-bold text-base list-none transition-colors;
     color: var(--accent);
   }
-  & details summary:hover {
+  & details:where(:not([data-disclosure])) summary:hover {
     background: var(--accent-fill);
   }
 
-  & details summary::-webkit-details-marker {
+  & details:where(:not([data-disclosure])) summary::-webkit-details-marker {
     display: none;
   }
 
   /* 開閉アイコン: 細線シェブロン（右向き→開くと90°回転）。DisclosureChevron.tsx と同一 path の
      mask（content グリフ差替えでなく回転式に統一・2026-07）。色は summary の currentColor(--accent) を継承。 */
-  & details summary::before {
+  & details:where(:not([data-disclosure])) summary::before {
     content: '';
     @apply mr-1.5 inline-block align-middle;
     width: 0.75em;
@@ -617,43 +633,43 @@
     transition: transform 0.2s;
   }
 
-  & details[open] summary::before {
+  & details:where(:not([data-disclosure]))[open] summary::before {
     transform: rotate(90deg);
   }
 
-  & details[open] summary {
+  & details:where(:not([data-disclosure]))[open] summary {
     border-bottom: 1px solid var(--rule-soft);
   }
 
-  & details > :not(summary):not([data-callout]):not([data-spec-sheet-list]) {
+  & details:where(:not([data-disclosure])) > :not(summary):not([data-callout]):not([data-spec-sheet-list]) {
     @apply px-5;
   }
 
   /* bordered components inside details: margin で外枠から離す（自身の padding を尊重） */
-  & details > [data-callout] {
+  & details:where(:not([data-disclosure])) > [data-callout] {
     @apply mx-5;
   }
-  & details > [data-spec-sheet-list] {
+  & details:where(:not([data-disclosure])) > [data-spec-sheet-list] {
     @apply mx-5;
   }
 
-  & details ol {
+  & details:where(:not([data-disclosure])) ol {
     @apply list-decimal list-inside;
   }
-  & details ol > li {
+  & details:where(:not([data-disclosure])) ol > li {
     padding-left: 1.2em;
     text-indent: -1.2em;
   }
 
-  & details ul {
+  & details:where(:not([data-disclosure])) ul {
     @apply list-disc list-inside;
   }
 
-  & details > :not(summary):first-of-type {
+  & details:where(:not([data-disclosure])) > :not(summary):first-of-type {
     @apply pt-4;
   }
 
-  & details > :not(summary):last-child {
+  & details:where(:not([data-disclosure])) > :not(summary):last-child {
     @apply pb-4;
   }
 
@@ -794,18 +810,18 @@
     /* 設問カード（details）はモバイルで真のフルブリード化。記事カードの横 padding（--article-gutter-sp）
        を負マージンで相殺してカード端いっぱいに広げ、内側 padding を同値の単層にする。
        旧: カード 16px + details 内 20px の二重（設問本文が端から 36px）→ 単層 16px。 */
-    & details {
+    & details:where(:not([data-disclosure])) {
       margin-left: calc(-1 * var(--article-gutter-sp));
       margin-right: calc(-1 * var(--article-gutter-sp));
       border-left: 0;
       border-right: 0;
       border-radius: 0;
     }
-    & details > summary {
+    & details:where(:not([data-disclosure])) > summary {
       padding-left: var(--article-gutter-sp);
       padding-right: var(--article-gutter-sp);
     }
-    & details > :not(summary):not([data-callout]):not([data-spec-sheet-list]) {
+    & details:where(:not([data-disclosure])) > :not(summary):not([data-callout]):not([data-spec-sheet-list]) {
       padding-left: var(--article-gutter-sp);
       padding-right: var(--article-gutter-sp);
     }
@@ -1057,6 +1073,9 @@
     --article-pad: 40px;
 
     /* 写真上のHero専用トークン。背景画像差し替え時の調整点をここに限定する。 */
+    --hero-surface: #ffffff;
+    --hero-scrim-mid: 55%;
+    --hero-scrim-end: 0%;
     --hero-ink: #0f172a;
     --hero-ink-soft: #334155;
 
@@ -1095,6 +1114,13 @@
     --shadow-card-section: 0 1px 3px 0 rgb(0 0 0 / 0.30);
     --shadow-card-hover: 0 2px 4px rgb(0 0 0 / 0.30), 0 12px 32px rgb(0 0 0 / 0.40);
     --shadow-card-nav: 0 1px 2px rgb(0 0 0 / 0.30);
+
+    /* トップのヒーロー（暗色）。紺の地と覆いを左から重ね、右の人物は顔・指・ヘルメットが読める明るさに残す */
+    --hero-surface: #0f1b2d;
+    --hero-scrim-mid: 86%;
+    --hero-scrim-end: 22%;
+    --hero-ink: #f8fafc;
+    --hero-ink-soft: #cbd5e1;
 
     --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.25);
     --shadow-lift: 0 2px 8px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.4);

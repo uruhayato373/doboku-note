@@ -1,0 +1,341 @@
+{
+  "$comment": "記事末の「次に解く・次に読む」（src/lib/primary-next.ts）を、対応表や並びより優先して決める記事。鍵は記事の slug。to=行き先の記事 / paper=年度を * にした過去問の slug（いちばん新しい年度を選ぶ）/ use:series=記事の並びの次 / skip=出さない理由。reason は読者に見せる 1 文。",
+  "pages": {
+    "pe-comprehensive-management-essay-exam-strategy": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-essay-pattern-cross-year-application": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-essay-persona-guide": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-last-minute-2026": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-management-tradeoffs": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-pattern-essay-general-contractor": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-pattern-essay-river-consultant": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-pattern-essay-road-municipality": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-keyword-forecast": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-ai-governance": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-circular-economy": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-climate-adaptation": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-disaster-recovery": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-economic-security": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-r8-essay-theme-infrastructure-maintenance": {
+      "paper": "pe-comprehensive-management-*-secondary",
+      "reason": "読んだ書き方を、いちばん新しい年度の記述の問題で 1 題書いて試します。"
+    },
+    "pe-comprehensive-management-koutou-shiken": {
+      "to": "pe-comprehensive-management-management-tradeoffs",
+      "reason": "口頭試験で聞かれる 5 管理の調整を、例で確かめます。"
+    },
+    "pe-construction-guide-required-essay": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-hissu-kamoku-kaitourei": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-setsumon-bunkai": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-aimai-hyougen-sahou": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-suikou-checklist": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-toan-kousei-template": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-pe-secondary-essay-guide": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-competency-revision-r8": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-infra-system-overseas": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-gakushuu-jikan-schedule": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-goukaku-pattern-koumuin": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-nanido-goukakuritsu": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-public-servant-merit": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-secondary-study-method": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-shiken-toujitsu-tejun": {
+      "paper": "pe-construction-*-required",
+      "reason": "必須科目I は全員が解く問題です。いちばん新しい年度で答案の骨子を書いてみます。",
+      "kind": "write"
+    },
+    "pe-construction-seismic-damage-lessons": {
+      "paper": "pe-construction-*-steel-concrete",
+      "reason": "耐震の論点が関わる鋼構造及びコンクリートの、いちばん新しい年度の記述式です。",
+      "kind": "write"
+    },
+    "pe-construction-seismic-isolation-damping": {
+      "paper": "pe-construction-*-steel-concrete",
+      "reason": "耐震の論点が関わる鋼構造及びコンクリートの、いちばん新しい年度の記述式です。",
+      "kind": "write"
+    },
+    "pe-construction-keyword-note-tsukurikata": {
+      "to": "pe-construction-required-exam-themes",
+      "reason": "キーワードノートの最初の材料になる、必須科目I のテーマの整理です。"
+    },
+    "pe-construction-gyoumu-keireki-hyou": {
+      "to": "pe-construction-koutou-shiken",
+      "reason": "業務経歴票は口頭試験の質問の元になります。続けて準備の順を確かめます。"
+    },
+    "pe-construction-koutou-shiken": {
+      "to": "pe-construction-gyoumu-keireki-hyou",
+      "reason": "口頭試験の質問の元になる業務経歴票の書き方です。"
+    },
+    "pe-construction-sentaku-kamoku-kakiwake": {
+      "to": "pe-construction-setsumon-bunkai",
+      "reason": "書き分けの前に、設問を分解して論点を絞る手順を確かめます。"
+    },
+    "pe-first-stage-guide-aptitude-subject": {
+      "paper": "pe-first-stage-*-aptitude",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-basic-subject": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-overview": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-study-plan": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-r08-answers": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-calculus-numerical-calculation": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-matrix-vector-calculation": {
+      "paper": "pe-first-stage-*-basic",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-construction-subject": {
+      "paper": "pe-first-stage-*-construction",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-water-supply-subject": {
+      "paper": "pe-first-stage-*-water-supply",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-resistance-circuit-calculation": {
+      "paper": "pe-first-stage-*-applied-science",
+      "reason": "読んだ科目を、いちばん新しい年度の過去問で試します。"
+    },
+    "pe-first-stage-guide-after-pass": {
+      "to": "pe-construction-secondary-study-method",
+      "reason": "合格後の次の試験は第二次試験です。建設部門の勉強の進め方を読めます。"
+    },
+    "surveyor-guide-gozen-bunya": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-overview": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-difficulty": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-start-study": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-study-plan": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-keisan-gnss-shashin": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-keisan-rosen-doryou": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-keisan-zahyo-suijun": {
+      "paper": "surveyor-gozen-*",
+      "reason": "測量士の午前の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-gogo-bunya": {
+      "paper": "surveyor-gogo-*",
+      "reason": "測量士の午後の、いちばん新しい年度の問題で書いて試します。"
+    },
+    "surveyor-guide-gogo-kotaekata": {
+      "paper": "surveyor-gogo-*",
+      "reason": "測量士の午後の、いちばん新しい年度の問題で書いて試します。"
+    },
+    "surveyor-guide-assistant-bunya": {
+      "paper": "surveyor-primary-*",
+      "reason": "測量士補の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-assistant-keisan": {
+      "paper": "surveyor-primary-*",
+      "reason": "測量士補の、いちばん新しい年度の過去問で試します。"
+    },
+    "surveyor-guide-assistant-takuitsu": {
+      "paper": "surveyor-primary-*",
+      "reason": "測量士補の、いちばん新しい年度の過去問で試します。"
+    },
+    "fundamental-information-engineer-guide-kamoku-b": {
+      "paper": "fundamental-information-engineer-primary-*-kamoku-b",
+      "reason": "科目B の、いちばん新しい公開問題で解き方を試します。"
+    },
+    "building-construction-guide-1kyu-keiken-kijutsu": {
+      "use": "series"
+    },
+    "building-construction-guide-2kyu-keiken-kijutsu": {
+      "use": "series"
+    },
+    "building-construction-guide-niji-difficulty": {
+      "use": "series"
+    },
+    "building-construction-guide-niji-kakomon-keikou": {
+      "use": "series"
+    },
+    "building-construction-guide-niji-kotaekata": {
+      "use": "series"
+    },
+    "pavement-guide-keiken-kijutsu": {
+      "use": "series"
+    },
+    "pavement-guide-ouyou-kotaekata": {
+      "use": "series"
+    },
+    "pipe-work-guide-sekou-kijutsu": {
+      "use": "series"
+    },
+    "applied-information-engineer-guide-overview": {
+      "paper": "applied-information-engineer-primary-*-technology",
+      "reason": "午前でいちばん問題の多い分野を、いちばん新しい回で試します。"
+    },
+    "applied-information-engineer-guide-study-plan": {
+      "paper": "applied-information-engineer-primary-*-technology",
+      "reason": "午前でいちばん問題の多い分野を、いちばん新しい回で試します。"
+    },
+    "applied-information-engineer-guide-gogo-erabikata": {
+      "paper": "applied-information-engineer-secondary-*-q01",
+      "reason": "午後の必須問題を、いちばん新しい回で書いて試します。",
+      "kind": "write"
+    },
+    "concrete-chief-engineer-guide-essay": {
+      "to": "concrete-chief-engineer-guide-trends",
+      "reason": "小論文と四肢択一の、どちらにも出る論点の傾向です。"
+    },
+    "concrete-diagnostician-guide-essay": {
+      "to": "concrete-diagnostician-guide-trends",
+      "reason": "記述式と四肢択一の、どちらにも出る論点の傾向です。"
+    },
+    "civil-construction-1-secondary-earthwork-past-problems": {
+      "to": "civil-construction-1-textbook-embankment",
+      "reason": "土工の設問でくり返し問われる盛土の施工を、教科書で確かめます。"
+    },
+    "civil-construction-1-secondary-getting-started": {
+      "to": "civil-construction-1-secondary-experience-writing-guide",
+      "reason": "準備の最初の 1 つ、施工経験記述の出題と書き方です。"
+    },
+    "civil-construction-1-secondary-experience-writing-examples": {
+      "paper": "civil-construction-1-secondary-*",
+      "reason": "続けて、いちばん新しい年度の第2次検定で 1 問書いて試します。",
+      "kind": "write"
+    },
+    "civil-construction-2-secondary-getting-started": {
+      "to": "civil-construction-2-secondary-experience-writing-guide",
+      "reason": "準備の最初の 1 つ、施工経験記述の出題と書き方です。"
+    },
+    "civil-construction-2-secondary-experience-writing-guide": {
+      "to": "civil-construction-2-secondary-experience-writing-examples",
+      "reason": "書き方を、実際の記入例で確かめます。"
+    },
+    "civil-construction-2-secondary-experience-writing-by-theme": {
+      "paper": "civil-construction-2-secondary-*",
+      "reason": "続けて、いちばん新しい年度の第2次検定で 1 問書いて試します。",
+      "kind": "write"
+    }
+  }
+}

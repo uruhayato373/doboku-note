@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import DraftForm from '@/components/ui/DraftForm/DraftForm';
 import Link from 'next/link';
 import { AFFILIATE_LINK_REFERRER_POLICY, AFFILIATE_LINK_REL, AffiliatePrBadge } from '@/components/ui/AffiliateParts';
 import { countAnswerChars } from '@/lib/keiken-charcount.mjs';
@@ -56,9 +57,11 @@ export default function TensakuPrecheck({ options }: { options: TensakuOption[] 
           <input type="radio" name="tensaku-timing" className="h-4 w-4 accent-(--accent)" checked={timing === value} onChange={() => setTiming(value)} />{label}
         </label>)}
       </fieldset>
+      <DraftForm>
       <label className="block">答案（任意。字数の確認だけに使います）
         <textarea rows={5} autoComplete="off" className={`${FIELD} py-2`} value={text} onChange={(e) => setText(e.target.value)} />
       </label>
+      </DraftForm>
       <p className="text-xs text-(--ink-muted)">{countAnswerChars(text)}字。入力した内容は保存も送信もしません。</p>
       {PERSONAL.test(text) && <p role="alert" className="font-bold text-(--ink)">電話番号やメールアドレスのような文字があります。送る前に消してください。</p>}
       <fieldset className="mt-2">

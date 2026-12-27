@@ -13,6 +13,7 @@
  *   <answerupsell> を置く（DocPage の components が導線の部品に解決する）。途中式などリスト以外の段落は残す。
  *   正答が番号で取れない・5 項目のリストが無い問題は何も消さない（正答の無い採点対象外の問題など）。
  */
+import { adGuard } from '@/config/ad-guard';
 import { questionHeadings } from './exam-question-number';
 import { visit } from 'unist-util-visit';
 import type { Root, Properties } from 'hast';
@@ -73,15 +74,15 @@ function gateAnswer(node: AnyNode, key: AnyNode | undefined): boolean {
 const SKIP_INTENTS = 'google-anno-skip';
 const QUESTION_BLOCKS = new Set(['p', 'ol', 'ul', 'table', 'div', 'blockquote', 'pre']);
 
-function skipAdIntents(node: AnyNode): void {
+function addClass(node: AnyNode, name: string): void {
   if (node.type === 'element') {
     const classes = node.properties?.className ?? [];
-    node.properties = { ...node.properties, className: [...(Array.isArray(classes) ? classes : [String(classes)]), SKIP_INTENTS] };
+    node.properties = { ...node.properties, className: [...(Array.isArray(classes) ? classes : [String(classes)]), name] };
     return;
   }
   const attr = node.attributes?.find((a) => a.name === 'className');
-  if (!attr) (node.attributes ??= []).push({ type: 'mdxJsxAttribute', name: 'className', value: SKIP_INTENTS });
-  else if (typeof attr.value === 'string') attr.value = [attr.value, SKIP_INTENTS].join(' ');
+  if (!attr) (node.attributes ??= []).push({ type: 'mdxJsxAttribute', name: 'className', value: name });
+  else if (typeof attr.value === 'string') attr.value = [attr.value, name].join(' ');
 }
 
 /** 本文直下だけを走査する。リストの子もまとめて保護し、解説内のリストや広告枠には触れない。 */
@@ -111,7 +112,7 @@ function markQuestions(nodes: AnyNode[]): void {
       compulsory = false;
       continue;
     }
-    if (QUESTION_BLOCKS.has(tag) && !paragraph.startsWith('出典')) skipAdIntents(node);
+    if (QUESTION_BLOCKS.has(tag) && !paragraph.startsWith('出典')) addClass(node, SKIP_INTENTS);
   }
 }
 
@@ -127,6 +128,7 @@ export default function rehypeAnswerReveal(options: AnswerRevealOptions = {}) {
       const summary = children.find((c) => tagOf(c) === 'summary');
       if (!summary || !ANSWER_SUMMARY.test(textOf(summary).trim())) return;
       mark(node, 'data-answer');
+      addClass(node, adGuard('answer'));
       const key = children.find((c) => tagOf(c) === 'p' && ANSWER_KEY.test(textOf(c).trim()));
       if (key) mark(key, 'data-answer-key');
       if (options.gate) gateAnswer(node, key);

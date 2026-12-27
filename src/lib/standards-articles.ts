@@ -12,7 +12,7 @@ import comparisonJson from '@/../content/site/standards-articles/comparison.json
 import { standardsChapterPath, standardsSectionPath } from '@/lib/route-paths';
 import { chapterHome, isMergedChapterDocument } from '@/lib/standards-chapter-merge.mjs';
 
-export { standardBookLabel, standardChapterHeading } from '@/lib/standards-chapter-labels';
+export { isSameAsBook, standardBookLabel, standardChapterHeading } from '@/lib/standards-chapter-labels';
 
 /**
  * 構造化章記事（レイヤー2）の読み出し。

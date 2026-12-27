@@ -10,6 +10,7 @@
  * 判定: 右の欄・ヘッダー・フッター・ナビの外にある、見えている導線を上から並べ、横に並ぶもの（縦の範囲が重なる＝2 列のカードなど）は 1 行にまとめる。
  * 1 つだけの行が続き（間が 160px 以下）、幅か左端が 12px を超えて違えば不一致。
  * 離れた導線も、同じ置き場（記事カードの中・外）の 1 つだけの行の多数派（2 個以上）の幅・左端から 12px を超えて違えば不一致（本文中の note カードだけ狭く左寄せ、を拾う）。
+ * 枠の無い文字リンク（「すべての教材を見る」）は見ない。段組みの別の列（幅が同じで、左が 1 列分以上ずれる）と、一覧に挟んだ広告（inspectFeedAdsInPage が隣の項目と比べる）は多数派と比べない。
  * 返すもの: { checked: 見た導線の数, mismatches: [{ upper, lower, detail }] }
  */
 export function inspectCtaStacksInPage() {
@@ -37,6 +38,8 @@ export function inspectCtaStacksInPage() {
     // 幅は見た目の枠で測る。data-cta-stack の箱に導線が 2 つ以上（2 列のカード）なら箱ごと 1 つ、1 つなら箱の中で枠（線・地・影）を持つ一番外の要素
     // （箱の中で細いカードが中央に置かれていても見逃さない・バナーの内側の余白で誤らない）。exempt は規則の外
     const stack = root.closest('[data-cta-stack]');
+    const look = getComputedStyle(root);
+    if (!stack && root.tagName === 'A' && look.borderLeftWidth === '0px' && look.boxShadow === 'none' && look.backgroundColor === 'rgba(0, 0, 0, 0)' && !root.querySelector('img') && root.getBoundingClientRect().height < 60) continue; // 文字リンク
     if (stack?.getAttribute('data-cta-stack') === 'exempt') continue;
     const links = stack ? [...stack.querySelectorAll('a[href]')].filter((a) => isShown(a) && a.getBoundingClientRect().width >= 120) : [];
     let box = root;
@@ -53,7 +56,7 @@ export function inspectCtaStacksInPage() {
     if (r.width < 120) continue; // 本文中の文字リンク
     const label = `${root.getAttribute('data-adsense') ? 'adsense:' + root.getAttribute('data-adsense') : (root.getAttribute('data-cta-placement') ?? root.closest('[data-cta-placement]')?.getAttribute('data-cta-placement') ?? root.getAttribute('data-cta') ?? 'cta')}「${(root.textContent ?? '').trim().slice(0, 16)}」`;
     // 置き場（折りたたみの中・記事カードの中・外）。中ほど余白の分だけ狭いので、多数派との比較は同じ置き場どうしで行う
-    const container = box.closest('details') ? 'details' : box.closest('article') ? 'article' : 'page';
+    const container = root.getAttribute('data-adsense')?.startsWith('inFeed') ? 'feed' : box.closest('details') ? 'details' : box.closest('article') ? 'article' : 'page';
     items.push({ label, container, top: r.top + scrollY, bottom: r.bottom + scrollY, left: Math.round(r.left), width: Math.round(r.width) });
   }
   items.sort((a, b) => a.top - b.top);
@@ -84,6 +87,7 @@ export function inspectCtaStacksInPage() {
     if (!mode || modeCount < 2) continue;
     for (const it of singles) {
       if (flagged.has(it.label) || (Math.abs(it.width - mode.width) <= TOL && Math.abs(it.left - mode.left) <= TOL)) continue;
+      if (Math.abs(it.width - mode.width) <= TOL && Math.abs(it.left - mode.left) >= mode.width) continue; // 段組みの別の列
       mismatches.push({ upper: mode.label, lower: it.label, detail: `${it.label}（幅 ${it.width}px・左 ${it.left}px）が、このページの導線の多数派（幅 ${mode.width}px・左 ${mode.left}px・${modeCount} 個）とそろっていない` });
     }
   }

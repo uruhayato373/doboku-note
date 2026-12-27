@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { NoteCtaLink } from "@/components/ui/NoteImageCta/NoteImageCta";
+import { materialIdentity } from "@/lib/material-identity";
 import { CTA_STACK_WIDTH } from "@/lib/cta-stack";
 
 interface Props {
@@ -21,7 +22,7 @@ export default function NoteStudyCard({
   placement,
   trackLabel,
 }: Props) {
-  const commonOral = productId === "pe-oral-general-guide";
+  const identity = materialIdentity(productId);
   const headline = title.startsWith(label + " ") ? title.slice(label.length).trim() : title;
   return (
     <NoteCtaLink href={href} trackLabel={trackLabel} placement={placement}
@@ -37,11 +38,12 @@ export default function NoteStudyCard({
         />
         <span className="block min-w-0 flex-1">
           <span className="block break-words text-px-13 font-bold text-(--ink-body)">
-            {commonOral ? "技術士第二次試験　総監を除く全部門" : label}
+            {identity?.audience ?? label}
           </span>
           <span className="mt-1 block break-words text-xl font-bold leading-snug text-(--ink)">
-            {commonOral ? "口頭試験対策" : headline}
+            {headline}
           </span>
+          {identity && <span className="mt-1 block text-xs text-(--ink-body)">{identity.form}</span>}
         </span>
       </span>
       <span className="mt-3 block text-sm leading-relaxed text-(--ink-body)">

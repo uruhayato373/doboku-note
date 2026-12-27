@@ -33,7 +33,7 @@ export function TopicLaws({ laws, topicLabel }: { laws: readonly TopicLaw[]; top
           <li key={law.lawId}>
             <p className="text-px-15">
               <LawName law={law} />
-              <span className="ml-2 text-px-12 text-(--ink-muted)">このテーマの記事 {law.count}件</span>
+              <span className="ml-2 inline-block text-px-12 text-(--ink-muted)">このテーマの記事 {law.count}件</span>
             </p>
             {law.picks.length > 0 && (
               <ul className="mt-1.5 space-y-1 pl-4">
@@ -63,7 +63,7 @@ export function LawDirectory({ rows }: { rows: readonly LawDirectoryRow[] }) {
           <li key={row.lawId} className="py-3">
             <p className="text-px-15">
               <LawName law={row} />
-              <span className="ml-2 text-px-12 text-(--ink-muted)">記事 {row.count}件</span>
+              <span className="ml-2 inline-block text-px-12 text-(--ink-muted)">記事 {row.count}件</span>
             </p>
             {row.topics.length > 0 && (
               <p className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-px-13">

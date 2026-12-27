@@ -17,5 +17,19 @@
     "5管理 全10組合せ",
     "令和6年度からの2テーマ必答に対応"
   ],
-  "brand": "doboku-note"
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "civil-construction-1",
+    "kicker": "1級土木施工管理技士 第2次検定",
+    "title": "施工経験記述",
+    "titleSub": "2テーマ組合せ大全",
+    "badge": [
+      "5管理",
+      "全10組合せ"
+    ],
+    "redBand": "2テーマ必答に対応",
+    "navyBand": "令和6年度からの出題に対応",
+    "scene": "盛土とコンクリート構造物の工事が並んで進む道路改良の現場",
+    "reference": "scripts/kindle-dist/c-05.jpg"
+  }
 }

@@ -11,6 +11,7 @@ import { categoryLeadMagazineId } from './magazine-placement';
 import { withTensakuDeadline } from './exam-dates';
 import { qualificationShortLabel } from './qualification-names';
 import { mokujiFor } from './note-mokuji';
+import { materialIdentity } from './material-identity';
 import { withNoteUtm } from './note-utm';
 import { coconalaAffiliateHref } from '@/config/affiliate-creatives';
 import { noteCtaImage, noteCtaQualificationTile } from './note-cta-images';
@@ -19,6 +20,10 @@ export type LearningProduct = {
   id: string;
   channel: 'note' | 'kindle' | 'coconala';
   title: string;
+  /** 対象の部門が 1 つに絞れない教材だけ、対象を書く（資格の見出しだけでは分からない） */
+  audience?: string;
+  /** 教材の形（口頭試験の教材・単品 / 月額の添削・相談 など） */
+  form: string;
   href: string;
   deadline: string;
   /** 添削・相談だけ: 月額（定期購入）か、1本ごとの単発か */
@@ -92,8 +97,9 @@ export function buildLearningCatalog(): LearningQualification[] {
       // 複数資格に対応する口頭対策・共通教材は、既存の分類を使う。
       const cells = classifyProduct(lineup.rules.note, record.id);
       if (cells?.length) scope = cells.map((cell) => cell.split(':')[0]!);
+      const identity = materialIdentity(record.id);
       product = {
-        ...base, channel: 'note', title: note.shortTitle ?? note.title,
+        ...base, channel: 'note', form: identity?.form ?? '教材', ...(identity && scope.length > 1 ? { audience: identity.audience } : {}), title: note.shortTitle ?? note.title,
         href: buildMagazineUrl(note, `links-${record.id}`),
       };
     } else if (record.channel === 'coconala') {
@@ -103,6 +109,7 @@ export function buildLearningCatalog(): LearningQualification[] {
       product = {
         ...base, channel: 'coconala', title: service.shortTitle ?? service.title,
         plan: service.priceNote?.startsWith('月額') ? 'monthly' : 'single',
+        form: service.priceNote?.startsWith('月額') ? '月額の添削・相談' : '1回ごとの添削・相談',
         href: coconalaAffiliateHref(service.serviceUrl),
         deadline: service.examScope.includes('concrete-chief-engineer')
           ? withTensakuDeadline('concrete-chief-engineer', 'exam', '') : '',
@@ -114,7 +121,7 @@ export function buildLearningCatalog(): LearningQualification[] {
         throw new Error(`公開書籍 ${record.id} の ASIN が不正です`);
       }
       product = {
-        ...base, channel: 'kindle', title: book.title,
+        ...base, channel: 'kindle', form: '電子書籍', title: book.title,
         href: `https://www.amazon.co.jp/dp/${book.asin}`,
       };
     } else continue;
