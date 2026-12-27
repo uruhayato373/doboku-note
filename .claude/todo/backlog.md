@@ -407,6 +407,8 @@
 
 **観測（2026-12-27）**　pe1-kiso-keisan-matome が images-exhausted と出るのは、Codex の上限のエラーで生成の回数を使い切ったため（図の誤りではない）。解除後は npm run video-factory -- plan --pack pe-first-stage/pe1-kiso-keisan-matome --retry c05-newton,c03-table,c03-end で回数を戻してから流す。ce-haigou と c1-kouzou も同じ表示なら、未生成の場面を --retry で戻す
 
+**観測（2026-12-28）**　2026-12-28 運営者決定: 上限の解除後、同じ流れで話し手の立場の表記も4本そろえ、保管で止める（予約済み・公開済みは変えない）。(1) civil-construction-1/owner-shinro-hikaku: 場面 stance の語りの2文目を「運営者は、自治体の土木職として発注者の側で仕事をしてきました。建設会社や支援会社の勤務経験はありません。」、caption を「発注者の側の経験から、上下は決めない」、items の1つ目を「発注者の側で仕事」。場面 c02-title の語りの「話し手が以前いた立場の仕事です。」を「話し手が経験してきた立場の仕事です。」。script.md の同じ文と7行目の注記もそろえる。cover-design.json の authority を「発注者の目で解説」。(2) owner-zumen-yomikata: authority を「発注者の目で解説」。(3) c1-ichiji-doko-soumatome と c1-kouzou-suiri-kiso: authority を「総監が解説」。作り直す画像は最大6枚。(1)は内容QAから、ほかは表紙の生成からやり直し、gate --stock まで通す。原稿を先に直すと R12 で止まるので、解除の前には変えない
+
 
 
 
