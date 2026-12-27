@@ -4535,17 +4535,7 @@
       "primaryCta": {
         "kind": "note-magazine",
         "targets": [
-          "pe-construction-construction-planning-magazine",
-          "pe-construction-road-magazine",
-          "pe-construction-river-coast-magazine",
-          "pe-construction-steel-concrete-magazine",
-          "pe-construction-geotechnical-magazine",
-          "pe-construction-tunnel-magazine",
-          "pe-construction-urban-planning-magazine",
-          "pe-construction-environment-magazine",
-          "pe-construction-port-airport-magazine",
-          "pe-construction-railway-magazine",
-          "pe-construction-power-civil-magazine"
+          "pe-construction-required-magazine"
         ]
       },
       "reuse": "new",
@@ -4553,7 +4543,7 @@
       "reason": {
         "reader": "自分の業務がどの選択科目に当たるのか、申込の前に決められない",
         "harm": "A（資格の取得）。合格という目標への近道を探している",
-        "value": "11 科目の範囲と出題の違いを並べて見せ、科目別の答案は note で買う",
+        "value": "11 科目の範囲と出題の違いを並べて見せ、どの科目でも要る必須科目の答案は note で買う",
         "demand": "動画で全科目を揃えた連載は検索に見当たらない（立ち位置 pc-subject）。選び方の動画の需要は未検証",
         "evidence": [
           "docs/marketing/07a_YouTube競合分析_技術士建設部門_2026-09.md"
