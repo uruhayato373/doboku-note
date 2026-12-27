@@ -66,7 +66,8 @@ function assertNothingLeftBehind(target) {
 }
 
 function assertNightlyGreen() {
-  const issues = blockingNightlyIssues(json('gh', ['issue', 'list', '--state', 'open', '--label', 'automation-failure', '--limit', '100', '--json', 'number,title']));
+  // gh issue list は GraphQL で、クラウドのセッションでは拒否される。REST で同じ一覧を読む
+  const issues = blockingNightlyIssues(json('gh', ['api', 'repos/{owner}/{repo}/issues?state=open&labels=automation-failure&per_page=100']));
   if (issues.length) stop(1, `夜間の全件検査が失敗中: ${issues.map((i) => `#${i.number} ${i.title}`).join(' / ')}`);
 }
 
