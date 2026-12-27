@@ -20,17 +20,19 @@ test('正常な全件は直すものが 0 で、わざと壊した 1 件ずつ�
   const got = run(`
     const g = structuredClone(goals.goals); delete g['civil-construction-1'].review;
     const g2 = structuredClone(goals.goals); g2['civil-construction-1'].first.href = '/exam/civil-construction-1/guide/no-such-page';
+    const g3 = structuredClone(goals.goals); g3['civil-construction-1'].past.href = '/exam/no-such-exam';
     const both = structuredClone(goals.na); both['civil-construction-1'] = { first: '理由' };
     const stopped = docs.map((d) => (d.slug === 'pe-construction-koutou-shiken' ? { ...d, published: false } : d));
     const rows = lib.auditLearningEntry({ docs, body });
     process.stdout.write(JSON.stringify({
       clean: ng({}), total: rows.length, units: Object.fromEntries(['goal','url','next','thumbnail','resume','material','sample'].map((u) => [u, rows.filter((r) => r.unit === u && r.state === 'ok').length])),
-      goalMissing: ng({ goals: g }), goalDead: ng({ goals: g2 }), goalBoth: ng({ goalsNa: both }),
+      goalMissing: ng({ goals: g }), goalDead: ng({ goals: g2 }), goalWrongExam: ng({ goals: g3 }), goalBoth: ng({ goalsNa: both }),
       duplicate: ng({ docs: [...docs, { ...docs.find((d) => d.slug === 'civil-construction-1-primary-r08-a') }] }),
       stopped: ng({ docs: stopped }),
       noSample: ng({ sampleOf: (id) => (id === 'tankan-oral-complete' ? null : materialSample(id)) }),
       deadHash: ng({ sampleOf: (id) => { const s = materialSample(id); return id === 'gyosei-kijutsu-12' ? { ...s, hash: 'なし' } : s; } }),
       lostPractice: ng({ body: (slug) => (body(slug) ?? '').replaceAll('<PracticeSample id="pe-oral"', '') || null }),
+      lostHeading: ng({ body: (slug) => (body(slug) ?? '').replaceAll(/^## 問題/gm, '## 設問') || null }),
     }));`);
   assert.deepEqual(got.clean, []);
   for (const [unit, n] of Object.entries(got.units)) assert.ok(n > 50, `${unit} の実検査が少ない: ${n}`);
@@ -41,6 +43,8 @@ test('正常な全件は直すものが 0 で、わざと壊した 1 件ずつ�
   assert.match(got.stopped.join('\n'), /sample pe-construction-oral-guide 見本の記事が公開されていない/);
   assert.match(got.noSample.join('\n'), /sample tankan-oral-complete 無料の見本の割当てが無い/);
   assert.match(got.deadHash.join('\n'), /sample gyosei-kijutsu-12 見出しが無い/);
+  assert.ok(got.lostHeading.filter((r) => /^next civil-construction-1-.* 見出しが無い/.test(r)).length > 20, got.lostHeading.slice(0, 3).join('\n'));
+  assert.match(got.goalWrongExam.join('\n'), /goal civil-construction-1:past 行き先が無い/);
   assert.match(got.lostPractice.join('\n'), /sample pe-construction-oral-guide 記事に練習が無い/);
 });
 

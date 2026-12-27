@@ -71,6 +71,11 @@ function auditDocs(input: AuditInput): AuditRow[] {
   const lawGroup = lawSeriesGroup(byCategory.get('laws') ?? []);
   const rows: AuditRow[] = [];
   const paths = new Map<string, string>();
+  const ids = new Map<string, Set<string>>();
+  const headingIds = (slug: string) => {
+    if (!ids.has(slug)) ids.set(slug, new Set(extractHeadings(input.body(slug) ?? '', 2, 6).map((h) => h.id)));
+    return ids.get(slug)!;
+  };
   for (const doc of published) {
     if (getPublicDocRouteArea(doc.slug)) {
       const path = getPublicDocPath(doc.slug);
@@ -83,8 +88,10 @@ function auditDocs(input: AuditInput): AuditRow[] {
     if ('skip' in result) rows.push({ unit: 'next', id: doc.slug, state: result.skip ? 'na' : 'ng', detail: result.skip || '出さない理由が無い' });
     else {
       const target = result.next.doc;
+      const hash = decodeURIComponent(result.next.href.split('#')[1] ?? '');
       const bad = result.next.href === getPublicDocPath(doc.slug) ? '自分へ戻る'
         : target && !bySlug.has(target.slug) ? '公開していない記事へ送る'
+        : target && hash && !headingIds(target.slug).has(hash) ? `見出しが無い: ${result.next.href}`
         : target && target.category !== doc.category && result.next.rule !== 'explicit' ? `別の分類（${target.category}）へ送る` : '';
       rows.push({ unit: 'next', id: doc.slug, state: bad ? 'ng' : 'ok', detail: bad || `${result.next.rule} ${result.next.href}` });
     }

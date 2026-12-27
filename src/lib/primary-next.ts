@@ -32,7 +32,7 @@ export interface PrimaryNext {
 }
 export type PrimaryNextResult = { readonly next: PrimaryNext } | { readonly skip: string };
 
-type CivilIndex = { textbookToQuestions: Record<string, { examSlug: string; section: string; score: number }[]> };
+type CivilIndex = { textbookToQuestions: Record<string, { examSlug: string; section: string; anchor: string; score: number }[]> };
 type Backlink = { examSlug: string; year: string; question: string; anchor: string };
 const CIVIL: Record<string, CivilIndex> = { 'civil-construction-1': civilIndex1 as unknown as CivilIndex, 'civil-construction-2': civilIndex2 as unknown as CivilIndex };
 const BACKLINKS = backlinksJson as Record<string, Backlink[]>;
@@ -72,7 +72,9 @@ export function resolvePrimaryNext(current: DocMeta, docs: readonly DocMeta[], o
       .map((e) => ({ ...e, doc: bySlug.get(`${category}-${e.examSlug}`), no: e.section.match(/^問題-(?:no)?(\d+)$/)?.[1] }))
       .filter((e) => e.doc && e.no)
       .sort((a, b) => b.score - a.score || newestFirst(a.doc!, b.doc!))[0];
-    if (hit) return to(hit.doc!, 'question-index', 'solve', '読んだ分野が出た過去問で、選択肢を見分けられるか確かめます。', { hash: `問題-no${hit.no}`, title: `${titleOf(hit.doc!)} 問${hit.no}` });
+    if (hit) return to(hit.doc!, 'question-index', solve(hit.doc!), isWrittenExam(hit.doc!)
+      ? '読んだ分野が出た第2次検定の問題で、答えを自分の言葉で書いて確かめます。'
+      : '読んだ分野が出た過去問で、選択肢を見分けられるか確かめます。', { hash: hit.anchor, title: `${titleOf(hit.doc!)} 問${hit.no}` });
   }
   if (category === 'pe-comprehensive-management' && !isPast(current)) {
     const link = BACKLINKS[key]?.find((b) => bySlug.has(b.examSlug));
