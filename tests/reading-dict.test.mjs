@@ -21,3 +21,9 @@ test('鋼構造を「はがね」と読ませない', () => {
   assert.equal(applyReadingDict('鋼構造物'), 'こうこうぞう物');
   assert.equal(applyReadingDict('コンクリート構造'), 'コンクリート構造');
 });
+
+test('「一行」「行」「一言」「母数」を文章の読みにし、別の語は変えない', () => {
+  assert.equal(applyReadingDict('申込書の一行ごとに、その行に、答えに詰まる行があれば'), '申込書のいちぎょうごとに、そのぎょうに、答えに詰まるぎょうがあれば');
+  assert.equal(applyReadingDict('課題を一言。母数が小さい'), '課題をひとこと。ぼすうが小さい');
+  for (const text of ['統一行動', '同一行為', 'その行為', '一言一句', '施工を行う']) assert.equal(applyReadingDict(text), text);
+});

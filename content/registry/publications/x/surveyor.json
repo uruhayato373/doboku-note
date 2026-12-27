@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "channel": "x",
+  "exam": "surveyor",
+  "publications": [
+    {
+      "id": "surveyor/surveyor-pm/x.post.t01",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/128-surveyor-pm-2027#1",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/1",
+      "status": "approved",
+      "planSlot": "x-sv-2027",
+      "publishAt": "2027-01-25T07:52:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "c7b2debd05d8318122aef022c781e03eb6e8670be95195e6c7c01568da948488",
+        "scope": "x-plan:2027-01-restart.json"
+      }
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t02",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/128-surveyor-pm-2027#2",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/2",
+      "status": "approved",
+      "planSlot": "x-sv-2027",
+      "publishAt": "2027-01-27T12:53:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "66e1d9f5d111d350e8af6f304339db8364a8e779ebebc29e2d6b922b627fcf85",
+        "scope": "x-plan:2027-01-restart.json"
+      }
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t03",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t03",
+      "legacyKey": "draft/128-surveyor-pm-2027#3",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/3",
+      "status": "approved",
+      "planSlot": "x-sv-2027",
+      "publishAt": "2027-01-28T19:42:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "ede52ca6bb1bc11bfc63b10865727d1a902f1e382ef90fc85fe06eab6824fbc6",
+        "scope": "x-plan:2027-01-restart.json"
+      }
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t04",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t04",
+      "legacyKey": "draft/128-surveyor-pm-2027#4",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/4",
+      "status": "approved",
+      "planSlot": "x-sv-2027",
+      "publishAt": "2027-01-31T12:28:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "e56f59ffcfbcc916a65af81f09fe0375a2da3d9a7b7097bad8ae46188b4a68e6",
+        "scope": "x-plan:2027-01-restart.json"
+      }
+    },
+    {
+      "id": "surveyor/surveyor-pm/x.post.t05",
+      "work": "surveyor-pm",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t05",
+      "legacyKey": "draft/128-surveyor-pm-2027#5",
+      "copy": "content/sns/x/draft/128-surveyor-pm-2027/tweets.md#tweet/5",
+      "status": "approved",
+      "planSlot": "x-sv-2027",
+      "publishAt": "2027-01-23T07:21:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "5c7a181cd68166027cdbc199a68901fc876e0c3924ffd63234d94b502fba38a3",
+        "scope": "x-plan:2027-01-restart.json"
+      }
+    }
+  ]
+}

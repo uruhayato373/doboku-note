@@ -48,8 +48,9 @@ export default function ThemeToggle() {
     return <Moon className="w-5 h-5 text-(--ink-body)" />;
   };
 
+  // 読み上げ名は、PC で見えている文字（light / dark）から始める（WCAG 2.5.3。見える文字と名前が違うと音声操作で押せない）
   const getAriaLabel = () => {
-    return resolvedTheme === 'light' ? 'ダークモードに切り替え' : 'ライトモードに切り替え';
+    return resolvedTheme === 'dark' ? 'dark：ライトモードに切り替え' : 'light：ダークモードに切り替え';
   };
 
   return (

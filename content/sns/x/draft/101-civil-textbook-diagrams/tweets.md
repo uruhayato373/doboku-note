@@ -28,7 +28,7 @@ https://doboku-note.com/exam/civil-construction-1/textbook/road-earthwork-subbas
 
 <!-- 画像: img/tweet-03-soil-phase-denominators.png -->
 
-含水比は水の質量÷土粒子の質量。間隙比は間隙体積÷土粒子体積、間隙率は間隙体積÷全体積です。名前だけで覚えず、質量か体積か、何を分母にするかを三相図で整理します。
+含水比は水の質量÷土粒子の質量。間隙比は間隙体積÷土粒子体積、飽和度は水の体積÷間隙体積。質量か体積か、何を分母にするかを三相図で整理します。
 
 https://doboku-note.com/exam/civil-construction-1/textbook/soil-investigation-methods?utm_source=x&utm_medium=social&utm_campaign=textbook-diagrams-20260913&utm_content=figure-soil-phase-denominators
 #1級土木施工管理技士 #施工管理技士 #土木

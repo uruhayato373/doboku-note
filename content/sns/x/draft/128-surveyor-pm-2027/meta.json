@@ -1,0 +1,52 @@
+[
+ {
+  "n": 1,
+  "exam": "surveyor",
+  "type": "学習計画",
+  "funnel": "site",
+  "topic": "午後の選択2題の試し方",
+  "fixedDate": null,
+  "source": "content/site/surveyor/guide-gogo-bunya/article.mdx",
+  "fact": "同じ年度のNo.2〜5を各10分ずつ試します"
+ },
+ {
+  "n": 2,
+  "exam": "surveyor",
+  "type": "数字",
+  "funnel": "site",
+  "topic": "午前の計算問題の数",
+  "fixedDate": null,
+  "source": "content/site/surveyor/guide-gozen-bunya/article.mdx",
+  "fact": "5年で48問、28問の約3分の1"
+ },
+ {
+  "n": 3,
+  "exam": "surveyor",
+  "type": "教材案内",
+  "funnel": "note",
+  "topic": "午後の計算の型20本",
+  "fixedDate": null,
+  "source": "src/lib/note-magazines.ts",
+  "fact": "計算を20の型にまとめ式と手順を載せた"
+ },
+ {
+  "n": 4,
+  "exam": "surveyor",
+  "type": "答案セルフチェック",
+  "funnel": "linkless",
+  "topic": "午後の見直し",
+  "fixedDate": null,
+  "source": "content/site/surveyor/guide-gogo-kotaekata/article.mdx",
+  "fact": "語群の番号と書いた番号を照合する"
+ },
+ {
+  "n": 5,
+  "exam": "surveyor",
+  "type": "引っかけ",
+  "funnel": "site",
+  "topic": "X差0の方向角",
+  "fixedDate": null,
+  "source": "content/site/surveyor/guide-keisan-zahyo-suijun/article.mdx",
+  "fact": "Δyが正なら90°、負なら270°"
+ }
+]

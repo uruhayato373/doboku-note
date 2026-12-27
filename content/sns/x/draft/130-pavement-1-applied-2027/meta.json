@@ -1,0 +1,52 @@
+[
+ {
+  "n": 1,
+  "exam": "pavement-1",
+  "type": "論述の型",
+  "funnel": "site",
+  "topic": "1級経験記述の結果欄",
+  "fixedDate": null,
+  "source": "content/site/pavement/guide-keiken-kijutsu/article.mdx",
+  "fact": "結果は課題で示した水準の達成を示す"
+ },
+ {
+  "n": 2,
+  "exam": "pavement-1",
+  "type": "暗記フレーズ",
+  "funnel": "linkless",
+  "topic": "問5の測定機器",
+  "fixedDate": null,
+  "source": "content/site/pavement/guide-sentaku-hinshutsu/article.mdx",
+  "fact": "測定機器と測定値は5年連続"
+ },
+ {
+  "n": 3,
+  "exam": "pavement-1",
+  "type": "ハウツー",
+  "funnel": "site",
+  "topic": "1級応用の時間配分",
+  "fixedDate": null,
+  "source": "content/site/pavement/guide-ouyou-kotaekata/article.mdx",
+  "fact": "見直し15分とすると55分"
+ },
+ {
+  "n": 4,
+  "exam": "pavement-1",
+  "type": "教材案内",
+  "funnel": "note",
+  "topic": "1級経験記述の答案集",
+  "fixedDate": null,
+  "source": "src/lib/note-magazines.ts",
+  "fact": "架空工事の完成答案を1本ずつ収録"
+ },
+ {
+  "n": 5,
+  "exam": "pavement-1",
+  "type": "論点解説",
+  "funnel": "linkless",
+  "topic": "締固め度の計算",
+  "fixedDate": null,
+  "source": "content/site/pavement/guide-sentaku-hinshutsu/article.mdx",
+  "fact": "締固め度を小数第1位まで求める"
+ }
+]

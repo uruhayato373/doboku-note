@@ -37,7 +37,7 @@ https://doboku-note.com/exam/pe-construction/guide/gyoumu-keireki-hyou?utm_sourc
 
 <!-- 画像: img/tweet-04-maintenance-feedback.png -->
 
-点検で変状を見つけた後は、診断し、優先順位を付け、対策を実施します。実施しただけで終えず、効果を確認して次の点検や計画へ戻す。維持管理のつながりを図で確認します。
+点検で変状を見つけた後は、診断して措置し、結果を記録します。記録が次の点検で比べる基準になる。答案でも、対策を並べて終えず、次の点検へ戻る流れまで書きます。
 
 https://doboku-note.com/exam/pe-construction/keywords/iji-kanri-ronbun-keyword?utm_source=x&utm_medium=social&utm_campaign=textbook-diagrams-20260913&utm_content=figure-maintenance-feedback
 #技術士 #建設部門

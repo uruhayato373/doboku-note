@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "channel": "x",
+  "exam": "pavement-2",
+  "publications": [
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t01",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/131-pavement-2-applied-2027#1",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/1",
+      "status": "approved",
+      "planSlot": "x-pv2-2027",
+      "publishAt": "2027-03-08T20:09:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "75cddea9afb5e3a60469afafcf1bdca71cfcdba77d0f9b775db3ba477233cda3",
+        "scope": "x-plan:2027-03-restart.json"
+      }
+    },
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t02",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/131-pavement-2-applied-2027#2",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/2",
+      "status": "approved",
+      "planSlot": "x-pv2-2027",
+      "publishAt": "2027-02-09T07:38:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "626c324fd40b146a71eb41e87e70e792ba29ee35205a638d94fa438b80f4500d",
+        "scope": "x-plan:2027-02-restart.json"
+      }
+    },
+    {
+      "id": "pavement-2/pavement-2-applied/x.post.t03",
+      "work": "pavement-2-applied",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t03",
+      "legacyKey": "draft/131-pavement-2-applied-2027#3",
+      "copy": "content/sns/x/draft/131-pavement-2-applied-2027/tweets.md#tweet/3",
+      "status": "approved",
+      "planSlot": "x-pv2-2027",
+      "publishAt": "2027-02-11T12:39:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "9ffc321b36c4393acccc9d8d3e5f7fb8c09fafa3f1ec5fd08eea5dbceddbdb3a",
+        "scope": "x-plan:2027-02-restart.json"
+      }
+    }
+  ]
+}

@@ -1541,6 +1541,158 @@
         "expected": 1168,
         "heard": 1107
       }
+    },
+    "pe-construction/pe-goukaku-taikenki-80/youtube.longform": {
+      "videoSha256": "bcd2f72e625ea7e406a06d222c6410165039895b0862db88177908761b6664e1",
+      "at": "2026-12-26T08:29:48.561Z",
+      "similarity": 0.971,
+      "sceneSimilarityMin": 0.618,
+      "sceneSimilarityMinScene": 47,
+      "sceneCount": 49,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "20本",
+          "expected": "ニジュッポン"
+        },
+        {
+          "scene": 29,
+          "token": "2本",
+          "expected": "ニホン"
+        },
+        {
+          "scene": 35,
+          "token": "20本",
+          "expected": "ニジュッポン"
+        },
+        {
+          "scene": 37,
+          "token": "21本",
+          "expected": "ニジュウイッポン"
+        },
+        {
+          "scene": 37,
+          "token": "16本",
+          "expected": "ジュウロッポン"
+        },
+        {
+          "scene": 37,
+          "token": "15本",
+          "expected": "ジュウゴホン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3614,
+        "heard": 3460
+      }
+    },
+    "concrete-diagnostician/cd-goukaku-go-shunin-shindanshi/youtube.longform": {
+      "videoSha256": "7b03888fa58be8ec124d2f6ae287062cc0d8566456d12910f16cb7c8f3c4de49",
+      "at": "2026-12-26T10:03:05.946Z",
+      "similarity": 0.963,
+      "sceneSimilarityMin": 0.79,
+      "sceneSimilarityMinScene": 10,
+      "sceneCount": 40,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 1,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 9,
+          "token": "8区",
+          "expected": "ハック"
+        },
+        {
+          "scene": 14,
+          "token": "13.8パーセント",
+          "expected": "ジュウサンテンハチパアセント"
+        },
+        {
+          "scene": 16,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 17,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 18,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 19,
+          "token": "JCI",
+          "expected": "ジェイシイアイ"
+        },
+        {
+          "scene": 20,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 22,
+          "token": "2029年",
+          "expected": "ニセンニジュウキュウネン"
+        },
+        {
+          "scene": 22,
+          "token": "2029年",
+          "expected": "ニセンニジュウキュウネン"
+        },
+        {
+          "scene": 23,
+          "token": "2026年",
+          "expected": "ニセンニジュウロクネン"
+        },
+        {
+          "scene": 26,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 31,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 32,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 34,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 38,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 39,
+          "token": "JCI",
+          "expected": "ジェイシイアイ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3173,
+        "heard": 3059
+      }
     }
   }
 }

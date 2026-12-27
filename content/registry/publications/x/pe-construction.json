@@ -604,6 +604,42 @@
       }
     },
     {
+      "id": "pe-construction/pe-construction-result/x.post.t01",
+      "work": "pe-construction-result",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t01",
+      "legacyKey": "draft/129-pe-construction-result-2027#1",
+      "copy": "content/sns/x/draft/129-pe-construction-result-2027/tweets.md#tweet/1",
+      "status": "approved",
+      "planSlot": "x-pc-restart-2027",
+      "publishAt": "2027-03-12T20:01:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "2c5cc2b14ea53093176a3870b6d139404b3479ff55c79fa91de9438d26f61ac9",
+        "scope": "x-plan:2027-03-restart.json"
+      }
+    },
+    {
+      "id": "pe-construction/pe-construction-result/x.post.t02",
+      "work": "pe-construction-result",
+      "account": "x:main",
+      "format": "post",
+      "variant": "t02",
+      "legacyKey": "draft/129-pe-construction-result-2027#2",
+      "copy": "content/sns/x/draft/129-pe-construction-result-2027/tweets.md#tweet/2",
+      "status": "approved",
+      "planSlot": "x-pc-restart-2027",
+      "publishAt": "2027-03-29T08:31:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "61853d6186a8f03626f00c8338465f9432ff13805cf77104efdbf581e98c5e6c",
+        "scope": "x-plan:2027-03-restart.json"
+      }
+    },
+    {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t01",
       "work": "pe-construction-textbook-diagrams",
       "account": "x:main",
@@ -611,7 +647,15 @@
       "variant": "t01",
       "legacyKey": "draft/099-pe-construction-textbook-diagrams#1",
       "copy": "content/sns/x/draft/099-pe-construction-textbook-diagrams/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-11T21:12:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "b9af1e037094d5be4805b2e2d306cca56d5dc4602a0e1b08487935979f8201be",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t02",
@@ -621,7 +665,15 @@
       "variant": "t02",
       "legacyKey": "draft/099-pe-construction-textbook-diagrams#2",
       "copy": "content/sns/x/draft/099-pe-construction-textbook-diagrams/tweets.md#tweet/2",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-27T07:52:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "c2634fa62d37fe4501e580a2e98b9eac4bb871b1aed1977204e88e0f46f0198d",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t03",
@@ -631,7 +683,15 @@
       "variant": "t03",
       "legacyKey": "draft/099-pe-construction-textbook-diagrams#3",
       "copy": "content/sns/x/draft/099-pe-construction-textbook-diagrams/tweets.md#tweet/3",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-07T20:07:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "f26deac47ecc3bd6eb606bfd5bac946bea36c585258e277f2f3f0853461649a7",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t04",
@@ -641,7 +701,15 @@
       "variant": "t04",
       "legacyKey": "draft/099-pe-construction-textbook-diagrams#4",
       "copy": "content/sns/x/draft/099-pe-construction-textbook-diagrams/tweets.md#tweet/4",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-19T08:37:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "c500ed071dcd4be141c80d02f9391ec93c42aa5834fb9be698136a751a0a18cd",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-construction-textbook-diagrams/x.post.t05",
@@ -651,7 +719,15 @@
       "variant": "t05",
       "legacyKey": "draft/099-pe-construction-textbook-diagrams#5",
       "copy": "content/sns/x/draft/099-pe-construction-textbook-diagrams/tweets.md#tweet/5",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-01T20:29:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "809e88501fb5d449d88c02a7fd18af6dde630515c6f052bf288cb20ef9ab7e0c",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t01",
@@ -661,7 +737,15 @@
       "variant": "t01",
       "legacyKey": "draft/114-pe-merit-series#1",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-26T08:12:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "16b47a7eba7d74547e46b347c2b64787d9aa1645420917d68e8911c9863c3254",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t02",
@@ -671,7 +755,15 @@
       "variant": "t02",
       "legacyKey": "draft/114-pe-merit-series#2",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/2",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-02T07:36:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "43c134d8006ef2807fef56303f679667dfda8991663035718cc27fb1557e5efc",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t03",
@@ -691,7 +783,15 @@
       "variant": "t04",
       "legacyKey": "draft/114-pe-merit-series#4",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/4",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-04T12:18:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "b995e0bc3f0bfc7f36e58042646d7ce102f986597f2a2d20cbc91bd86fb3e297",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t05",
@@ -701,7 +801,15 @@
       "variant": "t05",
       "legacyKey": "draft/114-pe-merit-series#5",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/5",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-15T12:54:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "9af0ef8d72d0ae3e160f9e53a1cef487ed561f4efe55a8e61a5ae2c8e9aacd12",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t06",
@@ -721,7 +829,15 @@
       "variant": "t07",
       "legacyKey": "draft/114-pe-merit-series#7",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/7",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-24T20:02:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "b17d6ca80510ea166ec73f97a968430307080914db6ed7694e0725ecc5fdb32c",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-merit-series/x.post.t08",
@@ -731,7 +847,15 @@
       "variant": "t08",
       "legacyKey": "draft/114-pe-merit-series#8",
       "copy": "content/sns/x/draft/114-pe-merit-series/tweets.md#tweet/8",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-17T08:38:00+09:00",
+      "planSlot": "x-pc-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "dd7250438ecee8bb71e4102213174230091a8b925dcea691e6000b76f7a0d7f9",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pe-construction/pe-oral-coconala-w2-nov/x.post.t01",
@@ -1457,7 +1581,19 @@
       "variant": "t08",
       "legacyKey": "draft/121-pe-oral-2026-12#8",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/8",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-07T23:12:00.000Z",
+      "planSlot": "x-cm-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "206baa56a3af868e04f54534f42c407a7c009505768bfb28e7c784f229bd8ff1",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:39:16.427Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t09",
@@ -1467,7 +1603,19 @@
       "variant": "t09",
       "legacyKey": "draft/121-pe-oral-2026-12#9",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/9",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-09T03:38:00.000Z",
+      "planSlot": "x-pc-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "d1136c44a911820b9bca5c20159cc7c2955b89257beef375ad800e049eef831f",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:40:15.957Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t10",
@@ -1477,7 +1625,19 @@
       "variant": "t10",
       "legacyKey": "draft/121-pe-oral-2026-12#10",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/10",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-10T11:25:00.000Z",
+      "planSlot": "x-cm-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "55121e763ea50cc895ea30b27b38d97ca11646cf223f7d67f4f95166dd1839fb",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:40:48.962Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t11",
@@ -1487,7 +1647,19 @@
       "variant": "t11",
       "legacyKey": "draft/121-pe-oral-2026-12#11",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/11",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-10T22:46:00.000Z",
+      "planSlot": "x-pc-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "92bfe273a0168afac6d1df6f8f6cac807246f5012c1f461cc6bff9d44b6fa365",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:41:18.332Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t12",
@@ -1497,7 +1669,19 @@
       "variant": "t12",
       "legacyKey": "draft/121-pe-oral-2026-12#12",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/12",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-12T03:24:00.000Z",
+      "planSlot": "x-cm-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "56f340421b36aeaa7b4002989da0e5fcfcbce9a390da5ad1e61db57106af3334",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:42:07.687Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t13",
@@ -1507,7 +1691,19 @@
       "variant": "t13",
       "legacyKey": "draft/121-pe-oral-2026-12#13",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/13",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-13T10:52:00.000Z",
+      "planSlot": "x-pc-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "1988d94446ac07094498f39a74ab43afa6de89871429d52d95e049eb37043a46",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:45:49.747Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     },
     {
       "id": "pe-construction/pe-oral12/x.post.t14",
@@ -1517,7 +1713,19 @@
       "variant": "t14",
       "legacyKey": "draft/121-pe-oral-2026-12#14",
       "copy": "content/sns/x/draft/121-pe-oral-2026-12/tweets.md#tweet/14",
-      "status": "draft"
+      "status": "scheduled",
+      "publishAt": "2027-01-13T22:33:00.000Z",
+      "planSlot": "x-cm-oral-2026",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-26T08:38:19.535Z",
+        "contentSha256": "82f075d88bd5652f6b7d012ee7738e0d334403a37fd1a68c7a9841cd9056fe9b",
+        "scope": "x-plan:2027-01-pe-oral.json"
+      },
+      "times": {
+        "scheduled": "2026-12-26T08:46:15.643Z",
+        "queueVerified": "2026-12-26T08:58:40.352Z"
+      }
     }
   ]
 }

@@ -1,0 +1,202 @@
+[
+  {
+    "n": 1,
+    "exam": "civil-1",
+    "type": "論点解説",
+    "funnel": "site",
+    "topic": "傾斜地盤の段切り",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-embankment/article.mdx",
+    "fact": "勾配が1:4より急な場合は段切り"
+  },
+  {
+    "n": 2,
+    "exam": "civil-1",
+    "type": "論点解説",
+    "funnel": "linkless",
+    "topic": "土留めの盤ぶくれ",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-earth-retaining-cofferdam/article.mdx",
+    "fact": "難透水層を被圧地下水が押し上げる"
+  },
+  {
+    "n": 3,
+    "exam": "civil-1",
+    "type": "数字",
+    "funnel": "site",
+    "topic": "打上り速度と側圧",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-concrete-placement/article.mdx",
+    "fact": "打上り速度は30分につき1〜1.5m上限"
+  },
+  {
+    "n": 4,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "site",
+    "topic": "鉄筋継手の千鳥配置",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-rebar-formwork/article.mdx",
+    "fact": "1/2以上を同一断面で継がない"
+  },
+  {
+    "n": 5,
+    "exam": "civil-1",
+    "type": "ハウツー",
+    "funnel": "linkless",
+    "topic": "堤防の締固め方向",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-river-works/article.mdx",
+    "fact": "堤防法線に平行な方向に締固め"
+  },
+  {
+    "n": 6,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "site",
+    "topic": "抑制工と抑止工の順",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-sabo-landslide/article.mdx",
+    "fact": "抑制工を先に施工し抑止工"
+  },
+  {
+    "n": 7,
+    "exam": "civil-1",
+    "type": "数字",
+    "funnel": "linkless",
+    "topic": "交通開放50度以下",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-asphalt-concrete-pavement/article.mdx",
+    "fact": "表面温度がおおむね50℃以下"
+  },
+  {
+    "n": 8,
+    "exam": "civil-1",
+    "type": "要点圧縮",
+    "funnel": "site",
+    "topic": "コンソリとカーテン",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-dam-construction/article.mdx",
+    "fact": "弱部の補強と遮水性改良の違い"
+  },
+  {
+    "n": 9,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "linkless",
+    "topic": "ベンチカットの長さ",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-tunnel-natm/article.mdx",
+    "fact": "地山が不良なほどベンチ長を短く"
+  },
+  {
+    "n": 10,
+    "exam": "civil-1",
+    "type": "ハウツー",
+    "funnel": "site",
+    "topic": "高力ボルトはナット",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-steel-structures/article.mdx",
+    "fact": "軸力導入はナットを回すのが原則"
+  },
+  {
+    "n": 11,
+    "exam": "civil-1",
+    "type": "キーワード解説",
+    "funnel": "linkless",
+    "topic": "管きょの接合4方式",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-water-sewer/article.mdx",
+    "fact": "水位・頂部・中心・底をそろえる"
+  },
+  {
+    "n": 12,
+    "exam": "civil-1",
+    "type": "論点解説",
+    "funnel": "site",
+    "topic": "労基法の解雇制限",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-labor-standards/article.mdx",
+    "fact": "休業期間とその後30日間は解雇不可"
+  },
+  {
+    "n": 13,
+    "exam": "civil-1",
+    "type": "数字",
+    "funnel": "site",
+    "topic": "計画の届出の3系統",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-safety-industrial-safety-law/article.mdx",
+    "fact": "大臣30日・署長14日・設置届30日前"
+  },
+  {
+    "n": 14,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "site",
+    "topic": "軽微な工事の判定",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-construction-business/article.mdx",
+    "fact": "支給材料の価格・運送賃を加える"
+  },
+  {
+    "n": 15,
+    "exam": "civil-1",
+    "type": "ハウツー",
+    "funnel": "linkless",
+    "topic": "特定建設作業の届出",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-noise-vibration-regulation/article.mdx",
+    "fact": "元請が7日前までに市町村長へ"
+  },
+  {
+    "n": 16,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "site",
+    "topic": "バーチャートの短所",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-schedule-charts/article.mdx",
+    "fact": "工期に影響する作業が不明確"
+  },
+  {
+    "n": 17,
+    "exam": "civil-1",
+    "type": "引っかけ",
+    "funnel": "linkless",
+    "topic": "つり足場はすき間なし",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx",
+    "fact": "つり足場はすき間がないように"
+  },
+  {
+    "n": 18,
+    "exam": "civil-1",
+    "type": "リフレーム",
+    "funnel": "site",
+    "topic": "管理図の目的",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-control-chart/article.mdx",
+    "fact": "規格値でなく工程の安定を判定"
+  },
+  {
+    "n": 19,
+    "exam": "civil-1",
+    "type": "数字",
+    "funnel": "site",
+    "topic": "マニフェストの90日",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-waste-disposal-manifest/article.mdx",
+    "fact": "90日・最終処分180日以内"
+  },
+  {
+    "n": 20,
+    "exam": "civil-1",
+    "type": "論点解説",
+    "funnel": "linkless",
+    "topic": "鉛直軸誤差は消えない",
+    "fixedDate": null,
+    "source": "content/site/civil-construction-1/textbook-distance-angle/article.mdx",
+    "fact": "鉛直軸誤差は対回観測で消えない"
+  }
+]

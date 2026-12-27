@@ -34,6 +34,8 @@ const READING_DICT = {
   '導関数': 'どうかんすう',
   // 辞書なしだと VOICEVOX が「はがねこうぞう」と読む（2026-12-26 に audio_query で確認）
   '鋼構造': 'こうこうぞう',
+  // 辞書なしだと「ははすう」と読む（2026-12-26 に audio_query で確認）
+  '母数': 'ぼすう',
   // 略語・アルファベット
   'KYT': 'けーわいてぃー',
   'BCP': 'びーしーぴー',
@@ -70,6 +72,15 @@ function readExamNotation(text) {
     });
 }
 
+// VOICEVOX は文章の「一行」を「イッコウ」、「行」を「クダリ」、「一言」を「イチゲン」と読む（2026-12-26 に audio_query で確認）。
+// 「統一行動」「一言一句」のような別の語と、「その行為」の「行」は変えない
+function readLineAndWord(text) {
+  return text
+    .replace(/(?<![統同単])一行(?![為動政使])/g, 'いちぎょう')
+    .replace(/(?<=その|この|どの|詰まる)行(?=[がをはにのもで、。])/g, 'ぎょう')
+    .replace(/一言(?!一句)/g, 'ひとこと');
+}
+
 /**
  * テキストに読み辞書を適用してひらがな化する。
  * @param {string} text
@@ -80,5 +91,5 @@ export function applyReadingDict(text) {
   for (const [from, to] of Object.entries(READING_DICT).sort(([a], [b]) => b.length - a.length)) {
     result = result.replaceAll(from, to);
   }
-  return readExamNotation(result);
+  return readExamNotation(readLineAndWord(result));
 }

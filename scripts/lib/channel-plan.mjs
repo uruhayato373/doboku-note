@@ -18,8 +18,9 @@ export function loadXCampaigns(root) {
   return readdirSync(dir).filter((f) => f.endsWith('.json')).sort().map((file) => ({ file, ...readJson(root, `${X_ROOT}/campaigns/${file}`) }));
 }
 
-/** 1級と 2級にまたがる投稿は、どちらの枠にも入れてよい */
-function examMatches(postExam, slotExam) {
+/** 資格 id が同じなら合う（surveyor の別名はまとまりの surveying へ行く）。1級と 2級にまたがる投稿は、どちらの枠にも入れてよい */
+export function examMatches(postExam, slotExam) {
+  if (postExam === slotExam) return true;
   const exam = EXAM_ALIAS[postExam] ?? postExam;
   return exam === slotExam || (exam === 'civil-construction-1-2' && slotExam.startsWith('civil-construction-'));
 }

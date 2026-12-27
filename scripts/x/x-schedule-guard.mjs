@@ -19,8 +19,7 @@
  *
  * Usage:
  *   node scripts/x/x-schedule-guard.mjs               # SSOT 内のみ（高速・Playwright不要）
- *   node scripts/x/x-schedule-guard.mjs --queue       # X 実キューとも突合（要ログイン済プロファイル）
- *   node scripts/x/x-schedule-guard.mjs --queue --headed # 投稿時と同じ表示ありChromeで検査
+ *   node scripts/x/x-schedule-guard.mjs --queue       # X 実キューとも突合（要ログイン済プロファイル・Chrome の画面が開く）
  *   node scripts/x/x-schedule-guard.mjs --max-per-day 2
  *   node scripts/x/x-schedule-guard.mjs --dup 0.55    # near-dup BLOCK しきい値（既定 0.62）
  *   npm run x-schedule-guard
@@ -154,9 +153,9 @@ for (const [u, c] of Object.entries(urlCount)) {
 
 // 6. X 実キュー突合（--queue）-----------------------------------------------
 if (WITH_QUEUE) {
-  console.log(`📡 X 予約キューをダンプ中（Playwright, ${ARGV.includes('--headed') ? 'headed' : 'headless'}）...`);
+  console.log(`📡 X 予約キューをダンプ中（Playwright・画面を出す）...`);
   try {
-    const snapshot = await readScheduledQueue({ root: ROOT, headless: !ARGV.includes('--headed') });
+    const snapshot = await readScheduledQueue({ root: ROOT });
     const snippets = new Set(snapshot.rows.flatMap(r => r.text.split("\n").map(s => s.trim()).filter(Boolean)));
     console.log(`   キュー取得: ${snippets.size} 行`);
     // 未投入(scheduled)のみ照合。queued は既にキュー投入済＝在って当然なので除外（後日 run の二重誤検出回避）。

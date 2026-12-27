@@ -44,8 +44,6 @@ except Exception:
     pass
 os.execv("/bin/bash", ["/bin/bash"] + sys.argv[1:])' "$0" "$@"
 fi
-# X was resumed on 2026-11-12 (DN-1159), so the SessionStart x-sync runs again. Instagram stays on hold
-# but has no SessionStart check. To hold SNS again, export DOBOKU_SNS_PAUSED=1 here.
 
 REPO="${DOBOKU_WEEKLY_REPO:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
 REPO="$(cd "$REPO" && pwd -P)"

@@ -1,0 +1,22 @@
+[
+ {
+  "n": 1,
+  "exam": "pe-comprehensive-management",
+  "type": "不合格者向けの案内",
+  "funnel": "site",
+  "topic": "直す所を三つに分ける",
+  "fixedDate": "2027-03-14",
+  "source": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx",
+  "fact": "学習の進め方の案内"
+ },
+ {
+  "n": 2,
+  "exam": "pe-comprehensive-management",
+  "type": "期日案内",
+  "funnel": "site",
+  "topic": "申込書の請求の開始",
+  "fixedDate": "2027-03-24",
+  "source": "config/exam-calendar.json",
+  "fact": "請求 03-24 から・郵送 4/15・WEB 4/14 17:00"
+ }
+]

@@ -4,7 +4,7 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **105**（更新: 2026-12-26）
+パック数: **106**（更新: 2026-12-26）
 
 ## 1級土木施工管理技士（26）
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|
 | `c1-after-ichiji-niji-junbi` | 1級土木｜第一次検定のあとにやる二次の準備 | 第一次検定のあと、第二次検定の準備を何から始めればよいか分からず、参考書を読み進めて書く材料が決まらない | roadmap | 公開 | 台本/構成 | `civil-1-niji-marugoto-pack` |
 | `c1-enshu-insatsu-tsukaikata` | 1級土木 一次｜無料演習と印刷する練習用紙の使い方 | 画面で解くと流し読みになりがちで、紙に書いて試す用意に手間がかかる | howto | 予約 | 台本/構成 | `site-article` |
-| `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | レビュー | 台本/構成 | `civil-1-ichiji-pack` |
+| `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-pack` |
 | `c1-ichiji-quiz-houki` | 1級土木 第一次検定｜法規の一問一答20問（聞き流し） | 法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-juken-junjo-2027` | 1級土木｜2027 年度の受検の順序 | 2027 年度に1級土木を受けたいが、申込・第一次検定・第二次検定の時期と、それに合わせて何をどの順で準備すればよいか分からない | roadmap | 公開 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-keiken-anzen-kakikata` | 1級土木 経験記述｜安全管理の書き方 | 経験記述で安全管理が出たとき、危険予知活動や安全パトロールしか浮かばず、何を課題にして書けばよいか分からない | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
@@ -80,7 +80,7 @@
 | `pe-environment-shutsudai-yomikata` | 建設部門 建設環境｜出題の読み方 | 建設環境の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、題材が幅広い中で数の指定や除外の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-environment-magazine` |
 | `pe-fugoukaku-toan` | 技術士建設部門 不合格の答案はどこで落ちるか — 評価項目に照らして点検する | 筆記試験の答案がどこで点を落としたのか分からず、来年度の学習をどこから直せばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-geotechnical-shutsudai-yomikata` | 建設部門 土質及び基礎｜出題の読み方 | 土質及び基礎の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、数や図の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-geotechnical-magazine` |
-| `pe-goukaku-taikenki-80` | 公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか | 周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない | roadmap | レビュー | 台本/構成 | `site-article` |
+| `pe-goukaku-taikenki-80` | 公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか | 周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない | roadmap | 予約 | 台本/構成 | `site-article` |
 | `pe-gyoumu-shousai-720` | 建設部門｜業務内容の詳細 720 字の組み立て | 業務内容の詳細720字に何を書き、字数をどう配分すればよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-hissu1-jikan-haibun` | 建設部門 必須Ⅰ｜時間配分 | 必須Ⅰの2時間で、読解・構成・記述・見直しに何分ずつ使えばよいか決められず、書き切れるか不安 | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-hissu1-konkyo-tsumikata` | 建設部門 必須Ⅰ｜答案の組み立て — (2)の解決策に根拠を積む | 必須Ⅰの(2)で解決策の名前は浮かぶのに、なぜ効くのかを支える材料を何から集めて答案のどこに置けばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
@@ -92,7 +92,7 @@
 | `pe-kojutsu-fukabori` | 技術士建設部門の口頭対策 — 深掘りの質問に事実で答える | 業務経歴の説明はできても、なぜそう判断したのかなどの深掘りに、事実ではなく一般論や言い訳で答えてしまう | howto | 公開 | 台本/構成 | `pe-construction-oral-guide` |
 | `pe-kojutsu-kaitei-competency` | 建設部門 口頭｜改訂コンピテンシーで変わる質問 | コンピテンシー改訂で何が変わり、口頭試験の質問にどう影響するのか分からない | exam-point | 公開 | 台本/構成 | `pe-construction-oral-guide` |
 | `pe-kojutsu-keireki` | 技術士建設部門の口頭対策 — 業務経歴とコンピテンシーを結ぶ | 業務経歴は説明できても、自分の判断と成果をコンピテンシーにつなげて語れない | howto | 公開 | 台本/構成 | `pe-construction-oral-guide` |
-| `pe-river-coast-shutsudai-yomikata` | 建設部門 河川、砂防及び海岸・海洋｜出題の読み方 | 河川、砂防及び海岸・海洋の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、河川・ダム・砂防・海岸のどこに気を付けて問題文を読めばよいか分からない | howto | レビュー | 台本/構成 | `pe-construction-river-coast-magazine` |
+| `pe-river-coast-shutsudai-yomikata` | 建設部門 河川、砂防及び海岸・海洋｜出題の読み方 | 河川、砂防及び海岸・海洋の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、河川・ダム・砂防・海岸のどこに気を付けて問題文を読めばよいか分からない | howto | 予約 | 台本/構成 | `pe-construction-river-coast-magazine` |
 | `pe-road-shutsudai-yomikata` | 建設部門 道路｜出題の読み方 | 道路の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、どこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-road-magazine` |
 | `pe-tunnel-shutsudai-yomikata` | 建設部門 トンネル｜出題の読み方 | トンネルの過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、山岳・開削・シールドの条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-tunnel-magazine` |
 | `pe-urban-planning-shutsudai-yomikata` | 建設部門 都市及び地方計画｜出題の読み方 | 都市及び地方計画の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、制度の説明と課題の抽出でどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-urban-planning-magazine` |
@@ -149,14 +149,15 @@
 | `shunin-shouronbun-kousei` | 主任技士 小論文の答案構成 — 項目と行数から骨子を作る | 技術的な文章を書き慣れておらず、1,000字前後の答案構成が組めない | howto | 停止 | 台本/構成 | `cce-essay-mokuji` |
 | `shunin-theme-tachiba-erabi` | 主任技士 小論文｜テーマの傾向と立場の選び方 | 小論文は選択式のテーマが多いのに、どの系統を準備し、どの立場の経験で書くか決められない | roadmap | 公開 | 台本/構成 | `cce-marugoto-pack` |
 
-## コンクリート診断士（1）
+## コンクリート診断士（2）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
+| `cd-goukaku-go-shunin-shindanshi` | コンクリートの合格発表のあと｜次は主任技士か診断士か（講習の締切は2月1日） | 次に主任技士と診断士のどちらへ進むか、いつまでに何を申し込むかが分からない | roadmap | レビュー | 台本/構成 | `site-article` |
 | `cd-mondai-b-kakikata` | 診断士｜問題Bの書き方 — 変状から対策まで一本道で組む | 劣化した構造物の写真を前に、変状から原因、調査、対策へどうつなげて書けばよいか分からず、手が止まる | howto | 公開 | 台本/構成 | `cd-marugoto-pack` |
 
 ## 測量士補（1）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
-| `as-kakudo-gosa-ichizure` | 測量士補 角度の誤差は何mm｜秒に直してから計算する | 角度の誤差2分30秒を、位置のずれ何mmにするかで、秒への直し方と単位を取り違える | howto | レビュー | 台本/構成 | `assistant-surveyor-tekeisan-48` |
+| `as-kakudo-gosa-ichizure` | 測量士補 角度の誤差は何mm｜秒に直してから計算する | 角度の誤差2分30秒を、位置のずれ何mmにするかで、秒への直し方と単位を取り違える | howto | 予約 | 台本/構成 | `assistant-surveyor-tekeisan-48` |
