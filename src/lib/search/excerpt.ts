@@ -12,7 +12,7 @@ const HAS_TEXT = /(?:^|>)[^<]*[\p{L}\p{N}]/u;
 export function trimExcerpt(html: string): string {
   let s = html.replace(CLOSING, '');
   const cut = s.replace(SYMBOL, '');
-  if (cut !== s) s = /[\s]$/u.test(s.slice(0, s.length - cut.length)) ? cut : cut.replace(TAIL, '');
+  if (cut !== s) s = /[\s]$/u.test(s.slice(0, s.length - cut.length)) ? cut : cut.replace(TAIL, '').replace(SYMBOL, '');
   // 全部が記号だった・一致した語まで消えるときは元のまま返す
   return HAS_TEXT.test(s) ? s : html;
 }
