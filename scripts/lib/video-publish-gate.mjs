@@ -29,9 +29,9 @@ export function supersededRetirement(publications, oldId, policy) {
   return { ok: problems.length === 0, problems, pub: old, revision: revision?.id ?? null };
 }
 
-/** 年間の枠に入っているか。これからの公開日時があればその日で、在庫なら計画の目標日で見る */
+/** 年間の枠に入っているか。公開日は計画では目安なので、実際の日を枠の時期と比べない（出す日は運営者が決める・2026-12-27） */
 export function planProblems(root, pub) {
-  return slotProblems(readDataset(root, 'config.channel-annual-plan'), pub, Date.parse(pub.publishAt) > Date.now() ? jstDayOf(pub.publishAt) : null).problems;
+  return slotProblems(readDataset(root, 'config.channel-annual-plan'), pub).problems;
 }
 
 /** 公開行の承認を今の予約経路が受け付けるか。方針の承認は YouTube の通常動画と初回のショート（2026-11-12 から） */
@@ -149,6 +149,8 @@ export function evaluateGate(facts, policy, now = Date.now(), { stock = false } 
   add('導線の検査', facts.funnelOk, facts.funnelDetail);
   add('音声', facts.audioProblems?.length === 0, facts.audioProblems?.join(' / '));
   // 在庫は公開日時をまだ持たない。予約の直前にもう一度この関門を通す
+  // 運営者が出すと決めていない作品は、どの経路から来ても承認しない（2026-12-27）
+  if (!stock) add('出すと決めた作品', facts.released, facts.released ? '' : '台帳 config.video-auto-publish の release.packs に無い（保管のまま）');
   if (!stock) add('公開までの猶予', Date.parse(facts.pub?.publishAt) > now + policy.minLeadHours * 3_600_000, facts.pub?.publishAt ?? '公開日時なし');
   return { ok: checks.every((c) => c.ok), checks };
 }

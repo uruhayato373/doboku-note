@@ -93,12 +93,20 @@ test('枠の本数の超過・枠なしの行・時期の外・資格違いを�
 test('週の上限は改訂版も数え、山場の週だけ増やす', () => {
   const bigSlot = { ...slot, count: 9 };
   const week = (days) => days.map((d, i) => ({ ...row, id: `r${i}`, start: '2026-11-16', ready: '2026-11-16', target: d }));
-  assert.match(audit({ plan: { cycle, slots: [bigSlot], entries: week(['2026-11-17', '2026-11-19', '2026-11-20']) } }).errors.join(), /週の上限の超過: 2026-11-16 の週 3 本/);
+  // 計画の公開日は目安。重なっただけなら要対応で、公開・予約した本数が超えたら違反（2026-12-27）
+  const planned = { plan: { cycle, slots: [bigSlot], entries: week(['2026-11-17', '2026-11-19', '2026-11-20']) } };
+  assert.deepEqual(audit(planned).errors, []);
+  assert.match(audit(planned).warnings.join(), /週の上限の超過: 2026-11-16 の週 3 本/);
+  const booked = (days) => {
+    const entries = week(days).map((e) => ({ ...e, publicationId: `q/${e.id}/youtube.longform` }));
+    return audit({ plan: { cycle, slots: [bigSlot], entries }, publications: entries.map((e) => ({ id: e.publicationId, exam: 'q', status: 'scheduled', publishAt: `${e.target}T03:15:00Z` })) });
+  };
+  assert.match(booked(['2026-11-17', '2026-11-19', '2026-11-20']).errors.join(), /週の上限の超過: 2026-11-16 の週 3 本/);
   assert.deepEqual(audit({ plan: { cycle, slots: [bigSlot], entries: week(['2026-12-08', '2026-12-09', '2026-12-10']) } }).errors, []);
   const base = { id: 'q/y/youtube.longform', exam: 'q', status: 'published', platform: { publishedAt: '2026-10-10T11:00:00Z' } };
   const revision = { id: `${base.id}.v2`, revisionOf: base.id, exam: 'q', status: 'scheduled', publishAt: '2026-11-18T11:30:00Z' };
   const old = { ...row, id: 'old', publicationId: base.id, slot: undefined, start: '2026-10-01', ready: '2026-10-02', target: '2026-10-03' };
-  assert.match(audit({ publications: [base], revisions: [revision], plan: { cycle, slots: [bigSlot], entries: [old, ...week(['2026-11-17', '2026-11-20'])] } }).errors.join(), /週の上限の超過/);
+  assert.match(audit({ publications: [base], revisions: [revision], plan: { cycle, slots: [bigSlot], entries: [old, ...week(['2026-11-17', '2026-11-20'])] } }).warnings.join(), /週の上限の超過/);
   assert.match(audit({ publications: [base], revisions: [revision], plan: { cycle, slots: [slot], entries: [row] } }).errors.join(), /計画にない改訂版/);
   assert.equal(mondayOf('2026-11-22'), '2026-11-16');
   assert.equal(weekLimit(cycle, '2026-11-30'), 2);
@@ -119,6 +127,16 @@ test('見直し日を過ぎたら要対応に出す。壁時計では違反に�
   const r = audit({}, '2027-02-06');
   assert.deepEqual(r.errors, []);
   assert.ok(r.warnings.some((w) => /見直し日/.test(w)));
+});
+test('計画の公開日は目安: 保管中は確認期限を過ぎても遅れに数えず、出した日が枠の時期の外でも違反にしない（2026-12-27）', () => {
+  const id = 'q/a/youtube.longform';
+  const entries = [{ ...row, publicationId: id }];
+  const run = (pub) => audit({ plan: { cycle, slots: [slot], entries }, publications: [{ id, exam: 'q', status: 'qa_passed', ...pub }] }, '2027-01-31');
+  assert.ok(run({}).warnings.some((w) => /確認期限の超過/.test(w)));
+  assert.ok(!run({ stocked: true }).warnings.some((w) => /確認期限の超過/.test(w)));
+  const late = run({ status: 'scheduled', publishAt: '2027-08-03T03:15:00Z' });
+  assert.ok(!late.errors.some((e) => /枠の時期の外/.test(e)));
+  assert.ok(late.warnings.some((w) => /枠の時期の外/.test(w)));
 });
 test('棚卸しは実体が消えた停止行を公開に数えず、未制作の企画も数える', () => {
   assert.equal(inventoryState({ status: 'stopped', platform: { privacy: 'public' } }), 'stopped');

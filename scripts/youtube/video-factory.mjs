@@ -23,8 +23,8 @@
  *   npm run video-factory -- retire-superseded --pub <旧通常動画の公開 ID>    改訂版が予約・公開へ進んだ旧行（まだ非公開）を方針で superseded として止める
  *   npm run video-factory -- unapprove --pack <exam>/<work>              予約へ進んでいない承認を外し、wire で日時を付け直せるようにする
  *   npm run video-factory -- produce --pack <exam>/<work>                採用・音声・動画・AI 台帳を続けて回す
- *   npm run video-factory -- finish --packs <a,b>                        音声照合・方針の承認・コミットを 1 本ずつ回す
- *   npm run video-factory -- schedule --packs <a,b>                      在庫へ空き枠を入れ、関門を通し直す
+ *   npm run video-factory -- finish --packs <a,b>                        音声照合・関門・コミットを 1 本ずつ回す（出すと決めた作品だけ承認まで。ほかは保管）
+ *   npm run video-factory -- schedule --packs <a,b>                      出すと決めた作品へ空き枠を入れ、関門を通し直す
  *   npm run video-factory -- publish --packs <a,b>                       台帳を develop へ出し、転送して予約を流す（要 R2 の環境変数）
  *   npm run video-factory -- cleanup --packs <a,b>                       予約済みの転送用ファイルを消す（要 R2 の環境変数）
  *
@@ -52,12 +52,13 @@ import { ensureVoicevox, readingOf } from '../lib/voicevox-engine.mjs';
 import { approvalState, reviewIsCurrent } from '../lib/media-review.mjs';
 import { recordYoutubeRevisionQa } from '../lib/registry-youtube-revision.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
-import { todayJst } from '../lib/jst-date.mjs';
+import { jstDayOf, todayJst } from '../lib/jst-date.mjs';
 import { applyReadingDict } from '../lib/sns-common/reading-dict.mjs';
 import { stagedRenderWorks } from '../lib/youtube-single-r2.mjs';
 import { assertCleanTree, dispatchAndWatch, pullRebaseResolvingManifest } from '../lib/publish-sync.mjs';
 import { audioProblems, evaluateGate, nextSlot, planProblems, readPolicy, readingRiskTokens, sceneSimilarity, speechSimilarity, supersededRetirement, tokenMisreads } from '../lib/video-publish-gate.mjs';
-import { slotProblems, weekLimit } from '../lib/youtube-longform-audit.mjs';
+import { weekLimit } from '../lib/youtube-longform-audit.mjs';
+import { mayRelease, releaseOf } from '../lib/video-stock.mjs';
 import { loadPlanAudit, loadScriptQueue } from '../lib/youtube-longform-plan.mjs';
 import { loadSiteRoutes, siteArticleUrl } from '../lib/site-links.mjs';
 import { adoptPlan, auditQueue, buildPlan, generatePlan, hydrateAdopted, ledgerVerdicts, nextStage, packDirOf, readPlan, qaInputDigest, qaState, preflightProblems, recordAudit, retryItems, summarize, unapprovedRow } from '../lib/video-factory.mjs';
@@ -103,6 +104,7 @@ function factsOf(reg, pack, reviews, mediaById, staged = null) {
     delivering: Boolean(pub.delivery?.uploadRequestedAt),
     pastPublishAt: Boolean(pub.publishAt) && Date.parse(pub.publishAt) < Date.now(),
     r2Staged: staged?.has(work) ?? false,
+    released: mayRelease(readPolicy(ROOT), pub),
     slotExpired: !pub.publishAt || Date.parse(pub.publishAt) - Date.now() < leadMs,
     pub: pub.id, status: pub.status, standard, plan: readPlan(ROOT, pack) ? summarize(readPlan(ROOT, pack)) : null,
     rendered: video?.provenance?.specSha256 === boardSha,
@@ -348,15 +350,17 @@ function wire() {
   const reg = loadRegistry(ROOT);
   const pub = targetPub(reg, exam, work);
   const future = reg.publications.filter((p) => p.channel === 'youtube' && p.publishAt && p.status !== 'stopped' && p.id !== pub?.id && Date.parse(p.publishAt) > Date.now());
-  // 空き枠は年間計画の週の上限を守り、計画の目標日より前に置かない。前倒しの期間（cycle.frontLoad）は目標日を待たない
+  // 出すと決めていない作品は保管のまま。公開日時を付けない（改訂版は公開済みの動画の差し替えで、承認の関門が止める）
+  const decided = releaseOf(policy, pack);
+  if (args['publish-at'] && !decided) throw new Error(`${pack}: 出すと決めた作品ではない。台帳 config.video-auto-publish の release.packs に書いてから日時を付ける`);
+  const stock = args.stock || (!decided && !pub?.revisionOf);
+  // 空き枠は年間計画の週の上限を守る。計画の公開日は目安で、待つ日は運営者が決めた notBefore だけ
   const plan = readDataset(ROOT, 'config.channel-annual-plan');
-  const target = pub ? slotProblems(plan, pub).entry?.target ?? null : null;
-  // 前倒しの期間の中か、これから始まる（今日より後に終わる）なら目標日を待たない。始まる前日に 2027 年の目標日へ置いた（2026-11-12）
   const frontLoadAhead = Boolean(plan.cycle.frontLoad && todayJst() <= plan.cycle.frontLoad.to);
   // 付けてあった日時は残す。ただし前倒しの間は、承認の前の行の日時を空き枠から付け直す（目標日に置いた日時が期間の中に残った・2026-11-12）
-  const keep = Date.parse(pub?.publishAt) > Date.now() && !frontLoadAhead;
+  const keep = Date.parse(pub?.publishAt) > Date.now() && !frontLoadAhead && !(decided?.notBefore && jstDayOf(pub.publishAt) < decided.notBefore);
   const publishAt = args['publish-at'] ?? (keep ? pub.publishAt : nextSlot(future.filter((p) => p.format === 'longform').map((p) => p.publishAt), policy.slot, Date.now(), {
-    weekLimit: (monday) => weekLimit(plan.cycle, monday), notBefore: frontLoadAhead ? null : target,
+    weekLimit: (monday) => weekLimit(plan.cycle, monday), notBefore: decided?.notBefore ?? null,
     leadHours: policy.minLeadHours, allTaken: future.map((p) => p.publishAt), dayTotal: policy.maxPublishPerDay,
   }));
   if (pub?.revisionOf) {
@@ -375,13 +379,13 @@ function wire() {
   writeFileSync(file, `${JSON.stringify({
     ...release, channel: { id: channel.id, title: channel.title },
     longform: {
-      ...release.longform, categoryId: release.longform.categoryId ?? '27', publishAt: args.stock ? undefined : publishAt,
+      ...release.longform, categoryId: release.longform.categoryId ?? '27', publishAt: stock ? undefined : publishAt,
       r2Key: `video/render/${work}/video.mp4`, thumbnailR2Key: `video/render/${work}/img/00-cover.png`,
       sha256: mediaById.get(pub.media.video).sha256, thumbnailSha256: mediaById.get(pub.media.cover).sha256,
     },
   }, null, 2)}\n`);
-  upsertPublications(ROOT, 'youtube', exam, [{ ...stripRow(pub), copy: `${packDirOf(pack)}/youtube.json#longform`, publishAt: args.stock ? undefined : publishAt }]);
-  console.log(JSON.stringify({ pub: pub.id, publishAt: args.stock ? null : publishAt }));
+  upsertPublications(ROOT, 'youtube', exam, [{ ...stripRow(pub), copy: `${packDirOf(pack)}/youtube.json#longform`, publishAt: stock ? undefined : publishAt }]);
+  console.log(JSON.stringify({ pub: pub.id, publishAt: stock ? null : publishAt }));
 }
 
 /** 改訂版は予定だけを変える。文面と素材は同じなので、下書きへ戻った行に同じ QA を記録し直す */
@@ -421,7 +425,7 @@ function gateFacts(pack) {
   return {
     policy, reg, mediaById,
     facts: {
-      pub, planProblems: planProblems(ROOT, pub), standard: facts.standard, aiBlocked, renderVerified: verify.status === 0, qa: reg.works.find((w) => w.id === work && w.exam === exam)?.qa, qaStale: facts.qa === 'stale',
+      pub, released: mayRelease(policy, pub), planProblems: planProblems(ROOT, pub), standard: facts.standard, aiBlocked, renderVerified: verify.status === 0, qa: reg.works.find((w) => w.id === work && w.exam === exam)?.qa, qaStale: facts.qa === 'stale',
       review: facts.review, funnelOk: funnel.status === 0, funnelDetail: funnel.status === 0 ? '' : (funnel.stderr || funnel.stdout).trim().split('\n').slice(0, 3).join(' / '),
       audioProblems: audioProblems(readAudio().checks[pub.id], video?.sha256, policy),
     },
@@ -498,14 +502,15 @@ async function produce() {
 function finish() {
   const rows = [];
   for (const pack of requirePacks()) {
-    // 在庫は関門を検査するだけで承認を書かない。日時を決める予約のときに auto-approve する
-    const steps = [['audio-check', '--pack', pack], args.stock ? ['gate', '--pack', pack, '--stock'] : ['auto-approve', '--pack', pack], ['commit', '--pack', pack]];
+    // 保管（出すと決めていない作品）は関門を検査するだけで承認を書かない。日時を決める予約のときに auto-approve する
+    const stock = args.stock || !releaseOf(readPolicy(ROOT), pack);
+    const steps = [['audio-check', '--pack', pack], stock ? ['gate', '--pack', pack, '--stock'] : ['auto-approve', '--pack', pack], ['commit', '--pack', pack]];
     let failed = null;
     for (const step of steps) {
       const r = self(...step);
       if (r.status !== 0) { failed = `${step[0]}: ${(r.stderr || r.stdout).trim().slice(0, 1000)}`; break; }
     }
-    rows.push({ pack, ok: !failed, ...(failed ? { failed } : {}) });
+    rows.push({ pack, ok: !failed, stock, ...(failed ? { failed } : {}) });
   }
   console.log(JSON.stringify(rows, null, 2));
 }

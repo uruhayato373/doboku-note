@@ -4,7 +4,7 @@ title: 動画の量産工程（通常動画・ショート）
 
 # 通常動画の量産工程
 
-動画パックの台本ができたあと、画像・動画・確認・関門・予約までを同じ手順で回す。入口は `npm run video-factory`、まとめて回すときは Workflow `video-factory`。通常動画は関門を通れば人の承認なしで予約する（運営者の判断 2026-11-05・`config/video-auto-publish.json`）。`stop` は運営者だけ。
+動画パックの台本ができたあと、画像・動画・確認・関門・予約までを同じ手順で回す。入口は `npm run video-factory`、まとめて回すときは Workflow `video-factory`。完成した通常動画は**保管で止める**。予約するのは運営者が出すと決めた作品（`config/video-auto-publish.json` の `release.packs`）だけで、その作品は関門を通れば方針で承認する（運営者の判断 2026-12-27・2026-11-05）。`stop` は運営者だけ。
 
 ## 今どの工程か
 
@@ -19,7 +19,8 @@ title: 動画の量産工程（通常動画・ショート）
 | adopt | 全項目が ok なら採用する | スクリプト |
 | render | 音声・動画を作り、照合して台帳へ取り込む | スクリプト |
 | review | 画面と文面を確認して pass か fail を記録する | `video-review` |
-| ready-for-approval | 音声を照合し、関門を通ったら方針の承認を書く | スクリプト |
+| stock | 完成して保管中。運営者が出すと決めるまで何もしない | 運営者 |
+| ready-for-approval | 出すと決めた作品。音声を照合し、関門を通ったら方針の承認を書く | スクリプト |
 | 予約 | R2 へ転送し `youtube-single-publish.yml` で予約する | スクリプト |
 
 `unregistered` は台本はあるが台帳に公開行が無いパックで、`npm run registry -- import-video-pack --pack-dir <パック> --commit` で載せ、年間計画の行に `publicationId` を結ぶ。`publish-pending` は承認したが予約の段（`publish`）へ進んでいない行で、`publish` を回す。`slot-expired` は公開日時まで 24 時間を切った（または過ぎた）未予約の行で、`unapprove` で承認を外し、`wire` で日時を付け直してから関門・承認・予約をやり直す（承認しただけの行は棚卸しで予約済みに数えない・DN-1066）。`fix-script` は内容QAの不合格、`images-exhausted` は作り直しの上限、`generate-stalled` は同じ項目で画像が出ない試行が続いたもの、`review-failed` は画面確認の fail で、どれも人が見る。`status` は止まった項目の理由も出す。原稿を変えずにやり直すときは `plan --retry <項目 id|all>` で回数と理由を戻す。画像が出なかった試行は作り直しの回数に数えず、試した全項目で出なければ `generate` は exit 2（検査不成立）で止まる（生成の経路を確かめて同じコマンドを打ち直す・DN-1065）。
@@ -87,7 +88,16 @@ node --env-file=<.env.local> scripts/youtube/video-factory.mjs cleanup --packs <
 
 `finish` のコミットが `youtube-cover-handoff`（Drive のファイル ID が無い）で止まったら、採用した表紙のパスを 1 行ずつ書いた一覧を渡して `node scripts/storage/drive-vault-sync.mjs --group content-media --verify --deep --cloud --commit --paths-file <一覧>` を実行し、コミットし直す（2026-12-22）。
 
-在庫にするときは Workflow へ `stock: true` を渡す。関門を検査してコミットするところで止まり、承認も公開日時も書かない。予約するときに次を実行する。画面確認の判定は公開日時に左右されないので、やり直しは要らない。
+## 保管と、出すと決めた作品
+
+完成した通常動画は保管が標準（2026-12-27・運営者の決定）。Workflow と `finish` は関門を検査してコミットするところで止まり、承認も公開日時も書かない。判定は `scripts/lib/video-stock.mjs` だけが持ち、`wire`・`auto-approve`・`youtube-daily`・管理画面が同じものを見る。
+
+- 出す候補は週次レビューの「YouTube の成績と判断」に毎週並べる。推すか保管かの理由をエージェントが書き、出すと決めるのは運営者。
+- 運営者が決めたら、`release.packs` に `{ pack, decidedAt, notBefore, note }` を足す。`notBefore` はこの日より前に公開しない日（JST）で、`null` なら最初の空き枠に入る。運営者の言葉が無いまま足さない。公開されたら行を消す。
+- 年間計画の公開日（`target`）は目安。過ぎても予約せず、保管中の動画は遅れに数えない。出した日が枠の時期の外でも違反にしない（`check-youtube-plan` は要対応に出す）。週の上限は公開・予約した本数で止める。
+- 管理画面 `/sns/youtube/longform` は、画面確認と音声の照合が今の動画で合格したものを「保管中」と出す。
+
+出すと決めた作品は、次で予約する（`youtube-daily run` も同じ作品だけを進める）。画面確認の判定は公開日時に左右されないので、やり直しは要らない。
 
 ```bash
 node scripts/youtube/video-factory.mjs schedule --packs <a,b>
@@ -146,7 +156,7 @@ npm run shorts-factory -- restore --pack <資格>/<作品> --key <key>       # �
 
 ## 毎日の予約
 
-在庫を前倒しで出す（2026-11-12・運営者の決定）。通常動画は 1 日 2 本（12:15・20:30）、ショートは 1 日 2 本（7:30・17:30）、合わせて 1 日 4 本まで。時刻と本数は `config/video-auto-publish.json`（`slot`・`shorts`・`maxPublishPerDay`）、前倒しの期間は `config/channel-annual-plan.json` の `cycle.frontLoad`（この間は枠の時期を問わず、週の上限を `weeklyMax` にする）。
+通常動画は出すと決めた作品（`release.packs`）だけを出す（2026-12-27・運営者の決定。2026-11-12 からの「在庫を前倒しで全部出す」は終了）。通常動画は 1 日 2 本（12:15・20:30）、ショートは 1 日 2 本（7:30・17:30）、合わせて 1 日 4 本まで。時刻と本数は `config/video-auto-publish.json`（`slot`・`shorts`・`maxPublishPerDay`）、前倒しの期間は `config/channel-annual-plan.json` の `cycle.frontLoad`（この間は枠の時期を問わず、週の上限を `weeklyMax` にする）。
 
 ```bash
 npm run youtube-daily -- queue   # 今日の作業（通常動画・ショートの候補、関連動画の設定待ち、予約待ち）。書かない
@@ -154,7 +164,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 ```
 
 - 毎晩、親の 20:30 の公開の後に回す。先に `queue` の `needRelated` を Studio で設定し（ショートの編集画面の「関連動画」で親を選んで保存し、画面を読み直して親が出ていることを確かめる）、`npm run registry -- record-related --pub … --video-id <親の動画 ID>` で記録してから `run` を流す。
-- 投稿（アップロード）の本数に 1 日の上限は置かない（2026-11-11 の決定・DN-1433。アップロードは別枠の 100 本/日）。`uploadPriority: longform`（2026-11-12 の決定）の間は、在庫の通常動画を全部投稿して先の日付の予約を早く埋める（公開は 1 日 2 本のまま）。ショートの在庫がある作品の通常動画を先に出す。
+- 投稿（アップロード）の本数に 1 日の上限は置かない（2026-11-11 の決定・DN-1433。アップロードは別枠の 100 本/日）。`uploadPriority: longform`（2026-11-12 の決定）の間は、出すと決めた通常動画を全部投稿して先の日付の予約を早く埋める（公開は 1 日 2 本のまま）。ショートの在庫がある作品の通常動画を先に出す。
 - ショートの公開は親の公開の 10 時間後以降の枠（`SHORT_AFTER_PARENT_HOURS`）。親が公開されてから、その夜の実行で関連動画を設定して予約できる間を空ける。
 - `run` は develop へ commit・push する。他のセッションと作業ツリーを共有しない専用の worktree で回す（未コミットの変更があると止まる）。
 - `expired` は関連動画を設定できないまま公開日時を過ぎた投稿済み（uploaded_private）のショート。`run` が空き枠（親の公開の 10 時間後以降）へ付け直し、方針の承認（公開日時は承認の digest に入る）も書き直す。投稿したときの日時は行の `uploadedPublishAt` に残り、予約の段は実行記録とその日時で照合する。手で打つなら `npm run registry -- retime-short --pub <ID> [--publish-at <日時>] [--commit]`（dry-run が既定・運営者の承認の行は止まる）。付け直した後は、関連動画が未記録なら Studio で設定して `record-related`、記録済みなら次の `run` が予約する（DN-1354）。
@@ -165,7 +175,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 ## 罠
 
 - 会社の Windows PC では画像の工程が通らない（2026-11-10）。参照画像は Drive の `制作物/コンテンツ/` にあり、Google ドライブのアプリが起動していないと `plan` が「参照画像が無い」で止まる。Codex はプロキシを越えて届くが、`~/.codex/config.toml` の既定のモデル（`gpt-6.1-sol`）は ChatGPT アカウントでは使えず、画像が出ない（`generate` は回数を使わず exit 2）。会社 PC は台本・QA・台帳まで、画像から先は Mac で回す。
-- `wire` の空き枠は年間計画の週の上限を守り、計画の目標日より前に置かない。在庫を前倒しするときは `cycle.frontLoad` に期間を書く（この間は目標日を待たない・2026-11-06、2026-11-12）。
+- `wire` の空き枠は年間計画の週の上限を守る。計画の目標日は待たず、待つのは `release.packs` の `notBefore` だけ（2026-12-27）。在庫を前倒しするときは `cycle.frontLoad` に期間を書く（この間は目標日を待たない・2026-11-06、2026-11-12）。
 
 - 予約の検査に要る `channel`・`r2Key`・`thumbnailR2Key` は `wire` が入れる。手で足さない（2026-11-05）。
 - 予約後に概要欄を直すと digest が変わり、承認が無効になる。承認の前に関門で導線を見る（2026-11-05）。

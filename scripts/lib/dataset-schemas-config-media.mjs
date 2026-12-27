@@ -1572,6 +1572,15 @@ export const ConfigVideoAutoPublish = z.object({
   }).strict(),
   maxPublishPerDay: z.number().int().positive().describe('通常動画とショートを合わせた 1 日の公開の上限'),
   hold: z.array(z.object({ pack: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/), reason: z.string().min(1), card: z.string().regex(/^DN-\d{4}$/) }).strict()).describe('毎日の予約で出さない作品（直すまでの保留）。直したら行を消す'),
+  release: z.object({
+    decidedBy: z.string().min(1),
+    packs: z.array(z.object({
+      pack: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/),
+      decidedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).describe('運営者が出すと決めた日（JST）'),
+      notBefore: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable().describe('この日より前に公開しない（JST）。null は最初の空き枠'),
+      note: z.string().min(1).describe('運営者の言葉か、出す理由'),
+    }).strict()).superRefine(uniqueBy((r) => r.pack, '出すと決めた作品')),
+  }).strict().describe('運営者が出すと決めた通常動画。ここに無い完成品は保管のまま予約しない（scripts/lib/video-stock.mjs）。公開されたら行を消す'),
   uploadPriority: z.enum(['longform', 'balanced']).describe('投稿の割当の配り方。longform＝在庫の通常動画が尽きるまで割当を全部通常動画に使う（先の日付の予約を早く埋める・2026-11-12 運営者の決定）、balanced＝通常動画は 1 日 slot.maxPerDay 本まで'),
   retireSuperseded: z.object({
     enabled: z.boolean().describe('改訂版が予約・公開へ進んだ旧通常動画（まだ非公開）の行を、方針で superseded として止める（video-factory retire-superseded）'),
