@@ -8,6 +8,7 @@ import { checksRouting } from './review-wiring.mjs';
 import { parseBacklog, TODO_DIR } from './backlog-lib.mjs';
 import { selectBacklogVerification } from './backlog-verification.mjs';
 import { SEARCH_SECTION, searchSectionGaps } from './search-review-section.mjs';
+import { YOUTUBE_SECTION, youtubeSectionGaps } from './youtube-week-results.mjs';
 import { buildDnIndex, ISSUE_MAP_SECTION, issueMapRouting } from './issue-map.mjs';
 
 export function reviewReader(root, ref = null) {
@@ -84,5 +85,13 @@ export function weeklyReviewCompletion(week, reader) {
     checked.push('searchMonitor');
     missing.push(...searchSectionGaps(report, { gsc: readJson(datasetPath('gsc.daily')), decisions: readJson(datasetPath('gsc.search-decisions')), config: readJson(datasetPath('config.search-monitor')), windowEnd: window.endDate, reviewEnd: weekPeriod(week).endDate }));
   }
-  return { week, complete: missing.length === 0, checked: checked.length, expected: 5 + (issueStep && (!issueStep.since || week >= issueStep.since) ? 1 : 0) + (searchDue ? 1 : 0), missing, provisional: record?.status === 'provisional' };
+  // YouTube の成績と判断（同じく since の週から）。判断の要る区分は記録から数え直す
+  const youtubeStep = config?.cadences?.weekly?.procedure?.find((p) => p.sections?.includes(YOUTUBE_SECTION));
+  const youtubeDue = Boolean(youtubeStep && (!youtubeStep.since || week >= youtubeStep.since));
+  if (youtubeDue) {
+    checked.push('youtubeResults');
+    const dates = reader.list(datasetDir('youtube.analytics')).map((f) => /\/(\d{4}-\d{2}-\d{2})\.json$/.exec(f)?.[1]).filter(Boolean);
+    missing.push(...youtubeSectionGaps(report, { dates, recordOf: (date) => readJson(datasetPath('youtube.analytics', { date })), period: weekPeriod(week) }));
+  }
+  return { week, complete: missing.length === 0, checked: checked.length, expected: 5 + (issueStep && (!issueStep.since || week >= issueStep.since) ? 1 : 0) + (searchDue ? 1 : 0) + (youtubeDue ? 1 : 0), missing, provisional: record?.status === 'provisional' };
 }

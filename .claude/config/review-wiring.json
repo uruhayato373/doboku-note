@@ -326,6 +326,12 @@
           "role": "点検"
         },
         {
+          "command": "youtube-retention-summary",
+          "label": "YouTube の場面ごとの離脱（「直す」と書く前に見る）",
+          "stage": "SNS",
+          "role": "判断"
+        },
+        {
           "command": "weekly-review:draft",
           "label": "機械の節の下書き（土曜の Mac が収集の後に作るものと同じ）",
           "stage": "計画・運用",
@@ -369,6 +375,15 @@
           "evidence": "sections",
           "sections": [
             "Google検索の順位と流入"
+          ],
+          "since": "2026-W53"
+        },
+        {
+          "label": "YouTube の成績と判断",
+          "does": "28 日窓の再生・視聴時間・検索からの再生を前の窓と比べ、区分ごとに続ける・直す・やめるを理由つきで書く",
+          "evidence": "sections",
+          "sections": [
+            "YouTube の成績と判断"
           ],
           "since": "2026-W53"
         },
