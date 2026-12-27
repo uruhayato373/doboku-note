@@ -47,6 +47,7 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const examCount = buildExamCards().length;
   return (
     <PageShell variant="default">
       {/* Hero Section — editorial */}
@@ -58,7 +59,7 @@ export default function AboutPage() {
           title="doboku-note"
           lead={
             <>
-              <strong className="text-(--ink)">1級土木施工管理技士</strong>・<strong className="text-(--ink)">技術士（総合技術監理部門）</strong>の受験者に向けて、体系的な技術解説・過去問分析・勉強方法を提供する試験対策サイトです。
+              <strong className="text-(--ink)">1級土木施工管理技士</strong>・<strong className="text-(--ink)">技術士</strong>をはじめ、土木・建設系を中心とする{examCount}資格の受験者に向けて、体系的な技術解説・過去問分析・勉強方法を提供する試験対策サイトです。
             </>
           }
         />
@@ -98,7 +99,7 @@ export default function AboutPage() {
               今後の展開
             </h4>
             <p className="text-sm text-(--ink-muted) leading-relaxed">
-              現在は<strong>1級土木施工管理技士</strong>・<strong>技術士（総合技術監理部門）</strong>を中心にコンテンツを整備していますが、運営者が取得してきた<strong>技術士（建設部門・上下水道部門）・コンクリート主任技士・コンクリート診断士・1級舗装施工管理技術者・測量士・行政書士・応用情報技術者</strong>などの受験経験を活かし、土木・建設・法務・IT にまたがる多様な資格試験の対策コンテンツを順次展開していく予定です。
+              現在は<strong>1級土木施工管理技士</strong>・<strong>技術士</strong>など土木・建設系を中心に、法務・IT 系を含む{examCount}資格の対策コンテンツを公開しています。運営者が取得してきた<strong>技術士（建設部門・上下水道部門）・コンクリート主任技士・コンクリート診断士・1級舗装施工管理技術者・測量士・行政書士・応用情報技術者</strong>などの受験経験を活かし、新しい年度の過去問と解説を加えていきます。
             </p>
           </div>
         </MetaCard>

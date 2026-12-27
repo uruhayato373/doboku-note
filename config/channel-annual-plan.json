@@ -1388,7 +1388,7 @@
       "operation": {
         "status": "active",
         "since": "2026-12-09",
-        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3組（カルーセル＋リール）、週1組×6週だけ試行する。他の枠・リールは保留を継続。6組後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md"
+        "note": "運営者決定によりig-c1-start-2027の型①・⑤を各3組（カルーセル＋リール）、週1組×6週だけ試行する。他の枠・リールは保留を継続。6組後は次の承認まで予約を増やさない。詳細はdocs/marketing/12_Instagram戦略_資格の入口.md。2026-12-27 の運営者決定で、「現場の実務」の枠 ig-genba-2027 だけを追加で動かす（6本の試行・方針は config/ig-genba-reels.json）"
       },
       "enforceFrom": "2026-12-01",
       "weeklyMax": 1,
@@ -1424,7 +1424,7 @@
           "decidedAt": "2026-12-18"
         }
       ],
-      "planRule": "資格の入口をig-c1-start-2027の6本に限定して試す。型①と型⑤を各3本、週1本。作品はimport-instagram --slotで個別登録。W1・W3・W2を固定に使っても6本に含め、固定専用の追加制作はしない。旧profile-pinnedの3件は枠の外。対象外の枠は承認しない",
+      "planRule": "資格の入口をig-c1-start-2027の6本に限定して試す。型①と型⑤を各3本、週1本。作品はimport-instagram --slotで個別登録。W1・W3・W2を固定に使っても6本に含め、固定専用の追加制作はしない。旧profile-pinnedの3件は枠の外。「現場の実務」の枠 ig-genba-2027 は、config/ig-genba-reels.json の規則で週1本ずつ投稿待ちへ自動で入れる（2026-12-27）。対象外の枠は承認しない",
       "metrics": {
         "primary": [
           "instagramUsers",
@@ -1480,6 +1480,20 @@
             "docs/marketing/12_Instagram戦略_資格の入口.md"
           ],
           "decision": "2026-12-09 運営者決定（資格の入口6組）"
+        },
+        {
+          "id": "ig-reel-genba",
+          "label": "現場の実務リール（文字と先生の絵・無音）",
+          "status": "trial",
+          "role": "attract",
+          "ctaKinds": [
+            "links-hub"
+          ],
+          "publicationFormat": "reel",
+          "evidence": [
+            "docs/marketing/12_Instagram戦略_資格の入口.md"
+          ],
+          "decision": "2026-12-27 運営者決定（自動化）"
         }
       ],
       "slots": [
@@ -1524,6 +1538,50 @@
             "packs": [],
             "products": [],
             "make": "型①この資格、何のために取る？と型⑤受けようと思った週にすることを各3組。公開資料をもとに各6枚のカルーセルと、同じPOP表紙・本文から作る無音リールを1組にする",
+            "angles": [
+              "howto",
+              "conclusion"
+            ]
+          }
+        },
+        {
+          "id": "ig-genba-2027",
+          "exam": "civil-construction-1",
+          "formats": [
+            "ig-reel-genba"
+          ],
+          "title": "現場の実務（現場のなぜ・発注者はここを見ている）6本の試行",
+          "stance": "beyond-owner-eye",
+          "role": "attract",
+          "window": {
+            "from": "2027-02",
+            "to": "2027-04"
+          },
+          "anchors": [
+            "first"
+          ],
+          "primaryCta": {
+            "kind": "links-hub",
+            "targets": []
+          },
+          "count": 6,
+          "salesMax": 0,
+          "parents": [],
+          "reason": {
+            "reader": "土木・建設の仕事に関わっているが、資格はまだ考えていない人が、現場の決まりの理由を知る機会が無い",
+            "harm": "A（仕事の成長）。資格の話は最後の1行だけ",
+            "value": "現場の疑問1つに根拠で答え、同じ題材の無料の実務記事へ案内する",
+            "demand": "未検証。Instagram からサイトに来た人の週平均で確かめる",
+            "evidence": [
+              "docs/marketing/12_Instagram戦略_資格の入口.md"
+            ],
+            "next": "3本を出した後に GA4 の instagram の利用者の週平均を見て、基準に届かなければ自動で止める"
+          },
+          "materials": {
+            "status": "accepted",
+            "packs": [],
+            "products": [],
+            "make": "content/sns/instagram/civil-1/genba-*/reels/ の台本から scripts/instagram/genba-reel.mjs が描画する",
             "angles": [
               "howto",
               "conclusion"
@@ -5787,42 +5845,42 @@
     {
       "id": "y27-ce-kiso-long-2",
       "exam": "concrete-engineer",
-      "publicationId": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform",
       "title": "打込みの前日から型枠を外すまで",
       "action": "new",
       "slot": "ce-kiso-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform"
     },
     {
       "id": "y27-ce-kiso-long-3",
       "exam": "concrete-engineer",
-      "publicationId": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform",
       "title": "配合計算を最初から最後まで手で解く",
       "action": "new",
       "slot": "ce-kiso-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform"
     },
     {
       "id": "y27-cd-shoujou-long-1",
       "exam": "concrete-diagnostician",
-      "publicationId": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform",
       "title": "ひび割れの原因を見た目から絞る",
       "action": "new",
       "slot": "cd-shoujou-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform"
     },
     {
       "id": "y27-cd-shoujou-long-2",
       "exam": "concrete-diagnostician",
-      "publicationId": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform",
       "title": "診断士 症状から劣化の原因を見分ける",
       "action": "new",
       "slot": "cd-shoujou-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform"
     },
     {
       "id": "y27-as-keisan-long-1",
@@ -5847,22 +5905,22 @@
     {
       "id": "y27-c1-kiso-rikigaku-1",
       "exam": "civil-construction-1",
-      "publicationId": "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform",
       "title": "構造力学と水理の基礎を式の意味から",
       "action": "new",
       "slot": "c1-kiso-rikigaku-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform"
     },
     {
       "id": "y27-pe1-kiso-keisan-1",
       "exam": "pe-first-stage",
-      "publicationId": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform",
       "title": "技術士一次 基礎科目の計算だけを集めて解く",
       "action": "new",
       "slot": "pe1-kiso-keisan-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform"
     },
     {
       "id": "y27-cm-long-lecture-1",
@@ -5877,42 +5935,42 @@
     {
       "id": "y27-cm-long-lecture-2",
       "exam": "pe-comprehensive-management",
-      "publicationId": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform",
       "title": "総監の択一 全年度の出題で繰り返し問われたこと",
       "action": "new",
       "slot": "cm-long-lecture-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform"
     },
     {
       "id": "y27-pc-sentaku-erabikata-1",
       "exam": "pe-construction",
-      "publicationId": "pe-construction/pe-sentaku-11-erabikata/youtube.longform",
       "title": "建設部門 11の選択科目をどう選ぶか",
       "action": "new",
       "slot": "pc-sentaku-erabikata-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "pe-construction/pe-sentaku-11-erabikata/youtube.longform"
     },
     {
       "id": "y27-pc-restart-long-1",
       "exam": "pe-construction",
-      "publicationId": "pe-construction/pe-fugoukaku-ichinen/youtube.longform",
       "title": "技術士 不合格からの1年の組み直し方",
       "action": "new",
       "slot": "pc-restart-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "pe-construction/pe-fugoukaku-ichinen/youtube.longform"
     },
     {
       "id": "y27-owner-career-long-1",
       "exam": "civil-construction-1",
-      "publicationId": "civil-construction-1/owner-shinro-hikaku/youtube.longform",
       "title": "公務員土木・建設会社・発注者支援を仕事の中身で比べる",
       "action": "new",
       "slot": "owner-career-long-2027",
       "priority": "P2",
-      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+      "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
+      "publicationId": "civil-construction-1/owner-shinro-hikaku/youtube.longform"
     }
   ]
 }

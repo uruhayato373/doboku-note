@@ -34,7 +34,6 @@
   <line class="joint" x1="106" y1="143" x2="142" y2="143"/>
   <line class="joint" x1="155" y1="138" x2="155" y2="170"/>
   <line class="joint" x1="205" y1="138" x2="205" y2="170"/>
-  <text class="t-name" x="148" y="219">ア</text>
   <text class="t-name" x="98" y="138" text-anchor="end">イ</text>
   <text class="t-name" x="155" y="131" text-anchor="middle">ウ</text>
   <text class="t-name" x="205" y="131" text-anchor="middle">エ</text>
@@ -59,4 +58,5 @@
   <line class="dim" x1="256" y1="242" x2="156" y2="242" marker-end="url(#ar)"/>
   <line class="dim" x1="256" y1="242" x2="356" y2="242" marker-end="url(#ar)"/>
   <text class="t-axis" x="256" y="236" text-anchor="middle">l</text>
+  <text class="t-name" x="148" y="219" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">ア</text>
 </svg>

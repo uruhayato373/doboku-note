@@ -2,6 +2,7 @@ import images from '../../content/site/pe-first-stage/_shared/pop-image.json';
 import sharedImages from '../../content/site/_shared/pop-image.json';
 import { getMagazine, type MagazineId } from './note-magazines';
 import { classifyNoteProduct } from './note-product-classification';
+import { materialAudience, materialIdentity } from './material-identity';
 import { qualificationShortLabel } from './qualification-names';
 
 interface ImageVariant {
@@ -16,13 +17,13 @@ function imageSrc({ output }: ImageVariant) {
   return url.pathname + url.search;
 }
 
-/** 単品note記事はMDXの題名を保ち、明示した教材分類の画像を共用する。 */
+/** 単品note記事はMDXの題名を保ち、明示した教材分類の画像と、対象の資格・部門の文字を共用する。 */
 export function noteCtaFamilyImage(family: string) {
   const entry = (sharedImages.families as Record<string, { qualification: string; body: ImageVariant }>)[family];
   if (!entry?.body) return undefined;
   const variant = entry.body;
   return { src: imageSrc(variant), width: variant.format.width, height: variant.format.height,
-    alt: `${qualificationShortLabel(entry.qualification)}の学習教材` };
+    alt: `${qualificationShortLabel(entry.qualification)}の学習教材`, audience: materialAudience(entry.qualification) };
 }
 
 /** 教材一覧への導線は資格共通のタイル。商品名・収録内容を画像へ固定しない。 */
@@ -59,7 +60,9 @@ export function noteCtaImage(id: string, format: 'body' | 'tile' = 'body', surfa
     width: variant.format.width,
     height: variant.format.height,
     alt: `${product.title}。${product.shortDescription || product.description} 教材の内容を見る（note）`,
+    // 画像は資格共通のことがあるので、対象の資格・部門と教材の形を文字で添える（画像だけにある識別の情報を作らない）
     caption: {
+      ...materialIdentity(id),
       title: product.title,
       description: product.shortDescription || product.description,
     },

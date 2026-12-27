@@ -228,6 +228,18 @@ async function shrinkShot(path, scale, width) {
   writeFileSync(path, buffer);
 }
 
+/** 1 枚を撮る。描画が間に合わず 1 色だけの絵になることがあるので撮り直し、3 回とも白紙なら止める（白紙のまま目視へ回すと、見ていない区間が合格になる） */
+async function shootTile(page, path, clip) {
+  const { default: sharp } = await import('sharp');
+  for (let i = 0; i < 3; i++) {
+    const shot = await page.screenshot({ path, fullPage: true, clip });
+    const { channels } = await sharp(shot).stats();
+    if (clip.height < 200 || channels.some((c) => c.stdev > 0)) return;
+    await page.waitForTimeout(500);
+  }
+  throw new Error(`${path}: 3 回撮っても白紙`);
+}
+
 async function shootPage({ browser, base, target, viewports, dir, maxTiles, shotMaxWidth }) {
   const measures = [];
   const shots = [];
@@ -289,7 +301,7 @@ async function shootPage({ browser, base, target, viewports, dir, maxTiles, shot
       if (skipped) notes.push(`${vp.id}: 高さ ${layout.docHeight}px を ${tiles.length} 枚に間引いた（${skipped} 区切りは撮っていない）`);
       for (const [i, tile] of tiles.entries()) {
         const file = `${vp.id}-${String(i + 1).padStart(2, '0')}.png`;
-        await page.screenshot({ path: join(dir, file), fullPage: true, clip: { x: 0, y: tile.y, width: vp.width, height: Math.max(1, tile.height) } });
+        await shootTile(page, join(dir, file), { x: 0, y: tile.y, width: vp.width, height: Math.max(1, tile.height) });
         await shrinkShot(join(dir, file), scale, vp.width);
         shots.push({ file, viewport: vp.id, width: vp.width, scale, from: tile.y, to: tile.y + tile.height });
       }

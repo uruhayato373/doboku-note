@@ -24,14 +24,14 @@ text{font-family:Inter, "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Hiragino S
 <line class="l" x1="370.0" y1="60" x2="370.0" y2="330" style="stroke:#d7d7d7"/>
 <text x="370.0" y="350" text-anchor="middle" class="s">11:30</text>
 <rect class="k" x="75.2" y="80" width="30.8" height="34" rx="3"/>
-<text x="146.0" y="94" text-anchor="start" class="b">通し3（車番128）</text>
-<text x="146.0" y="114" text-anchor="start">9:16〜9:30</text>
+<text x="146.0" y="94" text-anchor="start" class="b" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">通し3（車番128）</text>
+<text x="146.0" y="114" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">9:16〜9:30</text>
 <rect class="j" x="271.0" y="160" width="33.0" height="34" rx="3"/>
-<text x="250" y="174" text-anchor="end" class="b">通し10（車番141）</text>
-<text x="250" y="194" text-anchor="end">10:45〜11:00</text>
+<text x="250" y="174" text-anchor="end" class="b" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">通し10（車番141）</text>
+<text x="250" y="194" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">10:45〜11:00</text>
 <rect class="k" x="308.4" y="240" width="35.2" height="34" rx="3"/>
-<text x="250" y="254" text-anchor="end" class="b">通し11（車番128）</text>
-<text x="250" y="274" text-anchor="end">11:02〜11:18</text>
+<text x="250" y="254" text-anchor="end" class="b" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">通し11（車番128）</text>
+<text x="250" y="274" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">11:02〜11:18</text>
 <line class="l" x1="84.0" y1="60" x2="84.0" y2="330" style="stroke:#b22234;stroke-width:2"/>
 <line class="l" x1="293.0" y1="60" x2="293.0" y2="330" style="stroke:#b22234;stroke-width:2"/>
 <text x="84.0" y="52" text-anchor="middle" class="b">A組 9:20</text>

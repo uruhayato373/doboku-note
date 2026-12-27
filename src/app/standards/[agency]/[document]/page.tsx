@@ -21,6 +21,7 @@ import {
 import {
   getStandardChapters,
   groupChaptersByBook,
+  isSameAsBook,
   standardChapterHeading,
   standardChapterPath,
   standardChapterRegionalLabel,
@@ -94,25 +95,29 @@ export default async function StandardDocumentPage({ params }: { params: Promise
           { label: entry.agencyName, href: standardsAgencyPath(entry.agencyId) },
         ]}
         title={entry.title}
-        meta={<span className="text-sm">{entry.edition} · {chapters.length > 0 ? `${chapters.length}章 · ` : ''}{entry.pages > 0 ? `${entry.pages.toLocaleString('ja-JP')}ページ` : 'HTML 版'}</span>}
+        meta={<span className="text-sm">{[entry.edition, chapters.length > 0 && `${chapters.length}章`, entry.pages > 0 ? `${entry.pages.toLocaleString('ja-JP')}ページ` : 'HTML 版'].filter(Boolean).join(' · ')}</span>}
       />
         <div className="pt-5">
         <StandardRegionalRelation document={entry} />
         {books.length > 0 && (
           <section aria-labelledby="chapters" className="mb-8">
             <h2 id="chapters" className="text-2xl font-bold text-(--ink)">章から読む</h2>
-            {books.map((book) => (
-              <div key={book.bookNumber} className="mt-5">
-                <h3 className="text-lg font-bold text-(--ink)">
-                  {book.bookLabel}
-                </h3>
-                <LinkRowList as="ol" className="mt-2 border-y border-(--rule-soft)" data={{ 'data-standards-list': 'chapters' }}>
+            {books.map((book) => {
+              const same = isSameAsBook(book.bookLabel, book.chapters);
+              return (
+              <div key={book.bookNumber} className={same ? 'first-of-type:mt-3 -mt-px' : 'mt-5'}>
+                {!same && (
+                  <h3 className="text-lg font-bold text-(--ink)">
+                    {book.bookLabel}
+                  </h3>
+                )}
+                <LinkRowList as="ol" className={`${same ? '' : 'mt-2 '}border-y border-(--rule-soft)`} data={{ 'data-standards-list': 'chapters' }}>
                   {book.chapters.map((chapter) => (
                     <LinkRow
                       key={chapter.chapterId}
                       href={standardChapterPath(entry, chapter)}
                       title={standardChapterHeading(chapter)}
-                      meta={[standardChapterRegionalLabel(entry, chapter), `${chapter.sections.length}節`].filter(Boolean).join(' · ')}
+                      meta={[standardChapterRegionalLabel(entry, chapter), chapter.sections.length > 0 && `${chapter.sections.length}節`].filter(Boolean).join(' · ')}
                       tone="ink"
                       arrow
                       data={{ 'data-cta': 'nav', 'data-cta-label': 'standards-chapter' }}
@@ -120,7 +125,8 @@ export default async function StandardDocumentPage({ params }: { params: Promise
                   ))}
                 </LinkRowList>
               </div>
-            ))}
+              );
+            })}
           </section>
         )}
 

@@ -43,7 +43,7 @@ rankRelated(currentMeta, categoryArticles, limit = 6, exclude = new Set())
 - **セクション外枠**: `MetaCard`（共通カードシェル）
 - **グリッド**: `grid grid-cols-1 gap-4 sm:grid-cols-2 zenn-desktop:grid-cols-3`
 - **カード**: `card-interactive card-surface-content`（デザイントークン。個別に border/shadow を直書きしない）
-- **サムネイル**: 各記事の `ogp.png`（R2 配信・全 published 記事で CI 実在保証）を `aspect-[1200/630]` で表示。`loading="lazy"` で LCP 非干渉
+- **サムネイル**: `getCardImage` の画像（上に画像を置くカードは写真、無ければ意味タイル）を `aspect-[1200/630]` で表示。選び方は[画像運用設計](../operations/画像運用設計.md)
 - **タイトル**: `line-clamp-2 text-sm font-semibold text-brand`
 - **説明文**: `line-clamp-2 text-xs text-[var(--ink-body)]`（`doc.description` がある場合のみ）
 - タグのバッジ表示はしない

@@ -67,7 +67,7 @@ test('検索の資格・ページが再読み込みと戻るで復元され、�
   await page.getByRole('button', { name: '検索をリセット', exact: true }).click();
   await expect(page).toHaveURL(/\/search\/?$/);
   await page.reload();
-  await expect(page.locator('main input[type="text"]')).toHaveValue('');
+  await expect(page.locator('main input[role="combobox"]')).toHaveValue('');
 });
 
 test('記事カードの画像が 1 枚も読めなくても、代わりを試すのを有限回でやめる', async ({ page }) => {

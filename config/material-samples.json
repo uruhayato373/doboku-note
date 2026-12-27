@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "_doc": "買う前に無料で試せる見本の対応表。販売中の商品（note・Kindle・ココナラ）は、上から順に最初に match した行の無料ページを見本にする。fit: same=商品と同じ範囲の問題・解説 / example=商品には入っていない練習例。sample は src/lib/practice-samples.ts の ID。販売していない商品は対象外。全件の照合は npm run check-learning-entry。",
+  "rules": [
+    {
+      "match": "^coconala-(shindan|tensaku-4theme)$",
+      "doc": "civil-construction-2-secondary-experience-writing-examples",
+      "kind": "revision",
+      "label": "経験記述の直す前と直した後",
+      "fit": "example",
+      "sample": "civil2-keiken"
+    },
+    {
+      "match": "^coconala-cce-",
+      "doc": "concrete-chief-engineer-guide-essay",
+      "kind": "revision",
+      "label": "小論文の直す前と直した後",
+      "fit": "example",
+      "sample": "cce-essay"
+    },
+    {
+      "match": "^coconala-pe-construction-",
+      "doc": "pe-construction-guide-required-essay",
+      "kind": "revision",
+      "label": "論文の直す前と直した後",
+      "fit": "example",
+      "sample": "pe-required"
+    },
+    {
+      "match": "^coconala-pe-sokan-",
+      "doc": "pe-comprehensive-management-essay-exam-strategy",
+      "kind": "revision",
+      "label": "記述式の直す前と直した後",
+      "fit": "example",
+      "sample": "pe-soukan"
+    },
+    {
+      "match": "^coconala-pe-water-",
+      "doc": "pe-water-supply-guide-hissu-kamoku",
+      "kind": "revision",
+      "label": "必須科目の直す前と直した後",
+      "fit": "example",
+      "sample": "water-required"
+    },
+    {
+      "match": "^(pe-construction-oral-guide|pe-oral-general-guide)$",
+      "doc": "pe-construction-koutou-shiken",
+      "kind": "oral",
+      "label": "質問1つと1分の答え方",
+      "fit": "example",
+      "sample": "pe-oral"
+    },
+    {
+      "match": "^tankan-oral-complete$",
+      "doc": "pe-comprehensive-management-koutou-shiken",
+      "kind": "oral",
+      "label": "質問1つと1分の答え方",
+      "fit": "example",
+      "sample": "soukan-oral"
+    },
+    {
+      "match": "^(civil-1-(ichiji-ronten|ichiji-pack|takuitsu-pdf)|kindle-(a-0\\d|e-02))$",
+      "doc": "civil-construction-1-primary-r08-a",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same",
+      "hash": "問題-no1"
+    },
+    {
+      "match": "^civil-1-reading-guide$",
+      "doc": "civil-construction-1-guide-four-management",
+      "kind": "figure",
+      "label": "図で読む4つの管理",
+      "fit": "example"
+    },
+    {
+      "match": "^(civil-1-(experience-essay|keiken-complete-pack|niji-marugoto-pack)|kindle-i-01)$",
+      "doc": "civil-construction-1-secondary-experience-writing-examples",
+      "kind": "written",
+      "label": "経験記述の改善例",
+      "fit": "example",
+      "hash": "施工経験記述改善例"
+    },
+    {
+      "match": "^civil-1-(gakka-kijutsu|anki-note|chokuzen-pack)$",
+      "doc": "civil-construction-1-secondary-concrete-past-problems",
+      "kind": "written",
+      "label": "学科記述の問題と解説",
+      "fit": "same",
+      "hash": "過去の問題と解説"
+    },
+    {
+      "match": "^(civil-2-(takuitsu-pdf|ichiji-tokinaoshi-48)|kindle-e-01)$",
+      "doc": "civil-construction-2-primary-r08-kouki",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same",
+      "hash": "問題-no1"
+    },
+    {
+      "match": "^civil-2-reading-guide$",
+      "doc": "civil-construction-2-guide-earthwork-key-points",
+      "kind": "figure",
+      "label": "図で読む土工の要点",
+      "fit": "example"
+    },
+    {
+      "match": "^(civil-2-(gakka-kijutsu|anki-note|r8-bunseki|chokuzen-pack|r8-mock3-pdf)|kindle-j-03)$",
+      "doc": "civil-construction-2-secondary-written-questions-guide",
+      "kind": "written",
+      "label": "学科記述の3つの練習",
+      "fit": "same",
+      "hash": "答えを隠して確かめる3つの練習"
+    },
+    {
+      "match": "^(civil-2-|kindle-j-01$)",
+      "doc": "civil-construction-2-secondary-experience-writing-examples",
+      "kind": "written",
+      "label": "経験記述を1題書く練習",
+      "fit": "example",
+      "sample": "civil2-keiken"
+    },
+    {
+      "match": "^(tankan-takuitsu-.*|kindle-b-reiwa)$",
+      "doc": "pe-comprehensive-management-r07-primary",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^tankan-reading-guide$",
+      "doc": "pe-comprehensive-management-management-tradeoffs",
+      "kind": "figure",
+      "label": "5つの管理の対立を図で読む",
+      "fit": "example"
+    },
+    {
+      "match": "^(essay-|r8-essay-|setsumon3-|tradeoff-)",
+      "doc": "pe-comprehensive-management-essay-exam-strategy",
+      "kind": "written",
+      "label": "記述式を小問1つで書く練習",
+      "fit": "example",
+      "sample": "pe-soukan"
+    },
+    {
+      "match": "^(pe-construction-required-magazine|kindle-c-i)$",
+      "doc": "pe-construction-guide-required-essay",
+      "kind": "written",
+      "label": "必須科目の設問を1題書く練習",
+      "fit": "example",
+      "sample": "pe-required"
+    },
+    {
+      "match": "^(pe-construction-road-|kindle-c-01($|-))",
+      "doc": "pe-construction-r08-road",
+      "kind": "written",
+      "label": "道路：令和8年度の設問と答案の組み立て",
+      "fit": "same",
+      "hash": "設問ごとの答案の組み立て"
+    },
+    {
+      "match": "^(pe-construction-river-coast-|kindle-c-02($|-))",
+      "doc": "pe-construction-r08-river-coast",
+      "kind": "written",
+      "label": "河川・砂防：令和8年度の設問と答案の組み立て",
+      "fit": "same",
+      "hash": "設問ごとの答案の組み立て"
+    },
+    {
+      "match": "^(pe-construction-geotechnical-|kindle-c-04($|-))",
+      "doc": "pe-construction-r08-geotechnical",
+      "kind": "written",
+      "label": "土質・基礎：令和8年度の設問と答案の組み立て",
+      "fit": "same",
+      "hash": "設問ごとの答案の組み立て"
+    },
+    {
+      "match": "^(pe-construction-steel-concrete-|kindle-c-05($|-))",
+      "doc": "pe-construction-r08-steel-concrete",
+      "kind": "written",
+      "label": "鋼構造・コンクリート：令和8年度の設問と答案の組み立て",
+      "fit": "same",
+      "hash": "設問ごとの答案の組み立て"
+    },
+    {
+      "match": "^(pe-construction-construction-planning-|kindle-c-06($|-))",
+      "doc": "pe-construction-r08-construction-planning",
+      "kind": "written",
+      "label": "施工計画：令和8年度の設問と答案の組み立て",
+      "fit": "same",
+      "hash": "設問ごとの答案の組み立て"
+    },
+    {
+      "match": "^(pe-construction-|kindle-c-)",
+      "doc": "pe-construction-aimai-hyougen-sahou",
+      "kind": "revision",
+      "label": "どの科目でも使える直し方の例",
+      "fit": "example"
+    },
+    {
+      "match": "^pe-water-",
+      "doc": "pe-water-supply-guide-hissu-kamoku",
+      "kind": "written",
+      "label": "必須科目の課題を書く練習",
+      "fit": "example",
+      "sample": "water-required"
+    },
+    {
+      "match": "^kindle-d-01$",
+      "doc": "pe-first-stage-r07-basic",
+      "kind": "choice",
+      "label": "基礎科目：問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^kindle-d-02$",
+      "doc": "pe-first-stage-r07-aptitude",
+      "kind": "choice",
+      "label": "適性科目：問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^(pe1-|kindle-d-03$)",
+      "doc": "pe-first-stage-r07-construction",
+      "kind": "choice",
+      "label": "専門科目：問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^ce-(mix-|chokuzen|marugoto)",
+      "doc": "concrete-engineer-primary-mix-design",
+      "kind": "choice",
+      "label": "配合計算の問題と解き方",
+      "fit": "same",
+      "hash": "問題1水セメント比"
+    },
+    {
+      "match": "^ce-",
+      "doc": "concrete-engineer-primary-materials",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^cce-mix-",
+      "doc": "concrete-chief-engineer-primary-mix-design",
+      "kind": "choice",
+      "label": "配合計算の問題と解き方",
+      "fit": "same"
+    },
+    {
+      "match": "^(cce-(anki-note|r8-mc-50|takuitsu-chokuzen-pack)|kindle-g-02)$",
+      "doc": "concrete-chief-engineer-primary-materials",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^cce-",
+      "doc": "concrete-chief-engineer-guide-essay",
+      "kind": "written",
+      "label": "小論文の骨子を書く練習",
+      "fit": "example",
+      "sample": "cce-essay"
+    },
+    {
+      "match": "^(cd-takuitsu-98-pdf|kindle-g-01)$",
+      "doc": "concrete-diagnostician-primary-exercise-01",
+      "kind": "choice",
+      "label": "演習問題と解説",
+      "fit": "same",
+      "hash": "問題1"
+    },
+    {
+      "match": "^cd-",
+      "doc": "concrete-diagnostician-guide-essay",
+      "kind": "written",
+      "label": "所見と仮説を分ける練習",
+      "fit": "example",
+      "hash": "所見と仮説を切り分ける1単元"
+    },
+    {
+      "match": "^rccm-takuitsu-yosou-50$",
+      "doc": "rccm-guide-mondai2-4-takuitsu",
+      "kind": "choice",
+      "label": "択一の出題範囲と学び方",
+      "fit": "example"
+    },
+    {
+      "match": "^(rccm-mondai3-magazine|kindle-h-01)$",
+      "doc": "rccm-guide-mondai3-themes-2026",
+      "kind": "written",
+      "label": "独自例で判断を書く練習",
+      "fit": "example",
+      "hash": "判断を問う独自例と書き直しの演習票"
+    },
+    {
+      "match": "^rccm-",
+      "doc": "rccm-guide-mondai1-keiken-ronbun",
+      "kind": "written",
+      "label": "問題点を2つに書き分ける練習",
+      "fit": "example",
+      "sample": "rccm-mondai1"
+    },
+    {
+      "match": "^(assistant-surveyor-(tekeisan-48|anki-note|chokuzen-pack))$",
+      "doc": "surveyor-guide-assistant-keisan",
+      "kind": "choice",
+      "label": "計算の例題と手順",
+      "fit": "same"
+    },
+    {
+      "match": "^(assistant-surveyor-pdf|kindle-s-01-.*)$",
+      "doc": "surveyor-primary-r08",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^(surveyor-gozen-.*|kindle-s-02-.*)$",
+      "doc": "surveyor-gozen-r08",
+      "kind": "choice",
+      "label": "午前の問題と解説",
+      "fit": "same"
+    },
+    {
+      "match": "^(surveyor-|kindle-s-03$)",
+      "doc": "surveyor-gogo-r08",
+      "kind": "written",
+      "label": "午後の問題と解説",
+      "fit": "same"
+    },
+    {
+      "match": "^pavement-[12]-sentaku",
+      "doc": "pavement-guide-sentaku-hinshutsu",
+      "kind": "written",
+      "label": "温度管理の場面の例題",
+      "fit": "example",
+      "hash": "温度管理の場面の例題合材の種類と現場の判断"
+    },
+    {
+      "match": "^pavement-",
+      "doc": "pavement-guide-keiken-kijutsu",
+      "kind": "written",
+      "label": "経験記述を書き直す練習",
+      "fit": "example",
+      "sample": "pavement-keiken"
+    },
+    {
+      "match": "^pipe-work-([12]-kotei|anzen)",
+      "doc": "pipe-work-guide-kotei-hyo",
+      "kind": "written",
+      "label": "工程表の例題と手順",
+      "fit": "example",
+      "hash": "例題で手順を確認するネットワーク工程表"
+    },
+    {
+      "match": "^pipe-work-",
+      "doc": "pipe-work-guide-sekou-kijutsu",
+      "kind": "written",
+      "label": "施工記述を3つの観点で書く練習",
+      "fit": "example",
+      "sample": "pipe-sekou"
+    },
+    {
+      "match": "^(ap-gogo-note|ap-chokuzen-pack)$",
+      "doc": "applied-information-engineer-secondary-r07h-q01",
+      "kind": "written",
+      "label": "午後の1問と答えの根拠",
+      "fit": "same",
+      "hash": "設問1"
+    },
+    {
+      "match": "^ap-pdf$",
+      "doc": "applied-information-engineer-primary-r07a-technology",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^(fe-kamoku-b-note|fe-chokuzen-pack)$",
+      "doc": "fundamental-information-engineer-guide-kamoku-b",
+      "kind": "choice",
+      "label": "変数の変化を表で追う例題",
+      "fit": "example",
+      "hash": "例題変数の変化を表で追う"
+    },
+    {
+      "match": "^fe-pdf$",
+      "doc": "fundamental-information-engineer-primary-r08-kamoku-a",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^it-passport-",
+      "doc": "it-passport-primary-r08-technology",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    },
+    {
+      "match": "^gyosei-kijutsu-12$",
+      "doc": "administrative-scrivener-primary-r07-tashi-kijutsu",
+      "kind": "written",
+      "label": "記述式の問題と解説",
+      "fit": "same",
+      "hash": "問題44"
+    },
+    {
+      "match": "^gyosei-pdf$",
+      "doc": "administrative-scrivener-primary-r07-houreitou",
+      "kind": "choice",
+      "label": "択一の問題と全選択肢の解説",
+      "fit": "same"
+    }
+  ]
+}

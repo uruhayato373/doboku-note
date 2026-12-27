@@ -1,3 +1,4 @@
+import TitleText from '@/components/ui/TitleText/TitleText';
 import Breadcrumb from '@/components/ui/Breadcrumb/Breadcrumb';
 
 type StandardsCrumb = {
@@ -34,7 +35,7 @@ export default function StandardsArticleHeader({
         className="m-0 text-balance font-sans text-px-26 font-bold leading-[1.4] tracking-[0.02em] text-(--ink) [word-break:auto-phrase] sm:text-px-28"
         style={{ fontFeatureSettings: '"palt" 1' }}
       >
-        {title}
+        <TitleText>{title}</TitleText>
       </h1>
       {meta && (
         <div className="mt-2 text-balance text-px-13 leading-6 text-(--ink-muted)">

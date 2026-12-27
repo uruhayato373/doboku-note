@@ -41,7 +41,7 @@
   <text class="t-lab" x="266" y="74">場外へ排水</text>
   <line class="water" x1="140" y1="270" x2="182" y2="270" marker-end="url(#aw)"/>
   <line class="water" x1="260" y1="270" x2="218" y2="270" marker-end="url(#aw)"/>
-  <text class="t-key" x="150" y="210" text-anchor="end">井戸（径 600mm 程度）</text>
+  <text class="t-key" x="150" y="210" text-anchor="end" paint-order="stroke" stroke="#fff3cd" stroke-width="5" stroke-linejoin="round">井戸（径 600mm 程度）</text>
   <line class="lead" x1="152" y1="206" x2="186" y2="200"/>
   <text class="t-key" x="150" y="252" text-anchor="end">ストレーナ</text>
   <line class="lead" x1="152" y1="248" x2="186" y2="246"/>

@@ -10,6 +10,8 @@ import categoriesData from "@/config/categories.json";
 import { CategoryDef } from "@/lib/categories";
 import LinkTile from '@/components/ui/LinkTile/LinkTile';
 import SectionBlock from '@/components/layout/SectionBlock';
+import ResumeSlot from '@/components/resume/ResumeSlot';
+import { resumeQuizzes } from '@/lib/resume/quizzes';
 import SectionHeading from '@/components/home/SectionHeading';
 import { WIDE_CONTAINER } from '@/components/layout/container';
 import { BookOpen, HardHat, Layers, Scale } from 'lucide-react';
@@ -71,6 +73,8 @@ export default async function HomePage() {
   return (
     <PageShell variant="default">
       <Hero />
+      {/* 前にこの端末で学習した人だけに、直近の 1 件を出す（初めての人には枠も余白も出さない） */}
+      <ResumeSlot quizzes={resumeQuizzes()} className={`${WIDE_CONTAINER} pt-4`} />
       <ExamCards exams={exams} />
       {/* 重点資格の note の案内（もくじ・試験の前後はその時期の商品）。資格カードの直後に置く（2026-11-22・表示がセッションの 12% だった） */}
       <NoteNowSection />

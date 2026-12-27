@@ -15,19 +15,6 @@
       }
     },
     {
-      "id": "ce-haigou-tekeisan-tooshi",
-      "kind": "video-pack",
-      "definition": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi",
-      "format": "compilation",
-      "qa": {
-        "avg": 2.67,
-        "blocks": 0,
-        "at": "2026-12-27",
-        "by": "Claude Code video-content-qa",
-        "inputSha256": "70182a11da50c5969390e53ed56aed57ab79c0cd4ef6dacaf6ce83c47f667712"
-      }
-    },
-    {
       "id": "ce-kiso-ippon",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon",
@@ -38,6 +25,24 @@
         "at": "2026-12-27",
         "by": "Claude Code video-content-qa",
         "inputSha256": "e38988f74e09fce97b943bc6c72960f4c63f1e93ad31a7e10fefde7f8f0b969a"
+      }
+    },
+    {
+      "id": "ig-concrete-route",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/profile-pinned/concrete-route"
+    },
+    {
+      "id": "ce-haigou-tekeisan-tooshi",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "70182a11da50c5969390e53ed56aed57ab79c0cd4ef6dacaf6ce83c47f667712"
       }
     },
     {
@@ -52,11 +57,6 @@
         "by": "Claude Code video-content-qa",
         "inputSha256": "8e03a21ddda24ee883841b1e11007522b0ad4f77a7e0bf00a8d4dd53a8862d01"
       }
-    },
-    {
-      "id": "ig-concrete-route",
-      "kind": "ig-pack",
-      "definition": "content/sns/instagram/profile-pinned/concrete-route"
     }
   ]
 }

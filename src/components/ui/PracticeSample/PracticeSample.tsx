@@ -1,3 +1,4 @@
+import { adGuard } from '@/config/ad-guard';
 import Link from 'next/link';
 import catalog from '../../../../config/products.json';
 import Disclosure from '@/components/ui/Disclosure/Disclosure';
@@ -32,8 +33,8 @@ export default function PracticeSample({ id }: { id: PracticeSampleId }) {
   const magazine = state === 'available' ? getMagazine(sample.productId as MagazineId) : null;
   const placement = `practice-sample-${id}`;
   return (
-    <aside aria-label={sample.title} data-practice-sample={id}
-      className="not-prose my-8 rounded-card-content border border-(--rule-soft) bg-(--paper) p-4 text-sm leading-7 text-(--ink-body) dark:border-(--rule-soft)">
+    <aside id={`practice-${id}`} aria-label={sample.title} data-practice-sample={id}
+      className={`${adGuard('practice')} not-prose my-8 scroll-mt-24 rounded-card-content border border-(--rule-soft) bg-(--paper) p-4 text-sm leading-7 text-(--ink-body) dark:border-(--rule-soft)`}>
       <p className="text-xs text-(--ink-muted)">無料の練習</p>
       <p className="font-bold text-(--ink)">{sample.title}</p>
       <p className="text-xs text-(--ink-muted)">{sample.source}</p>
@@ -51,6 +52,13 @@ export default function PracticeSample({ id }: { id: PracticeSampleId }) {
           </label>)}
         </div>
       </Disclosure>
+      {sample.revision && <Disclosure summary="直す前と直した後を見比べる（架空の答案）" variant="plain" className={BOX} summaryClassName={SUMMARY}>
+        <dl className="space-y-2 pb-3">
+          <div><dt className="font-bold text-(--ink)">直す前</dt><dd>{sample.revision.before}</dd></div>
+          <div><dt className="font-bold text-(--ink)">直した後</dt><dd>{sample.revision.after}</dd></div>
+          <div><dt className="font-bold text-(--ink)">直した理由</dt><dd>{sample.revision.why}</dd></div>
+        </dl>
+      </Disclosure>}
       <p className="mt-3 font-bold text-(--ink)">次に進む（買わずに続けてもかまいません）</p>
       <Link className={LINK} href={getPublicDocPath(sample.again.doc) + (sample.again.hash ? `#${sample.again.hash}` : '')}
         data-cta="nav" data-cta-label={`again-${id}`} data-cta-placement={placement}>{sample.again.label}</Link>
@@ -62,7 +70,7 @@ export default function PracticeSample({ id }: { id: PracticeSampleId }) {
             <p className="font-bold text-(--ink)">{magazine.title}</p>
             <p>価格: {magazine.price}</p>
             <p>収録:</p>
-            <ul className="list-disc pl-5">{contentsOf(row).map((c) => <li key={c}>{c}</li>)}</ul>
+            {contentsOf(row).length > 0 ? <ul className="list-disc pl-5">{contentsOf(row).map((c) => <li key={c}>{c}</li>)}</ul> : <p>{magazine.description}</p>}
             <p className="mt-2">使い方: {sample.usage}</p>
             <p className="mt-2">この教材が合わない人</p>
             <ul className="list-disc pl-5">{sample.notFor.map((n) => <li key={n}>{n}</li>)}</ul>

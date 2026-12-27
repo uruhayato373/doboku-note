@@ -22,6 +22,8 @@ on:
       - "content/sources/standards/comparison-review.json"
       - "config/policy-registry.json"
       - "config/exam-calendar.json"
+      - "config/exam-stats.json"
+      - "config/material-samples.json"
       - "config/keiken-answer-sheet-limits.json"
       - "config/note-funnel.json"
       - "config/site-cta-surfaces.json"

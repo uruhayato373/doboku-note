@@ -34,12 +34,12 @@
   <path class="line-main" d="M40,170 L287,120 L291,96 L362,84" />
   <path class="line-red" d="M40,170 C 55,150 70,142 82,145 C 110,170 160,240 205,248 C 260,240 320,200 356,170" />
   <text class="t-label" x="60" y="130">骨材（膨張）</text>
-  <text class="t-label" x="215" y="276" text-anchor="middle">セメントペースト（収縮）</text>
+  <text class="t-label" x="215" y="276" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">セメントペースト（収縮）</text>
   <text class="t-axis" x="287" y="80" text-anchor="middle">石英：573℃で相転移</text>
   <line class="line-gray" x1="252" y1="182" x2="252" y2="134" marker-end="url(#arr)" />
   <line class="line-gray" x1="252" y1="182" x2="252" y2="228" marker-end="url(#arr)" />
   <text class="t-label" x="244" y="200" text-anchor="end">膨張量の差</text>
-  <text class="t-label" x="244" y="214" text-anchor="end">（不整合）</text>
+  <text class="t-label" x="244" y="214" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">（不整合）</text>
   <text class="t-lead" x="20" y="340">読み取り</text>
   <rect class="box" x="20" y="346" width="360" height="140" rx="6" />
   <line class="line-main" x1="34" y1="368" x2="48" y2="368" />

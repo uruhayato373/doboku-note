@@ -1553,6 +1553,26 @@ export const ConfigPolicyRegistry = z
   })
   .strict();
 
+/** Instagram の「現場の実務」系列を投稿待ちへ自動で入れる方針（config/ig-genba-reels.json）。読み手は scripts/instagram/genba-reel.mjs */
+export const ConfigIgGenbaReels = z.object({
+  schemaVersion: z.literal(1),
+  enabled: z.boolean().describe('false の間は投稿待ちに入れない'),
+  decidedBy: z.string().min(1),
+  slot: z.string().min(1).describe('年間の枠（config.channel-annual-plan の instagram）'),
+  startOn: z.iso.date().describe('最初の投稿日の下限（JST）'),
+  weekday: z.number().int().min(0).max(6).describe('投稿予定の曜日（0 = 日）。Muse が下書きを出す月曜の後にする'),
+  timeJst: z.string().regex(/^\d{2}:\d{2}$/),
+  leadDays: z.number().int().min(3).describe('投稿日の何日前から投稿待ちに入れてよいか'),
+  trialCount: z.number().int().positive().describe('この本数を出したら止まる'),
+  continueRule: z.object({
+    afterPosted: z.number().int().positive().describe('この本数を出したら数字を見る'),
+    minWeeks: z.number().int().positive().describe('判定に要る GA4 の週の数'),
+    minWeeklyUsers: z.number().min(0).describe('Instagram からサイトに来た人（GA4・日本）の週平均の下限。届かなければ止まる'),
+  }).strict(),
+  waitWarnDays: z.number().int().positive().describe('予定日からこの日数を過ぎても投稿されなければ知らせる'),
+  items: z.array(z.string().regex(/^genba-[a-z0-9-]+$/)).min(1).superRefine(uniqueBy((x) => x, '台本')).describe('出す順の台本の id'),
+}).strict();
+
 /** 通常動画を人の承認なしで予約へ進める方針と関門の閾値（config/video-auto-publish.json）。読み手は video-publish-gate */
 export const ConfigVideoAutoPublish = z.object({
   schemaVersion: z.literal(1),

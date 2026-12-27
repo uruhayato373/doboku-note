@@ -21,6 +21,7 @@ import { collectPublishedDocs } from '../lib/published-docs.mjs';
 import { writeJsonIfChanged } from '../lib/write-generated.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
+import { studyRefs } from '../../src/lib/exam-study-links.mjs';
 import { articleLaws } from '../../src/lib/egov-links.mjs';
 
 const TAG_ALIASES = buildAliasMap(JSON.parse(readFileSync(join(ROOT, 'src/config/tags.json'), 'utf8')));
@@ -53,6 +54,7 @@ function main() {
 
   const docs = {};
   const byCategory = {};
+  const reviewLinks = [];
 
   for (const { slug, filePath, data } of publishedDocs) {
     // frontmatter を正規化して格納（slug はキーなので含めない）
@@ -109,7 +111,14 @@ function main() {
     }
 
     // 法令の ID（e-Gov の写しにある法令だけ・本文に初めて出た順）。法令はタグにしない（04_情報アーキテクチャ.md「法令ページ」）
-    const laws = articleLaws(readFileSync(filePath, 'utf8'), EGOV_LAWS);
+    const raw = readFileSync(filePath, 'utf8');
+    const laws = articleLaws(raw, EGOV_LAWS);
+    // 公開テキスト本文のリンクを正本にする。逆引き用の対応を手で二重管理しない。
+    if (data.category === 'administrative-scrivener' && data.group === 'textbook') {
+      for (const { exam, ...ref } of studyRefs(raw)) {
+        reviewLinks.push({ target: `${data.category}-primary-${exam}`, ref: { ...ref, slug } });
+      }
+    }
     // 法令の解説を兼ねる記事（explainsLaw）は、本文がリンクしていなくてもその法令を引く記事に数える（先頭に置く）
     const lawIds = [...new Set([...(meta.explainsLaw && EGOV_LAWS[meta.explainsLaw] ? [meta.explainsLaw] : []), ...laws.map((law) => law.lawId)])];
     if (lawIds.length) {
@@ -124,6 +133,12 @@ function main() {
     // カテゴリ別カウント
     const cat = data.category || '_uncategorized';
     byCategory[cat] = (byCategory[cat] || 0) + 1;
+  }
+
+  // 全記事の走査後に解決する。相手側も公開されている組だけを残す。
+  for (const { target, ref } of reviewLinks) {
+    const exam = docs[target];
+    if (exam?.group === 'primary') (exam.studyLinks ??= []).push(ref);
   }
 
   const published = Object.keys(docs).length;

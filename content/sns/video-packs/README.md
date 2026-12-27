@@ -83,7 +83,7 @@
 | `hissu1-kensetsu-dx` | 建設DX・i-Construction — 施策の全体像と論点 | DX施策の名前は知っていても論文で使える形になっていない | exam-point | 停止 | 台本/構成 | `pe-construction-required-magazine` |
 | `kaitourei-tsukaikata` | 模範解答の正しい使い方 — 写経では受からない | 解答例を読んでも自分の答案がよくならない | howto | 停止 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-environment-shutsudai-yomikata` | 建設部門 建設環境｜出題の読み方 | 建設環境の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、題材が幅広い中で数の指定や除外の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-environment-magazine` |
-| `pe-fugoukaku-ichinen` | 技術士二次｜不合格からの1年の組み直し方【建設部門】 | 不合格の後、次の1年を何から始めればよいか決められない | roadmap | レビュー | 台本/構成 | `pe-construction-required-magazine` |
+| `pe-fugoukaku-ichinen` | 技術士二次｜不合格からの1年の組み直し方 | 不合格の後、次の1年を何から始めればよいか決められない | roadmap | レビュー | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-fugoukaku-toan` | 技術士建設部門 不合格の答案はどこで落ちるか — 評価項目に照らして点検する | 筆記試験の答案がどこで点を落としたのか分からず、来年度の学習をどこから直せばよいか決められない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-geotechnical-shutsudai-yomikata` | 建設部門 土質及び基礎｜出題の読み方 | 土質及び基礎の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、数や図の条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-geotechnical-magazine` |
 | `pe-goukaku-taikenki-80` | 公務員技術者の技術士合格体験記80本を読んで数えた｜受かった人は何をしていたか | 周りに技術士が少なく、受かった人が実際に何をしていたか分からないので、自分の準備が合っているか確かめられない | roadmap | 予約 | 台本/構成 | `site-article` |

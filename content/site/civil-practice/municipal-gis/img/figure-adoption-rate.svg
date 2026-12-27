@@ -31,7 +31,6 @@
   <text class="t12 b" x="14" y="80">市区町村</text>
   <text class="m" x="14" y="96">母数1,741団体</text>
   <rect class="brand" x="128" y="64" width="163.044" height="30" rx="4"/>
-  <text class="t12" x="138" y="84">64.7％（1,126団体）</text>
   <path class="ax" d="M128,22V98"/>
   <path class="grid" d="M254,22V98"/>
   <text class="m" x="254" y="112" text-anchor="middle">50</text>
@@ -71,4 +70,5 @@
   <rect class="sf" x="10" y="424" width="380" height="60" rx="8"/>
   <text class="m" x="22" y="446">出典：総務省の調査（令和7年12月とりまとめ）</text>
   <text class="m" x="22" y="464">基準日：令和6年4月1日現在</text>
+  <text class="t12" x="138" y="84" paint-order="stroke" stroke="#e8f0fe" stroke-width="5" stroke-linejoin="round">64.7％（1,126団体）</text>
 </svg>

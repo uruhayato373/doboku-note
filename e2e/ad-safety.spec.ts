@@ -102,7 +102,7 @@ test('検索語なし・0 件では手動の枠を出さず、結果があると
   await expect(page.locator('[data-adsense]')).toHaveCount(0);
   await page.goto('/search?q=コンクリート');
   await expect(page.locator('[data-adsense]').first()).toBeAttached();
-  const box = page.locator('main').getByPlaceholder('キーワードを入力して検索...');
+  const box = page.locator('main').getByRole('combobox');
   await box.fill('жщюя');
   await box.press('Enter');
   await expect(page.getByText('一致する記事が見つかりませんでした')).toBeVisible();

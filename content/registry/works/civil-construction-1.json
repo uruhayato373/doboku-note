@@ -27,6 +27,36 @@
       }
     },
     {
+      "id": "c1-genba-audit-records",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-audit-records"
+    },
+    {
+      "id": "c1-genba-formwork",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-formwork"
+    },
+    {
+      "id": "c1-genba-hydration",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-hydration"
+    },
+    {
+      "id": "c1-genba-inspector",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-inspector"
+    },
+    {
+      "id": "c1-genba-rating",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-rating"
+    },
+    {
+      "id": "c1-genba-rebar-cover",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/genba-rebar-cover"
+    },
+    {
       "id": "c1-ichiji-derujun-tokuten",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-derujun-tokuten",
@@ -158,19 +188,6 @@
         "at": "2026-12-07",
         "by": "Claude Code video-content-qa",
         "inputSha256": "d1cb8bf436b2cb7db668aca5976b5124322ceb5236f31d1ddeab47530f51acf8"
-      }
-    },
-    {
-      "id": "c1-kouzou-suiri-kiso",
-      "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/c1-kouzou-suiri-kiso",
-      "format": "compilation",
-      "qa": {
-        "avg": 2.33,
-        "blocks": 0,
-        "at": "2026-12-27",
-        "by": "Claude Code video-content-qa",
-        "inputSha256": "f27d21b9dd09c78e537791515b6c546217da003dd30f5001ed38206776a93782"
       }
     },
     {
@@ -456,19 +473,6 @@
       }
     },
     {
-      "id": "owner-shinro-hikaku",
-      "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/owner-shinro-hikaku",
-      "format": "compilation",
-      "qa": {
-        "avg": 2.5,
-        "blocks": 0,
-        "at": "2026-12-27",
-        "by": "Claude Code video-content-qa",
-        "inputSha256": "746e6465bb626ebe134bc64144d80fdafdb458cc1d58712d5a3dd7961f03f312"
-      }
-    },
-    {
       "id": "owner-zumen-yomikata",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata",
@@ -486,6 +490,32 @@
       "kind": "x-thread",
       "definition": "content/sns/x/draft/124-public-questions-2027",
       "legacyKey": "124-public-questions-2027"
+    },
+    {
+      "id": "c1-kouzou-suiri-kiso",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-kouzou-suiri-kiso",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "f27d21b9dd09c78e537791515b6c546217da003dd30f5001ed38206776a93782"
+      }
+    },
+    {
+      "id": "owner-shinro-hikaku",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/owner-shinro-hikaku",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "746e6465bb626ebe134bc64144d80fdafdb458cc1d58712d5a3dd7961f03f312"
+      }
     }
   ]
 }

@@ -116,6 +116,7 @@ export const DATASETS = [
   d('config.content-themes', 'config/content-themes.json', 'config', 'product', '制作物のテーマの語彙とチャネル→テーマの写し方', { schema: 'ConfigContentThemes' }),
   d('config.note-funnel', 'config/note-funnel.json', 'config', 'product', 'note 導線（ファネル）の構成', { schema: 'NoteFunnel' }),
   d('config.site-cta-surfaces', 'config/site-cta-surfaces.json', 'config', 'product', 'サイトの広い面（資格トップ・記事の横の欄・記事末のタイル・/links の先頭）から note のもくじ・パック・単品のどこへ案内するか（季節の切り替えを含む・DN-1223）', { schema: 'ConfigSiteCtaSurfaces' }),
+  d('config.material-samples', 'config/material-samples.json', 'config', 'product', '買う前に無料で試せる見本の対応表（商品 id の型 → 記事の無料ページ。全件の照合は check-learning-entry）', { schema: 'ConfigMaterialSamples' }),
   d('config.note-magazine-membership', 'config/note-magazine-membership.json', 'config', 'product', 'マガジン収録の期待値', { schema: 'ConfigNoteMagazineMembership' }),
   d('config.note-price-consistency', 'config/note-price-consistency.json', 'config', 'product', '単品価格のずれを止める検査の設定', { schema: 'ConfigNotePriceConsistency' }),
   d('config.note-intro-standard', 'config/note-intro-standard.json', 'config', 'product', 'note 記事の冒頭の標準（1級・2級・両方の型を variants に）', { schema: 'ConfigNoteIntroStandard', refs: [{ at: 'variants.*.magazines', to: 'product', keys: true, ignore: ['civil-mokuji'], copies: { url: 'catalog.noteUrl' } }] }),
@@ -175,6 +176,7 @@ export const DATASETS = [
   d('config.youtube-production-disclosure', 'config/youtube-production-disclosure.json', 'config', 'sns', 'YouTube の制作の開示（合成メディア）', { schema: 'ConfigYoutubeProductionDisclosure' }),
   d('config.youtube-formats', 'config/youtube-formats.json', 'config', 'sns', 'YouTube の動画の型と採否（商品展開）・自社チャンネル', { schema: 'ConfigYoutubeFormats' }),
   d('config.youtube-shorts-formats', 'config/youtube-shorts-formats.json', 'config', 'sns', 'YouTube ショートの型と、表紙・題名・冒頭のコピーで使ってよい線', { schema: 'ConfigYoutubeShortsFormats' }),
+  d('config.ig-genba-reels', 'config/ig-genba-reels.json', 'config', 'sns', 'Instagram の「現場の実務」系列を投稿待ちへ自動で入れる方針（開始・週の曜日・本数・止める基準・台本の順）', { schema: 'ConfigIgGenbaReels' }),
   d('config.video-auto-publish', 'config/video-auto-publish.json', 'config', 'sns', '通常動画を人の承認なしで予約へ進める方針と関門の閾値', { schema: 'ConfigVideoAutoPublish' }),
   d('config.content-registry', 'config/content-registry.json', 'config', 'sns', 'コンテンツ台帳の設定（チャネル×形式・ID 規則・状態の語彙と遷移・切り替え済みのチャネル）', { schema: 'ConfigContentRegistry' }),
   // コンテンツ台帳（content/registry）。資格ごとの 1 ファイル。設計は content-registry.md

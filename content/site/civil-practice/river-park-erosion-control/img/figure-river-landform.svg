@@ -17,7 +17,7 @@ text{font-family:Inter,"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;fon
 <text class="b" x="75" y="150">山地</text><text x="75" y="166">土砂の供給源</text>
 <text class="b" x="175" y="160">扇状地</text><text x="175" y="176">土石流に注意</text>
 <text class="b" x="280" y="160">氾濫平野</text><text x="280" y="176">洪水が広がる</text>
-<text class="b" x="362" y="160">海</text><text x="362" y="176">高潮</text>
+<text class="b" x="362" y="160" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">海</text><text x="362" y="176">高潮</text>
 <line x1="15" y1="212" x2="385" y2="212" stroke="#d7d7d7"/>
 <text class="s" x="20" y="232">氾濫平野の横断（洪水時）</text>
 <polygon points="20,312 60,314 85,300 100,292 140,292 155,300 165,328 195,328 205,300 220,292 262,292 280,306 292,322 310,322 322,310 340,312 380,314 380,388 20,388" fill="#f5f5f5"/>

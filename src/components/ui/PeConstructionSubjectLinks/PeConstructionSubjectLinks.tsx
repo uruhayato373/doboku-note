@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { DocMeta } from '@/lib/docs';
 import type { DocGroupKey } from '@/lib/doc-classifier';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
-import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
+import MetaListItem, { META_ROW_LINK } from '@/components/ui/MetaListItem/MetaListItem';
 import linksConfig from '@/config/pe-construction-exam-keyword-links.json';
 import { getPublicDocPath } from '@/lib/content-routes';
 import {
@@ -73,10 +73,10 @@ export default function PeConstructionSubjectLinks({
     <MetaCard
       ariaLabel={isExam ? 'この科目の対策記事' : 'この科目の過去問'}
       trackNav="pe-construction-subject-links" title={isExam ? 'この科目の対策記事' : 'この科目の過去問'} lead={<>{subject?.label ?? '同じ科目'}を年度・論点の両方向から確認できます</>}>
-      <ul className="space-y-2">
+      <ul className="sm:space-y-2">
         {targets.map(({ slug, meta }) => (
           <li key={slug}>
-            <Link href={getPublicDocPath(slug)} className="block group">
+            <Link href={getPublicDocPath(slug)} className={META_ROW_LINK}>
               <MetaListItem title={meta.shortTitle ?? meta.title} />
             </Link>
           </li>

@@ -20,7 +20,7 @@
 
   <text class="t-sec" x="20" y="26">乾燥面に近いほど強度が低い</text>
   <path class="ax" d="M56,46 L56,300 L356,300"/>
-  <text x="20" y="62">圧縮強度</text>
+  <text x="20" y="62" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">圧縮強度</text>
   <text x="256" y="324">乾燥面からの距離</text>
   <text x="62" y="316">表面</text>
   <path class="c-sp" d="M60,90 L346,90"/>

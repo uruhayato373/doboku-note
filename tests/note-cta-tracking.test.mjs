@@ -37,7 +37,7 @@ test('単品の精読ガイド5枚も分類画像を使い、個別のURL・商�
   }
 });
 
-test('完成画像のバナーに価格・説明を添えず、商品一覧は識別名だけを表示する', () => {
+test('完成画像のバナーに価格・説明を添えず、画像の外に教材名と移動先を文字で出す', () => {
   const rows = JSON.parse(execFileSync(process.execPath, [join(ROOT, 'node_modules/tsx/dist/cli.mjs'), '-e', `
     import React from 'react';
     import {renderToStaticMarkup} from 'react-dom/server';
@@ -56,9 +56,10 @@ test('完成画像のバナーに価格・説明を添えず、商品一覧は�
     assert.ok(!row.html.includes('商品説明の重複を表示しない'));
     const content = row.html.match(/<a\b[^>]*>([\s\S]*?)<\/a>/)[1];
     const visibleText = Array.from(content.matchAll(/>([^<]+)</g), ([, text]) => text).join('').trim();
-    assert.equal(visibleText, row.compact ? '年度別PDF教材' : '');
+    assert.match(visibleText, /年度別PDF教材/); // 画像を読めなくても何の教材か分かる
+    if (!row.compact) assert.match(visibleText, /note/); // 外へ出ることを文字で示す
     assert.match(content, /<img /);
-    assert.match(row.html, /alt="教材の内容を見る"/);
+    assert.match(content, /<img [^>]*alt=""/); // 名前は文字で出すので、画像の読み上げは重ねない
     assert.match(row.html, /data-cta-placement="article-mid"/);
   }
 });

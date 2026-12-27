@@ -937,11 +937,43 @@
     },
     "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
       "verdict": "pass",
-      "note": "youtube.json の題名・説明文を確認。題名は表紙と一致、章は0:00と第1〜9章が順番どおりで26:22に収まり字幕の章頭と一致、CTAの note（1級土木一次・公開中1480円）とサイト記事は実在（200）。誤字・言い過ぎ・年度の矛盾なし。画像と動画は前回合格から変化なし（sha一致）。公開日時は意図して未設定。音声と動画の再生は未確認。",
-      "at": "2026-12-27T04:08:13.869Z",
+      "note": "再描画した完成動画を確認。第9章の秒読み30コマ全部で数字は下端の帯に出て、文字・図との重なりなし、判読可。字幕との時間重複0。全114場面を各1フレームと場面一覧・表紙・台本・説明文で確認し、切れ・重なり・順序の問題なし。音声は未確認",
+      "at": "2026-12-27T08:51:08.576Z",
       "visualDigest": "a33c67d5c412c1b00bc3277dc7119c62d721ad473f73b29934d40db3e6fb9f6e",
-      "finalDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d",
-      "contentDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d"
+      "finalDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d",
+      "contentDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d"
+    },
+    "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform": {
+      "verdict": "pass",
+      "note": "題名修正後の再確認。新題名は表紙・中身と一致し、資格名の重複は解消。説明文2行目は旧表記「技術士 総監｜…」の引用が残るが内容の食い違いは無い(軽微)。表紙と場面118枚の一覧で切れ・重なり・誤字は見当たらず、順序は台本どおり。有料CTAはnoteマガジン1件(tradeoff-5kanri)、他は無料解説リンク。試験の枠の記述はサイト記事と一致し合格の約束なし。音声と動画の再生は未確認",
+      "at": "2026-12-27T08:27:28.665Z",
+      "visualDigest": "bcb45139b6db9e99845b65059ff7e709d1a57e8ffaf3198941f90273f7049e37",
+      "finalDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab",
+      "contentDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab"
+    },
+    "concrete-engineer/ce-kiso-ippon/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画後の完成動画(sha256 b34d843f)を確認。問1-8の秒読み24フレーム(3,2,1)は下端の字幕帯に出て図・文字と重ならず読める。表紙・題名・全149場面(一覧8枚と動画中の各場面1フレーム)の順序と文字、CTA、試験日記述(無し)に問題なし。字幕はAE剤・A/B/C種を読み(エーイー剤等)で表記。音声は未確認。youtube.jsonのsha256は旧描画の値で要更新。",
+      "at": "2026-12-27T08:05:59.336Z",
+      "visualDigest": "dcea5b6ebcd6a3d840b80d76c1d27b1d40bf1b9e39a1427861e58c1c820c9354",
+      "finalDigest": "5096715ffca16ea33800ff939a8ebc7046ffa21cdb9e07fa035c136758cdadd9",
+      "contentDigest": "5096715ffca16ea33800ff939a8ebc7046ffa21cdb9e07fa035c136758cdadd9"
+    },
+    "civil-construction-1/owner-zumen-yomikata/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全77場面(欠け0、拡大して確認)に切れ・重なり・誤字なし。場面順は台本と一致、チャプター時刻は字幕と一致。CTAは実務記事1件(HTTP 200)、著者資格はconfig/author-qualifications.jsonと一致、試験日の記述と合格の約束なし、数値は架空の例と台本に明記。軽微: 題名の【1級土木】はowner系列の共通表記で中身は実務の図面読解、タグ『答案の書き方』は内容と合わない。音声は未確認、動画ファイルの再生は未確認。",
+      "at": "2026-12-27T08:06:15.443Z",
+      "visualDigest": "7388c00f938d68a0a49ea0d5b30692a500feb89931b8807d797029d1d6386d2b",
+      "finalDigest": "47b1b0e2d804daf0f72a8594416e4bd0d84e651cface4ad29f291d1cc4bcf4c6",
+      "contentDigest": "47b1b0e2d804daf0f72a8594416e4bd0d84e651cface4ad29f291d1cc4bcf4c6"
+    },
+    "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・全122場面の一覧シート（6枚は拡大）・台本を確認。切れ・重なり・誤字は見当たらず、章順は台本と一致、架空例の計算は台本と画面で整合。CTAは手計算ドリル（noteのURLは200）で無料記事は補助。持ち物は解き方ガイドの令和8年の記載と一致。音声は未確認、動画ファイルの再生は未確認（尺43:08のみ確認）。軽微: ずれ122.5mm・偏心50秒の画面に『1ラジアン20万秒とする』の前提が出ない（ナレーション台本にはある）。タグに『答案の書き方』（択一試験には合いにくい）",
+      "at": "2026-12-27T08:44:26.490Z",
+      "visualDigest": "e0abb799406e658db99fd95c1b8c9353832626c511ee057f47e6d772c19a4fb9",
+      "finalDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1",
+      "contentDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1"
     },
     "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
       "verdict": "fail",

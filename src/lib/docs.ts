@@ -5,10 +5,11 @@ import { GetObjectCommand, ListObjectsV2Command } from '@aws-sdk/client-s3';
 import { getS3Client } from './r2-client';
 import { readLocalPost, findLocalMdxFiles } from './local-post-reader';
 import docMetaIndex from '@/config/doc-meta-index.json';
-import { rewriteLegacyDocUrls } from '@/lib/content-routes';
+import { addStudyLinks } from './exam-study-links.mjs';
+import { getPublicDocPath, rewriteLegacyDocUrls } from '@/lib/content-routes';
 
 type DocMetaIndex = {
-  docs: Record<string, Omit<DocMeta, 'slug'> & { slug?: string }>;
+  docs: Record<string, Omit<DocMeta, 'slug'> & Pick<DocMeta, 'studyLinks'> & { slug?: string }>;
 };
 
 const typedDocMetaIndex = docMetaIndex as DocMetaIndex;
@@ -19,6 +20,15 @@ function isMissingObjectError(error: unknown): boolean {
     ? (error as { $metadata?: { httpStatusCode?: number } }).$metadata
     : undefined;
   return error.name === 'NoSuchKey' || metadata?.httpStatusCode === 404;
+}
+
+function prepareDocBody(slug: string, content: string): string {
+  const body = preprocessMDX(parseCallouts(content));
+  const refs = typedDocMetaIndex.docs[slug]?.studyLinks;
+  if (!refs?.length) return body;
+  return addStudyLinks(body, refs.map(({ number, heading, slug: chapter, anchor }) => ({
+    number, heading, href: `${getPublicDocPath(chapter)}#${anchor}`,
+  })));
 }
 
 /**
@@ -129,6 +139,7 @@ export type DocMeta = {
   section?: string;
   guide_order?: number;
   textbook_order?: number;
+  studyLinks?: Array<{ number: number; heading: string; slug: string; anchor: string }>;
   toc_min_heading_level?: number;
   toc_max_heading_level?: number;
   published?: boolean; // true=published, false=draft
@@ -224,7 +235,7 @@ export const getDoc = cache(async function getDoc(slug: string): Promise<Doc | n
       return null;
     }
 
-    const processedContent = preprocessMDX(parseCallouts(matterResult.content));
+    const processedContent = prepareDocBody(slug, matterResult.content);
 
     return {
       meta: {
@@ -266,7 +277,7 @@ export const getDoc = cache(async function getDoc(slug: string): Promise<Doc | n
       return null;
     }
 
-    const processedContent = preprocessMDX(parseCallouts(matterResult.content));
+    const processedContent = prepareDocBody(slug, matterResult.content);
 
     return {
       meta: {

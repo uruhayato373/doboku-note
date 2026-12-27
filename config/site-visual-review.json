@@ -127,7 +127,7 @@
       "key": "standards-chapter",
       "label": "基準書の章",
       "pageType": "standards-chapter",
-      "path": "/standards/kinki/common/chapters/1-3"
+      "path": "/standards/mlit/common/1-3"
     },
     {
       "key": "topics",
@@ -152,6 +152,42 @@
       "label": "運営者情報",
       "pageType": "about",
       "path": "/about"
+    },
+    {
+      "key": "search",
+      "label": "検索（結果あり）",
+      "pageType": "search",
+      "path": "/search?q=%E7%9B%9B%E5%9C%9F"
+    },
+    {
+      "key": "primary-paper",
+      "label": "1級土木 第一次検定の問題",
+      "pageType": "exam-past-exam",
+      "path": "/exam/civil-construction-1/primary/r08-a"
+    },
+    {
+      "key": "exam-hub-gyosei",
+      "label": "資格の入口（行政書士・教材なし）",
+      "pageType": "exam-hub",
+      "path": "/exam/administrative-scrivener"
+    },
+    {
+      "key": "quiz",
+      "label": "過去問の演習",
+      "pageType": "tools",
+      "path": "/tools/kakomon-quiz"
+    },
+    {
+      "key": "laws",
+      "label": "法令の入口",
+      "pageType": "laws",
+      "path": "/laws"
+    },
+    {
+      "key": "practice-index",
+      "label": "実務の入口",
+      "pageType": "practice-index",
+      "path": "/practice"
     }
   ]
 }

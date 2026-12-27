@@ -73,7 +73,7 @@ export default function AuthorCard({
           </a>
           <Link
             href="/about"
-            className="mt-2 block text-xs text-(--ink-muted) hover:text-(--accent) hover:underline"
+            className="mt-2 flex items-center gap-1 text-xs text-(--ink-muted) hover:text-(--accent) hover:underline max-sm:min-h-11"
           >
             運営者・編集方針について <Arrow />
           </Link>

@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-5kanri-ichikouji/work/cover-pop.c6e5bea0.png",
+        "sha256": "c6e5bea050d9ef845e1cbd15fd24b1baf4e1e1a56633f368c185015d77f7c61e",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "a39d8a071cd1930706d91b61a1001e90946023906bf84a06d24e614f2319fd79"
+      }
     }
   }
 }
