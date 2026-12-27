@@ -11,8 +11,15 @@
       "variant": "t01",
       "legacyKey": "draft/130-pavement-1-applied-2027#1",
       "copy": "content/sns/x/draft/130-pavement-1-applied-2027/tweets.md#tweet/1",
-      "status": "draft",
-      "planSlot": "x-pv1-2027"
+      "status": "approved",
+      "planSlot": "x-pv1-2027",
+      "publishAt": "2027-02-02T07:44:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "8380cdb0323320e6f4806ff7620ed01cd8667674ef971ae868a705023180ad08",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pavement-1/pavement-1-applied/x.post.t02",
@@ -22,8 +29,15 @@
       "variant": "t02",
       "legacyKey": "draft/130-pavement-1-applied-2027#2",
       "copy": "content/sns/x/draft/130-pavement-1-applied-2027/tweets.md#tweet/2",
-      "status": "draft",
-      "planSlot": "x-pv1-2027"
+      "status": "approved",
+      "planSlot": "x-pv1-2027",
+      "publishAt": "2027-02-14T20:14:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "12a3e1586c529938b2026b03e90b2c33e5ff84248cb420f91e064455f8a86971",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pavement-1/pavement-1-applied/x.post.t03",
@@ -33,8 +47,15 @@
       "variant": "t03",
       "legacyKey": "draft/130-pavement-1-applied-2027#3",
       "copy": "content/sns/x/draft/130-pavement-1-applied-2027/tweets.md#tweet/3",
-      "status": "draft",
-      "planSlot": "x-pv1-2027"
+      "status": "approved",
+      "planSlot": "x-pv1-2027",
+      "publishAt": "2027-02-22T12:31:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "332245f7b965f6f3a9838f5bf8e97304357b3fe0ec34e8899e336964b23e84f1",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "pavement-1/pavement-1-applied/x.post.t04",
@@ -44,8 +65,15 @@
       "variant": "t04",
       "legacyKey": "draft/130-pavement-1-applied-2027#4",
       "copy": "content/sns/x/draft/130-pavement-1-applied-2027/tweets.md#tweet/4",
-      "status": "draft",
-      "planSlot": "x-pv1-2027"
+      "status": "approved",
+      "planSlot": "x-pv1-2027",
+      "publishAt": "2027-03-17T19:46:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "f5c40c387bc45ce1f3accd68f6f0bbf7ea9c150a45a70e31a2b2d8dd398eade0",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "pavement-1/pavement-1-applied/x.post.t05",
@@ -55,8 +83,15 @@
       "variant": "t05",
       "legacyKey": "draft/130-pavement-1-applied-2027#5",
       "copy": "content/sns/x/draft/130-pavement-1-applied-2027/tweets.md#tweet/5",
-      "status": "draft",
-      "planSlot": "x-pv1-2027"
+      "status": "approved",
+      "planSlot": "x-pv1-2027",
+      "publishAt": "2027-03-21T12:49:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "fc443fca9795593c13cff49f3be5d55604b978276d4bda711a01872da9efdbc1",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     }
   ]
 }

@@ -793,7 +793,15 @@
       "variant": "t01",
       "legacyKey": "draft/101-civil-textbook-diagrams#1",
       "copy": "content/sns/x/draft/101-civil-textbook-diagrams/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-01-28T12:47:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "6551b34107851bd9ab294c3db26d22a65e95010b099c2eefbd63e3808f2f477b",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil-textbook-diagrams/x.post.t02",
@@ -803,7 +811,15 @@
       "variant": "t02",
       "legacyKey": "draft/101-civil-textbook-diagrams#2",
       "copy": "content/sns/x/draft/101-civil-textbook-diagrams/tweets.md#tweet/2",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-24T07:51:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "90efc86264a0c2be8813f94137dd30c4b7caae7afbe87b8d8ab45301b93444ad",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil-textbook-diagrams/x.post.t03",
@@ -813,7 +829,15 @@
       "variant": "t03",
       "legacyKey": "draft/101-civil-textbook-diagrams#3",
       "copy": "content/sns/x/draft/101-civil-textbook-diagrams/tweets.md#tweet/3",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-01-23T21:28:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "9428b94e81dbe16cfb07bb139dc1f87a289c4ad88c96f5ba0356eb4d6f08c65a",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil-textbook-diagrams/x.post.t04",
@@ -823,7 +847,15 @@
       "variant": "t04",
       "legacyKey": "draft/101-civil-textbook-diagrams#4",
       "copy": "content/sns/x/draft/101-civil-textbook-diagrams/tweets.md#tweet/4",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-01T07:59:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "98162871ce38c2cfbfc5715a3b28ca77d631f840f9de245541d41f322ca95d6c",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-08-boost/x.post.t01",
@@ -1241,7 +1273,15 @@
       "variant": "t01",
       "legacyKey": "draft/109-civil1-construction-diagrams#1",
       "copy": "content/sns/x/draft/109-civil1-construction-diagrams/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-17T07:46:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "4caa0e227bc89d849017783dbfb240ec2532d207a91ed47ea4134390de9bfb85",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-construction-diagrams/x.post.t02",
@@ -1251,7 +1291,15 @@
       "variant": "t02",
       "legacyKey": "draft/109-civil1-construction-diagrams#2",
       "copy": "content/sns/x/draft/109-civil1-construction-diagrams/tweets.md#tweet/2",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-01-25T19:39:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "dd5a8f3ad23107b01443f3019aeee1dde8fe020d73fbc9657b65b28f67f64b04",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-construction-diagrams/x.post.t03",
@@ -1261,7 +1309,15 @@
       "variant": "t03",
       "legacyKey": "draft/109-civil1-construction-diagrams#3",
       "copy": "content/sns/x/draft/109-civil1-construction-diagrams/tweets.md#tweet/3",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-02-19T08:22:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "e8ee530c6a8a1103481fd5ed5f6178c3f3f069be159ffe68337b64e08ab85f76",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-construction-diagrams/x.post.t04",
@@ -1271,7 +1327,15 @@
       "variant": "t04",
       "legacyKey": "draft/109-civil1-construction-diagrams#4",
       "copy": "content/sns/x/draft/109-civil1-construction-diagrams/tweets.md#tweet/4",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-27T20:56:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "f7a13cd3ca655ca08c64bf25644abf32333e15915784e1f3917c06e666480f1f",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-construction-diagrams/x.post.t05",
@@ -1281,7 +1345,15 @@
       "variant": "t05",
       "legacyKey": "draft/109-civil1-construction-diagrams#5",
       "copy": "content/sns/x/draft/109-civil1-construction-diagrams/tweets.md#tweet/5",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-01-29T08:22:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "4ef9d5c71a3d75ea5a03f174b3eca5b7fb7e90b8894fe89a08809cbd77e444a1",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-diagram-reuse/x.post.t01",
@@ -1291,7 +1363,15 @@
       "variant": "t01",
       "legacyKey": "draft/097-civil1-diagram-reuse#1",
       "copy": "content/sns/x/draft/097-civil1-diagram-reuse/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-15T07:17:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "12eb27ab674d02835747ee103219906f08b11a642488798212038ffa9c84b91e",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-diagram-reuse/x.post.t02",
@@ -1301,7 +1381,15 @@
       "variant": "t02",
       "legacyKey": "draft/097-civil1-diagram-reuse#2",
       "copy": "content/sns/x/draft/097-civil1-diagram-reuse/tweets.md#tweet/2",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-09T19:53:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "71bca71ad16e5235d0c610479c86bf50e6e0567b85f96b357e439614db318d1c",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-diagram-reuse/x.post.t03",
@@ -1311,7 +1399,15 @@
       "variant": "t03",
       "legacyKey": "draft/097-civil1-diagram-reuse#3",
       "copy": "content/sns/x/draft/097-civil1-diagram-reuse/tweets.md#tweet/3",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-03-24T12:11:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "ab4b557cb6e4e416138d5bca3555a61437d24056065122e3c286ba925cb3ceb9",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t01",
@@ -1321,8 +1417,15 @@
       "variant": "t01",
       "legacyKey": "draft/125-civil1-gakka-2027#1",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/1",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-06T21:13:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "69ced1a4ec4b03c208e6062efe1ed28cf815f08d059054adadf82b0ecefcb715",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t02",
@@ -1332,8 +1435,15 @@
       "variant": "t02",
       "legacyKey": "draft/125-civil1-gakka-2027#2",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/2",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-16T12:43:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "6c3a1759f5cb6b37f44800aec7cfd7b8a2266f3d6391d68fc25b63139a7522ee",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t03",
@@ -1343,8 +1453,15 @@
       "variant": "t03",
       "legacyKey": "draft/125-civil1-gakka-2027#3",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/3",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-23T07:59:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "c60a2daeb60f4e8aedc6bebd6b4e7ff3bef400e5df3ecd1a26d4b8dcfd3f4666",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t04",
@@ -1354,8 +1471,15 @@
       "variant": "t04",
       "legacyKey": "draft/125-civil1-gakka-2027#4",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/4",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-13T07:39:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "0aa7ece40391d9e84ea75341ca92f238e311e43ae3df405b788cc2c68262db04",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t05",
@@ -1365,8 +1489,15 @@
       "variant": "t05",
       "legacyKey": "draft/125-civil1-gakka-2027#5",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/5",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-25T12:33:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "5974f9c1e1d978da5725982ca0cd0f91930f25e3e04fbf3b3b36293edf9f6a2d",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t06",
@@ -1376,8 +1507,15 @@
       "variant": "t06",
       "legacyKey": "draft/125-civil1-gakka-2027#6",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/6",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-30T19:38:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "a9fbdd0e91793bb60d70923bbc945e2996911c9e18e6c270c619d7c912267e30",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t07",
@@ -1387,8 +1525,15 @@
       "variant": "t07",
       "legacyKey": "draft/125-civil1-gakka-2027#7",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/7",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-22T07:47:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "998154c7a0aa1251d5cb68cbf844e76c6fa76fc5ad252db7db5b5a367fbd2a97",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t08",
@@ -1398,8 +1543,15 @@
       "variant": "t08",
       "legacyKey": "draft/125-civil1-gakka-2027#8",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/8",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-02T20:08:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "c984320a4a80b2d2d96a7c5f89f61ddd9e65c867e6434e8d5f77a4a193bd424f",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t09",
@@ -1409,8 +1561,15 @@
       "variant": "t09",
       "legacyKey": "draft/125-civil1-gakka-2027#9",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/9",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-09T20:48:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "682e5a34075dde90acb5e369c3cafb26b090ace8072b76763cb1c0a34e4a71c3",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t10",
@@ -1420,8 +1579,15 @@
       "variant": "t10",
       "legacyKey": "draft/125-civil1-gakka-2027#10",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/10",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-20T19:47:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "277ee2a7cfdf916af7234d937c81a122b0229c6fadb536bdf5e0416e3a33b7cb",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t11",
@@ -1431,8 +1597,15 @@
       "variant": "t11",
       "legacyKey": "draft/125-civil1-gakka-2027#11",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/11",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-24T21:27:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "791e03a7034873fc69a1efa20ee137ffe7d4e513380a131760b817d94199e03b",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t12",
@@ -1442,8 +1615,15 @@
       "variant": "t12",
       "legacyKey": "draft/125-civil1-gakka-2027#12",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/12",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-31T08:11:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "0266a868e92ffca40ef23f52022926341efec3fd095afc0427df77a1ee392d8a",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t13",
@@ -1453,8 +1633,15 @@
       "variant": "t13",
       "legacyKey": "draft/125-civil1-gakka-2027#13",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/13",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-11T12:33:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "514e7ce295a7bf915404e803f2245ca4ad7ef7cce6a80ea6527ab0a5c796dc7c",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t14",
@@ -1464,8 +1651,15 @@
       "variant": "t14",
       "legacyKey": "draft/125-civil1-gakka-2027#14",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/14",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-04T20:51:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "4b016d2d7ba86c871514a10f51443e3a587b59a52aece5f900fdca968c5c7b49",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t15",
@@ -1475,8 +1669,15 @@
       "variant": "t15",
       "legacyKey": "draft/125-civil1-gakka-2027#15",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/15",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-14T21:23:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "6e0b6b6acd7bbfff51ba63aa7b0451a8a3851d0ec6d2333417e2ff5cc4bb5cd5",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t16",
@@ -1486,8 +1687,15 @@
       "variant": "t16",
       "legacyKey": "draft/125-civil1-gakka-2027#16",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/16",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-28T08:23:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "e122962b902aa1d897abf8e5b5fa822f9cb71fbe6e9efa05b4aeb2b8f533db4e",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t17",
@@ -1497,8 +1705,15 @@
       "variant": "t17",
       "legacyKey": "draft/125-civil1-gakka-2027#17",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/17",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-07T12:13:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "9ea7ee5ac7f7b25b6477dd4bd8191273fd263af34b3f79f5468771be2dc29aa3",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t18",
@@ -1508,8 +1723,15 @@
       "variant": "t18",
       "legacyKey": "draft/125-civil1-gakka-2027#18",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/18",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-21T12:18:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "b63a2416da342b7d6c29ed1ce89cb74f2609f812ee644e8d31c1676fa23d2b35",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t19",
@@ -1519,8 +1741,15 @@
       "variant": "t19",
       "legacyKey": "draft/125-civil1-gakka-2027#19",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/19",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-10T08:14:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "cc5e7d2c8810fd327ede576da2112b93c1c146047730e7066a89f0a86cb38b6b",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-gakka/x.post.t20",
@@ -1530,8 +1759,15 @@
       "variant": "t20",
       "legacyKey": "draft/125-civil1-gakka-2027#20",
       "copy": "content/sns/x/draft/125-civil1-gakka-2027/tweets.md#tweet/20",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-15T12:13:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "5bf47f8f51e2edc6de9d096589fbd7ab7bc6c8d6ae3e7925069b2bc808589b6b",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-keiken-w2/x.post.t01",
@@ -1709,8 +1945,15 @@
       "variant": "t01",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#1",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/1",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-25T21:03:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "fc24e7a688ccd00da8d680e4820d8208c40c8e4a8600bfd6f2ea5e1f2b5b5d8e",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t02",
@@ -1720,8 +1963,15 @@
       "variant": "t02",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#2",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/2",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-07T08:03:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "0dbd3a940dc386fa536cb5c006c1b9fb568bc1819818bef5eb36471a832d2620",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t03",
@@ -1731,8 +1981,15 @@
       "variant": "t03",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#3",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/3",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-06T20:49:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "3b11d6f5d6ff122bb15f9cdd8b544d8627869a26f9957916b0762528c87caa67",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t04",
@@ -1742,8 +1999,15 @@
       "variant": "t04",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#4",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/4",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-05T12:38:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "0e05359b5fc143d584f80a02db14d366de9feaab74ff9db33139abe01dce9c22",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t05",
@@ -1753,8 +2017,15 @@
       "variant": "t05",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#5",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/5",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-18T20:51:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "c76bea44e56ef7b06b72eaf58cd0e63113092f24f3fa2efec917310119c2a572",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t06",
@@ -1764,8 +2035,15 @@
       "variant": "t06",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#6",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/6",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-20T07:29:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "03a28ebcf4bdba0f3586914e2cf0edc8709cf24d5dd07816b621aef06b3941a5",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t07",
@@ -1775,8 +2053,15 @@
       "variant": "t07",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#7",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/7",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-28T12:54:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "e531118233b0f3add3e09fa476af75b27ca92eec181f04b7e1d3188cd1631df3",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t08",
@@ -1786,8 +2071,15 @@
       "variant": "t08",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#8",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/8",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-05T12:34:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "70cd4107d0c7076e20aef4584f5815ee01d5e1f66390cfd95acc8e97c02a52ae",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t09",
@@ -1797,8 +2089,15 @@
       "variant": "t09",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#9",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/9",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-26T12:12:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "91c696c57d44d4f207309242f38a950d48fee747b94963856e489ef63339ece6",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t10",
@@ -1808,8 +2107,15 @@
       "variant": "t10",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#10",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/10",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-02T12:46:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "57efb9ead0a2b5894551d6707faa86bcbd2723f608e205c6cf8ab6c5435ebcad",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t11",
@@ -1819,8 +2125,15 @@
       "variant": "t11",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#11",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/11",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-04T12:21:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "422ba915d2977d61a7b22f098220dff3152295703f1c1c69c8a1f7f2436b4709",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t12",
@@ -1830,8 +2143,15 @@
       "variant": "t12",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#12",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/12",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-19T20:21:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "26d26cef2f059fd72af05417a6047ec7442554eb100445f1013267600648a490",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t13",
@@ -1841,8 +2161,15 @@
       "variant": "t13",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#13",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/13",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-12T21:27:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "793eba6401653e83834c42852500423183640b79d333ccece4b893cfbdbdf470",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t14",
@@ -1852,8 +2179,15 @@
       "variant": "t14",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#14",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/14",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-12T07:28:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "eefdc00233e95cc264b48837b87a7c7e02c061cf8a57cf93e65d7317837de591",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t15",
@@ -1863,8 +2197,15 @@
       "variant": "t15",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#15",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/15",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-01-31T08:19:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "016da12cbe4fa044ae30e22199fb1088d5cf5a0cdb7a53d59bac84af6846bd22",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t16",
@@ -1874,8 +2215,15 @@
       "variant": "t16",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#16",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/16",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-02-16T08:13:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:15.527Z",
+        "contentSha256": "368376fa84b54c6caef21750fd78607e47214dd156dab7b3c2b45d454d702ebb",
+        "scope": "x-plan:2027-02-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t17",
@@ -1885,8 +2233,15 @@
       "variant": "t17",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#17",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/17",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-10T08:12:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "963a0fe02c2399177336fa7046d3112a2544fe9fd97ff2baafcf8d611fbcddb6",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t18",
@@ -1896,8 +2251,15 @@
       "variant": "t18",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#18",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/18",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-23T20:53:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "3401fccf60b5bdc453bb7f70d2506ad00dc2958343982511f1323b318e6e243c",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-kijutsu-jitsumu/x.post.t19",
@@ -1907,8 +2269,15 @@
       "variant": "t19",
       "legacyKey": "draft/126-civil1-kijutsu-jitsumu-2027#19",
       "copy": "content/sns/x/draft/126-civil1-kijutsu-jitsumu-2027/tweets.md#tweet/19",
-      "status": "draft",
-      "planSlot": "x-c1-restart-2027"
+      "status": "approved",
+      "planSlot": "x-c1-restart-2027",
+      "publishAt": "2027-03-30T07:27:00+09:00",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:17.186Z",
+        "contentSha256": "a4520b39f18db8f06c3d86f690ef95339f522b7a7927534045003d7ab424d2b8",
+        "scope": "x-plan:2027-03-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/civil1-pressure-correction/x.post.t01",
@@ -1940,7 +2309,15 @@
       "variant": "t01",
       "legacyKey": "draft/108-civil1-prestress-diagrams#1",
       "copy": "content/sns/x/draft/108-civil1-prestress-diagrams/tweets.md#tweet/1",
-      "status": "draft"
+      "status": "approved",
+      "publishAt": "2027-01-26T12:14:00+09:00",
+      "planSlot": "x-c1-restart-2027",
+      "approval": {
+        "by": "user",
+        "at": "2026-12-27T01:34:10.114Z",
+        "contentSha256": "a8e91b94af889755bd88640ab6a24264d2e8bc2c678d7aa139eb57c7f9d838cd",
+        "scope": "x-plan:2027-01-restart.json"
+      }
     },
     {
       "id": "civil-construction-1/evergreen/x.post.t01",
