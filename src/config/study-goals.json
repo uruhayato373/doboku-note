@@ -353,6 +353,11 @@
       }
     },
     "administrative-scrivener": {
+      "first": {
+        "label": "科目別に学ぶ",
+        "note": "全14章のテキストと確認問題",
+        "href": "#sec-textbook"
+      },
       "past": {
         "label": "法令等を解く",
         "note": "五肢択一・令和3〜7年度",
@@ -367,6 +372,11 @@
         "label": "基礎知識を解く",
         "note": "令和3〜7年度",
         "href": "/exam/administrative-scrivener/primary/r07-kiso"
+      },
+      "review": {
+        "label": "年度別に復習する",
+        "note": "令和3〜7年度の過去問と解説",
+        "href": "#sec-primary"
       }
     }
   },
@@ -397,10 +407,6 @@
       "written": "全問が四肢択一で、記述の段階が無い"
     },
     "fundamental-information-engineer": {
-      "review": "復習用の演習・直前対策のページが無い"
-    },
-    "administrative-scrivener": {
-      "first": "受験ガイドのページが無い（過去問の解説だけを公開している）",
       "review": "復習用の演習・直前対策のページが無い"
     }
   }
