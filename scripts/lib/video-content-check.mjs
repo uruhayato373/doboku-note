@@ -16,7 +16,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { videoStatusToStage } from './content-lifecycle.mjs';
 import { channelFamily } from './utm-channels.mjs';
-import { assembleCompilation } from './video-compilation.mjs';
+import { assembleCompilation, isCompilationPack } from './video-compilation.mjs';
 import { loadVideoState } from './registry-video-state.mjs';
 import { readLongformPopImages } from './longform-pop-images.mjs';
 import { listFiles } from './fs-walk.mjs';
@@ -574,9 +574,8 @@ export function checkAll(root, { config, state } = {}) {
     const resolvedRefs = checkSourceRefs(m, id, root, cfg, issues);
     checkCta(m, id, root, cfg, issues);
     const advanced = (progress.get(id) ?? -1) >= qaPassedIdx;
-    const compilation = existsSync(join(pack.dir, 'compilation.json'));
-    checkStoryboard(pack, id, root, cfg, advanced, issues, compilation);
-    if (compilation) checkCompilation(pack, id, st, issues);
+    checkStoryboard(pack, id, root, cfg, advanced, issues, isCompilationPack(pack.dir));
+    if (existsSync(join(pack.dir, 'compilation.json'))) checkCompilation(pack, id, st, issues);
     checkScript(pack, id, root, cfg, advanced, resolvedRefs, issues);
     checkBinaries(pack, id, cfg, issues);
   }

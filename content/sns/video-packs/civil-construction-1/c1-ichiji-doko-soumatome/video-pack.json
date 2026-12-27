@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-ichiji-doko-soumatome",
+  "exam": "civil-construction-1",
+  "title": "1級土木 第一次検定｜土工の総まとめ【聞き流し】",
+  "audience": "2027年に1級土木の一次を受け、現場の移動中や作業の合間に耳で覚えたい人",
+  "pain": "土工の範囲が広く、選択肢のどこが誤りになるのかを聞き分けられない",
+  "promise": "令和元〜8年度に出た土工のテーマを通して、選択肢のどこが誤りになるかを聞き分けられる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/secondary-earthwork-past-problems/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-cut-slope-protection/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-embankment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-soft-ground-drainage/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-1-ichiji-ronten",
+    "campaign": "c1-ichiji-doko-soumatome"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 27,
+    "titleCandidates": [
+      "1級土木 第一次検定｜土工の総まとめ【聞き流し】",
+      "【聞き流し】1級土木 一次の土工｜令和元〜8年度の出題から誤りを聞き分ける",
+      "1級土木 一次 土工まとめ｜土質試験・締固め・軟弱地盤・土量の変化率"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "8年とも出た三つのテーマと、章ごとの使い方"
+      },
+      {
+        "at": "0:22",
+        "title": "出題の全体像",
+        "body": "令和元〜8年度の問題Aで、何が何回出たか"
+      },
+      {
+        "at": "2:05",
+        "title": "土の構成と性質",
+        "body": "湿潤密度・含水比・飽和度・粒度・コンシステンシー限界・締固め"
+      },
+      {
+        "at": "5:07",
+        "title": "土質試験と原位置試験",
+        "body": "試験名と求める量と使い道の対応"
+      },
+      {
+        "at": "8:05",
+        "title": "土量の変化率",
+        "body": "LとC。どちらをかけ、どちらで割るか"
+      },
+      {
+        "at": "11:01",
+        "title": "締固め管理と情報化施工",
+        "body": "回数管理は工法規定方式。現場密度試験の扱い"
+      },
+      {
+        "at": "13:36",
+        "title": "発生土の利用と埋戻し",
+        "body": "高含水比の土、問題のある土、埋戻し、裏込め"
+      },
+      {
+        "at": "16:37",
+        "title": "軟弱地盤対策",
+        "body": "工法名と仕組みと目的の入れ替えを見抜く"
+      },
+      {
+        "at": "20:08",
+        "title": "法面保護工と排水",
+        "body": "施工の順番と、排水層の役割"
+      },
+      {
+        "at": "22:27",
+        "title": "通しの確認",
+        "body": "十の問いで確かめる"
+      }
+    ],
+    "free": [
+      "令和元〜8年度の問題Aの土工の出題実績",
+      "土工の定義・対応・誤りになる言い回し",
+      "十の確認の問い"
+    ],
+    "paid": [
+      "出る順の論点ごとの出題年数の全表（出る順 合格ノート）",
+      "全選択肢の解説"
+    ],
+    "beforeScript": [
+      "2027年度の受検の手引で問題数と範囲を照合する"
+    ]
+  }
+}

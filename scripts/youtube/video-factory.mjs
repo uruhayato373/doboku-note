@@ -35,12 +35,12 @@
  *
  * npm run video-factory -- preflight|qa-check|save|unapprove --pack <exam>/<work> — 画像の前の無料の検査・台帳の QA が今の原稿で合格か・止まったパックの記録の commit・予約へ進んでいない承認を外す。record-qa は --file <採点 JSON> で平均と件数をコマンドが数え、原稿の digest を付ける。plan --retry <項目|all> で上限の回数を戻す
  */
-import { execFileSync, spawnSync } from 'node:child_process';
+import { execFile, execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
-import { parseArgs } from 'node:util';
+import { parseArgs, promisify } from 'node:util';
 import { canTransition, loadRegistry, loadRegistryConfig } from '../lib/content-registry.mjs';
 import { upsertPublications, upsertWorks } from '../lib/content-registry-write.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
@@ -294,15 +294,19 @@ async function audioCheck() {
   // 全編を 1 回で渡すと whisper が途中を飛ばす（2026-11-05 に場面単体では聞き取れた箇所が欠けた）。
   // 一定秒数で切っても文の途中で飛ぶ（同日 takuitsu-keyword が 0.62、場面ごとなら 0.85）ので、文の間で 12 秒以上ごとに切る
   const chunks = join(out, 'audio-chunks');
-  rmSync(chunks, { recursive: true, force: true });
-  mkdirSync(chunks, { recursive: true });
   const pauses = spawnSync('ffmpeg', ['-hide_banner', '-i', abs, '-af', 'silencedetect=noise=-35dB:d=0.25', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
-  const cuts = [];
-  for (const [, end] of pauses.matchAll(/silence_end: ([\d.]+)/g)) if (Number(end) - (cuts.at(-1) ?? 0) >= 12) cuts.push(Number(end));
-  execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', abs, '-ar', '16000', '-ac', '1', '-f', 'segment', '-segment_times', cuts.join(',') || '30', join(chunks, 'part-%03d.wav')]);
-  const wavs = readdirSync(chunks).filter((f) => f.endsWith('.wav')).sort().map((f) => join(chunks, f));
-  execFileSync('whisper-cli', ['-m', model, '-l', policy.audio.language, '-nt', '-otxt', ...wavs.flatMap((f) => ['-f', f])], { stdio: 'ignore' });
-  const heard = wavs.map((f) => readFileSync(`${f}.txt`, 'utf8')).join('。').replace(/\s+/g, '、');
+  const transcribe = async (minSec) => {
+    rmSync(chunks, { recursive: true, force: true });
+    mkdirSync(chunks, { recursive: true });
+    const cuts = [];
+    for (const [, end] of pauses.matchAll(/silence_end: ([\d.]+)/g)) if (Number(end) - (cuts.at(-1) ?? 0) >= minSec) cuts.push(Number(end));
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', abs, '-ar', '16000', '-ac', '1', '-f', 'segment', '-segment_times', cuts.join(',') || '30', join(chunks, 'part-%03d.wav')]);
+    const wavs = readdirSync(chunks).filter((f) => f.endsWith('.wav')).sort().map((f) => join(chunks, f));
+    // 同期で待つと、その間に VOICEVOX が閉じた接続に気付けない
+    await promisify(execFile)('whisper-cli', ['-m', model, '-l', policy.audio.language, '-nt', '-otxt', ...wavs.flatMap((f) => ['-f', f])], { maxBuffer: 64 * 1024 * 1024 });
+    return wavs.map((f) => readFileSync(`${f}.txt`, 'utf8')).join('。').replace(/\s+/g, '、');
+  };
+  const heard = await transcribe(12);
   const board = JSON.parse(readFileSync(join(ROOT, packDirOf(pack), 'storyboard.json'), 'utf8'));
   // 一問一答は画面の文字（〇〇など）と読み上げの表記が違う。描画と同じく speech を優先する
   const narrations = board.scenes.map((s) => s.speech ?? s.narration ?? '');
@@ -319,7 +323,11 @@ async function audioCheck() {
     const heardReading = await readingOf(heard);
     similarity = Number(speechSimilarity(await toReading(expected), heardReading).toFixed(3));
     // 場面ごとの欠落と、数字・英字・ローマ数字の読み（DN-1071）。期待の読みは合成と同じ読み辞書を通す
-    scene = sceneSimilarity(await Promise.all(narrations.map(toReading)), heardReading);
+    const sceneReadings = await Promise.all(narrations.map(toReading));
+    scene = sceneSimilarity(sceneReadings, heardReading);
+    // whisper は文の間で切っても塊の途中を飛ばすことがある（2026-12-27 に 114 場面中 1 場面。単体では全文聞き取れた）。
+    // 基準を割ったときだけ切り方を変えて聞き直す。基準は変えない
+    const retryReading = scene.min < policy.audio.minSceneSimilarity ? await readingOf(await transcribe(6)) : null;
     misreads = [];
     for (const [sceneIndex, text] of narrations.entries()) {
       for (const sentence of text.split(/(?<=[。？！])/).filter((x) => x.trim())) {
@@ -330,6 +338,8 @@ async function audioCheck() {
         misreads.push(...tokenMisreads(items, heardReading));
       }
     }
+    // 数秒かかる計算なので、VOICEVOX への問い合わせがすべて済んでから行う（間に挟むと閉じた接続を使い ECONNRESET で落ちる）
+    if (retryReading) scene = sceneSimilarity(sceneReadings, [heardReading, retryReading]);
   } finally { engine?.kill(); }
   const row = {
     videoSha256: video.sha256, at: new Date().toISOString(), similarity,
