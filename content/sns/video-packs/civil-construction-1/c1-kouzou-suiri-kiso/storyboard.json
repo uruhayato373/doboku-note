@@ -214,7 +214,10 @@
           "力 × 腕の長さ",
           "腕は直角に測る",
           "遠いほど大きく回る"
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
     },
@@ -414,10 +417,19 @@
       "visual": {
         "kind": "cover",
         "heading": "第3章 せん断力と曲げ",
-        "items": [
-          "部材の内側の力",
-          "断面力図の形"
-        ]
+        "rows": [
+          {
+            "label": "見るもの",
+            "value": "部材の内側の力"
+          },
+          {
+            "label": "描くもの",
+            "value": "断面力図の形"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
     },
@@ -1477,7 +1489,10 @@
           "速度水頭が増える",
           "約0.41メートル",
           "圧力で約4"
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-hydraulics-basics/article.mdx"
     },
@@ -1962,10 +1977,13 @@
         "kind": "points",
         "heading": "答え5",
         "items": [
-          "左まわりで解く",
+          "左の支点まわりで解く",
           "16×2÷8",
           "左は12"
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
     },
