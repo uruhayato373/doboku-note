@@ -189,7 +189,7 @@ export default async function CategoryPage({
               <h1 className="font-serif font-bold tracking-tight text-(--ink) text-px-24 sm:text-px-28 leading-[1.3] mb-2">
                 {cat.label}
               </h1>
-              <p className="text-px-15 leading-[1.8] text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
+              <p className="text-px-15 leading-[1.8] text-pretty text-(--ink-body) max-w-[60ch]">{cat.subtitle}</p>
             </div>
             {cat.area === 'exam' && <ResumeSlot category={slug} quizzes={resumeQuizzes(slug)} className="pt-4" />}
             <CategoryJumpNav category={slug} />

@@ -60,7 +60,7 @@ function HeaderStack({
         {title}
       </h1>
       {lead && (
-        <p className="mt-3 text-px-15 sm:text-px-16 text-(--ink-body) leading-[1.9] max-w-[62ch]">
+        <p className="mt-3 text-px-15 sm:text-px-16 text-(--ink-body) leading-[1.9] text-pretty max-w-[62ch]">
           {lead}
         </p>
       )}
