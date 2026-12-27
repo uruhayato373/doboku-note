@@ -35,7 +35,7 @@ test('OSの明暗どちらでも初回から1回で配色を切り替え、再�
     await page.evaluate(() => localStorage.removeItem('doboku-note-theme'));
     await page.reload();
     const toggle = page.locator('button[title^="現在:"]:visible');
-    await expect(toggle).toHaveAttribute('aria-label', colorScheme === 'light' ? 'ダークモードに切り替え' : 'ライトモードに切り替え');
+    await expect(toggle).toHaveAttribute('aria-label', colorScheme === 'light' ? 'light：ダークモードに切り替え' : 'dark：ライトモードに切り替え');
     await toggle.click();
     await expect.poll(() => page.locator('html').evaluate(e => e.classList.contains('dark'))).toBe(colorScheme === 'light');
     await page.reload();
