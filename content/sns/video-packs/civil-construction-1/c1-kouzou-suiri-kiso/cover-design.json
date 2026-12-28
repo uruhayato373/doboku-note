@@ -18,9 +18,16 @@
       "design": "pop-poster-v3",
       "pop": {
         "variant": "explain",
-        "authority": "総監・元発注者"
+        "authority": "総監が解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-kouzou-suiri-kiso/work/cover-pop.52508391.png",
+        "sha256": "525083917e193e4d062d73e5bfe0764fe805fad2843f194eb281edd464061587",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "de296f0b5b6415649f655b0934e6fa3145a835ae472e600d92dd1f2a9aa4408b"
+      }
     }
   }
 }
