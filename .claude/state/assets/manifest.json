@@ -101924,6 +101924,19 @@
       "width": 1200,
       "height": 630,
       "srcHash": "7143510423be9357"
+    },
+    "content/site/pe-construction/guide-after-pass/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/pe-construction/guide-after-pass/ogp.png",
+      "sha256": "513c413d15bde3f0cc09580ce58fb297f2085b361f8fadfee4b76ed2133b868c",
+      "bytes": 452824,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-28T23:49:06.988Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "831177bd05808e6b"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
