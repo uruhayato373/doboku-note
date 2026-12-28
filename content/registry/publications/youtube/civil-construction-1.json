@@ -4124,7 +4124,7 @@
       "work": "owner-shinro-hikaku",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-shinro-hikaku/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-shinro-hikaku/youtube.longform/scene-001",
@@ -4251,7 +4251,42 @@
         "contentSha256": "a9b7929cf1a5bc7d9d9445705cef2b856d5c902500f52014e5ccf2c617d09b11"
       },
       "times": {
-        "rendered": "2026-12-28T23:05:03.338Z"
+        "rendered": "2026-12-28T23:05:03.338Z",
+        "uploaded": "2026-12-28T23:35:08.246Z",
+        "scheduled": "2026-12-28T23:35:18.056Z"
+      },
+      "delivery": {
+        "inputSha256": "5e50f31a4e124d261db3a2aa8aa188daef9c6dfd8b406fe4baba0b42045f5803",
+        "marker": "dn-single-06d3336cfd70bf58034e798ac5979abda481b5c0",
+        "uploadRequestedAt": "2026-12-28T23:33:36.616Z",
+        "videoId": "fI1v1xWHxno",
+        "processedAt": "2026-12-28T23:35:07.504Z",
+        "thumbnailRequestedAt": "2026-12-28T23:35:08.566Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/default.jpg?sqp=CKTky9kG&rs=AOn4CLAVlMy3cKvxF7f2rkyhABFvKmV9-A",
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/mqdefault.jpg?sqp=CKTky9kG&rs=AOn4CLCQQ9y0JD-IRSvftHBG8c7Sj1aqOQ",
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/hqdefault.jpg?sqp=CKTky9kG&rs=AOn4CLCUxgqHeTu1ah6Vq0GUrohPkZY67Q",
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/sddefault.jpg?sqp=CKTky9kG&rs=AOn4CLALAe-GXgFEwdBABrev4CBsASFRbQ",
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/maxresdefault.jpg?sqp=CKTky9kG&rs=AOn4CLCyg7SAS4muKKRuxHoQKxLA9oLDKw",
+          "https://i9.ytimg.com/vi/fI1v1xWHxno/fhddefault.jpg?sqp=CKTky9kG&rs=AOn4CLAkMoqXmFuGVwcoxzgUV-jNavaB-g"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:35:12.430Z",
+        "scheduleRequestedAt": "2026-12-28T23:35:14.372Z",
+        "scheduleAt": "2027-01-25T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:35:18.056Z"
+      },
+      "platform": {
+        "id": "fI1v1xWHxno",
+        "url": "https://www.youtube.com/watch?v=fI1v1xWHxno",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-shinro-hikaku/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:35:12.430Z"
       }
     },
     {
