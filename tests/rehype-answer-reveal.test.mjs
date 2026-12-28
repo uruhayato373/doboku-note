@@ -25,7 +25,7 @@ test('summary が「解答」で始まる details と、中の「正答：」の
     jsx('details', [jsx('summary', [text('解答・解説')]), el('p', [el('strong', [text('正答：3')])]), el('p', [text('解説')])]),
   ] });
   const details = out.children[0];
-  assert.deepEqual(details.attributes.map((a) => a.name), ['data-answer']);
+  assert.deepEqual(details.attributes.map((a) => a.name), ['data-answer', 'className']); // className は広告を外す目印（src/config/ad-guard.ts）
   assert.equal(details.children[1].properties.dataAnswerKey, '');
   assert.equal(details.children[2].properties.dataAnswerKey, undefined);
 });

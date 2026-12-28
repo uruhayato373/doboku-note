@@ -46,7 +46,7 @@
   <text class="t-label" x="346" y="234">εas</text>
   <text class="t-red" x="346" y="134">εds</text>
   <text class="t-label" x="192" y="204">自己収縮のみ（通常のW/C）</text>
-  <text class="t-red" x="176" y="124">乾燥収縮＋自己収縮</text>
+  <text class="t-red" x="176" y="124" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">乾燥収縮＋自己収縮</text>
   <rect class="box" x="20" y="352" width="360" height="132" rx="6" />
   <rect class="box-b" x="34" y="366" width="14" height="14" />
   <text class="t-desc" x="54" y="378">εas：自己収縮ひずみ</text>

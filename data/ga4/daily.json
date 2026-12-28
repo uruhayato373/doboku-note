@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-26T23:47:30.189Z",
+  "fetchedAt": "2026-12-28T00:02:11.561Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4308,6 +4308,44 @@
         "internal_nav_click": 96,
         "qualification_bridge_impression": 36,
         "qualification_bridge_click": 1
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "fetchedAt": "2026-12-28T00:02:11.561Z",
+      "sessions": 231,
+      "organic": {
+        "google": {
+          "sessions": 42,
+          "answerReveals": 18,
+          "nextNav": 50,
+          "noteClicks": 2
+        },
+        "bing": {
+          "sessions": 49,
+          "answerReveals": 156,
+          "nextNav": 10,
+          "noteClicks": 1
+        },
+        "yahoo": {
+          "sessions": 19,
+          "answerReveals": 1,
+          "nextNav": 19,
+          "noteClicks": 12
+        },
+        "other": {
+          "sessions": 1,
+          "answerReveals": 0,
+          "nextNav": 0,
+          "noteClicks": 0
+        }
+      },
+      "events": {
+        "answer_reveal": 270,
+        "note_cta_click": 26,
+        "internal_nav_click": 198,
+        "qualification_bridge_impression": 14,
+        "qualification_bridge_click": 0
       }
     }
   ]

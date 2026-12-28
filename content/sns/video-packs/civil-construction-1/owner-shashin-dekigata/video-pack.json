@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-shashin-dekigata",
+  "exam": "civil-construction-1",
+  "title": "工事写真と出来形｜手戻りになるところ",
+  "audience": "写真と出来形の管理を任された建設会社の若手と、書類を確認する発注者の職員",
+  "pain": "撮り直せない写真や測定の数え間違いに後で気づき、検査の前に慌てる",
+  "promise": "撮り直せない写真、数え間違えやすい測定、規格値の近くの数字の扱いが分かり、検査の前の準備ができる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/as-built-management/article.mdx",
+    "campaign": "owner-shashin-dekigata"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 25,
+    "titleCandidates": [
+      "工事写真と出来形｜手戻りになるところ",
+      "工事写真と出来形管理の手戻りを防ぐ｜撮り忘れ・測定数・規格値の際",
+      "出来形管理と工事写真｜検査の前に慌てないための確認"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "写真も測定も、戻れないところで決まる"
+      },
+      {
+        "at": "0:59",
+        "title": "出来形・品質・写真の役割",
+        "body": "三つは別の目的の記録"
+      },
+      {
+        "at": "2:50",
+        "title": "見えなくなる前に撮る",
+        "body": "全景と近景を同じ部材に結ぶ"
+      },
+      {
+        "at": "6:39",
+        "title": "測る回数を数え間違えない",
+        "body": "端数の区間と施工箇所"
+      },
+      {
+        "at": "10:22",
+        "title": "規格値の近くの数字",
+        "body": "丸める前の値で確かめる"
+      },
+      {
+        "at": "14:03",
+        "title": "ばらつきが片側に寄ったとき",
+        "body": "測り方と出来上がりを分ける"
+      },
+      {
+        "at": "17:14",
+        "title": "写真の整理",
+        "body": "番号の飛びと重複を仕分ける"
+      },
+      {
+        "at": "20:03",
+        "title": "残した記録を使える形にする",
+        "body": "検査の担当と後任に伝わる記録"
+      },
+      {
+        "at": "22:48",
+        "title": "通しの確認と次の行動",
+        "body": "問いと答えで振り返る"
+      }
+    ],
+    "free": [
+      "出来形・品質・写真の役割の違い",
+      "測定箇所の数え方と丸めの確かめ方",
+      "写真フォルダの番号の仕分け方"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "国の施工管理基準・写真管理基準の版が変わっていないかを、元記事の更新で確かめる"
+    ]
+  }
+}

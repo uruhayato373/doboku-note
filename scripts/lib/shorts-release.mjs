@@ -11,6 +11,7 @@ import { loadRegistry } from './content-registry.mjs';
 import { loadDriveManifest } from './drive-vault.mjs';
 import { readJson } from './json-io.mjs';
 import { audioProblems, nextSlot, readPolicy } from './video-publish-gate.mjs';
+import { shortsReleaseOf } from './video-stock.mjs';
 import { approvalState } from './media-review.mjs';
 import { jstDayOf } from './jst-date.mjs';
 import { aiProvenance } from './image-origin.mjs';
@@ -76,6 +77,8 @@ export function prepareShortPlan(root, { pubId, publishAt, now = Date.now() }) {
   if (parents.length !== 1) throw new Error(`${pub.id}: 関連動画にできる通常動画が ${parents.length} 本（予約済みか公開済みの 1 本が要る）`);
   const parent = parents[0];
   const policy = readPolicy(root);
+  // 作るのと予約は別。日時を付けるのは、運営者がショートを出すと決めた作品だけ（2026-12-27）
+  if (!shortsReleaseOf(policy, `${pub.exam}/${pub.work}`)) throw new Error(`${pub.id}: ショートを出すと決めた作品ではない。台帳 config.video-auto-publish の release.shorts に書いてから日時を付ける`);
   const problems = slotProblems(reg.publications, pub, publishAt, parent, { now, leadHours: policy.minLeadHours ?? 24, dailyMax: policy.maxPublishPerDay });
   if (problems.length) throw new Error(`${pub.id}: ${problems.join('・')}`);
 

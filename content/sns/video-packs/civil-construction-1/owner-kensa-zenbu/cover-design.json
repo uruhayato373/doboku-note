@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "工事検査",
+        "全部まとめ"
+      ],
+      "accentLine": 1,
+      "subtitle": "中間・既済部分・完成の違い",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "発注者の経験で解説"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

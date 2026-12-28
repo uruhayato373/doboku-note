@@ -36,7 +36,7 @@ export default function RelatedKeywords({ items }: RelatedKeywordsProps) {
 
   return (
     <Callout type="reference" title="関連キーワード">
-      <div className="flex flex-wrap items-center gap-x-1 gap-y-1">
+      <div className="flex flex-wrap items-center gap-x-1 sm:gap-y-1">
         {items.map((item, index) => {
           const isLast = index === items.length - 1;
           if (item.slug) {
@@ -44,7 +44,7 @@ export default function RelatedKeywords({ items }: RelatedKeywordsProps) {
               <span key={index} className="inline-flex items-center">
                 <Link
                   href={buildHref(item.slug)}
-                  className="text-sm text-(--accent) hover:underline"
+                  className="inline-flex items-center text-sm text-(--accent) hover:underline max-sm:min-h-11"
                 >
                   {item.label}
                 </Link>

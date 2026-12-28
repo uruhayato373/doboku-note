@@ -208,9 +208,12 @@ export default function KeikenCharcountClient({ limits, related }: { limits: Kei
               <span className="text-px-18 text-(--ink-muted)"> / {max} 字</span>
             </div>
           </div>
-          <ToolStatus toneClass="" style={{ background: meta.pillBg, color: meta.pillText }}>
-            {meta.label}
-          </ToolStatus>
+          {/* 何も書いていないうちは判定を出さない */}
+          {chars > 0 && (
+            <ToolStatus toneClass="" style={{ background: meta.pillBg, color: meta.pillText }}>
+              {meta.label}
+            </ToolStatus>
+          )}
         </div>
 
         {/* プログレスバー */}
@@ -224,7 +227,7 @@ export default function KeikenCharcountClient({ limits, related }: { limits: Kei
         <p className="mt-3 text-sm leading-6 text-(--ink-body)">
           {remaining >= 0 ? (
             <>
-              上限まであと <strong className="text-(--ink)">{remaining}</strong> 字。{meta.note}
+              上限まであと <strong className="text-(--ink)">{remaining}</strong> 字。{chars > 0 && meta.note}
             </>
           ) : (
             <>

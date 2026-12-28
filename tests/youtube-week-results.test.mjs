@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickYoutubeWeek, renderYoutubeResultsSection, youtubeSectionGaps } from '../scripts/lib/youtube-week-results.mjs';
+import { pickYoutubeWeek, renderYoutubeResultsSection, stockCandidates, youtubeSectionGaps } from '../scripts/lib/youtube-week-results.mjs';
 import { weeklyReviewCompletion } from '../scripts/lib/weekly-review-completion.mjs';
 import { datasetPath } from '../scripts/lib/datasets.mjs';
 
@@ -17,7 +17,7 @@ const cur = { date: '2027-01-01', record: record('2026-12-03', '2026-12-30', [
 ]) };
 const prev = { date: '2026-12-25', record: record('2026-11-26', '2026-12-23', [video('a', 'a1', 100, { search: 70 }), video('b', 'b1', 4)]) };
 const ctx = { dates: ['2026-12-25', '2027-01-01'], recordOf: (d) => (d === cur.date ? cur.record : null), period };
-const render = (c = cur, p = prev) => renderYoutubeResultsSection(c, p, { latestDate: '2026-12-25' }).join('\n');
+const render = (c = cur, p = prev) => renderYoutubeResultsSection(c, p, { latestDate: '2026-12-25', stock: [] }).join('\n');
 
 test('記録の選び方: この週の最新と、7 日前に最も近いもの。離れすぎた記録とは比べない', () => {
   assert.deepEqual(pickYoutubeWeek(['2027-01-01', '2026-12-25', '2026-12-18'], period), { current: '2027-01-01', previous: '2026-12-25' });
@@ -75,4 +75,28 @@ test('完了検査: 開始週から節を見て、前の週は求めない', () 
   assert.equal(due.checked, 6);
   assert.equal(due.missing.filter((m) => m.startsWith('YouTube の判断')).length, 2);
   assert.ok(!weeklyReviewCompletion('2026-W52', reader).missing.some((m) => m.includes('YouTube')));
+});
+
+test('保管中の動画: 試験の近い順に並べ、全行に推すか保管の理由を求める。行を消しても通らない', () => {
+  const publications = [
+    { id: 'a/x/youtube.longform', exam: 'a', work: 'x', title: '題A', stocked: true },
+    { id: 'b/y/youtube.longform', exam: 'b', work: 'y', title: '題B', stocked: true },
+    { id: 'b/z/youtube.longform', exam: 'b', work: 'z', title: '作りかけ', stocked: false },
+  ];
+  const calendar = { exams: { a: { events: { e: { kind: 'exam', label: '本試験', date: '2027-07-04' }, old: { kind: 'exam', label: '前回', date: '2026-07-05' } } }, b: { events: { e: { kind: 'exam', label: '一次', date: '2027-03-01' } } } } };
+  const stock = stockCandidates({ publications, entries: [{ publicationId: 'a/x/youtube.longform', action: 'new', slot: 's', deadline: '2027-06-01' }], slots: [{ id: 's', window: { from: '2027-04', to: '2027-06' } }], calendar, today: '2027-01-02' });
+  assert.deepEqual(stock.map((s) => [s.pack, s.next.date, s.next.weeks, s.deadline, s.season]), [['b/y', '2027-03-01', 8, null, null], ['a/x', '2027-07-04', 26, '2027-06-01', '2027-04〜2027-06']]);
+  const draft = renderYoutubeResultsSection(cur, prev, { stock }).join('\n');
+  assert.match(draft, /保管中の動画 2 本/);
+  assert.match(draft, /候補［a\/x］題A（a・本試験 2027-07-04 まで 26 週・期限 2027-06-01・向く時期 2027-04〜2027-06・同じ資格の通常動画の再生 90 回）/);
+  const stockOnly = (t) => youtubeSectionGaps(t, ctx).filter((g) => g.startsWith('保管中'));
+  assert.equal(stockOnly(draft).length, 2);
+  const done = draft.replace(/^(- 候補［b\/y］.*回）): $/m, '$1: 推す — 同じ資格の再生が多い（90 回）: 試験まで 8 週').replace(/^(- 候補［a\/x］.*回）): $/m, '$1: 保管 — 申込の後に出す');
+  assert.deepEqual(stockOnly(done), []);
+  assert.match(stockOnly(done.replace(/^- 候補［b\/y］.*\n/m, ''))[0], /2 本のうち 1 行/);
+  // 台帳を読めなかった下書きを、そのまま完了にしない
+  assert.equal(stockOnly(renderYoutubeResultsSection(cur, prev).join('\n')).length, 1);
+  // 計測が無い週も候補は選ぶ
+  assert.match(renderYoutubeResultsSection(null, null, { stock }).join('\n'), /候補［a\/x］.*再生 — 回）/);
+  assert.match(renderYoutubeResultsSection(cur, prev, { stock: [] }).join('\n'), /保管中の動画 0 本/);
 });

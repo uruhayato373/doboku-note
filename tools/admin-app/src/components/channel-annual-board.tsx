@@ -11,7 +11,7 @@ export type BoardSlot = {
 };
 export type BoardMark = { month: string; kind: string; tooltip: string };
 export type BoardChannel = {
-  id: string; label: string; role: string; state: string; weekly: string; planned: number; capacity: number;
+  id: string; label: string; role: string; state: string; weekly: string; planned: number; capacity: number; volume?: string;
   metrics: { label: string; state: string; ok: boolean }[]; slots: BoardSlot[]; pending: string[]; errors: string[];
 };
 
@@ -174,7 +174,7 @@ export function ChannelAnnualBoard({ channels, months, marks, notes: planNotes, 
           {shown.map((c) => (
             <section key={c.id}>
               <h3 className="mb-1 text-sm font-semibold">{c.label}</h3>
-              <DetailList items={[{ label: '役割', value: c.role }, { label: '運用', value: c.state }, { label: '本数', value: `${c.slots.length} 枠・${c.planned} 本（週の上限の合計 ${c.capacity} 本）` }, { label: '週の上限', value: c.weekly }]} />
+              <DetailList items={[{ label: '役割', value: c.role }, { label: '運用', value: c.state }, { label: '本数', value: c.volume ?? `${c.slots.length} 枠・${c.planned} 本（週の上限の合計 ${c.capacity} 本）` }, { label: '週の上限', value: c.weekly }]} />
             </section>
           ))}
           <DetailText title="計画の前提" items={planNotes} />

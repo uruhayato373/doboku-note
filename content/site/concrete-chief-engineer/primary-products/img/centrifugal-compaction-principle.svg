@@ -24,7 +24,6 @@
   <circle cx="200" cy="130" r="50" fill="#ffffff" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 3" />
   <circle cx="200" cy="130" r="56" fill="none" stroke="#2e6da4" stroke-width="1" stroke-dasharray="1 4" />
 
-  <text class="t-label" x="200" y="134" text-anchor="middle">中空</text>
   <path class="line-main" d="M292,96 A96,96 0 0 1 292,164" marker-end="url(#a4)" />
   <text class="t-label" x="302" y="134">回転</text>
 
@@ -37,4 +36,5 @@
   <text class="t-desc" x="34" y="282">固体粒子は外側へ寄り、断面は外側ほど緻密になる</text>
   <text class="t-desc" x="34" y="300">水分は内面側へ集まり、脱水・脱泡が進む</text>
   <text class="t-desc" x="34" y="318">中心が空洞の製品（コンクリート管・パイルなど）</text>
+  <text class="t-label" x="200" y="134" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">中空</text>
 </svg>

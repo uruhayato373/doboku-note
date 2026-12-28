@@ -1,0 +1,2367 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8.4,
+      "narration": "土質試験、盛土の締固め管理、軟弱地盤。この三つは、令和元年度から8年度まで、8年とも出ています。",
+      "caption": "土工の総まとめ　試験・締固め・軟弱地盤",
+      "visual": {
+        "kind": "cover",
+        "heading": "土工の総まとめ",
+        "items": [
+          "1級土木施工管理｜第一次検定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 8.4,
+      "end": 22,
+      "narration": "目的は、選択肢のどこが誤りになるかを聞き分けることです。耳だけで分かる九つの章に分け、苦手な章は概要欄の目次から戻れるようにしました。出題の年度も添えます。",
+      "caption": "章ごとに戻れる聞き流し",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の使い方",
+        "items": [
+          "耳だけで分かる九つの章",
+          "苦手な章は目次から戻る",
+          "出題年度を添えて話す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 22,
+      "end": 28.5,
+      "narration": "第1章は、出題の全体像です。数えたのは、令和元年度から8年度の問題Aです。",
+      "caption": "第1章 出題の全体像",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 出題の全体像",
+        "items": [
+          "令和元〜8年度の問題A",
+          "何が何回出たか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-top3",
+      "start": 28.5,
+      "end": 40.7,
+      "narration": "8年とも出たのは三つです。土質試験と原位置試験。盛土の情報化施工。そして軟弱地盤です。まずこの三つを固めるのが、土工の勉強の土台になります。",
+      "caption": "8年とも出た三つのテーマ",
+      "visual": {
+        "kind": "points",
+        "heading": "8年とも出た三つ",
+        "items": [
+          "土質試験・原位置試験",
+          "盛土の情報化施工",
+          "軟弱地盤"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-soil",
+      "start": 40.7,
+      "end": 53.9,
+      "narration": "次が現場発生土と埋戻しです。8年のうち6年で問われました。令和6年度は、盛土材料と工作物の埋戻しで2問出ています。土の性質と使い方を組にして問う形です。",
+      "caption": "現場発生土と埋戻しは8年中6年",
+      "visual": {
+        "kind": "sheet",
+        "heading": "発生土と埋戻しの出題",
+        "sheetTitle": "発生土と埋戻しの出題",
+        "rows": [
+          {
+            "label": "出た年度",
+            "value": "令和元・2・3・6・7・8年度"
+          },
+          {
+            "label": "令和6年度",
+            "value": "盛土材料と埋戻しで2問"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-change",
+      "start": 53.9,
+      "end": 68.3,
+      "narration": "土量の変化率は、8年のうち4年です。令和元年度、2年度、7年度、8年度に出ました。3年度から6年度の問題Aには、単独の問いがありません。直近の2年は続けて出ています。",
+      "caption": "変化率は8年中4年",
+      "visual": {
+        "kind": "sheet",
+        "heading": "土量の変化率の出題",
+        "sheetTitle": "土量の変化率の出題",
+        "rows": [
+          {
+            "label": "出た年度",
+            "value": "令和元・2・7・8年度"
+          },
+          {
+            "label": "単独の問いがない年",
+            "value": "令和3〜6年度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-slope",
+      "start": 68.3,
+      "end": 82.6,
+      "narration": "法面保護工は、令和3年度から5年度の3年。地下排水工は5年度に1問、ボックスカルバートの裏込めは4年度に1問です。件数は少なめですが、施工の順番と役割を聞かれます。",
+      "caption": "法面保護工と排水・裏込め",
+      "visual": {
+        "kind": "sheet",
+        "heading": "そのほかの出題",
+        "sheetTitle": "そのほかの出題",
+        "rows": [
+          {
+            "label": "法面保護工",
+            "value": "令和3・4・5年度"
+          },
+          {
+            "label": "地下排水工",
+            "value": "令和5年度"
+          },
+          {
+            "label": "裏込め",
+            "value": "令和4年度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-basic",
+      "start": 82.6,
+      "end": 100.5,
+      "narration": "もう一つ大事な変化があります。令和6年度から、問題Aの冒頭に工学の基礎が入り、土の性質の問いが毎回2問出ました。土の構成、粒度、コンシステンシー、締固めです。言葉の定義や式の分母を聞く、素直な形の問いです。",
+      "caption": "令和6年度から基礎の問題が加わった",
+      "visual": {
+        "kind": "sheet",
+        "heading": "基礎の問題に出た土の性質",
+        "sheetTitle": "基礎の問題に出た土の性質",
+        "rows": [
+          {
+            "label": "令和6年度",
+            "value": "土の構成・粒度"
+          },
+          {
+            "label": "令和7年度",
+            "value": "土の構成・コンシステンシー限界"
+          },
+          {
+            "label": "令和8年度",
+            "value": "土の構成・締固め"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-how",
+      "start": 100.5,
+      "end": 114.9,
+      "narration": "聞き分けの軸は三つです。名前と求める量の対応。数字をかけるのか割るのか。そして「必ず」や「代表だけでよい」といった言い切り。どれも、誤りの選択肢でよくある仕掛けです。",
+      "caption": "聞き分けの軸は三つ",
+      "visual": {
+        "kind": "points",
+        "heading": "聞き分けの軸",
+        "items": [
+          "名前と求める量の対応",
+          "かけるのか割るのか",
+          "言い切りの言葉"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 114.9,
+      "end": 125,
+      "narration": "2027年度の問題数や日程は、受検の手引で確かめてください。ここからは、基礎として問われる土の性質から順に進みます。",
+      "caption": "第1章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "三本柱は8年とも出た",
+          "次に発生土・変化率・法面",
+          "2027年度は受検の手引で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 125,
+      "end": 134.6,
+      "narration": "第2章は、土の構成と性質です。令和6年度から基礎の問題として出ている範囲で、言葉の定義がそのまま点になります。",
+      "caption": "第2章 土の構成と性質",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 土の構成と性質",
+        "items": [
+          "密度と含水比",
+          "粒度と状態の境目",
+          "締固めの性質"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-three",
+      "start": 134.6,
+      "end": 147.3,
+      "narration": "土は、土の粒と、水と、空気の三つでできています。粒のすき間を間隙と呼び、そこに水と空気が入ります。重さを持つのは粒と水で、空気の重さは数えません。",
+      "caption": "土は土粒子・水・空気の三つ",
+      "visual": {
+        "kind": "points",
+        "heading": "土を作る三つ",
+        "items": [
+          "土粒子",
+          "水",
+          "空気（水と合わせて間隙）"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-wet",
+      "start": 147.3,
+      "end": 164,
+      "narration": "湿潤密度は土全体の質量を、乾燥密度は土の粒だけの質量を、どちらも土全体の体積で割ります。令和8年度はこの組合せが問われました。粒の質量を粒の体積で割ると土粒子の密度で、湿潤密度ではありません。",
+      "caption": "湿潤密度と乾燥密度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの密度",
+        "sheetTitle": "二つの密度",
+        "rows": [
+          {
+            "label": "湿潤密度",
+            "value": "全体の質量 ÷ 全体の体積"
+          },
+          {
+            "label": "乾燥密度",
+            "value": "土粒子の質量 ÷ 全体の体積"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-water",
+      "start": 164,
+      "end": 178.4,
+      "narration": "含水比は、水の質量を、土の粒の質量で割った百分率です。濡れた土全体で割るのではありません。式を声にするときは、水の重さを、乾いた土の重さで割る、と言い切ってください。",
+      "caption": "含水比は土粒子が分母",
+      "visual": {
+        "kind": "sheet",
+        "heading": "含水比",
+        "sheetTitle": "含水比",
+        "rows": [
+          {
+            "label": "分子",
+            "value": "水の質量"
+          },
+          {
+            "label": "分母",
+            "value": "土粒子の質量（乾いた土）"
+          },
+          {
+            "label": "注意",
+            "value": "全体の質量ではない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-void",
+      "start": 178.4,
+      "end": 191.6,
+      "narration": "体積の比は三つです。間隙比は、間隙の体積を土の粒の体積で割ります。間隙率は、間隙の体積を全体の体積で割ります。飽和度は、水の体積を間隙の体積で割ります。",
+      "caption": "間隙比・間隙率・飽和度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "体積の比",
+        "sheetTitle": "体積の比",
+        "rows": [
+          {
+            "label": "間隙比",
+            "value": "間隙 ÷ 土粒子"
+          },
+          {
+            "label": "間隙率",
+            "value": "間隙 ÷ 全体"
+          },
+          {
+            "label": "飽和度",
+            "value": "水 ÷ 間隙"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-voidq",
+      "start": 191.6,
+      "end": 206,
+      "narration": "令和6年度と7年度は、ここが選択肢になりました。飽和度の式で全体の体積を分母にしたら誤り。間隙率の式で水の体積を使っても誤りです。飽和度は、すき間の中の水の割合です。",
+      "caption": "飽和度は間隙の中の水の割合",
+      "visual": {
+        "kind": "compare",
+        "heading": "分母の取り違え",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "飽和度の分母",
+            "ng": "全体の体積",
+            "ok": "間隙の体積"
+          },
+          {
+            "label": "間隙率の分子",
+            "ng": "水の体積",
+            "ok": "間隙の体積"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-grain",
+      "start": 206,
+      "end": 222.9,
+      "narration": "粒度は粒の大きさの混じり具合で、粒径加積曲線で表します。なだらかで幅が広いほど締固めの性質がよい土です。幅を数にしたのが均等係数で、通過割合60パーセントの粒径を10パーセントの粒径で割ります。",
+      "caption": "粒度は粒径加積曲線で表す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "粒度と均等係数",
+        "sheetTitle": "粒度と均等係数",
+        "rows": [
+          {
+            "label": "なだらかな曲線",
+            "value": "粒の幅が広く締固め性がよい"
+          },
+          {
+            "label": "急な曲線",
+            "value": "粒がそろっている"
+          },
+          {
+            "label": "均等係数",
+            "value": "60%の粒径 ÷ 10%の粒径"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-consis",
+      "start": 222.9,
+      "end": 238,
+      "narration": "コンシステンシー限界は、水の量で土の状態が変わる境目です。液状と塑性状の境が液性限界、塑性状と半固体状の境が塑性限界。それ以下に乾かしても体積が減らない境目が、収縮限界です。",
+      "caption": "液性限界と塑性限界",
+      "visual": {
+        "kind": "sheet",
+        "heading": "状態の境目（水が多い順）",
+        "sheetTitle": "状態の境目（水が多い順）",
+        "rows": [
+          {
+            "label": "液性限界",
+            "value": "液状と塑性状の境"
+          },
+          {
+            "label": "塑性限界",
+            "value": "塑性状と半固体状の境"
+          },
+          {
+            "label": "収縮限界",
+            "value": "これ以下では体積が減らない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-pi",
+      "start": 238,
+      "end": 256.1,
+      "narration": "液性限界から塑性限界を引いた値が、塑性指数です。令和7年度は、液性限界と塑性限界を入れ替えた組合せや、差の名前を液性指数とした組合せが誤りの選択肢になりました。塑性指数が大きい土ほど、粘土分が多いと考えます。",
+      "caption": "塑性指数は液性限界と塑性限界の差",
+      "visual": {
+        "kind": "compare",
+        "heading": "令和7年度の聞き分け",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "境目の名前",
+            "ng": "液性と塑性が逆",
+            "ok": "液状側が液性限界"
+          },
+          {
+            "label": "差の名前",
+            "ng": "液性指数",
+            "ok": "塑性指数"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-compact",
+      "start": 256.1,
+      "end": 274.5,
+      "narration": "締固めは、力を加えて間隙の空気を追い出し、密度を高めることです。水分を追い出すこと、という言い方は誤りとして出ました。水を抜く圧密、つまり沈下の現象とは別です。締固めは空気、圧密は水、と一組で覚えると崩れません。",
+      "caption": "締固めは空気を追い出すこと",
+      "visual": {
+        "kind": "sheet",
+        "heading": "締固めと圧密",
+        "sheetTitle": "締固めと圧密",
+        "rows": [
+          {
+            "label": "締固め",
+            "value": "力を加えて空気を追い出す"
+          },
+          {
+            "label": "圧密",
+            "value": "荷重と時間で水が抜ける"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-curve",
+      "start": 274.5,
+      "end": 293.6,
+      "narration": "同じ方法で締め固めても、含水比で仕上がりは変わります。含水比を横軸、乾燥密度を縦軸にすると、山形の締固め曲線になります。頂点が最大乾燥密度、その含水比が最適含水比です。水が少なすぎても多すぎても、密度は上がりきりません。",
+      "caption": "最大乾燥密度と最適含水比",
+      "visual": {
+        "kind": "points",
+        "heading": "締固め曲線",
+        "items": [
+          "山形の曲線になる",
+          "頂点の密度＝最大乾燥密度",
+          "そのときの含水比＝最適含水比"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 293.6,
+      "end": 307.2,
+      "narration": "第2章の締めです。湿潤密度と乾燥密度の分母は、どちらも全体の体積。含水比の分母は土の粒。液性限界と塑性限界の差が塑性指数で、締固めは空気を追い出す作業です。",
+      "caption": "第2章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "密度の分母は全体の体積",
+          "含水比の分母は土粒子",
+          "締固めは空気を追い出す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 307.2,
+      "end": 318.2,
+      "narration": "第3章は、試験の名前と、求める量と、使い道の三点セットです。8年とも出題があり、組合せの一か所だけを差し替える形が目立ちます。",
+      "caption": "第3章 土質試験と原位置試験",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 土質試験と原位置試験",
+        "items": [
+          "試験の名前",
+          "求める量",
+          "使い道"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c03-spt",
+      "start": 318.2,
+      "end": 337.5,
+      "narration": "標準貫入試験で求めるのはN値です。重さ63.5キログラムのハンマーを76センチ落とし、30センチ貫入させる打撃の回数です。土の硬軟や締まり具合の判定に使います。締固め管理の判定に使う、とした組合せは令和2年度に誤りでした。",
+      "caption": "標準貫入試験はN値",
+      "visual": {
+        "kind": "sheet",
+        "heading": "標準貫入試験",
+        "sheetTitle": "標準貫入試験",
+        "rows": [
+          {
+            "label": "求める量",
+            "value": "N値（打撃回数）"
+          },
+          {
+            "label": "使い道",
+            "value": "硬軟・締まり具合の判定"
+          },
+          {
+            "label": "誤りの例",
+            "value": "締固め管理の判定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c03-cone",
+      "start": 337.5,
+      "end": 353.3,
+      "narration": "ポータブルコーン貫入試験は、人の力でコーンを押し込みます。求めるのはコーンの貫入抵抗で、指数にしたものがコーン指数です。建設機械が走れるか、つまりトラフィカビリティの判定に使います。",
+      "caption": "ポータブルコーンはコーン指数",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ポータブルコーン貫入試験",
+        "sheetTitle": "ポータブルコーン貫入試験",
+        "rows": [
+          {
+            "label": "求める量",
+            "value": "貫入抵抗（コーン指数）"
+          },
+          {
+            "label": "使い道",
+            "value": "トラフィカビリティの判定"
+          },
+          {
+            "label": "方法",
+            "value": "人力で押し込む"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c03-vane",
+      "start": 353.3,
+      "end": 366.5,
+      "narration": "ベーン試験は、十字の羽根を地中で回します。軟らかい粘性土の粘着力を求め、斜面や基礎地盤の安定計算に使います。N値やコーン指数を求める試験ではありません。",
+      "caption": "ベーン試験は粘着力",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ベーン試験",
+        "sheetTitle": "ベーン試験",
+        "rows": [
+          {
+            "label": "方法",
+            "value": "十字の羽根を回転"
+          },
+          {
+            "label": "求める量",
+            "value": "粘着力"
+          },
+          {
+            "label": "使い道",
+            "value": "斜面・基礎の安定計算"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c03-plate",
+      "start": 366.5,
+      "end": 380.2,
+      "narration": "平板載荷試験は、円い鋼の板に荷重をかけて沈下を測ります。求めるのは地盤反力係数で、締固めの管理や支持力の確認に使います。地層の厚さを調べる試験ではありません。",
+      "caption": "平板載荷試験は地盤反力係数",
+      "visual": {
+        "kind": "compare",
+        "heading": "平板載荷試験",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "求める量",
+            "ng": "コーン指数",
+            "ok": "地盤反力係数"
+          },
+          {
+            "label": "使い道",
+            "ng": "地層の厚さの確認",
+            "ok": "締固めの管理"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-ri",
+      "start": 380.2,
+      "end": 393.6,
+      "narration": "現場の密度を測るのは、RI計器や砂置換法です。結果は盛土の締固め管理に使います。支持力の算定に使う、とする組合せは、令和2年度に誤りの選択肢になりました。",
+      "caption": "現場の密度はRI計器と砂置換",
+      "visual": {
+        "kind": "sheet",
+        "heading": "現場密度の試験",
+        "sheetTitle": "現場密度の試験",
+        "rows": [
+          {
+            "label": "方法",
+            "value": "RI計器・砂置換法"
+          },
+          {
+            "label": "求める量",
+            "value": "密度・含水量"
+          },
+          {
+            "label": "使い道",
+            "value": "締固め管理"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-perm",
+      "start": 393.6,
+      "end": 409.8,
+      "narration": "現場透水試験で求めるのは透水係数です。掘削で水がどれだけ湧くか、どんな排水の工法を使うかの検討に使います。湧水や排水工法の検討を、含水比試験の使い道にした記述が、令和元年度の誤りでした。",
+      "caption": "現場透水試験は透水係数",
+      "visual": {
+        "kind": "sheet",
+        "heading": "現場透水試験",
+        "sheetTitle": "現場透水試験",
+        "rows": [
+          {
+            "label": "求める量",
+            "value": "透水係数"
+          },
+          {
+            "label": "使い道",
+            "value": "湧水量・排水工法の検討"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-wave",
+      "start": 409.8,
+      "end": 426.1,
+      "narration": "地面の下を探る方法です。弾性波探査は、波の伝わる速さから地層の種類を推定します。ブルドーザの後ろの爪、リッパで岩を掘り起こせるかの判断にも使います。地盤の比抵抗を調べるのは、電気探査です。",
+      "caption": "弾性波探査と電気探査",
+      "visual": {
+        "kind": "sheet",
+        "heading": "物理探査",
+        "sheetTitle": "物理探査",
+        "rows": [
+          {
+            "label": "弾性波探査",
+            "value": "弾性波速度・リッパの判断"
+          },
+          {
+            "label": "電気探査",
+            "value": "比抵抗・地下水や地質"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c03-lab1",
+      "start": 426.1,
+      "end": 442.3,
+      "narration": "室内試験です。粒度試験は、盛土などの材料に向くかの判定。突固めの締固め試験は、締固めの管理基準を決めます。CBRは舗装の厚さに使う値で、地盤の許容支持力に使う、は令和5年度の誤りでした。",
+      "caption": "室内試験　粒度・締固め・CBR",
+      "visual": {
+        "kind": "sheet",
+        "heading": "室内試験の対応 1",
+        "sheetTitle": "室内試験の対応 1",
+        "rows": [
+          {
+            "label": "粒度試験",
+            "value": "材料の適性の判定"
+          },
+          {
+            "label": "締固め試験",
+            "value": "締固め管理の基準"
+          },
+          {
+            "label": "CBR試験",
+            "value": "舗装厚さの決定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-lab2",
+      "start": 442.3,
+      "end": 456.4,
+      "narration": "一軸圧縮試験と三軸圧縮試験は、せん断の強さを調べ、安定計算に使います。圧密試験は、沈下がどれだけ起きて、どれだけ時間がかかるかを推定します。強さと沈下を分けます。",
+      "caption": "室内試験　一軸・三軸・圧密",
+      "visual": {
+        "kind": "sheet",
+        "heading": "強さと沈下",
+        "sheetTitle": "強さと沈下",
+        "rows": [
+          {
+            "label": "一軸・三軸圧縮",
+            "value": "せん断の強さ・安定計算"
+          },
+          {
+            "label": "圧密試験",
+            "value": "沈下量と沈下時間"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-mix",
+      "start": 456.4,
+      "end": 470.5,
+      "narration": "繰り返し狙われたのが、含水比と透水係数の混同です。乾燥密度と含水比の関係からわかるのは締固め曲線で、透水係数ではありません。令和3年度と8年度の誤りの選択肢です。",
+      "caption": "含水比と透水係数は結びつかない",
+      "visual": {
+        "kind": "compare",
+        "heading": "何がわかるか",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "乾燥密度と含水比",
+            "ng": "透水係数の算定",
+            "ok": "締固め曲線"
+          },
+          {
+            "label": "透水係数",
+            "ng": "含水比試験",
+            "ok": "透水試験"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 470.5,
+      "end": 485.8,
+      "narration": "第3章の要点です。打撃回数はN値。コーンを押し込むのは貫入抵抗とコーン指数で、走行性の判定。回す羽根は粘着力、板で押すのは地盤反力係数。水の通りは透水試験、沈下は圧密試験です。",
+      "caption": "第3章の要点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "試験の対応",
+        "sheetTitle": "試験の対応",
+        "rows": [
+          {
+            "label": "打撃",
+            "value": "N値"
+          },
+          {
+            "label": "コーン",
+            "value": "走行性"
+          },
+          {
+            "label": "羽根",
+            "value": "粘着力"
+          },
+          {
+            "label": "板",
+            "value": "地盤反力係数"
+          },
+          {
+            "label": "水の通り",
+            "value": "透水試験"
+          },
+          {
+            "label": "沈下",
+            "value": "圧密試験"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soil-investigation-methods/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 485.8,
+      "end": 495.6,
+      "narration": "第4章は、土量の変化率です。掘った土は膨らみ、締め固めると縮みます。何を基準に何をかけるかを、耳で追いかけます。",
+      "caption": "第4章 土量の変化率",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 土量の変化率",
+        "items": [
+          "地山",
+          "ほぐした土",
+          "締め固めた土"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-def",
+      "start": 495.6,
+      "end": 508,
+      "narration": "土量には三つの状態があります。掘る前の自然の状態が地山。掘ってほぐした土。そして盛って締め固めた土です。基準は、いつも掘る前の地山の土量です。",
+      "caption": "地山・ほぐした土・締め固めた土",
+      "visual": {
+        "kind": "points",
+        "heading": "土量の三つの状態",
+        "items": [
+          "地山（掘る前）＝基準",
+          "ほぐした土",
+          "締め固めた土"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-l",
+      "start": 508,
+      "end": 525.2,
+      "narration": "変化率のLは、ほぐした土量を地山の土量で割った値で、運搬計画に使います。地山にLをかけると、ほぐした量です。密度の大きい土は、荷台に空きがあっても積載重量の上限が先に来て、重さで運搬量が決まります。",
+      "caption": "Lは運ぶ量を決める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "変化率 L",
+        "sheetTitle": "変化率 L",
+        "rows": [
+          {
+            "label": "定義",
+            "value": "ほぐした土量 ÷ 地山の土量"
+          },
+          {
+            "label": "使い方",
+            "value": "地山 × L ＝ ほぐし"
+          },
+          {
+            "label": "使い道",
+            "value": "運搬計画"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-c",
+      "start": 525.2,
+      "end": 543.4,
+      "narration": "変化率のCは、締め固めた土量を地山の土量で割った値です。地山の土量にCをかけると、できあがる盛土の量になります。切った土をどこへ配るか、という配分計画に使います。運ぶ話はL、配る話はC、と用途で分けて覚えます。",
+      "caption": "Cは配る量を決める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "変化率 C",
+        "sheetTitle": "変化率 C",
+        "rows": [
+          {
+            "label": "定義",
+            "value": "締固め土量 ÷ 地山の土量"
+          },
+          {
+            "label": "使い方",
+            "value": "地山 × C ＝ 盛土"
+          },
+          {
+            "label": "使い道",
+            "value": "土量の配分計画"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrong",
+      "start": 543.4,
+      "end": 563.2,
+      "narration": "令和7年度は、Cをほぐした土量と締め固めた土量の比で求める、とした記述が誤りでした。8年度は、締め固めた量を掘削した土量と言い換えた記述が誤りです。どちらも定義の差し替えです。定義を聞いたら、まず分母が地山かどうかを確かめます。",
+      "caption": "Cの分母はほぐした土ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "Cの定義の差し替え",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "令和7年度",
+            "ng": "分母がほぐした土量",
+            "ok": "分母が地山の土量"
+          },
+          {
+            "label": "令和8年度",
+            "ng": "分子が掘削した土量",
+            "ok": "分子が締め固めた土量"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-ex1",
+      "start": 563.2,
+      "end": 581.8,
+      "narration": "数の例で追います。当サイトが置いた仮の値で、Lは1.2、Cは0.9です。地山が1000立方メートルなら、ほぐすと1200、締め固めると900立方メートルになります。膨らんで1.2倍、締めて0.9倍、という感覚です。",
+      "caption": "例　地山1,000立方メートル",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仮の例（L＝1.2、C＝0.9）",
+        "sheetTitle": "仮の例（L＝1.2、C＝0.9）",
+        "rows": [
+          {
+            "label": "地山",
+            "value": "1,000立方メートル"
+          },
+          {
+            "label": "ほぐした土",
+            "value": "1,200立方メートル"
+          },
+          {
+            "label": "締め固めた土",
+            "value": "900立方メートル"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-ex2",
+      "start": 581.8,
+      "end": 600.6,
+      "narration": "盛土を900立方メートル造るなら、0.9で割って地山の1000に戻し、Lの1.2をかけて、運ぶ量は1200立方メートルです。900に直接1.2をかけると1080となり足りません。いったん地山に戻す、と覚えてください。",
+      "caption": "逆向きは地山に戻してから",
+      "visual": {
+        "kind": "points",
+        "heading": "盛土から運ぶ量を出す",
+        "items": [
+          "900 ÷ 0.9 ＝ 地山1,000",
+          "1,000 × 1.2 ＝ ほぐし1,200"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c04-loss",
+      "start": 600.6,
+      "end": 614.9,
+      "narration": "変化率に何が入るかも問われました。掘削や運搬で失う分と、基礎地盤が沈んで盛土が増える分は、原則として含まれません。令和2年度は、含まれているとした記述が誤りでした。",
+      "caption": "運搬の損失は原則含めない",
+      "visual": {
+        "kind": "compare",
+        "heading": "運搬の損失と地盤の沈下分",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "掘削・運搬中の損失",
+            "ng": "変化率に含む",
+            "ok": "原則含まない"
+          },
+          {
+            "label": "基礎地盤の沈下分",
+            "ng": "変化率に含む",
+            "ok": "原則含まない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-actual",
+      "start": 614.9,
+      "end": 631.2,
+      "narration": "変化率は、実際の土工の結果から推定するのが最も確かです。地山と比べる定義では運搬の損失を数えませんが、実績値は損失込みで使うことがあります。令和8年度は、Cのその使い方が適当とされました。",
+      "caption": "実績値は実際の土工から",
+      "visual": {
+        "kind": "sheet",
+        "heading": "定義と実績値",
+        "sheetTitle": "定義と実績値",
+        "rows": [
+          {
+            "label": "定義",
+            "value": "地山との体積比。損失は数えない"
+          },
+          {
+            "label": "実績値",
+            "value": "損失込みで使うことがある"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c04-rock",
+      "start": 631.2,
+      "end": 648.8,
+      "narration": "数の大小の感覚です。Lは1より大きく、ほぐすと膨らみます。Cは一般に1より小さく縮みます。ただし、岩や固まった礫質土では、Cが1を超えることがあります。砕いた岩はすき間が多く残るため、と理由で覚えます。",
+      "caption": "岩はCが1を超えることがある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "大小の感覚",
+        "sheetTitle": "大小の感覚",
+        "rows": [
+          {
+            "label": "L",
+            "value": "1より大きい"
+          },
+          {
+            "label": "C",
+            "value": "一般に1より小さい"
+          },
+          {
+            "label": "例外",
+            "value": "岩ではCが1超もある"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 648.8,
+      "end": 661.5,
+      "narration": "第4章の要点です。分母はいつも地山。Lは運ぶ量、Cは配る量。締め固めた量から考えるときは、一度地山に戻します。配分には、LだけでなくCも必要です。",
+      "caption": "第4章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "分母は地山",
+          "Lは運搬、Cは配分",
+          "盛土からは地山に戻す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 661.5,
+      "end": 672.1,
+      "narration": "第5章は、盛土の締固めと情報化施工です。測量の機器と衛星で、締固め機械の動きを追って管理します。8年とも出題がありました。",
+      "caption": "第5章 締固め管理と情報化施工",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 締固め管理と情報化施工",
+        "items": [
+          "品質規定と工法規定",
+          "TS・GNSS",
+          "現場密度試験"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-embankment/article.mdx"
+    },
+    {
+      "sceneId": "c05-two",
+      "start": 672.1,
+      "end": 686.9,
+      "narration": "締固めの管理には二つあります。出来上がりの密度などを決め、やり方は任せるのが品質規定方式。機種やまき出し厚さ、締固め回数など、やり方そのものを決めるのが工法規定方式です。",
+      "caption": "品質規定と工法規定",
+      "visual": {
+        "kind": "sheet",
+        "heading": "管理の二方式",
+        "sheetTitle": "管理の二方式",
+        "rows": [
+          {
+            "label": "品質規定方式",
+            "value": "出来上がりの品質を決める"
+          },
+          {
+            "label": "工法規定方式",
+            "value": "回数や厚さなどやり方を決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-embankment/article.mdx"
+    },
+    {
+      "sceneId": "c05-ts",
+      "start": 686.9,
+      "end": 704.1,
+      "narration": "トータルステーション、略してTS。衛星測位システム、略してGNSS。走った跡を記録して締固め回数を管理するのは、工法規定方式です。品質規定方式と言うのは誤りで、令和2年度と4年度の答えになりました。",
+      "caption": "TS・GNSSは工法規定方式",
+      "visual": {
+        "kind": "points",
+        "heading": "TS・GNSSによる管理",
+        "items": [
+          "機械の位置を追って記録",
+          "締固め回数を管理",
+          "分類は工法規定方式"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-trial",
+      "start": 704.1,
+      "end": 721.1,
+      "narration": "まき出し厚さと締固め回数は、使う材料の種類ごとに、事前の試験施工で決めます。代表の材料を一つ選んで決めればよい、とする記述は、令和8年度の誤りの選択肢でした。材料が違えば、締まり方も違うからです。",
+      "caption": "試験施工は材料ごと",
+      "visual": {
+        "kind": "compare",
+        "heading": "試験施工の決め方",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "材料",
+            "ng": "代表1種類で決める",
+            "ok": "種類ごとに決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-change",
+      "start": 721.1,
+      "end": 734.3,
+      "narration": "現場に入る材料が、試験施工で確かめたものと違うときは、土質試験と試験施工をやり直します。日々の確認は、目で見た色や手触りなどで、同じ土質かを確かめます。",
+      "caption": "材料が変われば確かめ直す",
+      "visual": {
+        "kind": "points",
+        "heading": "材料の確認",
+        "items": [
+          "色や手触りで同じ土質か確認",
+          "違えば土質試験と試験施工",
+          "確かめてから使う"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-area",
+      "start": 734.3,
+      "end": 751.9,
+      "narration": "車載のモニタには、締固め回数の分布が色で出ます。施工範囲の全面が、規定回数の色になるまで締め固めます。代表の地点だけが色になればよい、という記述は誤りです。一部だけ固くても、盛土全体の品質は保てません。",
+      "caption": "全面を規定回数の色にする",
+      "visual": {
+        "kind": "compare",
+        "heading": "回数の確認範囲",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "どこまで",
+            "ng": "代表地点だけ",
+            "ok": "盛土範囲の全面"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-spread",
+      "start": 751.9,
+      "end": 769.3,
+      "narration": "まき出し厚さも全面が対象です。試験施工で決めた厚さ以下になるように敷き、位置の標高データなどで記録して管理します。締固めで仕上がり面が下がる量を試験施工で確かめ、それをもとに、まき出し厚さを決めます。",
+      "caption": "まき出し厚は全面で守る",
+      "visual": {
+        "kind": "points",
+        "heading": "まき出し厚の管理",
+        "items": [
+          "全面で決めた厚さ以下",
+          "標高データなどで記録",
+          "下がる量を確かめて厚さを決定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-density",
+      "start": 769.3,
+      "end": 784.9,
+      "narration": "同じ土質と含水比の材料を、決めた厚さと回数で施工したと確認できれば、現場密度試験は省略できます。必ず実施する、は誤りです。令和元年度、3、5、7年度は、この記述が問題の答えでした。",
+      "caption": "現場密度試験は省略できる",
+      "visual": {
+        "kind": "compare",
+        "heading": "現場密度試験",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "条件を満たすとき",
+            "ng": "必ず実施する",
+            "ok": "省略できる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-check",
+      "start": 784.9,
+      "end": 799.2,
+      "narration": "機器は、現場の座標がわかっている点で、正しい値が出るかを確かめてから使います。地形や電波の障害でTSもGNSSも使えない範囲は、これまでの品質管理の方法を使います。",
+      "caption": "座標の確認と使えない範囲",
+      "visual": {
+        "kind": "points",
+        "heading": "使う前と使えないとき",
+        "items": [
+          "既知点で座標を確認",
+          "地形・電波障害を事前確認",
+          "使えない範囲は従来の方法"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 799.2,
+      "end": 816.2,
+      "narration": "第5章の要点です。回数管理は工法規定方式。厚さと回数は材料ごとの試験施工で決め、全面で守ります。条件がそろえば、現場密度試験は省略できます。誤りの言い回しは、言い換え、代表だけ、必ず、の三つです。",
+      "caption": "第5章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "回数管理は工法規定方式",
+          "材料ごとに試験施工、全面で管理",
+          "現場密度試験は省略可"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 816.2,
+      "end": 826.1,
+      "narration": "第6章は、現場で出た土の使い方と、構造物の周りの埋戻し、裏込めです。材料の性質に合う使い方を選べるかが問われます。",
+      "caption": "第6章 発生土の利用と埋戻し",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 発生土の利用と埋戻し",
+        "items": [
+          "発生土の使い方",
+          "埋戻し",
+          "裏込め"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-wet",
+      "start": 826.1,
+      "end": 843.7,
+      "narration": "高含水比の材料は、なるべく薄く敷き均して、しばらく置き、空気にさらして乾かします。あるいは処理材を混ぜて調整します。厚く敷いて早く脱水させる、は誤りです。厚い層では水が抜けにくい、と理由で判断できます。",
+      "caption": "水の多い土は薄く敷く",
+      "visual": {
+        "kind": "compare",
+        "heading": "高含水比の材料",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "敷き方",
+            "ng": "厚く敷いて脱水",
+            "ok": "薄く敷いて乾かす"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-bad",
+      "start": 843.7,
+      "end": 858.7,
+      "narration": "安定や沈下が心配な材料は、障害の出にくい法面の表層部や緑地に使います。下の層に厚く敷く、法肩つまり法面の上の端に使う、という記述は誤りで、令和6年度と8年度に問われました。",
+      "caption": "問題のある材料の置き場所",
+      "visual": {
+        "kind": "compare",
+        "heading": "問題のある材料",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "場所",
+            "ng": "下層に厚く・法肩",
+            "ok": "法面の表層部・緑地"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-good",
+      "start": 858.7,
+      "end": 869,
+      "narration": "透水性のよい砂質土は、排水材料に使います。岩の塊や礫の多い土は、排水と安定のために、法面の下の端である法尻に使います。",
+      "caption": "砂質土は排水材料、岩塊は法尻",
+      "visual": {
+        "kind": "sheet",
+        "heading": "良い材料の使い方",
+        "sheetTitle": "良い材料の使い方",
+        "rows": [
+          {
+            "label": "砂質土",
+            "value": "排水材料"
+          },
+          {
+            "label": "岩塊・礫質土",
+            "value": "法尻（排水と安定）"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-improve",
+      "start": 869,
+      "end": 882.7,
+      "narration": "支持力や施工しやすさが足りない土は、現場の別の土と混ぜるか、セメントや石灰で安定処理をします。第3種や第4種の発生土を路床に使うときも、安定処理が一般的です。",
+      "caption": "支持力が足りなければ改良する",
+      "visual": {
+        "kind": "points",
+        "heading": "足りない土の改良",
+        "items": [
+          "別の土と混合する",
+          "セメント・石灰で安定処理",
+          "路床の第3・4種は改良が一般的"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-crom",
+      "start": 882.7,
+      "end": 895.9,
+      "narration": "セメントやセメント系の固化材で改良した土を再利用するときは、六価クロムの溶出試験を行い、基準以下かを確かめます。令和元年度の問いで適当とされた内容です。",
+      "caption": "セメント改良土は六価クロム",
+      "visual": {
+        "kind": "sheet",
+        "heading": "改良土の再利用",
+        "sheetTitle": "改良土の再利用",
+        "rows": [
+          {
+            "label": "対象",
+            "value": "セメント系で改良した土"
+          },
+          {
+            "label": "試験",
+            "value": "六価クロム溶出試験"
+          },
+          {
+            "label": "基準",
+            "value": "土壌環境基準以下"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-heavy",
+      "start": 895.9,
+      "end": 914.8,
+      "narration": "自然由来の重金属が基準を超えて溶け出る土は、盛土の底なら調査も対策もいらない、とはいきません。泥土のうち建設汚泥に当たるものは、廃棄物処理法に沿った手続きが必要です。ガラ混じりの土は、環境の担当部局へ相談して使います。",
+      "caption": "重金属や廃棄物に当たる土",
+      "visual": {
+        "kind": "points",
+        "heading": "注意が必要な土",
+        "items": [
+          "重金属超過は調査と対策が必要",
+          "ガラ混じり土は環境部局へ相談",
+          "建設汚泥は廃棄物処理法"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-back",
+      "start": 914.8,
+      "end": 931.8,
+      "narration": "工作物の埋戻しには、段差やすき間が出ないよう圧縮性の小さい材料を使います。圧縮性の大きい材料、は令和6年度の誤りでした。場所により液状化防止や支持力も求められ、最大粒径の基準は埋設物で変わります。",
+      "caption": "埋戻しは圧縮性の小さい材料",
+      "visual": {
+        "kind": "compare",
+        "heading": "埋戻し材",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "圧縮性",
+            "ng": "大きい材料",
+            "ok": "小さい材料"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-mix",
+      "start": 931.8,
+      "end": 945.4,
+      "narration": "安定処理した発生土で埋め戻すとき、埋める場所に改良材を敷いて混ぜる、は誤りで、令和3年度の問題の答えでした。混合は、仮置きした場所などで行うのが一般的です。",
+      "caption": "安定処理は置き場で混ぜる",
+      "visual": {
+        "kind": "compare",
+        "heading": "改良材を混ぜる場所",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "場所",
+            "ng": "原位置に敷いて混合",
+            "ok": "仮置き場などで混合"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-box",
+      "start": 945.4,
+      "end": 965.2,
+      "narration": "次はボックスカルバートの周りの裏込めです。締固めやすく、圧縮しにくく、水を通し、水が入っても強さが落ちにくい材料を使います。水が集まると沈下や崩れが起きやすいので、排水も欠かせません。構造物と盛土の境目は、段差が出やすい所です。",
+      "caption": "裏込め材は締固めやすく透水性",
+      "visual": {
+        "kind": "points",
+        "heading": "裏込めの材料",
+        "items": [
+          "締固めやすく圧縮しにくい",
+          "透水性がある",
+          "水で強度が落ちにくい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c06-order",
+      "start": 965.2,
+      "end": 984.1,
+      "narration": "裏込めと盛土の順番です。盛土を先に進めて後から裏込めをするのが望ましい、は誤りで、令和4年度の答えです。盛土が先だと底が狭いくさび形に残り、締固めが不足しがちです。軟弱地盤の上では、プレロードなどで先に沈下を抑えます。",
+      "caption": "裏込めは盛土より先に",
+      "visual": {
+        "kind": "compare",
+        "heading": "裏込めと盛土の順番",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "順番",
+            "ng": "盛土を先行し、裏込めは後",
+            "ok": "裏込めを盛土より先行"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/secondary-earthwork-past-problems/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 984.1,
+      "end": 997.8,
+      "narration": "第6章をまとめます。水の多い土は薄く乾かし、問題のある土は法面の表層へ。埋戻しは圧縮性の小さい土、裏込めは透水性のある土です。改良土は六価クロムも確かめます。",
+      "caption": "第6章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "水の多い土は薄く乾かす",
+          "埋戻しは圧縮性が小さい土",
+          "改良土は六価クロム確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 997.8,
+      "end": 1008.6,
+      "narration": "第7章は軟弱地盤対策です。工法の名前と仕組みと目的を組にして覚えます。多くの誤りの選択肢は、別の工法の説明との入れ替えです。",
+      "caption": "第7章 軟弱地盤対策",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 軟弱地盤対策",
+        "items": [
+          "工法の名前",
+          "仕組み",
+          "目的"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soft-ground-drainage/article.mdx"
+    },
+    {
+      "sceneId": "c07-family",
+      "start": 1008.6,
+      "end": 1023.4,
+      "narration": "分類は大きく五つで考えます。水を抜いて沈ませる圧密と排水。砂を詰めて締め固める締固め。固化材で固める固結。重さを軽くする荷重軽減。そして押え盛土などの、構造物と補強です。",
+      "caption": "大きな分類は五つから",
+      "visual": {
+        "kind": "sheet",
+        "heading": "工法の分類",
+        "sheetTitle": "工法の分類",
+        "rows": [
+          {
+            "label": "圧密・排水",
+            "value": "水を抜いて強くする"
+          },
+          {
+            "label": "締固め",
+            "value": "密度を高める"
+          },
+          {
+            "label": "固結",
+            "value": "固化材で固める"
+          },
+          {
+            "label": "荷重軽減",
+            "value": "軽くする"
+          },
+          {
+            "label": "構造物・補強",
+            "value": "支える・補強する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soft-ground-drainage/article.mdx"
+    },
+    {
+      "sceneId": "c07-mat",
+      "start": 1023.4,
+      "end": 1038.7,
+      "narration": "サンドマット工法は、地盤の表面に砂を敷く工法です。下の軟らかい層から上がる水を逃がして圧密を助け、機械が走れる足場にもなります。砕石を敷くとする記述は、令和4年度の誤りでした。",
+      "caption": "サンドマットは表面に砂",
+      "visual": {
+        "kind": "compare",
+        "heading": "サンドマット工法",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "材料",
+            "ng": "砕石",
+            "ok": "砂"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-drain",
+      "start": 1038.7,
+      "end": 1057.1,
+      "narration": "サンドドレーン工法は、地盤の中に鉛直の砂の柱を立てます。水が横方向に抜ける距離を短くして圧密を進めます。表面に砂を敷くサンドマットと、名前が似ていても別物です。令和7年度は、この二つを入れ替えた記述が誤りでした。",
+      "caption": "サンドドレーンは鉛直の砂柱",
+      "visual": {
+        "kind": "sheet",
+        "heading": "似た名前を区別",
+        "sheetTitle": "似た名前を区別",
+        "rows": [
+          {
+            "label": "サンドマット",
+            "value": "表面に砂を敷く・排水と足場"
+          },
+          {
+            "label": "サンドドレーン",
+            "value": "鉛直の砂柱・排水距離を短く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-slow",
+      "start": 1057.1,
+      "end": 1074,
+      "narration": "緩速載荷工法は、地盤の処理をなるべくせず、圧密の進み方に合わせて、時間をかけてゆっくり盛土します。地盤が少しずつ強くなるのを待ちながら安定を保ちます。急いで盛ると、すべりの危険が大きくなります。",
+      "caption": "緩速載荷はゆっくり盛る",
+      "visual": {
+        "kind": "points",
+        "heading": "緩速載荷工法",
+        "items": [
+          "時間をかけて盛土する",
+          "圧密の進行を待つ",
+          "地盤の強度増加で安定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-pre",
+      "start": 1074,
+      "end": 1087.9,
+      "narration": "プレロード工法は、構造物を造る前に、計画の荷重以上の盛土を先に載せて沈ませ、後で取り除きます。緩速載荷の説明と入れ替えた選択肢が、令和元年度と8年度に出ました。",
+      "caption": "プレロードは先に載せて除く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの載荷工法",
+        "sheetTitle": "二つの載荷工法",
+        "rows": [
+          {
+            "label": "緩速載荷",
+            "value": "ゆっくり盛り強度増加を待つ"
+          },
+          {
+            "label": "プレロード",
+            "value": "先に載せて後で除く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-water",
+      "start": 1087.9,
+      "end": 1100.8,
+      "narration": "地下水位低下工法やディープウェル工法は、水位を下げます。それまで浮力で打ち消されていた分の重さが下の軟弱層にかかり、圧密が進んで地盤が強くなります。",
+      "caption": "地下水位低下は浮力の分",
+      "visual": {
+        "kind": "points",
+        "heading": "地下水位を下げる",
+        "items": [
+          "浮力の分が下の層にかかる",
+          "圧密が進む",
+          "地盤が強くなる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-scp",
+      "start": 1100.8,
+      "end": 1119.9,
+      "narration": "サンドコンパクションパイル工法は、鋼管で砂を入れ、振動で締まった砂の杭を造ります。支持力の増加や液状化防止がねらいで、分類は締固めです。固結工法ではありません。令和2年度は、固結工法の例にこの名を挙げた記述が誤りでした。",
+      "caption": "サンドコンパクションは締固め",
+      "visual": {
+        "kind": "compare",
+        "heading": "分類に注意",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "砂杭の分類",
+            "ng": "固結工法",
+            "ok": "締固め工法"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-vibro",
+      "start": 1119.9,
+      "end": 1136.8,
+      "narration": "バイブロフローテーション工法は、棒状の振動機を差し込み、水を噴きながら締め固め、空いた所に砂利などを補います。砂質土の地盤に使います。バイブロは振動のこと。振動させながら水を噴く場面で覚えます。",
+      "caption": "バイブロフローテーション",
+      "visual": {
+        "kind": "points",
+        "heading": "バイブロフローテーション",
+        "items": [
+          "振動と水の噴射",
+          "砂利などを補給",
+          "砂質土の支持力と液状化対策"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-surface",
+      "start": 1136.8,
+      "end": 1150,
+      "narration": "表層混合処理工法は、表面近くの軟らかい土に固化材を混ぜます。目的は安定や走行性の改善です。排水距離を短くして圧密を進める、というのは別の工法の説明です。",
+      "caption": "表層混合は走行性と安定",
+      "visual": {
+        "kind": "compare",
+        "heading": "表層混合処理の目的",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "目的",
+            "ng": "排水距離を短く",
+            "ok": "安定と走行性の改善"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-deep",
+      "start": 1150,
+      "end": 1167.7,
+      "narration": "固化材を深い所で混ぜる方法は二つ。深層混合処理は、回転する羽根で混ぜます。高圧噴射攪拌は、地中で高い圧力の噴射を使って混ぜます。高圧噴射を、羽根で混ぜると説明したら誤りです。令和6年度と7年度に出ました。",
+      "caption": "深層混合は羽根、高圧噴射は噴射",
+      "visual": {
+        "kind": "sheet",
+        "heading": "混ぜ方の違い",
+        "sheetTitle": "混ぜ方の違い",
+        "rows": [
+          {
+            "label": "深層混合処理",
+            "value": "回転する羽根で混ぜる"
+          },
+          {
+            "label": "高圧噴射攪拌",
+            "value": "高圧の噴射で混ぜる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-light",
+      "start": 1167.7,
+      "end": 1181.1,
+      "narration": "荷重を軽くするのが、発泡スチロールの塊などを使う軽量盛土です。押え盛土は、本体の横に土を盛ってすべりを抑え、本体より先か同時に施工します。目的が違います。",
+      "caption": "軽くする工法と押える工法",
+      "visual": {
+        "kind": "sheet",
+        "heading": "軽くする・押える",
+        "sheetTitle": "軽くする・押える",
+        "rows": [
+          {
+            "label": "軽量盛土",
+            "value": "軽い材料で沈下を減らす"
+          },
+          {
+            "label": "押え盛土",
+            "value": "横に土を盛りすべりを抑える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-soft-ground-drainage/article.mdx"
+    },
+    {
+      "sceneId": "c07-work",
+      "start": 1181.1,
+      "end": 1195,
+      "narration": "施工の順も出ています。サンドマットを敷くときや盛土が低いうちは、法面の下の端から中央へ向かって盛ります。令和5年度は、中央から端へ向かうとした記述が誤りでした。",
+      "caption": "軟弱地盤の盛土は法尻から",
+      "visual": {
+        "kind": "compare",
+        "heading": "盛る向き",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "向き",
+            "ng": "中央から法尻へ",
+            "ok": "法尻から中央へ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1195,
+      "end": 1208.2,
+      "narration": "第7章の要点です。表面の砂はサンドマット、鉛直の砂はドレーン。ゆっくり盛るのは緩速、先に載せるのはプレロード。砂の杭の締固めと、固化材の固結を分けます。",
+      "caption": "第7章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "マットは表面、ドレーンは鉛直",
+          "緩速はゆっくり、プレロードは先に",
+          "砂杭は締固め、固化材は固結"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1208.2,
+      "end": 1215.9,
+      "narration": "第8章は、法面を守る工法と排水です。施工の順番と、どこから来る水を抜くのかが問われます。",
+      "caption": "第8章 法面保護工と排水",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 法面保護工と排水",
+        "items": [
+          "法面を守る工法",
+          "地下の排水"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-cut-slope-protection/article.mdx"
+    },
+    {
+      "sceneId": "c08-two",
+      "start": 1215.9,
+      "end": 1232.6,
+      "narration": "法面の保護は、植物で守る植生工と、コンクリートなどで守る構造物の工法に分かれます。安定した土なら植生、崩れやすい所は、植生と構造物を組み合わせます。湧水の多い所には、じゃかご工などが向きます。",
+      "caption": "植生工と構造物の保護工",
+      "visual": {
+        "kind": "sheet",
+        "heading": "法面の守り方",
+        "sheetTitle": "法面の守り方",
+        "rows": [
+          {
+            "label": "植生工",
+            "value": "安定した土：種子吹付・張芝"
+          },
+          {
+            "label": "構造物の保護工",
+            "value": "不安な所：吹付・法枠・じゃかご"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-cut-slope-protection/article.mdx"
+    },
+    {
+      "sceneId": "c08-mortar",
+      "start": 1232.6,
+      "end": 1250,
+      "narration": "モルタル吹付工の順番は、清掃して、菱形の金網をアンカーピンで留め、それから吹き付けます。先に吹き付けて後から金網を張る、とした記述は、令和4年度の誤りでした。金網は、吹き付けた材料の中に入るものです。",
+      "caption": "吹付は清掃・金網・吹付の順",
+      "visual": {
+        "kind": "points",
+        "heading": "モルタル吹付工の順番",
+        "items": [
+          "浮石や泥を清掃",
+          "菱形金網をピンで固定",
+          "最後に吹き付ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-mat",
+      "start": 1250,
+      "end": 1262.9,
+      "narration": "植生マット工では、法面の凹凸をならしてから張ります。凸凹があるとマットが浮いて風で飛びやすくなります。平らだと付かないので凹凸を付ける、は誤りです。",
+      "caption": "植生マットは法面をならす",
+      "visual": {
+        "kind": "compare",
+        "heading": "植生マット工の下地",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "法面",
+            "ng": "凹凸を付ける",
+            "ok": "凹凸をならす"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-bag",
+      "start": 1262.9,
+      "end": 1277.5,
+      "narration": "植生土のう工を法枠の中詰めにするときは、沈下やはらみ出しを防ぐため、表面を平らに仕上げます。コンクリートブロック枠工は、交点にアンカーバーを入れ、中は良質土で埋めます。",
+      "caption": "土のうは平らに、枠はアンカー",
+      "visual": {
+        "kind": "points",
+        "heading": "枠と土のうの施工",
+        "items": [
+          "土のうの表面は平らに",
+          "枠の交点にアンカーバー",
+          "枠内は良質土で植生保護"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-seed",
+      "start": 1277.5,
+      "end": 1292.8,
+      "narration": "種子散布工では、タンクに水を入れ、次に木質材料、浸食防止材、肥料、最後に種子の順で投入します。よく混ぜて、むらなく散布します。この順番は、令和3年度と5年度の選択肢に出ました。",
+      "caption": "種子散布は投入の順がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "種子散布工の投入順",
+        "sheetTitle": "種子散布工の投入順",
+        "rows": [
+          {
+            "label": "1番目",
+            "value": "水"
+          },
+          {
+            "label": "2番目",
+            "value": "木質材料・浸食防止材"
+          },
+          {
+            "label": "3番目",
+            "value": "肥料"
+          },
+          {
+            "label": "最後",
+            "value": "種子"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-wall",
+      "start": 1292.8,
+      "end": 1305.8,
+      "narration": "ブロック積擁壁工は、胴込めコンクリートを入れる練積みが原則です。目地が水平にそろわない谷積で積みます。空積が原則、とした記述は令和5年度の誤りでした。",
+      "caption": "ブロック積は胴込めが原則",
+      "visual": {
+        "kind": "compare",
+        "heading": "ブロック積擁壁工",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "原則",
+            "ng": "胴込めなしの空積",
+            "ok": "胴込めありの練積"
+          },
+          {
+            "label": "積み方",
+            "ng": "目地が水平",
+            "ok": "谷積"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-under",
+      "start": 1305.8,
+      "end": 1320.6,
+      "narration": "令和5年度の地下排水工です。基盤排水層は、地山の水が盛土へ入るのを防ぐ層。水平排水層は、盛土の中の水圧を下げる層。地下排水溝は、沢を埋めた盛土では旧い沢に沿って造ります。",
+      "caption": "地山と盛土の排水を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "地下排水の役割",
+        "sheetTitle": "地下排水の役割",
+        "rows": [
+          {
+            "label": "基盤排水層",
+            "value": "地山の水を盛土に入れない"
+          },
+          {
+            "label": "水平排水層",
+            "value": "盛土内の水圧を下げる"
+          },
+          {
+            "label": "地下排水溝",
+            "value": "旧沢地形に沿わせる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-block",
+      "start": 1320.6,
+      "end": 1333.8,
+      "narration": "同じ問いで誤りだったのは、しゃ断排水層の説明です。これは、地下の水が路床から路盤へ上がってくるのを断つ層です。雨が盛土に染みた水を抜く層ではありません。",
+      "caption": "しゃ断排水層は地下の水を断つ",
+      "visual": {
+        "kind": "compare",
+        "heading": "しゃ断排水層の役割",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "役割",
+            "ng": "盛土に染みた雨水を抜く",
+            "ok": "地下から上がる水を断つ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1333.8,
+      "end": 1347.9,
+      "narration": "第8章の要点です。吹付は金網が先、植生マットはならしてから、ブロック積は胴込めあり。しゃ断排水層は、地下から上がる水を断つ層で、盛土の雨水を抜く層ではありません。",
+      "caption": "第8章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "第8章の要点",
+        "items": [
+          "金網を張ってから吹付",
+          "マットは凹凸をならす",
+          "しゃ断排水層は地下の水を断つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1347.9,
+      "end": 1355.7,
+      "narration": "第9章は通しの確認です。問いを聞いたら、次の答えが出る前に、頭の中で正誤を決めてください。",
+      "caption": "第9章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 通しの確認",
+        "items": [
+          "十の問いで確かめる",
+          "外れたら章に戻る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 1355.7,
+      "end": 1368.8,
+      "narration": "一問目。湿潤密度は、土の粒の質量を、粒の体積で割った値である。正しいでしょうか、誤りでしょうか。少し考えてください。",
+      "caption": "一問目。密度の分母",
+      "visual": {
+        "kind": "points",
+        "heading": "湿潤密度の式は正しい？",
+        "items": [
+          "粒の質量 ÷ 粒の体積",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q1-ans",
+      "start": 1368.8,
+      "end": 1379.4,
+      "narration": "誤りです。湿潤密度は土全体の質量を全体の体積で割ります。粒の質量を粒の体積で割るのは、土粒子の密度です。迷ったら第2章へ。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "全体の質量 ÷ 全体の体積",
+          "粒だけなら土粒子の密度"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 1379.4,
+      "end": 1390.6,
+      "narration": "二問目。土の締固めは、力を加えて間隙の水分を追い出し、密度を高めることである。どうでしょうか。",
+      "caption": "二問目。締固めで抜くもの",
+      "visual": {
+        "kind": "points",
+        "heading": "締固めが追い出すもの",
+        "items": [
+          "水分を追い出す",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q2-ans",
+      "start": 1390.6,
+      "end": 1399.8,
+      "narration": "誤りです。追い出すのは空気です。荷重で水が抜けて沈むのは、圧密という別の現象です。これは第2章の後半です。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "追い出すのは空気",
+          "水が抜けるのは圧密"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 1399.8,
+      "end": 1411.2,
+      "narration": "三問目。平板載荷試験の結果からはコーン指数が得られ、締固めの管理に使う。正しい組合せでしょうか。",
+      "caption": "三問目。試験と求める量",
+      "visual": {
+        "kind": "points",
+        "heading": "平板載荷試験の組合せ",
+        "items": [
+          "コーン指数を得る",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q3-ans",
+      "start": 1411.2,
+      "end": 1423,
+      "narration": "誤りです。平板載荷試験で得るのは地盤反力係数です。コーンの貫入抵抗、つまりコーン指数はコーン貫入試験です。組合せは第3章で聞き直せます。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "得るのは地盤反力係数",
+          "コーン指数はコーン貫入"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r02-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 1423,
+      "end": 1435.2,
+      "narration": "四問目。地山が500立方メートル、Lが1.2のとき、運ぶ土量は600立方メートルである。正しいでしょうか。",
+      "caption": "四問目。LとC",
+      "visual": {
+        "kind": "points",
+        "heading": "運ぶ土量の計算",
+        "items": [
+          "地山500、L＝1.2",
+          "運ぶ量は600？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q4-ans",
+      "start": 1435.2,
+      "end": 1445.3,
+      "narration": "正しいです。ほぐした土量は地山にLをかけます。500かける1.2で600立方メートルです。かけ算の向きは第4章です。",
+      "caption": "答え　正しい",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　正しい",
+        "items": [
+          "500 × 1.2 ＝ 600",
+          "地山にLをかける"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-earthwork-planning/article.mdx"
+    },
+    {
+      "sceneId": "c09-q5",
+      "start": 1445.3,
+      "end": 1455.1,
+      "narration": "五問目。掘削や運搬で失う土は、原則として変化率に含まれている。どうでしょうか。",
+      "caption": "五問目。損失の扱い",
+      "visual": {
+        "kind": "points",
+        "heading": "運搬中の損失と変化率",
+        "items": [
+          "含まれている",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q5-ans",
+      "start": 1455.1,
+      "end": 1466.2,
+      "narration": "誤りです。原則として含まれません。基礎地盤が沈んで盛土が増える分も、同じく原則として含みません。外れた人は第4章に戻りましょう。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "原則として含まれない",
+          "沈下による増加も同じ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q6",
+      "start": 1466.2,
+      "end": 1476.9,
+      "narration": "六問目。TSやGNSSで締固め回数を管理する方法は、品質規定方式である。どうでしょうか。",
+      "caption": "六問目。情報化施工",
+      "visual": {
+        "kind": "points",
+        "heading": "TS・GNSSの方式",
+        "items": [
+          "品質規定方式",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q6-ans",
+      "start": 1476.9,
+      "end": 1485.3,
+      "narration": "誤りです。回数というやり方を決めて管理するので、工法規定方式です。方式の区別は第5章にあります。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "工法規定方式",
+          "回数で管理する"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q7",
+      "start": 1485.3,
+      "end": 1496,
+      "narration": "七問目。試験施工どおりに施工したと確認できても、現場密度試験は必ず行う。どうでしょうか。",
+      "caption": "七問目。現場密度試験",
+      "visual": {
+        "kind": "points",
+        "heading": "現場密度試験は必ず？",
+        "items": [
+          "条件がそろっても必ず実施",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q7-ans",
+      "start": 1496,
+      "end": 1505.4,
+      "narration": "誤りです。同じ材料を決めた厚さと回数で施工したと確認できれば、省略できます。第5章で条件を確かめてください。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "条件がそろえば省略できる",
+          "同じ材料・厚さ・回数"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q8",
+      "start": 1505.4,
+      "end": 1514.5,
+      "narration": "八問目。工作物の埋戻しには、圧縮性の大きい材料を使う。どうでしょうか。",
+      "caption": "八問目。埋戻しの材料",
+      "visual": {
+        "kind": "points",
+        "heading": "埋戻し材の圧縮性",
+        "items": [
+          "圧縮性の大きい材料",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q8-ans",
+      "start": 1514.5,
+      "end": 1521.5,
+      "narration": "誤りです。段差を防ぐため、圧縮性の小さい材料を使います。あやふやなら第6章です。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "圧縮性の小さい材料",
+          "段差やすき間を防ぐ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q9",
+      "start": 1521.5,
+      "end": 1533,
+      "narration": "九問目。プレロード工法は、時間をかけてゆっくり盛土し、強度の増加を待つ工法である。どうでしょうか。",
+      "caption": "九問目。工法の入れ替え",
+      "visual": {
+        "kind": "points",
+        "heading": "プレロードの説明",
+        "items": [
+          "ゆっくり盛って待つ",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q9-ans",
+      "start": 1533,
+      "end": 1543.4,
+      "narration": "誤りです。それは緩速載荷工法です。プレロードは、先に荷重を載せて沈ませ、後で取り除きます。工法の区別は第7章で聞けます。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "それは緩速載荷",
+          "先に載せて後で除く"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-q10",
+      "start": 1543.4,
+      "end": 1552.3,
+      "narration": "十問目。植生マット工は、法面に凹凸を付けてから張る。どうでしょうか。",
+      "caption": "十問目。植生マットの下地",
+      "visual": {
+        "kind": "points",
+        "heading": "植生マット工の下地",
+        "items": [
+          "凹凸を付けて張る",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c09-q10-ans",
+      "start": 1552.3,
+      "end": 1560.5,
+      "narration": "誤りです。凹凸はならしてから張ります。浮いて飛ばされるのを防ぐためです。第8章で聞き直せます。",
+      "caption": "答え　誤り",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "凹凸をならして張る",
+          "浮きや飛散を防ぐ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-a/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 1560.5,
+      "end": 1573.4,
+      "narration": "外れた問いがあれば、その章に戻って聞き直してください。誤りの多くは、分母、方式の名前、工法の説明の入れ替えと、「必ず」のような言い切りにありました。",
+      "caption": "第9章の要点",
+      "visual": {
+        "kind": "points",
+        "heading": "外れたら章に戻る",
+        "items": [
+          "分母の取り違え",
+          "方式や工法の入れ替え",
+          "言い切りの言葉"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1573.4,
+      "end": 1591.1,
+      "narration": "次の行動は一つです。令和8年度の問題Aから土工の問いを解き、誤りの理由を声に出してください。施工管理法と法規を中心に、出題の頻度で学習の配分を整理した、第一次検定の出る順ノートは、概要欄の先頭にあります。",
+      "caption": "次は令和8年度の土工を解く",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "令和8年度の土工を解く",
+          "誤りの理由を声に出す",
+          "出る順ノート（施工管理法・法規）は概要欄"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-a/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
+}

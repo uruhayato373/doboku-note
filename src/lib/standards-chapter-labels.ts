@@ -28,5 +28,16 @@ function standardChapterNumberLabel(chapter: ChapterLabelFields<'chapterNumber' 
 
 /** 章の見出し（`第3章 無筋・鉄筋コンクリート`）。 */
 export function standardChapterHeading(chapter: ChapterLabelFields<'chapterNumber' | 'chapterLabel' | 'chapterTitle'>): string {
-  return [standardChapterNumberLabel(chapter), chapter.chapterTitle].filter(Boolean).join(' ');
+  const label = standardChapterNumberLabel(chapter);
+  // 原本の題名に番号が残る章がある（`7．` と `７．設計図書の照査`）。番号は 1 回だけ出す
+  const number = label.normalize('NFKC').match(/^(\d+)\.$/)?.[1];
+  const inTitle = chapter.chapterTitle.normalize('NFKC').match(/^(\d+)\./)?.[1];
+  return number && number === inTitle ? chapter.chapterTitle : [label, chapter.chapterTitle].filter(Boolean).join(' ');
+}
+
+/** 章が 1 つだけで、編の名と章の見出しが同じか（付表・必携に多い）。同じなら名前は 1 回だけ出す。 */
+export function isSameAsBook(bookLabel: string, chapters: readonly ChapterLabelFields<'chapterNumber' | 'chapterLabel' | 'chapterTitle'>[]): boolean {
+  const plain = (text: string) => text.normalize('NFKC').replace(/\s/g, '');
+  const [only] = chapters;
+  return chapters.length === 1 && only !== undefined && plain(standardChapterHeading(only)) === plain(bookLabel);
 }

@@ -1553,6 +1553,26 @@ export const ConfigPolicyRegistry = z
   })
   .strict();
 
+/** Instagram の「現場の実務」系列を投稿待ちへ自動で入れる方針（config/ig-genba-reels.json）。読み手は scripts/instagram/genba-reel.mjs */
+export const ConfigIgGenbaReels = z.object({
+  schemaVersion: z.literal(1),
+  enabled: z.boolean().describe('false の間は投稿待ちに入れない'),
+  decidedBy: z.string().min(1),
+  slot: z.string().min(1).describe('年間の枠（config.channel-annual-plan の instagram）'),
+  startOn: z.iso.date().describe('最初の投稿日の下限（JST）'),
+  weekday: z.number().int().min(0).max(6).describe('投稿予定の曜日（0 = 日）。Muse が下書きを出す月曜の後にする'),
+  timeJst: z.string().regex(/^\d{2}:\d{2}$/),
+  leadDays: z.number().int().min(3).describe('投稿日の何日前から投稿待ちに入れてよいか'),
+  trialCount: z.number().int().positive().describe('この本数を出したら止まる'),
+  continueRule: z.object({
+    afterPosted: z.number().int().positive().describe('この本数を出したら数字を見る'),
+    minWeeks: z.number().int().positive().describe('判定に要る GA4 の週の数'),
+    minWeeklyUsers: z.number().min(0).describe('Instagram からサイトに来た人（GA4・日本）の週平均の下限。届かなければ止まる'),
+  }).strict(),
+  waitWarnDays: z.number().int().positive().describe('予定日からこの日数を過ぎても投稿されなければ知らせる'),
+  items: z.array(z.string().regex(/^genba-[a-z0-9-]+$/)).min(1).superRefine(uniqueBy((x) => x, '台本')).describe('出す順の台本の id'),
+}).strict();
+
 /** 通常動画を人の承認なしで予約へ進める方針と関門の閾値（config/video-auto-publish.json）。読み手は video-publish-gate */
 export const ConfigVideoAutoPublish = z.object({
   schemaVersion: z.literal(1),
@@ -1572,6 +1592,20 @@ export const ConfigVideoAutoPublish = z.object({
   }).strict(),
   maxPublishPerDay: z.number().int().positive().describe('通常動画とショートを合わせた 1 日の公開の上限'),
   hold: z.array(z.object({ pack: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/), reason: z.string().min(1), card: z.string().regex(/^DN-\d{4}$/) }).strict()).describe('毎日の予約で出さない作品（直すまでの保留）。直したら行を消す'),
+  release: z.object({
+    decidedBy: z.string().min(1),
+    packs: z.array(z.object({
+      pack: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/),
+      decidedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).describe('運営者が出すと決めた日（JST）'),
+      notBefore: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable().describe('この日より前に公開しない（JST）。null は最初の空き枠'),
+      note: z.string().min(1).describe('運営者の言葉か、出す理由'),
+    }).strict()).superRefine(uniqueBy((r) => r.pack, '出すと決めた作品')),
+    shorts: z.array(z.object({
+      pack: z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/).describe('ショートを出すと決めた作品。その作品の在庫のショートを、親の通常動画が予約・公開に進んでから順に出す'),
+      decidedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).describe('運営者が出すと決めた日（JST）'),
+      note: z.string().min(1).describe('運営者の言葉か、出す理由'),
+    }).strict()).superRefine(uniqueBy((r) => r.pack, 'ショートを出すと決めた作品')),
+  }).strict().describe('運営者が出すと決めた通常動画（packs）とショート（shorts）。ここに無い完成品は保管のまま予約しない（scripts/lib/video-stock.mjs）。公開・投稿が済んだら行を消す'),
   uploadPriority: z.enum(['longform', 'balanced']).describe('投稿の割当の配り方。longform＝在庫の通常動画が尽きるまで割当を全部通常動画に使う（先の日付の予約を早く埋める・2026-11-12 運営者の決定）、balanced＝通常動画は 1 日 slot.maxPerDay 本まで'),
   retireSuperseded: z.object({
     enabled: z.boolean().describe('改訂版が予約・公開へ進んだ旧通常動画（まだ非公開）の行を、方針で superseded として止める（video-factory retire-superseded）'),

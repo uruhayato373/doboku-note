@@ -30,6 +30,8 @@ export function stripMarkdown(value) {
 const BLANK_PATTERN = /(?<![→⇒（(][ \u3000]+)(?<=[ \u3000]|<p>)([ア-コ])(?=[ \u3000])(?![ \u3000]+[→⇒）)])/gu;
 // 記号のない空欄（「次の記述の、　　　　に入る語句」のように全角空白が 3 つ以上続き「に入る」「に当てはまる」が続くもの）
 const EMPTY_BLANK_PATTERN = /(?<![（(])\u3000{3,}(?=に(?:入|当て|あて))/gu;
+// 記事に枠つきで書いた空欄（「［ア］」「［　］に入る」「［　］の（イ）」）。演習では同じ枠（span.quiz-blank）で見せる
+const FRAMED_BLANK_PATTERN = /［([ア-コ])］|［\u3000+］(?=に(?:入|当て|あて)|の[（(])/gu;
 
 /** @param {string} value @param {{ blanks?: boolean }} [options] blanks: 問題文の空欄を枠（span.quiz-blank）にする */
 export function renderQuizMarkdown(value, { blanks = false } = {}) {
@@ -65,6 +67,7 @@ export function renderQuizMarkdown(value, { blanks = false } = {}) {
   ).trim();
   if (blanks) {
     html = html
+      .replace(FRAMED_BLANK_PATTERN, (_, label) => `<span class="quiz-blank">${label ?? '\u3000'}</span>`)
       .replace(BLANK_PATTERN, '<span class="quiz-blank">$1</span>')
       .replace(EMPTY_BLANK_PATTERN, '<span class="quiz-blank">\u3000</span>');
   }

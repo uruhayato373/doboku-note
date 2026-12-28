@@ -39,6 +39,8 @@ for (const colorScheme of ['light', 'dark'] as const) {
       test(`${route} に critical 違反が無く、serious が基準を超えない`, async ({ page }, testInfo) => {
         await page.goto(route);
         await expect(page.locator('main')).toBeVisible();
+        // 横送りできる表の焦点は、画面で幅を測ってから付く。付く前に検査すると遅い環境だけ落ちる（付かなければ下の axe が落とす）
+        await page.waitForFunction(() => [...document.querySelectorAll('.table-scroll')].every((t) => t.scrollWidth <= t.clientWidth + 1 || t.hasAttribute('tabindex')), undefined, { timeout: 5000 }).catch(() => undefined);
 
         const results = await new AxeBuilder({ page })
           .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])

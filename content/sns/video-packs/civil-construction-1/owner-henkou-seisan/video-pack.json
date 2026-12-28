@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-henkou-seisan",
+  "exam": "civil-construction-1",
+  "title": "設計変更｜最初の協議から精算まで",
+  "audience": "設計変更の協議を任された建設会社の技術者と、協議を受ける側になった発注者の職員",
+  "pain": "現場の条件が違ったとき、何から始めて、指示や契約や精算へどうつなぐのかが分からない",
+  "promise": "現場の条件が違ったときに、確認・協議・指示・精算・契約がどうつながるかを順に説明できる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/change-work-consultation-contract-payment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/verbal-request-timeline-written-confirmation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/consultation-record-proposal-vs-instruction-breakdown/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/approximate-quantity-temporary-work-settlement/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/temporary-road-designated-vs-optional-document-check/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/cost-and-design-change/article.mdx",
+    "campaign": "owner-henkou-seisan"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 37,
+    "titleCandidates": [
+      "設計変更｜最初の協議から精算まで",
+      "設計変更の進め方｜現場条件の違いから協議・指示・変更契約・精算まで",
+      "工事の設計変更と協議書の書き方｜指示・変更契約・支払の順番を通しで解説"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "協議は金額より前でつまずく"
+      },
+      {
+        "at": "1:16",
+        "title": "第1章 設計変更の意味と根拠",
+        "body": "言葉と条文の地図"
+      },
+      {
+        "at": "4:26",
+        "title": "第2章 現場が違うと気づいたら",
+        "body": "通知、調査、結果の順"
+      },
+      {
+        "at": "8:16",
+        "title": "第3章 協議書に書くこと",
+        "body": "事実、根拠、案、影響"
+      },
+      {
+        "at": "12:35",
+        "title": "第4章 口頭の話を書面にする",
+        "body": "指示、協議、連絡を分ける"
+      },
+      {
+        "at": "16:48",
+        "title": "第5章 発注者の中で起きること",
+        "body": "判断、予算、手続き"
+      },
+      {
+        "at": "21:25",
+        "title": "第6章 工事をまたぐ条件",
+        "body": "発注者が整える"
+      },
+      {
+        "at": "25:04",
+        "title": "第7章 変更契約と着手・支払の順番",
+        "body": "日付で確かめる"
+      },
+      {
+        "at": "29:06",
+        "title": "第8章 精算で拾い漏れを防ぐ",
+        "body": "最後の変更の点検"
+      },
+      {
+        "at": "33:27",
+        "title": "第9章 通しの確認と次の行動",
+        "body": "問いで振り返る"
+      }
+    ],
+    "free": [
+      "確認から精算までの順番",
+      "協議書に書く四つの柱と言葉の仕分け",
+      "通しの確認の五つの問い"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "約款・国の仕様書と指針の版が変わっていないかを、元記事の更新で確かめる"
+    ]
+  }
+}

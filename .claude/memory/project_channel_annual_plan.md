@@ -12,3 +12,5 @@ metadata:
 **How to apply:** X・Instagram の投稿を企画するときは先に枠を確かめる。2026-12-01 以降は枠の無い投稿を `x-schedule-guard` と Instagram の予約の関門が止める。枠を作っただけで保留は解けていない（`channels.*.operation` と DN-1007）。[[feedback-existing-decision-before-strategy-answer]] [[project_x_account_reboot_2026_06]] [[project-sns-v7-pivot]]
 
 2026-11-06: 枠に `stance`（立ち位置）と `materials`（材料）を追加し、運営者が全枠の材料を採用した。`materials` は `entries` と `primaryCta` の写しを持たない。競合の結論の正本は `config/competitor-positions.json`。
+
+2026-12-27: 運営者が「年間計画の日付にこだわらない」「作る作業と予約の作業は分ける」と決めた。通常動画の企画は日付を持たず（時期を外せない企画だけ `deadline`）、全チャネルで完成品は保管で止める。出す日は週次レビューの「保管と予約」で運営者が決め、決めた作品だけに日時を付ける。運営者の言葉が無いまま `release.packs`・`release.shorts`・X の月次計画の行・Instagram の `queued` を書かない。正本は `.claude/knowledge/reference/make-and-schedule.md`、本数は `npm run stock`。

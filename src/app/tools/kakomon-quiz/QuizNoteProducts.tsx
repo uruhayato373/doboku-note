@@ -1,6 +1,7 @@
 import NoteImageCta from "@/components/ui/NoteImageCta/NoteImageCta";
 import { noteCtaImage } from "@/lib/note-cta-images";
 import { buildMagazineUrl, getMagazine, type MagazineId } from "@/lib/note-magazines";
+import { materialIdentity } from "@/lib/material-identity";
 import { READING_CONTAINER } from '@/components/layout/container';
 import { CTA_STACK_CLASS } from '@/lib/cta-stack';
 
@@ -28,6 +29,7 @@ export default function QuizNoteProducts({
           const image = noteCtaImage(id);
           if (image) return <NoteImageCta key={id} href={buildMagazineUrl(mag, label)} image={image}
             trackLabel={label} placement={placement} />;
+          const identity = materialIdentity(id);
           return (
             <a
               key={id}
@@ -39,8 +41,10 @@ export default function QuizNoteProducts({
               data-cta-placement={placement}
               className="focus-ring card-surface-content block p-4 shadow-none transition-colors hover:border-(--accent)"
             >
+              {identity && <div className="text-xs text-(--ink-body)">{identity.audience}・{identity.form}</div>}
               <div className="font-bold text-(--ink)">{mag.shortTitle ?? mag.title}</div>
               <div className="text-sm text-(--ink-body) mt-1">{lead}</div>
+              <div className="mt-1 text-sm text-(--accent)">note で内容を見る →</div>
             </a>
           );
         })}

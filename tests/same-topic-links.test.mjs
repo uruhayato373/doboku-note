@@ -121,3 +121,10 @@ test('差し込み: 解説の末尾に 1 件だけ、節のリンクは次の H2
   assert.equal(third.children.length, 0);
   assert.equal(sectionLink.children[1].properties.href, '/x#z');
 });
+
+test('空欄の書き方（［　］・［ ］・（　　　）・［ア］）が違っても、同じ問いは同じ文として比べる', async () => {
+  const { plain } = await import('../scripts/lib/same-topic.mjs');
+  const forms = ['［　］', '［ ］', '（　　　）', '　　　'].map((b) => plain(`抜取検査に関する次の記述の、${b}に入る語句はどれか。`));
+  assert.equal(new Set(forms).size, 1, forms.join(' / '));
+  assert.equal(plain('これは［ア］という。'), plain('これは　ア　という。'));
+});

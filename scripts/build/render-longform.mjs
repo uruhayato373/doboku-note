@@ -36,6 +36,7 @@ import { requirePaletteKey } from '../lib/qualification-palette.mjs';
 import { verifyLearningFrame } from '../lib/learning-frame.mjs';
 import { longformInputHash, verifyLongformRender } from '../lib/longform-render-integrity.mjs';
 import { renderYoutubeCover, validateCoverDesign } from '../lib/youtube-cover.mjs';
+import { isCompilationPack } from '../lib/video-compilation.mjs';
 import { readVideoCta } from '../lib/video-cta.mjs';
 import { renderCharacterFrame } from '../lib/character-framing.mjs';
 import { buildEditorialArtwork } from '../lib/video-editorial-art.mjs';
@@ -235,8 +236,8 @@ async function main() {
   if (!args['skip-tts']) {
     mp4Path = join(outDir, 'video.mp4');
     console.log('\n[ffmpeg] 動画合成中...');
-    // 総まとめ（compilation.json）は聞き流し用途なので音量を -16 LUFS へそろえる
-    await composeStaticSlidesVideo({ pngPaths, wavPaths, assPath, outPath: mp4Path, options: { loudnorm: args.loudnorm || existsSync(join(packDir, 'compilation.json')) } });
+    // 総まとめ（isCompilationPack）は聞き流し用途なので音量を -16 LUFS へそろえる
+    await composeStaticSlidesVideo({ pngPaths, wavPaths, assPath, outPath: mp4Path, options: { loudnorm: args.loudnorm || isCompilationPack(packDir) } });
     totalSec = await probeDuration(mp4Path);
     console.log(`  実尺 ${totalSec.toFixed(1)}s（設計尺 ${scenes.at(-1).end}s）`);
   }
@@ -250,7 +251,7 @@ async function main() {
     renderedAt: new Date().toISOString(),
     tts: !args['skip-tts'],
     speaker: args['skip-tts'] ? null : Number(args.speaker),
-    loudnorm: !args['skip-tts'] && Boolean(args.loudnorm || existsSync(join(packDir, 'compilation.json'))),
+    loudnorm: !args['skip-tts'] && Boolean(args.loudnorm || isCompilationPack(packDir)),
     subtitles: !args['skip-tts'],
     scenes: scenes.map((s, i) => ({
       sceneId: s.sceneId,

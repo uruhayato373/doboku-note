@@ -6,6 +6,9 @@ import { snsBoard, figureBoard } from '@/lib/sns-board';
 import { videoSnsJoin } from '@/lib/video-sns-join';
 import { derivativeLabel } from '@/lib/video-outcomes';
 import { longformPlanHref, roadmapHref } from '@/lib/content-plan-links';
+import { jstDateTime } from '@/lib/format';
+import { findRepoRoot } from '@/lib/repo-root';
+import { loadChannelStock, stockCounts } from '../../../../../scripts/lib/channel-stock.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -27,7 +30,15 @@ const TABS = [
   { id: 'instagram', label: 'Instagram' },
   { id: 'x', label: 'X' },
   { id: 'video', label: 'YouTube・動画' },
+  { id: 'stock', label: '保管と予約' },
 ] as const;
+
+const STOCK_COLUMNS: DataTableColumn[] = [
+  { key: 'channel', label: 'チャネル' },
+  { key: 'stage', label: '段階' },
+  { key: 'title', label: '作品', wrap: true },
+  { key: 'at', label: '日時' },
+];
 
 const IG_COLUMNS: DataTableColumn[] = [
   { key: 'exam', label: '資格' },
@@ -164,6 +175,23 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
   );
 
   const current: TabId = TABS.some((t) => t.id === tab) ? (tab as TabId) : 'figures';
+  // 保管と予約は全チャネルの台帳を読むので、開いたときだけ読む
+  let stock: ReturnType<typeof loadChannelStock> | null = null;
+  let stockError: string | null = null;
+  if (current === 'stock') {
+    try { stock = loadChannelStock(findRepoRoot()); } catch (e) { stockError = (e as Error).message; }
+  }
+  const stockRows: DataTableRow[] = (stock ?? []).flatMap((c) =>
+    ([['保管中', c.stock], ['出すと決めた', c.decided]] as const).flatMap(([stage, items]) => items.map((s): DataTableRow => ({
+      id: `${c.id}:${s.id}`,
+      values: { channel: c.label, stage, title: s.title, at: s.at },
+      cells: {
+        stage: <StatusBadge tone={stage === '保管中' ? 'neutral' : 'good'}>{stage}</StatusBadge>,
+        title: <>{s.title}<div className="font-mono text-xs text-muted-foreground">{s.id}</div></>,
+        at: s.at ? jstDateTime(s.at) : <span className="text-muted-foreground">日時なし</span>,
+      },
+    }))),
+  );
   return (
     <>
       <PageHead title="投稿状況" />
@@ -201,6 +229,18 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
       {current === 'x' && (
         <PanelCard title="X ドラフト" description={`投稿 ${x.totals.posted ?? 0} / 予約投入済 ${x.totals.queued ?? 0} / 未投入計画 ${x.totals.scheduled ?? 0} / 下書 ${x.totals.draft ?? 0}`}>
           <DataTable columns={X_COLUMNS} rows={xRows} filter="ドラフト名で絞り込む" />
+        </PanelCard>
+      )}
+
+      {current === 'stock' && (
+        <PanelCard title="保管と予約" description="作る作業は保管まで。出す日は週次レビューで保管から選び、運営者が出すと決めたものだけに日時を付ける。">
+          {stockError && <p className="text-sm text-destructive">読めない: {stockError}</p>}
+          {stock && (
+            <>
+              <DetailList items={stock.map((c) => ({ label: c.label, value: `${stockCounts(c)}（出すと決めたら: ${c.decide}）` }))} />
+              <DataTable columns={STOCK_COLUMNS} rows={stockRows} filter="作品・チャネルで絞り込む" pageSize={50} />
+            </>
+          )}
         </PanelCard>
       )}
 

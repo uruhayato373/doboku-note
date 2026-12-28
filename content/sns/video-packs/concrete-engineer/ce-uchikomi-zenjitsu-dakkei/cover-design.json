@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-engineer",
+      "headline": [
+        "打込みの段取り",
+        "前日から",
+        "型枠を外すまで"
+      ],
+      "accentLine": 2,
+      "subtitle": "順番と理由で通す",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/work/cover-pop.205951f0.png",
+        "sha256": "205951f0d028a778102ca659b3b8a33a428efe0c4dbb53f166bbf45c9a20b1cd",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "eb6e252088067440d7cf58d81ac7bd31e73c269c4319dfdd006e53e2d65cbfc3"
+      }
+    }
+  }
+}

@@ -13,7 +13,7 @@
 
 import Link from 'next/link';
 import MetaCard from '@/components/ui/MetaCard/MetaCard';
-import MetaListItem from '@/components/ui/MetaListItem/MetaListItem';
+import MetaListItem, { META_ROW_LINK } from '@/components/ui/MetaListItem/MetaListItem';
 import type { ArticleLaw } from '@/lib/article-laws';
 import type { WiredDoc } from '@/lib/article-end-wiring';
 import type { LawTopicLink } from '@/lib/law-wiring';
@@ -29,7 +29,7 @@ export default function ArticleLaws({ laws, siblings, lawTopics, pageLinks }: {
   if (!laws || laws.length === 0) return null;
   return (
     <MetaCard ariaLabel="この記事の根拠法令" title="この記事の根拠法令" lead={<>本文が引いている法令と条（e-Gov 法令検索・{laws.length} 法令）</>}>
-      <ul className="space-y-2">
+      <ul className="sm:space-y-2">
         {laws.map((law) => {
           const related = siblings?.get(law.lawId) ?? [];
           const topics = lawTopics?.get(law.lawId) ?? [];
@@ -38,40 +38,40 @@ export default function ArticleLaws({ laws, siblings, lawTopics, pageLinks }: {
           <li key={law.lawId}>
             {page ? (
               <div data-cta="nav" data-cta-label="law-page">
-                <Link href={page} className="block group">
+                <Link href={page} className={META_ROW_LINK}>
                   <MetaListItem title={law.title} source="法令の解説" />
                 </Link>
-                <a href={law.url} target="_blank" rel="noopener noreferrer" className="ml-5 text-xs text-(--ink-muted) hover:underline">e-Gov 法令検索 ↗</a>
+                <a href={law.url} target="_blank" rel="noopener noreferrer" className="ml-5 inline-flex items-center text-xs text-(--ink-muted) hover:underline max-sm:min-h-11">e-Gov 法令検索 ↗</a>
               </div>
             ) : (
-              <a href={law.url} target="_blank" rel="noopener noreferrer" className="block group">
+              <a href={law.url} target="_blank" rel="noopener noreferrer" className={META_ROW_LINK}>
                 <MetaListItem title={law.title} />
               </a>
             )}
             {law.articles.length > 0 && (
-              <p className="ml-5 mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs">
+              <p className="ml-5 flex flex-wrap gap-x-3 text-xs sm:mt-1 sm:gap-y-1">
                 {law.articles.map((a) => (
-                  <a key={a.article} href={a.url} target="_blank" rel="noopener noreferrer" className="text-(--accent) hover:underline">
+                  <a key={a.article} href={a.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center text-(--accent) hover:underline max-sm:min-h-11">
                     {a.label}
                   </a>
                 ))}
               </p>
             )}
             {topics.length > 0 && (
-              <p className="ml-5 mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-xs" data-cta="nav" data-cta-label="law-topics">
+              <p className="ml-5 flex flex-wrap items-baseline gap-x-3 text-xs sm:mt-2 sm:gap-y-1" data-cta="nav" data-cta-label="law-topics">
                 <span className="text-(--ink-muted)">関わるテーマ</span>
                 {topics.map((t) => (
-                  <Link key={t.slug} href={topicPath(t.slug)} className="text-(--accent) hover:underline">{t.label}</Link>
+                  <Link key={t.slug} href={topicPath(t.slug)} className="inline-flex items-center text-(--accent) hover:underline max-sm:min-h-11">{t.label}</Link>
                 ))}
               </p>
             )}
             {related.length > 0 && (
               <div className="ml-5 mt-2" data-cta="nav" data-cta-label="law-siblings">
                 <p className="text-xs text-(--ink-muted)">同じ法令を扱う記事</p>
-                <ul className="mt-1 space-y-1">
+                <ul className="mt-1 sm:space-y-1">
                   {related.map((doc) => (
                     <li key={doc.slug}>
-                      <Link href={doc.href} className="block group">
+                      <Link href={doc.href} className={META_ROW_LINK}>
                         <MetaListItem title={doc.title} source={doc.categoryLabel} />
                       </Link>
                     </li>

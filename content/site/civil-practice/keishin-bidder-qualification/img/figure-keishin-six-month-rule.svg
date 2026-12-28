@@ -9,13 +9,13 @@
 <g stroke="#8a8a8a" stroke-dasharray="4 3" fill="none"><path d="M84 66V338"/><path d="M346 66V338"/></g>
 <text x="84" y="58" text-anchor="middle">6/30</text>
 <text x="366" y="58" text-anchor="end">12/31（審査基準日）</text>
-<text class="h" x="14" y="98">技術者A　同年6/30に入社</text>
+<text class="h" x="14" y="98" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">技術者A　同年6/30に入社</text>
 <rect x="84" y="108" width="262" height="30" rx="6" fill="#d0e8d0" stroke="#3a7d44"/>
 <text class="s" x="100" y="128">数えられる</text>
-<text class="h" x="14" y="190">技術者B　同年7/1に入社</text>
+<text class="h" x="14" y="190" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">技術者B　同年7/1に入社</text>
 <rect x="100" y="200" width="246" height="30" rx="6" fill="#f8d7da" stroke="#b22234"/>
 <text class="s" x="126" y="220">数えられない</text>
-<text class="h" x="14" y="282">技術者C　同年9/1に入社</text>
+<text class="h" x="14" y="282" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">技術者C　同年9/1に入社</text>
 <rect x="172" y="292" width="174" height="30" rx="6" fill="#f8d7da" stroke="#b22234"/>
 <text class="s" x="190" y="312">数えられない</text>
 <path d="M88 358H342" stroke="#2e6da4" fill="none" marker-start="url(#al)" marker-end="url(#ar)"/>

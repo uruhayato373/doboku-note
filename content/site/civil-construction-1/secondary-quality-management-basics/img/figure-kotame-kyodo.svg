@@ -56,7 +56,7 @@
   <text class="t-key" x="205" y="358" text-anchor="middle">最適含水比</text>
   <path class="c-pos" d="M 70 262 C 100 250 125 224 160 224 C 190 224 196 250 215 290 C 228 322 270 322 345 332"/>
   <circle class="dot-g" cx="160" cy="224" r="5"/>
-  <text class="t-pos" x="160" y="212" text-anchor="middle">直後の強度が最大</text>
+  <text class="t-pos" x="160" y="212" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">直後の強度が最大</text>
   <path class="c-dngd" d="M 70 322 C 110 316 160 300 205 290"/>
   <line class="ar-r" x1="100" y1="248" x2="100" y2="306" marker-end="url(#ks-r)"/>
   <text class="t-warn" x="108" y="274">浸水で</text>

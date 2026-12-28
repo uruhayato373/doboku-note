@@ -96,6 +96,18 @@ export default function QuestionStickyBar({ items, links }: { items: readonly Qu
 
   const close = useCallback(() => setOpen(false), []);
 
+  // Safari の既定では Tab がリンクを飛ばし、フォーカスがバーの外へ出る。どこにあっても Escape で閉じる
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      close();
+      toggleRef.current?.focus();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [open, close]);
+
   if (!visible || !box) return null;
   const current = items[currentIndex];
   return (
@@ -105,11 +117,6 @@ export default function QuestionStickyBar({ items, links }: { items: readonly Qu
       style={{ left: box.left, width: box.width }}
       data-cta="nav"
       data-cta-label="question-bar"
-      onKeyDown={(event) => {
-        if (event.key !== 'Escape' || !open) return;
-        close();
-        toggleRef.current?.focus();
-      }}
     >
       <div className="rounded-card-section border border-(--rule-soft) bg-(--paper) shadow-card-hover dark:border-(--rule-soft)">
         <button

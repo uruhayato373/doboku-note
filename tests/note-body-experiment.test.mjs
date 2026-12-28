@@ -100,7 +100,7 @@ test('本文の2案は商品・リンク・計測が同一で、記事末とテ�
     }
     assert.deepEqual([...dom.querySelectorAll('[data-note-body-arm]')].map(n => n.getAttribute('data-note-body-arm')), tested ? ['study','text'] : []);
     if (tested) {
-      assert.match(links[0].textContent, /総監を除く全部門/);
+      assert.match(links[0].textContent, /総合技術監理部門を除く各部門/);
       assert.match(links[0].textContent, /noteで教材の内容を見る/);
       assert.doesNotMatch(links[0].textContent, /建設部門|円/);
     }

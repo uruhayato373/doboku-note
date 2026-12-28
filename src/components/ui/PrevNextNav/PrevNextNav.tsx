@@ -29,12 +29,13 @@ export function PrevNextPair({ prev, next, prevLabel, nextLabel, data }: PairPro
   if (!prev && !next) return null;
   // 画像つきは見出しの上の行に文字の矢印、文字だけのタイルは共通のシェブロン（前へは左向き）で方向を示す。矢印を二重にしない
   const card = (item: NavItem, label: string, dir: 'prev' | 'next') => item.image
-    ? <ArticleCard href={hrefOf(item)} title={item.title} image={item.image} eyebrow={dir === 'prev' ? `← ${label}` : `${label} →`} align={dir === 'prev' ? 'left' : 'right'} {...(data ? { data } : {})} />
-    : <LinkTile href={hrefOf(item)} title={item.title} eyebrow={label} direction={dir} align={dir === 'prev' ? 'left' : 'right'} {...(data ? { data } : {})} />;
+    ? <ArticleCard href={hrefOf(item)} title={item.title} image={item.image} eyebrow={dir === 'prev' ? `← ${label}` : `${label} →`} align={prev && dir === 'next' ? 'right' : 'left'} {...(data ? { data } : {})} />
+    : <LinkTile href={hrefOf(item)} title={item.title} eyebrow={label} direction={dir} align={prev && dir === 'next' ? 'right' : 'left'} {...(data ? { data } : {})} />;
   return (
-    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-      {prev ? card(prev, prevLabel, 'prev') : <div />}
-      {next ? card(next, nextLabel, 'next') : <div />}
+    // 片側だけのときは横幅いっぱいの 1 枚にする（空いた半分が、欠けたカードに見える）
+    <div className={`grid grid-cols-1 gap-3 ${prev && next ? 'sm:grid-cols-2' : ''}`}>
+      {prev && card(prev, prevLabel, 'prev')}
+      {next && card(next, nextLabel, 'next')}
     </div>
   );
 }

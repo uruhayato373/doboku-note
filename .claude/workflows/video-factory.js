@@ -1,7 +1,7 @@
 export const meta = {
   name: 'video-factory',
-  description: '通常動画を、内容QA・画像の生成・独立監査・採用・描画・画面確認まで進め、最後に関門を通して承認と記録を書く。転送と予約は親が publish で行う',
-  whenToUse: '通常動画の量産。args は { root: リポジトリの絶対パス, packs: [{ pack: "<資格>/<作品>", scope?: "all"|"cover", rendered?: true, from?: "audit"|"review" }]（rendered は制作済みで画像と描画を飛ばす。from はその段から再開する）, rounds?: 作り直しの回数（既定2）, stock?: true（承認せず在庫で止める） }。手順は video-factory.md',
+  description: '通常動画を、内容QA・画像の生成・独立監査・採用・描画・画面確認まで進め、最後に関門を通して記録を書く。運営者が出すと決めた作品（release.packs）だけ承認まで進め、ほかは保管で止める。転送と予約は親が publish で行う',
+  whenToUse: '通常動画の量産。args は { root: リポジトリの絶対パス, packs: [{ pack: "<資格>/<作品>", scope?: "all"|"cover", rendered?: true, from?: "audit"|"review" }]（rendered は制作済みで画像と描画を飛ばす。from はその段から再開する）, rounds?: 作り直しの回数（既定2）, stock?: true（出すと決めた作品も承認せず保管で止める） }。手順は video-factory.md',
   phases: [
     { title: 'Content QA', detail: 'video-content-qa が台本を採点して記録する。BLOCK ならここで止める' },
     { title: 'Generate', detail: 'Codex で画像を作る（スクリプトが実行）' },
@@ -140,7 +140,7 @@ const saved = stoppedPacks.length
   ? await serial(() => run('save', 'Finish', stoppedPacks.map((p) => `${CLI} save --pack ${p}`).join(' && ')))
   : null
 const finish = passed.length
-  ? await agent(`運営者が決めた通常動画の自動予約の方針にもとづく工程として、次のコマンドを 1 回実行し、最後の JSON を output に返す。関門の判定はコマンド自身が行う。他の操作をしない。\n${CLI} finish --packs ${passed.join(',')}${STOCK}`, { label: 'finish', phase: 'Finish', schema: RUN, model: 'sonnet', effort: 'low' })
+  ? await agent(`運営者が決めた通常動画の方針（出すと決めた作品だけ承認し、ほかは保管）にもとづく工程として、次のコマンドを 1 回実行し、最後の JSON を output に返す。関門の判定はコマンド自身が行う。他の操作をしない。\n${CLI} finish --packs ${passed.join(',')}${STOCK}`, { label: 'finish', phase: 'Finish', schema: RUN, model: 'sonnet', effort: 'low' })
   : null
 return {
   finish: finish?.output ?? null,

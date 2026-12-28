@@ -124,8 +124,8 @@ test('もくじを持つ資格は、主力の行に資格か商品の画像が�
 });
 
 test('価格・割引説明・運営メモを表示用のデータに含めない', () => {
-  const allowed = ['id', 'channel', 'title', 'href', 'deadline'];
-  for (const product of byId.values()) assert.deepEqual(Object.keys(product).sort(), [...allowed, ...(product.channel === 'coconala' ? ['plan'] : [])].sort());
+  const allowed = ['id', 'channel', 'title', 'form', 'href', 'deadline'];
+  for (const product of byId.values()) assert.deepEqual(Object.keys(product).sort(), [...allowed, ...(product.channel === 'coconala' ? ['plan'] : []), ...('audience' in product ? ['audience'] : [])].sort());
   for (const product of byId.values()) {
     assert.doesNotMatch(product.title + product.deadline, /[¥￥]|[\d,]+円|[%％].*(?:OFF|オフ|割引)/i);
   }

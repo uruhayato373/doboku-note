@@ -16,7 +16,9 @@ import {
   RefreshCw,
   Mail,
   Send,
+  History,
 } from 'lucide-react';
+import ResumeSettings from '@/components/resume/ResumeSettings';
 import { DEFAULT_OG_IMAGE, SITE_TITLE } from '@/lib/metadata';
 import { CONTACT_EMAIL, SITE_ORIGIN } from '@/config/site-identity.mjs';
 
@@ -44,13 +46,15 @@ export const metadata: Metadata = {
 type PolicyCardProps = {
   icon: React.ReactNode;
   title: string;
+  /** ページ内リンクの行き先 */
+  id?: string;
   children: React.ReactNode;
 };
 
 // 共通 MetaCard へ委譲（chrome の二重管理を解消）。
-function PolicyCard({ icon, title, children }: PolicyCardProps) {
+function PolicyCard({ icon, title, id, children }: PolicyCardProps) {
   return (
-    <MetaCard interactive serifTitle icon={icon} title={title}>
+    <MetaCard interactive serifTitle icon={icon} title={title} id={id} className={id ? "scroll-mt-24" : ""}>
       <div className="text-px-15 text-(--ink-body) leading-relaxed">{children}</div>
     </MetaCard>
   );
@@ -68,7 +72,7 @@ export default function PrivacyPage() {
         width="780"
         breadcrumb={[{ label: 'Home', href: '/' }, { label: 'Privacy' }]}
         title="プライバシーポリシー"
-        meta="最終更新日 2026.11.09"
+        meta="最終更新日 2026.12.27"
       />
 
       <SectionBlock width="860" space="lg">
@@ -195,6 +199,23 @@ export default function PrivacyPage() {
                 </a>
               </div>
             </div>
+          </PolicyCard>
+
+          {/* 5a. この端末に残す学習の記録 */}
+          <PolicyCard
+            id="learning-history"
+            icon={<History className="w-5 h-5 text-(--accent)" />}
+            title="この端末に残す学習の記録"
+          >
+            <p className="mb-3">
+              資格試験の記事を読むと、「前回の続き」を出すために、記事の ID・見出しや問題の番号・記事の版・日時をお使いのブラウザに保存します。
+              20件・90日を超えたものは使いません。検索した言葉、書いた答案、氏名などは保存しません。この履歴をサイトの運営者や外部へ送ることもありません。
+            </p>
+            <p>
+              過去問の演習では、間違えた問題・正誤の数・復習の予定も同じようにブラウザに保存します。こちらは演習の画面で消せます。
+              下のボタンで消えるのは「前回の続き」と、途中で止めた演習の組だけです。
+            </p>
+            <ResumeSettings />
           </PolicyCard>
 
           {/* 5b. アフィリエイトプログラム */}

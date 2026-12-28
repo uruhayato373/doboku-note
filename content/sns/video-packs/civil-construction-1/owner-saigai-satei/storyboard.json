@@ -1,0 +1,1797 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 15.5,
+      "narration": "災害査定で説明できるかは、被災した直後に何を残したかで、大きく変わります。今回は、被災の翌日から査定を受けるまでの道のりを、順にたどります。ふだん管理をしている人にも役立ちます。",
+      "caption": "査定の説明は被災直後の記録で大きく変わる",
+      "visual": {
+        "kind": "cover",
+        "heading": "災害復旧",
+        "items": [
+          "被災の翌日から査定まで"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 15.5,
+      "end": 33.1,
+      "narration": "自治体で初めて災害復旧を担当する方と、発注者が何をしているか知りたい建設会社の方に向けて話します。分かるのは、何をどの順に記録し、どこまでを今回の災害とし、どう設計書にまとめるかです。章ごとに戻れます。",
+      "caption": "初めて担当する人と建設会社の人へ",
+      "visual": {
+        "kind": "points",
+        "heading": "聞いてほしい方",
+        "items": [
+          "初めて担当する職員",
+          "建設会社の方",
+          "章ごとに戻れる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 33.1,
+      "end": 50.0,
+      "narration": "第1章は、災害復旧の全体の流れと、国の費用負担の対象です。先に地図を持つと、今どの段階にいて、次に何を用意するのかが見えます。細かい条件は、流れの中で順に出てきます。まず全体を、短くつかみます。",
+      "caption": "第1章 全体の流れと国の負担の対象",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 全体の流れ",
+        "items": [
+          "国の負担の対象"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-flow",
+      "start": 50.0,
+      "end": 69.1,
+      "narration": "流れは、応急工事と記録、被害の報告、測量と設計、申請、査定、事業費の決定、発注と施工、そして精算と成功認定です。査定が山場ですが、その前に仕事の中身がほぼ固まります。順番を知っていれば、次の書類の準備を早く始められます。",
+      "caption": "応急から成功認定までの一本道",
+      "visual": {
+        "kind": "points",
+        "heading": "手続の順番",
+        "items": [
+          "応急工事と記録",
+          "報告・設計・申請",
+          "査定と発注",
+          "精算と成功認定"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-law",
+      "start": 69.1,
+      "end": 88.2,
+      "narration": "根拠になるのは、公共土木施設の災害復旧費を国が負担する法律です。略して負担法と呼びます。対象になるのは、災害の条件と施設の条件を、同時に満たす工事です。片方だけでは、国の負担の対象になりません。順に確かめていきましょう。",
+      "caption": "災害と施設の二つの条件を同時に満たす",
+      "visual": {
+        "kind": "points",
+        "heading": "負担法の条件",
+        "items": [
+          "災害の条件",
+          "施設の条件",
+          "両方を満たす"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-hazard",
+      "start": 88.2,
+      "end": 108.0,
+      "narration": "一つ目の災害の条件は、暴風、洪水、高潮、地震など、異常な天然現象による被害であることです。どの程度の雨なら当てはまるかの目安は、都道府県の公表例がありますが、境目は県の担当に確かめます。雨量や水位の記録も、早めに集めておきます。",
+      "caption": "異常な天然現象による被害かを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "災害の条件",
+        "items": [
+          "暴風・洪水・高潮",
+          "地震など",
+          "境目は県に確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-facility",
+      "start": 108.0,
+      "end": 126.1,
+      "narration": "二つ目の施設の条件は、地方公共団体が維持管理する公共土木施設であることです。河川、海岸、砂防、道路、港湾、下水道、公園などが並びます。道路は、道路法の道路が対象です。管理者が別の施設は、先に扱いを確かめます。",
+      "caption": "自治体が管理する公共土木施設が対象",
+      "visual": {
+        "kind": "points",
+        "heading": "施設の条件",
+        "items": [
+          "河川・道路・港湾",
+          "下水道・公園など",
+          "管理者を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-exclude",
+      "start": 126.1,
+      "end": 145.5,
+      "narration": "条件を満たしても、対象外になるものがあります。たとえば、市町村なら一箇所の工事費が60万円に満たないもの、維持工事とみるべきもの、明らかな設計の不備や、工事の手抜かりが原因のものです。川の土砂の堆積などにも、条件があります。",
+      "caption": "対象外になる箇所は先に見分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "対象外の例",
+        "items": [
+          "60万円未満（市町村）",
+          "維持工事の内容",
+          "明らかな設計不備"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-neglect",
+      "start": 145.5,
+      "end": 163.9,
+      "narration": "もう一つが、維持管理の義務を甚だしく怠ったことが原因の被害です。普段の点検や補修の記録が、後で効きます。傷んでいたことだけで外れるわけではない点は、第3章で詳しく見ます。点検の日付と、直した記録を残しておきます。",
+      "caption": "甚だしい怠りが原因なら対象外",
+      "visual": {
+        "kind": "compare",
+        "heading": "傷みと対象外の線",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "傷みがある",
+            "ng": "すぐ対象外",
+            "ok": "経緯を確かめる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c01-rate",
+      "start": 163.9,
+      "end": 189.6,
+      "narration": "国の負担の割合は、本土では基本が3分の2です。北海道や沖縄、離島などは別の率です。その年の1月から12月に起きた災害で決まった事業費の合計が、市町村の標準税収入、つまり国の基準で計算した税の収入に比べて大きくなるほど、上がる段階の仕組みです。残りの地方の負担分には、災害復旧の地方債を使える場合があります。国が全てを持つわけではありません。",
+      "caption": "本土の負担率は基本3分の2の段階制",
+      "visual": {
+        "kind": "points",
+        "heading": "負担のしくみ",
+        "items": [
+          "本土は基本3分の2",
+          "被害が大きいと上昇",
+          "残りは地方債も"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-report",
+      "start": 189.6,
+      "end": 211.0,
+      "narration": "被害の状況は、市町村長から都道府県知事を通じて国へ報告します。国の資料の目安は、災害が終わってから10日以内に概算の被害額、訂正があれば1か月以内です。最新の期限と様式は、県から受け取ります。数え漏れがないように、被災箇所の一覧も早めに整えます。",
+      "caption": "被害報告は10日以内が目安",
+      "visual": {
+        "kind": "sheet",
+        "heading": "被害報告の目安",
+        "sheetTitle": "被害報告の目安",
+        "rows": [
+          {
+            "label": "概算の報告",
+            "value": "終息後10日以内"
+          },
+          {
+            "label": "訂正の報告",
+            "value": "1か月以内"
+          },
+          {
+            "label": "経由",
+            "value": "都道府県知事"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-x2",
+      "start": 211.0,
+      "end": 227.0,
+      "narration": "運営者は発注者の側で仕事をしてきました。入って1年目に大きな災害があり、災害査定を担当しました。被災箇所の設計書を作り、復旧にかかる額を出し、国の査定を受けて復旧の費用を確保しました。",
+      "caption": "運営者は発注者の側で査定を担当した",
+      "visual": {
+        "kind": "points",
+        "heading": "発注者の側の経験",
+        "items": [
+          "1年目の大きな災害",
+          "設計書と復旧の額",
+          "国の査定を受けた"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c01-summary",
+      "start": 227.0,
+      "end": 247.5,
+      "narration": "今回の話は、査定の席の受け答えではなく、そこに持っていく材料の作り方を中心にします。まず安全を確かめ、手を付ける前に記録を残す。そのうえで、対象かどうかを確かめる。この順番を覚えてください。手続の名前より先に、手元の記録を整えましょう。",
+      "caption": "記録を残してから対象を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "手を付ける前に記録",
+          "対象の条件を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 247.5,
+      "end": 266.4,
+      "narration": "第2章は、被災直後の数日です。安全の確認、応急工事、そして手を付ける前の写真。通行や住民の安全を急ぎながら、後で説明する材料を同時に残す時間帯になります。焦る場面ほど、決めた順番が助けになります。順に見ていきましょう。",
+      "caption": "第2章 最初の数日",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 最初の数日",
+        "items": [
+          "安全・応急・写真"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-safety",
+      "start": 266.4,
+      "end": 285.3,
+      "narration": "最初は安全の確認です。崩れた斜面の下や増水している川には、無理に入りません。雨が続いて安全が保てないと見込むときは、調査をいったん止めます。記録より、人の命が先です。危険な場所は、離れた位置や上空からの把握も考えます。",
+      "caption": "安全が保てなければ調査は止める",
+      "visual": {
+        "kind": "points",
+        "heading": "現地に入る前",
+        "items": [
+          "斜面の下に注意",
+          "増水時は近づかない",
+          "危険なら中断"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-emergency",
+      "start": 285.3,
+      "end": 306.1,
+      "narration": "国土交通省は、査定を待たずに、被災直後から復旧工事を始められると説明しています。査定の前に行った工事も、事業の条件に合うものは国の負担の対象です。待つことで被害を広げる必要はありません。復旧を急ぐことは、施設を管理する側の責任でもあります。",
+      "caption": "査定を待たずに工事に着手できる",
+      "visual": {
+        "kind": "compare",
+        "heading": "査定と着手",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "応急工事",
+            "ng": "査定まで待つ",
+            "ok": "先に始められる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-temporary",
+      "start": 306.1,
+      "end": 324.9,
+      "narration": "仮の道路、仮の締切り、崩れの拡大を防ぐ処置などの応急の仮工事は、国が特別の事情を認めれば、工事費に含められます。ただし範囲には条件があるので、内容は早めに県へ伝えます。復旧工事に必要な仮設の費用も、同じく確認します。",
+      "caption": "応急の仮工事は条件つきで対象",
+      "visual": {
+        "kind": "points",
+        "heading": "応急の仮工事",
+        "items": [
+          "仮の道路",
+          "仮の締切り",
+          "早めに県へ相談"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-only",
+      "start": 324.9,
+      "end": 345.4,
+      "narration": "一方で、工事を始めると現地の姿は変わります。査定の前に着工した場所では、被災の事実を示せる手段が写真だけになる、と国は説明しています。重機を入れる前が、撮影の最後の機会です。撮り直しはできません。迷う時間があるなら、まず撮っておきます。",
+      "caption": "着工した場所は写真だけが頼り",
+      "visual": {
+        "kind": "points",
+        "heading": "着工の前に",
+        "items": [
+          "現地は変わる",
+          "写真が証拠になる",
+          "重機の前に撮る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-order",
+      "start": 345.4,
+      "end": 361.7,
+      "narration": "撮る順番の例です。ある県の公開要領をもとに整理すると、全景と前後、起点と終点、延長、横切る断面の幅、崩れた土、撮影位置と向き、と並べられます。自分の団体の要領があれば、そちらを優先します。",
+      "caption": "全景から撮影位置まで順に撮る",
+      "visual": {
+        "kind": "points",
+        "heading": "撮影の順番の例",
+        "items": [
+          "全景と前後",
+          "起点・終点と延長",
+          "横断の幅と崩土",
+          "位置と向き"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-why",
+      "start": 361.7,
+      "end": 384.2,
+      "narration": "順番に理由があります。起点と終点が決まらないと、延長も幅も、どこで測ったのかを示せません。全景を最初にするのは、手を付ける前の様子を丸ごと残すためです。起点と終点が決まってから、道路を横切る方向の幅を測ります。順を飛ばすと、戻って撮り直せないことがあります。",
+      "caption": "起点と終点が決まって初めて測れる",
+      "visual": {
+        "kind": "compare",
+        "heading": "順番の理由",
+        "ngLabel": "順番なし",
+        "okLabel": "順番あり",
+        "rows": [
+          {
+            "label": "測った場所",
+            "ng": "後で示せない",
+            "ok": "同じ点を指せる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-fixed",
+      "start": 384.2,
+      "end": 404.5,
+      "narration": "起点と終点の目印には、電柱、橋の台、境界の杭、標識のように、動かず後まで残る物を使います。何もない場所では、近くの動かない物からの距離を測って、書き残します。後の設計変更や検査でも、同じ場所を指せます。目印そのものも、写真に入れます。",
+      "caption": "動かない物を基準にする",
+      "visual": {
+        "kind": "points",
+        "heading": "起点と終点の目印",
+        "items": [
+          "電柱や橋の台",
+          "境界の杭・標識",
+          "無ければ距離を記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-length",
+      "start": 404.5,
+      "end": 425.0,
+      "narration": "被災した区間が長い場合は、ポールを間隔を置いて立て、写真をつなぎます。ある県の例では10から20メートル間隔ですが、国の資料に決まった値は見当たりません。自分の団体の要領を先に確認します。番号を付けて順に撮ると、つなぎ間違いを防げます。",
+      "caption": "長い区間はポールでつないで撮る",
+      "visual": {
+        "kind": "points",
+        "heading": "長い被災区間",
+        "items": [
+          "ポールを並べる",
+          "つなぎ写真にする",
+          "間隔は要領で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-width",
+      "start": 425.0,
+      "end": 443.4,
+      "narration": "道路が欠けた場所では、欠けた幅と、残って車が通れる幅を、ポールなどで示して撮ります。崩れた土をどけるだけの工事は、残った幅しだいで維持工事とみられる場合があるからです。撤去した後では、被災直後の幅は分かりません。",
+      "caption": "残った通行できる幅を写真で示す",
+      "visual": {
+        "kind": "points",
+        "heading": "道路の幅の記録",
+        "items": [
+          "欠けた幅",
+          "残った幅",
+          "対象の判断に関わる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-earth",
+      "start": 443.4,
+      "end": 461.8,
+      "narration": "崩れた土は、取りのぞく前の姿を撮ります。重機が入った後では、量も広がりも元に戻せません。川の護岸では、水の跡の高さも、目印と一緒に撮ります。水の跡は、時間がたつと消えます。急ぐときこそ、数分を使う価値があります。",
+      "caption": "崩れた土と水の跡は消える前に撮る",
+      "visual": {
+        "kind": "points",
+        "heading": "消える前に撮る",
+        "items": [
+          "崩れた土の姿",
+          "水の跡の高さ",
+          "目印と一緒に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-map",
+      "start": 461.8,
+      "end": 482.3,
+      "narration": "写真は撮るだけでは足りません。どこから、どちらを向いて撮ったかを平面図に書き込み、写真の番号と結びます。向きが分からない写真は、後で見る人に範囲が伝わりません。方位と縮尺も書き添えると親切です。一枚の図にまとめると、抜けにも気づけます。",
+      "caption": "撮った場所と向きを図に書き込む",
+      "visual": {
+        "kind": "points",
+        "heading": "写真と図を結ぶ",
+        "items": [
+          "撮影した場所",
+          "向きの矢印",
+          "写真の番号"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c02-ledger",
+      "start": 482.3,
+      "end": 502.1,
+      "narration": "撮った日時、場所、施設の名前、応急工事の内容と使った材料は、その場で台帳に書きます。材料の数量の記録がないと、後で費用の根拠が示せません。建設会社の方も、同じ記録を残すと話が早くなります。記録した人の名前も、残すと確認が楽です。",
+      "caption": "材料と数量はその場で台帳に書く",
+      "visual": {
+        "kind": "points",
+        "heading": "台帳に書くこと",
+        "items": [
+          "日時と場所",
+          "工事の内容",
+          "材料と数量"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-x4",
+      "start": 502.1,
+      "end": 523.1,
+      "narration": "運営者は発注者の側で、最初の教育係から、事実を確認し、勉強し、手帳に記録し、自分で考えて進めるやり方を厳しく教わりました。ここからは一般の心得です。現地のメモは、見たことと推測を分け、分からない点は後で調べる項目として残します。",
+      "caption": "見た事実と推測を分けてメモする",
+      "visual": {
+        "kind": "compare",
+        "heading": "メモの分け方",
+        "ngLabel": "混ぜる",
+        "okLabel": "分ける",
+        "rows": [
+          {
+            "label": "書き方",
+            "ng": "たぶんこうだ",
+            "ok": "見た事実と推測"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c02-summary",
+      "start": 523.1,
+      "end": 539.6,
+      "narration": "第2章のまとめです。安全を確かめ、応急工事をためらわず、重機の前に撮る。写真は図と台帳につないで、初めて査定で使える材料になります。撤去を頼まれた会社も、撮影が済んだかを先に確かめましょう。",
+      "caption": "撮ってから動かし、写真を図と台帳につなぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "安全が先",
+          "重機の前に撮る",
+          "図と台帳につなぐ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 539.6,
+      "end": 558.4,
+      "narration": "第3章は、どこからどこまでが今回の災害か、を決める話です。現地には、今回の出水や崩れの前からあった傷みが混ざることがあります。区別の仕方と、被災の長さの扱いを見ます。切り分けは、資料の量で説明のしやすさが変わります。",
+      "caption": "第3章 どこまでが今回の災害か",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 災害の範囲",
+        "items": [
+          "前の傷みと被災の延長"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-not",
+      "start": 558.4,
+      "end": 581.2,
+      "narration": "先に結論です。前から傷んでいたことは、それだけで対象外の理由にはなりません。前の傷みに関係して法律が外すのは、主に二つです。維持工事とみるべきものと、甚だしい管理の怠りが原因の被害です。維持工事かどうかは、前からの傷みを直すだけの内容かどうかで見られます。",
+      "caption": "前の傷みがあるだけでは外れない",
+      "visual": {
+        "kind": "compare",
+        "heading": "対象外の考え方",
+        "ngLabel": "誤解",
+        "okLabel": "法の線",
+        "rows": [
+          {
+            "label": "前の傷み",
+            "ng": "あれば対象外",
+            "ok": "二つの型を確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-case",
+      "start": 581.2,
+      "end": 603.4,
+      "narration": "国の講座の資料には、出水の前から足元が削られていた土の護岸が、管理の不良として対象外になった事例があります。適切な管理があれば被害は広がらなかった、という見方でした。問われたのは、適切な維持管理があったかです。点検と補修の履歴が、その説明の土台になります。",
+      "caption": "問われたのは適切な維持管理の有無",
+      "visual": {
+        "kind": "points",
+        "heading": "講座の事例",
+        "items": [
+          "前から足元が侵食",
+          "管理の不良と判断",
+          "適切な維持管理"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-materials",
+      "start": 603.4,
+      "end": 622.0,
+      "narration": "そこで、被災前の資料を集めます。完成時の図面、点検や巡視の記録、補修の履歴と計画、過去の写真。これに、被災後の写真と実測を重ねます。何を出すかは、団体の規程と査定官に確かめます。集めながら、空白の時期を見つけます。",
+      "caption": "被災前の資料を時点ごとに集める",
+      "visual": {
+        "kind": "points",
+        "heading": "集める資料",
+        "items": [
+          "完成時の図面",
+          "点検と巡視の記録",
+          "補修と過去の写真"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-x1",
+      "start": 622.0,
+      "end": 641.3,
+      "narration": "運営者は発注者の側で、最初に道路の維持管理に配属され、舗装の修繕や橋の補修、のり面の防災を受け持ちました。こうした日々の管理で残す点検と補修の記録は、災害のときに被災前の姿を示す土台になります。点検の日付と場所も書きます。",
+      "caption": "ふだんの管理の記録が災害の時に効く",
+      "visual": {
+        "kind": "points",
+        "heading": "ふだんの仕事",
+        "items": [
+          "舗装と橋の補修",
+          "のり面の防災",
+          "記録が土台になる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-blank",
+      "start": 641.3,
+      "end": 659.5,
+      "narration": "資料が無い部分は、空欄のままにしません。無いと分かったら「なし」、探しきれていなければ「未確認」と書き分けます。記録が無いことを、傷みは無かった、と読み替えないでください。分からないものは分からないと示します。",
+      "caption": "「なし」と「未確認」を分けて書く",
+      "visual": {
+        "kind": "compare",
+        "heading": "空欄の扱い",
+        "ngLabel": "読み替え",
+        "okLabel": "正直に書く",
+        "rows": [
+          {
+            "label": "記録なし",
+            "ng": "傷みは無かった",
+            "ok": "分からないと書く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-three",
+      "start": 659.5,
+      "end": 680.7,
+      "narration": "示し方は、完成時、点検時、被災後の三つの時点を、同じ横切る位置で重ねる方法があります。数値は架空の例です。川底が完成時から点検時に30センチ、今回さらに45センチ下がっていた、と分けて書きます。差を分けて書けば、読み手は何が起きたかを追えます。",
+      "caption": "架空の例：前の低下と今回の低下を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の例の低下量",
+        "sheetTitle": "架空の例の低下量",
+        "rows": [
+          {
+            "label": "点検時まで",
+            "value": "30センチ"
+          },
+          {
+            "label": "今回の出水",
+            "value": "45センチ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-limit",
+      "start": 680.7,
+      "end": 700.9,
+      "narration": "ただし、分けた数字が教えるのは、どれだけ下がったかです。30センチの部分が管理の怠りに当たるかは、数字だけでは決まりません。補修の計画があったか、実行したかを、別の記録で示す必要があります。判定するのは、書類を出す側ではありません。",
+      "caption": "数字の分離だけでは判定は決まらない",
+      "visual": {
+        "kind": "points",
+        "heading": "数字の次に要る物",
+        "items": [
+          "補修の計画",
+          "実行した記録",
+          "最後は査定で判断"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-shoulder",
+      "start": 700.9,
+      "end": 721.6,
+      "narration": "道路の路肩の一部が崩れ、車は通れる、という場面もあります。路肩は道路の本体で、通行に支障が無いだけでは対象外になりません。路肩に前からひび割れがあれば、今回の崩れと範囲を分けて示します。また、無事に見える隣の護岸は、基礎と裏側まで調べて判断します。",
+      "caption": "見た目で無事と決めつけない",
+      "visual": {
+        "kind": "points",
+        "heading": "見落としやすい所",
+        "items": [
+          "路肩は道路の本体",
+          "隣の護岸の基礎",
+          "裏側も調べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c03-length",
+      "start": 721.6,
+      "end": 741.6,
+      "narration": "範囲の次は、長さです。被災の延長は、現地の計測、申請書の欄、図面の測点、数量の表と、四つの場面に同じ名前で現れます。地面に沿った長さと水平の長さは違うので、何を測ったかを言葉にしておきます。書類ごとに意味がずれないかを確かめます。",
+      "caption": "延長は何を測った長さかをそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "延長が現れる場面",
+        "items": [
+          "現地の計測",
+          "申請書の欄",
+          "図面と数量の表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c03-slope",
+      "start": 741.6,
+      "end": 763.8,
+      "narration": "架空の例です。10パーセントの坂道で、地面に沿って30メートル測ると、水平では約29.9メートルになります。公開されている国の資料を確かめた範囲では、どちらで測るかを定めた国の規定は見つかっていません。団体の要領で確かめます。小さな差でも、数量に響きます。",
+      "caption": "架空の例：地面沿い30mは水平約29.9m",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の坂道の延長",
+        "sheetTitle": "架空の坂道の延長",
+        "rows": [
+          {
+            "label": "地面に沿った長さ",
+            "value": "30.0メートル"
+          },
+          {
+            "label": "水平の長さ",
+            "value": "約29.9メートル"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c03-summary",
+      "start": 763.8,
+      "end": 781.0,
+      "narration": "第3章の要点です。前の傷みは時点を分けて見せ、分からない部分は無理に埋めない。延長は、起点と終点の写真や座標と結びつけ、後から照らし直せるようにします。決め切れない点は、早めに県へ相談してください。",
+      "caption": "時点を分け、延長は根拠と結ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "時点を分ける",
+          "空欄を分類する",
+          "延長は写真と結ぶ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 781.0,
+      "end": 800.1,
+      "narration": "第4章は、被災した場所をどう一箇所にまとめるかと、何を目標に直すかです。60万円の線も、まとめ方で結果が変わります。復旧の基本になる考え方も、合わせて見ていきます。目標が決まると、集める事実も決まります。順に確かめます。",
+      "caption": "第4章 箇所のまとめ方と原形復旧",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 まとめ方",
+        "items": [
+          "一箇所の数え方と原形復旧"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-100",
+      "start": 800.1,
+      "end": 820.3,
+      "narration": "負担法では、一つの施設の被災が100メートル以内の間隔で続く場合、まとめて一箇所の工事とみなします。橋や床止めのような施設は、100メートルを超えても、分けて工事すると役目を果たすうえで支障があれば、一箇所に含まれます。間隔は、現地の測量図に書き込んで残します。",
+      "caption": "100m以内の連続は一箇所の工事",
+      "visual": {
+        "kind": "points",
+        "heading": "一箇所の数え方",
+        "items": [
+          "間隔100m以内",
+          "橋などは例外あり",
+          "金額の線にも影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-example",
+      "start": 820.3,
+      "end": 846.5,
+      "narration": "架空の例で見てみます。護岸が30メートルずつ三か所で壊れ、間隔がそれぞれ80メートルなら、三つを合わせて一箇所です。ただし、施行する自治体が分かれる区間は、別々に数えます。大規模災害の査定方針には、発注の単位で分けたりまとめたりする扱いがあります。その場合でも、法律上一箇所になる箇所は分けられません。",
+      "caption": "架空の例：80m間隔の三か所は一箇所",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の護岸の例",
+        "sheetTitle": "架空の護岸の例",
+        "rows": [
+          {
+            "label": "壊れた所",
+            "value": "30mずつ三か所"
+          },
+          {
+            "label": "間隔",
+            "value": "各80m"
+          },
+          {
+            "label": "数え方",
+            "value": "一箇所"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-edge",
+      "start": 846.5,
+      "end": 864.7,
+      "narration": "間隔が100メートル近くになると、水平で測るか地面に沿うかで、答えが分かれることがあります。架空の例で、勾配25パーセントなら、水平98メートルが地面沿いでは約101メートルです。境目は、書類を作る前に県や査定官へ聞きます。",
+      "caption": "境目の間隔は作る前に確認する",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の境目の例",
+        "sheetTitle": "架空の境目の例",
+        "rows": [
+          {
+            "label": "水平の間隔",
+            "value": "98メートル"
+          },
+          {
+            "label": "地面沿い",
+            "value": "約101メートル"
+          },
+          {
+            "label": "対応",
+            "value": "先に確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c04-original",
+      "start": 864.7,
+      "end": 883.8,
+      "narration": "次は、直し方の原則です。災害復旧は、被災した施設を原形に戻すことを目的にします。原形復旧とは、被災前の位置に、形と寸法と材料が等しい施設に戻すことだと、国の要綱は説明しています。四つのどれが変わるかを、まず書き出します。",
+      "caption": "原形は位置・形・寸法・材料で決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "原形の四つ",
+        "items": [
+          "位置",
+          "形",
+          "寸法",
+          "材料"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-notcopy",
+      "start": 883.8,
+      "end": 905.2,
+      "narration": "ただし、国の資料は、原形復旧は単なる元どおりではない、と説明しています。元どおりが不適当や困難なときは、材料や寸法、構造に質の改良を加える場合があります。少し形を変えただけで、枠を外れるわけではありません。何のための改良かを、言葉にしておきます。",
+      "caption": "原形復旧は単なる元どおりではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "元どおりの意味",
+        "ngLabel": "誤解",
+        "okLabel": "実際",
+        "rows": [
+          {
+            "label": "直す形",
+            "ng": "寸分同じだけ",
+            "ok": "効用を保つ改良も"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-cause",
+      "start": 905.2,
+      "end": 925.0,
+      "narration": "直し方の前に、被害の原因が局所的か、川全体に関わるかを分けます。河川の国の方針では、局所的で直接の原因だけなら原形復旧、全体の原因を取り除くには改良復旧、という整理です。道路は別に確認します。上流や下流の様子も、合わせて見ます。",
+      "caption": "原因が局所的か全体的かを先に分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "原因で分ける",
+        "sheetTitle": "原因で分ける",
+        "rows": [
+          {
+            "label": "局所的な原因",
+            "value": "原形復旧"
+          },
+          {
+            "label": "全体の原因",
+            "value": "改良復旧を検討"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-fork",
+      "start": 925.0,
+      "end": 947.9,
+      "narration": "判断は三段です。同じ形で直せるか。位置は変えず、基礎を深くするなどの工夫で直せるか。位置や線を変えるか、代わる施設にするか。位置や線を変えるときは、元の場所に戻せない理由を地形の事実で書きます。地形の事実と、背後の土地や接続する施設の事情は、項目を分けて書きます。",
+      "caption": "同じ形→同じ位置→位置の変更の順に考える",
+      "visual": {
+        "kind": "points",
+        "heading": "三つの分かれ目",
+        "items": [
+          "同じ形で直す",
+          "同じ位置で工夫",
+          "位置や線を変える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-example2",
+      "start": 947.9,
+      "end": 972.0,
+      "narration": "架空の例です。被災前は川底から1メートル下まで基礎があった護岸で、川底が1.5メートル下がりました。同じ位置のまま、基礎が川底より1メートル下にある状態へ戻すなら、下への継ぎ足しは1.5メートルです。示すのは、前後の川底の高さと、基礎の底の高さです。根拠は測量の断面で示します。",
+      "caption": "架空の例：川底が下がり基礎を継ぎ足す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の護岸の根継ぎ",
+        "sheetTitle": "架空の護岸の根継ぎ",
+        "rows": [
+          {
+            "label": "川底の低下",
+            "value": "1.5メートル"
+          },
+          {
+            "label": "基礎の継ぎ足し",
+            "value": "1.5メートル"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-slide",
+      "start": 972.0,
+      "end": 991.1,
+      "narration": "地すべりで旧道が埋まり、土を取り除くのが難しい場合は、位置を移す復旧が候補になります。地すべりの範囲、埋まった厚さ、取り除く難しさ、新旧の位置の関係を、事実で示します。新しい位置の地盤が安定しているかも、別に確かめます。",
+      "caption": "位置を変えるなら難しさを事実で示す",
+      "visual": {
+        "kind": "points",
+        "heading": "位置変更で示す事",
+        "items": [
+          "崩れの範囲と厚さ",
+          "除去の難しさ",
+          "新旧の位置関係"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-improve",
+      "start": 991.1,
+      "end": 1011.8,
+      "narration": "川幅を広げる、川底を掘る、堤を築くなど、再び災害を防ぐための改良は、災害復旧とは別の枠で組みます。どの枠に乗せるかは、市町村だけでは決めず、県や国と協議します。復旧の額と混ぜずに、整理してください。目的と範囲が、枠によって変わるためです。",
+      "caption": "改良は別の枠、県や国と協議",
+      "visual": {
+        "kind": "points",
+        "heading": "改良復旧の扱い",
+        "items": [
+          "復旧とは別の枠",
+          "県や国と協議",
+          "計画の整合を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c04-reason",
+      "start": 1011.8,
+      "end": 1029.0,
+      "narration": "説明資料は、同じ写真と断面に、案を並べると伝わります。被災前の姿、地形の変化、戻せない理由、比べる案の順です。測っていない点は、空欄にせず「未調査」と書いておきます。案ごとの縮尺と向きも、揃えます。",
+      "caption": "案は同じ写真と断面で並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "説明資料の順番",
+        "items": [
+          "被災前の姿",
+          "地形の変化",
+          "戻せない理由と比較"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c04-summary",
+      "start": 1029.0,
+      "end": 1044.1,
+      "narration": "第4章は、数え方と直し方でした。まとめ方は金額の線に直結し、直し方は事実の根拠で決まります。どちらも、設計書を作る前に方針を固め、迷う境目は、書き出して早く確認してください。",
+      "caption": "まとめ方と直し方は設計の前に固める",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "一箇所の数え方",
+          "原形を起点に考える",
+          "境目は早く確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1044.1,
+      "end": 1062.3,
+      "narration": "第5章は設計書です。現地で測った数が、図面、数量の表、復旧の額へと流れていきます。途中で数がずれると、後の説明が苦しくなります。流れを一本につなぐ意識が、この章の軸です。数の持ち方を、最初に決めておきましょう。",
+      "caption": "第5章 設計書をつくる",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 設計書",
+        "items": [
+          "計測・数量・額を一本に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c05-docs",
+      "start": 1062.3,
+      "end": 1079.9,
+      "narration": "申請には、目論見書という計画の書類と、設計書を添えます。市町村は県を通して出します。添える図面は、平面図、横断図、縦断図と、被害の状況が分かる写真が基本です。書類どうしで、数が食い違わないようにします。",
+      "caption": "目論見書と設計書を県を通して出す",
+      "visual": {
+        "kind": "points",
+        "heading": "添える書類と図",
+        "items": [
+          "計画の書類と設計書",
+          "平面・横断・縦断",
+          "被災状況の写真"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-price",
+      "start": 1079.9,
+      "end": 1098.5,
+      "narration": "積算に使う単価と、作業の手間の標準値は、あらかじめ国に同意を得る決まりです。市町村が、県が同意を得た最新のものを使うなら、この協議は要りません。どの版を使うかを、県に確かめます。版が違うと、積算の結果も変わります。",
+      "caption": "単価と手間の標準値は版を確認",
+      "visual": {
+        "kind": "points",
+        "heading": "単価の確認",
+        "items": [
+          "国の同意が前提",
+          "県の最新版を使う",
+          "版を県に聞く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-chain",
+      "start": 1098.5,
+      "end": 1119.0,
+      "narration": "数の流れを確かめます。現地の起点と終点、申請の延長、図面の測点、数量の表です。同じ区間を指しているか、一行ずつたどります。起点と終点の写真と座標を横に置くと、照らし直しが楽になります。一つでもずれたら、現地で書いた測量の記録に戻ります。",
+      "caption": "四つの数字が同じ区間を指すか確認",
+      "visual": {
+        "kind": "points",
+        "heading": "数の照合",
+        "items": [
+          "起点と終点",
+          "申請の延長",
+          "図の測点と数量表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c05-fields",
+      "start": 1119.0,
+      "end": 1138.6,
+      "narration": "県の例では、被災した区間と復旧する区間を別の欄に分け、測点の始まりを固定しています。これは一つの県の運用なので、自分の団体の要領を先に確かめます。分けて書くと、長さの違いの理由を示せます。図面の測点にも、同じ区別を反映します。",
+      "caption": "県の例：被災と復旧の延長を別の欄に",
+      "visual": {
+        "kind": "compare",
+        "heading": "二つの延長（県の例）",
+        "ngLabel": "混ぜる",
+        "okLabel": "分ける",
+        "rows": [
+          {
+            "label": "書き方",
+            "ng": "一つの数字",
+            "ok": "被災と復旧を別欄"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c05-average",
+      "start": 1138.6,
+      "end": 1162.9,
+      "narration": "数量の例です。架空の例です。斜面に沿った長さを、のり長と呼びます。二つの断面ののり長が4.2メートルと4.8メートルで、断面の間が20メートルなら、平均の4.5に20を掛けて、面積は90平方メートルです。国の数量算出要領も、平均して掛ける考え方です。断面ごとの測り方もそろえます。",
+      "caption": "架空の例：平均の長さに区間を掛ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "架空の法面の面積",
+        "sheetTitle": "架空の法面の面積",
+        "rows": [
+          {
+            "label": "二断面の平均",
+            "value": "4.5メートル"
+          },
+          {
+            "label": "区間の長さ",
+            "value": "20メートル"
+          },
+          {
+            "label": "面積",
+            "value": "90平方メートル"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c05-kind",
+      "start": 1162.9,
+      "end": 1184.8,
+      "narration": "注意したいのは、工種によって延長の取り方が違うことです。水平の排水層をつくる工事では、国の要領に、施工の延長を斜めの長さとする定めがあります。申請の延長をそのまま数量に写さず、工種ごとの算出の図を確かめます。思い込みで揃えると、後で直すことになります。",
+      "caption": "工種ごとに延長の取り方を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "工種ごとの確認",
+        "items": [
+          "取り方は一律でない",
+          "要領の図を見る",
+          "そのまま写さない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c05-temp",
+      "start": 1184.8,
+      "end": 1206.0,
+      "narration": "応急工事で使った材料のうち、本復旧に回せるものは、費用も事業費に含められます。台帳の数量と、本復旧の数量を見比べて、同じ材料を二重に数えていないかも確かめます。残った材料の扱いも、記録に残しておきます。数量の根拠がないと、費用を説明できません。",
+      "caption": "応急で使った材料は二重に数えない",
+      "visual": {
+        "kind": "compare",
+        "heading": "応急材料の扱い",
+        "ngLabel": "重ねる",
+        "okLabel": "突合する",
+        "rows": [
+          {
+            "label": "数量",
+            "ng": "両方に計上",
+            "ok": "台帳と照合"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-digital",
+      "start": 1206.0,
+      "end": 1226.0,
+      "narration": "測量は、道具も広がっています。ドローンやレーザーの点の集まりから、図面や断面を作る方法です。ただしスマートフォンの計測は、実施設計に使うには精度が足りないと、国の手引きは示しています。取った点の位置や高さは、精度の確認も必要です。",
+      "caption": "道具は使い分け、精度を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "計測の道具",
+        "items": [
+          "ドローンとレーザー",
+          "スマホは精度に注意",
+          "成果の精度を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-proof",
+      "start": 1226.0,
+      "end": 1244.6,
+      "narration": "職員が足りないときは、測量や書類作りを民間に任せることもできます。任せられるのは作業で、判断は発注者に残ります。渡す前に、箇所の一覧、写真の置き場、県との窓口を決めておきます。申請書の責任は、自治体の長にあります。",
+      "caption": "作業は任せても判断は発注者に残る",
+      "visual": {
+        "kind": "points",
+        "heading": "任せる前に決める",
+        "items": [
+          "被災箇所の一覧",
+          "写真の保管場所",
+          "県との窓口"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c05-summary",
+      "start": 1244.6,
+      "end": 1262.5,
+      "narration": "第5章の要点は、現地の数と書類の数を、同じ区間の同じ言葉でつなぐことです。測り方、丸め方、使った要領の版は、備考に短く残します。起点と終点の写真まで戻れる形なら、担当が替わっても、説明がぶれにくくなります。",
+      "caption": "現地から額まで一本でたどれる形に",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "起点と終点から",
+          "数量と額へ",
+          "現地へ戻れる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1262.5,
+      "end": 1282.5,
+      "narration": "第6章は査定です。事業費は、自治体の提出した資料と実地の調査などをもとに、国が決めます。どんな形で査定を受けるかによって、準備する資料も変わります。受け方の違いを、先に押さえておきます。自分の箇所を思い浮かべながら聞いてください。",
+      "caption": "第6章 査定で説明する",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 査定",
+        "items": [
+          "受け方と準備する資料"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-timing",
+      "start": 1282.5,
+      "end": 1301.4,
+      "narration": "時期の目安は、被災から2か月以内です。準備が整った自治体へ、国の査定官が派遣されます。目安なので、災害の規模や地域によって違います。日程は、県を通して早めに確かめます。早くから写真と図を揃えておくと、慌てずに済みます。",
+      "caption": "査定の目安は被災後2か月以内",
+      "visual": {
+        "kind": "points",
+        "heading": "査定の時期",
+        "items": [
+          "目安は2か月以内",
+          "査定官が派遣される",
+          "日程は県に確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-types",
+      "start": 1301.4,
+      "end": 1321.7,
+      "narration": "査定の場所は、二つに分かれます。現地で見る実地査定と、書類で確かめる机上査定です。通常、机上の対象は申請額が1000万円未満のものに限られる、と国の解説は述べています。自分の箇所がどちらになるかで、持っていく写真や図の量が変わります。",
+      "caption": "通常の机上査定は1000万円未満",
+      "visual": {
+        "kind": "sheet",
+        "heading": "査定の受け方",
+        "sheetTitle": "査定の受け方",
+        "rows": [
+          {
+            "label": "実地",
+            "value": "現地で確認"
+          },
+          {
+            "label": "机上",
+            "value": "書類で確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-hold",
+      "start": 1321.7,
+      "end": 1338.9,
+      "narration": "一箇所の決定見込みが4億円以上になる場合は、現地の査定ではいったん採否を保留します。後で国土交通省と財務省が協議して、採否と金額を決める流れです。大きな箇所は、工事を始める時期の見通しも確かめます。",
+      "caption": "4億円以上は採否を保留して協議",
+      "visual": {
+        "kind": "points",
+        "heading": "大きな箇所の扱い",
+        "items": [
+          "現地では保留",
+          "国交省と財務省が協議",
+          "着工の見通しに影響"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-big",
+      "start": 1338.9,
+      "end": 1362.0,
+      "narration": "激甚災害に指定されるような大規模な災害では、手続が簡素になることがあります。机上査定にできる金額と、採否を保留する金額の引き上げや、図面を航空写真や代表の断面で代える扱いなどです。適用の範囲は、県に確かめます。市町村が自分で決める額ではないので、県の通知を待ちます。",
+      "caption": "大規模災害では手続が簡素になる場合も",
+      "visual": {
+        "kind": "points",
+        "heading": "簡素化の例",
+        "items": [
+          "机上の上限引上げ",
+          "図面は代表断面も",
+          "適用範囲は県に確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-photo",
+      "start": 1362.0,
+      "end": 1382.9,
+      "narration": "簡素化では、写真は起点と終点と全景で足りるとする扱いがあります。これは、そうしてもよいという扱いで、必要な書類を付けることはできます。起点と終点を決めた理由と、規模が分かる近くの写真があれば、書類だけを読む人にも現地が伝わりやすくなります。",
+      "caption": "簡素化でも起終点の根拠は手元に",
+      "visual": {
+        "kind": "compare",
+        "heading": "簡素化の受け止め",
+        "ngLabel": "誤解",
+        "okLabel": "安全側",
+        "rows": [
+          {
+            "label": "写真",
+            "ng": "撮らなくてよい",
+            "ok": "根拠は手元に残す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c06-design",
+      "start": 1382.9,
+      "end": 1402.4,
+      "narration": "簡素化で査定を受けた箇所は、後で設計書を作るための調査や設計の費用を、査定の申請のときに入れます。入れ忘れた分は、後の設計変更では認められません。申請の前の確認項目にしてください。担当者と委託先で、漏れがないかを確かめます。",
+      "caption": "簡素化の箇所は調査設計費を申請時に計上",
+      "visual": {
+        "kind": "points",
+        "heading": "簡素化で受けた箇所",
+        "items": [
+          "調査の費用",
+          "設計の費用",
+          "後からは入らない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-early",
+      "start": 1402.4,
+      "end": 1430.2,
+      "narration": "箇所が非常に多い市町村には、早期確認型という受け方があります。比較的新しく選べるようになった受け方で、対象は、国土交通省の水管理・国土保全局が所管する施設です。公園など、都市局の施設は対象外です。指定都市を除く市は60箇所、町は30、村は20を超える場合が基本です。大規模災害の方針の適用も条件で、県を通して要望します。",
+      "caption": "箇所が多い市町村には早期確認型",
+      "visual": {
+        "kind": "sheet",
+        "heading": "早期確認型の箇所数",
+        "sheetTitle": "早期確認型の箇所数",
+        "rows": [
+          {
+            "label": "市",
+            "value": "60箇所を超える"
+          },
+          {
+            "label": "町",
+            "value": "30箇所を超える"
+          },
+          {
+            "label": "村",
+            "value": "20箇所を超える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-two",
+      "start": 1430.2,
+      "end": 1449.5,
+      "narration": "早期確認型は二回に分けます。前の査定は、原則として現地で、積算せず被害の報告額で、範囲と条件を固めます。後の査定は、詳しい設計の後に、原則は画面越しで、金額を決めます。積算が後になるだけで、作業が消えるわけではありません。",
+      "caption": "前は範囲、後は金額",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二回の役割",
+        "sheetTitle": "二回の役割",
+        "rows": [
+          {
+            "label": "前の査定",
+            "value": "対象と範囲"
+          },
+          {
+            "label": "後の査定",
+            "value": "内容と金額"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-not",
+      "start": 1449.5,
+      "end": 1477.3,
+      "narration": "地すべりや上下水道の施設は、調査に時間がかかるので、通常の査定が基本です。後の査定が12月までに終わらない箇所も、原則、早期確認型では受けられません。実施の前に国と設計を協議する条件が付きそうな箇所も同じで、通常の査定に回します。国の負担が無くなるわけではありません。箇所ごとに仕分け、人が後半まで続くかを見て決めます。",
+      "caption": "箇所ごとに仕分けて使うかを決める",
+      "visual": {
+        "kind": "points",
+        "heading": "通常査定に回す例",
+        "items": [
+          "地すべり・上下水道",
+          "協議の要る設計",
+          "後査定が遅い箇所"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-fusen",
+      "start": 1477.3,
+      "end": 1496.9,
+      "narration": "前の査定で確認した事項は付箋に残り、査定官と立会官が署名します。後の査定では、起点と終点の変更は原則として認められません。写真番号と付箋と設計の対応の一覧を、手元に作っておきます。査定官が替わっても、説明がぶれにくくなります。",
+      "caption": "付箋と写真番号を対応させておく",
+      "visual": {
+        "kind": "points",
+        "heading": "手元の対応の一覧",
+        "items": [
+          "付箋の番号",
+          "写真の番号",
+          "設計の該当箇所"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c06-summary",
+      "start": 1496.9,
+      "end": 1516.2,
+      "narration": "第6章の要点は、自分の箇所がどの受け方になるかを早く知り、それに合う材料を揃えることです。受け方が何であっても、起点と終点の理由と、直し方の理由は、言葉で言えるようにします。質問を想定して、答えを短く書いておくと安心です。",
+      "caption": "受け方を知り理由を言葉にする",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "実地か机上か",
+          "規模で手続が変わる",
+          "理由を言葉に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1516.2,
+      "end": 1535.0,
+      "narration": "第7章は、査定のあとです。決定を受けたら終わりではありません。査定で直された内容を詳しい設計へ写し、工事を発注して、最後に精算します。写し漏れは、この区間で起きやすい落とし穴です。決まった内容を、正確に引き継ぎます。",
+      "caption": "第7章 査定のあと",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 査定のあと",
+        "items": [
+          "修正の反映と発注"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-three",
+      "start": 1535.0,
+      "end": 1553.2,
+      "narration": "手元に残る記録は三つです。設計書の表紙に朱書きされた決定額、指示事項の付箋、そして決定された設計書です。付箋は本体と別に戻るので、担当が替わると見落とすおそれがあります。写しを、同じ場所にまとめて綴じましょう。",
+      "caption": "朱書き・付箋・決定設計書の三つ",
+      "visual": {
+        "kind": "points",
+        "heading": "残る三つの記録",
+        "items": [
+          "朱書きの決定額",
+          "指示の付箋",
+          "決定の設計書"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-table",
+      "start": 1553.2,
+      "end": 1573.7,
+      "narration": "付箋の指示は、一つを一行にした対照の表にすると漏れにくくなります。項目、査定の決定、付箋、実施の設計、差、対応を並べます。これは国の様式ではなく、このチャンネルのサイトで作った整理の型です。差がある行には、直すか、相談するかを書きます。",
+      "caption": "付箋の指示は一行ずつ表にする",
+      "visual": {
+        "kind": "points",
+        "heading": "対照の表の列",
+        "items": [
+          "決定と付箋",
+          "実施の設計",
+          "差と対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-over",
+      "start": 1573.7,
+      "end": 1593.7,
+      "narration": "漏れの影響は、書類の誤りにとどまりません。国の要綱の公開の本文では、決定の元になった設計の程度を超えて施工した部分は、国の負担の対象にしないとされています。版は県に確かめてください。写し漏れは、早く見つけるほど直しやすくなります。",
+      "caption": "決定を超えて施工した分は対象外の扱い",
+      "visual": {
+        "kind": "compare",
+        "heading": "超過した施工",
+        "ngLabel": "思い込み",
+        "okLabel": "要綱の扱い",
+        "rows": [
+          {
+            "label": "超えた分",
+            "ng": "後で足せる",
+            "ok": "対象外になる扱い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-change",
+      "start": 1593.7,
+      "end": 1619.6,
+      "narration": "設計を変える場合は、軽微な変更を除いて、あらかじめ協議して同意を得ます。軽微かどうかは金額と内容の両方の条件で決まります。川底や地盤が変わったようなやむを得ない変更は、記録を添えて早く相談します。協議の申請書には、変更の理由書、決定設計書の写し、変更の対照表、変更の事由が分かる写真などを添えます。",
+      "caption": "軽微でない変更は事前に協議",
+      "visual": {
+        "kind": "points",
+        "heading": "変更の協議",
+        "items": [
+          "事前に同意を得る",
+          "軽微かは二条件",
+          "記録を添えて早く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-x15",
+      "start": 1619.6,
+      "end": 1641.4,
+      "narration": "記録の残し方について、災害とは別の仕事の反省を一つ挙げます。運営者が発注者の側で、道路の新設の仕事をしたときのことです。打った対策の前と後を比べられる記録を残していなかったので、工期や費用の効果を数字で示せませんでした。災害の復旧でも、比べる元になる記録は先に残しておきましょう。",
+      "caption": "比べる元になる記録は先に残す",
+      "visual": {
+        "kind": "compare",
+        "heading": "記録の残し方",
+        "ngLabel": "記録なし",
+        "okLabel": "前後の記録あり",
+        "rows": [
+          {
+            "label": "示せること",
+            "ng": "数字で示せない",
+            "ok": "数字で比べられる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-unfiled",
+      "start": 1641.4,
+      "end": 1659.5,
+      "narration": "崩れた土の下で調査できず、査定で未申請とした部分は、設計書と付箋に記録を残します。土を取り除いて被害が見つかったら、調査して変更を協議します。今回の災害と説明できる写真が、分かれ目です。撮影の時期も残します。",
+      "caption": "未申請の部分も記録に残す",
+      "visual": {
+        "kind": "points",
+        "heading": "調査できない部分",
+        "items": [
+          "設計書に書く",
+          "付箋で確認",
+          "後で調査し協議"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c07-order",
+      "start": 1659.5,
+      "end": 1677.2,
+      "narration": "発注は緊急度で方法を選びます。緊急性の高い復旧は随意契約、その他は指名競争などを活用する考え方です。随意契約の相手は災害協定や近くの施工実績を見て選び、指名では偏りに配慮して、選んだ理由を書面に残します。",
+      "caption": "緊急度に応じて発注方法を選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "緊急度と方法",
+        "sheetTitle": "緊急度と方法",
+        "rows": [
+          {
+            "label": "緊急性が高い",
+            "value": "随意契約"
+          },
+          {
+            "label": "その他の復旧",
+            "value": "指名競争など"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c07-x2",
+      "start": 1677.2,
+      "end": 1695.1,
+      "narration": "運営者は発注者の側で、査定のあと、多くの復旧工事を発注しました。受注する会社の方は、決まった設計と現地の状態の違いに気づいたら、早めに発注者へ伝えてください。受発注者で条件を共有すると、手戻りを減らせます。",
+      "caption": "査定の後は復旧工事の発注が続く",
+      "visual": {
+        "kind": "points",
+        "heading": "査定のあと",
+        "items": [
+          "復旧工事を発注",
+          "現地の違いを早く伝える",
+          "手戻りを減らす"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c07-settle",
+      "start": 1695.1,
+      "end": 1714.6,
+      "narration": "工事を終えたら、事業費を精算して成功の認定を受けます。市町村の分は、県が検査します。出来形、写真、数量、契約の書類がそろっているかが見られます。事業費が余れば、原則として国の割合分を返します。帳簿も、日頃から整えておきます。",
+      "caption": "精算して成功認定を受ける",
+      "visual": {
+        "kind": "points",
+        "heading": "完了後の確認",
+        "items": [
+          "精算と成功認定",
+          "出来形と写真",
+          "数量と契約書類"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c07-summary",
+      "start": 1714.6,
+      "end": 1733.9,
+      "narration": "第7章のまとめは、決定の内容を実施の設計へ一行ずつ写し、変更は早めに相談し、理由を書面に残すことです。査定の記録は、施工と精算まで使う台帳になります。手元の付箋の写しから始めてください。次の担当にも、同じ表を渡しましょう。",
+      "caption": "査定の記録は精算まで使う",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "対照表で写す",
+          "変更は早く相談",
+          "理由は書面で"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1733.9,
+      "end": 1751.0,
+      "narration": "第8章は、通しの確認です。四つの問いを出します。場面はどれも架空の例です。少し間を置くので、耳で答えを考えてみてください。詰まったところは、その章に戻れば大丈夫です。答えの後で、戻る章も伝えます。",
+      "caption": "第8章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 通しの確認",
+        "items": [
+          "四つの問いと次の一歩"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1751.0,
+      "end": 1771.0,
+      "narration": "一つ目の問いです。崩れた土を早くどけたいのに、起点と終点にしたい場所に、ちょうど目印になる物がありません。重機を入れる前に、何を、どの順でしますか。少し考えてみてください。",
+      "caption": "問い1 目印が無いときは",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "目印が無い",
+          "重機の前に何をする"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1771.0,
+      "end": 1790.0,
+      "narration": "答えは、安全を確かめて、まず全景と前後の状況を撮ります。次に、近くの動かない物を基準に決め、距離を測って記録してから、起点と終点を撮ります。続けて、延長と幅と崩れた土を撮り、位置と向きを図に書きます。第2章に戻れます。",
+      "caption": "答え1 全景と前後、次に基準と距離",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "全景と前後を撮る",
+          "基準と距離を記録",
+          "起点と終点を撮る",
+          "延長・幅・崩土を撮る",
+          "図に位置と向き"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "c08-q2",
+      "start": 1790.0,
+      "end": 1814.1,
+      "narration": "二つ目の問いです。護岸に前から傷みがありましたが、点検の記録が一部の区間にしかありません。記録の無い区間の被災前の状態を、書類にはどう書くでしょうか。考えてみてください。言い切れる事実と、分からない点を分けてみましょう。",
+      "caption": "問い2 記録が無い区間の書き方",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "記録は一部の区間だけ",
+          "残りはどう書く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 1814.1,
+      "end": 1832.5,
+      "narration": "答えは、変状が無かったとは読み替えず、記録なしと書き、過去の写真や完成時の図面など代わりの資料を探します。見つからなければ、現地の痕跡と被災後の写真で事実を示します。第3章の話です。推定で埋めないことが大切です。",
+      "caption": "答え2 記録なしと書き代わりを探す",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "記録なしと書く",
+          "代わりの資料を探す",
+          "痕跡と写真で示す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "sceneId": "c08-q3",
+      "start": 1832.5,
+      "end": 1856.1,
+      "narration": "三つ目の問いです。一つの施設の被災が二か所あり、間隔が水平では100メートル以内、地面に沿うと100メートルを超えます。一箇所の工事とまとめてよいでしょうか。どうしますか。国の条文を思い出して、考えてみてください。",
+      "caption": "問い3 境目の間隔はどうする",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "測り方で結論が割れる",
+          "まとめてよいか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 1856.1,
+      "end": 1874.0,
+      "narration": "答えは、自分で決め込まないことです。法律の条文は測り方を書いていません。書類を作る前に、県の担当者や査定官に、どの距離で見るかを確かめます。そのうえで、測り方を図と数量の備考にそろえます。第4章に戻れます。",
+      "caption": "答え3 先に県や査定官へ確認",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "条文に測り方なし",
+          "先に確認",
+          "図と備考にそろえる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "sceneId": "c08-q4",
+      "start": 1874.0,
+      "end": 1896.7,
+      "narration": "四つ目の問いです。付箋の指示で延長が短くなったのに、実施の設計を短くする前の数量で組んでしまいました。何が問題で、何を見て直せばよいでしょうか。考えてみてください。手元の三つの記録を思い浮かべてください。",
+      "caption": "問い4 付箋を写し漏らしたら",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "付箋で延長が減った",
+          "古い数量のまま"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c08-a4",
+      "start": 1896.7,
+      "end": 1916.7,
+      "narration": "答えは、決定の元になった設計を超える部分が出るおそれがあることです。付箋と朱書きのある表紙と決定設計書を並べて直します。扱いは団体の要領で違う点があるので、県にも確かめます。早く気づくほど、直しは小さく済みます。第7章に戻れます。",
+      "caption": "答え4 三つの記録を並べて直す",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "超過のおそれ",
+          "付箋と朱書きで直す",
+          "県に確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    },
+    {
+      "sceneId": "c08-next",
+      "start": 1916.7,
+      "end": 1936.3,
+      "narration": "次の行動は一つです。手を付ける前に撮る項目を、自分の団体の要領と照らして一枚の確認表にしておきましょう。全景、起点と終点、延長、幅、崩れた土、撮影の位置です。出水期の前に作ると、当日の迷いが減ります。紙でも端末でも構いません。",
+      "caption": "次の一歩は撮影の確認表づくり",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "要領と照らす",
+          "一枚の確認表",
+          "出水期の前に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1936.3,
+      "end": 1954.2,
+      "narration": "手続の流れ、対象の条件、一箇所の数え方は、サイトの記事に条文と国の資料のリンク付きで整理しています。概要欄のリンクから、被災の前にも、担当になった日にも確かめてください。手元の要領と合わせて読むと便利です。",
+      "caption": "手続の全体は概要欄の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "手続の順番",
+          "対象と数え方",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    }
+  ]
+}

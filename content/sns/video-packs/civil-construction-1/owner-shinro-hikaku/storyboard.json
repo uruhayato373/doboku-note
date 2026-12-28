@@ -1,0 +1,1801 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8.5,
+      "narration": "給料の数字だけで土木の進路を選ぶと、入ったあと仕事の中身で迷います。三つの働き方を中身で比べます。",
+      "caption": "給料だけでなく仕事の中身で比べる",
+      "visual": {
+        "kind": "cover",
+        "heading": "公務員・建設会社・支援",
+        "items": [
+          "土木の進路を仕事の中身で比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 8.5,
+      "end": 30.2,
+      "narration": "比べるのは、公務員の土木職、建設会社の施工管理、発注者支援の三つです。一日の仕事、責任の範囲、身につく力を順に比べます。給与は、土木技術者全体の統計と給料表の読み方を扱います。章の番号と題は概要欄の目次に並べるので、知りたい立場の章からでも聞けます。",
+      "caption": "三つの働き方を四つの視点で並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "比べる四つの視点",
+        "items": [
+          "1日の仕事",
+          "責任の範囲",
+          "身につく力",
+          "全体の給与統計と給料表"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "stance",
+      "start": 30.2,
+      "end": 51.6,
+      "narration": "話し手の立場を先に伝えます。運営者は自治体の土木職だった元発注者で、建設会社や支援会社の勤務経験はありません。どれが上かは決めず、章ごとに戻れるようにしています。建設会社の側は、公開された資料と、発注者として受注者と仕事をした目線にもとづきます。",
+      "caption": "元発注者の立場で、上下は決めない",
+      "visual": {
+        "kind": "points",
+        "heading": "話し手の立ち位置",
+        "items": [
+          "元自治体の土木職",
+          "民間の勤務経験はなし",
+          "上下は決めない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 51.6,
+      "end": 65,
+      "narration": "第1章は、三つの立場の受け持ちです。一つの公共工事を横に置いて、それぞれがどこを持つかを見ます。先に全体の地図を持っておくと、あとの章の話がつながります。",
+      "caption": "第1章 三つの立場の受け持ち",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 三つの立場の受け持ち",
+        "items": [
+          "同じ工事のどこを持つか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c01-words",
+      "start": 65,
+      "end": 85,
+      "narration": "まず言葉をそろえます。工事を頼む役所が発注者、引き受けて造る会社が受注者です。同じ現場に立っていても、二つの立場は向きが逆になります。たとえば市が道路の工事を頼み、建設会社が引き受けるなら、市が発注者、会社が受注者という関係です。",
+      "caption": "発注者は頼む側、受注者は引き受ける側",
+      "visual": {
+        "kind": "points",
+        "heading": "発注者と受注者",
+        "items": [
+          "発注者は工事を頼む側",
+          "受注者は引き受ける側",
+          "同じ現場で立場が逆"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c01-public",
+      "start": 85,
+      "end": 104.8,
+      "narration": "公務員の土木職は、発注者です。事業を計画して予算を確保し、設計や工事を発注します。工事が終われば完了ではなく、できた施設を何十年も管理していきます。予算には議会の議決が必要で、住民や関係者への説明も、この立場の仕事に含まれます。",
+      "caption": "公務員は計画から維持管理まで",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員は発注者",
+        "items": [
+          "事業を計画する",
+          "工事を発注し監督する",
+          "完成後も維持管理する"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c01-contractor",
+      "start": 104.8,
+      "end": 126,
+      "narration": "建設会社の施工管理は、受注者です。契約で決まった工事を、条件どおりに仕上げる役割を持ちます。管理するのは工程、品質、安全、それに原価、つまりかかる費用です。たとえ同じ道路を扱っていても、見ているのは目の前の契約の条件と、そこで決まった期限です。",
+      "caption": "建設会社は契約した工事を完成させる",
+      "visual": {
+        "kind": "points",
+        "heading": "建設会社は受注者",
+        "items": [
+          "契約の条件で完成させる",
+          "工程と品質",
+          "安全と原価"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c01-support",
+      "start": 126,
+      "end": 148.4,
+      "narration": "三つ目が発注者支援業務です。建設コンサルタントなどの会社が役所から仕事を引き受け、発注者の業務を技術面で支えます。官公庁に通う仕事でも、公務員として採用されるわけではありません。何を手伝うかは、会社と役所の契約で範囲が決まります。くわしくは第4章で扱います。",
+      "caption": "発注者支援は会社に勤めて発注者を支える",
+      "visual": {
+        "kind": "points",
+        "heading": "支援は発注者の側を手伝う",
+        "items": [
+          "受託した会社の社員",
+          "契約の範囲を担当",
+          "公務員ではない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c01-flow",
+      "start": 148.4,
+      "end": 172.5,
+      "narration": "公共事業は、要望を受けて予算を組み、用地を確保して契約し、監督と検査を経て引き渡される順に進みます。そして引き渡された施設が、次は管理の対象になります。発注者はこの流れ全体を持ち、受注者は契約を結んだあとの施工が中心になります。立場によって、流れのどこに長く関わるかが違います。",
+      "caption": "要望から引渡し、そして管理へ",
+      "visual": {
+        "kind": "points",
+        "heading": "事業が進む順番",
+        "items": [
+          "要望と予算",
+          "用地と契約",
+          "監督と検査",
+          "引渡しと管理"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 172.5,
+      "end": 193,
+      "narration": "ここで押さえたいのは、会社の名前より立場です。頼む側、造る側、支える側。この三つの違いが、次の章からの仕事の一日につながります。同じ会社名や肩書きでも、実際の持ち場は一つずつ違います。まず自分がどこに立ちたいかを意識して聞いてください。",
+      "caption": "頼む側、造る側、支える側",
+      "visual": {
+        "kind": "points",
+        "heading": "会社の名前より立場",
+        "items": [
+          "頼む側",
+          "造る側",
+          "支える側"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 193,
+      "end": 209.2,
+      "narration": "第2章に入ります。公務員の土木職は、毎日どんなことをしているのでしょうか。話し手が以前いた立場の仕事です。発注者は工事を出して検査するだけ、という見方では足りないところを中心に話します。",
+      "caption": "第2章 公務員土木の仕事",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 公務員土木の仕事",
+        "items": [
+          "発注者の一日と一年"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-two",
+      "start": 209.2,
+      "end": 231.1,
+      "narration": "自治体の土木の仕事は、大きく二つに分けると見通せます。道路や川を使える状態に保つ管理と、予算を組んで工事を発注する事業です。同じ土木職でも頭の使い方が変わります。橋の修繕なら、点検という管理から始まり、予算と契約と検査の事業を経て、また管理に戻ります。",
+      "caption": "管理と事業の二つに分けて見る",
+      "visual": {
+        "kind": "points",
+        "heading": "仕事は大きく二本立て",
+        "items": [
+          "管理は施設を守る",
+          "事業は施設をつくる",
+          "頭の使い方が違う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-manage",
+      "start": 231.1,
+      "end": 256.5,
+      "narration": "管理の側では、道路に電柱や水道管を置く許可を審査し、条件に反した使い方には対応します。点検して傷みを見つけ、直す段取りを組むのも、この仕事に入ります。申請を審査する人が、許可したあとの違反を監督する人でもある、というのが管理の特徴です。市町村道の多くは、こうした日々の対応で支えられています。",
+      "caption": "許可を出し、点検して直す",
+      "visual": {
+        "kind": "points",
+        "heading": "管理の仕事",
+        "items": [
+          "占用などの許可",
+          "違反への対応",
+          "点検と修繕"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-first",
+      "start": 256.5,
+      "end": 277.5,
+      "narration": "窓口の相談でよく出る最初の問いは、その施設の管理者は誰かです。市の道か、県の道か、川はどの区分か。管理者でなければ、許可も修繕も手が出せません。道路なら路線の種類、川なら河川の区分が手がかりになります。思い込みで答えず、台帳などで確かめます。",
+      "caption": "最初に確かめるのは誰の施設か",
+      "visual": {
+        "kind": "points",
+        "heading": "最初の問いは管理者",
+        "items": [
+          "誰の施設か",
+          "市の道か県の道か",
+          "答えで対応が変わる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-business",
+      "start": 277.5,
+      "end": 301.5,
+      "narration": "事業の側は、時間の順に進みます。要望を整理して予算を要求し、用地を調整し、契約して工事を進め、完成を確かめて引き取ります。一つの事業が年をまたぐことも珍しくありません。予算に載せるまでには、財源の組み立ても必要です。現場の要望がすぐ工事にならないのは、この順番があるからです。",
+      "caption": "予算から引渡しまで順に進む",
+      "visual": {
+        "kind": "points",
+        "heading": "事業の仕事",
+        "items": [
+          "予算の要求",
+          "用地の調整",
+          "発注と契約",
+          "検査と引継ぎ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-explain",
+      "start": 301.5,
+      "end": 326.5,
+      "narration": "発注者の一日には、技術以外の用事も多く入ります。地元への説明会、関係機関との協議、用地の調整、議会や予算の手続きです。机で資料を作る時間が、現場より長い担当もあります。説明の相手は、近くに住む人、関係する機関、そして議会です。相手ごとに知りたいことが違うので、資料の組み立ても変わります。",
+      "caption": "説明と調整と手続きも仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "技術以外の仕事も多い",
+        "items": [
+          "地元説明会",
+          "関係機関との協議",
+          "議会や予算の手続き"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c02-supervise",
+      "start": 326.5,
+      "end": 350.5,
+      "narration": "工事が始まると、監督と検査があります。契約どおりに進んでいるかを途中で確かめ、できあがりを確認する役目で、地方自治法にも定めがあります。受注者の代わりに造る仕事ではありません。現場に出る時間の長さは担当で変わります。書類と現場を行き来して、施設を引き取るところまで見届けます。",
+      "caption": "途中を監督し、完成を検査する",
+      "visual": {
+        "kind": "points",
+        "heading": "監督と検査",
+        "items": [
+          "進み具合を確かめる",
+          "完成を確認する",
+          "法律が定める役目"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c02-year",
+      "start": 350.5,
+      "end": 372.7,
+      "narration": "一年の流れでは、三つの年度の仕事が同じ時期に並びます。今年度の工事を進めながら、来年度の予算を作り、前年度の締めの説明も準備します。忙しい理由はこの重なりにあります。小さな自治体ほど、同じ人が同じ週に工事の検査と予算の説明と決算の資料を扱うこともあります。",
+      "caption": "今年度、来年度、前年度が重なる",
+      "visual": {
+        "kind": "points",
+        "heading": "三つの年度が同時に走る",
+        "items": [
+          "今年度の工事",
+          "来年度の予算",
+          "前年度の決算"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-peak",
+      "start": 372.7,
+      "end": 395.8,
+      "narration": "時期の目安として、三月の検査や翌年度へ持ち越す手続き、四月と五月の新年度の発注が背中合わせになります。ここがいちばん混み合う山です。実際の日程は自治体ごとに確かめてください。この時期の予定は、毎年の繰り返しとして先に見通しておくと、準備の段取りを立てやすくなります。",
+      "caption": "年度末と年度始めが混み合う",
+      "visual": {
+        "kind": "points",
+        "heading": "山は年度の変わり目",
+        "items": [
+          "三月の検査と繰越し",
+          "四月からの発注",
+          "日程は自治体ごと"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-move",
+      "start": 395.8,
+      "end": 420.1,
+      "narration": "数年ごとの異動があるのも特徴です。道路から河川、本庁から出先へと担当が変わり、幅は広がります。一方、災害のときは休日や夜間の対応もあり、必ず定時で帰れるとは言えません。一つの分野を深く極めにくいと感じる人もいれば、視野が広がると受け取る人もいます。自分はどちらかを考えておきます。",
+      "caption": "異動で幅が広がり、災害対応もある",
+      "visual": {
+        "kind": "points",
+        "heading": "異動と災害",
+        "items": [
+          "数年ごとに担当が変わる",
+          "幅広く経験する",
+          "休日や夜の対応も"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 420.1,
+      "end": 442,
+      "narration": "第2章をまとめると、公務員の土木職は、地域の施設を長く見る仕事です。造る瞬間より、決めて、調整して、預かり続けることに重心があると考えると分かりやすいでしょう。反対に、ものが目の前で出来上がる手応えを毎日求める人には、少し距離がある仕事かもしれません。",
+      "caption": "決めて、調整して、預かり続ける",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員の手応え",
+        "items": [
+          "地域の施設を長く見る",
+          "調整が仕事の中心",
+          "異動で分野が広がる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 442,
+      "end": 455,
+      "narration": "次は第3章、建設会社です。施工する側の技術者は、現場でどう一日を使っているのでしょうか。土木の施工管理の記事に示された一日の例をもとに、順に追います。",
+      "caption": "第3章 建設会社の仕事",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 建設会社の仕事",
+        "items": [
+          "施工管理の一日"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c03-role",
+      "start": 455,
+      "end": 475.7,
+      "narration": "施工管理は、自分の手で重機や道具を動かすのが主な仕事ではありません。段取りを組み、判断し、職人や協力会社と調整して工事を完成へ導く、現場のまとめ役です。管理するのは、施工の計画、工程、品質、安全、費用、出来形と呼ぶ仕上がりの形や寸法です。",
+      "caption": "施工管理は段取りと判断のまとめ役",
+      "visual": {
+        "kind": "points",
+        "heading": "現場をまとめる役",
+        "items": [
+          "段取りと判断が中心",
+          "協力会社との調整",
+          "作業員とは軸が違う"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c03-morning",
+      "start": 475.7,
+      "end": 495.5,
+      "narration": "一日の流れの例を見ます。朝は安全朝礼で、その日の作業と危ない場所を全員で共有します。ここで伝わり方が曖昧だと、日中の動きにも影響します。全員が同じ理解で作業を始めるための時間です。前の日に組んだ段取りが、ここで現場に伝わります。",
+      "caption": "朝は作業と危険箇所を共有",
+      "visual": {
+        "kind": "points",
+        "heading": "朝は共有から",
+        "items": [
+          "安全の朝礼",
+          "当日の作業を確認",
+          "危ない場所を伝える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c03-day",
+      "start": 495.5,
+      "end": 516.2,
+      "narration": "日中は、工事の進み具合を見て、品質を確かめ、写真で記録を残します。写真の管理も、施工管理の日々の大事な仕事の一つに数えられます。出来形や品質の確認は、発注者の段階確認や検査にもつながります。気になる点は、その場で関係者と相談して直します。",
+      "caption": "日中は進捗、品質、写真の確認",
+      "visual": {
+        "kind": "points",
+        "heading": "日中は確認が続く",
+        "items": [
+          "進み具合を見る",
+          "品質を確かめる",
+          "写真で残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c03-evening",
+      "start": 516.2,
+      "end": 539,
+      "narration": "夕方は書類を整え、翌日の段取りを組みます。その合間に、発注者への報告、設計の変更の処理、近隣への説明が割り込みます。体より、判断の回数で疲れる仕事だと言われます。発注者と協議した内容は、後で確かめられる形で残します。言った言わないを防ぐためにも、記録が効きます。",
+      "caption": "夕方は書類と翌日の準備",
+      "visual": {
+        "kind": "points",
+        "heading": "夕方は書類と段取り",
+        "items": [
+          "記録を整理する",
+          "翌日の準備",
+          "割り込みにも対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c03-four",
+      "start": 539,
+      "end": 565.4,
+      "narration": "このうち中心になる四つ、工程、品質、安全、原価を言い換えると、予定どおり進んでいるか、決めた品質になっているか、事故を防げているか、費用が収まっているかです。一つを優先すると別が崩れるので、調整が要ります。工期が遅れそうなら人や機械を増やすのか、費用が膨らむならどこを見直すのか、という相談が出てきます。",
+      "caption": "工程、品質、安全、原価を同時に見る",
+      "visual": {
+        "kind": "points",
+        "heading": "四つの管理",
+        "items": [
+          "工程",
+          "品質",
+          "安全",
+          "原価"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c03-mismatch",
+      "start": 565.4,
+      "end": 588.2,
+      "narration": "図面と現場の条件が違うと分かったら、受注者は発注者の監督の担当にすぐ知らせて確認を求めます。調査のうえで図面を直すかどうかを決めるのは、発注者の側です。自分で勝手に図面を直して進めてはいけません。確認の結果が出るまで、どの作業を止め、どれを進めるかも相談します。",
+      "caption": "食い違いは知らせて、一緒に確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "図面と現場が違ったら",
+        "items": [
+          "監督の担当へ知らせる",
+          "一緒に確かめる",
+          "決めるのは発注者"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c03-roles",
+      "start": 588.2,
+      "end": 614.2,
+      "narration": "役割も段階があります。工区や工種を受け持つ担当技術者、現場の技術を管理する主任技術者、契約上で現場を代表する現場代理人、そして監理技術者や所長へと、任される範囲が広がっていきます。1級の施工管理技士を取ると、大きな工事の監理技術者を担えます。監理の監は、監督の監の字です。役職は自動では上がりません。",
+      "caption": "担当から監理技術者や所長へ",
+      "visual": {
+        "kind": "points",
+        "heading": "役職が上がる順の例",
+        "items": [
+          "担当技術者",
+          "主任と現場代理人",
+          "監理技術者と所長"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c03-company",
+      "start": 614.2,
+      "end": 639.9,
+      "narration": "同じ建設会社でも形が違います。工事全体を引き受ける元請は全体をまとめ、専門工事会社は土工や舗装などの分野を受け持ちます。働き方や年収は会社によっても変わります。大きな工事に関わる会社ほど、転勤の範囲が広いこともあります。求人では、次の現場までの間隔と、転勤の範囲を聞いておくと比べやすくなります。",
+      "caption": "元請と専門工事会社で受け持ちが違う",
+      "visual": {
+        "kind": "points",
+        "heading": "元請か専門工事会社か",
+        "items": [
+          "元請は全体をまとめる",
+          "専門会社は分野を受け持つ",
+          "働き方は会社ごと"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-company-types/article.mdx"
+    },
+    {
+      "sceneId": "c03-grow",
+      "start": 639.9,
+      "end": 663,
+      "narration": "良さは、目の前で構造物ができる手応えです。施工の技術を早く深めたい人には合いやすい面があります。一方、忙しい時期の長時間労働が続く現場もあり、会社ごとの確認が欠かせません。造ったものが地図に残り、長く人の暮らしを支える。この手応えを魅力に挙げる人は少なくありません。",
+      "caption": "ものができる手応えと忙しさの両面",
+      "visual": {
+        "kind": "points",
+        "heading": "造る手応え",
+        "items": [
+          "目に見える構造物",
+          "早く専門が深まる",
+          "繁忙期の負担"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 663,
+      "end": 684.9,
+      "narration": "この章の要点は、今ある現場を完成させることに重心がある点です。成果は形になって残ります。ただ、同じ施工管理でも、どの会社のどの現場かで毎日の重さは大きく変わります。会社を選ぶときは、同じ肩書きの言葉だけで比べず、担当する工事と体制を聞いてみてください。",
+      "caption": "現場を完成させることが中心",
+      "visual": {
+        "kind": "points",
+        "heading": "建設会社の重心",
+        "items": [
+          "今の現場を完成させる",
+          "判断の回数が多い",
+          "会社で環境が違う"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 684.9,
+      "end": 697.3,
+      "narration": "続く第4章は、発注者支援です。名前は似ていても、中身は業務の種類でかなり違います。募集の名前ではなく、配置される業務を見るのがこの章の軸です。",
+      "caption": "第4章 発注者支援の仕事",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 発注者支援の仕事",
+        "items": [
+          "支える側の仕事"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-who",
+      "start": 697.3,
+      "end": 718.5,
+      "narration": "仕事を引き受けた会社に雇われ、役所の事務所に通うこともあります。求人を見るときは、雇い主の会社と、実際に働く場所を分けて読むのが出発点です。常駐とは、決まった場所に通って勤務する形のことです。役所の机で働いていても、身分は会社の社員のままです。",
+      "caption": "雇い主と通う場所は別のことがある",
+      "visual": {
+        "kind": "points",
+        "heading": "会社に雇われて支える",
+        "items": [
+          "雇い主は受託した会社",
+          "常駐先は役所のことも",
+          "二つを分けて読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-types",
+      "start": 718.5,
+      "end": 742.5,
+      "narration": "国土交通省は、発注者支援業務などとして九種類を整理しています。積算、工事監督支援、技術審査、用地補償に、河川、ダム、排水機場、道路に関する管理や許認可の支援です。同じ支援という名前でも、書類が中心の業務と、現場の確認が多い業務があります。求人では、どれに当たるかを確かめます。",
+      "caption": "九つの業務、中身はさまざま",
+      "visual": {
+        "kind": "points",
+        "heading": "国が示す九つの業務",
+        "items": [
+          "積算と監督の支援",
+          "技術の審査や用地",
+          "河川と道路の管理支援"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c04-sekisan",
+      "start": 742.5,
+      "end": 768.7,
+      "narration": "積算の支援は、工事費の計算や、設計図や仕様書の確認を手伝う仕事です。数量や単価の扱いを丁寧に追う力が求められます。現場を歩くより、書類と向き合う時間が長くなりやすい業務です。積算とは、材料や人の費用を積み上げて工事の金額を見積もることです。自治体で積算を担当した人の経験は、そのまま活きやすいでしょう。",
+      "caption": "積算支援は工事費と設計書類の確認",
+      "visual": {
+        "kind": "points",
+        "heading": "積算の支援",
+        "items": [
+          "工事費を計算する",
+          "設計書類を確かめる",
+          "机の仕事が中心になりやすい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-kantoku",
+      "start": 768.7,
+      "end": 789.4,
+      "narration": "工事監督の支援は、施工の状況や、できあがった形と寸法、品質を確かめて、発注者の監督を支えます。施工管理で工程や品質を見てきた経験と重なりやすい業務です。確認した内容は、発注者の監督の判断材料になります。現場を知っている人の目が役立ちます。",
+      "caption": "監督支援は施工状況と品質の確認",
+      "visual": {
+        "kind": "points",
+        "heading": "工事監督の支援",
+        "items": [
+          "施工の状況を確かめる",
+          "出来形と品質の確認",
+          "監督業務を支える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-day",
+      "start": 789.4,
+      "end": 813.9,
+      "narration": "支援の一日には、決まった時間割がありません。現場確認が多いのか、書類作りが中心なのかは業務ごとに違います。自分がどの業務に配置されるのかを先に確かめます。とくに工事監督の支援は、施工管理と近い作業が多い仕事です。ただし、作業が似ていても立場が違うので、指示の受け方は確認が必要です。",
+      "caption": "一日の形は配置される業務で決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "一日の形は業務次第",
+        "items": [
+          "現場確認か書類か",
+          "指示の受け方",
+          "相談する相手"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-limit",
+      "start": 813.9,
+      "end": 837.7,
+      "narration": "経験を活かせても、判断できる範囲は別の話です。自分で確かめる事項と、責任者へ報告する事項を分けて聞きます。施工会社への指示や契約の変更まで、自分で決められると思い込まないでください。日々の指示が誰から来るのか、雇い主の上司にどう相談するのかも、あわせて聞いておくと安心です。",
+      "caption": "経験があっても決定まで任されるとは限らない",
+      "visual": {
+        "kind": "points",
+        "heading": "決める範囲は別に確認",
+        "items": [
+          "確かめる事項",
+          "報告と相談の事項",
+          "指示や変更の決定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-rules",
+      "start": 837.7,
+      "end": 862,
+      "narration": "給与や休日、異動は、雇い主の会社の条件です。役所に通っていても公務員と同じ勤務条件になるわけではありません。年度末や災害対応の忙しさも、配属先と時期で変わります。会社が引き受ける契約が更新されたり終わったりすると、勤務地や担当が変わることもあります。配属の続き方も聞いておきます。",
+      "caption": "条件は雇用先と配属先ごと",
+      "visual": {
+        "kind": "points",
+        "heading": "働き方は会社の条件",
+        "items": [
+          "給与と休日は雇用先",
+          "常駐しても公務員でない",
+          "繁忙は時期と場所次第"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-fit",
+      "start": 862,
+      "end": 885.8,
+      "narration": "現場を広く見渡して、適切かどうかを確かめる役割に関心があるなら重なりやすい仕事です。反対に、自分の手で現場を動かして形を残したい気持ちが強いと、物足りなさが出るかもしれません。発注者の側で公共のインフラに長く関わりたい人や、技術の資格で仕事を広げたい人にも向く面があります。",
+      "caption": "確かめる役が合うかを自分に聞く",
+      "visual": {
+        "kind": "points",
+        "heading": "向くかを考える問い",
+        "items": [
+          "俯瞰して確かめたいか",
+          "自分の手で造りたいか",
+          "発注者側で長く関わりたいか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 885.8,
+      "end": 906.8,
+      "narration": "支援の仕事は、発注者の判断を技術で下支えする位置にあります。業務の名前に引きずられず、担当する中身と雇用の条件を一つずつ見る。これが4章の結論です。施工管理を辞めて業界を去るのではなく、経験を持ったまま立ち位置を変える、という見方もできます。",
+      "caption": "中身と雇用条件を一つずつ見る",
+      "visual": {
+        "kind": "points",
+        "heading": "支援の重心",
+        "items": [
+          "発注者の業務を支える",
+          "範囲は契約で決まる",
+          "条件は求人ごと"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 906.8,
+      "end": 918.8,
+      "narration": "第5章では、責任の範囲を比べます。同じ現場でも、誰が何を決められるかは立場で変わります。決める権限と、結果を引き受ける範囲の両方を見ます。",
+      "caption": "第5章 責任の範囲と決定",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 責任と決定の範囲",
+        "items": [
+          "誰が何を決めるか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c05-method",
+      "start": 918.8,
+      "end": 944.8,
+      "narration": "公共工事の標準の契約条項では、仮の足場や土留め、造る手順といった方法は、原則として受注者が自分の責任で決めます。設計図書などに特別な定めがある場合は別です。発注者が図面で指定した仮設や工法は、受注者が自分で選んだものとは責任の置き方が違います。合わなければ、発注者が設計図書の訂正や変更を判断します。",
+      "caption": "造る手段は原則として受注者が決める",
+      "visual": {
+        "kind": "points",
+        "heading": "造り方は受注者が決める",
+        "items": [
+          "仮設や施工方法",
+          "約款と設計図書の定めは例外",
+          "受注者の責任で選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c05-safety",
+      "start": 944.8,
+      "end": 964.4,
+      "narration": "方法を受注者が決め、法律も事業者に安全の義務を課すので、安全の第一次の責任は受注者にあります。現場で人と機械を動かし、危険を予測して防ぐ段取りを組むのは受注者の役目です。だからといって、発注者が無関係になるわけではありません。",
+      "caption": "現場の安全は第一に受注者",
+      "visual": {
+        "kind": "points",
+        "heading": "安全の第一の責任",
+        "items": [
+          "受注者が現場の安全を担う",
+          "方法を決める立場",
+          "事業者の義務"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c05-owner",
+      "start": 964.4,
+      "end": 987.5,
+      "narration": "発注者の役目は、現場で指揮することではありません。安全を損なう条件を付けず、必要な費用と工期を契約に入れ、埋設物などの危険の情報を設計図書で伝えることが中心です。法律にも、安全な作業を損なうおそれのある条件を付けないように配慮する、という注文者向けの定めがあります。",
+      "caption": "発注者は安全の条件を整える",
+      "visual": {
+        "kind": "points",
+        "heading": "発注者に残る三つの条件づくり",
+        "items": [
+          "危ない条件を付けない",
+          "費用と時間を入れる",
+          "危険の情報を伝える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c05-change",
+      "start": 987.5,
+      "end": 1013.5,
+      "narration": "設計の内容を直す場面では、受注者が知らせ、監督の担当が、受注者の立ち会いのもとで調べます。そのうえで訂正や変更を決めるのは発注者です。担当者一人の口約束で決めるものではありません。理由は事実の確認が先だからです。協議の書類の文面だけで急いで返事をすると、後で違うと分かったとき戻すのが難しくなります。",
+      "caption": "図面を直す決定は発注者がする",
+      "visual": {
+        "kind": "points",
+        "heading": "変更を決めるのは発注者",
+        "items": [
+          "受注者は知らせる",
+          "監督の担当が調査",
+          "訂正や変更は発注者"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c05-stop",
+      "start": 1013.5,
+      "end": 1041.1,
+      "narration": "用地が確保できないなど、受注者の責任でない理由で工事が進められないと認められれば、発注者が中止を通知します。止めるかどうかの判断は、発注者が持つ役割です。中止になれば、工期や請負代金の見直しが必要になる場合があります。中止で増えた費用は、必要と認められる範囲で発注者が負担します。金額と工期は、双方で協議して詰めます。",
+      "caption": "一時中止の判断は発注者が持つ",
+      "visual": {
+        "kind": "points",
+        "heading": "工事を止める判断",
+        "items": [
+          "用地や天災などで施工不能",
+          "発注者が中止を通知",
+          "受注者だけでは決めない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-contractor-consultation/article.mdx"
+    },
+    {
+      "sceneId": "c05-inspect",
+      "start": 1041.1,
+      "end": 1060.2,
+      "narration": "発注者の側でも役割が分かれます。監督は途中で契約どおりかを確かめ、検査は完了を確認します。国の地方整備局の要領では、原則として別の職員が受け持ちます。監督は日常の確認、検査はより独立性の高い確認、と記事は区別しています。",
+      "caption": "監督と検査は役割が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "監督と検査は別の役割",
+        "items": [
+          "監督は途中を確かめる",
+          "検査は完了を確認",
+          "原則は別の職員"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "sceneId": "c05-contractor",
+      "start": 1060.2,
+      "end": 1085.4,
+      "narration": "受注者の側は、決まった条件の中で完成させる重さがあります。工程が遅れれば影響は広がり、受注者の側の事情で費用が膨らめば、会社の負担になります。役職が上がるほど、背負う範囲も大きくなります。請け負った金額と期限の中で、事故を出さず、決められた品質で引き渡す。これが受注者の果たすべき責任です。",
+      "caption": "受注者は条件内で完成させる重さ",
+      "visual": {
+        "kind": "points",
+        "heading": "受注者が背負うもの",
+        "items": [
+          "期限と品質",
+          "安全と費用",
+          "役職で範囲が広がる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c05-support",
+      "start": 1085.4,
+      "end": 1107.5,
+      "narration": "支援の立場は、確かめて報告し、判断の材料をそろえる役割が中心です。どこまで任されるかは、仕様書と募集要項で変わります。発注者の決定権がそのまま渡るわけではありません。確認の結果を正確に記録し、気づいた点を早く伝えることが、支援の仕事の信頼につながります。",
+      "caption": "支援は確かめて材料をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "支援の人の立ち位置",
+        "items": [
+          "確かめて報告する",
+          "発注者の決定を支える",
+          "範囲は仕様書で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c05-weight",
+      "start": 1107.5,
+      "end": 1129.2,
+      "narration": "三つの重さは比べ方が違います。発注者は事業が住民にとって妥当かを問われ、受注者は一つの工事の仕上がりを問われ、支援は材料の確かさを問われます。どれが重いかは人によって感じ方が違います。自分がどの重さなら続けられるかを、具体的な場面で想像してください。",
+      "caption": "事業の妥当性、工事の完成、材料の確かさ",
+      "visual": {
+        "kind": "points",
+        "heading": "重さの種類が違う",
+        "items": [
+          "事業全体が妥当か",
+          "一つの工事を仕上げる",
+          "判断を支える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1129.2,
+      "end": 1148.7,
+      "narration": "立場を選ぶ時は、何を決めたいか、何の結果を引き受けたいかを考えてみてください。権限が大きいほど楽、という単純な話ではありません。分からないときは、今の仕事で、誰の承認が必要だったかを一つ思い出すと、立場の違いが見えてきます。",
+      "caption": "何を決め、何を引き受けたいか",
+      "visual": {
+        "kind": "points",
+        "heading": "決定と責任の見方",
+        "items": [
+          "決める権限",
+          "果たす義務",
+          "確かめる範囲"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1148.7,
+      "end": 1162.6,
+      "narration": "第6章のテーマは、手元に残る力と資格です。何年か働いたあと、何を説明できるようになるでしょうか。次に働く場所を選ぶとき、この力をどう説明するかも一緒に考えます。",
+      "caption": "第6章 身につく力と資格",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 身につく力と資格",
+        "items": [
+          "何が残るか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c06-public-skill",
+      "start": 1162.6,
+      "end": 1180.3,
+      "narration": "公務員では、事業全体を見渡す経験、関係者の合意をまとめる力、予算や制度の知識が身につきやすくなります。民間では得にくい経験です。退職後に発注者支援や建設コンサルタントへ移るときの強みになることもあります。",
+      "caption": "公務員は全体を見る力と調整力",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員で身につく力",
+        "items": [
+          "事業全体を見渡す",
+          "合意をまとめる",
+          "予算と制度の知識"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c06-con-skill",
+      "start": 1180.3,
+      "end": 1202.2,
+      "narration": "建設会社では、段取りを組む力、現場の条件を見て判断する力、品質や原価の勘所が鍛えられます。図面を読み、完成した形まで見届ける経験が積み重なります。現場で起きやすい問題を体で知っていることは、発注者の側に移ったときにも、設計や監督を見る目として活きます。",
+      "caption": "建設会社は段取りと現場の判断",
+      "visual": {
+        "kind": "points",
+        "heading": "建設会社で身につく力",
+        "items": [
+          "段取りを組む",
+          "現場で判断する",
+          "品質と原価の勘所"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c06-support-skill",
+      "start": 1202.2,
+      "end": 1226.2,
+      "narration": "支援では、施工の状況を確かめる目や、積算と設計の書類を読む力、役所の手続きへの理解が活きます。ただし伸びる中身は、配置される業務の種類に左右されます。1級土木などの資格や実務経験は、業務ごとの配置の条件を確かめる材料にもなります。資格があれば全部担当できるわけではありません。",
+      "caption": "支援は確かめる力、伸び方は業務次第",
+      "visual": {
+        "kind": "points",
+        "heading": "支援で伸びやすい力",
+        "items": [
+          "施工を確かめる目",
+          "書類と積算の読み方",
+          "発注者の手続きの理解"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c06-first",
+      "start": 1226.2,
+      "end": 1246.2,
+      "narration": "資格の話に移ります。一級土木施工管理技士は、大きな下請を伴う元請工事に置く監理技術者になれます。二級で担えるのは主任技術者までです。会社にとって配置の意味を持つ資格です。どこまでの現場を任せられるかが、級で変わると考えてください。",
+      "caption": "一級は監理技術者になれる",
+      "visual": {
+        "kind": "points",
+        "heading": "一級土木の制度上の意味",
+        "items": [
+          "大きな元請工事の監理技術者",
+          "二級は主任技術者まで",
+          "現場を任せる根拠"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-market-value/article.mdx"
+    },
+    {
+      "sceneId": "c06-keishin",
+      "start": 1246.2,
+      "end": 1267.4,
+      "narration": "公共工事の入札に参加する会社は、経営事項審査という審査を受けます。抱える技術者の資格が点数になり、一級は二級より高く数えられます。会社が有資格者を求める理由の一つです。会社にとって、資格を持つ技術者の人数は、入札に参加するうえでの力の一部です。",
+      "caption": "一級は会社の審査の点にもなる",
+      "visual": {
+        "kind": "points",
+        "heading": "会社の審査にも数えられる",
+        "items": [
+          "公共工事の経営事項審査",
+          "技術者の資格が点になる",
+          "一級は二級より高い"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-market-value/article.mdx"
+    },
+    {
+      "sceneId": "c06-public-license",
+      "start": 1267.4,
+      "end": 1290.5,
+      "narration": "公務員では、一級土木は全国一律の必須資格ではありません。それでも工事の監督や検査の担当には、施工計画や品質を受注者と同じ枠組みで理解できる点で役立ちます。手当の扱いは団体ごとです。取るかどうかは、今の仕事の質と今後の選択肢に、学習の時間を使う価値があるかで考えます。",
+      "caption": "公務員では必須ではないが役立つ",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員にとっての一級",
+        "items": [
+          "全国一律の必須ではない",
+          "監督と検査で役立つ",
+          "手当などは団体ごと"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/public-servant-merit/article.mdx"
+    },
+    {
+      "sceneId": "c06-experience",
+      "start": 1290.5,
+      "end": 1315.9,
+      "narration": "令和8年度の受検の手引では、発注者として工事の施工を指導し監督した経験も、実務経験の例に挙げられています。勤めた年数がそのまま数えられるわけではないので、条件は手引で確かめます。対象となる工事の種類や従事した内容、期間、証明者による証明が必要です。申し込む前に、担当した工事ごとに整理します。",
+      "caption": "監督経験も条件を満たせば実務経験に",
+      "visual": {
+        "kind": "points",
+        "heading": "監督の経験も対象になり得る",
+        "items": [
+          "発注者として指導監督",
+          "対象工事や期間の条件",
+          "手引で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/public-servant-merit/article.mdx"
+    },
+    {
+      "sceneId": "c06-consultant",
+      "start": 1315.9,
+      "end": 1339,
+      "narration": "建設コンサルタントへ移る場合は、成果が書類になります。設計計算の基礎、報告書を書く力、基準の条文を読み分ける力は、移る前から少しずつ補うと楽になります。技術士などの資格を目指す道もあります。ただし受験には実務の年数などの条件があり、数年の計画で考えるのが現実的です。",
+      "caption": "設計側では計算と文書の力が要る",
+      "visual": {
+        "kind": "points",
+        "heading": "設計側へ移るなら別の力",
+        "items": [
+          "設計計算の基礎",
+          "報告書を書く力",
+          "基準類の読み方"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-consultant-transition/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1339,
+      "end": 1361.6,
+      "narration": "三つの違いを一言で言えば、全体を見る力、現場を動かす力、確かめて支える力です。資格はその力に役割を与えるもので、経験の代わりにはなりません。どれを伸ばしたいかで、選ぶ場所は変わります。経験を記録して、担当した工種、規模、立場、判断の中身を手元に残してください。",
+      "caption": "資格は経験の代わりにはならない",
+      "visual": {
+        "kind": "points",
+        "heading": "残る力の違い",
+        "items": [
+          "全体を見る力",
+          "現場を動かす力",
+          "確かめて支える力"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1361.6,
+      "end": 1372,
+      "narration": "第7章は、給与と働き方です。数字は、何を集めたものかと一緒に読みます。平均だけを比べると、条件の違いが見えなくなります。",
+      "caption": "第7章 給与と働き方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 給与と働き方",
+        "items": [
+          "数字の読み方"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c07-limit",
+      "start": 1372,
+      "end": 1392.5,
+      "narration": "先に限界を伝えます。この動画では、三つの立場の年収を直接並べた公的な数字を持っていません。役職別や会社規模別の平均も限られています。優劣の結論は数字から出しません。ですから、ここからは全体の傾向と、自分で確かめる読み方を分けて話します。",
+      "caption": "三つの立場を直接比べる数字は示さない",
+      "visual": {
+        "kind": "points",
+        "heading": "三つの立場を直接比べる数字は示さない",
+        "items": [
+          "役職や会社規模の公的平均は限られる",
+          "立場ごとの数字は出さない",
+          "全体の傾向として読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c07-stat",
+      "start": 1392.5,
+      "end": 1418.7,
+      "narration": "厚生労働省の令和7年賃金構造基本統計調査からの計算では、土木技術者の平均年収は約625万円、最も高い55歳から59歳で約735万円です。立場を分けない数字です。月々の給与を12か月分にして、年間の賞与を足した考え方の数字です。会社や地域、仕事の内容で差が大きく、あなたの額を約束するものではありません。",
+      "caption": "土木技術者平均 約625万円（令和7年調査）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "土木技術者の年収（令和7年調査）",
+        "sheetTitle": "土木技術者の年収（令和7年調査）",
+        "rows": [
+          {
+            "label": "全体の平均",
+            "value": "約625万円"
+          },
+          {
+            "label": "55〜59歳",
+            "value": "約735万円"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c07-role",
+      "start": 1418.7,
+      "end": 1440.4,
+      "narration": "民間では、担う責任の範囲と勤める会社で水準が動きます。元請か専門工事会社か、公共工事か民間工事かでも違います。勤務先による差は、役職や年齢の差と同じくらい大きいことがあります。会社が受ける工事の規模や利益率は、社員に配れるお金の大きさにも関わります。",
+      "caption": "民間は役職と会社の違いが効く",
+      "visual": {
+        "kind": "points",
+        "heading": "役職と会社で動く",
+        "items": [
+          "責任の範囲が広がる",
+          "元請か専門会社か",
+          "公共か民間か"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c07-table",
+      "start": 1440.4,
+      "end": 1462.1,
+      "narration": "公務員は、給料表という一覧で月給が決まります。級は係員や係長といった職務の段階で、号給は同じ段階の中の細かい刻みです。表は自治体ごとに条例で定められます。同じ年数の人でも、どの級のどの号給かで月給は変わります。まず自分の位置を二つの座標で確かめます。",
+      "caption": "級と号給の二つで位置が決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員は給料表で読む",
+        "items": [
+          "級は職務の段階",
+          "号給は年ごとの刻み",
+          "条例で団体ごとに決まる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c07-tokyo",
+      "start": 1462.1,
+      "end": 1483.8,
+      "narration": "読み方の例です。2026年9月22日に確認した東京都の行政職の給料表では、1級の1号給が月19万6400円、36号給が月25万300円です。他の自治体には当てはまりません。1号給と36号給を比べると、同じ級の中で少しずつ積み上がっていく形が見えます。",
+      "caption": "東京都の例 1級1号給は月19万6400円",
+      "visual": {
+        "kind": "sheet",
+        "heading": "東京都の行政職給料表（2026年9月確認）",
+        "sheetTitle": "東京都の行政職給料表（2026年9月確認）",
+        "rows": [
+          {
+            "label": "1級1号給",
+            "value": "月19万6400円"
+          },
+          {
+            "label": "1級36号給",
+            "value": "月25万300円"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c07-grade",
+      "start": 1483.8,
+      "end": 1515.2,
+      "narration": "同じ36号給でも、2級は月29万7900円、3級は月33万800円です。これは給料表の月額で、年収ではありません。号給が一つ進むと月に平均千数百円ほどです。一方、同じ番号の号給で比べると、級が一つ違うだけで月に数万円の差があります。これは昇任した直後に増える額ではありません。級は役職の段階なので、昇任できるかどうかが、長い目で見た月給の伸びを大きく左右します。",
+      "caption": "級が違うと月額の差が大きい",
+      "visual": {
+        "kind": "sheet",
+        "heading": "同じ36号給でも（東京都の例）",
+        "sheetTitle": "同じ36号給でも（東京都の例）",
+        "rows": [
+          {
+            "label": "2級",
+            "value": "月29万7900円"
+          },
+          {
+            "label": "3級",
+            "value": "月33万800円"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c07-promotion",
+      "start": 1515.2,
+      "end": 1537.1,
+      "narration": "号給は、勤務成績が標準ならほぼ毎年上がります。級が上がる昇任は、在職年数に加えて選考や評価、そしてポストの空きにも左右されます。安定して上がるのは主に号給の話です。資格は昇任の評価の一つになる自治体もありますが、持てば自動的に上がる制度ではありません。",
+      "caption": "昇任は年数だけで決まらない",
+      "visual": {
+        "kind": "points",
+        "heading": "昇給と昇任は別",
+        "items": [
+          "号給はほぼ毎年上がる",
+          "級は選考とポスト次第",
+          "年数だけでは上がらない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c07-add",
+      "start": 1537.1,
+      "end": 1558.1,
+      "narration": "公務員と民間を比べるときは、月額だけでは足りません。期末手当や勤勉手当という賞与、扶養、住居、地域などの手当、退職手当まで範囲をそろえて、同じ条件で並べます。地域手当は勤務地で支給の割合が違うので、同じ給料表でも実際の受け取る額に差が出ます。",
+      "caption": "賞与、手当、退職手当までそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "比べる範囲をそろえる",
+        "items": [
+          "賞与",
+          "扶養や住居や地域の手当",
+          "退職手当"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c07-overtime",
+      "start": 1558.1,
+      "end": 1578.6,
+      "narration": "働き方では、2024年4月から建設業にも時間外労働の上限が適用されました。原則は月45時間、年360時間です。特別な事情の扱いもあるので、実態は会社ごとに確かめます。上限を守る体制を組める会社と、実態が追いつかない会社に分かれています。",
+      "caption": "建設業の残業は原則月45時間・年360時間",
+      "visual": {
+        "kind": "points",
+        "heading": "残業の上限（建設業）",
+        "items": [
+          "2024年4月から適用",
+          "原則は月45時間",
+          "年360時間"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-job-reality/article.mdx"
+    },
+    {
+      "sceneId": "c07-life",
+      "start": 1578.6,
+      "end": 1600.3,
+      "narration": "年収の欄の横に、暮らしの欄も作ってください。転勤や異動の範囲、休日の取りやすさ、災害時と年度末の対応です。時間あたりで見ると印象が変わることもあります。公務員でも、必ず定時で帰れるとは言えません。民間でも、休日や残業の状況は会社ごとに大きく違います。",
+      "caption": "転勤、休日、繁忙の対応も比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "暮らしの条件も並べる",
+        "items": [
+          "転勤と異動の範囲",
+          "休日の取りやすさ",
+          "災害や年度末の対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1600.3,
+      "end": 1618.7,
+      "narration": "要するに、数字には出どころと年度があり、含む範囲も違います。平均の一言で決めず、自分が受け取る条件と、働く時間をそろえてから比べましょう。分からない項目は、想像で埋めないで、応募先や募集要項で確かめると安全です。",
+      "caption": "出どころと範囲をそろえて比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "数字の扱い方",
+        "items": [
+          "出どころと年度を見る",
+          "何を含むかそろえる",
+          "条件とセットで読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1618.7,
+      "end": 1631.1,
+      "narration": "いよいよ第8章、立場を移るときの確認です。勢いで動く前に、順番を決めておきます。立場を変える前に、今の困りごとの正体を分けることから始めます。",
+      "caption": "第8章 移るときに確かめること",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 移る前に確かめること",
+        "items": [
+          "順番で確認する"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c08-health",
+      "start": 1631.1,
+      "end": 1664.1,
+      "narration": "最初に見るのは、健康と違法な状態の有無です。眠れない日が続く、度を越した残業や賃金の未払い、ハラスメントがあるなら、進路の比較より先に身を守ります。厚生労働省の総合労働相談コーナーは無料で相談できます。相談は予約が要らず、労働の悩み全般を面談や電話で受け付けています。公務員には、人事の担当や人事委員会などの別の窓口があります。ひとりで抱え込まず、急いで判断しないことが大切です。",
+      "caption": "健康や違法状態があれば先に相談",
+      "visual": {
+        "kind": "points",
+        "heading": "最初は心身と違法の有無",
+        "items": [
+          "眠れないほどの不調",
+          "度を越した残業や未払い",
+          "まず相談窓口へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c08-change",
+      "start": 1664.1,
+      "end": 1690.7,
+      "narration": "次に、不満が今の場所で変えられるかを分けます。部署や上司、繁忙の時期なら、異動や相談で変わる可能性があります。仕組みそのものが合わないなら、移る検討に意味が出ます。公務員の場合、辞めると、続くはずだった昇給の積み上げを手放すことになります。給料表で今の位置と先の見込みを書き出すと、重みが具体的になります。",
+      "caption": "環境の不満か、仕組みの不満か",
+      "visual": {
+        "kind": "points",
+        "heading": "変えられる不満か",
+        "items": [
+          "部署や上司の問題",
+          "仕組みそのものの問題",
+          "異動の相談は試したか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c08-to-public",
+      "start": 1690.7,
+      "end": 1714.3,
+      "narration": "建設会社から公務員を目指すなら、社会人経験者採用という入口があります。年齢や職務経験の条件、試験の中身は自治体ごとに違うので、志望先の募集要項を早めに読みます。経験者の区分で何を課すかは、教養、専門、論文、面接など、自治体ごとに違います。受験案内で筆記の有無を先に見ます。",
+      "caption": "公務員へは経験者採用の要項を確認",
+      "visual": {
+        "kind": "points",
+        "heading": "建設会社から公務員へ",
+        "items": [
+          "社会人経験者の採用",
+          "年齢と経験の条件",
+          "試験の中身は団体ごと"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant/article.mdx"
+    },
+    {
+      "sceneId": "c08-recruit",
+      "start": 1714.3,
+      "end": 1738.6,
+      "narration": "参考に、サイトが各都道府県の公表資料を集計した令和7年度の大卒程度の土木職は、受験者1998人、最終合格者1167人です。経験者の採用は含まず、未公表の県などもある目安です。単純に割ると約1.7倍です。ただし県や日程で大きく違うので、志望先の実施状況は年度ごとに確かめてください。",
+      "caption": "令和7年度の集計（大卒程度・目安）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "都道府県の土木職（大卒程度・令和7年度）",
+        "sheetTitle": "都道府県の土木職（大卒程度・令和7年度）",
+        "rows": [
+          {
+            "label": "受験者",
+            "value": "1998人"
+          },
+          {
+            "label": "最終合格者",
+            "value": "1167人"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c08-to-company",
+      "start": 1738.6,
+      "end": 1759.6,
+      "narration": "公務員から建設会社へ移る場合は、入ってすぐ担える役割と、必要な資格を確かめます。施工管理の経験が浅いときの育て方も、会社ごとに聞いておきたい点です。手当込みの条件や、固定残業代が含まれるかどうかも、今の条件と同じ欄に並べると違いが分かります。",
+      "caption": "入社後の役割と育成を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "公務員から建設会社へ",
+        "items": [
+          "担える役割と資格",
+          "会社規模と業態",
+          "求人の条件を並べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "c08-to-support",
+      "start": 1759.6,
+      "end": 1780.4,
+      "narration": "支援へ移るなら、雇い主と常駐先、担当する業務、指示を受ける流れ、繁忙期の体制を質問します。答えがもらえない項目は、未確認として残しておきます。研修や、仕事を確認してもらえる相手がいるかも聞きます。未経験の業務があるなら、とくに大事な点です。",
+      "caption": "支援の求人は範囲と指示の流れを聞く",
+      "visual": {
+        "kind": "points",
+        "heading": "支援へ移るときの質問",
+        "items": [
+          "雇い主と常駐先",
+          "担当範囲と指示の流れ",
+          "繁忙と配属の続き方"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c08-compare",
+      "start": 1780.4,
+      "end": 1802.3,
+      "narration": "いまの残業代や出張手当を含んだ年収と、提示された額の計算条件をそろえて比べます。条件が分からないまま金額だけを並べると、判断を誤りやすくなります。金額と一緒に、勤務地、休日、担当する仕事を並べると、条件のどこが良くなり、どこを手放すのかが見えてきます。",
+      "caption": "提示額は条件をそろえて比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ物差しで比べる",
+        "items": [
+          "手当込みの年収",
+          "提示額の計算条件",
+          "未確認の欄を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 1802.3,
+      "end": 1822.6,
+      "narration": "移る前の順番は、身を守る、変えられるかを分ける、行き先の条件を確かめる、です。どれも、辞める、続けるのどちらを選ぶ場合にも役立ちます。この順番を飛ばすと、移った先でも同じ壁にぶつかることがあります。急がずに、一つずつ確かめてください。",
+      "caption": "身を守り、分けて、確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "順番を守る",
+        "items": [
+          "身を守る",
+          "変えられるか分ける",
+          "条件を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1822.6,
+      "end": 1830.4,
+      "narration": "第9章は、比べた結果を自分の基準に変える方法です。人の正解ではなく、自分の問いを持ちます。",
+      "caption": "第9章 自分の基準の作り方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 自分の基準の作り方",
+        "items": [
+          "何を大事にするか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c09-stock",
+      "start": 1830.4,
+      "end": 1851.6,
+      "narration": "最初に、これまでの経験を書き出します。肩書きではなく、担当した仕事と自分で手を動かした範囲です。どの場面で力が出たかも一緒に添えると、向きが見えてきます。たとえば、住民との調整、写真の整理、数量の計算など、得意だと感じた作業を具体的に並べます。",
+      "caption": "肩書きでなく担当した中身を書く",
+      "visual": {
+        "kind": "points",
+        "heading": "経験を書き出す",
+        "items": [
+          "担当した仕事",
+          "自分で手を動かした範囲",
+          "好きだった場面"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c09-axis1",
+      "start": 1851.6,
+      "end": 1873.3,
+      "narration": "一つ目の問いは、施設を長く見守りたいか、造る瞬間に立ち会いたいかです。前者は発注者寄り、後者は施工管理寄りの傾向がありますが、決めつけではありません。施設を預かり続けることに意味を感じるのか、完成の瞬間の達成感が力になるのか、思い出の場面で考えます。",
+      "caption": "見守りたいか、造りたいか",
+      "visual": {
+        "kind": "points",
+        "heading": "見守るか、立ち会うか",
+        "items": [
+          "施設を長く見守りたい",
+          "造る瞬間に立ち会いたい",
+          "答えは一つでない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c09-axis2",
+      "start": 1873.3,
+      "end": 1894.8,
+      "narration": "二つ目は、説明や調整を楽しめるか、技術の検討に集中したいかです。調整に手応えがあるなら公務員、検討を深めたいなら建設コンサルタントが候補になります。ここは性格の良し悪しではありません。どの時間が長くても苦にならないか、という自分の感覚を確かめます。",
+      "caption": "調整と技術検討のどちらに向くか",
+      "visual": {
+        "kind": "points",
+        "heading": "調整か技術検討か",
+        "items": [
+          "説明や調整を楽しめる",
+          "技術の検討に集中",
+          "向きの目安"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c09-axis3",
+      "start": 1894.8,
+      "end": 1915.1,
+      "narration": "三つ目は、給与の見通しやすさと上がる幅のどちらを重く見るかです。公務員は給料表で先が見えやすい反面、上限も見えやすい仕組みです。民間は会社や役職で振れ幅が大きくなります。四つ目は、異動で幅広く経験したいか、一つの分野を深めたいかです。",
+      "caption": "三つ目は給与の見通し、四つ目は幅か深さ",
+      "visual": {
+        "kind": "points",
+        "heading": "給与の見通しと、幅か深さか",
+        "items": [
+          "三つ目 給与の見通しやすさ",
+          "三つ目 上がる幅の大きさ",
+          "四つ目 幅か深さか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c09-must",
+      "start": 1915.1,
+      "end": 1937.7,
+      "narration": "四つの問いの答えが出たら、譲れない条件を三つに絞ります。架空の例なら、夜間対応の回数、勤務地の範囲、監督の仕事をすること、のように具体的に書きます。分からない欄は想像で埋めず、未確認と書きます。受験案内や説明会、面談で聞き、いつまでに調べるかも決めておきます。",
+      "caption": "譲れない条件を三つ具体的に書く",
+      "visual": {
+        "kind": "points",
+        "heading": "譲れない条件を三つ",
+        "items": [
+          "例: 夜間対応の回数",
+          "例: 勤務地の範囲",
+          "例: 監督の仕事をする"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-quit-public-engineer/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap",
+      "start": 1937.7,
+      "end": 1957.2,
+      "narration": "基準の材料は、自分の経験と四つの問い、譲れない条件です。転職する、今の場所に残る、どちらの結論でも、理由を自分の言葉で言える状態を目指します。書いたものは半年後に見直してください。経験が増えれば、答えが変わることもあります。",
+      "caption": "理由を自分の言葉で言える状態へ",
+      "visual": {
+        "kind": "points",
+        "heading": "基準は自分のもの",
+        "items": [
+          "経験を書く",
+          "四つの問いに答える",
+          "譲れない三つ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 1957.2,
+      "end": 1970.1,
+      "narration": "最後の第10章は、通しの確認です。問いのあとに少し間を置くので、自分の言葉で答えてください。声に出して答えると、理解できていないところが分かります。",
+      "caption": "第10章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "六つの問い"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 1970.1,
+      "end": 1980.6,
+      "narration": "第一問。公共工事を頼む役所と、引き受けて造る会社。それぞれの立場を何と呼ぶでしょうか。",
+      "caption": "第一問 頼む側と引き受ける側の呼び名",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "公共工事を頼む側",
+          "引き受ける側",
+          "それぞれの呼び名"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a1",
+      "start": 1980.6,
+      "end": 1987.4,
+      "narration": "頼む側が発注者、引き受ける側が受注者です。あやふやなら第1章に戻ってください。",
+      "caption": "答え 発注者と受注者",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "頼む側は発注者",
+          "造る側は受注者"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 1987.4,
+      "end": 1999.3,
+      "narration": "第二問。仮の足場や土留め、造る手順といった方法は、原則として発注者と受注者のどちらが決めるでしょうか。",
+      "caption": "第二問 造る方法は誰が決める",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "仮の足場や土留め",
+          "造る手順",
+          "原則は誰が決める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a2",
+      "start": 1999.3,
+      "end": 2007.3,
+      "narration": "原則は受注者です。ただし、設計図書などに特別な定めがある場合は別です。第5章で聞き直せます。",
+      "caption": "答え 原則は受注者",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "原則は受注者",
+          "特別な定めは例外"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/owner-safety-responsibility/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 2007.3,
+      "end": 2017.8,
+      "narration": "第三問。役所に通って働く発注者支援の社員は、公務員でしょうか。雇い主はどこでしょうか。",
+      "caption": "第三問 支援の社員の雇い主",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "役所に常駐する支援の社員",
+          "身分は公務員か",
+          "雇い主は誰"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a3",
+      "start": 2017.8,
+      "end": 2024.3,
+      "narration": "公務員ではありません。雇い主は仕事を引き受けた会社です。第4章の内容です。",
+      "caption": "答え 雇い主は受託した会社",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "公務員ではない",
+          "雇い主は受託した会社"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-hatchu-shien/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 2024.3,
+      "end": 2034.1,
+      "narration": "第四問。大きな下請を伴う元請工事に置く、一級で担える役割の名前は何でしょうか。",
+      "caption": "第四問 一級で担える役割",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "一級で担える役割",
+          "二級との違い",
+          "大きな元請工事"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-market-value/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a4",
+      "start": 2034.1,
+      "end": 2040.9,
+      "narration": "監理技術者です。二級で担えるのは主任技術者までです。第6章を見直してください。",
+      "caption": "答え 監理技術者",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "監理技術者",
+          "二級は主任技術者まで"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-market-value/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 2040.9,
+      "end": 2050,
+      "narration": "第五問。給料表の級と号給のうち、職務の段階を表すのはどちらでしょうか。",
+      "caption": "第五問 級と号給の違い",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5",
+        "items": [
+          "給料表の級",
+          "号給",
+          "どちらが職務の段階"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a5",
+      "start": 2050,
+      "end": 2057.2,
+      "narration": "級です。号給は同じ段階の中の刻みで、昇給と昇任は分けて考えます。第7章の内容です。",
+      "caption": "答え 段階は級、刻みは号給",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "items": [
+          "職務の段階は級",
+          "号給は段階内の刻み"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-engineer-salary-table/article.mdx"
+    },
+    {
+      "sceneId": "c10-q6",
+      "start": 2057.2,
+      "end": 2068,
+      "narration": "第六問。約625万円という土木技術者の平均年収は、三つの立場の優劣を決める数字でしょうか。",
+      "caption": "第六問 平均年収は優劣を決めるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い6",
+        "items": [
+          "土木技術者の平均年収",
+          "三つの立場の比較に使えるか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c10-a6",
+      "start": 2068,
+      "end": 2076,
+      "narration": "決められません。立場を分けていない全体の数字だからです。条件をそろえて比べることが必要です。",
+      "caption": "答え 立場を分けない数字では決められない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え6",
+        "items": [
+          "決められない",
+          "立場を分けない統計"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-salary-by-role/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2076,
+      "end": 2096.3,
+      "narration": "次の行動は一つです。第9章の問いの答えを、紙に一行ずつ書いてみてください。発注者の立場から仕事と試験と待遇を比べた記事は、概要欄のリンクから読めます。比べたうえで、今の場所に残る判断も立派な選択です。仕事の中身を知って選んでください。",
+      "caption": "問いの答えを書き、詳しい比較は概要欄の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "四つの問いの答えを書く",
+          "比較の記事は概要欄"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-public-servant-or-private/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
+}

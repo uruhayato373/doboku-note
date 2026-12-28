@@ -1,3 +1,4 @@
+import { adGuard } from '@/config/ad-guard';
 import type { CSSProperties, ReactNode } from 'react';
 import { READING_CONTAINER } from '@/components/layout/container';
 import { EYEBROW } from '@/components/ui/Eyebrow/Eyebrow';
@@ -19,13 +20,13 @@ export const toolChoiceClass = (selected: boolean) =>
 export const TOOL_LABEL = EYEBROW.label;
 
 /** ツールの本体の外枠（読みやすい幅＋上下の余白） */
-export function ToolLayout({ children }: { readonly children: ReactNode }) {
-  return <div className={`${READING_CONTAINER} py-8 sm:py-10`}>{children}</div>;
+export function ToolLayout({ children, className = '' }: { readonly children: ReactNode; readonly className?: string }) {
+  return <div className={`${READING_CONTAINER} py-8 sm:py-10 ${className}`}>{children}</div>;
 }
 
 /** 入力・結果の枠。2 枚目からは spaced で上に余白 */
 export function ToolPanel({ children, spaced = false, className = '' }: { readonly children: ReactNode; readonly spaced?: boolean; readonly className?: string }) {
-  return <div className={`card-surface-section p-5 sm:p-6${spaced ? ' mt-4' : ''} ${className}`}>{children}</div>;
+  return <div className={`${adGuard('tool')} card-surface-section p-5 sm:p-6${spaced ? ' mt-4' : ''} ${className}`}>{children}</div>;
 }
 
 /** 入力欄 1 つ（ラベル＋入力＋補足）。入力は children に TOOL_INPUT で渡す */

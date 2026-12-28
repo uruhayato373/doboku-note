@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "packId": "cd-shoujou-rekka-miwake",
+  "exam": "concrete-diagnostician",
+  "title": "コンクリート診断士｜症状から劣化の原因を見分ける",
+  "audience": "コンクリート診断士を受ける人と、劣化の名前は覚えたが症状と結び付かない人",
+  "pain": "劣化の名前は覚えたのに、さび汁や剥離を見ても原因の候補と調査が出てこない",
+  "promise": "さび汁・白い析出物・浮きと剥離・表面のはがれから候補を挙げ、裏づける調査と判定の仕方を説明できる",
+  "intent": "diagnosis",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-investigation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-assessment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "cd-marugoto-pack",
+    "campaign": "cd-shoujou-rekka-miwake"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 34,
+    "titleCandidates": [
+      "コンクリート診断士｜症状から劣化の原因を見分ける",
+      "コンクリート診断士｜さび汁・剥離・白い析出物から劣化の原因を見分ける",
+      "コンクリート診断士 劣化の症状の見分け方｜中性化・塩害・アルカリシリカ反応・凍害・化学的侵食"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "名前から覚えると逆引きできない理由"
+      },
+      {
+        "at": "0:44",
+        "title": "第1章 症状から入る考え方",
+        "body": "症状、候補、調査、判定の順番"
+      },
+      {
+        "at": "2:52",
+        "title": "第2章 さび汁・浮き・剥離",
+        "body": "中性化と塩害を見分ける調査"
+      },
+      {
+        "at": "9:13",
+        "title": "第3章 網目のひび割れとゲル",
+        "body": "アルカリシリカ反応の裏づけ"
+      },
+      {
+        "at": "13:19",
+        "title": "第4章 表面のはがれ・ポップアウト",
+        "body": "凍害の外観と調査"
+      },
+      {
+        "at": "16:28",
+        "title": "第5章 溶ける・崩れる症状",
+        "body": "化学的侵食の二系統と深さ"
+      },
+      {
+        "at": "20:06",
+        "title": "第6章 すり減りと疲労",
+        "body": "使われ方による劣化"
+      },
+      {
+        "at": "23:23",
+        "title": "第7章 劣化が重なるとき",
+        "body": "主因と促す要因の分け方"
+      },
+      {
+        "at": "25:42",
+        "title": "第8章 判定と劣化の段階",
+        "body": "四つの段階と対策の要否"
+      },
+      {
+        "at": "29:14",
+        "title": "第9章 記述式の型",
+        "body": "症状から対策を理由でつなぐ"
+      },
+      {
+        "at": "31:13",
+        "title": "第10章 通しの確認と次の一歩",
+        "body": "五つの問いと次の行動"
+      }
+    ],
+    "free": [
+      "症状から候補を挙げる順番",
+      "裏づける調査と判定の考え方",
+      "記述式の書き方の型",
+      "五つの確認の問い"
+    ],
+    "paid": [
+      "完成した模範答案",
+      "択一演習の問題と解説の全体"
+    ],
+    "beforeScript": [
+      "判定の数値は適用する示方書の本文で照合する"
+    ]
+  }
+}

@@ -42,8 +42,7 @@
   <line x1="20" y1="140" x2="380" y2="140" stroke="#e8f0fe" stroke-width="1"/>
 
   <!-- 行2 -->
-  <text class="t-old" x="24" y="170">土砂災害警戒情報</text>
-  <line x1="120" y1="166" x2="160" y2="166" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="130" y1="166" x2="160" y2="166" stroke="#8a8a8a" stroke-width="1.5" marker-end="url(#arrow)"/>
   <rect class="chip4" x="200" y="154" width="58" height="22" rx="11"/>
   <text class="t-chip4" x="229" y="169" text-anchor="middle">レベル4</text>
   <text class="t-new" x="268" y="170" font-size="11">土砂災害警戒情報</text>
@@ -76,4 +75,5 @@
   <!-- まとめ・出典 -->
   <text class="t-sub" x="200" y="462" text-anchor="middle" font-size="12" fill="#1a3a5c" font-weight="bold">情報名を見れば取るべき行動が分かる</text>
   <text class="t-sub" x="200" y="489" text-anchor="middle">出典：気象庁「新たな防災気象情報」（令和8年〜）</text>
+  <text class="t-old" x="24" y="170" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">土砂災害警戒情報</text>
 </svg>

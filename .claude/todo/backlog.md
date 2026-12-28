@@ -68,12 +68,6 @@
 
 ## 🔴 高 — 重要度が高い
 
-### [DN-1563] 学習の入口・検索・一覧の画像・教材・続きから学ぶを全ページで統一する
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-27]
-
-運営者の指示書（端末内）に沿い、トップの検索入力・意味で決める一覧の画像・教材の資格と部門の表示・目的別の入口・前回の続き・記事末の次の1件を全件に実装し、全ページの画面と検査で確かめる。完了は develop 向け PR と前後の画面の報告まで。本番昇格・公開R2の差替え・外部媒体・AdSense の設定は個別の承認を待つ。
-
-起票の例外: 運営者が2026-12-27に全件の実装を直接指示した
 
 
 ### [DN-1561] X の1日2本（1/23〜3/31・136本）を1週間分ずつ予約する
@@ -384,6 +378,93 @@
 **観測（2026-12-25）**　架空の添削見本と、自習・単発・月額の選び方を出品文の改訂案に入れた。出品への反映は承認待ち
 
 ## 🟡 中 — 重要度が中くらい
+
+### [DN-1569] Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める
+タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-27] [期日:2027-01-05]
+
+長尺14本のうち4本は、Codex の画像生成の利用上限（2027-01-03 8:56 に解除）で止まっている。解除後に、下の原稿の修正を入れて画像を作り、保管（stock）まで進める。予約・承認はしない。
+
+状態（2026-12-27）
+- concrete-engineer/ce-haigou-tekeisan-tooshi: 画面確認で不合格（場面22 water-limit・場面63 total-check）。原稿の修正は未コミット（入れると完成動画が原稿より古くなり check-content-registry の R12 で止まる）。内容QAは修正後の原稿で PASS を記録済み。作る画像は3枚
+- concrete-diagnostician/cd-hibiware-mitame: 画面確認で不合格（場面48 c05-pitfall の矢印のラベル「原因」）。原稿の修正は未コミット（同じ理由）。作る画像は1枚、内容QAからやり直す
+- pe-first-stage/pe1-kiso-keisan-matome: 内容QAは PASS（原稿はコミット済み）。作る画像は3枚（c05-newton・c03-table・c03-end）
+- civil-construction-1/c1-kouzou-suiri-kiso: 内容QAは PASS。作る画像は1枚（c03-title）
+
+入れる修正（storyboard.json の該当場面）
+- ce-haigou water-limit の visual: {"kind":"sheet","heading":"水の量の見方","sheetTitle":"水の量の見方","rows":[{"label":"土木の上限の目安","value":"175kg程度"},{"label":"建築の上限の目安","value":"185kg程度"},{"label":"今回の条件","value":"165kg"}],"art":{"type":"sheet"}}
+- ce-haigou total-check の visual: {"kind":"sheet","heading":"前後の合計","sheetTitle":"前後の合計","rows":[{"label":"示方配合の合計","value":"2266kg"},{"label":"現場配合の合計","value":"2266kg"},{"label":"合わないとき","value":"引き忘れか足し忘れ"}],"art":{"type":"sheet"}}
+- ce-haigou q1-wait の items の2つ目を「割るか掛けるか」にする。q1-wait・q2-wait・q3-wait の場面に "thinkSec": 5 を足す（visual の外・sourceRef と同じ階層）
+- cd-hibiware c05-pitfall の visual: {"kind":"sheet","heading":"取り違え","sheetTitle":"取り違え","rows":[{"label":"誤った見方","value":"ひびが原因"},{"label":"調べ直し","value":"内部の腐食を調べる"}],"art":{"type":"sheet"}}
+
+手順
+1. worktree を作り、本体の .tmp/media・.tmp/video-render・.tmp/video-script の4本分を写す（生成済みの画像と監査の記録が入っている）
+2. 上の修正を入れる（ce-haigou の修正後の storyboard の控えは本体の .tmp/longform-14-pending/ にもある。無ければ上の値で入れる）
+3. Workflow video-factory を { stock: true, packs: 4本 } で流す。止まったら video-factory.md「角度・方位・断面の図」の段のとおり、図を表に変える
+4. 採用された表紙を drive-vault-sync の --verify --deep --cloud --commit で照合し、npm run video-factory -- commit --pack を4本
+5. PR（base develop）
+
+完了の条件: npm run stock に4本が保管で出る。npm run video-factory -- gate --pack <作品> --stock が4本とも ok。
+
+**観測（2026-12-27）**　pe1-kiso-keisan-matome が images-exhausted と出るのは、Codex の上限のエラーで生成の回数を使い切ったため（図の誤りではない）。解除後は npm run video-factory -- plan --pack pe-first-stage/pe1-kiso-keisan-matome --retry c05-newton,c03-table,c03-end で回数を戻してから流す。ce-haigou と c1-kouzou も同じ表示なら、未生成の場面を --retry で戻す
+
+**観測（2026-12-28）**　2026-12-28 運営者決定: 上限の解除後、同じ流れで話し手の立場の表記も4本そろえ、保管で止める（予約済み・公開済みは変えない）。(1) civil-construction-1/owner-shinro-hikaku: 場面 stance の語りの2文目を「運営者は、自治体の土木職として発注者の側で仕事をしてきました。建設会社や支援会社の勤務経験はありません。」、caption を「発注者の側の経験から、上下は決めない」、items の1つ目を「発注者の側で仕事」。場面 c02-title の語りの「話し手が以前いた立場の仕事です。」を「話し手が経験してきた立場の仕事です。」。script.md の同じ文と7行目の注記もそろえる。cover-design.json の authority を「発注者の目で解説」。(2) owner-zumen-yomikata: authority を「発注者の目で解説」。(3) c1-ichiji-doko-soumatome と c1-kouzou-suiri-kiso: authority を「総監が解説」。作り直す画像は最大6枚。(1)は内容QAから、ほかは表紙の生成からやり直し、gate --stock まで通す。原稿を先に直すと R12 で止まるので、解除の前には変えない
+
+**観測（2026-12-28）**　2026-12-28: 発注者の実務の長尺6本（civil-construction-1/owner-kensa-zenbu・owner-henkou-seisan・owner-sekisan-nagare・owner-saigai-satei・owner-shashin-dekigata・owner-ichinen）の台本ができた。内容QAは3周目で6本とも BLOCK 0。その後に軽い指摘の文を直したので採点は記録していない（工程の最初のQAで採点し直す）。上限の解除後は、画像待ちの4本と表記の直しを先に済ませてから、この6本を plan から進め、保管で止める。storyboard の imageDesign は plan の前に入れる。画像が多いので上限に注意し、尽きたら続きは解除後にする
+
+
+
+
+### [DN-1567] 長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-27]
+
+要約: 長尺動画の台本づくり（2026-12-27）で、書き手と内容QAがサイト記事の誤り・食い違いの疑いを6件見つけた。一次資料で確かめ、誤りなら直す。台本ではどれも使っていない。
+
+起点（どれも未確認の疑い）:
+- content/site/concrete-diagnostician/textbook-variation/article.mdx: 「せん断は主引張応力方向に沿う斜めひび割れ」。ひび割れは主引張応力と直交する向きに入るので、逆の可能性
+- content/site/civil-construction-1/textbook-concrete-placement/article.mdx:100: 「離れた複数の打込み口から同時に打ち始め」。civil-practice/concrete-placement-order は複数方向からの合流を避けるとしていて食い違う
+- content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx: 令和3年度 I-3-2 を「三次関数の積分と三点の関数値の関係」と説明。r03-basic の解説は2点ガウス求積
+- content/site/pe-first-stage/r05-basic/article.mdx の ExamPoint: 多数決が単一の要素より信頼度を高めると条件なしで書いている（部品の信頼度が0.5より高い場合に限る）
+- content/site/civil-construction-1/guide-hydraulics-basics/article.mdx: 問題A No.5 を「土木一般」と書く。guide-structural-mechanics-basics は「工学基礎 No.1〜5」
+- content/site/pe-comprehensive-management/r07-primary/article.mdx の28問の解説: 警戒レベル5を「既に災害発生」と書く。公式の定義と照合する
+
+同じ調査で、暑中の打込み温度の上限（35度と38度）、気泡間隔係数（250μm以下と200〜250μm以下）、筆記の合格率の言い方（1〜2割とおおむね1割未満）、全産業の平均給与（約460万円と478万円）が記事どうしで違うことも分かった。基準の出どころが違うだけのものは直さず、出どころを書き足すかを判断する。
+
+完了条件: 6件それぞれについて、一次資料（示方書・公式の正答と解説・気象庁や内閣府の定義）で確かめた結果を残し、誤りは直して refresh-indexes を通す。
+
+**観測（2026-12-27）**　保管中の長尺10本（未予約）に、内容QAと画面確認で合否に影響しない指摘が残る。予約の前に直すか見送るかを決める（直すと画像・音声・内容QA・画面確認のやり直し）。ce-uchikomi c02-slump: スランプ21cmの許容差に高性能AE減水剤・呼び強度27以上の前後2.0cmの例外が無い／ce-haigou: other-conds が混和材・混和剤を語りで言わない、density-units の誤りの列が語りと食い違って見える／cem-takuitsu: c08-law・c04-employ の画面と語りの語の不一致、c06-rate に掛ける数が無い／pe-fugoukaku: c03-winter・c05-full の画面の項目が語りに無い／pe1: c04-inverse-ex ほか3場面は画面だけで計算を追えない、c03-table-ex が r08-basic I-2-5 と同じ形／c1-kouzou: c02-resolve ほかに角度と単位が無い／cd-hibiware c04-flow: 内側が膨らむ場合の根拠が出典に無い／cd-shoujou: 凍結を凍害にそろえる／develop 済みの as-keisan・ce-uchikomi の youtube.json に固定タグ「答案の書き方」が残る（直すと画面確認の記録が外れる）、cem-5kanri の説明文に元の題名の引用が残る
+
+
+### [DN-1566] Kindle 未提出 19 冊の表紙を作り、目視して採用する
+タグ: [領域:商品] [時期:2026-12] [種類:制作] [起票:2026-12-27]
+
+- 状況: Kindle の未提出 19 冊（i-03・i-04・i-11〜i-17・i-19〜i-24・j-12〜j-15）に、採用済みの表紙が無い。`content/kindle/books/<id>/cover.json` の `pop` に制作指示は記入済みで、`adoptedImage` が無い（2026-12-27 に 19 冊とも確認）。
+- やること: 1 冊ずつ `npm run kindle-pop-cover -- --id <id>` で候補を作り、文字を台帳と照合して目視し、`--adopt <id> --candidate <png> --review "<確かめたこと>"` で採用を記録する。
+- 時期: 次の KDP 提出の前。生成は枚数を使うので、着手の前に運営者へ確認する。
+- 関係: 分冊を続けるかの判断は DN-1392、Select 登録と重複の照合は DN-1435。続けないと決めた本の表紙は作らない。
+- 完了条件: 出すと決めた本の `cover.json` すべてに `adoptedImage` があり、採用した画像を目視した記録が残っている。
+
+起票の例外: 運営者が 2026-12-27 に起票を直接指示した
+
+
+### [DN-1565] ツール 3 ページの note 導線を決め、audit-sns-landing-cta:ci を通す
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-27]
+
+**起点**: 2026-12-27 に `npm run audit-sns-landing-cta:ci` が develop でも不合格（DN-1563 の前から）。`/tools/gyoumu-worksheet`・`/tools/study-plan`・`/tools/trench-legal-check` に note の静的ブロックが無い。溝掘削は実務のツールで、実務の記事は同じ検査で対象外になっている。学習計画は複数の資格を選ぶ画面で、1 つの教材に固定できない。
+
+**やること**: ページの用途に合う教材があれば共通の部品で置く。合う教材が無いページは、理由を付けて検査の対象外にする。
+
+**完了条件**: `npm run audit-sns-landing-cta:ci` が exit 0。
+
+
+### [DN-1564] 基準書の章の本文に残る印刷用の文字と長音の化けを取り除く
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-27]
+
+**起点**: 2026-12-27 の全ページ目視（DN-1563）。`content/site/standards-articles/` を数えた結果: 組版ファイル名（.indd）10 章・（白　紙）39 章・（本文なし）4 章・頁番号だけの行 16 章・長音「ー」がハイフンの行 35 章 426 行（主に北海道）。章の区切りの前後で題名の後半が本文の先頭に残る章（近畿 必携 15-1・33-1・8-2、東北 参考資料 39-1・44-1・45-1）と、題名と先頭の表がずれる章（国交省 施工管理基準 9-3・9-5・9-9）もある。
+
+**やること**: 原本のページ画像と照合し、原本に無い文字だけを変換側（`scripts/build/build-standard-articles.mjs` と原典の `standards-library`）で除く。長音は原本の字形を見てから決める。
+
+**完了条件**: 上の 5 種類の件数が 0 か、原本どおりと確認した章の一覧になり、`npm run check-standards-data` と `npm run check-standards-library` が exit 0。
+
 
 
 
@@ -1991,6 +2072,8 @@ Phase 3の評価を戦略SSOTへ反映し、資格拡張の可否を確定した
 **観測（2026-12-25）**　チャネル別の実測表と、SNSの下書き案を用意した。投稿は承認待ち
 
 **観測（2026-12-25）**　2026-12-25 投稿が承認されたが、下書き3組は文案だけで動画が無いので出せない。動画パックの制作へ回すかを先に決める（合格発表の1本は1/8より前だけ意味がある）
+
+**観測（2026-12-27）**　作る作業と予約の作業を全チャネルで分けた。通常動画の企画から日付と棚の本数を外し、出す日は週次の保管と予約で決める。枠と週の上限と指標の実測での見直しは残る
 
 
 ### [DN-1413] ココナラ C12 プレミアムの週枠（weeklyCapacity 1）を、受注が 2〜3 件出たら見直す

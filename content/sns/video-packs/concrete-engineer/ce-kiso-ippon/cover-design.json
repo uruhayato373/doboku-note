@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-engineer",
+      "headline": [
+        "コンクリ技士",
+        "基礎を1本で",
+        "材料から劣化まで"
+      ],
+      "accentLine": 1,
+      "subtitle": "理由でつなげて通す",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-engineer/ce-kiso-ippon/work/cover-pop.754b9ebc.png",
+        "sha256": "754b9ebccb59300e0276aae63701ec4196aa058a9826bf184b096b881eaa8bdd",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "8d4b6f2cd63840b7f4844b4b8e1e31e3807f134117c4b3371fb389a9e47271f8"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-diagnosis",
+      "headline": [
+        "ひび割れの原因",
+        "見た目から",
+        "絞る"
+      ],
+      "accentLine": 1,
+      "subtitle": "向き・位置・時期で見る",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/cover-pop.58b7d8ab.png",
+        "sha256": "58b7d8aba6ec020a1271a43b613ad78b2fc2d367a6f81a8aa01e60ea4550071e",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "2ce26aadfa4371a8221ed2a2642d9426e930fe4ad266ba9e4f5a9ed9ed17a219"
+      }
+    }
+  }
+}

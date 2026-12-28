@@ -75,6 +75,19 @@
       }
     },
     {
+      "id": "pe1-kiso-keisan-matome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-first-stage/pe1-kiso-keisan-matome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-27",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "c7d3b6fe8b5cd6eaa3620bd84465d660820689aeb137b0b2197a9722a76897be"
+      }
+    },
+    {
       "id": "pe1-kiso-newton-hou",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-first-stage/pe1-kiso-newton-hou",

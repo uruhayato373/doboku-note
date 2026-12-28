@@ -30,7 +30,7 @@ export default function RelatedTextbooks({ currentMeta, categoryArticles }: Rela
       <ul className="space-y-2">
         {entries.map((doc) => (
           <li key={doc.slug}>
-            <ArticleThumbRow href={getPublicDocPath(doc.slug)} title={doc.title} caption={doc.description} image={getCardImage(doc.category ? { slug: doc.slug, category: doc.category } : { slug: doc.slug })} />
+            <ArticleThumbRow href={getPublicDocPath(doc.slug)} title={doc.title} caption={doc.description} image={getCardImage(doc)} />
           </li>
         ))}
       </ul>

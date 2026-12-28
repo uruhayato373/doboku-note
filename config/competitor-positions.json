@@ -581,6 +581,22 @@
             "content/coconala/出品計画_技術士_2026-11.md"
           ],
           "probes": []
+        },
+        {
+          "id": "cm-long-lecture",
+          "stage": "択一・記述",
+          "text": "5 つの管理の通しの説明と、択一の出題履歴を、長い動画で全部見せる",
+          "why": "択一・口頭・トレードオフの動画はすでにある。1 つの工事で 5 つの管理を通す説明と、全年度の出題を数えた結果は、自社の教材の蓄積から出せる",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site",
+            "note"
+          ],
+          "evidence": [
+            "docs/marketing/04a_YouTube競合分析_技術士総監_2026-06.md"
+          ],
+          "probes": []
         }
       ],
       "limits": [
@@ -1250,6 +1266,21 @@
           ],
           "evidence": [],
           "probes": []
+        },
+        {
+          "id": "ce-kiso-long",
+          "stage": "学習",
+          "text": "材料・配合・施工・劣化を、理由からつなげて通しで説明する長い講義",
+          "why": "総まとめと一問一答は先行者が再生を集めている。暗記の列挙ではなく「なぜそうなるか」でつなぐ講義が効くかを確かめる",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
+          ],
+          "probes": []
         }
       ],
       "limits": [
@@ -1339,6 +1370,21 @@
               "max": 1
             }
           ]
+        },
+        {
+          "id": "cd-symptom-video",
+          "stage": "学習",
+          "text": "ひび割れと変状の見た目から、劣化の原因を絞る手順を長い動画で見せる",
+          "why": "一問一答の動画は先行者がほぼ押さえている。症状から原因へたどる手順は、択一と記述の両方の土台になる",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
+          ],
+          "probes": []
         }
       ],
       "limits": [
@@ -1835,7 +1881,8 @@
           "channels": [
             "youtube",
             "note",
-            "site"
+            "site",
+            "instagram"
           ],
           "evidence": [
             "docs/reviews/competitors/2026-11_試験の外.md"

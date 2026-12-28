@@ -29,6 +29,7 @@ import { voicevoxCredit } from '../lib/voicevox-credit.mjs';
 import { buildYoutubeFunnelDescription, reviseYoutubeFunnelDescription } from '../lib/youtube-funnel-description.mjs';
 import { loadVideoState, saveVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { isCompilationPack } from '../lib/video-compilation.mjs';
 import { authorityNotice } from '../lib/youtube-authority-notice.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
@@ -332,19 +333,18 @@ function clock(sec: number) {
   return h ? `${h}:${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}` : `${m}:${String(r).padStart(2, '0')}`;
 }
 
-/** 総まとめの概要欄チャプター（0:00 始まり）。章の区切り画面 cNN-title の実尺の開始時刻から作る */
+/** 総まとめの概要欄チャプター（0:00 始まり）。章の区切り画面 cNN-title の字幕（第N章 題）と、実尺の開始時刻から作る */
 function compilationChapters(dir: string, rendered: any) {
-  const spec = readJsonAt(join(dir, 'compilation.json'));
-  const titles = spec.parts.flatMap((part: any) => part.chapters.map((c: any) => c.title));
+  const captions = readJsonAt(join(dir, 'storyboard.json')).scenes
+    .filter((scene: any) => /^c\d{2}-title$/.test(scene.sceneId)).map((scene: any) => scene.caption);
   const starts: Array<[number, string]> = [];
   let t = 0;
   for (const scene of rendered.scenes) {
-    const m = /^c(\d{2})-title$/.exec(scene.sceneId);
-    if (m) starts.push([t, `第${Number(m[1])}章 ${titles[Number(m[1]) - 1]}`]);
+    if (/^c\d{2}-title$/.test(scene.sceneId)) starts.push([t, captions[starts.length]]);
     if (typeof scene.actualSec !== 'number') throw new Error(`${scene.sceneId}: 実尺がない（音声付きで描画してから）`);
     t += scene.actualSec;
   }
-  if (starts.length !== titles.length) throw new Error(`章の区切り画面の数（${starts.length}）が章の数（${titles.length}）と違う`);
+  if (!starts.length || starts.length !== captions.length) throw new Error(`章の区切り画面の数（${starts.length}）が章の数（${captions.length}）と違う`);
   // YouTube のチャプターは 0:00 始まり・各10秒以上でないと表示されない。冒頭が10秒未満なら第1章を 0:00 にする
   if (starts[0][0] < 10) starts[0][0] = 0; else starts.unshift([0, 'はじめに']);
   starts.forEach(([at], i) => {
@@ -355,13 +355,13 @@ function compilationChapters(dir: string, rendered: any) {
 }
 
 function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existing: any) {
-  const compilation = existsSync(join(dir, 'compilation.json'));
+  const compilation = isCompilationPack(dir);
   const artifact = assertMedia(manifest.packId, compilation ? 3600 : 1200);
   const credit = voicevoxCredit(artifact.rendered.speaker);
   const exam = examMeta(manifest.exam);
   const link = cta(manifest);
-  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定 と重なるため）
-  const heading = manifest.title.startsWith(`${exam.label} `) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
+  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定、【測量士補】測量士補｜計算問題 と重なるため）
+  const heading = [' ', '｜'].some((sep) => manifest.title.startsWith(`${exam.label}${sep}`)) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
   const title = `【${exam.label}】${heading}`;
   if (title.length > 100) throw new Error(`${manifest.packId}: YouTube title が100字超`);
   const description = buildYoutubeFunnelDescription({
@@ -375,8 +375,9 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
     hashtags: exam.hashtags,
   });
   const intentTags: Record<string, string[]> = {
-    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '答案の書き方'],
-    diagnosis: ['施工経験記述', '答案診断'], roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
+    // 区分は資格と題材をまたぐ（howto は計算・科目選び、diagnosis は診断士の劣化にも付く）。特定の題材の語を固定で付けない
+    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '試験対策'],
+    roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
   };
   return {
     schemaVersion: 1,

@@ -17,5 +17,19 @@
     "想定工事 完成答案集",
     "7工事×5管理の記入例"
   ],
-  "brand": "doboku-note"
+  "brand": "doboku-note",
+  "pop": {
+    "exam": "civil-construction-1",
+    "kicker": "1級土木施工管理技士 第2次検定",
+    "title": "施工経験記述",
+    "titleSub": "道路・トンネル維持編",
+    "badge": [
+      "7工事",
+      "完成答案"
+    ],
+    "redBand": "5管理すべての記入例",
+    "navyBand": "品質・安全・工程・施工計画・環境",
+    "scene": "片側を規制して道路を補修し、奥に点検中のトンネルが見える現場",
+    "reference": "scripts/kindle-dist/c-05.jpg"
+  }
 }

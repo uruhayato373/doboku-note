@@ -39,7 +39,7 @@
       <polygon points="0,0 8,3 0,6" fill="#8a8a8a"/>
     </marker>
   </defs>
-  <text class="t-label" x="200" y="80" text-anchor="middle">第28条が保障する3権</text>
+  <text class="t-label" x="200" y="80" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">第28条が保障する3権</text>
 
   <!-- ======= カード1：団結権 ======= -->
   <rect class="box-brand" x="18" y="88" width="364" height="98" rx="8"/>

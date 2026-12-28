@@ -36,6 +36,8 @@ import AdSlot from '@/components/ads/AdSlot';
 import QualificationBridge from '@/components/ui/QualificationBridge/QualificationBridge';
 import { shouldShowQualificationBridge } from '@/config/qualification-bridge';
 import ExamStepBridge from '@/components/ui/ExamStepBridge/ExamStepBridge';
+import PrimaryNext from '@/components/ui/PrimaryNext/PrimaryNext';
+import { resolvePrimaryNext } from '@/lib/primary-next';
 import NextInSeries from '@/components/ui/NextInSeries/NextInSeries';
 import ExamTopicBridge from '@/components/ui/ExamTopicBridge/ExamTopicBridge';
 import { resolveExamTopicQuestion } from '@/lib/exam-topic-bridge';
@@ -125,7 +127,10 @@ export default function ArticleFooter({
   // 同じ記事が「次に読む」と関連記事の先頭に 2 度並んでいた（2026-11-26・2級の採点ガイドの「令和8年度 二次の解答例」）
   const series = showSeries ? resolveArticleSeriesNav(category, slugStr, categoryArticles, seriesOwnGroup) : null;
   const nextStepDocs = showNextStep ? resolveNextSteps(category!, categoryArticles, slugStr).flatMap((s) => (s.doc ? [s.doc.slug] : [])) : [];
-  const relatedExclude = new Set([...shownSlugs, ...[series?.prev?.slug, series?.next?.slug].filter((s): s is string => Boolean(s)), ...nextStepDocs]);
+  // 記事末で 1 件だけ強調する次の学習先。前後の記事・関連記事では同じ記事を重ねない
+  const primary = resolvePrimaryNext(meta, categoryArticles, seriesOwnGroup, (slug) => relatedArticles.find((d) => d.slug === slug));
+  const primaryNext = 'next' in primary ? primary.next : null;
+  const relatedExclude = new Set([...(primaryNext?.doc ? [primaryNext.doc.slug] : []), ...shownSlugs, ...[series?.prev?.slug, series?.next?.slug].filter((s): s is string => Boolean(s)), ...nextStepDocs]);
   const endBanner = endBannerAd ? (
     <ProgramSplitBanner
       alternate={endBannerAd.alternate}
@@ -147,11 +152,16 @@ export default function ArticleFooter({
 
   return (
     <>
-      {slugStr && <ExamYearNav currentSlug={slugStr} categoryArticles={categoryArticles} />}
+      {primaryNext && (
+        <div className="mt-8">
+          <PrimaryNext next={primaryNext} />
+        </div>
+      )}
+      {slugStr && <ExamYearNav currentSlug={slugStr} categoryArticles={categoryArticles} omit={primaryNext?.doc?.slug} />}
       {/* 前の記事・次に読む 1 本（資格ページと同じ並び＝category-curriculum.json）。教科書・過去問は上の前後ナビが担う */}
       {showSeries && (
         <div className="mt-8">
-          <NextInSeries category={category} currentSlug={slugStr} categoryArticles={categoryArticles} ownGroup={seriesOwnGroup} />
+          <NextInSeries category={category} currentSlug={slugStr} categoryArticles={categoryArticles} ownGroup={seriesOwnGroup} omit={primaryNext?.doc?.slug} />
         </div>
       )}
       {lawPage && <LawPageSections data={lawPage} />}
@@ -334,7 +344,7 @@ export default function ArticleFooter({
           要点記事の行き止まりを解消し、カテゴリ hub の sec-* アンカー（直前期 note CTA と同居）へ送る。 */}
       {showNextStep && category && (
         <div className="mt-8">
-          <NextStepNav category={category} docs={categoryArticles} currentSlug={slugStr} />
+          <NextStepNav category={category} docs={categoryArticles} currentSlug={slugStr} omit={primaryNext?.doc?.slug} />
         </div>
       )}
 

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-red-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-engineer",
+      "headline": [
+        "コンクリ技士",
+        "配合計算を",
+        "最後まで手で解く"
+      ],
+      "accentLine": 2,
+      "subtitle": "条件の読み取りから現場配合まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/cover-pop.5453305c.png",
+        "sha256": "5453305c7904c180ce170c8cdc2e023e69300095740063face813bb4c68d78fc",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "55a02f208e38eda9c00df98f3ee6ea253e4e6df1aedb2c80f4fa614d4d17353e"
+      }
+    }
+  }
+}

@@ -6,6 +6,6 @@
   <circle cx="24" cy="88" r="6" fill="none" stroke="#222" stroke-width="1.4"/>
   <circle cx="48" cy="88" r="6" fill="none" stroke="#222" stroke-width="1.4"/>
   <path d="M65 75 Q280 70 470 30" fill="none" stroke="#222" stroke-width="1.6"/>
-  <text x="270" y="60" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222">150 m, 5 B管</text>
+  <text x="270" y="60" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">150 m, 5 B管</text>
   <text x="480" y="22" font-family="sans-serif" font-size="13" fill="#222">▽筒先</text>
 </svg>

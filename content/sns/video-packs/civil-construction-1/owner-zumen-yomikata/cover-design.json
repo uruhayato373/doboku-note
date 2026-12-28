@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "土木図面の",
+        "読み方"
+      ],
+      "accentLine": 1,
+      "subtitle": "平面・縦断・横断を測点でつなぐ",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "元発注者が解説"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-zumen-yomikata/work/cover-pop.6c1bd2d9.png",
+        "sha256": "6c1bd2d9478dc3bd3c5658db179c18cf17fa2027af0bd48a48d36e182e892c95",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "f8b8ba6631b023c93f5de80a448d135f239e379d8145f6a839856ecd04148031"
+      }
+    }
+  }
+}

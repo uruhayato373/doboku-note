@@ -13,6 +13,7 @@ import { join } from 'node:path';
 import {
   checkAll,
   checkUtmUrls,
+  flowOnlyText,
   hasVerbatimOverlap,
   internalRefsOnScreen,
   loadConfig,
@@ -23,6 +24,14 @@ test('B21: 画面に出る文字の内部の参照名を拾い、出典の名前
   assert.deepEqual(internalRefsOnScreen(scene('出典：文部科学省 合否決定基準（video-pack.json の sourceRefs）')), ['出典：文部科学省 合否決定基準（video-pack.json の sourceRefs）']);
   assert.deepEqual(internalRefsOnScreen(scene('出典：文部科学省 令和8年度技術士試験合否決定基準')), []);
   assert.deepEqual(internalRefsOnScreen({}), []);
+});
+
+test('B22: 図の語が flow にしか無い場面を拾う（2026-12-27）', () => {
+  assert.equal(flowOnlyText({ visual: { kind: 'figure', flow: ['容積 L', '×密度', '質量 kg'], items: [] } }), true);
+  assert.equal(flowOnlyText({ visual: { kind: 'points', flow: ['a', 'b'], items: ['語'] } }), false);
+  assert.equal(flowOnlyText({ visual: { kind: 'sheet', flow: ['a'], rows: [{ label: '項目', value: '値' }] } }), false);
+  assert.equal(flowOnlyText({ visual: { kind: 'points', items: [] } }), false);
+  assert.equal(flowOnlyText({}), false);
 });
 import { assembleCompilation } from '../scripts/lib/video-compilation.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
@@ -141,6 +150,31 @@ test('state の schemaVersion 違いは FAIL（T01）', () => {
   const state = { ...stateOf(join(FIXTURES, 'valid')), schemaVersion: 99 };
   const r = checkAll(join(FIXTURES, 'valid'), { config, state });
   assert.ok(codesOf(r).has('T01'));
+});
+
+test('総まとめ: つなぐ元の無い台本は outline.format で 20〜60 分の範囲を使い、書かなければ通常動画の上限で止まる', () => {
+  const root = mkdtempSync(join(tmpdir(), 'vc-compilation-new-'));
+  try {
+    cpSync(join(FIXTURES, 'valid'), root, { recursive: true });
+    const dir = join(root, 'content', 'sns', 'video-packs', 'civil-construction-1', 'demo-keiken-overview');
+    const board = JSON.parse(readFileSync(join(dir, 'storyboard.json'), 'utf8'));
+    board.scenes.at(-1).end = 1800;
+    writeFileSync(join(dir, 'storyboard.json'), JSON.stringify(board));
+    const manifest = JSON.parse(readFileSync(join(dir, 'video-pack.json'), 'utf8'));
+    const codes = (outline) => {
+      writeFileSync(join(dir, 'video-pack.json'), JSON.stringify({ ...manifest, outline }));
+      return codesOf(checkAll(root, { config, state: stateOf(root) }));
+    };
+    assert.ok(codes({ format: 'kanban-survey' }).has('B05'));
+    const native = codes({ format: 'compilation' });
+    assert.ok(!native.has('B05'));
+    assert.ok(!native.has('K01'));
+    board.scenes.at(-1).end = 600;
+    writeFileSync(join(dir, 'storyboard.json'), JSON.stringify(board));
+    assert.ok(codes({ format: 'compilation' }).has('B05'));
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });
 
 test('総まとめ: 再組み立てと一致すれば K 系なし、ずれは K02、未承認の元パックは K01', () => {

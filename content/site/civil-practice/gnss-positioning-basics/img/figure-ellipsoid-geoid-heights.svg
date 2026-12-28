@@ -44,7 +44,7 @@
   <text class="m" x="240" y="338" text-anchor="end">ジオイド高</text>
   <text class="n" x="314" y="238">h　58.40m</text>
   <text class="m" x="314" y="254">楕円体高</text>
-  <text class="m" x="314" y="268">受信機が</text>
+  <text class="m" x="314" y="268" paint-order="stroke" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">受信機が</text>
   <text class="m" x="314" y="282">出す値</text>
   <rect class="sf" x="20" y="424" width="360" height="68" rx="6"/>
   <rect x="32" y="436" width="12" height="12" fill="#e8f0fe" stroke="#2e6da4"/>

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-red-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "assistant-surveyor",
+      "headline": [
+        "測量士補",
+        "計算問題を",
+        "手計算で通す"
+      ],
+      "accentLine": 2,
+      "subtitle": "関数表の読み方から",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "測量士が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/assistant-surveyor/as-keisan-tekeisan-tooshi/work/cover-pop.d633b1dd.png",
+        "sha256": "d633b1dd43b9a8d2b67f43af97109e7a6402ec765ffdcf3d4f274f3ec375402d",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "7a348239d5387e8f23739d7951ddba201c68efb3be4fb75fd58994117ba4736a"
+      }
+    }
+  }
+}

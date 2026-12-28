@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-zumen-yomikata",
+  "exam": "civil-construction-1",
+  "title": "土木図面の読み方｜若手が最初に覚える見方",
+  "audience": "入社・入庁から3年目くらいまでで、図面を渡されてどこから読めばよいか戸惑っている人",
+  "pain": "図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない",
+  "promise": "平面図・縦断図・横断図を測点でつなぎ、構造図や数量と照らす順番が分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/reading-civil-drawings/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/design-consultant-supervision/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/works-file-index-for-basis/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/cad-3d-model-visualization/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/rebar-diameter-change-calculation-drawing-check/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/reading-civil-drawings/article.mdx",
+    "campaign": "owner-zumen-yomikata"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 25,
+    "titleCandidates": [
+      "土木図面の読み方｜若手が最初に覚える見方",
+      "土木図面の読み方入門｜平面図・縦断図・横断図を測点でつなぐ",
+      "図面はどこから読む？｜平面図・縦断図・横断図と配筋図の照らし方"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "図面は1枚ずつ読まず、測点でつなぐ"
+      },
+      {
+        "at": "0:45",
+        "title": "図面の種類と見る順番",
+        "body": "位置図から三つの図、構造図へ"
+      },
+      {
+        "at": "2:45",
+        "title": "平面図で分かること・分からないこと",
+        "body": "起点と終点、曲線の記号、測点"
+      },
+      {
+        "at": "5:49",
+        "title": "縦断図の読み方",
+        "body": "地盤と計画の高さ、勾配、基準面"
+      },
+      {
+        "at": "8:50",
+        "title": "横断図の読み方",
+        "body": "幅の構成、切土と盛土、断面積"
+      },
+      {
+        "at": "11:56",
+        "title": "三つの図を測点でつなぐ",
+        "body": "突き合わせの五点"
+      },
+      {
+        "at": "15:09",
+        "title": "構造図・配筋図と数量を照らす",
+        "body": "版と位置、鉄筋の径と間隔、数量"
+      },
+      {
+        "at": "18:47",
+        "title": "図面と現場が食い違ったとき",
+        "body": "読み違いを除き、種類を分けて通知する"
+      },
+      {
+        "at": "21:45",
+        "title": "通しの確認と次の行動",
+        "body": "四つの問いと、次の一歩"
+      }
+    ],
+    "free": [
+      "三つの図を測点でつなぐ順番",
+      "突き合わせの五点と食い違いの確かめ方",
+      "通しの確認の四つの問い"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "国の基準・約款の版が変わっていないかを、元記事の更新で確かめる"
+    ]
+  }
+}
