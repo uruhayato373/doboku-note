@@ -4154,7 +4154,7 @@
       "work": "owner-zumen-yomikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-zumen-yomikata/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-001",
@@ -4253,7 +4253,42 @@
         "contentSha256": "a6cb9ae6ae8b8578d62072559f830debef0b991abe5686bb9fa53d0071f8c15d"
       },
       "times": {
-        "rendered": "2026-12-28T23:03:32.774Z"
+        "rendered": "2026-12-28T23:03:32.774Z",
+        "uploaded": "2026-12-28T23:09:44.126Z",
+        "scheduled": "2026-12-28T23:09:53.734Z"
+      },
+      "delivery": {
+        "inputSha256": "a4af48aacc8640f07132c380e0d106406e985706841e16e75a855cf66fa72ee3",
+        "marker": "dn-single-62ebf6d1a7c075d6ccf38b8f5f9266539d66936e",
+        "uploadRequestedAt": "2026-12-28T23:07:41.224Z",
+        "videoId": "FgeazcB_pyQ",
+        "processedAt": "2026-12-28T23:09:43.368Z",
+        "thumbnailRequestedAt": "2026-12-28T23:09:44.460Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/default.jpg?sqp=CJzWy9kG&rs=AOn4CLBugSjNzCmoj90hzM99aPSABwwLSw",
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/mqdefault.jpg?sqp=CJzWy9kG&rs=AOn4CLC4S-gCmqvQhdrrTZ9DONZBwGza3g",
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/hqdefault.jpg?sqp=CJzWy9kG&rs=AOn4CLDi_S17MyBGPeCfNGeBrM_U9OrMMw",
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/sddefault.jpg?sqp=CJzWy9kG&rs=AOn4CLDxQHohFkSYBJzdR-GFt4SUzfiwkw",
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/maxresdefault.jpg?sqp=CJzWy9kG&rs=AOn4CLDDegeDwewBFld43GnVwsOnJn-zTA",
+          "https://i9.ytimg.com/vi/FgeazcB_pyQ/fhddefault.jpg?sqp=CJzWy9kG&rs=AOn4CLC6w0idmuZWt3dlsxOrLZSfbHHkgg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:09:47.738Z",
+        "scheduleRequestedAt": "2026-12-28T23:09:49.733Z",
+        "scheduleAt": "2026-12-30T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:09:53.734Z"
+      },
+      "platform": {
+        "id": "FgeazcB_pyQ",
+        "url": "https://www.youtube.com/watch?v=FgeazcB_pyQ",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:09:47.738Z"
       }
     }
   ]
