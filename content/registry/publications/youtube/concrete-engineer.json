@@ -336,7 +336,7 @@
       "work": "ce-kiso-ippon",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-engineer/ce-kiso-ippon/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-kiso-ippon/youtube.longform/scene-001",
@@ -505,6 +505,9 @@
         "by": "policy",
         "at": "2026-12-28T23:02:37.403Z",
         "contentSha256": "749b93f9baae3d267700e2f15615456301e13a06b67271960de5c90458055da0"
+      },
+      "times": {
+        "rendered": "2026-12-28T23:03:46.039Z"
       }
     },
     {
