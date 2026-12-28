@@ -30,6 +30,8 @@ import { loadReferenceSources, transcriptDirsForSource } from './reference-sourc
 
 export const DRIVE_CONFIG_PATH = join(REPO_ROOT, datasetPath('config.drive-vault'));
 export const DRIVE_MANIFEST_PATH = join(REPO_ROOT, '.claude/state/assets/drive-manifest.json');
+/** 読み書きする台帳の実体。毎日の自動保存は作業ツリーを汚さないよう、一時ファイルを DOBOKU_DRIVE_MANIFEST で指す */
+const ACTIVE_MANIFEST_PATH = process.env.DOBOKU_DRIVE_MANIFEST || DRIVE_MANIFEST_PATH;
 
 /** vault 相対パスは常に '/' 区切り・NFC。Windows の '\\' と macOS の NFD を寄せる。 */
 export const toVaultRel = (p) => p.split(sep).join('/').split('\\').join('/').normalize('NFC');
@@ -392,7 +394,7 @@ export function serializeDriveManifest(manifest) {
 }
 
 /** 台帳を読む。ディスク上は lean format なので、省かれた vaultPath / regenerable を group 定義から補って返す。 */
-export function loadDriveManifest({ hydrate = true, path = DRIVE_MANIFEST_PATH } = {}) {
+export function loadDriveManifest({ hydrate = true, path = ACTIVE_MANIFEST_PATH } = {}) {
   if (!existsSync(path)) return withBase(emptyDriveManifest());
   let m;
   try { m = JSON.parse(readFileSync(path, 'utf-8')); }
@@ -446,7 +448,7 @@ export function sanitizeDriveEntry(e) {
  * 全件 deep-equal で確かめてから置換する（戻らないなら 1 件も書かない・fail-closed）。
  * 途中で落ちても既存台帳を壊さない。
  */
-export function writeDriveManifestAtomic(manifest, cfg = loadDriveConfig(), { path = DRIVE_MANIFEST_PATH } = {}) {
+export function writeDriveManifestAtomic(manifest, cfg = loadDriveConfig(), { path = ACTIVE_MANIFEST_PATH } = {}) {
   mkdirSync(dirname(path), { recursive: true });
   return withManifestLock(path, () => writeMerged(manifest, cfg, path));
 }

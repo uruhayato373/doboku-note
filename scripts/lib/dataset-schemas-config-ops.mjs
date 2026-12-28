@@ -1160,6 +1160,7 @@ export const ConfigDiskHygiene = z
     claudeProjectsRoot: text,
     claudeSettingsPath: text,
     stampPath: platformPaths.describe('掃除が最後に成功した印のファイル（OS ごと）'),
+    driveBackupStampPath: platformPaths.describe('素材の Drive への自動保存が最後に成功した印のファイル（Mac だけ）'),
     reportOnly: z
       .array(z.object({ path: text, note: text, warnBytes: bytes.optional() }).strict())
       .describe('容量を報告するだけで消さない場所'),

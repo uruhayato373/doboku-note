@@ -81,14 +81,14 @@ export function parseWorktreeList(porcelain, { platform = process.platform } = {
 /**
  * worktree 1 本を「消してよいか」で分類する。
  *
- * remove になるのは **5 つのガードすべて**を満たすときだけ:
+ * remove になるのは **6 つのガードすべて**を満たすときだけ:
  *   merged（base ref の祖先）／作業ツリーが clean／lock されていない／24h 以上動いていない／
- *   その配下を cwd にしているプロセスが無い。
+ *   その配下を cwd にしているプロセスが無い／Drive に無い素材が無い。
  * inUse が 'unknown'（lsof が失敗した・Windows）なら消さない。
  *
  * @param {{ path: string, branch: string|null }} wt
  * @param {{ isMain: boolean, merged: boolean, dirtyPaths: string[], locked: any,
- *           prunable: any, recentlyActive: boolean, inUse: boolean|'unknown' }} facts
+ *           prunable: any, recentlyActive: boolean, inUse: boolean|'unknown', unsavedAssets?: string[] }} facts
  * @returns {{ decision: string, reason: string }}
  */
 export function classifyWorktree(wt, facts) {
@@ -100,6 +100,7 @@ export function classifyWorktree(wt, facts) {
     prunable = false,
     recentlyActive = false,
     inUse = 'unknown',
+    unsavedAssets = [],
   } = facts || {};
 
   if (isMain) return { decision: 'keep-main', reason: 'main worktree' };
@@ -124,6 +125,10 @@ export function classifyWorktree(wt, facts) {
   if (recentlyActive) return { decision: 'keep-active', reason: '24 時間以内に動いている' };
   if (inUse === true) return { decision: 'keep-in-use', reason: 'この配下を cwd にしているプロセスがある' };
   if (inUse !== false) return { decision: 'keep-unknown', reason: '使用中か判定できなかった（迷ったら残す）' };
+  // git worktree remove は ignore 済みのファイルを黙って消す。Drive に無い素材があれば残す（2026-12-28）
+  if (unsavedAssets.length > 0) {
+    return { decision: 'keep-unsaved', reason: `Drive に無い素材が ${unsavedAssets.length} 件ある（例: ${unsavedAssets[0]}）。毎日の保存（npm run drive-vault-backup）の後に消す` };
+  }
   return { decision: 'remove', reason: 'マージ済み・clean・未使用' };
 }
 
@@ -270,15 +275,15 @@ export function evaluateClaudeSettings({ days, maxDays = 7 } = {}) {
  * 日次自動掃除が生きているか（stamp ファイルの鮮度）。
  * 「掃除が止まっていること」自体を検知できないと、静かに溜まって同じ事故になる。
  */
-export function automationFreshness({ stampMtimeMs = null, now = Date.now(), maxAgeDays = 3 } = {}) {
+export function automationFreshness({ stampMtimeMs = null, now = Date.now(), maxAgeDays = 3, label = '日次掃除' } = {}) {
   if (!Number.isFinite(stampMtimeMs)) {
-    return { status: 'missing', reason: '日次掃除の記録が無い。推奨: npm run disk-hygiene:install' };
+    return { status: 'missing', reason: `${label}の記録が無い。推奨: npm run disk-hygiene:install` };
   }
   const ageDays = (now - stampMtimeMs) / 86_400_000;
   if (ageDays > maxAgeDays) {
     return {
       status: 'stale',
-      reason: `日次掃除が ${ageDays.toFixed(0)} 日止まっている。推奨: npm run disk-hygiene:install -- --status`,
+      reason: `${label}が ${ageDays.toFixed(0)} 日止まっている。推奨: npm run disk-hygiene:install -- --status`,
     };
   }
   return { status: 'ok', reason: `最終実行 ${ageDays.toFixed(1)} 日前` };
