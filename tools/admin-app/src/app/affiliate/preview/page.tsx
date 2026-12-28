@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { PanelCard, FilterBar, FilterChip } from '@/components/admin';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
@@ -56,6 +57,7 @@ export default async function AffiliatePreviewPage({ searchParams }: { searchPar
           </FilterChip>
         ))}
       </FilterBar>
+      <p className="mb-3 text-sm"><Link href="/affiliate/layout">撮影した広告配置</Link></p>
       {current && !current.path && <p className="text-sm text-muted-foreground">この面の見本ページは未登録（tools/admin-app/src/lib/affiliate.ts の PREVIEW_PAGES）</p>}
       {current?.path && (
         <Stack gap="lg">

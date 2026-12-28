@@ -1,5 +1,4 @@
 import { addDays, applicableTarget, buildReport, records, reviewPeriod } from '../../../../scripts/lib/business-direction.mjs';
-import { salesByQualification } from '../../../../scripts/lib/sales-by-qualification.mjs';
 import { latestIndexAsOf } from '../../../../scripts/lib/index-coverage.mjs';
 import { buildSearchOpportunities } from '../../../../scripts/lib/search-opportunities.mjs';
 import { loadMonthReceipts } from '../../../../scripts/lib/net-receipts-ledger.mjs';
@@ -31,12 +30,9 @@ export type KpiView = {
   receiptsLive: MonthReceipts;
   goal: Goal;
   groups: KpiGroup[];
-  /** 概要: チャネル別と資格別の販売額（受取ではなく販売額。受取はチャネル別に記録していない）。 */
-  channels: { label: string; value: number | null }[];
-  qualifications: { label: string; value: number | null }[];
   site: { indexRatio: number | null; gscClicks: number | null; organicUsers: number | null };
   /** 検索クラスター別の上位の帯の検索語数（GSC の 28 日集計。KPI の暦月とは期間が違う）。topLabel は帯の表示名（設定から作る）。 */
-  search: { period: string | null; topLabel: string | null; clusters: { label: string; top10: number; prevTop10: number | null; impressions: number }[] };
+  search: { period: string | null; topLabel: string | null; clusters: { label: string; top10: number; prevTop10: number | null; clicks: number; prevClicks: number | null }[] };
 };
 
 /** ツリーの並び（10_KPIツリー.md）。depth 0 は頂点、1 はチャネルの金額、2 はその入口。 */
@@ -99,18 +95,11 @@ export function loadKpiView(month?: string): KpiView {
   const cell = (metric: string, scope: string) => groups.flatMap((g) => g.rows).find((r) => r.id === metric)?.cells[scope]?.value ?? null;
   let search: KpiView['search'] = { period: null, topLabel: null, clusters: [] };
   try {
-    const so = buildSearchOpportunities(root) as { period: { startDate: string; endDate: string } | null; bands: { top: string }; clusters: { label: string; top10: number; impressions: number; previous: { top10: number } | null }[] };
-    search = { period: so.period ? `${so.period.startDate}〜${so.period.endDate}` : null, topLabel: so.bands.top, clusters: so.clusters.map((c) => ({ label: c.label, top10: c.top10, prevTop10: c.previous?.top10 ?? null, impressions: c.impressions })) };
+    const so = buildSearchOpportunities(root) as { period: { startDate: string; endDate: string } | null; bands: { top: string }; clusters: { label: string; top10: number; clicks: number; previous: { top10: number; clicks: number } | null }[] };
+    search = { period: so.period ? `${so.period.startDate}〜${so.period.endDate}` : null, topLabel: so.bands.top, clusters: so.clusters.map((c) => ({ label: c.label, top10: c.top10, prevTop10: c.previous?.top10 ?? null, clicks: c.clicks, prevClicks: c.previous?.clicks ?? null })) };
   } catch { /* 検索の集計が無ければ空 */ }
 
   return {
-    channels: [
-      { label: 'note', value: cell('noteRevenue', 'all') },
-      { label: 'ココナラ', value: cell('coconalaRevenue', 'all') },
-      { label: 'KDP', value: cell('kdpRoyalty', 'all') },
-    ],
-    // 重点資格に限らず全資格へ振り分ける（product-lineup.json）。行の合計はチャネル別の合計と一致する
-    qualifications: (salesByQualification(root, period) as { label: string; value: number }[]).map((q) => ({ label: q.label, value: q.value })),
     site: { indexRatio: cell('indexRatio', 'all'), gscClicks: cell('gscClicks', 'all'), organicUsers: cell('organicUsers', 'all') },
     search,
     period,

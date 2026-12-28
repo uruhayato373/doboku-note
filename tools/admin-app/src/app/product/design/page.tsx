@@ -80,6 +80,13 @@ export default async function ProductDesignPage({
           <p key={e} className="project-warning-text text-sm">{e}</p>
         ))}
         <FilterBar>
+          {view.qualifications.map((x) => (
+            <FilterChip key={x.id} href={`/product/design?q=${encodeURIComponent(x.id)}`} active={x.id === view.qualificationId}>
+              {x.label}
+            </FilterChip>
+          ))}
+        </FilterBar>
+        <FilterBar>
           {view.stages.map((x) => (
             <FilterChip key={x.stageId} href={href({ s: x.stageId })} active={x.stageId === stage?.stageId}>
               {x.stageLabel}

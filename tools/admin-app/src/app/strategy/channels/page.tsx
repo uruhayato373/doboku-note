@@ -1,7 +1,6 @@
 import { DataTable, PanelCard, StatCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { Grid, Section, Stack } from '@/components/layout';
-import SectionTabs from '@/components/SectionTabs';
 import { yen } from '@/lib/format';
 import { loadChannelView, type ChannelId, type Kpi, type ReceiptStatus } from '@/lib/channels';
 
@@ -63,7 +62,6 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHead title="チャネル設計" />
-      <SectionTabs set="market" current="/strategy/channels" />
       <FilterBar className="mb-3!">
         {TABS.map((t) => (
           <FilterChip key={t.id} active={t.id === current} href={t.id === 'numbers' ? '/strategy/channels' : `/strategy/channels?tab=${t.id}`}>

@@ -55,7 +55,11 @@ export default async function PsiPage({
     ? snapshotByFile('psi.batch', sp.snapshot)
     : latestSnapshot('psi.batch');
   const batch = snap ? readJsonFile<PsiBatch>(snap.abs) : null;
-  const results = batch?.results ?? [];
+  // CI は 1 回の計測をスマホと PC の 2 ファイルに分けて書く。選んだ記録に無い側は、同じ日の記録から補う
+  const day = snap?.stamp.slice(0, 10);
+  const sameDay = history.filter((h) => h.stamp.slice(0, 10) === day && h.file !== snap?.file).flatMap((h) => readJsonFile<PsiBatch>(h.abs)?.results ?? []);
+  const own = batch?.results ?? [];
+  const results = [...sameDay.filter((r) => !own.some((o) => o.strategy === r.strategy)), ...own];
 
   // URL 単位に mobile/desktop を pivot。
   const byUrl = new Map<string, { mobile?: PsiResult; desktop?: PsiResult }>();

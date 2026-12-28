@@ -3,12 +3,9 @@ import Link from 'next/link';
 import Nav from '@/components/Nav';
 import { SidebarInset, SidebarProvider, SidebarTrigger } from '@/components/ui/sidebar';
 import { todoBoard } from '@/lib/todo';
-import { ledgerNav } from '@/lib/ledger';
-import { designQualifications } from '@/lib/product-design';
-import { materialsNav } from '@/lib/materials';
-import { domainList, pageDocumentMap } from '@/lib/domains';
+import { sidebarGroups, pageDocumentMap } from '@/lib/domains';
 import PageDocLinks from '@/components/PageDocLinks';
-import { storeNav } from '@/lib/stores';
+import NavTabs from '@/components/NavTabs';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -21,7 +18,8 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  // 層はサイドバーの入れ子として出すので、件数はここ（server）で数えて Nav へ渡す。
+  const groups = sidebarGroups();
+  // 層は「タスク」のタブとして出すので、件数はここ（server）で数えて NavTabs へ渡す。
   // .claude/todo/*.md を 4 本読むだけなのでローカル専用ツールでは十分に安い。
   const layers = todoBoard().files.map((f) => ({
     id: f.id,
@@ -35,7 +33,7 @@ export default function RootLayout({
       <body className="admin-shell bg-background text-foreground antialiased">
         <SidebarProvider>
           {/* useSearchParams の Suspense 境界は Nav の中（メニュー部分だけ）に置く */}
-          <Nav todoLayers={layers} ledger={ledgerNav()} design={designQualifications()} materials={materialsNav()} domains={domainList()} stores={storeNav()} />
+          <Nav groups={groups} />
           <SidebarInset className="min-w-0">
             {/* スマホ幅だけの上部バー。サイドバーは SidebarTrigger で開く Sheet（公式 Sidebar のモバイル表示）になる */}
             <header className="sticky top-0 z-20 flex h-12 items-center gap-2 border-b border-sidebar-border bg-sidebar px-3 text-sidebar-foreground md:hidden">
@@ -47,6 +45,7 @@ export default function RootLayout({
             <div className="container relative w-full">
               {/* 今の画面の根拠の文書（領域の正本の pageDocuments）。見出しの右上に重ねる */}
               <PageDocLinks map={pageDocumentMap()} />
+              <NavTabs groups={groups} todoLayers={layers} />
               {children}
             </div>
           </SidebarInset>
