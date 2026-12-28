@@ -257,6 +257,14 @@ const Ga4Sections = z.strictObject({
           propertyId: GA4_PROPERTY,
           rowCount: count('API が返した総行数（クリックと表示の合計）'),
           truncated: z.boolean().describe('上限で打ち切ったか'),
+          clicksByCountry: z
+            .strictObject({
+              japan: count('日本からのクリック'),
+              other: count('日本以外からのクリック'),
+              countries: z.array(z.strictObject({ country: z.string(), clicks: count('クリック'), users: count('利用者') })),
+            })
+            .describe('国で絞らないクリック（ASP の件数との差を海外分と計測漏れに分ける。2026-12-29 以降の取得だけ）')
+            .optional(),
         })
         .superRefine(rangeOrdered),
       rows: z

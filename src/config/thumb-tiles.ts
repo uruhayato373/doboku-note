@@ -93,6 +93,7 @@ export const TILE_SPECS: Readonly<Record<string, TileSpec>> = {
   'pe-comprehensive-management/exam-index': { kind: 'mark', icon: 'map', label: '試験ガイド' },
   'civil-construction-1/guide-after-pass': { kind: 'mark', icon: 'result', label: '合格発表後' },
   'civil-construction-2/guide-after-pass': { kind: 'mark', icon: 'result', label: '合格発表後' },
+  'pe-construction/guide-after-pass': { kind: 'mark', icon: 'result', label: '合格発表後' },
 
   // 科目・分野・問題の解き方
   'applied-information-engineer/guide-gogo-erabikata': { kind: 'mark', icon: 'select', label: '午後の選び方' },
