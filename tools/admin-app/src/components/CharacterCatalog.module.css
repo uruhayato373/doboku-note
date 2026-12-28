@@ -2,13 +2,14 @@
    v3 と同じく「詳細度＋記述順」で競うよう utilities レイヤーに入れる（例: prose-blog details の mx-5 が効く）。 */
 @layer utilities {
 .catalog { display: grid; gap: 18px; }
-.toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; padding: 16px; background: var(--panel); border: 1px solid var(--border); border-radius: 8px; }
-.toolbar label { display: grid; gap: 6px; flex: 1 1 145px; font-size: 12px; }
-.toolbar input, .toolbar select, .controls select { width: 100%; min-height: 38px; padding: 7px 10px; color: var(--ink-body); background: var(--panel); border: 1px solid var(--border); border-radius: 6px; font: inherit; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; padding: 12px; background: var(--panel); border: 1px solid var(--border); border-radius: 8px; }
+.toolbar label { display: grid; gap: 6px; flex: 1 1 130px; font-size: 12px; }
+.toolbar input, .toolbar select, .settings select { width: 100%; min-height: 38px; padding: 7px 10px; color: var(--ink-body); background: var(--panel); border: 1px solid var(--border); border-radius: 6px; font: inherit; }
 .controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
 .controls p { margin: 0; }
-.controls label { display: flex; align-items: center; gap: 8px; }
-.controls select { width: auto; }
+.settings { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0; font-size: 12px; }
+.settings label { display: flex; align-items: center; gap: 8px; }
+.detail { display: grid; gap: 10px; margin-top: 10px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 16px; }
 .card, .comparison { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--panel); }
 .preview { height: 290px; display: grid; place-items: center; padding: 16px; overflow: hidden; color: var(--ink-body); }
@@ -30,7 +31,6 @@
 .issue { margin: 0; padding: 10px; color: var(--warn); background: var(--warn-fill); font-size: 12px; line-height: 1.7; border-radius: 6px; }
 .help { margin: 0; font-size: 12px; line-height: 1.7; }
 .body summary { cursor: pointer; font-size: 12px; }
-.path { display: block; overflow-wrap: anywhere; margin: 10px 0; font-size: 11px; }
 .comparison { padding: 16px; display: grid; gap: 16px; }
 .compareGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .compareGrid article { min-width: 0; display: grid; align-content: start; gap: 10px; }

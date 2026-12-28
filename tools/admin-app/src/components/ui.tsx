@@ -1,4 +1,4 @@
-import { FilterBar, FilterChip, StatusBadge, type Tone } from '@/components/admin';
+import { FilterSelect, StatusBadge, type Tone } from '@/components/admin';
 import type { SnapshotFile } from '@/lib/snapshots';
 import { ageInDays } from '@/lib/snapshots';
 import { num } from '@/lib/format';
@@ -30,39 +30,32 @@ export function Freshness({ snapshot }: { snapshot: SnapshotFile | null }) {
 }
 
 /**
- * スナップショット履歴ピッカー（?snapshot= のリンク列・クライアント JS 不要）。
- * basePath へ ?snapshot=<file> を付けたリンクを最新数件だけ並べる。同じ日の取得は最新の1件にまとめる
- * （同じ日付が並ぶと見分けられない）。ファイル名は出さない。
+ * スナップショット履歴ピッカー（?snapshot= を切り替える FilterSelect）。
+ * 同じ日の取得は最新の1件にまとめる（同じ日付が並ぶと見分けられない）。ファイル名は出さない。
  */
 export function SnapshotPicker({
   basePath,
   files,
   current,
-  paramKey = 'snapshot',
-  limit = 6,
   keep,
 }: {
   basePath: string;
   files: SnapshotFile[];
   current: string;
-  paramKey?: string;
-  limit?: number;
   /** 履歴を選んでも保つクエリ（タブなど） */
   keep?: Record<string, string>;
 }) {
   const byDay = files.filter((f, i) => files.findIndex((g) => g.stamp.slice(0, 10) === f.stamp.slice(0, 10)) === i);
   if (byDay.length <= 1) return null;
   return (
-    <FilterBar className="mt-1">
-      {byDay.slice(0, limit).map((f) => (
-        <FilterChip
-          key={f.file}
-          href={`${basePath}?${new URLSearchParams({ ...keep, [paramKey]: f.file })}`} active={f.file === current}
-        >
-          {f.stamp.slice(5, 10).replace('-', '/')}
-        </FilterChip>
-      ))}
-    </FilterBar>
+    <FilterSelect
+      label="取得日"
+      options={byDay.slice(0, 12).map((f) => ({
+        label: f.stamp.slice(0, 10),
+        href: `${basePath}?${new URLSearchParams({ ...keep, snapshot: f.file })}`,
+        active: f.file === current,
+      }))}
+    />
   );
 }
 

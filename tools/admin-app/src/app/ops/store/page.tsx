@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, StatusBadge, type DataTableColumn, FilterBar, FilterChip } from '@/components/admin';
-import { Stack } from '@/components/layout';
+import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, StatusBadge, type DataTableColumn, type UpTo5, FilterBar, FilterChip } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { isStoreArea, loadStoreView, type StoreView } from '@/lib/stores';
 import { REGISTRY_PATH } from '../../../../../../scripts/lib/qualification-registry.mjs';
@@ -11,28 +11,27 @@ export const dynamic = 'force-dynamic';
 
 const href = (k: string, d?: string, f?: string) =>
   `/ops/store?${new URLSearchParams({ k, ...(d ? { d } : {}), ...(f ? { f } : {}) }).toString()}`;
-const DOMAIN_COLUMNS: DataTableColumn[] = [
+const DOMAIN_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '領域' },
   { key: 'datasets', label: 'データセット', num: true },
   { key: 'files', label: 'ファイル', num: true },
 ];
-const DATASET_COLUMNS: DataTableColumn[] = [
+const DATASET_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'name', label: '名前', wrap: true },
   { key: 'kind', label: '種類' },
   { key: 'shape', label: '型' },
-  { key: 'writers', label: '書き手', wrap: true },
   { key: 'files', label: 'ファイル', num: true },
   { key: 'updated', label: '更新' },
 ];
-const SCHEMA_COLUMNS: DataTableColumn[] = [
+const SCHEMA_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'path', label: '場所' },
   { key: 'type', label: '型', wrap: true },
 ];
-const SHAPE_COLUMNS: DataTableColumn[] = [
+const SHAPE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'path', label: '場所' },
   { key: 'type', label: '型' },
 ];
-const FILE_COLUMNS: DataTableColumn[] = [
+const FILE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'path', label: 'パス' },
   { key: 'updated', label: '更新' },
   { key: 'size', label: '大きさ', num: true, sortable: false }, // 大きさは「12KB」の表示文字列（バイト数ではない）なので並べ替えない
@@ -81,50 +80,41 @@ export default async function StorePage({ searchParams }: { searchParams: Promis
 
 function Domains({ v }: { v: StoreView }) {
   return (
-    <PanelCard title="領域ごと">
-      <DataTable
-        columns={DOMAIN_COLUMNS}
-        rows={v.domains.map((d) => ({
-          id: d.id,
-          values: { label: d.label, datasets: d.datasets, files: d.files },
-          cells: { label: <Link href={href(v.area, d.id)}>{d.label}</Link> },
-        }))}
-        pageSize={100}
-        emptyText="なし"
-      />
-    </PanelCard>
+    <DataTable
+      columns={DOMAIN_COLUMNS}
+      rows={v.domains.map((d) => ({
+        id: d.id,
+        values: { label: d.label, datasets: d.datasets, files: d.files },
+        cells: { label: <Link href={href(v.area, d.id)}>{d.label}</Link> },
+      }))}
+      emptyText="なし"
+    />
   );
 }
 
 function Rows({ v }: { v: StoreView }) {
   return (
-    <PanelCard title={`${v.rows.length} データセット`}>
-      <DataTable
-        columns={DATASET_COLUMNS}
-        rows={v.rows.map((r) => ({
-          id: r.id,
-          values: { name: `${r.name} ${r.doc}`, kind: r.kind, shape: r.typed ? '型あり' : r.shape, writers: r.writers.join('・') || '—', files: r.files, updated: r.updated },
-          cells: {
-            name: (
-              <>
-                <Link href={href(v.area, v.domain?.id, r.id)}><code className="break-all text-xs">{r.name}</code></Link> {r.local && <Local />}
-                {r.doc && (
-                  <>
-                    {' '}
-                    <DetailSheet trigger={<span className="text-muted-foreground">説明</span>} title={<code>{r.name}</code>}>
-                      <DetailText title="説明" items={[r.doc]} />
-                    </DetailSheet>
-                  </>
-                )}
-              </>
-            ),
-            shape: r.typed ? <StatusBadge tone="good">型あり</StatusBadge> : r.shape,
-          },
-        }))}
-        pageSize={100}
-        filter="名前・説明で絞り込む"
-      />
-    </PanelCard>
+    <DataTable
+      columns={DATASET_COLUMNS}
+      rows={v.rows.map((r) => ({
+        id: r.id,
+        values: { name: `${r.name} ${r.doc}`, kind: r.kind, shape: r.typed ? '型あり' : r.shape, files: r.files, updated: r.updated },
+        cells: {
+          name: (
+            <>
+              <Link href={href(v.area, v.domain?.id, r.id)}><code className="break-all text-xs">{r.name}</code></Link> {r.local && <Local />}
+              {' '}
+              <DetailSheet trigger={<span className="text-muted-foreground">説明</span>} title={<code>{r.name}</code>}>
+                <DetailText title="説明" items={[r.doc]} />
+                <DetailText title="書き手" items={[r.writers.join('・') || '未記入']} />
+              </DetailSheet>
+            </>
+          ),
+          shape: r.typed ? <StatusBadge tone="good">型あり</StatusBadge> : r.shape,
+        },
+      }))}
+      filter="名前・説明で絞り込む"
+    />
   );
 }
 
@@ -137,31 +127,18 @@ function Detail({ v, q, t }: { v: StoreView; q?: string; t?: string }) {
   const tabHref = (id: string) => `${href(v.area, v.domain?.id ?? x.domain, x.id)}${id === 'schema' ? '' : `&t=${id}`}`;
   return (
     <>
-      <PanelCard
-        title={
-          <DetailSheet trigger={<code>{x.name}</code>} title={<code>{x.name}</code>} description={`${x.id}・${x.kind}`}>
-            <DetailText title="説明" items={[x.doc]} />
-            <DetailText title="ファイルの説明" items={[x.fileDoc]} />
-            <DetailText title="書き手" items={[x.writers.join('・') || '未記入', x.writerNote]} />
-            <DetailList items={[{ label: '印', value: x.flags.join('・') }]} />
-          </DetailSheet>
-        }
-        action={<Link href={href(v.area, v.domain?.id ?? x.domain)} className="text-sm">一覧へ</Link>}
-      >
-        {x.flags.length > 0 && (
-          <div className="flex flex-wrap gap-2">
-            {x.flags.map((f) => <StatusBadge key={f} tone="neutral">{f}</StatusBadge>)}
-          </div>
-        )}
-        <p className="mt-2 text-sm text-muted-foreground">
-          書き手: {x.writers.join('・') || '未記入'}
-          {x.writerNote ? `（${x.writerNote}）` : ''}
-        </p>
-      </PanelCard>
+      <div className="flex flex-wrap items-center gap-2 text-sm">
+        <DetailSheet trigger={<code>{x.name}</code>} title={<code>{x.name}</code>} description={`${x.id}・${x.kind}`}>
+          <DetailText title="説明" items={[x.doc]} />
+          <DetailText title="ファイルの説明" items={[x.fileDoc]} />
+          <DetailText title="書き手" items={[x.writers.join('・') || '未記入', x.writerNote]} />
+          <DetailList items={[{ label: '印', value: x.flags.join('・') }]} />
+        </DetailSheet>
+        {x.flags.map((f) => <StatusBadge key={f} tone="neutral">{f}</StatusBadge>)}
+        <Link href={href(v.area, v.domain?.id ?? x.domain)} className="ml-auto">一覧へ</Link>
+      </div>
 
-      {x.path === REGISTRY_PATH && <QualificationSsot />}
-
-      <FilterBar className="mb-3!">
+      <FilterBar className="mb-0!">
         {tabs.map((tab) => (
           <FilterChip key={tab.id} active={tab.id === current} href={tabHref(tab.id)}>
             {tab.label}
@@ -170,9 +147,9 @@ function Detail({ v, q, t }: { v: StoreView; q?: string; t?: string }) {
       </FilterBar>
 
       {current === 'schema' && (x.schema ? (
-        <PanelCard title={<>型 {fail ? <StatusBadge tone="bad">違反 {fail} 件</StatusBadge> : <StatusBadge tone="good">{x.schema.checked} ファイルが型に合う</StatusBadge>}</>}>
+        <Section title={<>型 {fail ? <StatusBadge tone="bad">違反 {fail} 件</StatusBadge> : <StatusBadge tone="good">{x.schema.checked} ファイルが型に合う</StatusBadge>}</>}>
           {fail > 0 && (
-            <ul className="mb-3 text-sm">
+            <ul className="m-0 text-sm">
               {x.schema.errors.map((e, i) => <li key={`${e.file}${i}`}><code className="text-xs">{e.file}</code> {e.message}</li>)}
             </ul>
           )}
@@ -189,13 +166,12 @@ function Detail({ v, q, t }: { v: StoreView; q?: string; t?: string }) {
                 ) : <code className="text-xs">{r.path}</code>,
               },
             }))}
-            pageSize={100}
             filter="場所・型で絞り込む"
           />
-        </PanelCard>
+        </Section>
       ) : (
         x.shape && x.shape.rows.length > 0 && (
-          <PanelCard title="型（実物から読んだもの）">
+          <Section title="型（実物から読んだもの）">
             <DataTable
               columns={SHAPE_COLUMNS}
               rows={x.shape.rows.map((r, i) => ({
@@ -203,41 +179,41 @@ function Detail({ v, q, t }: { v: StoreView; q?: string; t?: string }) {
                 values: { path: r.path, type: r.type },
                 cells: { path: <code className="text-xs">{r.path}</code> },
               }))}
-              pageSize={100}
               filter="場所・型で絞り込む"
             />
-          </PanelCard>
+          </Section>
         )
       ))}
 
       {current === 'rows' && <DatasetQuery id={x.id} area={v.area} domain={v.domain?.id ?? x.domain} q={q} />}
 
       {current === 'files' && (
-        <PanelCard title={`ファイル ${x.files.length + x.more} 件`}>
+        <Section title={`ファイル ${x.files.length + x.more} 件`}>
           <DataTable
             columns={FILE_COLUMNS}
             rows={x.files.map((file) => ({
               id: file.path,
               values: { path: file.path, updated: file.updated, size: file.size },
-              cells: { path: <><code className="text-xs">{file.path}</code> {file.untracked && <Local />}</> },
+              cells: { path: <><code className="break-all text-xs">{file.path}</code> {file.untracked && <Local />}</> },
             }))}
-            pageSize={100}
             filter={x.files.length > 30 ? 'パスで絞り込む' : undefined}
           />
-        </PanelCard>
+        </Section>
       )}
 
       {current === 'refs' && (
-        <PanelCard title={`参照しているコード ${x.refs.length} 件`}>
+        <Section title={`参照しているコード ${x.refs.length} 件`}>
           {x.refs.length === 0 ? (
-            <p className="text-sm text-muted-foreground">見つからない</p>
+            <p className="m-0 text-sm text-muted-foreground">見つからない</p>
           ) : (
-            <ul className="text-sm">
+            <ul className="m-0 text-sm">
               {x.refs.map((r) => <li key={r}><code className="text-xs">{r}</code></li>)}
             </ul>
           )}
-        </PanelCard>
+        </Section>
       )}
+
+      {x.path === REGISTRY_PATH && <QualificationSsot />}
     </>
   );
 }

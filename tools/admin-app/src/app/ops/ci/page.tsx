@@ -1,63 +1,66 @@
-import { DataTable, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone } from '@/components/admin';
-import { Stack } from '@/components/layout';
-import { PageHead } from '@/components/ui';
-import { loadAutomationIssues, loadAutomations, loadWorkflowRuns, type Automation, type AutomationGroup, type WorkflowRunStatus } from '@/lib/automations';
+import { DetailList, DetailSheet, StatusBadge, type Tone } from '@/components/admin';
+import { ListPage, type ListColumns, type ListRow } from '@/components/list-page';
+import { loadAutomationIssues, loadAutomations, loadWorkflowRuns, type Automation, type WorkflowRunStatus } from '@/lib/automations';
 import { jstDateTime } from '@/lib/format';
-import { IssueTable } from '../automation-parts';
+import { ATTENTION } from '@/lib/list-view';
+import { issueRows, whenOf } from '../automation-parts';
 
 export const dynamic = 'force-dynamic';
 
 /**
- * /ops/ci — CI（GitHub Actions）の状態（read-only・DN-0851）。人が見る画面なので、台帳（config/automations.json）の
- * まとまり（groups）の順に区画を分け、各区画は名前・状態・最終実行だけを出して失敗・要確認を上に並べる。
+ * /ops/ci — CI（GitHub Actions）の状態（read-only・DN-0851）。台帳（config/automations.json）の自動化と開いている Issue を
+ * 1 つの一覧にし、失敗・要確認を要対応に出す。まとまり（groups）は列と絞り込み。
  * 状態は gh run list の直近の実行と、監視中（config.workflow-health）なら check-workflow-health と同じ判定から決める。
- * 起動条件・役目・読み手も台帳にある。
+ * 役目・起動条件・読み手は行の詳細に入れる。
  */
-export default async function CiAutomationsPage() {
+export default async function CiAutomationsPage({ searchParams }: { searchParams: Promise<{ view?: string; group?: string }> }) {
+  const { view, group } = await searchParams;
   const v = loadAutomations();
   const ci = v.automations.filter((a) => a.runner === 'github-actions');
   const [runs, issues] = await Promise.all([loadWorkflowRuns(v.automations), loadAutomationIssues(v.automations)]);
-  const openIssues = issues.issues.filter((i) => i.runner !== 'mac-launchd');
+  // まとまりが台帳に無い行も黙って消さない
+  const titles = new Map(v.groups.map((g) => [g.id, g.title]));
+  const groupOf = (a: Automation) => titles.get(a.group ?? '') ?? 'まとまりなし';
+  const judged = ci.map((a, i) => ({ a, i, r: runs.get(a.source.split('/').pop() as string) }))
+    .map((x) => ({ ...x, s: stateOf(x.r) }))
+    .sort((x, y) => x.s.rank - y.s.rank || x.i - y.i);
+  const groups = [...new Set(ci.map(groupOf))];
+  const current = group && groups.includes(group) ? group : null;
+  const href = (x: string, g = current) => `/ops/ci?${new URLSearchParams({ view: x, ...(g ? { group: g } : {}) })}`;
+  const rows: ListRow[] = [
+    ...(current ? [] : issueRows(issues.issues.filter((i) => i.runner !== 'mac-launchd'), { name: 'name', group: 'group', state: 'state', last: 'last' })),
+    ...judged.filter((x) => !current || groupOf(x.a) === current).map((x) => row(x.a, groupOf(x.a), x.s, x.r)),
+  ];
+  const missing = judged.filter((x) => x.s.label === '未取得');
+  const problems = [
+    v.error && `台帳を読めなかった: ${v.error}`,
+    issues.error && `Issue を取れなかった: ${issues.error}`,
+    missing.length > 0 && `${missing.length}/${judged.length} 本の実行結果を取れなかった`,
+  ].filter((x): x is string => Boolean(x));
   return (
-    <>
-      <PageHead title="CI（GitHub Actions）" />
-      <Stack>
-        {v.error && <p className="project-warning-text text-sm">読めなかった: {v.error}</p>}
-        {sections(v.groups, ci).map((g) => {
-          const judged = judge(g.list, runs);
-          return (
-            <PanelCard key={g.id} title={g.title} action={problemBadge(judged.map((x) => x.s))}>
-              <DataTable columns={COLUMNS} rows={rows(judged)} pageSize={50} />
-            </PanelCard>
-          );
-        })}
-        <PanelCard title="開いている Issue">
-          <IssueTable view={issues} issues={openIssues} />
-        </PanelCard>
-      </Stack>
-    </>
+    <ListPage
+      title="CI（GitHub Actions）"
+      href={(x) => href(x)}
+      view={view}
+      selects={[{
+        label: 'まとまり',
+        options: [
+          { label: 'すべて', href: href(view ?? ATTENTION, null), active: !current },
+          ...groups.map((g) => ({ label: g, href: href(view ?? ATTENTION, g), active: g === current })),
+        ],
+      }]}
+      model={{
+        columns: COLUMNS,
+        rows,
+        views: [],
+        attention: { checked: `${judged.length} 本の直近の実行と Issue を確認`, problems },
+        search: '名前で絞り込む',
+      }}
+    />
   );
 }
 
 type State = { label: string; tone: Tone; rank: number; detail?: string };
-
-/** 台帳の groups の順に区画へ分ける。まとまりが groups に無い行は最後の区画に出す（黙って消さない） */
-function sections(groups: AutomationGroup[], list: Automation[]) {
-  const known = new Set(groups.map((g) => g.id));
-  const out = groups.map((g) => ({ id: g.id, title: g.title, list: list.filter((a) => a.group === g.id) }));
-  const rest = list.filter((a) => !a.group || !known.has(a.group));
-  if (rest.length) out.push({ id: 'ungrouped', title: 'まとまりが台帳に無い', list: rest });
-  return out.filter((s) => s.list.length);
-}
-
-/** 区画の見出しの横に、失敗か要確認があるときだけ数を出す */
-function problemBadge(states: State[]) {
-  const bad = states.filter((s) => s.rank === 0).length;
-  const warn = states.filter((s) => s.rank === 1).length;
-  if (bad) return <StatusBadge tone="bad">失敗 {bad}</StatusBadge>;
-  if (warn) return <StatusBadge tone="warn">要確認 {warn}</StatusBadge>;
-  return null;
-}
 
 /** 直近の実行と監視の判定から、人が見る 1 つの状態にする。rank が小さいほど上に並べる */
 function stateOf(r: WorkflowRunStatus | undefined): State {
@@ -75,26 +78,33 @@ function stateOf(r: WorkflowRunStatus | undefined): State {
   return { label: key === 'cancelled' ? '取り消し' : key === 'skipped' ? '飛ばした' : key, tone: 'neutral', rank: 3 };
 }
 
-const COLUMNS: DataTableColumn[] = [
-  { key: 'title', label: '名前', wrap: true },
+const COLUMNS: ListColumns = [
+  { key: 'name', label: '名前', wrap: true },
+  { key: 'group', label: 'まとまり' },
   { key: 'state', label: '状態' },
-  { key: 'lastRun', label: '最終実行' },
+  { key: 'last', label: '最終実行' },
 ];
 
-function judge(list: Automation[], runs: Map<string, WorkflowRunStatus>) {
-  return list
-    .map((a, i) => ({ a, i, r: runs.get(a.source.split('/').pop() as string) }))
-    .map((x) => ({ ...x, s: stateOf(x.r) }))
-    .sort((x, y) => x.s.rank - y.s.rank || x.i - y.i);
-}
-
-function rows(judged: ReturnType<typeof judge>): DataTableRow[] {
-  return judged.map(({ a, r, s }) => ({
+function row(a: Automation, group: string, s: State, r: WorkflowRunStatus | undefined): ListRow {
+  return {
     id: a.id,
-    values: { title: a.title, state: s.label, lastRun: r?.latest?.createdAt ?? null },
+    views: s.rank <= 1 && s.label !== '未取得' ? [ATTENTION] : [],
+    values: { name: a.title, group, state: s.label, last: r?.latest?.createdAt ?? null },
     cells: {
-      state: <StatusBadge tone={s.tone} title={s.detail}>{s.label}</StatusBadge>,
-      lastRun: r?.latest ? jstDateTime(r.latest.createdAt, { short: true }) : '—',
+      name: (
+        <DetailSheet trigger={a.title} title={a.title}>
+          <DetailList
+            items={[
+              { label: '役目', value: a.purpose },
+              { label: 'いつ', value: whenOf(a) },
+              { label: '判定', value: s.detail },
+              { label: '読み手', value: a.readers.join('・') },
+            ]}
+          />
+        </DetailSheet>
+      ),
+      state: <StatusBadge tone={s.tone}>{s.label}</StatusBadge>,
+      last: r?.latest ? jstDateTime(r.latest.createdAt, { short: true }) : '—',
     },
-  }));
+  };
 }

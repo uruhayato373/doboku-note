@@ -1,8 +1,9 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
-  DataTable, PanelCard, StatCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone,
+  DataTable, DetailList, DetailSheet, PanelCard, StatRow, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5,
 } from '@/components/admin';
+import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import CopyButton from '@/components/CopyButton';
 import { approvalState, loadXPlan } from '@/lib/x-plans';
@@ -16,9 +17,8 @@ const STATE: Record<ReturnType<typeof approvalState>, { label: string; tone: Ton
   locked: { label: '予約後で触らない', tone: 'neutral' },
 };
 
-const COLUMNS: DataTableColumn[] = [
-  { key: 'at', label: '日時' },
-  { key: 'slot', label: '時間帯' },
+const COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'at', label: '日時・時間帯' },
   { key: 'frame', label: '年間の枠' },
   { key: 'status', label: '台帳の状態' },
   { key: 'approval', label: '承認' },
@@ -37,11 +37,11 @@ export default async function XPlanDetailPage({ params }: { params: Promise<{ pl
       const s = STATE[approvalState(r)];
       return {
         id: r.id,
-        values: { at: `${r.date} ${r.time}`, slot: r.slot, frame: r.frame, status: r.status, approval: s.label, text: r.text },
+        values: { at: `${r.date} ${r.time}`, frame: r.frame, status: r.status, approval: s.label, text: r.text },
         cells: {
-          at: <span className="whitespace-nowrap tabular-nums">{r.date} {r.time}</span>,
+          at: <span className="whitespace-nowrap tabular-nums">{r.date} {r.time}<span className="block text-xs text-muted-foreground">{r.slot}</span></span>,
           approval: <StatusBadge tone={s.tone}>{s.label}</StatusBadge>,
-          text: <pre className="m-0 whitespace-pre-wrap font-sans text-sm">{r.text}</pre>,
+          text: <span className="block whitespace-pre-wrap">{r.text}</span>,
         },
       };
     });
@@ -51,46 +51,44 @@ export default async function XPlanDetailPage({ params }: { params: Promise<{ pl
 
   return (
     <>
-      <PageHead title={p.plan} />
-      <p className="mb-4 flex flex-wrap items-center gap-2">
-        <Link href="/sns/x/plans">← X の月次計画</Link>
-        <span className="text-xs text-muted-foreground">digest <code>{p.digest}</code></span>
-      </p>
+      <PageHead title={p.plan.replace(/\.json$/, '')} />
+      <Stack>
+        <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+          <Link href="/sns/x/plans">← X の月次計画</Link>
+          {p.unresolved.length ? null : (
+            <span className="flex flex-wrap items-center gap-3">
+              <DetailSheet trigger="承認のしかた" title="承認のしかた" description="本文と日時を表で確かめてから、ターミナルで打つ。予約後の投稿は書き換えない。">
+                <DetailList
+                  items={[
+                    { label: '承認する数', value: p.toWrite },
+                    { label: 'コマンド', value: <code className="break-all text-xs">{cmd}</code> },
+                  ]}
+                />
+              </DetailSheet>
+              <CopyButton text={cmd} label="承認コマンドをコピー" />
+            </span>
+          )}
+        </div>
 
-      <div className="mb-4 grid grid-cols-2 gap-3 md:grid-cols-4">
-        <StatCard label="投稿" value={p.rows.length + p.unresolved.length} />
-        <StatCard label="承認済み" value={count('approved')} />
-        <StatCard label="未承認" value={count('pending')} />
-        <StatCard label="予約後" value={count('locked')} />
-      </div>
+        <StatRow
+          items={[
+            { label: '投稿', value: p.rows.length + p.unresolved.length },
+            { label: '未承認', value: count('pending') },
+            { label: '承認済み', value: count('approved') },
+            { label: '予約後', value: count('locked') },
+          ]}
+        />
 
-      {p.unresolved.length ? (
-        <PanelCard title={`台帳に結べない投稿（${p.unresolved.length} 件）`} className="mb-4">
-          <ul className="m-0 list-disc pl-5 text-sm">
-            {p.unresolved.map((u) => <li key={u}>{u}</li>)}
-          </ul>
-        </PanelCard>
-      ) : null}
-
-      <PanelCard title="投稿（日時順）" className="mb-4">
-        <DataTable columns={COLUMNS} rows={rows} pageSize={100} filter="投稿を絞り込む" emptyText="投稿がない" />
-      </PanelCard>
-
-      <PanelCard title="承認コマンド">
         {p.unresolved.length ? (
-          <p className="m-0 text-sm">
-            結べない投稿が {p.unresolved.length} 件あるため承認できない。上の一覧のとおり直してから、この画面を開き直す。
-          </p>
-        ) : (
-          <div className="flex flex-col gap-2 text-sm">
-            <p className="m-0">本文と日時を上の表で確かめたら、ターミナルで打つ（未承認 {p.toWrite} 件を承認する。予約後の投稿は書き換えない）。</p>
-            <div className="flex flex-wrap items-center gap-2">
-              <code className="text-xs">{cmd}</code>
-              <CopyButton text={cmd} label="コマンドをコピー" />
-            </div>
-          </div>
-        )}
-      </PanelCard>
+          <PanelCard title={`台帳に結べない投稿（${p.unresolved.length} 件）`} description="直してから開き直すと承認できる">
+            <ul className="m-0 list-disc pl-5 text-sm">
+              {p.unresolved.map((u) => <li key={u}>{u}</li>)}
+            </ul>
+          </PanelCard>
+        ) : null}
+
+        <DataTable columns={COLUMNS} rows={rows} filter="投稿を絞り込む" emptyText="投稿がない" />
+      </Stack>
     </>
   );
 }

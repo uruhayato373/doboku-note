@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { splitTodoBody } from '@/lib/todo-body';
 import { headers } from 'next/headers';
 import { BodySections, DocRefs, planHref, vscodeLink } from './parts';
 import { BacklogView, type BacklogQuery } from './backlog-view';
 import { readSnapshot, writeAccess, writeState } from '@/lib/todo-snapshot';
-import { DataTable, DetailList, DetailSheet, PanelCard, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, type DataTableColumn, type DataTableRow, type Tone } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5 } from '@/components/admin';
+import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { MonthlyReviewPlan } from '@/components/MonthlyReviewPlan';
 import { renderMarkdown } from '@/lib/markdown';
@@ -43,12 +43,14 @@ const TIERS: { key: TierKey; label: string }[] = [
 const tierKey = (card: TodoCard): TierKey => card.tier ?? 'none';
 const tierLabel = (card: TodoCard) => TIERS.find((tier) => tier.key === tierKey(card))?.label ?? '未設定';
 
-function TaskLink({ card, docRefs }: { card: TodoCard; docRefs?: { slug: string; title: string }[] }) {
+function TaskLink({ card, docRefs, backlog }: { card: TodoCard; docRefs?: { slug: string; title: string }[]; backlog?: BacklogRef }) {
   const prompt = buildPrompt(card);
   return (
     <DetailSheet trigger={card.title} title={card.title} description={card.id ?? undefined}>
       <DetailList
         items={[
+          { label: '台帳の題名', value: backlog?.title },
+          { label: '台帳の期日', value: backlog?.due },
           { label: '再開条件', value: card.wait ? card.wait + '待ち／' + card.resume : null },
           { label: '実行中', value: card.wip && card.claim ? <ClaimInfo claim={card.claim} /> : null },
           { label: 'Codex', value: card.codex ? 'バルク処理向き' : null },
@@ -111,19 +113,6 @@ function ClaimInfo({ claim }: { claim: TodoCard['claim'] }) {
   );
 }
 
-/** 台帳結線（backlogIndex ジョイン）。id はあるが台帳に無ければ drift（カード削除後の消し忘れ等）。 */
-function BacklogJoinInfo({ id, index }: { id: string | null; index: Map<string, BacklogRef> }) {
-  if (!id) return null;
-  const ref = index.get(id);
-  if (!ref) return <StatusBadge tone="bad">台帳なし</StatusBadge>;
-  return (
-    <span className="text-muted-foreground todo-plan-join">
-      <span className={'tier-dot ' + ref.tier} /> {ref.title}
-      {ref.due ? <> ・期日 {ref.due}</> : null}
-    </span>
-  );
-}
-
 /** Claude Code 実行者向け prompt テンプレ（コピーまで。実行はしない）。 */
 function buildPrompt(card: TodoCard): string {
   const cardId = card.id ?? '<DN-####>';
@@ -141,6 +130,15 @@ function buildPrompt(card: TodoCard): string {
   ].join('\n');
 }
 
+const CARD_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'tier', label: '優先' },
+  { key: 'title', label: 'タスク', wrap: true },
+  { key: 'kind', label: '種類' },
+  { key: 'due', label: '期日' },
+  { key: 'status', label: '状態' },
+];
+
+/** ?id= で指されたカードは先頭に置く */
 function BacklogTable({
   cards,
   focusId,
@@ -150,52 +148,35 @@ function BacklogTable({
   focusId?: string;
   docRefs: Map<string, { slug: string; title: string }[]>;
 }) {
-  if (!cards.length) return <p className="text-sm">該当するタスクはありません</p>;
-  return (
-    <TableFrame tableClassName="min-w-[680px]">
-      <TableHeader>
-        <TableRow>
-          <TableHead className="w-[74px]">優先</TableHead>
-          <TableHead>タスク</TableHead>
-          <TableHead className="w-[86px] max-[900px]:hidden">種類</TableHead>
-          <TableHead className="w-28 max-[900px]:hidden">期日</TableHead>
-          <TableHead className="w-[116px] max-[900px]:hidden">状態</TableHead>
-        </TableRow>
-      </TableHeader>
-      <TableBody className="[&_td]:align-top">
-        {cards.map((card) => (
-          <TableRow
-            key={card.path + card.line}
-            id={card.id ?? undefined}
-            className={[
-              card.wip ? 'is-wip' : '',
-              card.id === focusId ? 'todo-card-hit' : '',
-            ].filter(Boolean).join(' ') || undefined}
-          >
-            <TableCell>
-              <span className="todo-priority">
-                <span className={'tier-dot ' + tierKey(card)} />
-                {tierLabel(card)}
-              </span>
-            </TableCell>
-            <TableCell className="whitespace-normal min-w-0 [overflow-wrap:anywhere]">
-              <TaskLink card={card} docRefs={card.id ? docRefs.get(card.id) : undefined} />
-              {splitTodoBody(card.body).summary ? (
-                <p className="m-0 mt-0.5 text-xs text-muted-foreground">{splitTodoBody(card.body).summary}</p>
-              ) : null}
-              <div className="todo-task-meta">
-                {card.id ? <span className="todo-id">{card.id}</span> : null}
-                {card.wip ? <StatusBadge tone="warn">進行中</StatusBadge> : null}
-              </div>
-            </TableCell>
-            <TableCell className="max-[900px]:hidden">{card.kind ? <StatusBadge tone="info">{card.kind}</StatusBadge> : <span className="text-muted-foreground">—</span>}</TableCell>
-            <TableCell className="max-[900px]:hidden"><DueBadge due={card.due} /></TableCell>
-            <TableCell className="max-[900px]:hidden"><LifecycleStatusBadge status={card.lifecycleStatus} /></TableCell>
-          </TableRow>
-        ))}
-      </TableBody>
-    </TableFrame>
-  );
+  const ordered = [...cards].sort((a, b) => Number(b.id === focusId) - Number(a.id === focusId));
+  const rows: DataTableRow[] = ordered.map((card) => ({
+    id: card.path + card.line,
+    values: {
+      tier: tierLabel(card),
+      title: `${card.id ?? ''} ${card.title}`,
+      kind: card.kind ?? null,
+      due: card.due,
+      status: card.lifecycleStatus ? STATUS_LABEL[card.lifecycleStatus] : null,
+    },
+    cells: {
+      tier: (
+        <span className="todo-priority">
+          <span className={'tier-dot ' + tierKey(card)} />
+          {tierLabel(card)}
+        </span>
+      ),
+      title: (
+        <div className="flex min-w-0 flex-wrap items-baseline gap-2 [overflow-wrap:anywhere]">
+          <TaskLink card={card} docRefs={card.id ? docRefs.get(card.id) : undefined} />
+          {card.id ? <span className="todo-id">{card.id}</span> : null}
+          {card.wip ? <StatusBadge tone="warn">進行中</StatusBadge> : null}
+        </div>
+      ),
+      due: <DueBadge due={card.due} />,
+      status: <LifecycleStatusBadge status={card.lifecycleStatus} />,
+    },
+  }));
+  return <DataTable columns={CARD_COLUMNS} rows={rows} filter={rows.length > 30 ? 'ID・題名で絞り込む' : undefined} emptyText="該当するタスクはありません" />;
 }
 
 /** 計画項目の状態ラベルとトーン（値と StatusBadge の両方がこれを使う）。 */
@@ -229,12 +210,12 @@ function PlanTable({
   if (!cards.length) return <p className="text-sm">計画項目がありません</p>;
   const ordered = annual ? cards : [...cards].sort((a, b) => Number(a.complete) - Number(b.complete));
   const hasOwner = !annual && cards.some((card) => card.owner);
-  const columns: DataTableColumn[] = [
-    ...(!annual ? [{ key: 'section', label: '区分', wrap: true }] : []),
+  const columns = [
+    ...(!annual ? [{ key: 'section', label: '区分' }] : []),
     { key: 'title', label: annual ? '時期・テーマ' : '実行項目', wrap: true },
     ...(!annual ? [{ key: 'status', label: '状態' }] : []),
     ...(hasOwner ? [{ key: 'owner', label: '担当' }] : []),
-  ];
+  ] as UpTo5<DataTableColumn>;
   const rows: DataTableRow[] = ordered.map((card) => {
     const { status, tone } = planStatus(card);
     return {
@@ -242,10 +223,10 @@ function PlanTable({
       values: { section: card.section ?? card.fileLabel, title: card.title, status, owner: card.owner ?? null },
       cells: {
         title: (
-          <div className="min-w-0 [overflow-wrap:anywhere]">
-            <TaskLink card={card} />
+          <div className="flex min-w-0 flex-wrap items-baseline gap-2 [overflow-wrap:anywhere]">
+            <TaskLink card={card} backlog={card.id ? backlogRefs?.get(card.id) : undefined} />
             {card.id ? <span className="todo-id">{card.id}</span> : null}
-            {backlogRefs ? <BacklogJoinInfo id={card.id} index={backlogRefs} /> : null}
+            {backlogRefs && card.id && !backlogRefs.has(card.id) ? <StatusBadge tone="bad">台帳なし</StatusBadge> : null}
           </div>
         ),
         status: <StatusBadge tone={tone}>{status}</StatusBadge>,
@@ -253,7 +234,7 @@ function PlanTable({
       },
     };
   });
-  return <DataTable columns={columns} rows={rows} pageSize={100} filter={rows.length > 30 ? '区分・項目で絞り込む' : undefined} />;
+  return <DataTable columns={columns} rows={rows} filter={rows.length > 30 ? '区分・項目で絞り込む' : undefined} />;
 }
 
 export default async function TodoPage({ searchParams }: { searchParams: Promise<Query> }) {
@@ -299,14 +280,17 @@ export default async function TodoPage({ searchParams }: { searchParams: Promise
     <>
       <PageHead title={meta?.label ?? 'TODO'} sub={sub} />
 
-      {layer === 'monthly' && meta?.notes ? (
-        <PanelCard title="今月の成果目標" className="mb-3">
-          <div className="md-prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(meta.notes) }} />
-        </PanelCard>
-      ) : null}
-      {layer === 'monthly' ? <MonthlyReviewPlan /> : null}
-
-      {main}
+      <Stack gap="lg">
+        {layer === 'monthly' && meta?.notes ? (
+          <p className="m-0 text-sm">
+            <DetailSheet trigger={<span className="underline">今月の成果目標を読む</span>} title="今月の成果目標">
+              <div className="md-prose" dangerouslySetInnerHTML={{ __html: renderMarkdown(meta.notes) }} />
+            </DetailSheet>
+          </p>
+        ) : null}
+        {layer === 'monthly' ? <MonthlyReviewPlan /> : null}
+        {main}
+      </Stack>
     </>
   );
 }

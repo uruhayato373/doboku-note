@@ -9,6 +9,7 @@ import { execFileSync } from 'node:child_process';
 import { statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { DRIVE_MANIFEST_PATH, driveGroupFor, driftDirection, toVaultRel } from './drive-vault.mjs';
+import { DRIVE_TRASH_REL, parseDriveTrash, trashIndex } from './drive-trash.mjs';
 import { REPO_ROOT } from './repository-paths.mjs';
 
 /** Drive へ置く素材がある根。ここの外に一致する group を足したら tests/drive-vault-backup.test.mjs が止める */
@@ -45,10 +46,15 @@ export function listDriveFiles(root, cfg) {
  *   attention … Drive と違うが自動で上書きしない（作り直せない素材・書き換えない group・日時で判断できない）
  *   stale     … Drive の方が新しい（手元の古い版で上書きしない・DN-0770）／別の作業コピーの作業中の版
  *   settling  … 書き込みの途中かもしれない。次の回に送る
- * @param {{ file: { group: any, bytes: number, mtimeMs: number }, entry?: any, isMain?: boolean, sha256?: string | null, now?: number }} input
+ *   trashed   … Drive で片付けた中身と同じ（state.drive-trash）。上げ直さない
+ * @param {{ file: { group: any, bytes: number, mtimeMs: number }, entry?: any, trashed?: { sha256: string, bytes: number }[], isMain?: boolean, sha256?: string | null, now?: number }} input
  */
-export function decideBackup({ file, entry = null, isMain = true, sha256 = null, now = Date.now() }) {
+export function decideBackup({ file, entry = null, trashed = [], isMain = true, sha256 = null, now = Date.now() }) {
   const settling = now - file.mtimeMs < SETTLE_MS;
+  if (!entry && trashed.some((t) => t.bytes === file.bytes)) {
+    if (!sha256) return 'hash';
+    if (trashed.some((t) => t.sha256 === sha256)) return 'trashed';
+  }
   if (!entry) return settling ? 'settling' : 'upload';
   const drift = driftDirection(file.mtimeMs, entry);
   if (drift === 'vault-newer') return file.bytes === entry.bytes ? 'same' : 'stale';
@@ -65,9 +71,16 @@ export function publishedManifestText(ref = 'origin/develop') {
   return git(['show', `${ref}:${MANIFEST_REPO_PATH}`]);
 }
 
-/** 消そうとしている checkout にだけある素材（台帳に同じ大きさの行が無いもの）。台帳は origin/develop を見る */
-export function unsavedDriveFiles(root, cfg, entries) {
-  return listDriveFiles(root, cfg).filter((f) => entries[f.rel]?.bytes !== f.bytes).map((f) => f.raw);
+/** origin/develop の、Drive で片付けた記録（path → 行の配列）。記録がまだ無い版なら空 */
+export function publishedTrashIndex(ref = 'origin/develop') {
+  if (!git(['ls-tree', '--name-only', ref, '--', DRIVE_TRASH_REL]).trim()) return new Map();
+  return trashIndex(parseDriveTrash(git(['show', `${ref}:${DRIVE_TRASH_REL}`])));
+}
+
+/** 消そうとしている checkout にだけある素材（台帳にも片付けた記録にも同じ大きさの行が無いもの）。どちらも origin/develop を見る */
+export function unsavedDriveFiles(root, cfg, entries, trash = new Map()) {
+  const known = (f) => entries[f.rel]?.bytes === f.bytes || (!entries[f.rel] && (trash.get(f.rel) ?? []).some((t) => t.bytes === f.bytes));
+  return listDriveFiles(root, cfg).filter((f) => !known(f)).map((f) => f.raw);
 }
 
 /** base から work へ変わった行だけを latest に重ねる（pure）。保存の間に develop へ入った他の登録を消さない */

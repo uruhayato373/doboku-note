@@ -20,7 +20,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { loadDriveConfig, loadDriveManifest, realBytesAndHashes, writeDriveManifestAtomic } from '../lib/drive-vault.mjs';
-import { MANIFEST_REPO_PATH, decideBackup, git, listDriveFiles, mergeManifestRows, publishedManifestText } from '../lib/drive-vault-backup.mjs';
+import { MANIFEST_REPO_PATH, decideBackup, git, listDriveFiles, mergeManifestRows, publishedManifestText, publishedTrashIndex } from '../lib/drive-vault-backup.mjs';
 import { loadConfig as loadHygieneConfig } from '../local/disk-hygiene.mjs';
 import { parseWorktreeList } from '../lib/disk-hygiene.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -57,6 +57,7 @@ const pathsFile = (name, paths) => {
 /** 本体と worktree の素材を見て、扱いごとに分ける */
 async function plan(entries) {
   const roots = parseWorktreeList(git(['worktree', 'list', '--porcelain'])).filter((w) => !w.prunable && !w.bare);
+  const trash = publishedTrashIndex();
   const uploads = [];
   const attention = [];
   const counts = {};
@@ -68,11 +69,11 @@ async function plan(entries) {
     total += files.length;
     const picked = [];
     for (const file of files) {
-      const input = { file, entry: entries[file.rel], isMain: index === 0 };
+      const input = { file, entry: entries[file.rel], trashed: trash.get(file.rel), isMain: index === 0 };
       let decision = queued.has(file.rel) ? 'same' : decideBackup(input);
       if (decision === 'hash') decision = decideBackup({ ...input, sha256: (await realBytesAndHashes(file.abs)).sha256 });
       counts[decision] = (counts[decision] ?? 0) + 1;
-      if (index === 0 && decision !== 'same') drifted.add(file.rel);
+      if (index === 0 && !['same', 'trashed'].includes(decision)) drifted.add(file.rel);
       if (decision === 'attention') attention.push(file.rel);
       if (decision === 'upload') { picked.push(file); queued.add(file.rel); }
     }

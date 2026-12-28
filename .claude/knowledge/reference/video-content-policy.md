@@ -168,6 +168,8 @@ npm run drive-vault-sync -- --group video-render-artifact --commit
 npm run drive-vault-sync -- --pull --group video-render-artifact --commit
 npm run youtube-renders:prune -- --cloud                         # dry-run
 npm run youtube-renders:prune -- --cloud --commit                # Drive一致＋公開済み派生物だけ削除
+npm run youtube-renders:prune -- --drive                         # Drive の重複の dry-run
+npm run youtube-renders:prune -- --drive --commit                # 公開済みの重複を Drive のゴミ箱へ
 ```
 
 YouTube の stage スクリプトはローカル実体が無くても、`video-render-artifact` 台帳の sha256 と一致する
@@ -175,6 +177,15 @@ YouTube の stage スクリプトはローカル実体が無くても、`video-r
 `scheduled` / `published` のパックと再生成可能な派生物だけを削除し、QA 待ち・`rendered` の通常動画と
 サムネイルは作業セットとして保持する。台帳外・クラウド未到達・ローカル hash 不一致は削除せず停止する。
 安全ゲートは `tests/video-cache-prune.test.mjs` で機械検証する。
+
+`--drive` は、描画一式（`制作物/動画レンダー/`）と採用素材（`制作物/コンテンツ/`）の両方にある同じ中身を、公開後に描画側だけゴミ箱へ入れる。
+
+- **対象**: 通常動画の公開行が全部 `published` か `stopped` で、`published` が 1 本以上ある作品。`shorts/<key>/` はその Shorts の公開行も同じ条件にする（停止・下書きの Shorts は `stage-youtube-shorts-r2` がこのパスを読む）。`content/` の文書が名指しするパスは残す。
+- **照合**: 消す側と残す側を、クラウドの sha256・md5・容量で確かめる。1 件でも合わなければ何も動かさず exit 1。
+- **後始末**: ゴミ箱で同じファイル ID を確かめたものだけ `drive-manifest.json` から外し、`.claude/state/assets/drive-trash.json` に残す。この 2 ファイルを同じ commit で develop へ入れる。入るまでは毎日の自動保存が「クラウドに無い」と知らせる。
+- **戻し方**: 30 日以内に Drive のゴミ箱から戻し（記録の `driveFileId`）、`drive-trash.json` の行を外して、`drive-manifest.json` の行を消した commit から戻す。
+- **手元の写し**: 自動保存は `drive-trash.json` を読み、同じ中身を上げ直さない。手元は `--cloud --commit` が、残した側を照合してから消す。
+- **いつ回すか**: 新しい定期実行は作らず、今は手で回す。目安は週次レビューのとき。最新の develop で `--drive` の dry-run を見て、件数があれば `--commit` する。毎日の `scripts/scheduled/disk-hygiene.sh` へ載せるなら `drive-vault-backup` の後に置く。その前に、`drive-vault-backup` の台帳の push を、行の削除と `drive-trash.json` も運べるように広げる（今は足した行と変えた行だけを運ぶ）。
 
 ### 総まとめ（聞き流し）パック
 

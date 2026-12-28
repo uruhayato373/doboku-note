@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 
-import { DataTable, PanelCard, StatusBadge, type DataTableColumn, type Tone } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, PanelCard, StatusBadge, type DataTableColumn, type Tone, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { findRepoRoot, repoPath } from '@/lib/repo-root';
 import { auditQualificationSsot, ALLOW_PATH, DERIVED_FILES } from '../../../../../../scripts/lib/qualification-ssot.mjs';
 import { loadExamStages } from '../../../../../../scripts/lib/exam-stages.mjs';
@@ -29,24 +30,21 @@ interface Audit {
 const PORTFOLIO_TONE: Record<string, Tone> = { active: 'good', candidate: 'neutral', declined: 'neutral' };
 const orName = (v: string | null | undefined, fallback: string) => v ?? <span className="text-muted-foreground">（{fallback}）</span>;
 
-const QUALIFICATION_COLUMNS: DataTableColumn[] = [
+const QUALIFICATION_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'order', label: '順', num: true },
   { key: 'label', label: '正式名' },
   { key: 'shortLabel', label: '短い名前' },
-  { key: 'badgeLabel', label: 'ごく短い名前' },
-  { key: 'id', label: 'id' },
   { key: 'family', label: 'ファミリー' },
   { key: 'portfolio', label: '展開' },
-  { key: 'stages', label: '試験区分', wrap: true },
 ];
-const GROUP_COLUMNS: DataTableColumn[] = [
+const GROUP_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '正式名' },
   { key: 'shortLabel', label: '短い名前' },
   { key: 'badgeLabel', label: 'ごく短い名前' },
   { key: 'id', label: 'id' },
   { key: 'members', label: '構成', wrap: true },
 ];
-const ALLOW_COLUMNS: DataTableColumn[] = [
+const ALLOW_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'file', label: 'ファイル' },
   { key: 'path', label: '場所' },
   { key: 'count', label: '該当', num: true },
@@ -75,10 +73,8 @@ export function QualificationSsot() {
   const derivedFiles = (DERIVED_FILES as { file: string }[]).map((d) => d.file);
 
   return (
-    <>
-      <PanelCard
-        title="名前の写しの検査"
-      >
+    <Stack>
+      <PanelCard title="名前の写しの検査">
         <div className="flex flex-wrap items-center gap-3 text-sm">
           {fail ? <StatusBadge tone="bad">違反 {fail} 件</StatusBadge> : <StatusBadge tone="good">合格</StatusBadge>}
           <span>設定の写し {v.config.violations.length} 件</span>
@@ -92,16 +88,21 @@ export function QualificationSsot() {
               <li key={`c${x.file}${x.path}`}><code>{x.file}</code> <code>{x.path}</code> — 名前を消して qualification: で指す</li>
             ))}
             {v.derived.diffs.map((d) => (
-              <li key={`d${d.file}${d.slug}`}><code>{d.file}</code> {d.slug}: 「{d.current}」→「{d.want}」— <code>npm run sync-qualification-names</code></li>
+              <li key={`d${d.file}${d.slug}`}><code>{d.file}</code> {d.slug}: 「{d.current}」→「{d.want}」</li>
             ))}
             {v.code.hits.map((h) => (
               <li key={`h${h.file}${h.line}`}><code>{h.file}:{h.line}</code> {h.text}</li>
             ))}
           </ul>
         )}
+        {v.derived.diffs.length > 0 && (
+          <DetailSheet trigger="食い違いの直し方" title="食い違いの直し方">
+            <DetailList items={[{ label: 'コマンド', value: <code className="text-xs">npm run sync-qualification-names</code> }]} />
+          </DetailSheet>
+        )}
       </PanelCard>
 
-      <PanelCard title="資格">
+      <Section title="資格">
         <DataTable
           columns={QUALIFICATION_COLUMNS}
           rows={reg.qualifications.map((q, i) => {
@@ -112,26 +113,25 @@ export function QualificationSsot() {
                 order: i + 1,
                 label: q.label,
                 shortLabel: q.shortLabel ?? null,
-                badgeLabel: q.badgeLabel ?? null,
-                id: q.id,
                 family: reg.families[q.family] ?? q.family,
                 portfolio: q.portfolio,
-                stages: stages || null,
               },
               cells: {
+                label: (
+                  <DetailSheet trigger={q.label} title={q.label}>
+                    <DetailList items={[{ label: 'ごく短い名前', value: q.badgeLabel }, { label: 'id', value: <code className="text-xs">{q.id}</code> }, { label: '試験区分', value: stages }, { label: '展開の意味', value: reg.portfolioStatuses[q.portfolio] }]} />
+                  </DetailSheet>
+                ),
                 shortLabel: orName(q.shortLabel, '正式名'),
-                badgeLabel: orName(q.badgeLabel, '短い名前'),
-                id: <code className="text-xs">{q.id}</code>,
-                portfolio: <StatusBadge tone={PORTFOLIO_TONE[q.portfolio] ?? 'neutral'} title={reg.portfolioStatuses[q.portfolio] ?? q.portfolio}>{q.portfolio}</StatusBadge>,
+                portfolio: <StatusBadge tone={PORTFOLIO_TONE[q.portfolio] ?? 'neutral'}>{q.portfolio}</StatusBadge>,
               },
             };
           })}
-          pageSize={100}
           emptyText="読めなかった"
         />
-      </PanelCard>
+      </Section>
 
-      <PanelCard title="まとまり（groups）">
+      <Section title="まとまり">
         <DataTable
           columns={GROUP_COLUMNS}
           rows={Object.entries(reg.groups ?? {}).map(([id, g]) => ({
@@ -143,12 +143,11 @@ export function QualificationSsot() {
               id: <code className="text-xs">{id}</code>,
             },
           }))}
-          pageSize={100}
           emptyText="なし"
         />
-      </PanelCard>
+      </Section>
 
-      <PanelCard title="許可した例外">
+      <Section title="許可した例外">
         <DataTable
           columns={ALLOW_COLUMNS}
           rows={v.allowRules.map((a) => ({
@@ -156,11 +155,10 @@ export function QualificationSsot() {
             values: { file: a.file, path: a.path, count: allowedCount(a.file, a.reason), reason: a.reason },
             cells: { file: <code className="text-xs">{a.file}</code>, path: <code className="text-xs">{a.path}</code> },
           }))}
-          pageSize={100}
           filter={v.allowRules.length > 30 ? 'ファイル・場所・理由で絞り込む' : undefined}
           emptyText="なし"
         />
-      </PanelCard>
-    </>
+      </Section>
+    </Stack>
   );
 }

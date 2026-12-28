@@ -3,7 +3,6 @@ import { join } from 'node:path';
 import Link from 'next/link';
 import { PageHead } from '@/components/ui';
 import { Grid, Section, Stack } from '@/components/layout';
-import { TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { findRepoRoot } from '@/lib/repo-root';
 import { buildReport, reviewPeriod, samePeriod } from '../../../../../../scripts/lib/business-direction.mjs';
 import { buildProcedureView, buildReviewView, buildRunHistory, runKeyOfPeriod } from '../../../../../../scripts/lib/review-wiring.mjs';
@@ -19,11 +18,11 @@ import { SearchMonitorSummary } from '@/components/SearchMonitorPanel';
 import { dnsByExperiment, experimentDns } from '@/lib/dn-refs';
 import { jstDateTime } from '@/lib/format';
 import { GAP_LABEL } from '@/lib/kpi-tree';
-import { StatusBadge, type Tone, DataTable, DetailSheet, DetailText, PanelCard, StatCard, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { StatusBadge, type Tone, DataTable, DetailList, DetailSheet, DetailText, FilterSelect, ScreenTabs, StatRow, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
 
 /**
  * 戦略 ＞ レビュー（週次・月次）の共通部品。画面には人が目で確かめる・決めることだけを出す
- * （手順の正本は review-wiring.json、判定は scripts/lib/review-wiring.mjs。根拠の細目はマウスで出す）。
+ * （手順の正本は review-wiring.json、判定は scripts/lib/review-wiring.mjs。根拠の細目は名前を押して出す）。
  */
 type Input = { command: string; label: string };
 type Stage = { stage: string; judge: Input[]; check: Input[] };
@@ -80,11 +79,13 @@ export function Current({ sel, cadenceId }: { sel: Selected; cadenceId: 'weekly'
   const v = VERDICT[sel.verdict];
   return (
     <Stack gap="sm">
-      <Grid min="sm">
-        <StatCard label="振り返り期間" value={sel.period ? `${md(sel.period.startDate)}〜${md(sel.period.endDate)}` : '—'} />
-        <StatCard label="記録" value={sel.review ? (sel.review.status === 'provisional' ? '暫定' : '確定') : 'なし'} />
-        <StatCard label="判定" value={<StatusBadge tone={v.tone}>{v.label}</StatusBadge>} />
-      </Grid>
+      <StatRow
+        items={[
+          { label: '振り返り期間', value: sel.period ? `${md(sel.period.startDate)}〜${md(sel.period.endDate)}` : '—' },
+          { label: '記録', value: sel.review ? (sel.review.status === 'provisional' ? '暫定' : '確定') : 'なし' },
+          { label: '判定', value: <StatusBadge tone={v.tone}>{v.label}</StatusBadge> },
+        ]}
+      />
       {sel.reasons.length > 0 && (
         <ul className="m-0 pl-5 text-sm">
           {sel.reasons.map((r) => (
@@ -118,9 +119,9 @@ const LAUNCHD: Record<string, { label: string; tone: Tone }> = {
 export function AutomationStatus({ a, cadenceId }: { a: Automation; cadenceId: 'weekly' | 'monthly' }) {
   if (!a) return null;
   return (
-    <Grid min="lg">
+    <Grid min="lg" gap="lg">
         {cadenceId === 'weekly' && (
-          <PanelCard title="下書き（土曜の Mac）"><div className="flex flex-col gap-2 text-sm">
+          <Section title="下書き（土曜の Mac）"><div className="flex flex-col gap-2 text-sm">
               {!a.draft ? (
                 <p className="m-0">まだ無い</p>
               ) : 'broken' in a.draft ? (
@@ -144,10 +145,10 @@ export function AutomationStatus({ a, cadenceId }: { a: Automation; cadenceId: '
                 </>
               )}
             </div>
-          </PanelCard>
+          </Section>
         )}
         {cadenceId === 'weekly' && (
-          <PanelCard title="土曜の自動実行（Mac）"><div className="flex flex-col gap-2 text-sm">
+          <Section title="土曜の自動実行（Mac）"><div className="flex flex-col gap-2 text-sm">
               {!a.launchd ? (
                 <p className="m-0">確かめられない</p>
               ) : a.launchd.last ? (
@@ -161,9 +162,9 @@ export function AutomationStatus({ a, cadenceId }: { a: Automation; cadenceId: '
               )}
               <Link href="/ops/mac">Mac の自動実行</Link>
             </div>
-          </PanelCard>
+          </Section>
         )}
-        <PanelCard title="点検と Issue"><div className="flex flex-col gap-2 text-sm">
+        <Section title="点検と Issue"><div className="flex flex-col gap-2 text-sm">
             {!a.checks ? (
               <p className="m-0">この回の点検の記録が無い</p>
             ) : (
@@ -186,12 +187,12 @@ export function AutomationStatus({ a, cadenceId }: { a: Automation; cadenceId: '
               </>
             )}
           </div>
-        </PanelCard>
+        </Section>
     </Grid>
   );
 }
 
-const STEP_COLUMNS: DataTableColumn[] = [
+const STEP_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'order', label: '#', num: true },
   { key: 'step', label: 'やること', wrap: true },
   { key: 'state', label: '実施' },
@@ -213,20 +214,9 @@ function stepRows(procedure: Procedure): DataTableRow[] {
   }));
 }
 
-/** 手順（何をやるか）と、それぞれ実施できたか。根拠はマウスで出す。 */
+/** 手順（何をやるか）と、それぞれ実施できたか。根拠は名前を押して開く。 */
 export function Checklist({ procedure }: { procedure: Procedure }) {
-  return (
-    <DataTable columns={STEP_COLUMNS} rows={stepRows(procedure)} pageSize={20} />
-  );
-}
-
-function Count({ label, value, href }: { label: string; value: React.ReactNode; href?: string }) {
-  return (
-    <div className="flex flex-col border-l-[3px] border-border py-1 pl-3">
-      <span className="text-xs text-muted-foreground">{label}</span>
-      <span className="text-2xl font-bold tabular-nums">{href ? <Link href={href}>{value}</Link> : value}</span>
-    </div>
-  );
+  return <DataTable columns={STEP_COLUMNS} rows={stepRows(procedure)} />;
 }
 
 /** 期限の来た実験（npm run check-experiment-due と同じ判定＝scripts/lib/experiment-due.mjs） */
@@ -239,12 +229,10 @@ const DUE_KIND: Record<string, { label: string; tone: Tone }> = {
   PENDING: { label: '人の作業待ち', tone: 'info' },
   NO_BASELINE: { label: '基準値なし', tone: 'bad' },
 };
-const DUE_COLUMNS: DataTableColumn[] = [
+const DUE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'title', label: '実験', wrap: true },
   { key: 'kinds', label: '種別' },
   { key: 'next', label: '次の確認日' },
-  { key: 'todo', label: 'やること', wrap: true, sortable: false },
-  { key: 'dns', label: '関係する案件', sortable: false },
 ];
 
 /** 期限の来た実験の一覧。台帳を読めなければ「未取得」、0 件なら「なし」 */
@@ -253,61 +241,68 @@ export function DueExperiments({ due }: { due: DueExperiment[] | null }) {
   if (due.length === 0) return <p className="m-0 text-sm text-muted-foreground">なし</p>;
   const rows: DataTableRow[] = due.map((e) => ({
     id: e.id,
-    values: { title: `${e.id} ${e.title}`, kinds: e.kinds.map((k) => DUE_KIND[k]?.label ?? k).join('・'), next: e.nextCheckDate, todo: e.todo, dns: e.dns.join(' ') },
+    values: { title: e.title, kinds: e.kinds.map((k) => DUE_KIND[k]?.label ?? k).join('・'), next: e.nextCheckDate },
     cells: {
-      title: <span><span className="font-mono text-xs text-muted-foreground">{e.id}</span> {e.title}</span>,
+      title: (
+        <DetailSheet trigger={e.title} title={e.title} description={e.id}>
+          <DetailText title="やること" items={[e.todo]} />
+          <DetailList
+            items={[
+              { label: '関係する案件', value: e.dns.length ? <span className="flex flex-wrap gap-2">{e.dns.map((d) => <Link key={d} href={`/todo?id=${d}`} className="font-mono text-xs underline">{d}</Link>)}</span> : null },
+            ]}
+          />
+        </DetailSheet>
+      ),
       kinds: <span className="flex flex-wrap gap-1">{e.kinds.map((k) => <StatusBadge key={k} tone={DUE_KIND[k]?.tone ?? 'neutral'}>{DUE_KIND[k]?.label ?? k}</StatusBadge>)}</span>,
-      next: e.nextCheckDate ?? '—',
-      todo: <span className="line-clamp-2 text-xs" title={e.todo}>{e.todo}</span>,
-      dns: e.dns.length ? <span className="flex flex-wrap gap-1">{e.dns.map((d) => <Link key={d} href={`/todo?id=${d}`} className="font-mono text-xs hover:underline">{d}</Link>)}</span> : null,
     },
   }));
-  return <DataTable columns={DUE_COLUMNS} rows={rows} pageSize={20} />;
+  return <DataTable columns={DUE_COLUMNS} rows={rows} />;
 }
 
-/** 選んだ回の判断（人が読む）と、今の回だけ人が決めるバックログのカード。 */
+/** 長い記録は最初の 1 文だけを出し、全文はシートで読む */
+function Lead({ title, text }: { title: string; text: string }) {
+  const first = text.split(/(?<=。)|\n/)[0]!;
+  const lead = first.length > 90 ? `${first.slice(0, 90)}…` : first;
+  return (
+    <div>
+      <div className="text-xs text-muted-foreground">{title}</div>
+      <p className="m-0">
+        {lead}{' '}
+        {lead !== text && (
+          <DetailSheet trigger={<span className="text-xs underline">全文</span>} title={title}>
+            <DetailText title={title} items={[text]} />
+          </DetailSheet>
+        )}
+      </p>
+    </div>
+  );
+}
+
+/** 選んだ回の判断（人が読む）と、今の回だけ人が決めるバックログのカードの件数。 */
 export function Outcome({ c, review, gate }: { c: Cadence; review: Review | null; gate: Gate | null }) {
   return (
-    <Stack>
-      <Grid min="lg">
-        <PanelCard title="判断の記録">
-          <div className="flex flex-col gap-3 text-sm leading-relaxed">
-            {review ? (
-              <>
-                <div>
-                  <div className="text-xs text-muted-foreground">決めたこと</div>
-                  <p className="m-0">{review.decision}</p>
-                </div>
-                <div>
-                  <div className="text-xs text-muted-foreground">次の一手</div>
-                  <p className="m-0">{review.nextAction}</p>
-                </div>
-              </>
-            ) : (
-              <p className="m-0">まだ記録がない</p>
-            )}
-          </div>
-        </PanelCard>
-        {gate && (
-          <PanelCard title="人が決めるカード">
-              <Grid min="sm">
-                {c.id === 'weekly' ? (
-                  <>
-                    <Count label="判断待ち" value={gate.weekly.decisions.length} href="/todo?t=hold" />
-                    <Count label="期日切れ" value={gate.weekly.overdue.length} />
-                  </>
-                ) : (
-                  <>
-                    <Count label="時期の無い 🟢" value={gate.monthly.lowWithoutWhen.length} />
-                    <Count label="起票から 90 日超" value={gate.monthly.stale.length} />
-                  </>
-                )}
-              </Grid>
-            
-          </PanelCard>
+    <Section title="判断の記録">
+      <div className="flex flex-col gap-3 text-sm leading-relaxed">
+        {review ? (
+          <>
+            <Lead title="決めたこと" text={review.decision} />
+            <Lead title="次の一手" text={review.nextAction} />
+          </>
+        ) : (
+          <p className="m-0">まだ記録がない</p>
         )}
-      </Grid>
-    </Stack>
+        {gate &&
+          (c.id === 'weekly' ? (
+            <p className="m-0">
+              人が決めるカード: <Link href="/todo?t=hold">判断待ち {gate.weekly.decisions.length} 件</Link>・期日切れ {gate.weekly.overdue.length} 件
+            </p>
+          ) : (
+            <p className="m-0">
+              人が決めるカード: 時期の無い低優先 {gate.monthly.lowWithoutWhen.length} 件・起票から 90 日超 {gate.monthly.stale.length} 件
+            </p>
+          ))}
+      </div>
+    </Section>
   );
 }
 
@@ -459,16 +454,16 @@ function loadAutomation(root: string, cadenceId: 'weekly' | 'monthly', key: stri
 }
 
 /** 回の選択（月次＝月・週次＝週）。各回に判定を添える。 */
-export function RunPicker({ base, options, selected }: { base: string; options: RunOption[]; selected: string }) {
+export function RunPicker({ base, options, selected, cadenceId }: { base: string; options: RunOption[]; selected: string; cadenceId: 'weekly' | 'monthly' }) {
   return (
-    <TabsList aria-label="回" className="max-w-full justify-start overflow-x-auto">
-      {options.map((o, i) => (
-        <TabsTrigger key={o.key} href={i === 0 ? base : `${base}?run=${o.key}`} active={o.key === selected}>
-          {o.label}
-          <StatusBadge tone={VERDICT[o.verdict].tone}>{VERDICT[o.verdict].label}</StatusBadge>
-        </TabsTrigger>
-      ))}
-    </TabsList>
+    <FilterSelect
+      label={cadenceId === 'weekly' ? '週' : '月'}
+      options={options.map((o, i) => ({
+        label: `${o.label}・${VERDICT[o.verdict].label}`,
+        href: i === 0 ? base : `${base}?run=${o.key}`,
+        active: o.key === selected,
+      }))}
+    />
   );
 }
 
@@ -488,7 +483,7 @@ const REVIEW_TABS = [
   { id: 'auto', label: '自動化' },
 ] as const;
 
-/** 週次・月次ページの本体。タブ（実施と判断・手順・自動化）で切り替える */
+/** 週次・月次ページの本体。タブ（実施と判断・手順・自動化）で切り替え、その下で回を選ぶ */
 export function ReviewBody({ d, cadenceId, tab, base }: { d: ReviewData; cadenceId: 'weekly' | 'monthly'; tab?: string; base: string }) {
   const current = REVIEW_TABS.some((x) => x.id === tab) ? (tab as string) : 'status';
   const runQ = d.selected.current ? '' : `run=${d.selected.key}`;
@@ -498,19 +493,11 @@ export function ReviewBody({ d, cadenceId, tab, base }: { d: ReviewData; cadence
   };
   return (
     <Stack gap="lg">
-      <RunPicker base={base} options={d.options} selected={d.selected.key} />
-      {d.automation?.reportHref && (
-        <p className="m-0 text-sm">
-          <Link href={d.automation.reportHref}>この回のレビュー本文を読む</Link>
-        </p>
-      )}
-      <FilterBar className="mb-3!">
-        {REVIEW_TABS.map((x) => (
-          <FilterChip key={x.id} active={x.id === current} href={href(x.id)}>
-            {x.label}
-          </FilterChip>
-        ))}
-      </FilterBar>
+      <ScreenTabs tabs={REVIEW_TABS.map((x) => ({ label: x.label, href: href(x.id), active: x.id === current }))} />
+      <div className="flex flex-wrap items-center gap-4 text-sm">
+        <RunPicker base={base} options={d.options} selected={d.selected.key} cadenceId={cadenceId} />
+        {d.automation?.reportHref && <Link href={d.automation.reportHref}>この回のレビュー本文を読む</Link>}
+      </div>
       {current === 'status' && (
         <>
           <Current sel={d.selected} cadenceId={cadenceId} />

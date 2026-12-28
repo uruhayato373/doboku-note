@@ -1,15 +1,16 @@
 import Link from 'next/link';
-import { DataTable, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
-import { Grid, Section, Stack } from '@/components/layout';
+import { DataTable, DetailList, DetailSheet, DetailText, ScreenTabs, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { num, yen } from '@/lib/format';
-import { loadIssueView, type CalendarMark, type DnRef, type IssueState, type LeafView, type MetricValue, type Stage } from '@/lib/issues';
+import { loadIssueView, type CalendarMark, type DnRef, type ComparisonView, type IssueState, type LeafView, type MetricValue, type Stage } from '@/lib/issues';
 
 export const dynamic = 'force-dynamic';
 
 /**
  * /strategy/issues — 事業イシューマップ（人が見る画面・読み取り専用）。組み立ては lib/issues.ts、正本は config/issue-map.json。
  * 判定日はバックログのカード、KPI は事業レポートから引く。更新は weekly-review・monthly-review の段で行う。
+ * 表は問いと状態だけにし、根拠・指標・文章は名前を押して開くシートに置く。
  */
 const STATE: Record<IssueState, { label: string; tone: Tone }> = {
   seen: { label: '見えている', tone: 'good' },
@@ -34,11 +35,6 @@ const metricText = (m: MetricValue) => {
 };
 const todoHref = (id: string) => `/todo?f=backlog&id=${encodeURIComponent(id)}`;
 
-/** 列が多い表のセル。スマホでは横にスクロールさせ、1 文字ずつ折り返さない幅を保つ。 */
-function WideCell({ children }: { children: React.ReactNode }) {
-  return <div className="min-w-36 text-xs whitespace-normal">{children}</div>;
-}
-
 function Dn({ dn }: { dn: DnRef }) {
   return (
     <span className="whitespace-nowrap">
@@ -58,92 +54,124 @@ function Metric({ m }: { m: MetricValue }) {
   );
 }
 
-function LeafCard({ leaf }: { leaf: LeafView }) {
+const LEAF_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'question', label: '問い', wrap: true, sortable: false },
+  { key: 'state', label: '状態' },
+  { key: 'map', label: '掘り下げ', sortable: false },
+];
+
+function leafRow(leaf: LeafView): DataTableRow {
   const s = STATE[leaf.state];
-  return (
-    <div className="flex flex-col gap-1.5 rounded-md border p-3 dark:border-border">
-      <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-        <span className="font-mono text-xs text-muted-foreground">{leaf.id}</span>
-        <span className="text-sm font-semibold">{leaf.question}</span>
-        <span className="ml-auto flex flex-wrap gap-1">
+  return {
+    id: leaf.id,
+    values: { question: leaf.question, state: s.label, map: leaf.map?.label ?? null },
+    cells: {
+      question: (
+        <DetailSheet trigger={leaf.question} title={leaf.question} description={leaf.id}>
+          <DetailText title="根拠" items={[leaf.evidence]} />
+          <DetailText title="次の一手" items={[leaf.next]} />
+          <DetailList
+            items={[
+              { label: '指標', value: leaf.metrics.length + leaf.proposed.length ? (
+                <span className="flex flex-col gap-1">
+                  {leaf.metrics.map((m) => <Metric key={m.key} m={m} />)}
+                  {leaf.proposed.map((p) => <span key={p} className="text-muted-foreground">{p} 承認待ち</span>)}
+                </span>
+              ) : null },
+              { label: 'カード', value: leaf.dns.length ? <span className="flex flex-col gap-1">{leaf.dns.map((d) => <Dn key={d.id} dn={d} />)}</span> : null },
+              { label: '競合', value: leaf.competitors.length ? <span className="flex flex-col gap-1">{leaf.competitors.map((c) => <Link key={c.ref} href={c.href}>{c.label}</Link>)}</span> : null },
+              { label: '閉じたカード', value: leaf.closedDns.join('・') },
+            ]}
+          />
+        </DetailSheet>
+      ),
+      state: (
+        <span className="flex flex-wrap gap-1">
           <StatusBadge tone={s.tone}>{s.label}</StatusBadge>
           {leaf.focus && <StatusBadge tone="info">今月の重点</StatusBadge>}
-          {leaf.closedDns.length > 0 && <StatusBadge tone="warn" title={`閉じたカード: ${leaf.closedDns.join('・')}`}>更新の番</StatusBadge>}
+          {leaf.closedDns.length > 0 && <StatusBadge tone="warn">更新の番</StatusBadge>}
         </span>
-      </div>
-      <p className="m-0 text-xs leading-relaxed text-muted-foreground">{leaf.evidence}</p>
-      {leaf.next && <p className="m-0 text-xs">次: {leaf.next}</p>}
-      {leaf.metrics.length + leaf.proposed.length > 0 && (
-        <div className="flex flex-wrap gap-x-3 gap-y-0.5 text-xs">
-          {leaf.metrics.map((m) => <Metric key={m.key} m={m} />)}
-          {leaf.proposed.map((p) => <span key={p} className="text-muted-foreground">{p} 承認待ち</span>)}
-        </div>
-      )}
-      {leaf.dns.length + leaf.competitors.length > 0 || leaf.map ? (
-        <div className="flex flex-wrap gap-x-3 gap-y-0.5 text-xs">
-          {leaf.dns.map((d) => <Dn key={d.id} dn={d} />)}
-          {leaf.competitors.map((c) => <Link key={c.ref} href={c.href}>競合: {c.label}</Link>)}
-          {leaf.map && <Link href={`/strategy/issues?map=${leaf.map.id}`}>掘り下げ: {leaf.map.label}</Link>}
-        </div>
-      ) : null}
-    </div>
-  );
+      ),
+      map: leaf.map ? <Link href={`/strategy/issues?map=${leaf.map.id}`}>{leaf.map.label}</Link> : '—',
+    },
+  };
 }
 
-function StageCard({ no, stage, factValues }: { no: number; stage: Stage; factValues: Record<string, MetricValue> }) {
-  return (
-    <PanelCard title={`${'①②③④'[no]} ${stage.title}`}>
-      <Stack>
-        {stage.lead && <p className="m-0 text-sm">{stage.lead}</p>}
-        {stage.facts && (
-          <div className="flex flex-wrap gap-2 text-xs">
-            {stage.facts.map((f) => {
+const STAGE_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '段階', sortable: false },
+  { key: 'claim', label: '言いたいこと', wrap: true, sortable: false },
+];
+
+function stageRow(stage: Stage, no: number, factValues: Record<string, MetricValue>): DataTableRow {
+  const title = `${'①②③④'[no] ?? no + 1} ${stage.title}`;
+  const claim = stage.claim ?? stage.lead ?? null;
+  return {
+    id: stage.title,
+    values: { title, claim },
+    cells: {
+      title: (
+        <DetailSheet trigger={title} title={title}>
+          <DetailText title="前置き" items={[stage.lead]} />
+          <DetailList
+            items={(stage.facts ?? []).map((f) => {
               const live = f.metric ? factValues[f.metric] : null;
-              return (
-                <span key={f.label} className="rounded-md border px-2 py-1 dark:border-border">
-                  <span className="text-muted-foreground">{f.label} </span>
-                  <span className="font-medium tabular-nums">{live ? metricText(live) : f.value}</span>
-                </span>
-              );
+              return { label: f.label, value: live ? metricText(live) : f.value };
             })}
-          </div>
-        )}
-        {stage.claim && <p className="m-0 border-l-2 border-primary pl-3 text-sm">{stage.claim}</p>}
-        {stage.subs && <ol className="m-0 list-decimal space-y-1 pl-5 text-sm">{stage.subs.map((t) => <li key={t}>{t}</li>)}</ol>}
-        {stage.checks && (
-          <Grid min="md">
-            {stage.checks.map((c, i) => (
-              <div key={c.hypothesis} className="flex flex-col gap-1.5 rounded-md border p-3 dark:border-border">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="font-mono text-xs text-muted-foreground">{i + 1}</span>
-                  <StatusBadge tone={STATE[c.state].tone}>{STATE[c.state].label}</StatusBadge>
-                </div>
-                <p className="m-0 text-sm font-semibold">{c.hypothesis}</p>
-                <p className="m-0 text-xs text-muted-foreground">{c.evidence}</p>
-                <p className="m-0 text-xs">絵: {c.sketch}</p>
-                <p className="m-0 text-xs">白黒: {c.judge}</p>
-              </div>
-            ))}
-          </Grid>
-        )}
-        {stage.implications && <ol className="m-0 list-decimal space-y-1 pl-5 text-sm">{stage.implications.map((t) => <li key={t}>{t}</li>)}</ol>}
-        {stage.forks && <ul className="m-0 list-disc space-y-1 pl-5 text-xs text-muted-foreground">{stage.forks.map((t) => <li key={t}>分岐: {t}</li>)}</ul>}
-      </Stack>
-    </PanelCard>
+          />
+          <DetailText title="言いたいこと" items={[stage.claim]} />
+          <DetailText title="内訳" items={stage.subs ?? []} />
+          {stage.checks?.map((c, i) => (
+            <section key={c.hypothesis} className="flex flex-col gap-1">
+              <h3 className="text-sm font-semibold">{i + 1}. {c.hypothesis}</h3>
+              <span><StatusBadge tone={STATE[c.state].tone}>{STATE[c.state].label}</StatusBadge></span>
+              <p className="m-0 text-muted-foreground">{c.evidence}</p>
+              <p className="m-0">絵: {c.sketch}</p>
+              <p className="m-0">白黒: {c.judge}</p>
+            </section>
+          ))}
+          <DetailText title="示すこと" items={stage.implications ?? []} />
+          <DetailText title="分岐" items={stage.forks ?? []} />
+        </DetailSheet>
+      ),
+    },
+  };
+}
+
+/** 列の数がマップごとに違う表。先頭の列と次の 4 列までを出し、あふれた列は先頭を押して開く */
+function FreeTable({ columns, rows }: { columns: string[]; rows: string[][] }) {
+  const shown = columns.slice(0, 5);
+  return (
+    <DataTable
+      columns={shown.map((c, i) => ({ key: `c${i}`, label: c, wrap: true, sortable: false })) as UpTo5<DataTableColumn>}
+      rows={rows.map((r) => ({
+        id: r[0]!,
+        values: Object.fromEntries(shown.map((_, i) => [`c${i}`, r[i] ?? null])),
+        cells: columns.length > 5 ? {
+          c0: (
+            <DetailSheet trigger={r[0]} title={r[0]}>
+              <DetailList items={columns.slice(1).map((c, i) => ({ label: c, value: r[i + 1] }))} />
+            </DetailSheet>
+          ),
+        } : undefined,
+      }))}
+    />
   );
 }
 
-const JUDGMENT_COLUMNS: DataTableColumn[] = [
+const comparisonTable = (c: ComparisonView) => <FreeTable columns={['', ...c.columns]} rows={c.rows.map((r) => [r.label, ...r.cells])} />;
+
+const JUDGMENT_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'when', label: '判定日' },
   { key: 'issues', label: '問い' },
   { key: 'picture', label: '白黒がつく絵', wrap: true },
   { key: 'kpi', label: 'KPI', wrap: true, sortable: false },
 ];
-const RECEIPT_COLUMNS: DataTableColumn[] = [
+const RECEIPT_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'month', label: '月' },
   { key: 'total', label: '受取', num: true },
   { key: 'gap', label: '目標との差', num: true },
 ];
+const NOTE_COLUMNS: UpTo5<DataTableColumn> = [{ key: 'title', label: '気づき', wrap: true, sortable: false }];
 
 export default async function IssuesPage({ searchParams }: { searchParams: Promise<{ map?: string }> }) {
   const { map } = await searchParams;
@@ -172,147 +200,132 @@ export default async function IssuesPage({ searchParams }: { searchParams: Promi
     },
   }));
 
-  const calendarColumns: DataTableColumn[] = v.calendar
-    ? [
+  const calendarColumns = v.calendar
+    ? ([
         { key: 'label', label: '資格', wrap: true, sortable: false },
-        ...v.calendar.columns.map((c) => ({
-          key: c.id,
-          wrap: true,
-          sortable: false,
-          label: (
-            <WideCell>
-              <div>{c.label}</div>
-              <div className="font-normal text-muted-foreground">{c.sub}</div>
-            </WideCell>
-          ),
-        })),
-      ]
-    : [];
+        ...v.calendar.columns.map((c) => ({ key: c.id, wrap: true, sortable: false, label: c.label })),
+      ] as UpTo5<DataTableColumn>)
+    : null;
   const calendarRows: DataTableRow[] = (v.calendar?.rows ?? []).map((r) => ({
     id: r.id,
     values: { label: r.label, ...Object.fromEntries((v.calendar?.columns ?? []).map((c, i) => [c.id, r.cells[i]?.text ?? null])) },
     cells: {
-      label: (
-        <WideCell>
-          <div className="text-sm font-medium">{r.label}</div>
-          {r.sub && <div className="text-muted-foreground">{r.sub}</div>}
-          {r.receiptsYen != null && <div className="text-muted-foreground tabular-nums">累計の手取り {yen(r.receiptsYen)}</div>}
-          {r.receiptsYen != null && r.productCount ? (
-            <div className="text-muted-foreground tabular-nums">商品 {r.productCount} 本・1 本あたり {yen(Math.round(r.receiptsYen / r.productCount))}</div>
-          ) : null}
-        </WideCell>
-      ),
+      label:
+        r.sub || r.receiptsYen != null ? (
+          <DetailSheet trigger={r.label} title={r.label} description={r.sub ?? undefined}>
+            <DetailList
+              items={[
+                { label: '累計の手取り', value: r.receiptsYen != null ? yen(r.receiptsYen) : null },
+                { label: '商品', value: r.productCount ? `${r.productCount} 本` : null },
+                { label: '1 本あたり', value: r.receiptsYen != null && r.productCount ? yen(Math.round(r.receiptsYen / r.productCount)) : null },
+              ]}
+            />
+          </DetailSheet>
+        ) : (
+          r.label
+        ),
       ...Object.fromEntries(
         (v.calendar?.columns ?? []).map((col, i) => {
           const c = r.cells[i];
+          const head = c?.head || c?.text;
           return [
             col.id,
-            c && (
-              <WideCell>
-                {c.head && <div className={`font-semibold ${MARK_CLASS[c.mark]}`}>{c.head}</div>}
-                {c.text && <div className="text-muted-foreground">{c.text}</div>}
-                {c.dns.length > 0 && <div className="mt-0.5 flex flex-col">{c.dns.map((d) => <Dn key={d.id} dn={d} />)}</div>}
-                {c.closedDns.length > 0 && <div className="mt-0.5"><StatusBadge tone="warn" title={`閉じたカード: ${c.closedDns.join('・')}`}>更新の番</StatusBadge></div>}
-              </WideCell>
-            ),
+            c && head ? (
+              <span className="flex flex-col items-start gap-0.5 text-xs">
+                <DetailSheet trigger={<span className={`font-semibold ${MARK_CLASS[c.mark]}`}>{head}</span>} title={`${r.label}・${col.label}`} description={col.sub}>
+                  <DetailText title="内容" items={[c.text]} />
+                  <DetailList
+                    items={[
+                      { label: 'カード', value: c.dns.length ? <span className="flex flex-col gap-1">{c.dns.map((d) => <Dn key={d.id} dn={d} />)}</span> : null },
+                      { label: '閉じたカード', value: c.closedDns.join('・') },
+                    ]}
+                  />
+                </DetailSheet>
+                {c.closedDns.length > 0 && <StatusBadge tone="warn">更新の番</StatusBadge>}
+              </span>
+            ) : null,
           ];
         }),
       ),
-    },
-  }));
-  const comparisonColumns: DataTableColumn[] = v.comparison
-    ? [{ key: 'label', label: '', wrap: true, sortable: false }, ...v.comparison.columns.map((c, i) => ({ key: `q${i}`, label: c, wrap: true, sortable: false }))]
-    : [];
-  const comparisonRows: DataTableRow[] = (v.comparison?.rows ?? []).map((r) => ({
-    id: r.label,
-    values: { label: r.label, ...Object.fromEntries(r.cells.map((c, i) => [`q${i}`, c])) },
-    cells: {
-      label: <span className="text-xs text-muted-foreground">{r.label}</span>,
-      ...Object.fromEntries(r.cells.map((c, i) => [`q${i}`, <WideCell key={i}>{c}</WideCell>])),
     },
   }));
 
   return (
     <>
       <PageHead title="イシューマップ" sub={`根拠の観測 ${m.asOf}・KPI ${v.period.startDate.slice(0, 7)}`} />
-      <FilterBar className="mb-3!">
-        {v.maps.map((x) => (
-          <FilterChip key={x.id} active={x.id === m.id} href={x.id === v.maps[0]?.id ? '/strategy/issues' : `/strategy/issues?map=${x.id}`}>
-            {x.label}
-          </FilterChip>
-        ))}
-      </FilterBar>
-
       <Stack gap="lg">
-        <PanelCard title={m.question} description={v.parent ? <Link href={`/strategy/issues?map=${v.parent.mapId}`}>全体の {v.parent.issue} を掘り下げたマップ</Link> : undefined}>
-          <Stack>
-            <p className="m-0 text-sm">{m.stance}</p>
-            <div className="flex flex-wrap gap-2 text-xs text-muted-foreground">
-              {m.criteria.map((c) => <span key={c} className="rounded-md border px-2 py-0.5 dark:border-border">{c}</span>)}
-            </div>
-          </Stack>
-        </PanelCard>
+        <ScreenTabs
+          tabs={v.maps.map((x) => ({ label: x.label, href: x.id === v.maps[0]?.id ? '/strategy/issues' : `/strategy/issues?map=${x.id}`, active: x.id === m.id }))}
+        />
+        <div className="flex flex-col gap-1">
+          <p className="m-0 text-base font-semibold">{m.question}</p>
+          <p className="m-0 flex flex-wrap gap-4 text-sm">
+            <DetailSheet trigger={<span className="underline">前提と判断基準</span>} title={m.question}>
+              <DetailText title="立場" items={[m.stance]} />
+              <DetailText title="判断基準" items={m.criteria} />
+              <DetailText title="分解の問い" items={[m.asks]} />
+            </DetailSheet>
+            {v.parent && <Link href={`/strategy/issues?map=${v.parent.mapId}`}>全体の {v.parent.issue} を掘り下げたマップ</Link>}
+          </p>
+        </div>
+
+        {v.branches.map((b) => (
+          <Section key={b.id} title={`${b.tag}: ${b.title}`}>
+            <DataTable columns={LEAF_COLUMNS} rows={b.leaves.map(leafRow)} />
+          </Section>
+        ))}
 
         <Section title="判定日">
-          <DataTable columns={JUDGMENT_COLUMNS} rows={judgmentRows} pageSize={30} />
+          <DataTable columns={JUDGMENT_COLUMNS} rows={judgmentRows} />
         </Section>
 
-        {v.calendar && (
-          <Section title="資格 × 時期の地図" note={v.calendar.notes.join(' ')}>
-            <DataTable columns={calendarColumns} rows={calendarRows} pageSize={30} />
+        {v.calendar && calendarColumns && (
+          <Section title="資格 × 時期の地図">
+            <DataTable columns={calendarColumns} rows={calendarRows} />
+            {v.calendar.notes.length > 0 && (
+              <p className="m-0 text-sm">
+                <DetailSheet trigger={<span className="underline">地図の読み方</span>} title="地図の読み方">
+                  <DetailText title="注記" items={v.calendar.notes} />
+                </DetailSheet>
+              </p>
+            )}
           </Section>
         )}
 
-        {v.comparison && (
-          <Section title={v.comparison.title} note={v.comparison.note}>
-            <DataTable columns={comparisonColumns} rows={comparisonRows} pageSize={30} />
-          </Section>
-        )}
-
-        <Section title="イシューツリー">
-          <Stack>
-            {v.branches.map((b) => (
-              <PanelCard key={b.id} title={`${b.tag}: ${b.title}`} description={b.lead ?? undefined}>
-                <Stack gap="sm">{b.leaves.map((l) => <LeafCard key={l.id} leaf={l} />)}</Stack>
-              </PanelCard>
-            ))}
-          </Stack>
-        </Section>
+        {v.comparison && <Section title={v.comparison.title}>{comparisonTable(v.comparison)}</Section>}
 
         {m.tables?.map((t) => (
-          <Section key={t.title} title={t.title} note={t.note}>
-            <DataTable
-              columns={t.columns.map((c, i) => ({ key: `c${i}`, label: c, wrap: true, sortable: false }))}
-              rows={t.rows.map((r) => ({
-                id: r[0] as string,
-                values: Object.fromEntries(r.map((c, i) => [`c${i}`, c])),
-                cells: Object.fromEntries(r.map((c, i) => [`c${i}`, <WideCell key={i}>{c}</WideCell>])),
-              }))}
-            />
+          <Section key={t.title} title={t.title}>
+            <FreeTable columns={t.columns} rows={t.rows} />
           </Section>
         ))}
 
         {v.receipts && (
           <Section title={`月の受取と目標 ${yen(v.receipts.targetYen)}`} note="薄い字は確定前の月を含む">
-            <DataTable columns={RECEIPT_COLUMNS} rows={receiptRows} pageSize={24} />
+            <DataTable columns={RECEIPT_COLUMNS} rows={receiptRows} />
           </Section>
         )}
 
         <Section title="ストーリーライン">
-          <Stack>
-            {m.storyline.map((s, i) => <StageCard key={s.title} no={i} stage={s} factValues={v.factValues} />)}
-          </Stack>
+          <DataTable columns={STAGE_COLUMNS} rows={m.storyline.map((s, i) => stageRow(s, i, v.factValues))} />
         </Section>
 
         {m.notes.length > 0 && (
-          <Section title="分解して見えたこと" note={m.asks}>
-            <Grid min="md">
-              {m.notes.map((n) => (
-                <PanelCard key={n.title} title={n.title}>
-                  <p className="m-0 text-sm">{n.body}</p>
-                </PanelCard>
-              ))}
-            </Grid>
+          <Section title="分解して見えたこと">
+            <DataTable
+              columns={NOTE_COLUMNS}
+              rows={m.notes.map((n) => ({
+                id: n.title,
+                values: { title: n.title },
+                cells: {
+                  title: (
+                    <DetailSheet trigger={n.title} title={n.title}>
+                      <DetailText title="内容" items={[n.body]} />
+                    </DetailSheet>
+                  ),
+                },
+              }))}
+            />
           </Section>
         )}
 
@@ -321,7 +334,10 @@ export default async function IssuesPage({ searchParams }: { searchParams: Promi
             <ul className="m-0 list-disc space-y-1 pl-5 text-sm">
               {v.proposed.map((p) => (
                 <li key={p.id}>
-                  {p.label}: {p.why} <Link href={todoHref(p.dn)} className="font-mono text-xs">{p.dn}</Link>
+                  <DetailSheet trigger={p.label} title={p.label}>
+                    <DetailText title="理由" items={[p.why]} />
+                  </DetailSheet>{' '}
+                  <Link href={todoHref(p.dn)} className="font-mono text-xs">{p.dn}</Link>
                 </li>
               ))}
             </ul>

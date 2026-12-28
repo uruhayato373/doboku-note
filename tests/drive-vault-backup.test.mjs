@@ -22,6 +22,15 @@ test('Drive に無い素材は保存し、書き込み中かもしれないも�
   assert.equal(decide({ file: file(), isMain: false }), 'upload', '別の作業コピーにだけある素材も拾う');
 });
 
+test('Drive で片付けた中身と同じ手元の写しは上げ直さず、中身が違えば保存する', () => {
+  const trashed = [{ sha256: 'a', bytes: 10 }];
+  assert.equal(decide({ file: file(), trashed }), 'hash');
+  assert.equal(decide({ file: file(), trashed, sha256: 'a' }), 'trashed');
+  assert.equal(decide({ file: file(), trashed, sha256: 'b' }), 'upload', '同じパスに作り直した別の中身');
+  assert.equal(decide({ file: file({ bytes: 11 }), trashed }), 'upload');
+  assert.equal(decide({ file: file(), entry, trashed }), 'hash', '台帳に行があれば台帳で決める');
+});
+
 test('作り直した素材は中身を見てから決める。作り直せない素材・書き換えない group は上書きしない', () => {
   assert.equal(decide({ file: file(), entry }), 'hash');
   assert.equal(decide({ file: file(), entry, sha256: 'a' }), 'same');
@@ -61,6 +70,8 @@ test('ignore 済みで git が拒否しない素材でも、Drive に無けれ�
     const cfg = loadDriveConfig();
     assert.deepEqual(unsavedDriveFiles(root, cfg, {}), [rel]);
     assert.deepEqual(unsavedDriveFiles(root, cfg, { [rel]: { bytes: 3 } }), []);
+    assert.deepEqual(unsavedDriveFiles(root, cfg, {}, new Map([[rel, [{ bytes: 3 }]]])), [], 'Drive で片付けた写しは掃除を止めない');
+    assert.deepEqual(unsavedDriveFiles(root, cfg, {}, new Map([[rel, [{ bytes: 4 }]]])), [rel]);
   } finally { rmSync(root, { recursive: true, force: true }); }
   const facts = { merged: true, inUse: false };
   assert.equal(classifyWorktree({ path: '/w' }, { ...facts, unsavedAssets: ['x.mp4'] }).decision, 'keep-unsaved');

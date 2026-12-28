@@ -1,6 +1,8 @@
 import Link from 'next/link';
+import { Section, Stack } from '@/components/layout';
 import SectionTabs from '@/components/SectionTabs';
-import { DataTable, FilterBar, FilterChip, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { PageHead } from '@/components/ui';
+import { DataTable, DetailList, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
 import { rootById } from '@/lib/document-roots';
 import { listDocuments } from '@/lib/document-store';
 import { jstDateTime } from '@/lib/format';
@@ -10,17 +12,16 @@ import { documentLink } from '../../../../../../scripts/lib/page-documents.mjs';
 export const dynamic = 'force-dynamic';
 
 /**
- * 3 プロジェクト共通 SSOT（共通事業方針 / SNS リパーパス戦略 / note 記事構成）の索引。
- * 正本は Obsidian vault `memos/*SSOT.md`。ここにあるのは `npm run policy:sync` で配布された写しで、
- * 一覧の出どころは `.claude/shared-policy/manifest.json`（文書ごとの version / updated / 正本パス）。
- * 本文は `/strategy/policy/<NAME>` で読み取り専用表示する。
- * タブ「戦略文書」は docs/strategy 直下の文書の索引（題名＝H1・最終更新＝最後のコミット。開く先は /docs のビューア）。
+ * 方針の索引。共通方針（3 プロジェクト共通の写し。正本は Obsidian vault `memos/*SSOT.md`、`npm run policy:sync` で配布し、
+ * 手編集しない。一覧の出どころは `.claude/shared-policy/manifest.json`、本文は `/strategy/policy/<NAME>`）と、
+ * 戦略文書（docs/strategy 直下。題名＝H1・最終更新＝最後のコミット。開く先は /docs のビューア）を 2 つの表で並べる。
  */
-const TABS = [
-  { id: 'policy', label: '共通方針' },
-  { id: 'strategy', label: '戦略文書' },
-] as const;
-const STRATEGY_COLUMNS: DataTableColumn[] = [
+const POLICY_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '文書', wrap: true },
+  { key: 'version', label: '版' },
+  { key: 'updated', label: '最終更新' },
+];
+const STRATEGY_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'title', label: '文書', wrap: true },
   { key: 'updated', label: '最終更新' },
 ];
@@ -40,71 +41,36 @@ function strategyRows(): DataTableRow[] {
     }));
 }
 
-export default async function SharedPolicyIndexPage({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
-  const { tab } = await searchParams;
-  const current = tab === 'strategy' ? 'strategy' : 'policy';
+export default async function SharedPolicyIndexPage() {
   const descriptor = rootById('shared-policy')!;
-  const docs = sharedPolicyDocs();
   const application = sharedPolicyApplication();
-  const tabs = (
-    <FilterBar className="mb-3!">
-      {TABS.map((t) => (
-        <FilterChip key={t.id} active={t.id === current} href={t.id === 'policy' ? '/strategy/policy' : `/strategy/policy?tab=${t.id}`}>
-          {t.label}
-        </FilterChip>
-      ))}
-    </FilterBar>
-  );
-
-  if (current === 'strategy') {
-    return (
-      <section className="page">
-        <SectionTabs set="policy" current="/strategy/policy" />
-        <h1>戦略文書</h1>
-        {tabs}
-        <DataTable columns={STRATEGY_COLUMNS} rows={strategyRows()} pageSize={40} emptyText="docs/strategy に文書がありません" />
-      </section>
-    );
-  }
+  const source = application?.strategySource ? (documentLink(application.strategySource) as { href: string; label: string }) : null;
+  const policyRows: DataTableRow[] = sharedPolicyDocs().map((d) => ({
+    id: d.name,
+    values: { title: d.title, version: d.version, updated: d.updated },
+    cells: { title: <Link href={`${descriptor.routeBase}/${d.slug}`}>{d.title}</Link> },
+  }));
 
   return (
-    <section className="page">
+    <>
+      <PageHead title="方針" />
       <SectionTabs set="policy" current="/strategy/policy" />
-      <h1>共通方針（Obsidian 正本の写し）</h1>
-      <p className="project-rail-meta">
-        stats47 / doboku-note / Obsidian vault で共有する判断枠組み。正本は Obsidian vault の <code>memos/*SSOT.md</code>、
-        写しは手編集せず <code>policy:sync</code> / <code>policy:check</code> で扱う（規約:{' '}
-        <code>.claude/rules/shared-business-policy.md</code>）。
-      </p>
-      {tabs}
-      {application && (
-        <div className="mb-4 border-l-2 border-primary pl-3 text-sm">
-          <div className="text-xs text-muted-foreground">このリポジトリへの適用</div>
-          <p className="m-0">{application.application}</p>
-          {application.strategySource && (
-            <Link href={(documentLink(application.strategySource) as { href: string; label: string }).href}>
-              {(documentLink(application.strategySource) as { href: string; label: string }).label}
-            </Link>
+      <Stack gap="lg">
+        <Section title="共通方針">
+          <DataTable columns={POLICY_COLUMNS} rows={policyRows} emptyText={descriptor.emptyState} />
+          {application && (
+            <p className="m-0 text-sm">
+              <DetailSheet trigger={<span className="underline">このプロジェクトへの適用</span>} title="このプロジェクトへの適用">
+                <DetailText title="適用" items={[application.application]} />
+                <DetailList items={[{ label: '戦略', value: source ? <Link href={source.href}>{source.label}</Link> : null }]} />
+              </DetailSheet>
+            </p>
           )}
-        </div>
-      )}
-
-      <div className="knowledge-grid">
-        {docs.map((d) => {
-          return (
-            <Link className="knowledge-card" href={`${descriptor.routeBase}/${d.slug}`} key={d.name}>
-              <div className="knowledge-card-meta">
-                <span className="chip">v{d.version}</span>
-                <span className="chip chip-outline">{d.updated}</span>
-              </div>
-              <h2>{d.title}</h2>
-              <p>{d.summary}</p>
-              <code>{descriptor.filePrefix}/{d.name} ← {d.sourcePath}</code>
-            </Link>
-          );
-        })}
-      </div>
-      {docs.length === 0 && <p className="text-sm text-muted-foreground">{descriptor.emptyState}</p>}
-    </section>
+        </Section>
+        <Section title="戦略文書">
+          <DataTable columns={STRATEGY_COLUMNS} rows={strategyRows()} emptyText="戦略文書がありません" />
+        </Section>
+      </Stack>
+    </>
   );
 }

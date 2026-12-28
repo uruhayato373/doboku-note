@@ -14,6 +14,8 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // 開発用の丸いボタンは左メニューの下の項目に重なるので出さない（エラーの表示は残る）。
+  devIndicators: false,
   turbopack: {
     root: repoRoot,
   },

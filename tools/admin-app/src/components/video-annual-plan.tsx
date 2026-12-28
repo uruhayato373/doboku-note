@@ -1,8 +1,9 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, FilterSelect, StatRow, StatusBadge, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
+import { Stack } from '@/components/layout';
 import { Button } from '@/components/ui/button';
 import { examLabel } from '@/lib/video-board';
-import { longformPlanHref } from '@/lib/content-plan-links';
+import { longformPlanHref, roadmapHref } from '@/lib/content-plan-links';
 import { PLAN_ACTIONS, type loadLongformPlan } from '../../../../scripts/lib/youtube-longform-plan.mjs';
 
 type Board = ReturnType<typeof loadLongformPlan>;
@@ -30,8 +31,7 @@ function VideoDetail({ row }: { row: PlanRow }) {
           { label: '実予約・公開日時', value: row.actual ?? '未予約' },
           { label: '期限', value: row.deadline ?? 'なし（出す日は週次で決める）' },
           { label: '優先度', value: row.priority ?? '未設定' },
-          { label: '状態', value: row.status },
-          { label: '台帳', value: <span className="break-all">{row.publicationId ?? row.id}</span> },
+          { label: '識別名', value: <span className="break-all">{row.publicationId ?? row.id}</span> },
         ]}
       />
       <DetailText title="制作メモ" items={[row.note]} />
@@ -91,24 +91,27 @@ export function VideoAnnualPlan({ board, months, exams, periods, month, exam, li
   });
   const current = tab === 'plan' ? tab : 'videos';
   const tabHref = (t: string) => `/sns/youtube/longform?${new URLSearchParams({ ...(exam ? { e: exam } : {}), ...(month ? { m: month } : {}), ...(t !== 'videos' ? { tab: t } : {}) }).toString()}`;
-  return <>
-    <FilterBar className="mb-3!">
+  const selectHref = (patch: { e?: string; m?: string; s?: string }) => {
+    const q = { e: exam ?? '', m: month ?? '', s: activeView, ...patch };
+    return `/sns/youtube/longform?${new URLSearchParams(Object.entries(q).filter(([, v]) => v))}`;
+  };
+  return <Stack>
+    <FilterBar className="mb-0!">
       <FilterChip active={current === 'videos'} href={tabHref('videos')}>動画</FilterChip>
       <FilterChip active={current === 'plan'} href={tabHref('plan')}>月別の公開と期限</FilterChip>
-      <span className="small muted ml-auto">保管中 {stocked} 本 · 予約済み {reserved} 本 · 公開済み {published} 本</span>
     </FilterBar>
+    <StatRow items={[{ label: '保管中', value: stocked }, { label: '予約済み', value: reserved }, { label: '公開済み', value: published }]} />
     {current === 'videos' && <>
-    <form method="get" action="/sns/youtube/longform" className="mb-4 flex flex-wrap items-end gap-3">
-      <label className="grid gap-1 text-sm">資格<select name="e" defaultValue={exam ?? ''} className="h-9 rounded-md border border-input bg-background px-3"><option value="">全資格</option>{[...new Set(board.rows.map((r) => r.exam))].map((e) => <option key={e} value={e}>{examLabel(e)}</option>)}</select></label>
-      <label className="grid gap-1 text-sm">月<select name="m" defaultValue={month ?? ''} className="h-9 rounded-md border border-input bg-background px-3"><option value="">全期間</option>{months.map((m) => <option key={m} value={m}>{m}</option>)}</select></label>
-      <label className="grid gap-1 text-sm">表示<select name="s" defaultValue={activeView} className="h-9 rounded-md border border-input bg-background px-3">{Object.entries(viewOptions).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label>
-      <Button type="submit" variant="outline">絞り込む</Button>
-    </form>
-    <DataTable columns={[{ key: 'date', label: '公開・予約日' }, { key: 'title', label: '動画', wrap: true }, { key: 'state', label: '状態', sortable: false }]} rows={rows} filter="動画名で検索" emptyText="該当なし" pageSize={25} />
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+      <FilterSelect label="資格" options={[{ label: '全資格', href: selectHref({ e: '' }), active: !exam }, ...[...new Set(board.rows.map((r) => r.exam))].map((e) => ({ label: examLabel(e), href: selectHref({ e }), active: e === exam }))]} />
+      <FilterSelect label="月" options={[{ label: '全期間', href: selectHref({ m: '' }), active: !month }, ...months.map((m) => ({ label: m, href: selectHref({ m }), active: m === month }))]} />
+      <FilterSelect label="表示" options={Object.entries(viewOptions).map(([value, label]) => ({ label, href: selectHref({ s: value }), active: value === activeView }))} />
+    </div>
+    <DataTable columns={[{ key: 'date', label: '公開・予約日' }, { key: 'title', label: '動画', wrap: true }, { key: 'state', label: '状態', sortable: false }]} rows={rows} filter="動画名で検索" emptyText="該当なし" />
     </>}
     {current === 'plan' && <>
-      <div className="min-w-0 max-w-full overflow-x-auto"><DataTable columns={[{ key: 'month', label: '月' }, { key: 'exam', label: '試験・発表・申込', wrap: true }, { key: 'publish', label: '公開・予約', num: true }, { key: 'due', label: '期限のある企画', wrap: true }, { key: 'reuse', label: '再案内', num: true }]} rows={overview} pageSize={12} /></div>
-      <div className="mt-3 flex flex-wrap gap-4 text-sm">
+      <DataTable columns={[{ key: 'month', label: '月' }, { key: 'exam', label: '試験・発表・申込', wrap: true }, { key: 'publish', label: '公開・予約', num: true }, { key: 'due', label: '期限のある企画', wrap: true }, { key: 'reuse', label: '再案内', num: true }]} rows={overview} />
+      <div className="flex flex-wrap gap-4 text-sm">
         <DetailSheet trigger="日付未定の期間行事" title="日付未定の期間行事">
           <DetailText title="期間行事" items={periods.filter((p) => !exam || p.exam === exam).map((p) => `${examLabel(p.exam)} ${p.label}: ${p.window}`)} />
         </DetailSheet>
@@ -117,6 +120,11 @@ export function VideoAnnualPlan({ board, months, exams, periods, month, exam, li
         </DetailSheet>
       </div>
     </>}
-    <p className="mt-3 text-xs"><Link href="/strategy/qualifications">試験日程の台帳</Link> · <Link href="/content/items?c=youtube">作品と公開</Link> · <Link href="/metrics/video">動画の送客実績</Link></p>
-  </>;
+    <p className="m-0 flex flex-wrap gap-3 text-xs">
+      <Link href="/content/video">動画パック</Link>
+      <Link href={roadmapHref(month)}>年間ロードマップ</Link>
+      <Link href={`/schedule?dom=sns${month ? `&m=${month}` : ''}`}>SNS の予定</Link>
+      <Link href="/metrics/video">動画の送客実績</Link>
+    </p>
+  </Stack>;
 }

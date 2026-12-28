@@ -1,8 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, PanelCard, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
-import { Stack } from '@/components/layout';
+import { DataTable, DetailList, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, type Tone, type UpTo5, FilterBar, FilterChip, FilterSelect, ScreenTabs } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { findRepoRoot } from '@/lib/repo-root';
 import { loadSeriesConfig, seriesContext, seriesView, validateSeries, loadBasis, validateBasis, basisView, imageProgress, chapterPages, loadOutlines, outlineIssues, PLAN_LABELS, STATE_LABELS, STAGE_LABELS, OUTLINE_LABELS } from '../../../../../../scripts/lib/content-series.mjs';
@@ -37,7 +37,7 @@ type Series = {
 };
 type Card = { id: string; title: string };
 
-const BOOK_COLUMNS: DataTableColumn[] = [
+const BOOK_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'book', label: '書籍' },
   { key: 'units', label: '項目', num: true },
   { key: 'series', label: 'シリーズの章', num: true },
@@ -45,7 +45,7 @@ const BOOK_COLUMNS: DataTableColumn[] = [
   { key: 'excluded', label: '使わない（理由つき）', num: true },
 ];
 
-const VISUAL_COLUMNS: DataTableColumn[] = [
+const VISUAL_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'plan', label: '図・写真の計画' },
   { key: 'stage', label: '段階' },
   { key: 'crop', label: '元の切り出し図' },
@@ -85,8 +85,8 @@ function articleLink(a: Article) {
  * 正本は config/content-series.json（目次・計画・根拠）。状態は台帳に書かず、記事ファイルの有無と published から
  * scripts/lib/content-series.mjs が出す。判断の記録は各シリーズの policy、実行はバックログのカード。
  */
-export default async function SeriesPage({ searchParams }: { searchParams: Promise<{ item?: string; s?: string }> }) {
-  const { item: focus, s: tab } = await searchParams;
+export default async function SeriesPage({ searchParams }: { searchParams: Promise<{ item?: string; s?: string; show?: string }> }) {
+  const { item: focus, s: tab, show } = await searchParams;
   const root = findRepoRoot();
   const config = loadSeriesConfig(root);
   const ctx = seriesContext(root);
@@ -104,28 +104,78 @@ export default async function SeriesPage({ searchParams }: { searchParams: Promi
     return { item: view.find((x) => x.id === sid)?.sections.flatMap((sec) => sec.items).find((x) => x.id === iid) ?? null };
   };
   const shortTitle = new Map((ctx.referenceSources as { id: string; shortTitle?: string; title: string }[]).map((r) => [r.id, r.shortTitle ?? r.title]));
-  const cards = cardsBySeries(view.map((s) => s.id));
   const current = tab === 'books' ? 'books' : view.some((x) => x.id === tab) ? (tab as string) : (view[0]?.id ?? 'books');
+  const listHref = (id: string) => `/content/series?s=${encodeURIComponent(id)}`;
+
+  // ?item= は 1 章の骨子と画像だけを出す（一覧は出さない）
+  if (focus && (outlineSet.outlines.get(focus) || progress.get(focus))) {
+    const title = pageList(focus).item?.title ?? focus;
+    const outline = outlineSet.outlines.get(focus);
+    const images = progress.get(focus);
+    return (
+      <>
+        <PageHead title={`${focus.split('/')[1]} ${title}`} />
+        <Stack>
+          <ScreenTabs tabs={[]} links={[{ label: 'シリーズの一覧', href: listHref(focus.split('/')[0]!) }]} />
+          {outline && <ItemOutline o={outline} />}
+          {images && <ItemImages p={images} bookDir={bookDir} shortTitle={shortTitle} pages={chapterPagesOf(focus)} />}
+        </Stack>
+      </>
+    );
+  }
+
+  const s = view.find((x) => x.id === current);
+  const cards = cardsBySeries(view.map((x) => x.id));
+  const related = s ? (cards.get(s.id) ?? []) : [];
+  const items = s ? s.sections.flatMap((sec) => sec.items) : [];
+  const remaining = (it: Item) => !['published', 'existing', 'excluded'].includes(it.state);
+  const rest = items.filter(remaining).length;
+  const showRest = show === 'all' ? false : show === 'rest' || rest > 0;
 
   return (
     <>
       <PageHead title="シリーズ企画" />
-      <FilterBar className="mb-3!">
-        {view.map((x) => (
-          <FilterChip key={x.id} active={x.id === current} href={`/content/series?s=${encodeURIComponent(x.id)}`}>{x.title}</FilterChip>
-        ))}
-        <FilterChip active={current === 'books'} href="/content/series?s=books">書籍の割り当て</FilterChip>
-      </FilterBar>
       <Stack>
-        {focus && outlineSet.outlines.get(focus) && (
-          <ItemOutline itemKey={focus} title={pageList(focus).item?.title ?? focus} o={outlineSet.outlines.get(focus)!} />
-        )}
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <FilterSelect
+            label="シリーズ"
+            options={[
+              ...view.map((x) => ({ label: x.title, href: listHref(x.id), active: x.id === current })),
+              { label: '書籍の割り当て', href: listHref('books'), active: current === 'books' },
+            ]}
+          />
+          {s && (
+            <>
+              <FilterBar className="mb-0!">
+                <FilterChip href={`${listHref(s.id)}&show=rest`} active={showRest}>未公開 {rest}</FilterChip>
+                <FilterChip href={`${listHref(s.id)}&show=all`} active={!showRest}>すべて {items.length}</FilterChip>
+              </FilterBar>
+              <span className="text-sm">
+                <DetailSheet trigger="このシリーズの詳細" title={s.title}>
+                  <DetailList
+                    items={[
+                      { label: '新規', value: `${s.summary.newTotal}（公開 ${s.summary.published}・下書き ${s.summary.draft}）` },
+                      { label: '補強待ち', value: s.summary.strengthen },
+                      { label: '既存', value: s.summary.existing },
+                      { label: '関連カード', value: related.length ? related.map((c) => <div key={c.id}><Link href={`/todo?f=backlog&id=${encodeURIComponent(c.id)}`}>{c.id}</Link> {c.title}</div>) : null },
+                    ]}
+                  />
+                  <DetailText title="着手の条件" items={[s.gate]} />
+                </DetailSheet>
+              </span>
+            </>
+          )}
+          {issues.length > 0 && (
+            <span className="inline-flex items-center gap-2 text-sm">
+              <StatusBadge tone="bad">直すところ {issues.length} 件</StatusBadge>
+              <DetailSheet trigger="内容" title="直すところ">
+                <DetailText title="内容" items={issues} />
+              </DetailSheet>
+            </span>
+          )}
+        </div>
 
-        {focus && progress.get(focus) && (
-          <ItemImages itemKey={focus} title={pageList(focus).item?.title ?? focus} p={progress.get(focus)!} bookDir={bookDir} shortTitle={shortTitle} pages={chapterPagesOf(focus)} />
-        )}
-
-        {current === 'books' && <PanelCard title="書籍の全項目の割り当て">
+        {current === 'books' && (
           <DataTable
             columns={BOOK_COLUMNS}
             rows={Object.entries(bv.byBook).map(([id, t]): DataTableRow => ({
@@ -133,85 +183,64 @@ export default async function SeriesPage({ searchParams }: { searchParams: Promi
               values: { book: shortTitle.get(id) ?? id, units: t.units, series: t.series, article: t.article, excluded: t.excluded },
               cells: { book: <Link href={`/materials?id=${encodeURIComponent(id)}`}>{shortTitle.get(id) ?? id}</Link> },
             }))}
-            pageSize={100}
             filter="書籍で絞り込む"
           />
-        </PanelCard>}
-
-        {issues.length > 0 && (
-          <PanelCard title={`台帳の問題 ${issues.length} 件`}>
-            <ul className="text-sm">
-              {issues.map((i) => <li key={i} className="project-warning-text">{i}</li>)}
-            </ul>
-          </PanelCard>
         )}
 
-        {view.filter((s) => s.id === current).map((s) => {
-          const m = s.summary;
-          const related = cards.get(s.id) ?? [];
-          return (
-            <PanelCard key={s.id} title={`${s.title}（新規 ${m.newTotal} のうち公開 ${m.published}・下書き ${m.draft}／補強待ち ${m.strengthen}／既存 ${m.existing}）`}>
-              {(s.gate || related.length > 0) && (
-                <div className="small mb-2">
-                  {s.gate && <div className="project-warning-text">着手の条件: {s.gate}</div>}
-                  {related.length > 0 && (
-                    <div>
-                      関連カード:{' '}
-                      {related.map((c) => (
-                        <Link key={c.id} href={`/todo?f=backlog&id=${encodeURIComponent(c.id)}`} className="mr-1.5" title={c.title}>{c.id}</Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              )}
-              <TableFrame>
-                <TableHeader>
-                  <TableRow>
-                    <TableHead>#</TableHead>
-                    <TableHead>項目</TableHead>
-                    <TableHead>状態</TableHead>
-                    <TableHead>骨子</TableHead>
-                    <TableHead>記事</TableHead>
-                  </TableRow>
-                </TableHeader>
-                <TableBody>
-                  {s.sections.flatMap((sec) => [
-                    <TableRow key={`${s.id}:${sec.title}`}>
-                      <TableHead colSpan={5} scope="rowgroup">{sec.title}</TableHead>
-                    </TableRow>,
-                    ...sec.items.map((it) => (
-                      <TableRow key={`${s.id}:${it.id}`} className="align-top">
-                        <TableCell className="whitespace-nowrap">{it.id}{it.wave ? <span className="text-xs text-muted-foreground"> 第{it.wave}波</span> : null}</TableCell>
-                        <TableCell>
-                          <DetailSheet trigger={it.title} title={it.title} description={`${s.title} ${it.id}`}>
-                            <DetailList
-                              items={[
-                                { label: '計画', value: PLAN_LABELS[it.plan] },
-                                { label: '読者', value: s.audience },
-                                { label: '置き場', value: `/${s.area}/` },
-                                { label: '教材', value: Object.entries(bv.byItem.get(`${s.id}/${it.id}`) ?? {}).map(([b, n]) => <div key={b}>{shortTitle.get(b) ?? b} {n}</div>) },
-                                { label: '記事', value: it.articles.map((a) => <div key={a.path}>{articleLink(a)}</div>) },
-                                { label: '画像', value: <ImageCell p={progress.get(`${s.id}/${it.id}`)} href={`/content/series?s=${encodeURIComponent(s.id)}&item=${encodeURIComponent(`${s.id}/${it.id}`)}`} /> },
-                                { label: '根拠', value: (it.sources ?? []).join(' ') },
-                              ]}
-                            />
-                            <DetailText title="理由" items={[it.reason ?? it.note]} />
-                            <DetailText title="詳しくは" items={(it.links ?? []).map((l) => siteSlugOf(l) ?? l)} />
-                          </DetailSheet>
-                        </TableCell>
-                        <TableCell className="whitespace-nowrap"><StatusBadge tone={STATE_TONE[it.state]}>{STATE_LABELS[it.state]}</StatusBadge></TableCell>
-                        <TableCell className="text-xs whitespace-nowrap">
-                          <OutlineCell o={it.outline} href={`/content/series?s=${encodeURIComponent(s.id)}&item=${encodeURIComponent(`${s.id}/${it.id}`)}`} />
-                        </TableCell>
-                        <TableCell className="text-xs tabular-nums">{it.articles.length || <span className="text-muted-foreground">—</span>}</TableCell>
-                      </TableRow>
-                    )),
-                  ])}
-                </TableBody>
-              </TableFrame>
-            </PanelCard>
-          );
-        })}
+        {s && (showRest && rest === 0 ? (
+          <p className="m-0 text-sm text-muted-foreground">未公開の章はありません。</p>
+        ) : (
+          <TableFrame>
+            <TableHeader>
+              <TableRow>
+                <TableHead>章</TableHead>
+                <TableHead>項目</TableHead>
+                <TableHead>状態</TableHead>
+                <TableHead>骨子</TableHead>
+                <TableHead>記事</TableHead>
+              </TableRow>
+            </TableHeader>
+            <TableBody>
+              {s.sections.flatMap((sec) => {
+                const shown = showRest ? sec.items.filter(remaining) : sec.items;
+                if (!shown.length) return [];
+                return [
+                  <TableRow key={`${s.id}:${sec.title}`}>
+                    <TableHead colSpan={5} scope="rowgroup">{sec.title}</TableHead>
+                  </TableRow>,
+                  ...shown.map((it) => (
+                    <TableRow key={`${s.id}:${it.id}`} className="align-top">
+                      <TableCell className="whitespace-nowrap">{it.id}</TableCell>
+                      <TableCell className="whitespace-normal">
+                        <DetailSheet trigger={it.title} title={it.title} description={`${s.title} ${it.id}`}>
+                          <DetailList
+                            items={[
+                              { label: '計画', value: PLAN_LABELS[it.plan] },
+                              { label: '波', value: it.wave ? `第${it.wave}波` : null },
+                              { label: '読者', value: s.audience },
+                              { label: '置き場', value: `/${s.area}/` },
+                              { label: '教材', value: Object.entries(bv.byItem.get(`${s.id}/${it.id}`) ?? {}).map(([b, n]) => <div key={b}>{shortTitle.get(b) ?? b} {n}</div>) },
+                              { label: '記事', value: it.articles.map((a) => <div key={a.path}>{articleLink(a)}</div>) },
+                              { label: '画像', value: <ImageCell p={progress.get(`${s.id}/${it.id}`)} href={`${listHref(s.id)}&item=${encodeURIComponent(`${s.id}/${it.id}`)}`} /> },
+                              { label: '根拠', value: (it.sources ?? []).join(' ') },
+                            ]}
+                          />
+                          <DetailText title="理由" items={[it.reason ?? it.note]} />
+                          <DetailText title="詳しくは" items={(it.links ?? []).map((l) => siteSlugOf(l) ?? l)} />
+                        </DetailSheet>
+                      </TableCell>
+                      <TableCell className="whitespace-nowrap"><StatusBadge tone={STATE_TONE[it.state]}>{STATE_LABELS[it.state]}</StatusBadge></TableCell>
+                      <TableCell className="whitespace-nowrap">
+                        <OutlineCell o={it.outline} href={`${listHref(s.id)}&item=${encodeURIComponent(`${s.id}/${it.id}`)}`} />
+                      </TableCell>
+                      <TableCell className="tabular-nums">{it.articles.length || <span className="text-muted-foreground">—</span>}</TableCell>
+                    </TableRow>
+                  )),
+                ];
+              })}
+            </TableBody>
+          </TableFrame>
+        ))}
       </Stack>
     </>
   );
@@ -234,8 +263,8 @@ function ImageCell({ p, href }: { p?: Progress; href: string }) {
 }
 
 /** 1 章の画像の詳しい状態: 図・写真の計画（段階・元の切り出し図・置き場）と、章の頁の切り出し図・切り出し待ちの頁。 */
-function ItemImages({ itemKey, title, p, bookDir, shortTitle, pages }: {
-  itemKey: string; title: string; p: Progress; bookDir: Map<string, string | null>; shortTitle: Map<string, string>;
+function ItemImages({ p, bookDir, shortTitle, pages }: {
+  p: Progress; bookDir: Map<string, string | null>; shortTitle: Map<string, string>;
   pages: { book: string; page: string; cropStatus: string | null }[];
 }) {
   const mediaUrl = (book: string, rel: string) => {
@@ -244,11 +273,10 @@ function ItemImages({ itemKey, title, p, bookDir, shortTitle, pages }: {
   };
   const pending = pages.filter((x) => x.cropStatus !== 'complete' && x.cropStatus !== 'not-needed');
   return (
-    <PanelCard title={`画像の進み具合：${itemKey} ${title}`}>
-      <div className="small mb-2">
+    <Section title="画像の進み具合">
+      <p className="m-0 text-sm text-muted-foreground">
         頁 {p.pages.pages}（切り出し待ち {p.pages.pending}・図なし {p.pages.notNeeded}・済み {p.pages.done}） · 切り出し図 {p.crops.length}（未対応 {p.unlinkedCrops}） · 計画 {p.visuals.length}
-        {' '}<Link href="/content/series">← 一覧へ</Link>
-      </div>
+      </p>
       <DataTable
         columns={VISUAL_COLUMNS}
         rows={p.visuals.map((v): DataTableRow => {
@@ -266,11 +294,10 @@ function ItemImages({ itemKey, title, p, bookDir, shortTitle, pages }: {
               plan: <div className="text-xs">{v.kind === 'photo' ? '写真' : '図'}：{v.subject}{v.skip && <div className="text-muted-foreground">使わない理由: {v.skip}</div>}</div>,
               stage: <StatusBadge tone={STAGE_TONE[v.stage]}>{STAGE_LABELS[v.stage]}</StatusBadge>,
               crop: <span className="text-xs">{src ? <a href={src} target="_blank" rel="noreferrer"><img src={src} alt={crop?.caption ?? v.crop?.id ?? ''} className="max-h-24" /></a> : (v.crop ? `${v.crop.book}/${v.crop.id}` : '—')}</span>,
-              place: <span className="font-mono text-xs">{v.figKey ?? '—'}</span>,
+              place: <span className="text-xs">{v.figKey ?? '—'}</span>,
             },
           };
         })}
-        pageSize={100}
         emptyText="計画なし"
       />
       <div className="small mt-3 mb-1">この章の頁から切り出した図（{p.crops.length}）</div>
@@ -294,7 +321,7 @@ function ItemImages({ itemKey, title, p, bookDir, shortTitle, pages }: {
           return href ? <a key={`${x.book}/${x.page}`} href={href} target="_blank" rel="noreferrer">{shortTitle.get(x.book) ?? x.book} {x.page}</a> : <span key={`${x.book}/${x.page}`}>{x.book} {x.page}</span>;
         })}
       </div>
-    </PanelCard>
+    </Section>
   );
 }
 
@@ -304,16 +331,14 @@ const OUTLINE_TONE: Record<string, Tone> = { approved: 'good', draft: 'warn', no
 function OutlineCell({ o, href }: { o: OutlineSummary | null; href: string }) {
   if (!o || o.status === 'none') return <span className="text-muted-foreground">{OUTLINE_LABELS.none}</span>;
   return (
-    <Link href={href}>
+    <Link href={href} title={`論点 ${o.points}・一次資料 ${o.withPrimary}${o.urlRefs > 0 ? `・URL だけ ${o.urlRefs}` : ''}`}>
       <StatusBadge tone={OUTLINE_TONE[o.status]}>{OUTLINE_LABELS[o.status]}</StatusBadge>
-      <div className="tabular-nums">論点 {o.points}・一次資料 {o.withPrimary}</div>
-      {o.urlRefs > 0 && <div className="tabular-nums text-muted-foreground">URL だけ {o.urlRefs}</div>}
     </Link>
   );
 }
 
 /** ?item= の骨子: 論点と根拠（URL はリンク・台帳の id と本の項目はそのまま）。 */
-function ItemOutline({ itemKey, title, o }: { itemKey: string; title: string; o: Outline }) {
+function ItemOutline({ o }: { o: Outline }) {
   const status = o.front.status === 'approved' ? 'approved' : 'draft';
   const refText = (r: OutlineRef) => {
     if (r.kind === 'url') return <a href={r.value} target="_blank" rel="noreferrer">{r.value}</a>;
@@ -323,8 +348,8 @@ function ItemOutline({ itemKey, title, o }: { itemKey: string; title: string; o:
   };
   const other = Object.entries(o.sections).filter(([h]) => h !== '論点');
   return (
-    <PanelCard title={`骨子 ${itemKey} ${title}`}>
-      <div className="small mb-2 text-muted-foreground">
+    <Section title="骨子">
+      <div className="text-sm text-muted-foreground">
         <StatusBadge tone={OUTLINE_TONE[status]}>{OUTLINE_LABELS[status]}</StatusBadge>{' '}
         {o.front.approvedAt ? `確認日 ${o.front.approvedAt}` : ''}
       </div>
@@ -345,7 +370,7 @@ function ItemOutline({ itemKey, title, o }: { itemKey: string; title: string; o:
           <pre className="whitespace-pre-wrap text-xs text-muted-foreground">{lines.join('\n').trim()}</pre>
         </div>
       ))}
-    </PanelCard>
+    </Section>
   );
 }
 

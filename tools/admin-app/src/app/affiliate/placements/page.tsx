@@ -1,4 +1,5 @@
-import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { findRepoRoot } from '@/lib/repo-root';
 import { affiliateSurfaces } from '@/lib/affiliate';
@@ -8,13 +9,13 @@ export const dynamic = 'force-dynamic';
 type Link = { path: string; mat: string; program: string | null; status: string | null; title: string | null };
 type Surface = { id: string; label: string; scanned: number; links: Link[] };
 
-const SURFACE_COLUMNS: DataTableColumn[] = [
+const SURFACE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '掲載先' },
   { key: 'docs', label: 'リンクのある原稿', num: true },
   { key: 'programs', label: '案件' },
 ];
 
-const NOTE_COLUMNS: DataTableColumn[] = [
+const NOTE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'title', label: 'note 記事' },
   { key: 'program', label: '案件' },
   { key: 'status', label: '状態' },
@@ -64,12 +65,16 @@ export default function AffiliatePlacementsPage() {
   return (
     <>
       <PageHead title="掲載先" />
-      <div className="mb-4">
-        <DataTable columns={SURFACE_COLUMNS} rows={surfaceRows} pageSize={100} />
-      </div>
-      {note && note.links.length > 0 && (
-        <DataTable columns={NOTE_COLUMNS} rows={noteRows} filter="記事名で絞り込む" />
-      )}
+      <Stack>
+        <Section title="掲載先ごと">
+          <DataTable columns={SURFACE_COLUMNS} rows={surfaceRows} />
+        </Section>
+        {note && note.links.length > 0 && (
+          <Section title="note の記事">
+            <DataTable columns={NOTE_COLUMNS} rows={noteRows} filter="記事名で絞り込む" />
+          </Section>
+        )}
+      </Stack>
     </>
   );
 }

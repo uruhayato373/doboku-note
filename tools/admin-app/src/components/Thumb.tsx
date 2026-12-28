@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 function MaybeLink({ href, children }: { href?: string; children: React.ReactNode }) {
   return href ? (
     <a href={href} target="_blank" rel="noreferrer">
@@ -5,6 +7,28 @@ function MaybeLink({ href, children }: { href?: string; children: React.ReactNod
     </a>
   ) : (
     <>{children}</>
+  );
+}
+
+/** ギャラリーで 1 回に出す枚数 */
+export const PAGE_SIZE = 60;
+
+/** URL の page（1 始まり）で切り出す。範囲外は端へ寄せる */
+export function paginate<T>(items: T[], requested: string | undefined, size = PAGE_SIZE): { items: T[]; page: number; pages: number } {
+  const pages = Math.max(1, Math.ceil(items.length / size));
+  const page = Math.min(pages, Math.max(1, Math.trunc(Number(requested)) || 1));
+  return { items: items.slice((page - 1) * size, page * size), page, pages };
+}
+
+/** ギャラリーのページ送り。href はページ番号 → URL */
+export function Pager({ page, pages, href }: { page: number; pages: number; href: (page: number) => string }) {
+  if (pages <= 1) return null;
+  return (
+    <nav aria-label="ページ送り" className="flex items-center justify-end gap-3 text-sm">
+      {page > 1 ? <Link href={href(page - 1)}>前へ</Link> : null}
+      <span className="text-muted-foreground">{page} / {pages} ページ</span>
+      {page < pages ? <Link href={href(page + 1)}>次へ</Link> : null}
+    </nav>
   );
 }
 
@@ -40,13 +64,9 @@ export default function Thumb({
     <div className="thumb">
       <div className={'frame' + (tall ? ' tall' : '') + (paper ? ' paper' : '')}>
         {offloaded ? (
-          // 実体が無いので <img> は出さない（壊れた画像アイコンにしない）。
+          // 実体が無いので <img> は出さない（壊れた画像アイコンにしない）。取り寄せは npm run asset-hydrate。
           // private バケットのものを公開 URL へ変換しないため、リンクも張らない。
-          <div className="grid place-items-center gap-1 p-3 text-center text-xs opacity-75">
-            <span>R2 にあり（要 hydrate）</span>
-            <span className="text-[11px] opacity-70">{bucket ?? 'r2'}</span>
-            <code className="text-[10px]">npm run asset-hydrate</code>
-          </div>
+          <span className="p-3 text-xs opacity-75" title={bucket}>手元に無い</span>
         ) : video ? (
           // eslint-disable-next-line jsx-a11y/media-has-caption
           <video src={url} controls preload="none" className="max-h-full max-w-full" />
