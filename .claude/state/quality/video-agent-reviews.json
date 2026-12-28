@@ -1056,12 +1056,12 @@
       "contentDigest": "3b3923b3ba7f525a6604ef1c3deecfbc20b10a3dd2c9cd1d9861452b5cceaddf"
     },
     "civil-construction-1/owner-ichinen/youtube.longform": {
-      "verdict": "fail",
-      "note": "完成動画(video.90c8a037)の全90場面を確認。順番のない並列の項目が矢印で手順の図になっている: c10-a4(根拠・監督の確認・変更の協議)、c10-a3(期間と条件・点検と重要水防箇所・撤去と退避の基準)、c10-a2(見通し・平準化・工期の仕組み)、intro-goal(この動画で分かること3点)。矢印を外して並列の形にする。文字切れ・字幕との重なり・問いの答えの露出・チャプター時刻の不一致は無し。音声は未確認",
-      "at": "2026-12-28T09:29:30.175Z",
-      "visualDigest": "305b94e84b6e2373363e29de9ac1cbe3a5382fad2c0f578b87eb22051dd6c566",
-      "finalDigest": "a6c432b2af6299f70511f5ea459d5b977ee40c3b25b843e6c41172c311a500e9",
-      "contentDigest": "a6c432b2af6299f70511f5ea459d5b977ee40c3b25b843e6c41172c311a500e9"
+      "verdict": "pass",
+      "note": "描画し直した完成動画(video.3c8928a7)を再確認。直した7場面(intro-goal・c05-grant・c08-exp-dev・c09-reflect・c10-a2・c10-a3・c10-a4)は解消し新しい誤り無し。他の83場面は前回確認した動画とコマが一致(各3点)。表紙・チャプター時刻も一致。音声は未確認",
+      "at": "2026-12-28T09:42:43.216Z",
+      "visualDigest": "75f1a5b9d4b985d6a2ebe07f249e4bd1e2ce5a2ad2275c8e31873aa80719ae9c",
+      "finalDigest": "d202b01db9787fcb1e897f55576807b68fcf16001f19441bdffad62cea376459",
+      "contentDigest": "d202b01db9787fcb1e897f55576807b68fcf16001f19441bdffad62cea376459"
     },
     "civil-construction-1/owner-kensa-zenbu/youtube.longform": {
       "verdict": "fail",
