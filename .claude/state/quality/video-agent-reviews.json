@@ -1072,12 +1072,12 @@
       "contentDigest": "5c12cdebf65f6cd7ed762fbacb726a8ddaf6783e20e5d0df0067ffcdbffa2213"
     },
     "civil-construction-1/owner-shashin-dekigata/youtube.longform": {
-      "verdict": "fail",
-      "note": "c05-record: 左右の枠が画面端で切れている。c03-title: 4区間+端数の図に測点の丸が6個あり、切り上げの数え方(5か所)と合わない。動画350d8a50を全73場面の静止フレームで確認。音声は未確認",
-      "at": "2026-12-28T10:03:56.331Z",
-      "visualDigest": "15349919583964f3949b24323aecbded9e71f2b2eb42a87cb9832f81f3c54a96",
-      "finalDigest": "879a9553b31b7f165fa921ef4fa54f707c4dcda517fca85e0b5d19483aa08787",
-      "contentDigest": "879a9553b31b7f165fa921ef4fa54f707c4dcda517fca85e0b5d19483aa08787"
+      "verdict": "pass",
+      "note": "再確認(動画33b7431c): 前回指摘の5場面(c02-name・c03-title・c04-agree・c05-record・c06-wrap)の修正を確認。他68場面は静止フレーム比較で変化なし。概要欄とチャプター時刻を照合。音声は未確認",
+      "at": "2026-12-28T10:12:00.109Z",
+      "visualDigest": "81283efdd106833b8b0761345edab73a2c4bf55e6b1aa0b74a9aeb4237ef995f",
+      "finalDigest": "b7f75a9abe604b6fcc087387a0ac2d6bd031c526f90f7c6133208cd797a5a045",
+      "contentDigest": "b7f75a9abe604b6fcc087387a0ac2d6bd031c526f90f7c6133208cd797a5a045"
     }
   }
 }

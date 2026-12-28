@@ -3903,6 +3903,82 @@
         "expected": 10328,
         "heard": 10054
       }
+    },
+    "civil-construction-1/owner-shashin-dekigata/youtube.longform": {
+      "videoSha256": "33b7431cfa94934cd258d834a9c45b4faf7ebc652acf1f416d8d26302b335d66",
+      "at": "2026-12-28T10:13:17.533Z",
+      "similarity": 0.965,
+      "sceneSimilarityMin": 0.788,
+      "sceneSimilarityMinScene": 39,
+      "sceneCount": 73,
+      "tokenMisreads": [
+        {
+          "scene": 11,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 11,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 25,
+          "token": "170メートル",
+          "expected": "ヒャクナナジュウメエトル"
+        },
+        {
+          "scene": 25,
+          "token": "10メートル",
+          "expected": "ジュウメエトル"
+        },
+        {
+          "scene": 25,
+          "token": "4.25",
+          "expected": "ヨンテンニイゴオ"
+        },
+        {
+          "scene": 27,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 34,
+          "token": "18.426メートル",
+          "expected": "ジュウハッテンヨンニイロクメエトル"
+        },
+        {
+          "scene": 34,
+          "token": "18.375メートル",
+          "expected": "ジュウハッテンサンナナゴオメエトル"
+        },
+        {
+          "scene": 34,
+          "token": "2位",
+          "expected": "ニイ"
+        },
+        {
+          "scene": 39,
+          "token": "5章",
+          "expected": "ゴショオ"
+        },
+        {
+          "scene": 65,
+          "token": "90メートル",
+          "expected": "キュウジュウメエトル"
+        },
+        {
+          "scene": 65,
+          "token": "25メートル",
+          "expected": "ニジュウゴメエトル"
+        }
+      ],
+      "maxVolumeDb": -1.1,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 8689,
+        "heard": 8447
+      }
     }
   }
 }
