@@ -29,6 +29,7 @@ import {
   analyzeDocument,
   getCatalog,
   loadDocumentPages,
+  repairLibraryChouon,
   loadOverrides,
   loadTableOverrides,
   patterns,
@@ -886,7 +887,9 @@ function checkTables(def, { manifest, agencyId, documentId, document, overrides,
     // GFM の表のセル: 文字起こしの GFM（画像から起こしたページ）とも比べられるよう、両方から表の記法を除いて探す
     const existsInSourceAsTable = (pieces) =>
       existsInSource(pieces.map((piece) => piece.replace(/<br\s*\/?>/gi, '')))
-      || chapter.sourcePages.some((page) => (pagePlain.get(page) ?? '').includes(stripTableSyntax(pieces.join('').replace(/\\([\\`*_[\]<>{}|.#>+-])/g, '$1'))));
+      || chapter.sourcePages.some((page) => (pagePlain.get(page) ?? '').includes(stripTableSyntax(pieces.join('').replace(/\\([\\`*_[\]<>{}|.#>+-])/g, '$1'))))
+      // 章記事のセルは長音の化けを直して出すので、直した後の原典とも比べる（DN-1564）
+      || chapter.sourcePages.some((page) => repairLibraryChouon(pagePlain.get(page) ?? '').includes(stripTableSyntax(pieces.join('').replace(/\\([\\`*_[\]<>{}|.#>+-])/g, '$1'))));
     let inCode = false;
     for (let i = 0; i < lines.length; i += 1) {
       // 版面のまま残った表は ```text。XML の記載例（```xml・DN-1516）は表ではないので数えない

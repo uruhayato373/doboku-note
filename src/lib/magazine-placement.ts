@@ -287,7 +287,7 @@ const CIVIL_EXAM_PREP_GUIDES: ReadonlySet<string> = new Set([
   'guide-demolition',                   // 1級 解体工事の重要ポイント（重要ポイントシリーズ）
   // 2026-10-29（DN-0890）: ページ単位の検査がもくじタイルを導線に数えていたため見逃していた 1級の 3 本。
   'guide-engineer-assignment',          // 1級 技術者の配置（関係法規・建設業法）
-  'guide-hydraulics-basics',            // 1級 土木一般の水理
+  'guide-hydraulics-basics',            // 1級 工学基礎の水理
   'guide-structural-mechanics-basics',  // 1級 工学基礎の構造力学
   'guide-vs-pe',                        // 施工管理技士と技術士の違い（受験選択＝guide-1-vs-2 と同枠）
   'guide-goukaku-pattern-koumuin',      // 1級 公務員技術者の合格体験記に共通する型（学習法＝guide-study-method と同枠）

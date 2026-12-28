@@ -197,7 +197,9 @@ test('東北 16-1 の様式図・記号・手順図が、それぞれの場所�
   const md = readFileSync('content/site/standards-articles/tohoku/reference/chapters/16-1.md', 'utf8'); // root-ok: テストはルートで走る
   const at = (s) => { const i = md.indexOf(s); assert.ok(i >= 0, s); return i; };
   assert.ok(at('fig-p0357-1.webp') < at('（設 置）第４'));
-  assert.ok(at('\\-356-') < at('fig-p0361-1.webp') && at('fig-p0361-1.webp') < at('\\-357-'));
+  // 図の置き場所（anchor）の印刷ページ番号の行は本文に出ない（DN-1564）ので、前後の表との順で見る
+  assert.ok(at('| 記号 | ③ |') < at('fig-p0361-1.webp') && at('fig-p0361-1.webp') < at('| 記号 | ⑤ |'));
+  assert.doesNotMatch(md, /^\\?-\d{3}-$/m);
   assert.ok(at('(4)両車線通行止めの解除') < at('fig-p0392-1.webp') && at('fig-p0392-1.webp') < at('fig-p0392-2.webp'));
   assert.equal(md.match(/<ArticleImage /g).length, 38);
 });
