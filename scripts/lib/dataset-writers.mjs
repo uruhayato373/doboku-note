@@ -322,6 +322,7 @@ export const WRITERS = {
   'state.search-growth-raw': ['script:search-growth:report'],
   'state.content-ledger': ['script:content-ledger'],
   'state.drive-manifest': { writer: ['script:drive-vault-sync', 'file:scripts/storage/drive-connector-register.mjs', 'script:record-reference-book-artifacts', 'script:record-reference-book-crops', 'script:build-reference-book-pages', 'script:build-standards-page-images'], note: '同期は drive-vault-sync、コネクターで転送した分は drive-connector-register、書籍・基準書のページ画像は作るスクリプトがそれぞれの行を足す' },
+  'state.drive-trash': ['script:youtube-renders:prune'],
   'state.media-lost': ['human'],
   'state.r2-manifest': { writer: ['script:asset-offload', 'script:build-standards-ogp', 'script:update-ogp-srchash', 'automation:ogp-supply'], note: 'アセットの登録は asset-offload、章の OGP は build-standards-ogp、記事の OGP は update-ogp-srchash' },
   'state.ocr-audit': ['file:scripts/content/detect-ocr-suspects.mjs'],

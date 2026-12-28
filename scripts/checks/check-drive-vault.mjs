@@ -34,6 +34,7 @@ import {
   loadDriveConfig, resolveVaultRoot, loadDriveManifest, vaultRelFor, vaultAbsFor, realBytesAndHashes, routingFor, toVaultRel, driftDirection,
 } from '../lib/drive-vault.mjs';
 import { DRIVE_SCAN_ROOTS } from '../lib/drive-vault-backup.mjs';
+import { loadDriveTrash, trashIndex } from '../lib/drive-trash.mjs';
 import { loadConfig as loadR2Config, findSecrets, AUDIENCES, AUDIENCE_RULES } from '../lib/asset-storage.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli, ExitSignal } from '../lib/cli-run.mjs';
@@ -146,6 +147,8 @@ async function main() {
   const mount = STAGED_ONLY || METADATA_ONLY
     ? { root: null, reason: `${STAGED_ONLY ? '--staged-only' : '--metadata-only'} はマウントを見ない` }
     : resolveVaultRoot({ cfg: dcfg });
+  const trash = trashIndex(loadDriveTrash(REPO_ROOT));
+  let trashedLocal = 0;
   let existence = 0, hashed = 0, unsynced = 0, localNewer = 0, vaultNewer = 0, pendingUnsynced = 0, unreadable = 0;
   if (mount.root) {
     const step = DEEP ? 1 : Math.max(1, Math.floor(entries.length / SAMPLE));
@@ -178,7 +181,10 @@ async function main() {
         const abs = join(REPO_ROOT, p);
         if (!existsSync(abs)) continue;
         const e = manifest.entries[p];
-        if (!e) {
+        if (!e && trash.has(p) && trash.get(p).some((t) => t.bytes === statSync(abs).size)
+          && await realBytesAndHashes(abs).then((l) => trash.get(p).some((t) => t.sha256 === l.sha256))) {
+          trashedLocal++; // Drive で片付けた中身の手元の写し。上げ直さない（npm run youtube-renders:prune -- --cloud が消す）
+        } else if (!e) {
           unsynced++;
           fail('unsynced', 'ローカルにしか無い（台帳未登録）。このマシンを失うと復元不能: node scripts/storage/drive-vault-sync.mjs --group ' + r.driveActive[0] + ' --commit', p);
         } else if (hashed < 500) {
@@ -204,7 +210,7 @@ async function main() {
     console.log('[' + NAME + '] ' + (STAGED_ONLY ? 'staged ' : '') + 'パス ' + paths.length + ' 件を実検査 / いずれかの group に一致 ' + routed + ' / 衝突 ' + conflicts + ' / 移行中(pending)の重なり ' + pendingOverlap);
     console.log('  audience 検査 ' + audienceChecked + ' group（asset-storage.json）/ Drive group active ' + activeDrive.length + '・pending ' + pendingDrive.length + ' / 台帳 ' + entries.length + ' エントリ');
     if (mount.root) {
-      console.log('  mount: ' + mount.root + '（' + mount.source + '）— 実在確認 ' + existence + ' 件 / sha256 実照合 ' + hashed + ' 件' + (unreadable ? '（うち読めず ' + unreadable + '）' : '') + (DEEP ? '（全件）' : '（サンプル。全件は --deep）') + ' / 未同期 ' + unsynced + ' / ローカルが新しい ' + localNewer + ' / vault が新しい ' + vaultNewer + (pendingUnsynced ? ' / 移行待ち(pending)の未同期 ' + pendingUnsynced : ''));
+      console.log('  mount: ' + mount.root + '（' + mount.source + '）— 実在確認 ' + existence + ' 件 / sha256 実照合 ' + hashed + ' 件' + (unreadable ? '（うち読めず ' + unreadable + '）' : '') + (DEEP ? '（全件）' : '（サンプル。全件は --deep）') + ' / 未同期 ' + unsynced + ' / ローカルが新しい ' + localNewer + ' / vault が新しい ' + vaultNewer + (trashedLocal ? ' / Drive で片付けた写し ' + trashedLocal : '') + (pendingUnsynced ? ' / 移行待ち(pending)の未同期 ' + pendingUnsynced : ''));
     } else {
       console.log('  mount 無し・実体検査 0 件（' + mount.reason + '）。(a)〜(d) だけで判定する。');
     }

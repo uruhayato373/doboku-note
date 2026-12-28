@@ -34,7 +34,7 @@ Google Drive 側が `config/drive-vault.json`（台帳 `.claude/state/assets/dri
 - **Drive への保存は毎日自動で回る**（2026-12-28）。Mac の 04:17 の掃除の前に `npm run drive-vault-backup -- --commit` が、
   active な group の素材を本体と全 worktree から探して保存し、前の回までの分がクラウドに上がったかを照合し、台帳だけを
   develop へ push する。作り直せない素材が Drive と違うときは上書きせず、失敗として Issue（channel `drive-vault-backup`）で
-  知らせる。3 日止まるとセッション開始時に警告が出る。計画だけ見るのは `npm run drive-vault-backup`。
+  知らせる。Drive で片付けた中身（`.claude/state/assets/drive-trash.json`）は上げ直さない。3 日止まるとセッション開始時に警告が出る。計画だけ見るのは `npm run drive-vault-backup`。
   新しい種類の素材は `config/drive-vault.json` に group を足せば対象になる。
 - **同じパスが両 tier に一致する状態を作らない**。`check-drive-vault` が `git ls-files ∪ ignore 済み` を走査して衝突を FAIL にする。
 - **Git に残すもの**は変わらない: 記事・SNS の原本（.md / frontmatter / slide-data / caption / status）、真正ベクター .svg、
@@ -77,7 +77,7 @@ Google Drive 側が `config/drive-vault.json`（台帳 `.claude/state/assets/dri
 | `ig-rendered-image` | human | Drive `制作物/IGレンダー/` | 生成途中も含むレンダー。投稿済みを public R2 に置いていたのは旧目標の名残 |
 | `ig-muse-queue` | human | Drive `制作物/IGキュー/` | Muse が読んで投稿する完成品だけ（`content/sns/instagram/muse-queue/README.md`）。文字（`post.json`・`caption.txt`）は Git |
 | `x-rendered-image` | human | Drive `制作物/Xレンダー/` | サイト図から生成した番号付き `*-diagrams` 下書きの `img/tweet-NN-名前.png`。`images.json` の元図・元記事ハッシュを確認し `node scripts/build/render-x-figure-drafts.mjs --draft <番号付き下書き名>` で再生成 |
-| `video-render-artifact` | human | Drive `制作物/動画レンダー/` | render-longform を回す CI は存在しない |
+| `video-render-artifact` | human | Drive `制作物/動画レンダー/` | render-longform を回す CI は存在しない。公開後は `content-media` と同じ中身のものを `npm run youtube-renders:prune -- --drive` がゴミ箱へ入れる（記録 `drive-trash.json`・[video-content-policy.md](video-content-policy.md)） |
 | `youtube-approved-cover` | human | Drive `制作物/動画レンダー/採用カバー/` | 2026-09-09 の日付フォルダの採用表紙。2026-10-09 に `content-media`（ID ごとの置き場）へ移した（DN-0607）。新しく置かない |
 | `content-media` | human | Drive `制作物/コンテンツ/{exam}/{work}/{channel}.{format}[.{variant}]/{role}.{sha8}.{ext}` | コンテンツ台帳（[content-registry.md](content-registry.md)）の素材の正本。中身の sha を名前に入れ、一度置いたら書き換えない（`immutable`・上書きと `--force` を拒否）。`npm run media -- promote・sync・verify・pull` |
 | `white-paper-source-pdf` | human | Drive `原資料PDF/白書/` | 省庁の白書・年次報告の原本。vault にだけ置き、`drive-vault-sync --from-vault` で台帳へ登録する（2026-10-07・44 件）。参考文献台帳の `vaultCopies` が指す |
