@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { sidebarErrors } from '../scripts/lib/domains.mjs';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
 
 /**
@@ -120,7 +121,7 @@ test('既存の判断画面はすべてサイドバーのどこか 1 か所に�
   const tabbed = cfg.domains.flatMap((d) => d.nav.flatMap((v) => v.matchAlso ?? []));
   const reachable = [...hrefs, ...tabbed];
   for (const href of [
-    '/strategy/policy', '/metrics/business', '/strategy/qualifications', '/content/ledger', '/content/lineup',
+    '/', '/strategy/policy', '/metrics/business/weekly', '/metrics/business/monthly', '/strategy/channels', '/strategy/qualifications', '/content/ledger', '/content/lineup',
     '/sales', '/product/status', '/affiliate', '/affiliate/placements', '/affiliate/programs', '/metrics/gsc', '/metrics/ga4',
     '/metrics/psi', '/sns', '/metrics/video', '/gallery/characters', '/schedule', '/todo',
     '/plans', '/quality', '/knowledge', '/agents', '/skills', '/content/lifecycle', '/content', '/materials',
@@ -131,4 +132,31 @@ test('既存の判断画面はすべてサイドバーのどこか 1 か所に�
   assert.ok(!hrefs.includes('/docs'), '/docs はサイドバーに置かない');
   // 旧「分析概観」（/metrics）はトップ（KPI）へ転送した（2026-09-27）
   assert.ok(!hrefs.includes('/metrics'), '/metrics はサイドバーに置かない');
+});
+
+test('左メニュー（sidebar）は台帳の画面をちょうど 1 回ずつ置き、漏れ・重複・未知を止める', () => {
+  const cfg = JSON.parse(readFileSync(join(ROOT, 'config/domains.json'), 'utf8'));
+  assert.deepEqual(sidebarErrors(cfg), []);
+  const broken = JSON.parse(JSON.stringify(cfg));
+  const items = broken.sidebar[0].items;
+  const [lost] = items.splice(1, 1);
+  items.push({ label: 'x', screens: ['/', '/no-such'] });
+  const errors = sidebarErrors(broken).join('\n');
+  assert.match(errors, new RegExp(`${lost.screens[0]} がメニューのどこにも無い`));
+  assert.match(errors, /\/ が 2 回ある/);
+  assert.match(errors, /\/no-such が domains/);
+});
+
+test('現在地: 下の階層の画面・クエリ違いの層・タブの中の画面を正しい項目に当てる', () => {
+  const out = tsx(`
+    import { sidebarGroups } from './tools/admin-app/src/lib/domains.ts';
+    import { findActive } from './tools/admin-app/src/components/nav-active.ts';
+    const g = sidebarGroups();
+    const at = (url) => { const u = new URL(url, 'http://x'); const a = findActive(g, u.pathname, u.searchParams); return a ? a.item.label + '/' + a.tab.label : null; };
+    process.stdout.write(JSON.stringify(['/', '/metrics/kpi', '/todo', '/todo?f=weekly', '/content', '/content/ledger', '/content/kindle/A-01', '/affiliate', '/affiliate/pages', '/sns/x/plans', '/ops/store?k=data&d=site', '/domains/sns', '/strategy/market', '/docs'].map(at)));
+  `);
+  assert.deepEqual(JSON.parse(out), [
+    'ホーム/ホーム', 'ホーム/ホーム', 'タスク/バックログ', 'タスク/週間', '管理/ファイル', 'コンテンツ台帳/コンテンツ台帳', '販売状態/販売状態', 'アフィリエイト/成果',
+    'アフィリエイト/ページ別の広告', 'SNS/投稿状況', '管理/データ', '管理/領域の概要', '資格と市場/資格と市場', null,
+  ]);
 });

@@ -7,7 +7,6 @@ import {
   AREAS,
   DATASETS,
   KINDS,
-  areaDomainIds,
   areaOf,
   datasetById,
   fileDoc,
@@ -37,21 +36,6 @@ export const isStoreArea = (v: string | undefined): v is StoreArea => !!v && v i
 type Freshness = { warnDays?: number; failDays?: number };
 type Dataset = (typeof DATASETS)[number] & { immutable?: boolean; local?: boolean; planned?: boolean; schema?: unknown; freshness?: Freshness; writer?: string[]; writerNote?: string };
 type Shape = { format: string; summary: string; rows: { path: string; type: string }[]; doc: string | null; error?: string };
-
-export type StoreNavItem = { id: string; label: string };
-
-/** サイドバーの枝（設定・データの下の領域）。台帳だけで決め、ファイルは読まない */
-export function storeNav(): Record<StoreArea, StoreNavItem[]> {
-  try {
-    const domains = (loadDomains(findRepoRoot()) as { domains: { id: string; label: string }[] }).domains;
-    const label = (id: string) => domains.find((d) => d.id === id)?.label ?? id;
-    return Object.fromEntries(
-      STORE_AREAS.map((a) => [a, (areaDomainIds(a, domains.map((d) => d.id)) as string[]).map((id) => ({ id, label: label(id) }))]),
-    ) as Record<StoreArea, StoreNavItem[]>;
-  } catch {
-    return Object.fromEntries(STORE_AREAS.map((a) => [a, [] as StoreNavItem[]])) as unknown as Record<StoreArea, StoreNavItem[]>;
-  }
-}
 
 export interface StoreRow {
   id: string;

@@ -7,6 +7,8 @@ import { qualitySummary, qualityCensus, type Severity } from '@/lib/quality';
 import type { Tone } from '@/components/admin';
 import PastExamLedgerPanel from './PastExamLedgerPanel';
 import PageProfilesPanel from './PageProfilesPanel';
+import { addDays } from '../../../../../scripts/lib/review-week.mjs';
+import { todayJst } from '../../../../../scripts/lib/jst-date.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -39,6 +41,9 @@ export default async function QualityPage({ searchParams }: { searchParams: Prom
       .sort((a, b) => a.date.localeCompare(b.date))
       .map((p) => ({ label: p.date.slice(5), value: p.violations }));
   })();
+  // 推移の記録（npm run quality-snapshot）は手動。最後の点が 30 日より古ければ、今の傾向に見えないよう出さない
+  const lastPoint = history.map((h) => h.date).sort().at(-1);
+  const trendFresh = lastPoint != null && lastPoint >= addDays(todayJst(), -30);
 
   const ruleRows: DataTableRow[] = byRule.map((r) => ({
     id: r.rule,
@@ -67,9 +72,11 @@ export default async function QualityPage({ searchParams }: { searchParams: Prom
               <StatusBadge tone="warn">MEDIUM {totals.MEDIUM ?? 0}</StatusBadge>
               <StatusBadge tone="neutral">LOW {totals.LOW ?? 0}</StatusBadge>
             </FilterBar>
-            <PanelCard title="違反バーンダウン">
-              {burndown.length >= 2 ? <LineChart points={burndown} color="var(--accent)" /> : <div className="text-sm">履歴 {burndown.length} 点</div>}
-            </PanelCard>
+            {trendFresh && burndown.length >= 2 && (
+              <PanelCard title="違反バーンダウン">
+                <LineChart points={burndown} color="var(--accent)" />
+              </PanelCard>
+            )}
             <PanelCard title="ルール別">
               <DataTable columns={RULE_COLUMNS} rows={ruleRows} pageSize={100} />
             </PanelCard>

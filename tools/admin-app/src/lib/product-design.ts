@@ -122,8 +122,8 @@ const short = (title: string) => title.replace(/^\S+\s+/, '');
 /** a が b を丸ごと含み、b より多い */
 const strictlyContains = (a: Set<string>, b: Set<string>) => b.size > 0 && a.size > b.size && [...b].every((k) => a.has(k));
 
-/** 商品を持つ資格（サイドバーの枝） */
-export function designQualifications(): { id: string; label: string }[] {
+/** 商品を持つ資格（画面の上の切り替え） */
+function designQualifications(): { id: string; label: string }[] {
   try {
     const view = loadLineupView();
     const themes = loadThemes(findRepoRoot());

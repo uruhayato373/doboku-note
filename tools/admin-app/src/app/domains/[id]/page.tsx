@@ -1,9 +1,9 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DataTable, PanelCard, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, FilterBar, FilterChip, PanelCard, type DataTableColumn, type DataTableRow } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import UpcomingEvents from '@/components/UpcomingEvents';
-import { domainOverview } from '@/lib/domains';
+import { domainList, domainOverview } from '@/lib/domains';
 import type { ScheduleDomain } from '@/lib/schedule';
 
 export const dynamic = 'force-dynamic';
@@ -47,7 +47,7 @@ function docHref(path: string): string {
 
 /**
  * /domains/<id> — 領域の概要。次の予定・やりかけのタスク・使うスキルとエージェント・関連文書を1画面に。
- * 領域の正本は config/domains.json（サイドバーのグループ名がここへのリンク）。
+ * 領域の正本は config/domains.json（左メニューの 管理 ＞ 領域の概要 から開く）。
  */
 export default async function DomainPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -125,6 +125,13 @@ export default async function DomainPage({ params }: { params: Promise<{ id: str
   return (
     <>
       <PageHead title={domain.label} />
+      <FilterBar>
+        {domainList().map((d) => (
+          <FilterChip key={d.id} href={`/domains/${d.id}`} active={d.id === domain.id}>
+            {d.label}
+          </FilterChip>
+        ))}
+      </FilterBar>
       <UpcomingEvents domain={domain.id as ScheduleDomain} />
 
       <div className="grid cols-2">

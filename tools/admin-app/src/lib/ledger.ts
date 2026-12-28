@@ -204,8 +204,7 @@ function productThemes(config: LineupConfig, themes: ThemeCtx, item: LineupItem)
   return [...stagesByQ].map(([q, st]) => stageTheme(themes, q, st) as string);
 }
 
-/** rebuild:false なら索引が古くても作り直しを起動しない（サイドメニューなど台帳以外の画面から呼ぶとき・DN-1373） */
-export function loadLedgerView({ rebuild = true }: { rebuild?: boolean } = {}): LedgerView {
+export function loadLedgerView(): LedgerView {
   const config = loadLineupConfig(findRepoRoot()) as LineupConfig;
   const themes = loadThemes(findRepoRoot());
   const coverCategories = loadNoteCoverCategories(findRepoRoot());
@@ -379,29 +378,9 @@ export function loadLedgerView({ rebuild = true }: { rebuild?: boolean } = {}): 
     coverCategoryLabel: (id) => noteCoverCategoryLabel(coverCategories, id) as string,
     lineupQualifications: new Set(config.qualifications.map((q) => q.id)),
     blockers: index?.blockers ?? {},
-    index: { ok: Boolean(index), generatedAt: index?.generatedAt ?? null, error, syncCounts: index?.counts?.sync ?? null, refreshing: rebuild ? refreshIndexIfStale(index?.generatedAt ?? null) : false },
+    index: { ok: Boolean(index), generatedAt: index?.generatedAt ?? null, error, syncCounts: index?.counts?.sync ?? null, refreshing: refreshIndexIfStale(index?.generatedAt ?? null) },
     sourceErrors,
     salesOk: { note: Boolean(sales), coconala: Boolean(cocoOrders), kindle: Boolean(royalties) },
     unmatchedSales: articleSales?.unmatched ?? [],
   };
-}
-
-/** サイドメニュー用: 制作物のあるテーマ（件数の多い順・短い名前）とチャネル。読めなければ空。 */
-export function ledgerNav(): { themes: { id: string; label: string }[]; channels: { id: string; label: string }[] } {
-  try {
-    const view = loadLedgerView({ rebuild: false });
-    const themeCount = new Map<string, number>();
-    const channelCount = new Map<string, number>();
-    for (const r of view.rows) {
-      for (const t of r.themes) themeCount.set(t, (themeCount.get(t) ?? 0) + 1);
-      channelCount.set(r.channel, (channelCount.get(r.channel) ?? 0) + 1);
-    }
-    return {
-      // 並びは registry の順（商品設計の枝と同じ）。件数順にしない
-      themes: view.themeOrder.filter((id) => themeCount.has(id)).map((id) => ({ id, label: view.themeShortLabel(id) })),
-      channels: view.channels.filter((c) => (channelCount.get(c.id) ?? 0) > 0),
-    };
-  } catch {
-    return { themes: [], channels: [] };
-  }
 }

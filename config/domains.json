@@ -10,10 +10,26 @@
       "manages": "方針とKPI・資格ポートフォリオ・週次/月次の判断・競合",
       "nav": [
         {
-          "label": "レビュー",
-          "href": "/metrics/business",
+          "label": "ホーム",
+          "href": "/",
+          "kind": "results",
+          "match": "/",
+          "matchAlso": [
+            "/metrics/kpi",
+            "/metrics/traffic"
+          ]
+        },
+        {
+          "label": "週次レビュー",
+          "href": "/metrics/business/weekly",
           "kind": "actions",
-          "match": "/metrics/business"
+          "match": "/metrics/business/weekly"
+        },
+        {
+          "label": "月次レビュー",
+          "href": "/metrics/business/monthly",
+          "kind": "actions",
+          "match": "/metrics/business/monthly"
         },
         {
           "label": "イシューマップ",
@@ -29,9 +45,14 @@
           "matchAlso": [
             "/strategy/market",
             "/strategy/demand",
-            "/strategy/channels",
             "/strategy/competitors"
           ]
+        },
+        {
+          "label": "チャネル設計",
+          "href": "/strategy/channels",
+          "kind": "policy",
+          "match": "/strategy/channels"
         },
         {
           "label": "方針",
@@ -134,7 +155,9 @@
           "kind": "inventory",
           "match": "/content/ledger",
           "matchAlso": [
-            "/content/lineup"
+            "/content/lineup",
+            "/content/note",
+            "/content/note-sync"
           ]
         },
         {
@@ -153,7 +176,10 @@
           "label": "販売状態",
           "href": "/product/status",
           "kind": "actions",
-          "match": "/product/status"
+          "match": "/product/status",
+          "matchAlso": [
+            "/content/kindle"
+          ]
         }
       ],
       "roles": {
@@ -200,13 +226,10 @@
           "label": "広告の見本",
           "href": "/affiliate/preview",
           "kind": "assets",
-          "match": "/affiliate/preview"
-        },
-        {
-          "label": "広告配置",
-          "href": "/affiliate/layout",
-          "kind": "assets",
-          "match": "/affiliate/layout"
+          "match": "/affiliate/preview",
+          "matchAlso": [
+            "/affiliate/layout"
+          ]
         },
         {
           "label": "ページ別の広告",
@@ -275,13 +298,11 @@
           "label": "記事図版",
           "href": "/gallery/figures",
           "kind": "assets",
-          "match": "/gallery/figures"
-        },
-        {
-          "label": "OGP",
-          "href": "/gallery/ogp",
-          "kind": "assets",
-          "match": "/gallery/ogp"
+          "match": "/gallery/figures",
+          "matchAlso": [
+            "/gallery/note",
+            "/gallery/ogp"
+          ]
         }
       ],
       "roles": {
@@ -312,7 +333,11 @@
           "label": "投稿状況",
           "href": "/sns",
           "kind": "actions",
-          "match": "/sns"
+          "match": "/sns",
+          "matchAlso": [
+            "/content/video",
+            "/gallery/sns"
+          ]
         },
         {
           "label": "通常動画",
@@ -380,6 +405,12 @@
       "role": "支える",
       "manages": "文書・品質検査・エージェント/スキル・自動化・CI・インフラ",
       "nav": [
+        {
+          "label": "領域の概要",
+          "href": "/domains/strategy",
+          "kind": "inventory",
+          "match": "/domains"
+        },
         {
           "label": "実装計画",
           "href": "/plans",
@@ -462,7 +493,7 @@
           "match": "/content/lifecycle"
         },
         {
-          "label": "すべて",
+          "label": "ファイル",
           "href": "/content",
           "kind": "assets",
           "match": "/content"
@@ -483,6 +514,175 @@
           }
         ]
       }
+    }
+  ],
+  "sidebar": [
+    {
+      "id": "revenue",
+      "label": "収益",
+      "items": [
+        {
+          "label": "ホーム",
+          "screens": [
+            "/"
+          ]
+        },
+        {
+          "label": "売上",
+          "screens": [
+            "/sales"
+          ]
+        },
+        {
+          "label": "チャネル設計",
+          "screens": [
+            "/strategy/channels"
+          ]
+        },
+        {
+          "label": "レビュー",
+          "screens": [
+            "/metrics/business/weekly",
+            "/metrics/business/monthly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "label": "計画",
+      "items": [
+        {
+          "label": "イシューマップ",
+          "screens": [
+            "/strategy/issues"
+          ]
+        },
+        {
+          "label": "資格と市場",
+          "screens": [
+            "/strategy/qualifications"
+          ]
+        },
+        {
+          "label": "年間ロードマップ",
+          "screens": [
+            "/plan/roadmap"
+          ]
+        },
+        {
+          "label": "タスク",
+          "screens": [
+            "/todo",
+            "/todo?f=weekly",
+            "/todo?f=monthly"
+          ]
+        },
+        {
+          "label": "スケジュール",
+          "screens": [
+            "/schedule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "商品",
+      "items": [
+        {
+          "label": "商品設計",
+          "screens": [
+            "/product/design"
+          ]
+        },
+        {
+          "label": "コンテンツ台帳",
+          "screens": [
+            "/content/ledger",
+            "/content/items",
+            "/materials"
+          ]
+        },
+        {
+          "label": "販売状態",
+          "screens": [
+            "/product/status"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traffic",
+      "label": "集客",
+      "items": [
+        {
+          "label": "検索",
+          "screens": [
+            "/metrics/search-strategy"
+          ]
+        },
+        {
+          "label": "アクセス",
+          "screens": [
+            "/metrics/ga4",
+            "/metrics/psi"
+          ]
+        },
+        {
+          "label": "記事",
+          "screens": [
+            "/content/articles",
+            "/content/series",
+            "/gallery/figures",
+            "/quality"
+          ]
+        },
+        {
+          "label": "SNS",
+          "screens": [
+            "/sns",
+            "/sns/youtube/longform",
+            "/metrics/video",
+            "/gallery/characters"
+          ]
+        },
+        {
+          "label": "アフィリエイト",
+          "screens": [
+            "/affiliate",
+            "/affiliate/pages",
+            "/affiliate/placements",
+            "/affiliate/programs",
+            "/affiliate/preview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ops",
+      "label": "管理",
+      "items": [
+        {
+          "label": "管理",
+          "screens": [
+            "/ops/mac",
+            "/ops/ci",
+            "/ops/auth",
+            "/plans",
+            "/strategy/policy",
+            "/knowledge",
+            "/agents",
+            "/skills",
+            "/ops/store?k=config",
+            "/ops/store?k=data",
+            "/ops/store?k=state",
+            "/content/lifecycle",
+            "/content",
+            "/domains/strategy"
+          ]
+        }
+      ]
     }
   ],
   "documents": {
@@ -931,13 +1131,13 @@
     "assets": "素材（作業に使うもの）"
   },
   "navRules": [
-    "サイドバーは各領域の判断に使う画面だけを置く（種類は navKinds）。領域の概要は領域名（/domains/<id>）",
+    "各領域の nav は領域の判断に使う画面の台帳（種類は navKinds）。左メニューの並びは sidebar が持ち、nav の画面をちょうど 1 回ずつ置く。2 画面以上の項目は画面の上のタブで切り替える",
     "チャネル・SNS・プラットフォームはサイドバーの枝にせず、画面内のタブにする",
-    "原稿・画像・ファイルの作業場は、判断画面からのリンクか 管理＞すべて から開く",
+    "原稿・画像・ファイルの作業場は、判断画面からのリンクか 管理＞ファイル から開く",
     "既存の URL は変えない。新しい画面は /<領域 id>/… に作る",
     "横断する視点（計測・品質・動線）は独立した領域にせず、対象の領域に割り振る",
     "バックログは [領域:]、スキル・エージェントは frontmatter domain、文書は documents で必ず領域を持つ（npm run check-domains / check-backlog-schema）",
-    "文書（docs/）はサイドバーに置かず、各領域ページの「文書」欄（documents で割り当て）から開く。全体の一覧と検索は /docs"
+    "文書（docs/）はサイドバーに置かず、各領域ページ（管理＞領域の概要）の「文書」欄（documents で割り当て）から開く。全体の一覧と検索は /docs"
   ],
   "agentTargets": {
     "guide": "ガイド記事",

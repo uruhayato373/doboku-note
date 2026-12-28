@@ -7,7 +7,8 @@
  *      frontmatter に domain: があり、正本の id である
  *   3. docs/**（reviews・handoffs を除く）と .claude/knowledge/reference/*.md が documents で
  *      ちょうど1つの領域に解決できる
- *   4. 各領域のサイドバー画面（nav）の種類が navKinds にあり、URL の画面（tools/admin-app/src/app 配下の page.tsx）が実在する
+ *   4. 各領域のサイドバー画面（nav）の種類が navKinds にあり、URL の画面（tools/admin-app/src/app 配下の page.tsx）が実在する。
+ *      左メニュー（sidebar）が nav の画面をちょうど 1 回ずつ置いている
  *   5. pageDocuments（画面→根拠の文書）の画面が実在し、文書が実在し、docs/**（reviews・handoffs を除く）の文書がどれか 1 つ以上の画面に結ばれている
  *      （設計・戦略の文書は管理画面から辿れないと意味がない・2026-11-02 運営者）
  *   6. 年間ロードマップの設定（annual-roadmap.json）が期間と買い場の週数だけを持つ（重点はバックログの [時期:]）
@@ -21,7 +22,7 @@
  */
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { loadDomains, documentDomain, frontmatterDomain } from '../lib/domains.mjs';
+import { loadDomains, documentDomain, frontmatterDomain, sidebarErrors } from '../lib/domains.mjs';
 import { validateRoles, validateAgentShape, validateAgentDefaults, MODEL_RATIONALE_MARK, agentBodyLines, frontmatterField } from '../lib/domain-roles.mjs';
 import { loadRoadmap, validateRoadmap } from '../lib/annual-roadmap.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -56,10 +57,12 @@ for (const d of cfg.domains) {
   for (const v of d.nav ?? []) {
     navViews++;
     if (!kinds.has(v.kind)) errors.push(`${d.id} / ${v.label}: kind ${v.kind} は navKinds にない`);
-    const path = v.href.split('?')[0].replace(/^\//, '');
+    const path = v.href.split('?')[0].replace(/^\//, '').replace(/^domains\/[^/]+$/, 'domains/[id]');
     if (!existsSync(join(appDir, path, 'page.tsx'))) errors.push(`${d.id} / ${v.label}: ${v.href} の画面（app/${path}/page.tsx）が無い`);
   }
 }
+
+errors.push(...sidebarErrors(cfg));
 
 const roadmap = loadRoadmap(ROOT);
 for (const e of validateRoadmap(roadmap)) errors.push(`annual-roadmap: ${e}`);

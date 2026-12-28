@@ -174,7 +174,7 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
     })),
   );
 
-  const current: TabId = TABS.some((t) => t.id === tab) ? (tab as TabId) : 'figures';
+  const current: TabId = TABS.some((t) => t.id === tab) ? (tab as TabId) : 'stock';
   // 保管と予約は全チャネルの台帳を読むので、開いたときだけ読む
   let stock: ReturnType<typeof loadChannelStock> | null = null;
   let stockError: string | null = null;
@@ -197,7 +197,7 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
       <PageHead title="投稿状況" />
       <FilterBar className="mb-3!">
         {TABS.map((t) => (
-          <FilterChip key={t.id} active={t.id === current} href={t.id === 'figures' ? '/sns' : `/sns?tab=${t.id}`}>
+          <FilterChip key={t.id} active={t.id === current} href={t.id === 'stock' ? '/sns' : `/sns?tab=${t.id}`}>
             {t.label}
           </FilterChip>
         ))}

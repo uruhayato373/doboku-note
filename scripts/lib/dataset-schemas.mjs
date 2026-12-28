@@ -1612,6 +1612,19 @@ export const DomainsConfig = z
       )
       .min(1)
       .superRefine(uniqueBy('id', '領域の id')),
+    sidebar: z
+      .array(
+        z
+          .object({
+            id: ID,
+            label: z.string().min(1),
+            items: z.array(z.object({ label: z.string().min(1), screens: z.array(z.string().regex(/^\//)).min(1).describe('domains[].nav の href。2 つ以上なら画面の上のタブになる') }).strict()).min(1),
+          })
+          .strict(),
+      )
+      .min(1)
+      .superRefine(uniqueBy('id', 'まとまりの id'))
+      .describe('左メニューの並び。nav の画面をちょうど 1 回ずつ置く（check-domains）'),
     documents: z.record(z.string().min(1), z.string().min(1)).describe('文書のパス（末尾 / は接頭辞）→ 領域 id'),
     pageDocuments: z.record(z.string().regex(/^\//, '画面のパスは / で始める'), z.array(z.string().min(1)).min(1)).describe('画面のパス（長い一致が優先）→ その画面の根拠の文書'),
     actors: z.object({ _doc: z.string(), operator: z.string().min(1), parent: z.string().min(1) }).strict().describe('担当の書き方と表示名'),
