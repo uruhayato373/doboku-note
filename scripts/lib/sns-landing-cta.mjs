@@ -35,6 +35,15 @@ export function hasStaticToolNoteCta(source) {
   return found;
 }
 
+/**
+ * note 導線を置かないと決めたツール（パスの完全一致・理由つき）。ここに無いツールは静的な note 導線が必須。
+ * 用途に合う公開中の教材ができたら行を消す（DN-1565）。
+ */
+export const TOOLS_WITHOUT_NOTE_CTA = new Map([
+  ['/tools/study-plan', '複数の資格を選ぶ計算ツールで、教材を1つに決められない'],
+  ['/tools/trench-legal-check', '現場実務の法令確認ツール。practice と同じく note 導線を置かない'],
+]);
+
 /** 商品が「早い位置にある」とみなす本文の割合。 */
 export const EARLY_RATIO = 0.5;
 

@@ -3,7 +3,8 @@
  * audit-sns-landing-cta.ts（DN-0364 / DN-0363 の機械検査）
  * ---------------------------------------------------------------------------
  * SNS 原稿と X 予約キューが指すサイト内リンク先に、note 導線が「早い位置で」あるかを検査する。
- * 転職（career）と practice は方針どおり note 導線を置かないので対象外。
+ * 転職（career）と practice は方針どおり note 導線を置かないので対象外。合う教材が無いツールは
+ * scripts/lib/sns-landing-cta.mjs の TOOLS_WITHOUT_NOTE_CTA に理由つきで挙げて対象外にする。
  *
  * 判定（ソース静的判定。本番 HTML の data-cta 位置による監査は build 後に別途行う）:
  *   記事    : placement.top が描画可能（getMagazine 非 null）、または
@@ -28,7 +29,7 @@ import { renderedNoteCards, resolvePlacement } from '../../src/lib/magazine-plac
 import { getAllPublicDocRoutes } from '../../src/lib/content-routes';
 import { resolveHubCta } from '../../src/lib/hub-cta';
 import { sidebarProduct } from '../../src/lib/sidebar-discovery';
-import { hasStaticToolNoteCta, judgeArticleCards } from '../lib/sns-landing-cta.mjs';
+import { hasStaticToolNoteCta, judgeArticleCards, TOOLS_WITHOUT_NOTE_CTA } from '../lib/sns-landing-cta.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { collectSnsLinks, POST_STATES } from '../lib/sns-landing-links.mjs';
 import { loadRegistry } from '../lib/content-registry.mjs';
@@ -83,7 +84,7 @@ const slugToRoute = new Map([...routeToSlug].map(([route, slug]) => [slug, route
 
 type Verdict = { path: string; final: string; links: number; kind: string; ok: boolean; note: string };
 const verdicts: Verdict[] = [];
-const excluded = { career: 0, practice: 0, other: 0 };
+const excluded = { career: 0, practice: 0, tool: 0, other: 0 };
 const excludedPaths: { path: string; final: string; links: number; reason: string }[] = [];
 const exclude = (path: string, final: string, links: number, kind: keyof typeof excluded, reason: string) => {
   excluded[kind]++;
@@ -100,6 +101,8 @@ function toolSource(path: string): string | null {
 for (const [path, links] of [...linkCount].sort()) {
   if (path.startsWith('/practice')) { exclude(path, path, links, 'practice', '実務ページは方針で note 導線を置かない'); continue; }
   if (path.startsWith('/tools/')) {
+    const reason = TOOLS_WITHOUT_NOTE_CTA.get(path);
+    if (reason) { exclude(path, path, links, 'tool', reason); continue; }
     const src = toolSource(path);
     const ok = !!src && hasStaticToolNoteCta(src);
     verdicts.push({ path, final: path, links, kind: 'tool', ok, note: ok ? 'page.tsx に note 静的ブロック' : src ? 'note の静的ブロックなし（クライアント描画は SSR に出ない）' : 'page.tsx が見つからない' });
@@ -146,7 +149,7 @@ const bad = verdicts.filter((v) => !v.ok);
 console.log(`[audit-sns-landing-cta] 投稿の状態別（リンク件数/リンク先）: ${byState.map((b) => `${b.state} ${b.links}/${b.paths}`).join('・')}`);
 for (const e of excludedPaths) console.log(`  − 対象外 ${e.path}${e.final === e.path ? '' : ` → ${e.final}`}（${e.reason}）`);
 for (const v of verdicts.filter((x) => x.final !== x.path)) console.log(`  → ${v.path} → ${v.final}: ${v.ok ? 'OK' : 'NG'}`);
-console.log(`[audit-sns-landing-cta] リンク先 ${linkCount.size} ページ（SNS 原稿＋X 予約）のうち検査 ${verdicts.length} ページ / 対象外: 転職 ${excluded.career}・practice ${excluded.practice}・その他 ${excluded.other}`);
+console.log(`[audit-sns-landing-cta] リンク先 ${linkCount.size} ページ（SNS 原稿＋X 予約）のうち検査 ${verdicts.length} ページ / 対象外: 転職 ${excluded.career}・practice ${excluded.practice}・ツール ${excluded.tool}・その他 ${excluded.other}`);
 for (const kind of ['tool', 'category', 'doc']) {
   const vs = verdicts.filter((v) => v.kind === kind);
   console.log(`  ${kind}: ${vs.length} ページ中 未配線 ${vs.filter((v) => !v.ok).length}`);

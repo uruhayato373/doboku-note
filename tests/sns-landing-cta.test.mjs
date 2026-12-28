@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSyn
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { collectSnsLinks, publicationState } from '../scripts/lib/sns-landing-links.mjs';
-import { hasStaticToolNoteCta, judgeArticleCards } from '../scripts/lib/sns-landing-cta.mjs';
+import { hasStaticToolNoteCta, judgeArticleCards, TOOLS_WITHOUT_NOTE_CTA } from '../scripts/lib/sns-landing-cta.mjs';
 
 const pop = `import Promo from '@/components/ui/NoteImageCta/NoteImageCta';
 export default function Page() { return <Promo href={url} trackLabel={label} placement="tool-footer" />; }`;
@@ -33,6 +33,12 @@ test('実際の3ツールにはSSR用の共通note導線がある', () => {
   for (const file of ['src/app/tools/kakomon-quiz/page.tsx', 'src/app/tools/kakomon-quiz/pe-first-stage/page.tsx', 'src/app/tools/keiken-charcount/page.tsx']) {
     assert.equal(hasStaticToolNoteCta(readFileSync(file, 'utf8')), true, file);
   }
+});
+
+test('note 導線を置かないツールは理由つきの2ページだけで、業務内容ワークは静的導線を持つ', () => {
+  assert.deepEqual([...TOOLS_WITHOUT_NOTE_CTA.keys()], ['/tools/study-plan', '/tools/trench-legal-check']);
+  assert.ok([...TOOLS_WITHOUT_NOTE_CTA.values()].every(Boolean));
+  assert.equal(hasStaticToolNoteCta(readFileSync('src/app/tools/gyoumu-worksheet/page.tsx', 'utf8')), true);
 });
 
 const pad = '本文。'.repeat(200);
