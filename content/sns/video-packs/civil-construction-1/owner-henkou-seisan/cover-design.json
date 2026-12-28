@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "設計変更",
+        "協議から精算"
+      ],
+      "accentLine": 1,
+      "subtitle": "確認・協議・指示・契約の順",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "発注者の経験で解説"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

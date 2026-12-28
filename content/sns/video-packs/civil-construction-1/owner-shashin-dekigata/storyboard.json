@@ -1,0 +1,1432 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 8.4,
+      "narration": "写真も測定も、あとから戻れないところで決まります。埋めた後の寸法は、測り直せないことがあります。",
+      "caption": "写真も測定も戻れないところで決まる",
+      "visual": {
+        "kind": "cover",
+        "heading": "工事写真と出来形",
+        "items": [
+          "手戻りになるところ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "intro-goal",
+      "start": 8.4,
+      "end": 38.3,
+      "narration": "この動画で分かるのは、撮り直せない写真、数え間違えやすい測定、規格値の近くの数字の扱いです。後半では、値が片側に寄ったときの調べ方、写真の番号の飛び、後の人が使える記録の残し方も扱います。写真と出来形を任された若手と、書類を確認する発注者の職員に向けて、章ごとに戻れる形で話します。数字は国の基準の例なので、手元の自治体の版と見比べてください。",
+      "caption": "撮影・測定数・規格値の扱いを先に整理",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で分かること",
+        "items": [
+          "撮り直せない写真",
+          "測る回数の数え方",
+          "規格値の近くの数字"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "intro-myth",
+      "start": 38.3,
+      "end": 59.3,
+      "narration": "始める前に、思い違いを一つ外しておきます。図表の数字が全部枠の中なら終わり、という読み方です。測った箇所が足りているか、桁はどこでそろえたか、写真と表の一行が結べるかは、合否の欄だけでは分かりません。この三つの確かめ方を、順番に見ていきます。",
+      "caption": "枠に入っていれば終わり、ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "図表の読み方",
+        "ngLabel": "思い違い",
+        "okLabel": "見ること",
+        "rows": [
+          {
+            "label": "数字",
+            "ng": "枠内なら終了",
+            "ok": "箇所の数と桁"
+          },
+          {
+            "label": "写真",
+            "ng": "あれば十分",
+            "ok": "行と結べるか"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 59.3,
+      "end": 71.7,
+      "narration": "第1章は、出来形、品質、写真の役割の違いです。三つを混ぜると、足りない記録に気づきにくくなります。似た言葉に見えても、確かめる中身が違います。",
+      "caption": "第1章 三つの役割の違い",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 役割の違い",
+        "items": [
+          "出来形・品質・写真"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 71.7,
+      "end": 92.7,
+      "narration": "国の施工管理基準では、施工管理は工程管理、出来形管理、品質管理で構成されます。工事写真は、その施工管理の手段に位置づけられています。写真は独立した提出物というより、管理を支える道具です。どれか一つを出せば、残りが済むという関係ではありません。",
+      "caption": "工事写真は施工管理の手段",
+      "visual": {
+        "kind": "sheet",
+        "heading": "施工管理の構成",
+        "sheetTitle": "手段: 工事写真",
+        "rows": [
+          {
+            "label": "工程管理",
+            "value": "進み具合"
+          },
+          {
+            "label": "出来形管理",
+            "value": "形と寸法"
+          },
+          {
+            "label": "品質管理",
+            "value": "試験の結果"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c01-asbuilt",
+      "start": 92.7,
+      "end": 113.5,
+      "narration": "出来形は、できた物の形と寸法です。決められた項目を測り、設計の値と実測の値を並べた管理図表にまとめます。受け取る側は最初に、二つの欄が対になっているかを見ます。実測値だけの表は、比べる記録になっていません。記録は測るたびに書いて保管します。",
+      "caption": "出来形は設計値と実測値の対比",
+      "visual": {
+        "kind": "compare",
+        "heading": "管理図表の形",
+        "ngLabel": "足りない",
+        "okLabel": "そろう",
+        "rows": [
+          {
+            "label": "欄",
+            "ng": "実測値だけ",
+            "ok": "設計値と実測値"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c01-quality",
+      "start": 113.5,
+      "end": 133.3,
+      "narration": "品質は、材料や施工の性能を試験で確かめるものです。厚さを測っても、コンクリートの強さは分かりません。国の基準では必須の試験を実施し、そのほかは特記仕様書の指定に従います。出来形の図表が揃っても、品質の記録の代わりにはなりません。",
+      "caption": "寸法を測っても強さは分からない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "別の記録",
+        "sheetTitle": "別の記録",
+        "rows": [
+          {
+            "label": "出来形",
+            "value": "形と寸法を測定"
+          },
+          {
+            "label": "品質",
+            "value": "性能を試験"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c01-people",
+      "start": 133.3,
+      "end": 153.8,
+      "narration": "記録に関わる人も三つに分けて考えます。測って書くのは受注者、施工の途中で確認するのは監督職員、完成や出来た部分を確かめるのは検査職員です。同じ数字を、別の目的で見ています。誰が何のために見るかを知ると、書き残すべき項目も決まってきます。",
+      "caption": "受注者・監督職員・検査職員で目的が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "三者の役割",
+        "sheetTitle": "三者の役割",
+        "rows": [
+          {
+            "label": "受注者",
+            "value": "測って記録"
+          },
+          {
+            "label": "監督職員",
+            "value": "途中で確認"
+          },
+          {
+            "label": "検査職員",
+            "value": "給付を確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 153.8,
+      "end": 170.7,
+      "narration": "第1章の要点です。出来形は設計との対比、品質は試験、写真は管理を支える手段です。手元の記録がどれに当たるかを分けると、次に何が欠けているかを探せます。順番に確かめれば、抜けを早く見つけられます。",
+      "caption": "要点　三つを分けて欠けを探す",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "出来形は対比",
+          "品質は試験",
+          "写真は支える手段"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 170.7,
+      "end": 186.5,
+      "narration": "第2章は、見えなくなる前に撮る話です。全体を写す写真と、寸法に寄った写真を、同じ部材の記録としてつなぎます。撮れる時期を逃すと取り返せないので、この章は早めの段取りの話でもあります。",
+      "caption": "第2章 見えなくなる前に撮る",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 撮る",
+        "items": [
+          "全景と近景をつなぐ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-invisible",
+      "start": 186.5,
+      "end": 205.4,
+      "narration": "完成後に見えなくなる部分は、写真管理の国の基準で、出来形の寸法が確認できるように特に注意して撮るとされています。裏込めのように後で隠れる部分は、施工中にしか撮れません。撮り逃すと、記録そのものが残らないことになります。",
+      "caption": "隠れる部分は施工中にしか撮れない",
+      "visual": {
+        "kind": "points",
+        "heading": "隠れる前に撮る",
+        "items": [
+          "寸法が確認できる写真",
+          "裏込めは施工中",
+          "撮り逃すと残らない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-freq",
+      "start": 205.4,
+      "end": 230.1,
+      "narration": "撮る回数と測る箇所の数は、別の定めです。国の場所打ちの擁壁の例では、写真を撮る回数は、裏込めの厚さが120メートルか1施工箇所に1回。壁の厚さ、幅、高さは、型枠を外した後に、200メートルか1施工箇所に1回です。測定は別に40メートルごとなどで決まります。枚数が測定の箇所より少ないだけで、不足とは言えません。",
+      "caption": "撮影の回数と測定の数は別の定め",
+      "visual": {
+        "kind": "sheet",
+        "heading": "擁壁の写真の例",
+        "sheetTitle": "擁壁の写真の例",
+        "rows": [
+          {
+            "label": "裏込めの厚さ",
+            "value": "120mか1施工箇所に1回"
+          },
+          {
+            "label": "壁の寸法",
+            "value": "200mか1施工箇所に1回"
+          },
+          {
+            "label": "測定",
+            "value": "40mごとなど"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-omit",
+      "start": 230.1,
+      "end": 250.4,
+      "narration": "省略の定めもあります。完成後に測れる部分は、管理の状況が分かる写真を工種ごとに1回撮れば、後は省けます。監督職員などが現場に来て段階確認した箇所も、出来形の写真を省ける扱いです。省けるかは、本当に後で測れるかを部位ごとに見て決めます。",
+      "caption": "省けるかは後で測れるかで見る",
+      "visual": {
+        "kind": "points",
+        "heading": "出来形写真の省略",
+        "items": [
+          "後で測れる部分",
+          "段階確認した箇所",
+          "部位ごとに判断"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c02-roles",
+      "start": 250.4,
+      "end": 272.8,
+      "narration": "次に、全景と近景の役割です。全景、つまり引きの写真は、どの部材がどこにあるかを示します。近景の寄りの写真は、寸法を読むためのものです。一枚に両方を詰め込むと、両方とも読めなくなることがあります。引きの写真では、部材がどこにあるかが分かる距離と向きを選びます。",
+      "caption": "引きは場所、寄りは寸法",
+      "visual": {
+        "kind": "sheet",
+        "heading": "写真の役割",
+        "sheetTitle": "写真の役割",
+        "rows": [
+          {
+            "label": "引き",
+            "value": "どの部材か"
+          },
+          {
+            "label": "寄り",
+            "value": "寸法を読む"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-name",
+      "start": 272.8,
+      "end": 297.6,
+      "narration": "ここからは、定めではなく取り違えを防ぐための整理です。二つを結ぶには、部材の呼び名を撮影の前に一つ決めます。そして、小黒板の位置の欄、引きの写真の掲示、撮影位置図の記号、写真の管理項目、出来形の管理図表で、同じ字を使います。起点の側から順に番号を振ると、平面の図と照らしやすくなります。",
+      "caption": "呼び名を決め、五か所で同じ字に",
+      "visual": {
+        "kind": "points",
+        "heading": "同じ呼び名を使う",
+        "items": [
+          "黒板と掲示",
+          "撮影位置図",
+          "管理項目と図表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-edge",
+      "start": 297.6,
+      "end": 323.6,
+      "narration": "呼び名の表示が欠けたときに効くのは、画面の中の固定の特徴です。寄りの写真には、目地や端のような部材の境目が一つでも入る位置を選びます。目盛りの両端も入れてください。どこから測ったかが分からない写真は、寸法の記録として弱くなります。項目名を黒板か写真の表題に分けて残すと、厚さと幅の取り違えも防げます。",
+      "caption": "寄りには境目と目盛りの両端を入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "寄りで入れるもの",
+        "items": [
+          "部材の境目",
+          "測る項目",
+          "目盛りの両端"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-trap",
+      "start": 323.6,
+      "end": 344.6,
+      "narration": "ただし、見える物から言えることには限りがあります。架空の例で、壁が三つあり、水抜きの穴は、一つ目の壁が二個、ほかの二つの壁が三個ずつだとします。寄りの写真に穴が二個写っても、一つ目とは決まりません。画面の外に三個目があるかもしれないからです。",
+      "caption": "架空の例　写る数は全部の数とは限らない",
+      "visual": {
+        "kind": "compare",
+        "heading": "穴が二個写った写真",
+        "ngLabel": "早合点",
+        "okLabel": "確かめる",
+        "rows": [
+          {
+            "label": "判断",
+            "ng": "一つ目の壁",
+            "ok": "まだ未定"
+          },
+          {
+            "label": "根拠",
+            "ng": "穴の数",
+            "ok": "図と野帳"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-trace",
+      "start": 344.6,
+      "end": 367.7,
+      "narration": "呼び名のない写真は、順に当てはめます。写る特徴を言葉で書き出し、合う部材を全部並べ、画面の外に隠れた可能性を残したまま、撮影位置図と測定の日で絞ります。一つに決まらなければ未特定として、受注者に尋ねます。写真の番号が続いているだけでは、同じ部材の証明にはなりません。",
+      "caption": "決まらなければ未特定として照会",
+      "visual": {
+        "kind": "points",
+        "heading": "当てはめる順",
+        "items": [
+          "特徴を書き出す",
+          "候補を全部並べる",
+          "図と日付で絞る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-edit",
+      "start": 367.7,
+      "end": 385.4,
+      "narration": "もう一つ、写真に矢印や呼び名を書き足して結ぶ方法は取りません。国の基準は写真の編集を認めていないためです。情報は、写真の管理項目と参考図の側に持たせます。参考図は、撮影と同時に作るのが基準の立て付けです。",
+      "caption": "写真は加工せず参考図で結ぶ",
+      "visual": {
+        "kind": "compare",
+        "heading": "情報の持たせ方",
+        "ngLabel": "避ける",
+        "okLabel": "使う",
+        "rows": [
+          {
+            "label": "写真",
+            "ng": "書き足し",
+            "ok": "そのまま保存"
+          },
+          {
+            "label": "説明",
+            "ng": "画像に記入",
+            "ok": "管理項目と参考図"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 385.4,
+      "end": 399.7,
+      "narration": "第2章の要点です。隠れる前に撮り、引きと寄りを一つの呼び名で結び、後からたどれる図を残します。撮影を始める前に、呼び名の付け方を打合せで決めておくと迷いが減ります。",
+      "caption": "要点　撮る前に呼び名と図を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "隠れる前に撮る",
+          "同じ呼び名で結ぶ",
+          "図と一緒に残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 399.7,
+      "end": 412.2,
+      "narration": "第3章は、測る回数の数え方です。施工の延長を割った後の、端数の区間が落とし穴になります。足りない一か所は、完成の後からは測れないことがあります。",
+      "caption": "第3章 測る回数を数える",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 測定の数",
+        "items": [
+          "端数の区間に注意"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-round",
+      "start": 412.2,
+      "end": 431.5,
+      "narration": "国の総則では、何メートルにつき一か所という項目は、小数点以下を切り上げた数だけ測ります。四捨五入ではありません。割った値が2.01でも、3か所と数えます。この切り上げは、箇所の数を決める定めで、実測値を丸める話とは別です。",
+      "caption": "端数は切り上げて数える",
+      "visual": {
+        "kind": "compare",
+        "heading": "端数の扱い",
+        "ngLabel": "四捨五入",
+        "okLabel": "切り上げ",
+        "rows": [
+          {
+            "label": "2.01のとき",
+            "ng": "2か所",
+            "ok": "3か所"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-unit",
+      "start": 431.5,
+      "end": 462.7,
+      "narration": "例として、国の基準のプレキャストのU型側溝では、基準の高さは40メートルにつき一か所、測点の間隔が25メートルなら50メートルごとです。施工箇所が40メートル以下なら、その箇所で2か所測ります。測点の間隔が25メートルの場合は、この区切りが50メートル以下になります。短くても一か所で済ませられません。どの区切りの下限が当たるかを、手元の表で確かめてください。",
+      "caption": "短い施工箇所にも2か所の下限",
+      "visual": {
+        "kind": "sheet",
+        "heading": "側溝の基準高",
+        "sheetTitle": "側溝の基準高",
+        "rows": [
+          {
+            "label": "単位",
+            "value": "40mか50m"
+          },
+          {
+            "label": "短い箇所",
+            "value": "2か所測る"
+          },
+          {
+            "label": "端数",
+            "value": "切り上げ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-split",
+      "start": 462.7,
+      "end": 488.4,
+      "narration": "割る前に、どこまでが一つの施工箇所かを決めます。点在する工事は、箇所ごとに測定の基準を設けるのが原則です。合計の延長をまとめて割ると、短い箇所の下限と、箇所ごとの切り上げが両方消えてしまいます。何メートル離れていれば別の箇所かは、定めに書かれていません。図面と施工計画書、打合せの記録で決めます。",
+      "caption": "離れた箇所はまとめて割らない",
+      "visual": {
+        "kind": "compare",
+        "heading": "数え方の違い",
+        "ngLabel": "まとめて",
+        "okLabel": "箇所ごと",
+        "rows": [
+          {
+            "label": "端数",
+            "ng": "一度だけ",
+            "ok": "毎回切り上げ"
+          },
+          {
+            "label": "下限",
+            "ng": "消える",
+            "ok": "効く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-ex",
+      "start": 488.4,
+      "end": 510.3,
+      "narration": "架空の例で数えます。別々の施工箇所が、110メートル、30メートル、20メートルだとします。合計160メートルを40で割ると4か所です。箇所ごとなら3か所、2か所、2か所で、合わせて7か所。差は3か所になります。どれも別の施工箇所とする前提の計算です。",
+      "caption": "架空の例　まとめると4、箇所ごとは7",
+      "visual": {
+        "kind": "compare",
+        "heading": "同じ延長で比べる",
+        "ngLabel": "合計で割る",
+        "okLabel": "箇所ごと",
+        "rows": [
+          {
+            "label": "測定の数",
+            "ng": "4か所",
+            "ok": "7か所"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-tail",
+      "start": 510.3,
+      "end": 531.3,
+      "narration": "切れ目のない一つの箇所でも、端数は残ります。架空の170メートルを40ごとに区切ると、四つの区間の後に10メートル残ります。割った値は4.25なので、5か所です。五つ目をどこに置くかは、この定めだけでは決まらないので、施工計画書で確かめます。",
+      "caption": "架空の例　端数10mも1か所に数える",
+      "visual": {
+        "kind": "points",
+        "heading": "170mを40mで区切る",
+        "items": [
+          "残りは10m",
+          "数は5か所",
+          "位置は計画書で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-edge",
+      "start": 531.3,
+      "end": 558.9,
+      "narration": "区切りの値の前後も見落としやすい所です。40メートルの単位なら、80メートルまでは2か所で、80.4メートルになると3か所です。50メートルの単位なら、同じ80.4メートルでも2か所。どちらの単位で数えたかを、図表の余白に書いてもらうと後で説明できます。40メートルちょうどが下限の側に入るかも、表の言葉で確かめます。",
+      "caption": "同じ延長でも単位で数が変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "80.4mの場合",
+        "sheetTitle": "80.4mの場合",
+        "rows": [
+          {
+            "label": "40m単位",
+            "value": "3か所"
+          },
+          {
+            "label": "50m単位",
+            "value": "2か所"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-item",
+      "start": 558.9,
+      "end": 581.7,
+      "narration": "同じ側溝でも、項目で単位が違います。延長の測定は一つの施工箇所に一か所、据え付けの状況の写真は200メートルか1施工箇所に一回です。基準の高さの数を、延長や写真にそのまま当てないでください。項目を混ぜると、足りているのに不足と指摘したり、その逆が起きたりします。",
+      "caption": "項目ごとに単位を選び直す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "項目ごとの単位",
+        "sheetTitle": "項目ごとの単位",
+        "rows": [
+          {
+            "label": "基準高",
+            "value": "40mごとなど"
+          },
+          {
+            "label": "延長",
+            "value": "1施工箇所に1か所"
+          },
+          {
+            "label": "据付写真",
+            "value": "200mか1施工箇所に1回"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-short",
+      "start": 581.7,
+      "end": 603.8,
+      "narration": "不足が分かっても、すぐに不合格とは決めません。現場で値を書き留めた野帳や、計測データに写し漏れがないかを尋ね、まだ見えるなら追加で測って測定日を分けます。埋め戻して見えない部分は、確かめられる事と確かめられない事を分け、監督職員と検査の担当で協議します。",
+      "caption": "不足はまず残る記録を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "不足が出たら",
+        "items": [
+          "野帳と計測を確認",
+          "見えれば追加測定",
+          "測定日を分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 603.8,
+      "end": 622.4,
+      "narration": "第3章の要点です。施工箇所を区切り、項目の単位を選び、切り上げて下限を当て、図表の行数と比べる。この順番なら、なぜその数かを説明できます。なお、数が合っていても、測る位置が一部に固まると、全体の状態は分かりません。",
+      "caption": "要点　区切る、選ぶ、切り上げる、比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の順番",
+        "items": [
+          "施工箇所を区切る",
+          "単位を選ぶ",
+          "切り上げて比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 622.4,
+      "end": 636.1,
+      "narration": "第4章は、規格値の近くに並んだ数字の扱いです。丸め方一つで、内と外が入れ替わる場面があります。見た目の桁をそろえる作業が、合否を動かしていないかを確かめます。",
+      "caption": "第4章 規格値の近くの数字",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 規格値の際",
+        "items": [
+          "丸める前に確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-all",
+      "start": 636.1,
+      "end": 662.7,
+      "narration": "まず前提です。国の総則では、測定した各実測値が、すべて規格値を満たすことを求めています。測点ごとに測る管理では、平均が入っていても一点外れれば足りません。三次元の面で管理する工種は、別の定め方があります。対比の相手は、整理し直した値ではなく、測った値です。限度ぎりぎりの値が出た測点は、一点ずつ確かめます。",
+      "caption": "平均でなく一点ずつ読む",
+      "visual": {
+        "kind": "compare",
+        "heading": "合否の読み方",
+        "ngLabel": "平均で読む",
+        "okLabel": "各値で読む",
+        "rows": [
+          {
+            "label": "一点外れ",
+            "ng": "見逃す",
+            "ok": "気づける"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-sign",
+      "start": 662.7,
+      "end": 689.3,
+      "narration": "規格値の符号も読みます。ブロック積みの例では、基準の高さは上下どちらにも50ミリの幅です。一方、法面の長さや厚さ、延長は、下回る側の限度だけが書かれています。上回る側の扱いは、設計図書と監督職員への確認によります。厚さは上の端と下の端の二か所を測る決まりです。欄が一つしかない図表は、読み落としを疑います。",
+      "caption": "上下の幅と下側だけの限度がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ブロック積の例",
+        "sheetTitle": "ブロック積の例",
+        "rows": [
+          {
+            "label": "基準高",
+            "value": "上下50ミリ"
+          },
+          {
+            "label": "厚さ",
+            "value": "下側50ミリ"
+          },
+          {
+            "label": "延長",
+            "value": "下側200ミリ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c04-rule",
+      "start": 689.3,
+      "end": 712.1,
+      "narration": "では差を何桁で丸めるのか。国の基準の総則と出来形の表を見るかぎり、差の丸め方の定めは見当たりません。団体の基準が桁を指定していれば、それが根拠です。指定がなければ、丸める前の差で比べる読み方をおすすめします。他の項目の端数の扱いを、そのまま広げることもしません。",
+      "caption": "丸めの指定がなければ丸める前の差で",
+      "visual": {
+        "kind": "points",
+        "heading": "丸め方の根拠",
+        "items": [
+          "団体の指定を探す",
+          "無ければ丸める前",
+          "元の値を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-ex",
+      "start": 712.1,
+      "end": 735.7,
+      "narration": "架空の例です。設計の高さが18.426メートル、実測が18.375メートル、規格値は上下50ミリとします。そのまま引くと51ミリ低く、限度を1ミリ超えます。両方を小数第2位に丸めてから引くと50ミリになり、内側に見えてしまいます。こうした丸めは、悪意がなくても起こります。",
+      "caption": "架空の例　丸め順で合否が入れ替わる",
+      "visual": {
+        "kind": "compare",
+        "heading": "同じ測定の読み",
+        "ngLabel": "先に丸める",
+        "okLabel": "元の値で差",
+        "rows": [
+          {
+            "label": "差",
+            "ng": "50ミリ低い",
+            "ok": "51ミリ低い"
+          },
+          {
+            "label": "見え方",
+            "ng": "内側",
+            "ok": "外れ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-limit",
+      "start": 735.7,
+      "end": 777.0,
+      "narration": "限度の側を丸める場合も同じです。道路の土を切り下げた法面では、長さが5メートル以上なら、下回る側の限度は長さの4パーセントです。架空の例で、設計の長さを6.37メートル、4パーセントを設計の長さに掛けるとします。限度は254.8ミリなので、不足が255ミリなら超えています。限度を整数の255ミリに丸めると、限度どおりとなり、内側に見えます。ただし0.2ミリの差は測定の精度より小さいこともあるので、読んだ桁と、率を掛ける長さの取り方を、監督職員と受注者で確かめて記録します。",
+      "caption": "架空の例　限度を丸めると内に見える",
+      "visual": {
+        "kind": "compare",
+        "heading": "率で決まる限度",
+        "ngLabel": "丸める",
+        "okLabel": "そのまま",
+        "rows": [
+          {
+            "label": "限度",
+            "ng": "255ミリ",
+            "ok": "254.8ミリ"
+          },
+          {
+            "label": "不足255ミリ",
+            "ng": "内側に見える",
+            "ok": "外れ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-origin",
+      "start": 777.0,
+      "end": 803.0,
+      "narration": "近い値を見つけたら、元の野帳や計測データを出してもらいます。器械の表示がセンチまでなら、ミリの差を議論する材料にはなりにくいので、どの器械で何桁まで読んだかも確かめます。記録がなければ、測り直すか別の記録で確かめるかを協議します。値が限界に寄るときは、監督職員が測定の密度を変えられる定めもあります。",
+      "caption": "元の記録と器械の桁を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "確かめる順",
+        "items": [
+          "野帳や計測データ",
+          "器械の表示の桁",
+          "無ければ協議"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-board",
+      "start": 803.0,
+      "end": 820.6,
+      "narration": "小黒板の実測の値と図表の桁が違っても、すぐに改ざんを疑いません。丸め方、読み取りの位置、写し間違いが考えられます。黒板は撮った時点の記録なので書き換えません。丸める前はいくつでしたか、と事実を尋ねます。",
+      "caption": "疑う前に丸める前の値を尋ねる",
+      "visual": {
+        "kind": "compare",
+        "heading": "受注者への聞き方",
+        "ngLabel": "避ける",
+        "okLabel": "おすすめ",
+        "rows": [
+          {
+            "label": "問い",
+            "ng": "直したのでは",
+            "ok": "丸める前は"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-agree",
+      "start": 820.6,
+      "end": 843.4,
+      "narration": "こうした議論は、施工の前に合意しておくと楽になります。何の単位で何桁まで読むか、図表へ写すときに桁を落とすか、差は丸める前から計算するか、率で決まる限度をどう表示するか。決めた内容は打合せ簿に残します。要点は、元の値を残し、どの段で桁を落としたかを見ることです。",
+      "caption": "要点　元の値と施工前の合意",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "元の値を残す",
+          "丸める前で比べる",
+          "施工前に合意"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 843.4,
+      "end": 858.4,
+      "narration": "第5章は、合否の欄は通っているのに、数字が片側に寄っている場面です。原因を決めつける前に調べる順番を見ます。寄り続ける値は、測り方と出来上がりの二つの可能性を持っています。",
+      "caption": "第5章 片側への偏り",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 偏り",
+        "items": [
+          "原因を決めつけない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-why",
+      "start": 858.4,
+      "end": 879.1,
+      "narration": "国の総則は、一つ一つの実測値が規格値を満たすことを求めますが、偏りだけで不合格とする定めではありません。それでも、設計と実測を順に並べると、上側ばかり、途中から急に大きい、少しずつ移る、といった形が見えることがあります。数字だけでは原因は決まりません。",
+      "caption": "偏りは順に並べると見える",
+      "visual": {
+        "kind": "points",
+        "heading": "偏りの出方",
+        "items": [
+          "最初から同じ向き",
+          "途中から段差",
+          "少しずつ移る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-sign",
+      "start": 879.1,
+      "end": 897.9,
+      "narration": "並べる前に、差の向きをそろえます。実測から設計を引く、と決めて、高い、長い、厚いをプラスにします。向きが混ざると偏りは隠れます。測点の順と施工した日の順、二通りに並べると、区間で出るのか日付で出るのかを分けられます。",
+      "caption": "差は実測引く設計で向きをそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "並べ方",
+        "items": [
+          "向きをそろえる",
+          "測点の順",
+          "施工した日の順"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-cols",
+      "start": 897.9,
+      "end": 919.8,
+      "narration": "次に条件の列を足します。施工した日と測った日、施工班と測定者、使った器械、高さの基準にした点、使った設計値の版です。埋まらない欄は、記録なしと書きます。値が変わる境目と重なる列が、最初の調査先です。受注者には、この区間の前後で何が変わったかを尋ねます。",
+      "caption": "条件の列を足して境目を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "足す列",
+        "items": [
+          "日付と担当",
+          "器械と基準の点",
+          "設計値の版"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-owner",
+      "start": 919.8,
+      "end": 942.4,
+      "narration": "運営者は発注者の側で仕事をしてきて、最初の教育係から、事実を確認して手帳に記録し、自分で考えてから進めるやり方を教わりました。偏りでも同じ順が使えます。何が変わりましたか、と事実を聞き、原因を決めるのはその後です。記録した事実は、後の打合せでも根拠になります。",
+      "caption": "事実を確認してから原因を考える",
+      "visual": {
+        "kind": "compare",
+        "heading": "問いかけ方",
+        "ngLabel": "決めつけ",
+        "okLabel": "事実を聞く",
+        "rows": [
+          {
+            "label": "聞き方",
+            "ng": "なぜずれた",
+            "ok": "何が変わった"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-remeasure",
+      "start": 942.4,
+      "end": 965.2,
+      "narration": "記録を並べても、測り方のずれと出来上がりのずれは区別できません。そこで偏った区間とそうでない区間から数点を選び、別の基準の点から独立して測り直します。値が設計に近づけば測定側、同じなら出来上がり側の可能性が高まります。高さの基準の点の値も、水準測量で確かめます。",
+      "caption": "別の基準で独立して測り直す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "測り直した結果",
+        "sheetTitle": "測り直した結果",
+        "rows": [
+          {
+            "label": "設計に近づく",
+            "value": "測定の基準を疑う"
+          },
+          {
+            "label": "同じ値",
+            "value": "出来上がりを疑う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-stake",
+      "start": 965.2,
+      "end": 986.9,
+      "narration": "一つ注意があります。丁張り、つまり施工の目印を張るときに、測定と同じ基準の点を使っていた場合です。その点の値が間違っていると、目印と測定が同じようにずれるので、出来上がりがずれていても、図表の差は小さく出ます。二つの作業で使った点を、両方確かめます。",
+      "caption": "目印と測定の基準点を両方確認",
+      "visual": {
+        "kind": "points",
+        "heading": "確かめる点",
+        "items": [
+          "目印の基準",
+          "測定の基準",
+          "点の登録値"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-density",
+      "start": 986.9,
+      "end": 1009.5,
+      "narration": "偏りを見て、監督職員が測定の密度を増やす場合があります。国の共通仕様書は、均一性を欠いた場合や監督職員が必要と判断した場合などに変更を認め、費用は受注者の負担です。指示の文書には、理由も書いておくと後で追えます。設計図書に合わない部分の手直しは、これとは別の判断です。",
+      "caption": "密度の変更は理由を書いて指示",
+      "visual": {
+        "kind": "sheet",
+        "heading": "測定密度の変更",
+        "sheetTitle": "測定密度の変更",
+        "rows": [
+          {
+            "label": "根拠",
+            "value": "共通仕様書の定め"
+          },
+          {
+            "label": "費用",
+            "value": "受注者の負担"
+          },
+          {
+            "label": "文書",
+            "value": "理由も残す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c05-record",
+      "start": 1009.5,
+      "end": 1034.0,
+      "narration": "調べた結果は、原因が確定しなくても残します。偏りが見えた範囲と値、条件ごとの平均、測り直しの方法と結果、次に取る対応の四つです。元の値は消さず、測り直した値と並べておきます。第5章の要点です。向きをそろえて並べ、条件で分け、別の基準で測り直す。分かった事実と分からない事を分けます。",
+      "caption": "要点　並べて分けて測り直し記録する",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "順に並べて分ける",
+          "独立に測り直す",
+          "元の値も残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1034.0,
+      "end": 1047.6,
+      "narration": "第6章は、提出する写真フォルダの番号の話です。飛びは何でも不備、という読み方を外すところから始めます。完成図書を受け取る発注者にも、作る側にも役立つ話です。",
+      "caption": "第6章 番号の飛びと重複",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 写真の整理",
+        "items": [
+          "飛びと重複を仕分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-shape",
+      "start": 1047.6,
+      "end": 1075.4,
+      "narration": "国のデジタル写真の基準では、写真を入れるフォルダと、写真ごとの情報をまとめた管理ファイルを提出します。写真の一枚一枚と、管理ファイルの一行一行が対応していることが前提です。片方だけ見ても、過不足は分かりません。写真管理基準は原本を電子媒体に入れて提出するとし、共通仕様書は電子納品をオンラインで行うのを原則にしています。",
+      "caption": "写真と一覧の行は対応が前提",
+      "visual": {
+        "kind": "compare",
+        "heading": "提出の中身",
+        "ngLabel": "一方だけ",
+        "okLabel": "両方",
+        "rows": [
+          {
+            "label": "確認",
+            "ng": "写真の枚数",
+            "ok": "写真と行の対応"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-gap",
+      "start": 1075.4,
+      "end": 1095.0,
+      "narration": "番号は二つあります。ファイル名の番号と、管理ファイルの中の通し番号です。どちらも途中が抜けて構わず、重ならなければ足ります。撮り直しで除いた写真があれば、番号は飛びます。飛びだけを理由に差し戻す根拠は、この基準にはありません。",
+      "caption": "番号の飛びは基準上ありうる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "番号の状態",
+        "sheetTitle": "番号の状態",
+        "rows": [
+          {
+            "label": "番号の抜け",
+            "value": "基準上ありうる"
+          },
+          {
+            "label": "同じ番号が二行",
+            "value": "直してもらう"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-three",
+      "start": 1095.0,
+      "end": 1121.6,
+      "narration": "照らすのは三つです。写真フォルダのファイル名の一覧、管理ファイルの中身、そして撮影の頻度を定めた一覧表です。前の二つをファイル名で並べると、行があるのに写真がない、写真があるのに行がない、が拾えます。通し番号の重なりは、番号の順に並べ替えて探します。同じファイル名を二つの行が指す場合は、意図を確かめます。",
+      "caption": "三つの一覧を順に照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "照らす三つ",
+        "items": [
+          "ファイル名の一覧",
+          "管理ファイルの行",
+          "撮影の頻度の表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-miss",
+      "start": 1121.6,
+      "end": 1147.5,
+      "narration": "撮り漏れは番号からは分かりません。頻度と比べます。架空の例で、6月から9月の工事で月一回の全景が3枚しかなければ、一か月分の撮り漏れが疑われます。原本が残っていないかを尋ね、撮り直せない場面なら、その事実と代わりの記録を打合せ簿に残します。指示で撮影の回数を増減した工事は、その打合せ簿も根拠です。",
+      "caption": "架空の例　撮り漏れは頻度と比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "撮り漏れの確認",
+        "items": [
+          "月一回なら4か月で4枚",
+          "3枚なら撮り漏れを確認",
+          "原本の有無を尋ねる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-same",
+      "start": 1147.5,
+      "end": 1166.3,
+      "narration": "中身が同じファイルが別の名前で二つあるかは、中身から計算する値を比べると拾えます。保存し直した写真は値が変わるので、撮影の日時と画面で比べます。見つけても虚偽と決めつけず、理由を尋ねて、原本から出し直してもらいます。",
+      "caption": "同じ写真は理由を尋ねて出し直し",
+      "visual": {
+        "kind": "sheet",
+        "heading": "同じに見える写真",
+        "sheetTitle": "同じに見える写真",
+        "rows": [
+          {
+            "label": "値が一致",
+            "value": "中身が同じ"
+          },
+          {
+            "label": "値が違う",
+            "value": "日時と画面で比較"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-reply",
+      "start": 1166.3,
+      "end": 1190.4,
+      "narration": "指摘を返すときは、写真に不備があります、だけでは直せません。どの番号のどのファイルか、何の種類の不備か、確認、修正、再提出のどれを求めるかを書きます。飛びが気になるだけなら、不備ではなく質問に分けます。監督員の側で画像を直しません。受注者に原本から作り直してもらうのが安全です。",
+      "caption": "場所と求める対応を書いて返す",
+      "visual": {
+        "kind": "points",
+        "heading": "指摘に書く",
+        "items": [
+          "番号とファイル名",
+          "不備の種類",
+          "求める対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1190.4,
+      "end": 1203.8,
+      "narration": "第6章の要点です。飛びは許されることがあり、重なりと対応の食い違いは直し、撮り漏れは撮影頻度と照らす。この三つを分けて返せば、不要な差し戻しを減らせます。",
+      "caption": "要点　飛び、重複、撮り漏れを分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "飛びだけでは不備でない",
+          "重複は直す",
+          "漏れは頻度で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1203.8,
+      "end": 1219.6,
+      "narration": "第7章は、残した記録を、後の人が使える形にする話です。検査の担当や、数年後の担当者が、説明を聞かずに追える状態を目指します。説明する人がいなくなっても、記録が語れるかが分かれ目です。",
+      "caption": "第7章 後で使える記録",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 記録を残す",
+        "items": [
+          "後の人が追える形"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "sceneId": "c07-prep",
+      "start": 1219.6,
+      "end": 1242.4,
+      "narration": "検査に向けて準備する主なものは、出来形の管理の資料、品質の資料、区分ごとに整理した工事写真、完成した図面、そして打合せ簿です。当日にまとめて作ろうとしても間に合いません。着工の時点から、残し方を決めます。何を証明する写真かを、撮る前に言葉にできるかを確かめます。",
+      "caption": "着工の時点から残し方を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "準備する主な記録",
+        "items": [
+          "出来形と品質の資料",
+          "写真と完成図",
+          "打合せ簿"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "sceneId": "c07-law",
+      "start": 1242.4,
+      "end": 1264.6,
+      "narration": "法令上、地方公共団体の検査は、契約書、仕様書、設計書などの関係書類に基づいて行います。国の検査の基準でも、位置と寸法、出来形の記録を設計図書と比べ、実地で行うのが原則です。記録は、検査の土台になります。手元の契約書と、団体の検査の規程を先に開いてください。",
+      "caption": "検査は書類と設計図書の対比",
+      "visual": {
+        "kind": "points",
+        "heading": "検査の土台",
+        "items": [
+          "契約と設計の書類",
+          "出来形の記録",
+          "実地が原則"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c07-sample",
+      "start": 1264.6,
+      "end": 1287.4,
+      "narration": "国の検査では、ブロック積みなら100メートルにつき一か所以上、100メートル以下なら二か所以上です。受注者の40メートルごとより粗い抜き取りです。実地で検査できない特別な理由があっても、写真や書類で代えられるのは、主体でない工種と見えない部分に限られます。管理の記録が薄くてよいことにはなりません。",
+      "caption": "検査の抜き取りは管理より粗い",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ブロック積の例",
+        "sheetTitle": "ブロック積の例",
+        "rows": [
+          {
+            "label": "受注者の管理",
+            "value": "40mに1か所（例）"
+          },
+          {
+            "label": "国の検査",
+            "value": "100mに1か所以上、100m以下は2か所以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c07-four",
+      "start": 1287.4,
+      "end": 1312.1,
+      "narration": "呼び名のない写真を受注者に問い合わせて分かったことは、短くても打合せ簿に残します。写真番号、結び付けた部材、その根拠、残った不明の四つです。根拠が弱いまま結んだ写真は、そうと分かるように書きます。後任が同じ写真を見て、判断をたどれるようにします。聞き方は、答えが記録で返る形にします。",
+      "caption": "写真番号、部材、根拠、不明を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "残す四つ",
+        "items": [
+          "写真番号と部材",
+          "根拠",
+          "残った不明"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c07-owner-ledger",
+      "start": 1312.1,
+      "end": 1333.1,
+      "narration": "運営者は発注者の側で、施設の台帳を一つにまとめる仕組みづくりを担当しました。苦労したのは庁内の調整、データの収集、使い続けられる仕組みにすることでした。写真の記録も、集めるだけでなく、誰が更新し、どこで引けるかを先に決めておきたいところです。",
+      "caption": "集めるだけでなく更新と引き方を決める",
+      "visual": {
+        "kind": "points",
+        "heading": "苦労したこと",
+        "items": [
+          "庁内の調整",
+          "データの収集",
+          "使い続けられる仕組み"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/wide-and-close-photo-same-member-link/article.mdx"
+    },
+    {
+      "sceneId": "c07-owner-compare",
+      "start": 1333.1,
+      "end": 1356.2,
+      "narration": "台帳とは別の仕事の反省です。運営者は道路の新設の工事を監督したとき、現場で打った対策について、前と後を比べられる記録を残していなかったので、工期や費用の効果を数字で示せませんでした。測り方や整理の仕方を変えるなら、始める前の状態を先に記録し、同じ項目で後を比べられるようにしてください。",
+      "caption": "対策の前の状態を先に記録する",
+      "visual": {
+        "kind": "compare",
+        "heading": "効果を示すには",
+        "ngLabel": "前の記録なし",
+        "okLabel": "前後を残す",
+        "rows": [
+          {
+            "label": "結果",
+            "ng": "数字で示せない",
+            "ok": "同じ項目で比較"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-one-sided-deviation-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1356.2,
+      "end": 1368.4,
+      "narration": "第7章の要点です。元の値を消さず、判断の根拠と未確認を書き、後の人が同じ順で追える形にする。これが、検査の前に慌てないための土台になります。",
+      "caption": "要点　根拠と未確認まで残す",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "元の値を残す",
+          "根拠を書く",
+          "未確認を分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1368.4,
+      "end": 1381.4,
+      "narration": "最後の章は、通しの確認です。三つの問いを出します。短い間をおいて答えるので、自分の考えを先に決めてください。答えは、章で確かめた順番に沿って考えます。",
+      "caption": "第8章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 確認",
+        "items": [
+          "問いを聞いて考える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1381.4,
+      "end": 1398.6,
+      "narration": "一問目。架空の側溝の工事で、90メートルと25メートルの離れた二つの施工箇所があります。プレキャストのU型側溝の表で、40メートルの単位を使うとき、基準の高さは何か所測りますか。少し考えてください。",
+      "caption": "一問目　90mと25mの測定数",
+      "visual": {
+        "kind": "points",
+        "heading": "一問目",
+        "items": [
+          "U型側溝の施工箇所は二つ",
+          "90mと25m",
+          "40m単位で何か所"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1398.6,
+      "end": 1413.2,
+      "narration": "答えは5か所です。90メートルは切り上げて3か所、25メートルは40メートル以下なので下限の2か所。まとめて115メートルで割ると3か所になり、2か所足りなくなります。",
+      "caption": "答え　3か所と2か所で5か所",
+      "visual": {
+        "kind": "compare",
+        "heading": "答え1",
+        "ngLabel": "まとめて",
+        "okLabel": "箇所ごと",
+        "rows": [
+          {
+            "label": "数",
+            "ng": "3か所",
+            "ok": "5か所"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/measurement-count-remainder-section-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-q2",
+      "start": 1413.2,
+      "end": 1425.6,
+      "narration": "二問目。架空の例で、下側の限度が50ミリで、実測から設計を引くと51ミリ低いとします。丸めたら50ミリになる場合、内側と読んでよいでしょうか。",
+      "caption": "二問目　丸めて内側なら合格か",
+      "visual": {
+        "kind": "points",
+        "heading": "二問目",
+        "items": [
+          "限度は下側50ミリ",
+          "元の差は51ミリ",
+          "丸めると50ミリ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 1425.6,
+      "end": 1439.7,
+      "narration": "団体に丸めの定めがなければ、丸める前の差で読むのがおすすめです。この例では外れになります。元の記録と器械の桁を確かめ、扱いは監督職員と受注者で協議して、残します。",
+      "caption": "答え　丸める前の差では外れ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "丸める前は外れ",
+          "器械の桁を確認",
+          "協議して記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/tolerance-limit-raw-value-rounding-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-q3",
+      "start": 1439.7,
+      "end": 1448.4,
+      "narration": "三問目。架空の例で、写真の通し番号に抜けがありました。これだけで不備として差し戻してよいでしょうか。",
+      "caption": "三問目　番号の抜けは不備か",
+      "visual": {
+        "kind": "points",
+        "heading": "三問目",
+        "items": [
+          "通し番号が抜ける",
+          "差し戻す理由か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx",
+      "thinkSec": 3
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 1448.4,
+      "end": 1457.6,
+      "narration": "抜けだけでは不備と言えません。重なりや、一覧と写真の食い違いを別に確かめ、撮り漏れは撮影の頻度と比べます。",
+      "caption": "答え　抜けだけでは不備と言えない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "抜けは許される",
+          "重なりは直す",
+          "漏れは頻度で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/photo-folder-serial-gap-duplicate-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-next",
+      "start": 1457.6,
+      "end": 1473.2,
+      "narration": "次の行動は一つです。いま担当している工事から一つの部材を選び、写真、撮影位置の図、管理図表を横に並べて、同じ呼び名で結べるかを確かめてください。結べない所が、検査の前に直す所です。",
+      "caption": "次は一つの部材で記録を結んでみる",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "部材を一つ選ぶ",
+          "写真と図と図表を並べる",
+          "結べない所を直す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1473.2,
+      "end": 1485.7,
+      "narration": "測定の数え方と規格値の読み方は、サイトの出来形管理の記事に整理してあります。概要欄のリンクから開いて、手元の施工管理基準の版と見比べてください。",
+      "caption": "出来形管理の記事は概要欄から",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "測定数の数え方",
+          "規格値の読み方",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/as-built-management/article.mdx"
+    }
+  ]
+}

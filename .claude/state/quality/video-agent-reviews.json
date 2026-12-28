@@ -937,11 +937,107 @@
     },
     "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
       "verdict": "pass",
-      "note": "youtube.json の題名・説明文を確認。題名は表紙と一致、章は0:00と第1〜9章が順番どおりで26:22に収まり字幕の章頭と一致、CTAの note（1級土木一次・公開中1480円）とサイト記事は実在（200）。誤字・言い過ぎ・年度の矛盾なし。画像と動画は前回合格から変化なし（sha一致）。公開日時は意図して未設定。音声と動画の再生は未確認。",
-      "at": "2026-12-27T04:08:13.869Z",
+      "note": "再描画した完成動画を確認。第9章の秒読み30コマ全部で数字は下端の帯に出て、文字・図との重なりなし、判読可。字幕との時間重複0。全114場面を各1フレームと場面一覧・表紙・台本・説明文で確認し、切れ・重なり・順序の問題なし。音声は未確認",
+      "at": "2026-12-27T08:51:08.576Z",
       "visualDigest": "a33c67d5c412c1b00bc3277dc7119c62d721ad473f73b29934d40db3e6fb9f6e",
-      "finalDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d",
-      "contentDigest": "7031f5786a745793235e29b7cece9fb678c1483ae70deb4443997478781e2a2d"
+      "finalDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d",
+      "contentDigest": "0935bb7da5c507c7e6ace2e59f0e35915f2c88e1fc67c376a126504d62aaec4d"
+    },
+    "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform": {
+      "verdict": "pass",
+      "note": "題名修正後の再確認。新題名は表紙・中身と一致し、資格名の重複は解消。説明文2行目は旧表記「技術士 総監｜…」の引用が残るが内容の食い違いは無い(軽微)。表紙と場面118枚の一覧で切れ・重なり・誤字は見当たらず、順序は台本どおり。有料CTAはnoteマガジン1件(tradeoff-5kanri)、他は無料解説リンク。試験の枠の記述はサイト記事と一致し合格の約束なし。音声と動画の再生は未確認",
+      "at": "2026-12-27T08:27:28.665Z",
+      "visualDigest": "bcb45139b6db9e99845b65059ff7e709d1a57e8ffaf3198941f90273f7049e37",
+      "finalDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab",
+      "contentDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab"
+    },
+    "concrete-engineer/ce-kiso-ippon/youtube.longform": {
+      "verdict": "pass",
+      "note": "再描画後の完成動画(sha256 b34d843f)を確認。問1-8の秒読み24フレーム(3,2,1)は下端の字幕帯に出て図・文字と重ならず読める。表紙・題名・全149場面(一覧8枚と動画中の各場面1フレーム)の順序と文字、CTA、試験日記述(無し)に問題なし。字幕はAE剤・A/B/C種を読み(エーイー剤等)で表記。音声は未確認。youtube.jsonのsha256は旧描画の値で要更新。",
+      "at": "2026-12-27T08:05:59.336Z",
+      "visualDigest": "dcea5b6ebcd6a3d840b80d76c1d27b1d40bf1b9e39a1427861e58c1c820c9354",
+      "finalDigest": "5096715ffca16ea33800ff939a8ebc7046ffa21cdb9e07fa035c136758cdadd9",
+      "contentDigest": "5096715ffca16ea33800ff939a8ebc7046ffa21cdb9e07fa035c136758cdadd9"
+    },
+    "civil-construction-1/owner-zumen-yomikata/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全77場面(欠け0、拡大して確認)に切れ・重なり・誤字なし。場面順は台本と一致、チャプター時刻は字幕と一致。CTAは実務記事1件(HTTP 200)、著者資格はconfig/author-qualifications.jsonと一致、試験日の記述と合格の約束なし、数値は架空の例と台本に明記。軽微: 題名の【1級土木】はowner系列の共通表記で中身は実務の図面読解、タグ『答案の書き方』は内容と合わない。音声は未確認、動画ファイルの再生は未確認。",
+      "at": "2026-12-27T08:06:15.443Z",
+      "visualDigest": "7388c00f938d68a0a49ea0d5b30692a500feb89931b8807d797029d1d6386d2b",
+      "finalDigest": "47b1b0e2d804daf0f72a8594416e4bd0d84e651cface4ad29f291d1cc4bcf4c6",
+      "contentDigest": "47b1b0e2d804daf0f72a8594416e4bd0d84e651cface4ad29f291d1cc4bcf4c6"
+    },
+    "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・全122場面の一覧シート（6枚は拡大）・台本を確認。切れ・重なり・誤字は見当たらず、章順は台本と一致、架空例の計算は台本と画面で整合。CTAは手計算ドリル（noteのURLは200）で無料記事は補助。持ち物は解き方ガイドの令和8年の記載と一致。音声は未確認、動画ファイルの再生は未確認（尺43:08のみ確認）。軽微: ずれ122.5mm・偏心50秒の画面に『1ラジアン20万秒とする』の前提が出ない（ナレーション台本にはある）。タグに『答案の書き方』（択一試験には合いにくい）",
+      "at": "2026-12-27T08:44:26.490Z",
+      "visualDigest": "e0abb799406e658db99fd95c1b8c9353832626c511ee057f47e6d772c19a4fb9",
+      "finalDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1",
+      "contentDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1"
+    },
+    "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
+      "verdict": "fail",
+      "note": "場面22「水の量の見方」: 画面が「土木は175程度/建築は185程度」だけで「上限の目安」と単位(kg)が無く、標準的な水量と読める(台本は上限の目安)。場面63「前後の合計」: 誤り/正しいの表で示方配合の誤りが「合計が減る」となり、補正前の示方配合が減るという比較が意味を成さない。示方配合2266kg→現場配合2266kgで同じ、と示す形に直す。表紙・題名・計算値・場面順・CTA・説明文は確認して他の指摘なし。場面は一覧画像と一部の原寸で確認。音声は未確認。",
+      "at": "2026-12-27T10:48:25.867Z",
+      "visualDigest": "41aa83f631c4224e50eb270d7de3e99b5657bc6155cc4a394bf039635cd5c183",
+      "finalDigest": "b765861f65d22bb8eed6a1d961f9f3edc451204d64f13a132e192d10883a37de",
+      "contentDigest": "b765861f65d22bb8eed6a1d961f9f3edc451204d64f13a132e192d10883a37de"
+    },
+    "pe-construction/pe-fugoukaku-ichinen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全76場面のシートを確認。一部の場面と章の開始位置は動画(sha ac070036)のコマで照合。章順は台本と一致、有料CTAは必須I模範解答集の1本(ほかに無料解説リンク1本)、日程は例年表現で exam-calendar と矛盾なし。表紙に建設部門の表記は無い(題名にはある)。音声は未確認。",
+      "at": "2026-12-27T10:24:05.555Z",
+      "visualDigest": "9616ed47eb8b1cd56cdff064a64601cc980d989b06a7c72ac641c7edd4b773c4",
+      "finalDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4",
+      "contentDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4"
+    },
+    "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名は中身と一致。場面一覧108枚と動画から約20秒ごとに抜いた画面で、切れ・重なり・誤字は見当たらず、順序は台本と一致。主CTAはnote択一過去問PDF(令和元〜7年度)の1つで、無料解説は補助リンク(動画方針どおり)。試験日の記述は無く、合格の約束も無い。年数と合計307/720は台本の集計表と整合(問題ごとの分類は未再集計)。音声は未確認、リンクの到達確認も未実施。",
+      "at": "2026-12-27T10:45:26.011Z",
+      "visualDigest": "7f1dd5cf3b35863cf796c4da5fa544cade7ec217fd3e60c0b36680ecb37d0806",
+      "finalDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913",
+      "contentDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913"
+    },
+    "civil-construction-1/owner-shinro-hikaku/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全105場面・台本・説明文を確認。文字切れ・重なり・誤字は見当たらず、章順は台本・字幕と一致、CTAはサイト記事1本。給与表・年収・受験者数はサイト記事の値と一致。軽微: 給与と幅/深さの場面で『三つ目』の札が2つ並ぶ(台本どおり3問目の両面)。音声は未確認、完成mp4は尺と字幕の章頭のみ確認",
+      "at": "2026-12-27T09:54:35.928Z",
+      "visualDigest": "684ed651163f6c9b54d9d273cb84fc6806ccc23408a9be059747cd7e485f9ba9",
+      "finalDigest": "1b3900fb615a0bad6e120312867a92fd4a18014da484f8f872436c3d285bd828",
+      "contentDigest": "1b3900fb615a0bad6e120312867a92fd4a18014da484f8f872436c3d285bd828"
+    },
+    "pe-construction/pe-sentaku-11-erabikata/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・場面91枚(欠け0、一覧と一部原寸)・台本の順序に問題なし。CTAは必須Iマガジン1件(ほかは無料解説リンク)。令和8年度の受付4月は試験カレンダーと一致。合格率・口頭試験の記述はサイト記事と一致。軽微: 合格率の場面の棒は右上がりの装飾で数値ではない、電力土木の場面の右の円は無ラベル。音声と動画の再生は未確認",
+      "at": "2026-12-27T11:11:59.247Z",
+      "visualDigest": "172af8b61f6fd1a549076655a3108bab7807c8a98643190484e0382cf302afbe",
+      "finalDigest": "0682ac0e4ab98447d5dac20d20194752b9ec8f6b8d0ce206ee7b1543e0ec47aa",
+      "contentDigest": "0682ac0e4ab98447d5dac20d20194752b9ec8f6b8d0ce206ee7b1543e0ec47aa"
+    },
+    "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
+      "verdict": "fail",
+      "note": "scene-048(取り違え)の中央の矢印に意味の通らないラベル「原因」がある。「ひびが原因」から「内部の腐食を調べる」へ向かう原因関係に読め、台本の趣旨(ひびを原因と取り違えず腐食を調べる)を崩す。ラベルを消して作り直す。表紙・題名・90場面の順序・章の時刻・CTA(note 1件)は一覧確認で他の問題を見つけていない。音声は未確認。",
+      "at": "2026-12-27T11:05:09.390Z",
+      "visualDigest": "e0b256c2daffd8b4847924195a2bd52d64f59030ade0becd3fb64c0da34f6c0b",
+      "finalDigest": "07b5d9857dc53be378614571d98b46b9a0d03bd837c8d5887403a49948131f40",
+      "contentDigest": "07b5d9857dc53be378614571d98b46b9a0d03bd837c8d5887403a49948131f40"
+    },
+    "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全90場面の一覧を確認。表紙・題名と中身が一致し、場面順は台本どおり。一覧の解像度で切れ・重なり・誤字は見当たらない。概要欄のチャプター時刻はレンダーマニフェスト(28:46)と一致、主CTAはnote教材1本(ce-mix-jis-practice)と無料の解説リンク。試験日の記述なし。軽微:タグの「答案の書き方」は四肢択一の技士と合いにくい。未確認:音声・動画の再生、基準値の原典照合",
+      "at": "2026-12-27T10:35:38.008Z",
+      "visualDigest": "8b9389674184afb245e3c8a315facd8ec352dd34449223f5ee43bad788c881b0",
+      "finalDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e",
+      "contentDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e"
+    },
+    "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名は中身と一致。101場面(欠け0)を一覧で確認し、数値のある6場面は原寸で確認、切れ・重なり・誤字は見当たらない。場面順は台本と一致。概要欄のチャプター時刻はレンダーマニフェストと一致。有料CTAは診断士まるごとの1件(ほかは無料解説リンク1件)で台帳の noteUrl と一致。試験日の記述なし。1.2/2.0kg/m3・中性化残り10mmはサイト本文と整合。数例は架空と明示。音声は未確認。",
+      "at": "2026-12-27T11:05:11.820Z",
+      "visualDigest": "367602e93c2869f9d7f7040254a946937bf22018c3de431ff34814ce4eb00f66",
+      "finalDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290",
+      "contentDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290"
     }
   }
 }

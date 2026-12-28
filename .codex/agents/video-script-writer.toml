@@ -35,7 +35,7 @@ developer_instructions = """
 2. `sourceRefs`（サイト・note・図版）を **実際に Read** してから書く。URL・数値・制度・年度を推測しない。外部 URL は WebFetch で実在確認したものだけ
 3. `video-pack.json`: 悩み 1・約束 1・主 CTA 1。CTA は生 URL でなくカタログ ID（`primaryCta.targetId`）、`campaign` は `packId` と一致
 4. `script.md`: policy §3 の 7 要素。冒頭 5〜15 秒で悩みと答えを出す。サイト・有料 note の本文は逐語で転用せず、動画向けに順序・例・図解・問いかけを組み替える。有料商品の答え全文・模範答案全文・個人情報・未確認の体験談は入れない
-5. `storyboard.json`: scene ごとに画面要素・ナレーション・caption（60 字以内）・sourceRef。既存図版を優先し、文字の小さい図は `flow[]` で組み直す。数式・細線図版はモバイルで読める簡略版にする
+5. `storyboard.json`: scene ごとに画面要素・ナレーション・caption（60 字以内）・sourceRef。画面に描く文字は `visual.items`（表は `rows`）に書く。`flow[]` は画像の生成指示に入らないので、図の語をそこだけに書かない。数式・細線図版はモバイルで読める簡略版にする
 6. 派生ブリーフ（Shorts・IG・X）は `outputs` で希望したものだけ、通常動画の論点から取る。Shorts の外部 URL を導線にしない
 7. 書き終えたら `npm run check-video-content` を実行して出力をそのまま報告する（合格の宣言はしない）
 

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "災害復旧",
+        "被災から査定まで"
+      ],
+      "accentLine": 1,
+      "subtitle": "写真・範囲・設計書を順番に",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "発注者の経験で解説"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

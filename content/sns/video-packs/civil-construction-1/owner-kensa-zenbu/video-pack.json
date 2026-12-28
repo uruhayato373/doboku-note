@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-kensa-zenbu",
+  "exam": "civil-construction-1",
+  "title": "工事検査の全部｜中間・既済部分・完成で何を見るか",
+  "audience": "検査を受ける建設会社の若手と、監督員になったばかりの発注者の職員",
+  "pain": "中間・既済部分・完成の検査が何を確かめるのか分からず、準備を何から始めるかで迷う",
+  "promise": "中間・既済部分・完成の検査の違いと、着工から何をそろえておけばよいかが、通しで分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/construction-inspection-types/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/interim-inspection-findings-followup/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/inspection-rework-completion-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/completion-inspection-claim-payment-date-order/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/supervisor-notice-and-inspector-appointment-dates/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/partial-handover-ledger-matching/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/construction-inspection-types/article.mdx",
+    "campaign": "owner-kensa-zenbu"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 30,
+    "titleCandidates": [
+      "工事検査の全部｜中間・既済部分・完成で何を見るか",
+      "工事検査とは何を見るのか｜中間検査・既済部分検査・完成検査を通しで解説",
+      "完成検査の準備は着工から｜中間・既済部分・手直し・支払まで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "検査の準備は着工のときから始まる"
+      },
+      {
+        "at": "0:44",
+        "title": "検査が複数ある理由と監督との違い",
+        "body": "目的の二系統と、監督職員・検査職員"
+      },
+      {
+        "at": "3:43",
+        "title": "中間検査",
+        "body": "完成を待たずに確かめることと所見の追い方"
+      },
+      {
+        "at": "7:53",
+        "title": "既済部分の検査と部分払",
+        "body": "確認を求めて検査に合格し部分払を請求する"
+      },
+      {
+        "at": "11:23",
+        "title": "完成検査",
+        "body": "書類・出来形・品質・出来ばえ"
+      },
+      {
+        "at": "14:26",
+        "title": "手直し",
+        "body": "直したことを何で示すか"
+      },
+      {
+        "at": "18:30",
+        "title": "検査から支払までの日付",
+        "body": "通知・検査・引渡し・請求・支払の順"
+      },
+      {
+        "at": "21:51",
+        "title": "工事成績評定の全体像",
+        "body": "65点を出発点にする仕組み"
+      },
+      {
+        "at": "23:50",
+        "title": "着工から検査までの準備",
+        "body": "契約直後から完成通知の前まで"
+      },
+      {
+        "at": "26:39",
+        "title": "通しの確認と次の行動",
+        "body": "五つの問いと次の行動"
+      }
+    ],
+    "free": [
+      "三つの検査の違いと、監督と検査の役割",
+      "手直しと支払までの日付の確かめ方",
+      "着工から検査までの準備の順番"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "国の約款・基準の版が変わっていないかを、元記事の更新で確かめる"
+    ]
+  }
+}

@@ -1,33 +1,33 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T23:09:15.418Z",
+    "generated_at": "2026-12-26T06:51:35.770Z",
     "path": "content/site/**/img/*.svg",
     "file": null,
     "note": "exam crop dirs (h*-primary, primary-h*) are audited for HIGH only — design/canvas patterns are left to figure-crop-auditor"
   },
   "summary": {
-    "scanned_files": 1868,
-    "matched_files": 1868,
+    "scanned_files": 2155,
+    "matched_files": 2155,
     "parse_errors": 0,
     "exam_crops_high_only": 25,
-    "files_with_issues": 128,
-    "total_findings": 265,
+    "files_with_issues": 191,
+    "total_findings": 351,
     "by_severity": {
       "HIGH": 0,
-      "MEDIUM": 135,
+      "MEDIUM": 221,
       "LOW": 130
     },
     "by_pattern": {
       "P11-concept-title": 37,
       "P4-tiny-font": 130,
       "P5-wide-viewbox": 44,
-      "P2-text-overlap": 13,
+      "P2-text-overlap": 15,
       "P9-text-rect-overflow": 29,
       "P3-missing-role": 2,
       "P3-missing-aria": 2,
-      "P9-text-shape-overlap": 4,
+      "P9-text-shape-overlap": 9,
       "P7-missing-font-family": 1,
-      "P6-color-drift": 3
+      "P6-color-drift": 82
     }
   },
   "findings": [
@@ -1366,6 +1366,156 @@
       "detail": "viewBox 幅 460px > 400px（モバイル視認性）"
     },
     {
+      "file": "content/site/civil-practice/wide-and-close-photo-same-member-link/img/figure-wide-close-elevation.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/wide-and-close-photo-same-member-link/img/figure-member-id-five-places.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/water-sewer-crossing-clearance-check/img/figure-crossing-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/water-sewer-crossing-clearance-check/img/figure-check-order.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/water-main-switchover-outage-area-check/img/figure-valve-service-area.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #666（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/water-main-switchover-outage-area-check/img/figure-switchover-check-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #666（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/water-intake-gauge-record-reconciliation/img/figure-time-series-gap.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/unreadable-station-photo-position-map-check/img/figure-station-judgement-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/unreadable-station-photo-position-map-check/img/figure-shooting-position-map.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/tunnel-turbid-water-capacity-selection/img/figure-flow-by-length.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e5e5e5（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-three-options.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid.svg",
+      "pattern": "P9-text-shape-overlap",
+      "severity": "MEDIUM",
+      "detail": "「離れ」が circle(cx=230,cy=320,r=60) と重複"
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid.svg",
+      "pattern": "P9-text-shape-overlap",
+      "severity": "MEDIUM",
+      "detail": "「30cm」が circle(cx=230,cy=320,r=60) と重複"
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/tactile-paving-manhole-plan-check/img/figure-band-and-lid.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e4606d（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/street-tree-root-heave-utility-overlay/img/figure-overlay-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/street-tree-root-heave-utility-overlay/img/figure-decision-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-three-water-levels.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #cfe0f7（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-three-water-levels.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #666（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/stormwater-storage-outlet-overflow-route-check/img/figure-overflow-route-levels.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #666（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/soft-ground-replacement-bottom-record/img/figure-bottom-cross-section.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「底 9.06」と「底 8.99」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/sluice-operation-water-level-timeline/img/figure-water-level-timeline.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sluice-operation-water-level-timeline/img/figure-water-level-timeline.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sluice-operation-water-level-timeline/img/figure-record-alignment-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sluice-operation-water-level-timeline/img/figure-record-alignment-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/site-visit-basics/img/figure-site-notice-board.svg",
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
@@ -1378,16 +1528,298 @@
       "detail": "「徴収法施行規則 第77条」が rect(x=236,w=130) 右端 x=366 を超過（bbox 右端 x=371）"
     },
     {
+      "file": "content/site/civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-four-points.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sidewalk-driveway-continuous-cross-slope/img/figure-continuous-comparison.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-rolling-offset.svg",
+      "pattern": "P9-text-shape-overlap",
+      "severity": "MEDIUM",
+      "detail": "「θ」が circle(cx=200,cy=200,r=144) と重複"
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-rolling-offset.svg",
+      "pattern": "P9-text-shape-overlap",
+      "severity": "MEDIUM",
+      "detail": "「θ」が circle(cx=200,cy=200,r=130) と重複"
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-rolling-offset.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/shield-tunnel-as-built-control-value/img/figure-requirement-chain.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-sheet-width.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sheet-pile-comparison-hat-type-omission/img/figure-cost-by-length.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sewer-corrosion-prone-spot-list/img/figure-pipe-route.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/sewer-corrosion-prone-spot-list/img/figure-ledger-to-record.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/service-section-completion-gap/img/figure-section-comparison.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/service-section-completion-gap/img/figure-check-order.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-width-overlay.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/road-ledger-cadastral-map-width-mismatch/img/figure-consultation-routing.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-suction-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-suction-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-suction-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #efe3cc（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-suction-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #8a7a55（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-suction-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #dbeafe（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-hidden-band.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-hidden-band.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-hidden-band.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/revetment-suction-trace-comparison/img/figure-hidden-band.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #bcd6f5（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/retaining-wall-stability-section-reading-check/img/figure-slope-height-distance.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/retaining-wall-stability-section-reading-check/img/figure-back-water-front.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/public-works-bidding-methods/img/figure-evaluation-value-plane.svg",
       "pattern": "P6-color-drift",
       "severity": "MEDIUM",
       "detail": "allowlist 外の色: C（svg-tokens.json の colorsAllowList 参照）"
     },
     {
+      "file": "content/site/civil-practice/precast-deck-joint-cover-measurement/img/figure-joint-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/precast-deck-joint-cover-measurement/img/figure-frequency-compare.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/pre-disaster-road-width-evidence/img/figure-scale-reading.svg",
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
       "detail": "「これは路肩・側溝・法面などの合」が rect(x=10,w=380) 右端 x=390 を超過（bbox 右端 x=395）"
+    },
+    {
+      "file": "content/site/civil-practice/pothole-report-temporary-repair-recheck/img/figure-patrol-record.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-head-rebar-anchorage-datum/img/figure-low-head-false-pass.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-head-rebar-anchorage-datum/img/figure-low-head-false-pass.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #222222（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-head-rebar-anchorage-datum/img/figure-anchorage-datum.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-head-rebar-anchorage-datum/img/figure-anchorage-datum.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #222222（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-footing-edge-distance-reading/img/figure-plan-two-ways.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-footing-edge-distance-reading/img/figure-edge-section.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-bearing-layer-elevation-check/img/figure-depth-to-elevation.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-bearing-layer-elevation-check/img/figure-depth-to-elevation.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #222222（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-bearing-layer-elevation-check/img/figure-between-boreholes.svg",
+      "pattern": "P9-text-shape-overlap",
+      "severity": "MEDIUM",
+      "detail": "「掘削底と設計先端 -4.50」が circle(cx=334,cy=310.5,r=4) と重複"
+    },
+    {
+      "file": "content/site/civil-practice/pile-bearing-layer-elevation-check/img/figure-between-boreholes.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/pile-bearing-layer-elevation-check/img/figure-between-boreholes.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #222222（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/park-rubber-surfacing-construction-record/img/figure-record-timeline.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/park-rubber-surfacing-construction-record/img/figure-layers-and-records.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/old-road-handover-switch-date/img/figure-handover-timeline.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/old-road-handover-switch-date/img/figure-four-switch-dates.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/old-pipe-replacement-abandonment-decision/img/figure-old-new-plan.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/old-pipe-replacement-abandonment-decision/img/figure-decision-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/oblique-staff-photo-reading-check/img/figure-tilted-staff-reading.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/oblique-staff-photo-reading-check/img/figure-sight-line-parallax.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
     },
     {
       "file": "content/site/civil-practice/multiple-agency-inquiries-deadline-list/img/figure-inquiry-deadline-list.svg",
@@ -1414,6 +1846,30 @@
       "detail": "「部分払の各回の置き方は、団体の」が rect(x=40,w=320) 右端 x=360 を超過（bbox 右端 x=371）"
     },
     {
+      "file": "content/site/civil-practice/levee-crest-local-settlement-survey/img/figure-missed-dip-concept.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/levee-crest-local-settlement-survey/img/figure-missed-dip-concept.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/levee-crest-local-settlement-survey/img/figure-crest-profile-comparison.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/levee-crest-local-settlement-survey/img/figure-crest-profile-comparison.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #e3e3e3（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/ict-correction-eligibility-check/img/figure-correction-eligibility-matrix.svg",
       "pattern": "P2-text-overlap",
       "severity": "MEDIUM",
@@ -1436,6 +1892,24 @@
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
       "detail": "「音響測深（マルチ・シングルビー」が rect(x=150,w=226) 右端 x=376 を超過（bbox 右端 x=382）"
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-segment-check-table.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-post-wall-positions.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d9d9d9（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/guardrail-load-retaining-wall-joint-check/img/figure-post-wall-positions.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #888（svg-tokens.json の colorsAllowList 参照）"
     },
     {
       "file": "content/site/civil-practice/cost-and-design-change/img/figure-adr-three-procedures.svg",
@@ -1462,16 +1936,58 @@
       "detail": "「鉄筋間隔程度離して両側に走査線」が rect(x=24,w=352) 右端 x=376 を超過（bbox 右端 x=381）"
     },
     {
+      "file": "content/site/civil-practice/catch-basin-opening-inlet-pipe-check/img/figure-opening-pipe-offset.svg",
+      "pattern": "P2-text-overlap",
+      "severity": "MEDIUM",
+      "detail": "「製作図の開口（中心10.000」と「直すと中心9.950」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-waterproofing-spec-check/img/figure-spec-and-price-flow.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-waterproofing-spec-check/img/figure-deck-layers.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-reinforcement-material-performance-check/img/figure-fiber-direction.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
+      "file": "content/site/civil-practice/bridge-deck-reinforcement-material-performance-check/img/figure-check-order.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/box-culvert-ground-change-recheck/img/figure-culvert-before-after-improvement.svg",
       "pattern": "P9-text-rect-overflow",
       "severity": "MEDIUM",
       "detail": "「改良 深さ2.0m」が rect(x=250,w=60) 右端 x=310 を超過（bbox 右端 x=321）"
     },
     {
+      "file": "content/site/civil-practice/bed-protection-design-range-check/img/figure-2.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #d4e9d7（svg-tokens.json の colorsAllowList 参照）"
+    },
+    {
       "file": "content/site/civil-practice/average-end-area-earthwork-sheet-check/img/figure-check-table.svg",
       "pattern": "P2-text-overlap",
       "severity": "MEDIUM",
       "detail": "「両端（小数1位止め）」と「2位止め」の bbox が重複"
+    },
+    {
+      "file": "content/site/civil-practice/as-built-chart-old-design-value-check/img/figure-before-after-chart.svg",
+      "pattern": "P6-color-drift",
+      "severity": "MEDIUM",
+      "detail": "allowlist 外の色: #999（svg-tokens.json の colorsAllowList 参照）"
     },
     {
       "file": "content/site/civil-practice/adjacent-damage-sites-one-work-unit-check/img/figure-prefecture-city-boundary.svg",

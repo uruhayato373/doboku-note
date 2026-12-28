@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "packId": "cem-5kanri-ichikouji",
+  "exam": "pe-comprehensive-management",
+  "title": "技術士 総監｜5つの管理を1つの工事で通して説明する",
+  "audience": "総合技術監理部門を初めて受ける人と、5つの管理を別々に覚えている人",
+  "pain": "5つの管理を別々に覚えても、1つの事案でどこがぶつかるかを説明できない",
+  "promise": "5つの管理が1つの工事の中でどこでぶつかり、どう折り合いをつけるかを説明できる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/management-tradeoffs/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/economic-management-pillar/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/pert-cpm/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/human-resource-management-pillar/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/information-management-pillar/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/safety-management-pillar/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/social-environment-management-pillar/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/exam-index/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/alarp-principle/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/risk-assessment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/fail-safe/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/lifecycle-costing-method/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/precautionary-principle/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/ojt-off-jt/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/quality-assurance/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/confidentiality/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/psychological-safety/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "tradeoff-5kanri",
+    "campaign": "cem-5kanri-ichikouji"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 41,
+    "titleCandidates": [
+      "技術士 総監｜5つの管理を1つの工事で通して説明する",
+      "技術士 総合技術監理｜5管理のトレードオフを橋の架け替えで考える",
+      "総監の5つの管理とは｜経済性・人的資源・情報・安全・社会環境を1本で"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "5つを別々に覚えても答案にならない理由"
+      },
+      {
+        "at": "1:18",
+        "title": "総合技術監理とは何をする仕事か",
+        "body": "全体を見渡し、管理どうしを調整する"
+      },
+      {
+        "at": "4:01",
+        "title": "事例の設定",
+        "body": "市街地の橋の架け替え。架空の工事"
+      },
+      {
+        "at": "6:34",
+        "title": "経済性管理",
+        "body": "品質・コスト・工程をどう見るか"
+      },
+      {
+        "at": "11:06",
+        "title": "人的資源管理",
+        "body": "人をどう確保し育てるか"
+      },
+      {
+        "at": "15:04",
+        "title": "情報管理",
+        "body": "何を集め、どう共有し、どう守るか"
+      },
+      {
+        "at": "18:58",
+        "title": "安全管理",
+        "body": "リスクをどう見つけ、どう下げるか"
+      },
+      {
+        "at": "23:22",
+        "title": "社会環境管理",
+        "body": "周りへの影響をどう扱うか"
+      },
+      {
+        "at": "27:19",
+        "title": "5つがぶつかる場面と折り合い",
+        "body": "事例の3つの場面で考える"
+      },
+      {
+        "at": "34:30",
+        "title": "記述式の答案でどう使うか",
+        "body": "型だけを確認する"
+      },
+      {
+        "at": "38:02",
+        "title": "通しの確認と次の一歩",
+        "body": "問いで確かめ、行動を一つ決める"
+      }
+    ],
+    "free": [
+      "5つの管理の役割と用語の区別",
+      "架空の橋の架け替えで考える3つの衝突",
+      "記述式の組み立ての型と確認の問い"
+    ],
+    "paid": [
+      "管理の組み合わせごとの衝突パターンの網羅",
+      "答案ひな型"
+    ],
+    "beforeScript": [
+      "受ける年度の記述式の条件と合否基準を案内で照合する"
+    ]
+  }
+}

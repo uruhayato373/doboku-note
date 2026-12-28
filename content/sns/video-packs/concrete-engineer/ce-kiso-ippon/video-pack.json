@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "packId": "ce-kiso-ippon",
+  "exam": "concrete-engineer",
+  "title": "コンクリートの基礎を1本で｜材料・配合・施工・劣化",
+  "audience": "コンクリート技士を受ける人と、現場でコンクリートを扱い始めて用語どうしのつながりが分からない若手",
+  "pain": "材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない",
+  "promise": "材料・配合・製造・施工・固まった後の性質・劣化を、なぜそうなるかでつなげて通しで説明できる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-written-questions-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-crack-causes/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-durability-specification/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-hydration-basics/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/special-concrete-selection/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/textbook-deterioration/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/primary-materials/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-construction/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-materials/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-production-qc/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/textbook-properties-testing/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "ce-mix-jis-practice",
+    "campaign": "ce-kiso-ippon"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 50,
+    "titleCandidates": [
+      "コンクリートの基礎を1本で｜材料・配合・施工・劣化",
+      "コンクリート技士の基礎｜水セメント比から養生・劣化まで通しで解説",
+      "コンクリートはなぜ固まる・なぜ傷む｜材料・配合・施工・劣化を1本で"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "この1本でつながること"
+      },
+      {
+        "at": "1:06",
+        "title": "コンクリートは何でできているか",
+        "body": "セメント・水・骨材・混和材料の役割"
+      },
+      {
+        "at": "6:41",
+        "title": "なぜ固まるか",
+        "body": "水和と、水セメント比が強さを決める理由"
+      },
+      {
+        "at": "11:11",
+        "title": "固まる前の性質",
+        "body": "スランプ・空気量・材料分離・ブリーディング"
+      },
+      {
+        "at": "15:34",
+        "title": "配合の考え方",
+        "body": "何をどの順で決めるか"
+      },
+      {
+        "at": "21:37",
+        "title": "製造と受入れ",
+        "body": "レディーミクストコンクリートの呼び方と検査"
+      },
+      {
+        "at": "26:06",
+        "title": "運搬・打込み・締固め",
+        "body": "現場で品質を守る"
+      },
+      {
+        "at": "30:47",
+        "title": "養生と型枠を外す時期",
+        "body": "水と温度を守る"
+      },
+      {
+        "at": "34:37",
+        "title": "固まった後の性質",
+        "body": "強度・収縮・ひび割れ"
+      },
+      {
+        "at": "39:35",
+        "title": "劣化と配合・施工のつながり",
+        "body": "中性化・塩害・アルカリシリカ反応・凍害"
+      },
+      {
+        "at": "45:51",
+        "title": "通しの確認と次の一歩",
+        "body": "問いで確かめて次の行動へ"
+      }
+    ],
+    "free": [
+      "材料・配合・製造・施工・硬化後の性質・劣化のつながり",
+      "章ごとの要点",
+      "八つの確認の問いと答え"
+    ],
+    "paid": [
+      "配合計算・JIS判断の実戦演習の問題と解説"
+    ]
+  }
+}

@@ -379,19 +379,39 @@
 
 ## 🟡 中 — 重要度が中くらい
 
-### [DN-1568] 本番反映の前に、検索の抜粋と基準書の描画を確かめる
-タグ: [領域:サイト] [時期:2026-12] [種類:改善] [起票:2026-12-27]
+### [DN-1569] Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める
+タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-27] [期日:2027-01-05]
 
-- 状況: PR 2136・2137 の UI の修正は develop まで反映済みで、本番は未反映。次の 2 点は CI でも夜間の E2E でも確かめていない。
-  - 検索の抜粋: 記号で始まる抜粋を落とす処理（`src/lib/search/excerpt.ts`）と、共通ヘッダーを索引から外す変更は、作り直す前の索引の 435 件だけで確かめた。E2E の `e2e/search-recovery.spec.ts` は抜粋を偽のデータに置き換えるので、実際の表示は見ていない。
-  - 基準書の描画: `e2e/standards-render.spec.ts` は PR と夜間では動かず（DN-0998）、手動の実行だけが回す。題名の折り返しと式の影は基準書のページにも効く。
-- やること:
-  1. develop の最新で `npm run build`・`npm run serve` を行い、検索画面で数語を引いて、抜粋が記号や「doboku— note. light.」で始まらないことをスマホ幅と PC 幅で見る。
-  2. `gh workflow run e2e.yml --ref develop -f standards_scope=distinct` で全件の E2E を回し、基準書の描画の結果を読む。
-- 時期: 次の `npm run deploy:main` の前。
-- 完了条件: 作り直した索引で記号始まりの抜粋が 0 件（見た件数を記録する）。手動の E2E が失敗 0 で、基準書の描画の実行件数が 0 でない。不具合が出たら直してから反映する。
+長尺14本のうち4本は、Codex の画像生成の利用上限（2027-01-03 8:56 に解除）で止まっている。解除後に、下の原稿の修正を入れて画像を作り、保管（stock）まで進める。予約・承認はしない。
 
-起票の例外: 運営者が 2026-12-27 に起票を直接指示した
+状態（2026-12-27）
+- concrete-engineer/ce-haigou-tekeisan-tooshi: 画面確認で不合格（場面22 water-limit・場面63 total-check）。原稿の修正は未コミット（入れると完成動画が原稿より古くなり check-content-registry の R12 で止まる）。内容QAは修正後の原稿で PASS を記録済み。作る画像は3枚
+- concrete-diagnostician/cd-hibiware-mitame: 画面確認で不合格（場面48 c05-pitfall の矢印のラベル「原因」）。原稿の修正は未コミット（同じ理由）。作る画像は1枚、内容QAからやり直す
+- pe-first-stage/pe1-kiso-keisan-matome: 内容QAは PASS（原稿はコミット済み）。作る画像は3枚（c05-newton・c03-table・c03-end）
+- civil-construction-1/c1-kouzou-suiri-kiso: 内容QAは PASS。作る画像は1枚（c03-title）
+
+入れる修正（storyboard.json の該当場面）
+- ce-haigou water-limit の visual: {"kind":"sheet","heading":"水の量の見方","sheetTitle":"水の量の見方","rows":[{"label":"土木の上限の目安","value":"175kg程度"},{"label":"建築の上限の目安","value":"185kg程度"},{"label":"今回の条件","value":"165kg"}],"art":{"type":"sheet"}}
+- ce-haigou total-check の visual: {"kind":"sheet","heading":"前後の合計","sheetTitle":"前後の合計","rows":[{"label":"示方配合の合計","value":"2266kg"},{"label":"現場配合の合計","value":"2266kg"},{"label":"合わないとき","value":"引き忘れか足し忘れ"}],"art":{"type":"sheet"}}
+- ce-haigou q1-wait の items の2つ目を「割るか掛けるか」にする。q1-wait・q2-wait・q3-wait の場面に "thinkSec": 5 を足す（visual の外・sourceRef と同じ階層）
+- cd-hibiware c05-pitfall の visual: {"kind":"sheet","heading":"取り違え","sheetTitle":"取り違え","rows":[{"label":"誤った見方","value":"ひびが原因"},{"label":"調べ直し","value":"内部の腐食を調べる"}],"art":{"type":"sheet"}}
+
+手順
+1. worktree を作り、本体の .tmp/media・.tmp/video-render・.tmp/video-script の4本分を写す（生成済みの画像と監査の記録が入っている）
+2. 上の修正を入れる（ce-haigou の修正後の storyboard の控えは本体の .tmp/longform-14-pending/ にもある。無ければ上の値で入れる）
+3. Workflow video-factory を { stock: true, packs: 4本 } で流す。止まったら video-factory.md「角度・方位・断面の図」の段のとおり、図を表に変える
+4. 採用された表紙を drive-vault-sync の --verify --deep --cloud --commit で照合し、npm run video-factory -- commit --pack を4本
+5. PR（base develop）
+
+完了の条件: npm run stock に4本が保管で出る。npm run video-factory -- gate --pack <作品> --stock が4本とも ok。
+
+**観測（2026-12-27）**　pe1-kiso-keisan-matome が images-exhausted と出るのは、Codex の上限のエラーで生成の回数を使い切ったため（図の誤りではない）。解除後は npm run video-factory -- plan --pack pe-first-stage/pe1-kiso-keisan-matome --retry c05-newton,c03-table,c03-end で回数を戻してから流す。ce-haigou と c1-kouzou も同じ表示なら、未生成の場面を --retry で戻す
+
+**観測（2026-12-28）**　2026-12-28 運営者決定: 上限の解除後、同じ流れで話し手の立場の表記も4本そろえ、保管で止める（予約済み・公開済みは変えない）。(1) civil-construction-1/owner-shinro-hikaku: 場面 stance の語りの2文目を「運営者は、自治体の土木職として発注者の側で仕事をしてきました。建設会社や支援会社の勤務経験はありません。」、caption を「発注者の側の経験から、上下は決めない」、items の1つ目を「発注者の側で仕事」。場面 c02-title の語りの「話し手が以前いた立場の仕事です。」を「話し手が経験してきた立場の仕事です。」。script.md の同じ文と7行目の注記もそろえる。cover-design.json の authority を「発注者の目で解説」。(2) owner-zumen-yomikata: authority を「発注者の目で解説」。(3) c1-ichiji-doko-soumatome と c1-kouzou-suiri-kiso: authority を「総監が解説」。作り直す画像は最大6枚。(1)は内容QAから、ほかは表紙の生成からやり直し、gate --stock まで通す。原稿を先に直すと R12 で止まるので、解除の前には変えない
+
+**観測（2026-12-28）**　2026-12-28: 発注者の実務の長尺6本（civil-construction-1/owner-kensa-zenbu・owner-henkou-seisan・owner-sekisan-nagare・owner-saigai-satei・owner-shashin-dekigata・owner-ichinen）の台本ができた。内容QAは3周目で6本とも BLOCK 0。その後に軽い指摘の文を直したので採点は記録していない（工程の最初のQAで採点し直す）。上限の解除後は、画像待ちの4本と表記の直しを先に済ませてから、この6本を plan から進め、保管で止める。storyboard の imageDesign は plan の前に入れる。画像が多いので上限に注意し、尽きたら続きは解除後にする
+
+
 
 
 ### [DN-1567] 長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる
@@ -410,6 +430,8 @@
 同じ調査で、暑中の打込み温度の上限（35度と38度）、気泡間隔係数（250μm以下と200〜250μm以下）、筆記の合格率の言い方（1〜2割とおおむね1割未満）、全産業の平均給与（約460万円と478万円）が記事どうしで違うことも分かった。基準の出どころが違うだけのものは直さず、出どころを書き足すかを判断する。
 
 完了条件: 6件それぞれについて、一次資料（示方書・公式の正答と解説・気象庁や内閣府の定義）で確かめた結果を残し、誤りは直して refresh-indexes を通す。
+
+**観測（2026-12-27）**　保管中の長尺10本（未予約）に、内容QAと画面確認で合否に影響しない指摘が残る。予約の前に直すか見送るかを決める（直すと画像・音声・内容QA・画面確認のやり直し）。ce-uchikomi c02-slump: スランプ21cmの許容差に高性能AE減水剤・呼び強度27以上の前後2.0cmの例外が無い／ce-haigou: other-conds が混和材・混和剤を語りで言わない、density-units の誤りの列が語りと食い違って見える／cem-takuitsu: c08-law・c04-employ の画面と語りの語の不一致、c06-rate に掛ける数が無い／pe-fugoukaku: c03-winter・c05-full の画面の項目が語りに無い／pe1: c04-inverse-ex ほか3場面は画面だけで計算を追えない、c03-table-ex が r08-basic I-2-5 と同じ形／c1-kouzou: c02-resolve ほかに角度と単位が無い／cd-hibiware c04-flow: 内側が膨らむ場合の根拠が出典に無い／cd-shoujou: 凍結を凍害にそろえる／develop 済みの as-keisan・ce-uchikomi の youtube.json に固定タグ「答案の書き方」が残る（直すと画面確認の記録が外れる）、cem-5kanri の説明文に元の題名の引用が残る
 
 
 ### [DN-1566] Kindle 未提出 19 冊の表紙を作り、目視して採用する

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-construction",
+      "headline": [
+        "技術士 建設部門",
+        "11の選択科目",
+        "どう選ぶ？"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "question",
+        "authority": "総監が解説"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/cover-pop.09236356.png",
+        "sha256": "092363567721551bd6fa8dacf4f1e4d2cc6291be4a0f28c6aa310bf0bf5631cf",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "f35461a42ba06513caf56b09de16bc0e53bf5c9160146d0b480f18c992af6718"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "1級土木 一次",
+        "構造力学と水理",
+        "式の意味から"
+      ],
+      "accentLine": 2,
+      "subtitle": "工学基礎の計算を通す",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

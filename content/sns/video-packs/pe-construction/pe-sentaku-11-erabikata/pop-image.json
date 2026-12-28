@@ -1,0 +1,3398 @@
+{
+  "revisions": {
+    "cover-pop-20261227": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #33356B と濃色 #24264F、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『技術士 建設部門』『11の選択科目』『どう選ぶ？』を大きく配置。上部の黄色帯に小さく『総監が解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-cover.2dac1ae2.png",
+          "sha256": "2dac1ae2efce1a71652a1a2234829b09c61b6f80b8094392960d4c804dee1185"
+        },
+        "generatedAt": "2026-12-27T11:09:22.647Z"
+      },
+      "copy": {
+        "exam": "pe-construction",
+        "headline": [
+          "技術士 建設部門",
+          "11の選択科目",
+          "どう選ぶ？"
+        ],
+        "authority": "総監が解説"
+      },
+      "output": {
+        "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/cover-pop.09236356.png",
+        "sha256": "092363567721551bd6fa8dacf4f1e4d2cc6291be4a0f28c6aa310bf0bf5631cf",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "2dac1ae2efce1a71652a1a2234829b09c61b6f80b8094392960d4c804dee1185"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-27T11:09:22.647Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "表紙の4つの文字列とヘルメットの「doboku-note」を1字ずつ照合して一致。先生の顔・眼鏡・ひげ・作業服と手指に破綻なし",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261227": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "intro-who",
+          "inputSha256": "1d851782552e6bf05c74b179a49a638915b66f3e918e9d0b785702902896476a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込の前に決められない人へ』。 図に入れる文字: 『建設部門を初めて受ける』 『科目が決まらない』 『判断の材料をそろえる』。 この場面の説明（文字にしない）: 技術士の第二次試験、建設部門を初めて受けるけれど、どの科目にするか決められない。申込の前のそんな方に向けて、順を追って話します。名前の印象で決める前に、判断の材料をそろえましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-intro-who.75f1d0cf.png",
+              "sha256": "75f1d0cf3493670d1f7d5b1556cb9d3e54c92aa7707e115a2f9563dadca53087"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/intro-who-diagram.706a0b57.png",
+            "sha256": "706a0b57df2a53e2ac409f3f682f8ec5b94dfc9569431e95adef9da72baed6cb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "75f1d0cf3493670d1f7d5b1556cb9d3e54c92aa7707e115a2f9563dadca53087"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「申込の前に決められない人へ」と図の文字（建設部門を初めて受ける、科目が決まらない、判断の材料をそろえる）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro",
+          "inputSha256": "df7923aaa89940ec3cdc96ed9b14351ad5815256f67f960d643eaceb0dce48f1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経歴で説明できる科目を選ぶ』。 図に入れる文字: 『11科目の範囲』 『出題の違い』 『経歴からの手順』。 この場面の説明（文字にしない）: 聞き終えると、11の選択科目の範囲と出題の違いが分かり、自分の経歴から選ぶ手順を言葉にできます。受かりやすい科目を当てる話はしません。試験のしくみ、科目の範囲、迷う組合せ、選ぶ手順の順に進みます。苦手な所は概要欄の目次から戻れます。一度通して聞いてから、自分の経歴を手元に置いて聞き直すのもおすすめです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-intro.443a8cbd.png",
+              "sha256": "443a8cbdb3d53023f339cb854056914c4b66a0154d8191b2ff0166687ef64753"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/intro-diagram.10808d59.png",
+            "sha256": "10808d595ded6aa8a0aece21fd579f8d4758a4060ca993c28734d0cf58037219",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "443a8cbdb3d53023f339cb854056914c4b66a0154d8191b2ff0166687ef64753"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「経歴で説明できる科目を選ぶ」と図の文字（11科目の範囲、出題の違い、経歴からの手順）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-reason",
+          "inputSha256": "d29fc4bc186766df7bf854bbaf60a4e38dbeec356fc3993c5aee3758b25c6665",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に決めておく理由』。 図に入れる文字: 『申込後は変更できない』 『経歴の書き直しも不可』 『口頭試験まで続く』。 この場面の説明（文字にしない）: 早めに考える理由があります。受験申込書を出した後は、どんな理由があっても、選択科目も、専門とする事項も変えられないと案内に書かれています。業務経歴の書き足しや訂正もできません。だから申込の前に、根拠をもって決める必要があります。申し込んだ後に勉強を進めて合わないと気づいても、同じ年度の試験では直せません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-intro-reason.6279b55a.png",
+              "sha256": "6279b55a3f8f23a1af9d7691f6e4251a7c03d3250512eb8c19e1a550e588d62b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/intro-reason-diagram.88a4a2e4.png",
+            "sha256": "88a4a2e4431776bcb2649efdbf362bcf180275e994e9ce7d413f5c7b1138fd3b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6279b55a3f8f23a1af9d7691f6e4251a7c03d3250512eb8c19e1a550e588d62b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「先に決めておく理由」と図の文字（申込後は変更できない、経歴の書き直しも不可、口頭試験まで続く）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-title",
+          "inputSha256": "75f436223f50420cffb035fee5b3c46fe6dd98ed323da21821ced0605dadb99f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 試験のしくみ』。 図に入れる文字: 『筆記と口頭』 『科目が関わる所』。 この場面の説明（文字にしない）: 第1章は、試験のしくみです。科目を選ぶ話に入る前に、選択科目が点数と面接のどこに効いてくるのかを、順に確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-title.e4f268e4.png",
+              "sha256": "e4f268e4534ce788d1d4efa0a31edc8e1ea152d2144e153845f17b22449ff978"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-title-diagram.8a8f144d.png",
+            "sha256": "8a8f144d7101abe89d3dacced79a330cd96c2fee1e1c99a0a0ba97b3b6813aba",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e4f268e4534ce788d1d4efa0a31edc8e1ea152d2144e153845f17b22449ff978"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第1章 試験のしくみ」と図の文字（筆記と口頭、科目が関わる所）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-two",
+          "inputSha256": "9cb3dfedbefe65a9c9c40afb7d7449a3d5e254681a0a0db6f0e76fa919ec4f52",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『試験は二段階』。 図に入れる文字: 『筆記試験』 『口頭試験』 『筆記の合格者が口頭へ』。 この場面の説明（文字にしない）: 第二次試験は、筆記試験と口頭試験の二段階に分かれています。筆記に合格した人だけが、口頭試験に進みます。選択科目は、筆記の答案の中身にも、口頭で話す内容にも関わる、両方の土台になります。最初の選び方が、後ろの準備を左右します。先に全体の流れを知っておくと、科目の選び方がどこに効くかが分かります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-two.6b0eab0f.png",
+              "sha256": "6b0eab0f346019d3d401b7eb6ba80c12c1e9f9a6eedd0d29185ef7f8210fbf7e"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-two-diagram.96a3b217.png",
+            "sha256": "96a3b217200e44daf0f32bb45557f00b352734673d96b7a6a3fe9a119f6f42aa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6b0eab0f346019d3d401b7eb6ba80c12c1e9f9a6eedd0d29185ef7f8210fbf7e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「試験は二段階」と図の文字（筆記試験、口頭試験、筆記の合格者が口頭へ）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-required",
+          "inputSha256": "c820ad8058124a9f164c80d8b47f759c389d2f82e7ecf399d0ab9e5535f8b924",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『必須科目は部門共通』。 図に入れる文字: 『必須科目Ⅰ』 『600字詰め3枚』 『40点・2時間』。 この場面の説明（文字にしない）: 筆記の一つ目は、必須科目です。建設部門の全般にわたる問題に、600字詰めの答案用紙3枚以内で答えます。配点は40点、時間は2時間です。防災や担い手のような部門共通のテーマが題材で、どの選択科目を選んでも、この科目は同じです。ここで点が取れても、選択科目の不足を埋めることはできません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-required.730c653f.png",
+              "sha256": "730c653f1c63683d1e2a3598e3f633a15cba06c746232394327a64f831557875"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-required-diagram.91dfbe7c.png",
+            "sha256": "91dfbe7cfa29844305ca5ded1b596b9299d658f61cc29f0c53fe2cc79fd02cd6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "730c653f1c63683d1e2a3598e3f633a15cba06c746232394327a64f831557875"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「必須科目は部門共通」と図の文字（必須科目Ⅰ、600字詰め3枚、40点・2時間）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-select",
+          "inputSha256": "65221d5029bd8cd37db480ee1a8cf317a0e23725bc1e94ce1c9fda60d74a5de8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『選択科目の配点』。 図に入れる文字: 『2の1：1枚10点』 『2の2：2枚20点』 『3：3枚30点』。 この場面の説明（文字にしない）: 二つ目が選択科目です。問題はローマ数字で区分され、この動画では2の1、2の2、3と呼びます。2の1は答案1枚で10点、2の2は2枚で20点、3は3枚で30点です。合わせて6枚、60点が、あなたの選んだ科目の問題から出ます。つまり、筆記の点の半分より多くが、科目の選び方に関わることになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-select.76e957a4.png",
+              "sha256": "76e957a49db11abd549551346eafda1dd4512d23321b2d57debfe620d96b33c5"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-select-diagram.cdc00bd4.png",
+            "sha256": "cdc00bd4d016b592045dd526fcb7d9cc084efc33331cbadf1da07823e1da0bcf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "76e957a49db11abd549551346eafda1dd4512d23321b2d57debfe620d96b33c5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「選択科目の配点」と図の文字（2の1：1枚10点、2の2：2枚20点、3：3枚30点）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-time",
+          "inputSha256": "624742b977d1eb70eede9aff42b36110fb61d1309c34ff38799da939929e26a5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格の基準』。 図に入れる文字: 『選択は3時間30分』 『必須は24点以上』 『選択は合計36点以上』。 この場面の説明（文字にしない）: 選択科目の試験時間は、三つの区分をまとめて3時間30分です。合格の基準は6割で、必須科目は24点以上、選択科目は三つの合計で36点以上が必要になります。必須と選択のそれぞれで基準を満たす必要があるので、片方が高得点でも、もう片方の不足は補えません。準備していない題材に当たると、時間も足りなくなります。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 18.6）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-time.b1329d94.png",
+              "sha256": "b1329d94e6934cbb35735defabbaaab1920e38e47aa2ebd9595e5ffae6527e2f"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-time-diagram.a5ba813c.png",
+            "sha256": "a5ba813c0ff439138b8b7df87fed447acd51709c401dfde699c2bcc0fdf07c31",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b1329d94e6934cbb35735defabbaaab1920e38e47aa2ebd9595e5ffae6527e2f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「合格の基準」と図の文字（選択は3時間30分、必須は24点以上、選択は合計36点以上）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-measure",
+          "inputSha256": "93416f7f279bb2a23796671bb15a1e1c8aecf7fa1007fb6e49e04303dedad71d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三つの区分が見る力』。 図に入れる文字: 『2の1：専門知識』 『2の2：手順と調整』 『3：課題と解決策』。 この場面の説明（文字にしない）: 区分ごとに、見られる力が違います。2の1は専門知識の正確さ。2の2は、担当責任者として調査や手順を組み立て、関係者と調整する力です。3番目の区分、ローマ数字の3は、技術的な課題を抽出し、解決策とその進め方を示す力を問います。知識の暗記だけでは届きません。同じ技術の知識でも、問いの種類で答え方が変わると考えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-measure.f0fcd939.png",
+              "sha256": "f0fcd9390463f9313e7752ed3e929ece7386dcbc9ca5ea7e03308442c86d6122"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-measure-diagram.486dcb9a.png",
+            "sha256": "486dcb9a7613fe2cc53de9a7613f7dc50b043c61e54309067192580fc32917ea",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f0fcd9390463f9313e7752ed3e929ece7386dcbc9ca5ea7e03308442c86d6122"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「三つの区分が見る力」と図の文字（2の1：専門知識、2の2：手順と調整、3：課題と解決策）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-count",
+          "inputSha256": "6d02f224321280af739abf8e284c5f485147a030223331b9149e48bc09f656a7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『選ぶ問題数』。 図に入れる文字: 『2の1：4問から1問』 『2の2：2問から1問』 『3：2問から1問』。 この場面の説明（文字にしない）: 令和8年度の問題では、2の1は4つの設問から1つ、2の2と、ローマ数字の3はそれぞれ2つから1つを選ぶ形でした。選べるのは、申し込んだ科目の問題の中だけです。ある区分で苦手な題材が並んでも、別の科目の問題へ逃がすことはできません。だから、候補の科目の問題を事前に読んで、幅を確かめておく意味があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-count.4898ab2a.png",
+              "sha256": "4898ab2a1179994cf5677f24ec3c039fa516c88238a9d71266f65166c719698a"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-count-diagram.d9c7fb49.png",
+            "sha256": "d9c7fb4981eb37f626c57b04f8be6da1589ab4577e454cbb71c76d5652e1dcb3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4898ab2a1179994cf5677f24ec3c039fa516c88238a9d71266f65166c719698a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「選ぶ問題数」と図の文字（2の1：4問から1問、2の2：2問から1問、3：2問から1問）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-oral",
+          "inputSha256": "e5fd499e489673ea5abad458a7551ec6a9d05fba206a82b4f1d07431eca53729",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『口頭試験でも経歴を問う』。 図に入れる文字: 『約20分の面接』 『答案と業務経歴が材料』 『4項目を判定』。 この場面の説明（文字にしない）: 口頭試験は、約20分の面接で、10分ほど延びる場合があります。筆記の答案と業務経歴を踏まえて、実務能力と取組姿勢を、4つの項目ごとに判定します。選んだ科目と自分の経歴がどうつながるかを、書類ではなく、自分の言葉で説明する場になります。経歴と離れた科目を選ぶと、この説明が苦しくなることがあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-oral.b0c1ea3a.png",
+              "sha256": "b0c1ea3ad2a43336f7af2919d01dea8e665a7f31cd9dee7a6b0132833aed4687"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-oral-diagram.95d27715.png",
+            "sha256": "95d277157cc8e2832c2a69f1939fe0be6130672726023c50d2f8467052762cd9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b0c1ea3ad2a43336f7af2919d01dea8e665a7f31cd9dee7a6b0132833aed4687"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「口頭試験でも経歴を問う」と図の文字（約20分の面接、答案と業務経歴が材料、4項目を判定）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-wrap",
+          "inputSha256": "329a91bdb2250f6fddea42db3e3457d3aec837d72e20f26ebf526ca369c918f1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章の要点』。 図に入れる文字: 『点の6割は科目選びに左右』 『答案と面接の両方』 『申込前に決める』。 この場面の説明（文字にしない）: まとめると、筆記の得点の6割と、口頭試験で語る内容の土台が、選択科目によって決まります。受験する年度の数字は公表資料で確かめてください。申込の前に、時間をかけて考える値打ちがある選択です。 前回の不合格の理由を直す: 文字・破綻: 指示の「申込前に決める」が中央の黄色い円と下段の枠の2か所に重複して描かれ、二重の部位になっている。残り2語と見出しは指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c01-wrap.87f7e390.png",
+              "sha256": "87f7e390bf848d74613c00b2783d8536059853ed9922a161b8965fe07877cbf0"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c01-wrap-diagram.3104e65c.png",
+            "sha256": "3104e65ca3f1cf1b0705e272043f86ce52bc15465d2aa95753f1f98f0ae517b6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "87f7e390bf848d74613c00b2783d8536059853ed9922a161b8965fe07877cbf0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第1章の要点」と3つの文言が指示と一字ずつ一致し、本・答案と吹き出し・カレンダーの図も内容に合い崩れが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-title",
+          "inputSha256": "049452504c3c5afe2f5748f101c43437d3ff9e70529b1ae76944d9aa6a9125dd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 11科目の全体像』。 図に入れる文字: 『三つのまとまり』 『正式な科目名』。 この場面の説明（文字にしない）: 第2章は、11科目の全体像です。全部を一度に覚えなくて構いません。三つのまとまりに分けて聞き、自分の経歴がどこに近いかだけ押さえてください。正式な名前は、申込書に書くときと同じものを使います。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 42.8）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-title.bce419fb.png",
+              "sha256": "bce419fb00bf59a7086cd7ef8d6100c82127abd566d25c75d663da4b76851e3a"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-title-diagram.651ff7ae.png",
+            "sha256": "651ff7ae8b35f1e73864b6e47810efb790b940c4a9bcab1d7844b453282f401d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bce419fb00bf59a7086cd7ef8d6100c82127abd566d25c75d663da4b76851e3a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第2章 11科目の全体像」と図の文字（三つのまとまり、正式な科目名）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-group1",
+          "inputSha256": "7e8c8aade99614e9a1ff11019314de221a2b50c94a0f5d32a36c449595368a4e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとまり1 構造物と地盤』。 図に入れる文字: 『鋼構造及びコンクリート』 『土質及び基礎』。 この場面の説明（文字にしない）: 一つ目のまとまりは、構造物と地盤です。鋼構造及びコンクリート、そして土質及び基礎の2科目。道路や鉄道のような施設の名前ではなく、材料、部材、地盤といった、多くの施設に共通する対象を扱います。この2科目は、橋や道路など、別の施設の仕事をしてきた人も候補になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-group1.20a70d73.png",
+              "sha256": "20a70d73d464d24be7e37827271620056ca6d183d5efb898c63db2761dbe482a"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-group1-diagram.c7661db3.png",
+            "sha256": "c7661db389bc19bb06bf63294642c6b56c6ea713035ab2963985a7b2bcf11280",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "20a70d73d464d24be7e37827271620056ca6d183d5efb898c63db2761dbe482a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「まとまり1 構造物と地盤」と図の文字（鋼構造及びコンクリート、土質及び基礎）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-group2",
+          "inputSha256": "59dac5b6253f150b0365d61c2dfd8d628664143f1b45f0d09c007371f1d1e99b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとまり2 施設ごと』。 図に入れる文字: 『河川・港湾空港』 『道路・鉄道』 『トンネル』。 この場面の説明（文字にしない）: 二つ目は、施設の名前で呼ぶまとまりです。河川、砂防及び海岸・海洋、港湾及び空港、道路、鉄道、トンネルの5科目。自分が携わった施設の名前がそのまま科目名に入っているので、最初の当たりを付けやすい所です。ただし、同じ施設でも、仕事の内容が別の科目に当たる場合があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-group2.16e82c0c.png",
+              "sha256": "16e82c0cbda24601176becfa1230dfcf75c56b6b5c3ff024cdb11fdf85401f7b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-group2-diagram.e4a9bad3.png",
+            "sha256": "e4a9bad3a21f2b5fe54542063afb5d6c6a1916a3f6db6640d97339ee093815ee",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "16e82c0cbda24601176becfa1230dfcf75c56b6b5c3ff024cdb11fdf85401f7b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「まとまり2 施設ごと」と図の文字（河川・港湾空港、道路・鉄道、トンネル）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-group3",
+          "inputSha256": "8501b511504dbeb647008c0b13df3c8905f1f94a093b9d4e54e2bcf3721cb8e1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとまり3 計画と横断分野』。 図に入れる文字: 『都市及び地方計画』 『電力土木』 『施工・積算』 『建設環境』。 この場面の説明（文字にしない）: 三つ目は、残りの4科目です。都市及び地方計画、電力土木、施工計画、施工設備及び積算、そして建設環境。まちの将来、発電の施設、工事の進め方、環境の守り方と、仕事の目的で分かれる科目です。工事全体を見てきた人や、行政の計画部門にいた人は、ここも確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-group3.63dffe86.png",
+              "sha256": "63dffe86e4945c764af2eb7d7844d18901cf10cb8894798a58dee227ede5f081"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-group3-diagram.168d2cce.png",
+            "sha256": "168d2cce91a63d3569c04fb10f178b4609d3c2c9a60ddbbee1b3bd5235a0a2a9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "63dffe86e4945c764af2eb7d7844d18901cf10cb8894798a58dee227ede5f081"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「まとまり3 計画と横断分野」と図の文字（都市及び地方計画、電力土木、施工・積算、建設環境）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-official",
+          "inputSha256": "0c909940deac0f949874b673f1d41c04abdd5f5b600998e6d186bcbf8e4801c0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『範囲は科目表で確かめる』。 図に入れる文字: 『受験申込み案内の科目表』 『「選択科目の内容」欄』 『年度ごとに確認』。 この場面の説明（文字にしない）: 科目の正式な範囲は、日本技術士会の受験申込み案内にある科目表で確かめます。そこに「選択科目の内容」という欄があります。これから述べる範囲は、令和8年度の表を言い換えた要約です。受ける年度の表も開いてください。動画の言葉だけで申込書を書かず、原文で語句を確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-official.ddf040c8.png",
+              "sha256": "ddf040c89ee6132aca505f86e041f0f0eb7b1cbd9d368c09c75f20c2b1054837"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-official-diagram.a47e66b7.png",
+            "sha256": "a47e66b75936792ef994191c296cbfc620cafc0fa83a1c739f8bc1fad8e19af7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ddf040c89ee6132aca505f86e041f0f0eb7b1cbd9d368c09c75f20c2b1054837"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「範囲は科目表で確かめる」と図の文字（受験申込み案内の科目表、「選択科目の内容」欄、年度ごとに確認）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-how",
+          "inputSha256": "b05107846a7dd112ed0d784387be59d45cb50499de9fa3a7f7fcda6b780abd62",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『範囲の聞き方』。 図に入れる文字: 『対象は何か』 『どんな仕事か』 『出題でどう現れるか』。 この場面の説明（文字にしない）: 次の章からは、科目ごとに二つの点を聞いてください。一つは、何を扱い、どんな仕事が含まれるか。もう一つは、直近の出題にどんな題材が出たかです。自分の経歴の言葉と重なる語があれば、書き留めておきましょう。分からない語は、後で科目表と過去の問題で確かめれば大丈夫です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c02-how.ce0d90de.png",
+              "sha256": "ce0d90dea7c5d0438be75238c744ebf41630fa6585daafbdf1fbe5560f895b65"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c02-how-diagram.959de198.png",
+            "sha256": "959de1981bf3c11c4826fdd15fa14b6ac018f97f07082350a14702fe77178a13",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ce0d90dea7c5d0438be75238c744ebf41630fa6585daafbdf1fbe5560f895b65"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「範囲の聞き方」と図の文字（対象は何か、どんな仕事か、出題でどう現れるか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-title",
+          "inputSha256": "9a650b56c737a6c81055a76041969d1bdb9f8a0b48f619bfd2fddc535401ec0c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 構造物と地盤』。 図に入れる文字: 『鋼構造及びコンクリート』 『土質及び基礎』。 この場面の説明（文字にしない）: 第3章は、構造物と地盤の2科目です。同じ橋や盛土の現場に関わっていても、何を見て判断していたかで、選ぶ科目が変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-title.f139698a.png",
+              "sha256": "f139698a441e9c053e098fdffb81992c461e9513d5599b45c34072eb55911cd2"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-title-diagram.2b8ebdb9.png",
+            "sha256": "2b8ebdb9c406e98e2f5d3447e46f61cdbf23166764bb6f18906c049db12640f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f139698a441e9c053e098fdffb81992c461e9513d5599b45c34072eb55911cd2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第3章 構造物と地盤」と図の文字（鋼構造及びコンクリート、土質及び基礎）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-steel",
+          "inputSha256": "9806269287bb2b4f1bb8315747be2a3f6014c9713073f9d5edcfae0771339469",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『鋼構造及びコンクリートの範囲』。 図に入れる文字: 『鋼・コンクリート・複合構造』 『計画から維持管理』 『建設材料』。 この場面の説明（文字にしない）: 鋼構造及びコンクリートは、鋼の構造、コンクリートの構造、二つを組み合わせた複合構造を扱います。計画、設計、施工、維持管理に加えて、鋼やコンクリートをはじめとする建設材料も範囲に入ります。橋だけに限らない科目です。橋や港の構造物などで、部材の検討をしてきた人にも当てはまる場合があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-steel.45760311.png",
+              "sha256": "4576031107561be6fe8f0b3fb464cea02ef7ec94356e8b8c3fa8508fb68f5c42"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-steel-diagram.24526d63.png",
+            "sha256": "24526d638623346de92af28bf2872476dc9a45457735a6280afe22ca5f4ad04b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4576031107561be6fe8f0b3fb464cea02ef7ec94356e8b8c3fa8508fb68f5c42"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「鋼構造及びコンクリートの範囲」と図の文字（鋼・コンクリート・複合構造、計画から維持管理、建設材料）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-steel-q",
+          "inputSha256": "27b0d2d7b453990fb1ed0e553290f1117e6365705eef1b2d61d13a1705a16c13",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『腐食鋼部材の補修』 『現場接合部の品質』 『点検が難しい箇所』。 この場面の説明（文字にしない）: 令和8年度には、腐食した鋼の部材の性能回復や、現場で接合する部分の品質確保が出ました。近づいて目で見るのが難しい箇所の点検や、環境に配慮したコンクリートも題材です。材料と部材の性能に踏み込んだ知識が求められます。令和7年度の問題3では、老朽化した構造物の更新や、省人化による生産性の向上も出ています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-steel-q.e48a6ff7.png",
+              "sha256": "e48a6ff7199b7ff970315d6a509f4586fef322e75b369bd7cbcecb2cd394e722"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-steel-q-diagram.0623fa54.png",
+            "sha256": "0623fa5424ad32583a081c2ba46d24b3552e33d69b847ec9256ff9970ceabec1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e48a6ff7199b7ff970315d6a509f4586fef322e75b369bd7cbcecb2cd394e722"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（腐食鋼部材の補修、現場接合部の品質、点検が難しい箇所）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-soil",
+          "inputSha256": "801f3ba2f464b9efc92623acb7fc95d2ebc4eefeced5ea8ced068db526a6d37e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『土質及び基礎の範囲』。 図に入れる文字: 『土質調査と地盤』 『土構造と基礎』 『山留め』。 この場面の説明（文字にしない）: 土質及び基礎は、土質の調査、地盤、盛土などの土の構造物、基礎、山留めの、計画から維持管理までを扱います。山留めは、掘削する面が崩れないように支える工事のことです。地盤を調べて支える仕事が中心になります。橋や擁壁の下を支える基礎や、掘削の安全を確かめてきた人は、この範囲が近いはずです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-soil.d359d495.png",
+              "sha256": "d359d49544f5814d7c46b61869864f70258b4ac19bb3b84917b659cf0fa27ff3"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-soil-diagram.f04a9740.png",
+            "sha256": "f04a97403642f993fef183c024ca3ebb2f3b21183ca762fa031de44ccdb72f5f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d359d49544f5814d7c46b61869864f70258b4ac19bb3b84917b659cf0fa27ff3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「土質及び基礎の範囲」と図の文字（土質調査と地盤、土構造と基礎、山留め）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-soil-q",
+          "inputSha256": "d4ac34b30c7cf2a32c15aa5b1caf33e99bff71bb817173393de586385bbd8161",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『堤防の浸透破壊』 『杭の支持力』 『液状化対策』。 この場面の説明（文字にしない）: 令和8年度には、河川堤防が水のしみ通りで壊れる現象や、杭が押込みや引抜きに耐える力が出ました。斜面を補強する工法、住宅と道路の液状化対策もあります。地盤がどう動くかを読み解く話が中心の科目です。過去には、切土ののり面の安定や、軟らかい地盤の沈下の仕組みも出ています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-soil-q.52f4c80c.png",
+              "sha256": "52f4c80ca587d0ebe24e594a88845d06789f99ca478df4bfd5f7628665b89787"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-soil-q-diagram.4357c1a4.png",
+            "sha256": "4357c1a4825de27f3b11a93aa1a3f0f9f4f8386c61db845e83e7319eb58dd9de",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "52f4c80ca587d0ebe24e594a88845d06789f99ca478df4bfd5f7628665b89787"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（堤防の浸透破壊、杭の支持力、液状化対策）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-figure",
+          "inputSha256": "7bb64fa4a7936f193a223935b2ea720f80a29b3a57e64adf73434d2b271635bf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『図から条件を読む問題』。 図に入れる文字: 『地盤条件を読み取る』 『地下水の流れ』 『調査・設計・施工』。 この場面の説明（文字にしない）: 土質及び基礎の令和8年度の2の2では、地盤の条件に加え、地下水の流れや対策の対象範囲を図から読み取り、調査や設計の段階へ反映する力が問われました。条件を文章で与えられるのを待たず、自分で読む姿勢が要ります。令和7年度の問題3では、情報通信技術を使う施工や、大地震の教訓が題材でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-figure.7f29b2d6.png",
+              "sha256": "7f29b2d6f26e323a6efae55e408d71e4b790cf50fb880824cd73e51ac49d256d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-figure-diagram.164825a0.png",
+            "sha256": "164825a02dbde9460952c212c00f65e041471d414a7055c7bf0d580f02a91cb2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7f29b2d6f26e323a6efae55e408d71e4b790cf50fb880824cd73e51ac49d256d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「図から条件を読む問題」と図の文字（地盤条件を読み取る、地下水の流れ、調査・設計・施工）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-wrap",
+          "inputSha256": "8af8a5522da04f2de547f8d1e0c1d2a20bdb35a69556a14d451b9aedaef19ad3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『地盤か部材か』。 図に入れる文字: 『鋼構造・コンクリート：部材と材料の性能』 『土質・基礎：地盤と土の挙動』。 この場面の説明（文字にしない）: 二つを分ける目安は、判断の中心です。橋の部材の傷みや、材料の選び方を考えてきた人は、鋼構造及びコンクリート。地盤が持ちこたえるか、沈むか、崩れるかを考えてきた人は、土質及び基礎が候補になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c03-wrap.a527e7b1.png",
+              "sha256": "a527e7b1be5db97411b7de149eeff72e0b93bb8676dd387c748c38047f528b26"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c03-wrap-diagram.ed84cff0.png",
+            "sha256": "ed84cff005cabf461c5ee84340f1041d1875985f2eb22be9d186ed669511c392",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a527e7b1be5db97411b7de149eeff72e0b93bb8676dd387c748c38047f528b26"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「地盤か部材か」と図の文字（鋼構造・コンクリート：部材と材料の性能、土質・基礎：地盤と土の挙動）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-title",
+          "inputSha256": "ae6760ef9975f80d216a8347288e10394d5dfc5b98c64a21dc77336431e6fdee",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 施設ごとの科目』。 図に入れる文字: 『河川・港湾空港』 『道路・鉄道・トンネル』。 この場面の説明（文字にしない）: 第4章は、施設の名前がつく5科目です。河川、港湾と空港、道路、鉄道、そしてトンネル。水の施設から陸の交通、地下の順に進みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-title.4efeeb6f.png",
+              "sha256": "4efeeb6f76c10b1d656690698360332b07e30b8146032b96a7756872fb98a756"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-title-diagram.e8cae136.png",
+            "sha256": "e8cae136f4c3ac59bb453692a8f7acceb072cd35f9313c4fc4e92ef5361ab8cf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4efeeb6f76c10b1d656690698360332b07e30b8146032b96a7756872fb98a756"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第4章 施設ごとの科目」と図の文字（河川・港湾空港、道路・鉄道・トンネル）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-river",
+          "inputSha256": "4b5459109804eb580334bd2380ba77edb7f3204b849535d29a0bcff2206e7eb8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『河川、砂防及び海岸・海洋』。 図に入れる文字: 『治水と利水』 『砂防・地すべり防止』 『海岸と海洋の施設』。 この場面の説明（文字にしない）: 河川、砂防及び海岸・海洋は、洪水を防ぐ治水と水を使う利水、河川の構造物を扱います。砂防、地すべりの防止、海岸と海洋の保全や構造物、流域全体の土砂の管理も範囲に入る、幅の広い科目です。担当が川だけだった人も、問題を選ぶ前に、ほかの領域の設問を一度読んでおきましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-river.fb026594.png",
+              "sha256": "fb026594d83f11cb04376dd017a380eb16819b9bf2168a74851a65525dbb78b6"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-river-diagram.6a585594.png",
+            "sha256": "6a585594283682461de8fabea18ce6244175eb8bba8de02121542f0374b3661d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fb026594d83f11cb04376dd017a380eb16819b9bf2168a74851a65525dbb78b6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「河川、砂防及び海岸・海洋」と図の文字（治水と利水、砂防・地すべり防止、海岸と海洋の施設）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-river-q",
+          "inputSha256": "cb187671c124cd8bf311b3e74e0840687f9e78117c7632d5925525b290f5cbaf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『河道の形』 『ダムの堆砂』 『海岸堤防の高さ』。 この場面の説明（文字にしない）: 令和8年度の知識の問題は、川の流れる道、ダム、砂防の情報、海岸堤防の4つの領域から出ました。同じ科目でも、川、山、海の知識が並びます。2の2には、地域の住民と一緒に避難の計画をつくる話もありました。問題3は、複合災害の応急対応と、水災害の事業の評価に観点が絞られていました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-river-q.f895b4cc.png",
+              "sha256": "f895b4cceca05a9b60563fbf5223d9a473e57f19506d09b2543e0f74cbebb79d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-river-q-diagram.bfe19782.png",
+            "sha256": "bfe197827c2f5f03e9e9aa0bd46a9c830b8552dde4d88e76c05045acb0c71428",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f895b4cceca05a9b60563fbf5223d9a473e57f19506d09b2543e0f74cbebb79d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（河道の形、ダムの堆砂、海岸堤防の高さ）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-port",
+          "inputSha256": "ae5d7f8a0a87b4c507c67f1c64628023cfd3cdb285566f30051f78f6e8494ec5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『港湾及び空港』。 図に入れる文字: 『港と空港の計画』 『施設と構造物』 『調査から維持管理』。 この場面の説明（文字にしない）: 港湾及び空港は、港の計画と施設や構造物、空港の計画と施設や構造物について、調査、設計、施工、維持管理を扱います。一つの科目の中に、港と空港の両方が含まれるので、片方の経験者も知識の範囲は両側にわたります。空港の舗装の性能や、防波堤の配置のように、対象の違う知識が同じ科目に並びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-port.1e36ca9b.png",
+              "sha256": "1e36ca9b3f36132277738a23255f6421df028a49b7e69852c1c8277163a1be4a"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-port-diagram.f90677f0.png",
+            "sha256": "f90677f07d45caa1fd7e4d60e54209942074ae5f698a2659e214a13ed631cdb5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1e36ca9b3f36132277738a23255f6421df028a49b7e69852c1c8277163a1be4a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「港湾及び空港」と図の文字（港と空港の計画、施設と構造物、調査から維持管理）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-port-q",
+          "inputSha256": "45d2302a491ddf5b6b74191f5f479c0a575255362b86f9fa2f6efe6b19692c01",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『施設を選ぶ指定』。 図に入れる文字: 『港湾か空港を選ぶ問題』 『両方でも一方でも可』 『指定は設問ごと』。 この場面の説明（文字にしない）: 令和8年度には、港湾か空港を選んで被災した状況を論じる設問と、施設の更新や廃止について両方でも一方でもよい設問がありました。指定は設問ごとに違います。自分の経験がどちら側でも、問いの条件を読み落とさないでください。知識の問題には、施設の維持管理の水準や、埋立てと環境の調査も出ています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-port-q.21228d90.png",
+              "sha256": "21228d907fadce434fc13e2b242810aa23ea87b31fa9d8837d3b0545e7e05b16"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-port-q-diagram.7ee44018.png",
+            "sha256": "7ee440188f69f7fda870708593eeee330159e05a06abbef4939747059ceab58d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "21228d907fadce434fc13e2b242810aa23ea87b31fa9d8837d3b0545e7e05b16"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「施設を選ぶ指定」と図の文字（港湾か空港を選ぶ問題、両方でも一方でも可、指定は設問ごと）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-road",
+          "inputSha256": "4d567b685902e75ff5ce1e8729fb719476aa69642ef88b75dad039c705fc7dab",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『道路』。 図に入れる文字: 『道路の計画』 『道路の構造物』 『維持管理・更新と情報』。 この場面の説明（文字にしない）: 道路は、道路の計画、道路の施設や構造物の調査、設計、施工、維持管理と更新を扱います。道路の情報に関わる内容も範囲です。舗装だけ、橋だけの科目ではなく、道路という対象の全体を見る科目だと考えてください。発注者として道路の事業を広く担当した人は、この幅に重なる経験が多いかもしれません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-road.5d04bc3e.png",
+              "sha256": "5d04bc3e1de8fd7eead7a02db2f8c28f6460a4ef891e4f08593f0cdbf0b5e0ae"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-road-diagram.057c9914.png",
+            "sha256": "057c991421af4566c861983c1e4863f76b6f3f3d2eaae81373d06effebc33443",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5d04bc3e1de8fd7eead7a02db2f8c28f6460a4ef891e4f08593f0cdbf0b5e0ae"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「道路」と図の文字（道路の計画、道路の構造物、維持管理・更新と情報）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-road-q",
+          "inputSha256": "f3d2d256b3d0ee3d51b7451fb6129e6242fdc7deb146fda613f339d08050d3df",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『舗装のCO2削減』 『駅周辺の道路空間』 『臨海部の盛土』。 この場面の説明（文字にしない）: 令和8年度には、舗装で出る二酸化炭素の削減や、道路の法律に基づく新しい制度、駅の周辺の道路空間の作り直し、海沿いの軟らかい地盤の盛土が出ました。制度、計画、施工の話がまんべんなく現れます。問題3の一つは、大規模な災害時の道路の機能で、老朽化の維持管理は対象から外されました。条件を読む力が要ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-road-q.5db379d0.png",
+              "sha256": "5db379d0238a5f49e548021715634102a632eeabdf7557f10fdf49a49ed91b11"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-road-q-diagram.405362c2.png",
+            "sha256": "405362c237411025766b8666281ef8b3c527dd4ca1609d5851c76a4312d32c31",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5db379d0238a5f49e548021715634102a632eeabdf7557f10fdf49a49ed91b11"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（舗装のCO2削減、駅周辺の道路空間、臨海部の盛土）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-rail",
+          "inputSha256": "d5fb4f90e05f15f5217cbc96a02d4df1362d7805f0f3367f07d7769095d0d47a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『鉄道』。 図に入れる文字: 『新幹線・普通・特殊鉄道』 『計画と施設』 『構造物』。 この場面の説明（文字にしない）: 鉄道は、新幹線、普通の鉄道、特殊な鉄道などについて、計画、施設、構造物などを扱います。線路の構造も、駅の施設も、橋りょうも、列車を走らせる輸送の全体を支えるものとして対象になります。運行している鉄道のそばで仕事をする独特の条件があるので、経験の有無が表れやすい科目かもしれません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-rail.0c26fc85.png",
+              "sha256": "0c26fc856fc0709f48ce29a17809eba3a0999995cc882d89a666c55df08115cb"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-rail-diagram.eea43b96.png",
+            "sha256": "eea43b96c1f7204f096dafdb5c7f822f4fb3238dd35bae5775d1ae816ea47335",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0c26fc856fc0709f48ce29a17809eba3a0999995cc882d89a666c55df08115cb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「鉄道」と図の文字（新幹線・普通・特殊鉄道、計画と施設、構造物）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-rail-q",
+          "inputSha256": "21422dc85de6b075b518c3ec3ac1fe51b7cc67230530f4bffe8d7c6922993d92",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『安全な輸送を守る条件』。 図に入れる文字: 『軌道の管理』 『営業線のそばの施工』 『点検と補修』。 この場面の説明（文字にしない）: 令和8年度には、線路のゆがみの管理や、ホームと車両の段差、列車が走る線路の下や近くでの施工が出ました。構造物をつくる技術に加え、安全に列車を走らせ続ける条件を考える力が問われます。問題3では、防災と減災、工事費が高くなる中での費用の抑え方が出ました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-rail-q.f16a73b8.png",
+              "sha256": "f16a73b8a919609fbd01371eb8e314ca3cf69eb19120cda61be1eb49ca6197e9"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-rail-q-diagram.33934204.png",
+            "sha256": "3393420481bde087fb22c8687f37373ba1e881bab3c878e47adc7a0d3be818c0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f16a73b8a919609fbd01371eb8e314ca3cf69eb19120cda61be1eb49ca6197e9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「安全な輸送を守る条件」と図の文字（軌道の管理、営業線のそばの施工、点検と補修）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-tunnel",
+          "inputSha256": "fc05f98dfc660db33c5cb4038c63c58f978cf84a91c38aa30776efaae7f3c346",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『トンネル』。 図に入れる文字: 『トンネルと地中構造物』 『調査から更新まで』 『トンネル工法』。 この場面の説明（文字にしない）: トンネルは、トンネル本体とその施設、地中の構造物を扱います。計画、調査、設計、施工、維持管理と更新に加え、掘り方の工法も範囲に入ります。地下鉄や道路のトンネルを含め、地下を造る仕事が対象です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-tunnel.581dc141.png",
+              "sha256": "581dc14171c703ff73b28797d68cc3948ee01b32e6a74d931f576086fc2a09e8"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-tunnel-diagram.e50abecf.png",
+            "sha256": "e50abecf166f8036c56e4003ce075eea1933d18fe1a9d691d0b29d3fd4ecf226",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "581dc14171c703ff73b28797d68cc3948ee01b32e6a74d931f576086fc2a09e8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「トンネル」と図の文字（トンネルと地中構造物、調査から更新まで、トンネル工法）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-tunnel-q",
+          "inputSha256": "abd5b753c9b19035a99d3444c8c98709f1ccc64e661c224406deb78acf2174f8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『工法で分かれる問題』。 図に入れる文字: 『山岳工法』 『開削工法』 『シールド工法』。 この場面の説明（文字にしない）: 令和8年度の知識の問題は、山を掘る山岳工法が2問、地面を開けて掘る開削工法と、筒形の機械で掘るシールド工法が各1問でした。知識の問題は4問から1問を選びます。自分の経験した工法の設問がどう問われるかを、過去の年度も含めて確かめてください。市街地の近くの工事で、周りの環境をどう守るかという設問もありました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-tunnel-q.2d8ef47b.png",
+              "sha256": "2d8ef47ba972169a285755c3cd3ab13848b6c640f1d5050b78a22de8dce2714f"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-tunnel-q-diagram.ed6a9a15.png",
+            "sha256": "ed6a9a156184d88f86432b02fdd80d386390cfaf563fed155e1d2a427d9b8a1e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2d8ef47ba972169a285755c3cd3ab13848b6c640f1d5050b78a22de8dce2714f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「工法で分かれる問題」と図の文字（山岳工法、開削工法、シールド工法）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-wrap",
+          "inputSha256": "a6571e075a09ae1df05156c77e18abb4a86d08232dfa75baeeab6cb6057cee5e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『施設の5科目の要点』。 図に入れる文字: 『施設の名前で絞る』 『仕事の中心を確認』 『設問の指定も読む』。 この場面の説明（文字にしない）: 施設の5科目は、携わった施設の名前から候補を絞れます。ただし、名前が合うだけで決めず、自分の判断の中心が、その施設の性能や使われ方だったのかを確かめてください。同じ道路の事業でも、舗装の仕事と地下のトンネルの仕事では、当てはまる科目が変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c04-wrap.78b0ebd7.png",
+              "sha256": "78b0ebd770a7a3db2130c024a9473ce79ff8b951f2ba31ca43ce73cefef75f5d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c04-wrap-diagram.7cc68609.png",
+            "sha256": "7cc68609cb7a24d46e8b0f71ee7d525e59bbbceec1d6b74093e97c95cf553111",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "78b0ebd770a7a3db2130c024a9473ce79ff8b951f2ba31ca43ce73cefef75f5d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「施設の5科目の要点」と図の文字（施設の名前で絞る、仕事の中心を確認、設問の指定も読む）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-title",
+          "inputSha256": "16f495317f8bcbbdfd390f3d1ec2c63ef1c5cc5e84017ccfc38dca97b014df48",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 計画と横断の4科目』。 図に入れる文字: 『都市・電力』 『施工・環境』。 この場面の説明（文字にしない）: 第5章は、残りの4科目です。都市及び地方計画、電力土木、施工計画、施工設備及び積算、建設環境を順に見ます。施設の名前では分けにくい仕事が集まります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-title.de65a89c.png",
+              "sha256": "de65a89c7888c444106e45ec00a5787a38684155df1fbde17a1a72e853a0f719"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-title-diagram.3aef4a6c.png",
+            "sha256": "3aef4a6cdada33182a8627b6a9d4ded08fbde126b0411f01e447367e5d68d461",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "de65a89c7888c444106e45ec00a5787a38684155df1fbde17a1a72e853a0f719"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第5章 計画と横断の4科目」と図の文字（都市・電力、施工・環境）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-urban",
+          "inputSha256": "acd0c52de5a1f6619aa733a1c0d5d908f619a6cd7db8a0c8dd71915f3268b0b0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『都市及び地方計画』。 図に入れる文字: 『国土と地域の計画』 『土地利用と都市交通』 『公園緑地と市街地整備』。 この場面の説明（文字にしない）: 都市及び地方計画は、国土の計画、都市の計画、地域の計画を扱います。都市の計画には、土地の使い方、都市の交通施設、公園と緑地、市街地の整備が含まれます。制度と地域の合意を考える仕事が多い科目です。区画を整える事業や、市街地の再開発に携わった人は、この範囲と照らし合わせてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-urban.8317003d.png",
+              "sha256": "8317003db2bb8166825a0d10584b18617885c6366982676d3c0ef25c599aedd4"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-urban-diagram.0164a4d3.png",
+            "sha256": "0164a4d34fea3da7b94bfd896f78d731c63deefc831682de6a44c5c4e997cc1f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8317003db2bb8166825a0d10584b18617885c6366982676d3c0ef25c599aedd4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「都市及び地方計画」と図の文字（国土と地域の計画、土地利用と都市交通、公園緑地と市街地整備）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-urban-q",
+          "inputSha256": "86a0e54ce7a8550ecc1774512b973b69e87fb6da433e226db819c88230e69c18",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『二地域居住』 『空き家の活用』 『事前復興まちづくり』。 この場面の説明（文字にしない）: 令和8年度には、二つの地域を行き来する暮らし方、空き家の活用を進める区域、災害の前に復興を考えるまちづくりが出ました。問題3には、居住や都市の機能を誘導する計画を、5年後に評価して見直す話もあります。地域の歴史的な建物を、持ち主の所有のまま活用する事業も出ています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-urban-q.51b4d9ef.png",
+              "sha256": "51b4d9ef3dc89a087fe66cb6276af657abd3a564b63162bdad6981ea0fe6b4ad"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-urban-q-diagram.0ce3068c.png",
+            "sha256": "0ce3068c0974b924c34f78efabc1d4d4d94ec2bef9fb19d566263ebab0912320",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "51b4d9ef3dc89a087fe66cb6276af657abd3a564b63162bdad6981ea0fe6b4ad"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（二地域居住、空き家の活用、事前復興まちづくり）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-power",
+          "inputSha256": "7aec7c6545292ad94b9cc17a61c487ced96b1d97bad27bce1ab544e51581129c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『電力土木』。 図に入れる文字: 『電源開発の計画』 『発電の施設』 『取水・放水と水路』。 この場面の説明（文字にしない）: 電力土木は、電源開発の計画と施設、水を取り入れて流す水路の構造物などを扱います。水力に限らず、電気を生み出すための土木の仕事が対象です。電力会社などで発電の施設を支えてきた人が、最初に照らし合わせる科目です。ダム、トンネル、海の構造物と、扱う施設が多岐にわたる点も特徴です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-power.64f8905c.png",
+              "sha256": "64f8905c8e8b59f5b0fab3af1d521f20f78e7485ae46e7088f47cbaa3b03c624"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-power-diagram.094174a7.png",
+            "sha256": "094174a7754ab66972b4ae77e473ed7a461e9401f8fe2facaa4b3758ef455297",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "64f8905c8e8b59f5b0fab3af1d521f20f78e7485ae46e7088f47cbaa3b03c624"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「電力土木」と図の文字（電源開発の計画、発電の施設、取水・放水と水路）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-power-q",
+          "inputSha256": "112696fede872824760b0e2487e26db25c4901497337163539bf07acad5662ae",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『原子力の基準津波』 『降雨予測とダム運用』 『発電用ダムの堆砂』。 この場面の説明（文字にしない）: 令和8年度には、原子力発電所で想定する津波、雨の予測を使うダムの運用、壊さずに傷みを調べる検査、発電用のダムにたまる土砂が出ました。国のエネルギー政策を問う設問もあります。施設と政策の両方に目が要ります。問題3は、施設の建て替え工事と、維持管理の技術を次の世代へ渡すことでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-power-q.d6bd501c.png",
+              "sha256": "d6bd501c43ca2f817b721f09de9d63afa3d7a3b26b1210489dbdf09104cbb40e"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-power-q-diagram.9d217131.png",
+            "sha256": "9d2171312b0c9dde25fe6a081bbeb552f3656b2b9947a8ff879c7157de8f28b3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d6bd501c43ca2f817b721f09de9d63afa3d7a3b26b1210489dbdf09104cbb40e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（原子力の基準津波、降雨予測とダム運用、発電用ダムの堆砂）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-const",
+          "inputSha256": "2f66b97e6cf9c320bdb0e3d96ded686b5fa3c4bb4d7528cc261c6c4e203c2609",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『施工計画、施工設備及び積算』。 図に入れる文字: 『施工計画と施工管理』 『施工設備と建設ICT』 『積算とマネジメント』。 この場面の説明（文字にしない）: 施工計画、施工設備及び積算は、施工の計画と管理、維持管理と更新、機械や設備、建設の情報通信技術、工事費を見積もる積算と建設のマネジメントを扱います。特定の施設に限らず、工事を進める仕組みを見る横断の科目です。複数の工種の施工管理や積算を続けてきた人は、施設の科目より近いかもしれません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-const.865062d6.png",
+              "sha256": "865062d6386b80c8b686b121060131db8e049a580bea06dc4771803ee913bf20"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-const-diagram.2bf07931.png",
+            "sha256": "2bf0793151b6db90fc7536ae8e1a0b9b3ebc845a10fe6ed23890728ffab5fb64",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "865062d6386b80c8b686b121060131db8e049a580bea06dc4771803ee913bf20"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「施工計画、施工設備及び積算」と図の文字（施工計画と施工管理、施工設備と建設ICT、積算とマネジメント）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-const-q",
+          "inputSha256": "e9cacb39e8138f6e97a636da7b911ef0871f67c693da20771c98c836457a8b8c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『埋設物の近くの掘削』 『橋の床版更新』 『外国人労働者と猛暑』。 この場面の説明（文字にしない）: 令和8年度には、地下の埋設物の近くの掘削や、使っている橋の床版の更新が出ました。2の2では条件が途中で変わったときの計画の再検討が問われ、問題3は外国人の働き手と猛暑の対策に絞られていました。過去には、入札と契約の方式や、墜落などの労働災害を防ぐ対策も出ています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-const-q.80280d5a.png",
+              "sha256": "80280d5ae8303ee2f4dad14fe17bd0e91d72d98d1d7b9bc01a1d6df43afcf620"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-const-q-diagram.9ea9a55e.png",
+            "sha256": "9ea9a55e443e47ac1e4e461a6ae25bf1c5baf0f3b80dacb80d4325cd888afed6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "80280d5ae8303ee2f4dad14fe17bd0e91d72d98d1d7b9bc01a1d6df43afcf620"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（埋設物の近くの掘削、橋の床版更新、外国人労働者と猛暑）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-env",
+          "inputSha256": "d9977ea81875ffd6ffa428b3a009a7d36c74d6862bb01448ee07e07b9fc0b186",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『建設環境』。 図に入れる文字: 『自然環境と生活環境』 『保全と創出』 『環境影響評価』。 この場面の説明（文字にしない）: 建設環境は、建設の事業における自然環境と生活環境を守り、つくり出すことと、環境影響評価を扱います。環境影響評価は、事業の実施の前に、環境への影響を調査、予測、評価し、保全の対策を検討する手続きのことです。植物や水の調査、騒音や廃棄物への対応を担ってきた人は、ここが候補になります。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 21.9）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-env.92970b3e.png",
+              "sha256": "92970b3e2c07c867a7e007473fd02b7fc41d96cdf308a874f703cd4b2da5345f"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-env-diagram.c3ecd132.png",
+            "sha256": "c3ecd132e1a062cbae5eeed360723aa1e8db5e351f5394d90df5c0ad1a605871",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "92970b3e2c07c867a7e007473fd02b7fc41d96cdf308a874f703cd4b2da5345f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「建設環境」と図の文字（自然環境と生活環境、保全と創出、環境影響評価）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-env-q",
+          "inputSha256": "7f5e3f5e6f3be6af73eae31752be76f1fa98e1b5a06472fdc06802dd8d92ca83",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題に現れた題材』。 図に入れる文字: 『順応的管理』 『外来植物』 『生態系ネットワーク』。 この場面の説明（文字にしない）: 令和8年度には、状況を見ながら対策を手直しする順応的管理、街路樹の点検、河川の外来植物、地下鉄の事業の環境影響評価が出ました。生きもののつながりや、廃材などの循環する資源の利用も題材です。問題3の2問は、挙げる課題の数が「三つ」ではなく「複数」という指定でした。条件の読み取りが欠かせません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-env-q.12a4f8c0.png",
+              "sha256": "12a4f8c0a4b80e17f699b42d531c3c81140d8ed38ad5bb711a20419180ffb51f"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-env-q-diagram.fd11534f.png",
+            "sha256": "fd11534fe47b86e61155508026377d5a20baba3375ae17bd8a5021d4e8de9396",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "12a4f8c0a4b80e17f699b42d531c3c81140d8ed38ad5bb711a20419180ffb51f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「出題に現れた題材」と図の文字（順応的管理、外来植物、生態系ネットワーク）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-wrap",
+          "inputSha256": "3da42abda5f1dc1230c27e61e690bbfd573dc68d6afce5cab94515e0807b6c61",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『横断分野の見分け方』。 図に入れる文字: 『まちの計画か』 『発電の施設か』 『施工か環境か』。 この場面の説明（文字にしない）: この4科目は、仕事の目的で見分けます。まちの将来像を描いたのか、電気を生む施設を支えたのか、工事の段取りを組んだのか、環境を守る判断をしたのか。一番深く関わった目的を、一つ挙げてみてください。複数あるときは、期間が長く、自分で判断した場面が多いほうを先に照らします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c05-wrap.6010b9cb.png",
+              "sha256": "6010b9cbb826117e03044f389bdb47f950cdef1a6cfbceef656f8fc6d5e91f55"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c05-wrap-diagram.e210921c.png",
+            "sha256": "e210921cbecbcd99236b812f8acd837954d784af0f20fcf31e18fd0f571b145f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6010b9cbb826117e03044f389bdb47f950cdef1a6cfbceef656f8fc6d5e91f55"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「横断分野の見分け方」と図の文字（まちの計画か、発電の施設か、施工か環境か）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-title",
+          "inputSha256": "e978e98a121946c67e40bfdbca5132553f1fd0af66c5d3f7a9f03768901be304",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 迷いやすい組合せ』。 図に入れる文字: 『分かれ目は判断の中心』 『六つの例』。 この場面の説明（文字にしない）: 第6章は、迷いやすい組合せを六つ見ます。ここで述べる分かれ目は、科目表と出題の題材をもとにした、この動画の考え方です。公式の基準ではありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-title.1f9921b3.png",
+              "sha256": "1f9921b3892d3b097b1b30c8cc23e9618a17b44f7615cb979ad175f343d53e59"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-title-diagram.3d30af50.png",
+            "sha256": "3d30af509b261b36468a35160617388aba596da5628be07fc6e493b5891a3226",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1f9921b3892d3b097b1b30c8cc23e9618a17b44f7615cb979ad175f343d53e59"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第6章 迷いやすい組合せ」と図の文字（分かれ目は判断の中心、六つの例）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-dam",
+          "inputSha256": "2ff37b550e870c34a22498468aa25c9e868f7e8b1ae6f76fccd6a5fc281e319e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ダムの仕事』。 図に入れる文字: 『河川など：治水・利水の施設』 『電力土木：発電の施設』。 この場面の説明（文字にしない）: 一つ目はダムです。河川の科目でも電力土木でも、ダムにたまる土砂が令和8年度に出ています。洪水を防ぐことや水の利用が仕事の目的なら河川の側、発電の施設として運用や点検をしてきたなら電力土木を考えます。どちらの経験もある人は、直近の問題を両方読み、手順を語りやすい方を確かめてください。 前回の不合格の理由を直す: 構造: 発電所へ向かう取水管が堤体の内側の縦線から始まり、貯水池とつながっていない。水が取り込まれない誤ったダム断面に見える。文字は指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-dam.bb2f97d4.png",
+              "sha256": "bb2f97d4cbf1a1daa963f007fd0c2978c8844cb7725d3859d8e6f7ce2e0da6d9"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-dam-diagram.60635bd0.png",
+            "sha256": "60635bd01497564753e9cf317458259765bdeac690b4c9a7f6aca71f7620252d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bb2f97d4cbf1a1daa963f007fd0c2978c8844cb7725d3859d8e6f7ce2e0da6d9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2つの吹き出しの文言が指示と一致し、貯水池と堆砂・堤体・取水口・水圧管路・発電所の水車の配置が模式図として成り立つ",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-const",
+          "inputSha256": "1ef9743c7ad2fd734c7a32639021d7f579c4667aebb845336c77f54ce9ce9063",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『コンクリートの仕事』。 図に入れる文字: 『鋼構造：部材と材料の性能』 『施工計画：段取りと管理』。 この場面の説明（文字にしない）: 二つ目はコンクリートです。施工計画の科目でも、暑い時期の打込みや橋の床の更新が出ます。ひび割れや耐久性の原因を考える判断が中心なら鋼構造及びコンクリート、工程や安全、費用の段取りが中心なら施工計画が候補です。現場代理人として工事をまとめた経験は、施工計画の側に寄りやすいと考えられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-const.48b2e706.png",
+              "sha256": "48b2e7061ca2ba834d94767320cf9e88a23ff39cc82f26606a0e773fb38fb856"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-const-diagram.c481c1c3.png",
+            "sha256": "c481c1c39704e1c08efbb2a1b66a242d193cde0f2056b1cdaa32c6791133a421",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "48b2e7061ca2ba834d94767320cf9e88a23ff39cc82f26606a0e773fb38fb856"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「コンクリートの仕事」と図の文字（鋼構造：部材と材料の性能、施工計画：段取りと管理）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-ground",
+          "inputSha256": "659dc8f85c02b7f700e2dfc5e2ebe4ddf0682b9c313f6540dc5d2ab92e47c432",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『盛土の仕事』。 図に入れる文字: 『土質及び基礎：地盤の安定と対策』 『道路：道路としての計画と施工』。 この場面の説明（文字にしない）: 三つ目は盛土です。道路の令和8年度にも、軟らかい地盤の上の盛土が出ました。沈下や安定の解析と対策の検討が中心なら土質及び基礎、道路を整備する事業の一部として盛土を進めたのなら、道路を考えます。土質の試験値を読み、設計の条件を決めた経験があるかも、目安になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-ground.3824c003.png",
+              "sha256": "3824c003e6144340ed4825c5c60f2dec42aadc272d6de8df1067b5ca6873b683"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-ground-diagram.fa068f27.png",
+            "sha256": "fa068f27657b9e83ba94d1c79c36f530555a1dfbab40eb0f493128dafdbb8d55",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3824c003e6144340ed4825c5c60f2dec42aadc272d6de8df1067b5ca6873b683"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「盛土の仕事」と図の文字（土質及び基礎：地盤の安定と対策、道路：道路としての計画と施工）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-urban",
+          "inputSha256": "75d138abe0543b4aa83ad28bcafabf67d0f31e10adaba8a348fdd776f295e5c6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『駅周辺の道路の仕事』。 図に入れる文字: 『道路：道路空間と構造』 『都市計画：土地利用と市街地』。 この場面の説明（文字にしない）: 四つ目は駅の周辺です。令和8年度は、道路の科目に駅周辺の道路空間の再編が出て、都市の科目には駅前の再開発が出ました。道路の形と使い方が中心なら道路、土地利用やまち全体の整備が中心なら都市及び地方計画です。道路の事業が、まちの計画の一部だった場合は、自分の役割がどちら寄りかを書き出します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-urban.dcd4a864.png",
+              "sha256": "dcd4a86485eb3fac3716a0fbb4f6c54848c6af814149698280b3739c9c314471"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-urban-diagram.fb4e8de5.png",
+            "sha256": "fb4e8de571d6edf00eaeb60e1bdc73e2383fffefe240addd24cbf0158c2305f5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dcd4a86485eb3fac3716a0fbb4f6c54848c6af814149698280b3739c9c314471"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「駅周辺の道路の仕事」と図の文字（道路：道路空間と構造、都市計画：土地利用と市街地）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-tunnel",
+          "inputSha256": "6a0a6c7222558fc0a9e5a0b09362e36e6b0f31bda37aabd3823cc8844252a589",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『地下の仕事』。 図に入れる文字: 『トンネル：掘る構造と工法』 『鉄道・道路：路線の施設』。 この場面の説明（文字にしない）: 五つ目は地下の工事です。鉄道や道路の事業でトンネルを担当した人は、迷いやすいでしょう。掘る方法や壁の設計と施工が判断の中心ならトンネル。路線全体の施設や運行の条件が中心なら、鉄道や道路を考えます。土留めや地下水が判断の中心だった人は、土質及び基礎との比較も加えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-tunnel.2cd15f2a.png",
+              "sha256": "2cd15f2ac523a5fb00fedc92524014289f113cf75e42318f9bcef40dbd6aa319"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-tunnel-diagram.d8f27741.png",
+            "sha256": "d8f27741410a4e07d3922a9e855f80e0da9a0570cc35e2d0fec0fa862f8a45b7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2cd15f2ac523a5fb00fedc92524014289f113cf75e42318f9bcef40dbd6aa319"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「地下の仕事」と図の文字（トンネル：掘る構造と工法、鉄道・道路：路線の施設）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-env",
+          "inputSha256": "4872cc9ebb07149c4c60010c33d1bee2350b3a9c2bc10f5e5e5dde4eca9569bf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『環境に関わる仕事』。 図に入れる文字: 『建設環境：影響の評価と保全』 『施設の科目：施設の整備と管理』。 この場面の説明（文字にしない）: 六つ目は環境です。河川や道路の事業の中で、環境の調査を担当した人もいます。影響の予測や保全の方法を自分で判断してきたなら建設環境。施設整備の一部として調査を手配した立場なら、施設の科目が候補になります。同じ工事の経験でも、切り口を変えると当てはまる科目が変わることがある、という点を覚えておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-env.d6b84f1f.png",
+              "sha256": "d6b84f1fc05197c9c03fe8e152881f76e008a4d4b1dc38f269804ab65284540d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-env-diagram.d27b49b4.png",
+            "sha256": "d27b49b401d4972e18ea5fff77231376b8f2f7724a751e499cf71b5b07e2e3a4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d6b84f1fc05197c9c03fe8e152881f76e008a4d4b1dc38f269804ab65284540d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「環境に関わる仕事」と図の文字（建設環境：影響の評価と保全、施設の科目：施設の整備と管理）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-wrap",
+          "inputSha256": "63dc114d7996602df8881cc10d697d1a39499109c8d395adc0d3217386da0332",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『迷ったときの問い』。 図に入れる文字: 『何を決めたか』 『何を調べたか』 『何に責任を持ったか』。 この場面の説明（文字にしない）: どの組合せでも、迷ったら、自分が何を決め、何を調べ、何に責任を持ったのかを書き出します。工事の名前や部署の名前ではなく、この三つの言葉が、科目表のどこに重なるかを見てください。説明の相手は、科目名ではなく、あなたの判断の中身を知りたがります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c06-wrap.6c21e194.png",
+              "sha256": "6c21e1944e843f28a25151ac751c13212136dfb9c46408f45ed3f5dd0ed2ef4b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c06-wrap-diagram.cfc298b3.png",
+            "sha256": "cfc298b34203dab5dbf8efcaeb7ee376be9e81239a2a6846ce176d5c0126aea0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6c21e1944e843f28a25151ac751c13212136dfb9c46408f45ed3f5dd0ed2ef4b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「迷ったときの問い」と図の文字（何を決めたか、何を調べたか、何に責任を持ったか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-title",
+          "inputSha256": "c115a20b4821d66a76708bbcbd66d3a5d2a2aad4eebe6302512103067d68d5fc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 経歴から選ぶ手順』。 図に入れる文字: 『棚卸し』 『照合』 『説明できるか』。 この場面の説明（文字にしない）: 第7章は、この動画の中心です。経歴の棚卸し、科目の範囲との照合、口頭で説明できるかの確認。この順に、七つの手順で進めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-title.1887db3b.png",
+              "sha256": "1887db3bd9e77db83e606afea9b1f432a182e97dd28419f9eee617714773981d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-title-diagram.2e62035d.png",
+            "sha256": "2e62035dbe0ab096a797f3182872554741dc0386ece0597b3935e535c7bd1fd0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1887db3bd9e77db83e606afea9b1f432a182e97dd28419f9eee617714773981d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第7章 経歴から選ぶ手順」と図の文字（棚卸し、照合、説明できるか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-list",
+          "inputSha256": "7222ed04e6520f23900f73e84c460979f72fd26bd4ef70b045462f9e5aeef8fc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順1 動詞で書き出す』。 図に入れる文字: 『調査・設計・照査』 『積算・維持管理』 『3〜5件』。 この場面の説明（文字にしない）: 手順の1です。繰り返し担ってきた仕事を、動詞で3件から5件書き出します。調査、設計、照査、積算、維持管理といった言葉です。照査は、設計の内容を確かめ直すことです。部署名でなく、したことから入ります。まず量を出すことを優先し、言葉の整え方は後で直してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-list.4ad39ace.png",
+              "sha256": "4ad39ace1a85f9b5a851768601c070e8899b56ef7cd2896a4e45e7062f527eab"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-list-diagram.04f51b33.png",
+            "sha256": "04f51b33c1af3f1f8fea18440aab73ab5a2e1e8a3ed582bde1fe133a7447fb13",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4ad39ace1a85f9b5a851768601c070e8899b56ef7cd2896a4e45e7062f527eab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順1 動詞で書き出す」と図の文字（調査・設計・照査、積算・維持管理、3〜5件）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-object",
+          "inputSha256": "8886563e679bddc68a06861c9f836c24b39ee99d7875f719296939fa0e79b4f9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順2 対象と年数を添える』。 図に入れる文字: 『何を対象にしたか』 『どれだけ関わったか』 『自分の立場』。 この場面の説明（文字にしない）: 手順の2です。動詞の横に、何を対象にしたか、どのくらい関わったか、どんな立場だったかを添えます。対象は、橋、堤防、まちの区域などです。期間と立場がそろうと、どの仕事に厚みがあるかが見えてきます。一件ごとに紙に分けて書くと、後で科目表と並べるときに比べやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-object.05c5f84d.png",
+              "sha256": "05c5f84d8ce0b1a0b90cd60c74209d154cac5ec3cfa88a863aeb0bf128a00d3b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-object-diagram.d213c7ab.png",
+            "sha256": "d213c7abab05e8825869c65a1965200abe6a728ab27712b21f006536af537cf2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05c5f84d8ce0b1a0b90cd60c74209d154cac5ec3cfa88a863aeb0bf128a00d3b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順2 対象と年数を添える」と図の文字（何を対象にしたか、どれだけ関わったか、自分の立場）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-match",
+          "inputSha256": "110f0051e776f047542711e14ccab294b5bb75bdf67e0eab3b5ecd65589948e4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順3 科目表と照らす』。 図に入れる文字: 『「選択科目の内容」を読む』 『重なる語句に印』 『候補は二つまで』。 この場面の説明（文字にしない）: 手順の3です。科目表の「選択科目の内容」を読み、動詞と対象が重なる語句に印を付けます。印の多い科目を候補にします。比べやすいように、この動画では候補を二つまでに絞ることをおすすめします。印の数が同じなら、期間の長さと、自分で決めた場面の多さで比べます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-match.cb4f5a04.png",
+              "sha256": "cb4f5a04bee07840bc950e52a4b6d05e9d907edb7fb5c30371cdee81207da3c1"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-match-diagram.43519a24.png",
+            "sha256": "43519a243fe40f696d391e6932dac1831cf532f2a1fef7681a2d1083acb61d46",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cb4f5a04bee07840bc950e52a4b6d05e9d907edb7fb5c30371cdee81207da3c1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順3 科目表と照らす」と図の文字（「選択科目の内容」を読む、重なる語句に印、候補は二つまで）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-past",
+          "inputSha256": "1acbf6cd91559b1b1046f954408a89a8dc2b8344e1dfca2bb2a1c44f2bddcb6d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順4 過去の問題を読む』。 図に入れる文字: 『直近の問題を開く』 『知識の問題に目を通す』 『書けそうか確かめる』。 この場面の説明（文字にしない）: 手順の4です。候補の科目の直近の問題を開きます。2の1の知識の問題と、2の2の業務の問題を読み、自分なら何を調べ、どんな順で進めるかを話せるか確かめます。名前の印象と中身が違うことは、ここで分かります。答えを全部書けなくても、何を調べれば書けるかの見当がつくかを確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-past.c06b7db6.png",
+              "sha256": "c06b7db68a9496adb72edfc9b3628856129f138deaca777e65fd6877060a93da"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-past-diagram.05d02998.png",
+            "sha256": "05d02998391295ec18e15eebf0f57bb69b3fc9a13a2226b7aca2e6148cd6beba",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c06b7db68a9496adb72edfc9b3628856129f138deaca777e65fd6877060a93da"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順4 過去の問題を読む」と図の文字（直近の問題を開く、知識の問題に目を通す、書けそうか確かめる）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-specialty",
+          "inputSha256": "f81063144c3d858641adaee26aace0281c868444a85c7855d4e2f96739472e12",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順5 専門とする事項』。 図に入れる文字: 『30字以内』 『科目の内容の言葉』 『経歴の2〜3件が収まる』。 この場面の説明（文字にしない）: 手順の5です。申込書に書く「専門とする事項」を決めます。専門として行っている業務を、30字以内で、科目表の内容かそれと同程度の言葉で書きます。経歴のうち2件から3件が無理なく収まる広さが、一つの目安です。選択科目の名前そのままでは広すぎ、工法の名前まで絞ると経歴の行が足りなくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-specialty.c1d81f9f.png",
+              "sha256": "c1d81f9f0cf96ec71ce9945dc73f61c2dab41f5d95344fed0742cdbd4fbe699a"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-specialty-diagram.58e223d9.png",
+            "sha256": "58e223d9a41e055a877b64817217757b1a49a71a299c469fb6da4157b9198c51",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c1d81f9f0cf96ec71ce9945dc73f61c2dab41f5d95344fed0742cdbd4fbe699a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順5 専門とする事項」と図の文字（30字以内、科目の内容の言葉、経歴の2〜3件が収まる）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-detail",
+          "inputSha256": "46bf3525f237b9cceaec94fd794e83627687799d089fbce4892fc125d6bb42fe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順6 詳細に書く1件』。 図に入れる文字: 『720字以内』 『立場と役割』 『課題と成果』。 この場面の説明（文字にしない）: 手順の6は、詳しく書く業務を1件選ぶことです。720字以内で、目的、立場と役割、技術的な内容と課題、成果をまとめます。この1件は、専門とする事項に関連するものから選ぶよう定められています。図や表は使えず、半角の文字も1字と数えるので、早めに下書きしておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-detail.c3398794.png",
+              "sha256": "c3398794b2468b540d6401d420887e5902e00ba7685802f1a35aff635dfc8715"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-detail-diagram.a0dfb019.png",
+            "sha256": "a0dfb0190e12c9f045ef78b148d479d33b59e2fd39aea98383831739c5c5bcf0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c3398794b2468b540d6401d420887e5902e00ba7685802f1a35aff635dfc8715"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順6 詳細に書く1件」と図の文字（720字以内、立場と役割、課題と成果）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-oral",
+          "inputSha256": "872a5659ae23e60eb1d9ca7b7686ff718236cc0cf17a0047bf2a901a0958f4f1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順7 口頭で話せるか』。 図に入れる文字: 『なぜその課題か』 『なぜその案か』 『成果の確かめ方』。 この場面の説明（文字にしない）: 手順の7は、口頭で説明できるかの確認です。なぜその課題を選んだのか。なぜ別の案でなく、その案を採ったのか。成果は何で確かめたのか。声に出して言葉に詰まる所が、書類の弱い所です。詰まった所は、判断の根拠となる記録を見直して、言葉を足しておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-oral.24cc60b2.png",
+              "sha256": "24cc60b221d25259b68d7b191b16932d54e0e4edea7c5d9ba1e6f3f277edc560"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-oral-diagram.c6102116.png",
+            "sha256": "c6102116eeba9715e340f75301f06b1cb5827684d643f0a6fd3f50dcb4f274c4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "24cc60b221d25259b68d7b191b16932d54e0e4edea7c5d9ba1e6f3f277edc560"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順7 口頭で話せるか」と図の文字（なぜその課題か、なぜその案か、成果の確かめ方）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-own",
+          "inputSha256": "d16467512ae8d445f056a6bd719fe0022493ad862fcdca92f6f2670026af5684",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『自分の判断を切り分ける』。 図に入れる文字: 『事業の成果：組織全体の結果』 『自分の判断：提案し決めた範囲』。 この場面の説明（文字にしない）: 話すときは、事業全体の成果と、自分が判断した範囲を分けます。組織の決定まで自分の手柄にすると、深掘りされたときに説明が崩れます。何を提案し、誰が承認したかを言い分けられるようにしておきます。分担が小さくても、自分の判断が明確な仕事の方が、説明はしやすいものです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-own.16825518.png",
+              "sha256": "16825518451f908131465ae9bc960a3271b1b52bf8121e3c83762a1eec903cb4"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-own-diagram.c9205d2b.png",
+            "sha256": "c9205d2b93109e90a7144930551ecf087747a0da715c9706098d3138df110149",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "16825518451f908131465ae9bc960a3271b1b52bf8121e3c83762a1eec903cb4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「自分の判断を切り分ける」と図の文字（事業の成果：組織全体の結果、自分の判断：提案し決めた範囲）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-public",
+          "inputSha256": "8d11bf8d1f6bb3c1a64942de4983fd905a45d0406340a40908b3ee8722e289ff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『発注者の仕事も経歴になる』。 図に入れる文字: 『設計の照査』 『積算の審査』 『住民や機関との調整』。 この場面の説明（文字にしない）: 役所などの発注者の立場の仕事も、経歴になります。設計の照査、積算の審査、住民や関係機関との調整などです。大事なのは肩書や勤め先ではなく、自分が技術的な判断と責任を担っていたことを具体的に示せるかです。住民や関係機関と合意をつくった経験も、書けることの一つです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-public.aaf285a8.png",
+              "sha256": "aaf285a845d39b032b7ace0d9eb9b42c0e0f4fa6b6e1537c42a8898fe03a12ac"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-public-diagram.ab55a8fc.png",
+            "sha256": "ab55a8fcfe778a4432504eed4d2db693fb8a77b44c78dfc5b5f0fba9805f251b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aaf285a845d39b032b7ace0d9eb9b42c0e0f4fa6b6e1537c42a8898fe03a12ac"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「発注者の仕事も経歴になる」と図の文字（設計の照査、積算の審査、住民や機関との調整）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-example",
+          "inputSha256": "30a9bb8a77dc2ca5bd03584372527cba83366e457e866ad9a18e9e8b597e3b6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例で考える』。 図に入れる文字: 『橋の点検と補修順位』 『舗装の補修計画』 『候補は二つ』。 この場面の説明（文字にしない）: 手順を、架空の例で通してみます。市の職員が、橋の点検結果から補修の順番を決め、道路の舗装の補修計画も担当してきたとします。動詞は点検の評価と計画づくり。候補は、鋼構造及びコンクリートと道路の二つです。どちらの科目表の言葉にも印が付くので、ここからは中身の比較に移ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-example.20206294.png",
+              "sha256": "2020629422ead08fb8c74229ff8bc51091daf1b5ecc7c979fd45d0fce9b89085"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-example-diagram.cc0b37be.png",
+            "sha256": "cc0b37be551bef946ee6ac19dc8027ecb7cf01082bc09805781721d4e309fd46",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2020629422ead08fb8c74229ff8bc51091daf1b5ecc7c979fd45d0fce9b89085"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「架空の例で考える」と図の文字（橋の点検と補修順位、舗装の補修計画、候補は二つ）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-example2",
+          "inputSha256": "719783e367500483cbee9a5eb06d67d0b7c94bc6e4e73bf2711d79161bbfd939",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『分かれ目は判断の中心』。 図に入れる文字: 『鋼構造：部材の傷みと補修法』 『道路：路線の維持管理計画』。 この場面の説明（文字にしない）: この人が、部材の傷みの原因を調べて直し方を判断してきたなら、鋼構造及びコンクリート。路線全体の点検と補修の計画を組んできたなら、道路です。どちらが正しいかではなく、深く語れる方を選びます。もう一方の科目に当たる経験は、経歴欄の行として残せます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-example2.3411aa71.png",
+              "sha256": "3411aa71d6f694fadfa017d46c9cf0c3a74786709e655650837e37b7c5e08149"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-example2-diagram.b908b7b3.png",
+            "sha256": "b908b7b30e6be8481a4637d4490d3ee4ad4c3b7cd94e00420db217dbed4b776f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3411aa71d6f694fadfa017d46c9cf0c3a74786709e655650837e37b7c5e08149"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「分かれ目は判断の中心」と図の文字（鋼構造：部材の傷みと補修法、道路：路線の維持管理計画）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-rate",
+          "inputSha256": "24df2c2c73796ac4ea5e2a79e72ccafe66c0322399ddcb96124e994fd3391486",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格率は選ぶ理由にしない』。 図に入れる文字: 『科目で差はある』 『順位は年度で動く』 『理由は統計に出ない』。 この場面の説明（文字にしない）: ここで合格率の話です。科目による差はあり、直近の年度と5年の合計では、一番高い科目が違います。低い科目がなぜ低いのかも、統計からは分かりません。率を見て移る前に、その科目で書ける経験があるかを確かめます。合格率の統計は公表されていますが、あなたが書けるかは、数字からは分かりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-rate.29ae8e06.png",
+              "sha256": "29ae8e06f3eedaa2bf034b8fd2dab85ec4a6abc4782bbea602c14342fc10f8f8"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-rate-diagram.ffcd3190.png",
+            "sha256": "ffcd3190c564dc65f7810390dfbd93375e1ca5a4a45928cebbfe627f78c20c01",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "29ae8e06f3eedaa2bf034b8fd2dab85ec4a6abc4782bbea602c14342fc10f8f8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「合格率は選ぶ理由にしない」と図の文字（科目で差はある、順位は年度で動く、理由は統計に出ない）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-unrelated",
+          "inputSha256": "92dfea3fbff4f47d71b8a02769d9dfa219d0ea3093aaad044a4701aaa00c6a10",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経歴欄は目的と種類が見える形に』。 図に入れる文字: 『何のための業務か』 『計画・設計・評価などの種類』 『作業名だけにしない』。 この場面の説明（文字にしない）: 手順とあわせて、経歴の一覧の書き方も確かめます。受験する部門と選択科目に関わる業務を中心に、何のための業務で、計画や設計、試験、評価のどれに当たるのかが分かるように書きます。作業の名前だけで終わらせません。たとえば点検の担当なら、点検の結果を評価して、補修の優先度を決めた、と表します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-unrelated.e13784a5.png",
+              "sha256": "e13784a54e0665cb3c001b133a626a9ab1ae3b3c1bbdd60a01d2bbac816c8ece"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-unrelated-diagram.32df2c3d.png",
+            "sha256": "32df2c3d3e151a3e22324c3e3159e5fb56178bdf6224eba7fc23aa60dcdb2707",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e13784a54e0665cb3c001b133a626a9ab1ae3b3c1bbdd60a01d2bbac816c8ece"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「経歴欄は目的と種類が見える形に」と図の文字（何のための業務か、計画・設計・評価などの種類、作業名だけにしない）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-wrap",
+          "inputSha256": "3455b81bd9e067976a3686f23d5fb2b7f08886418c50dd340c937d38c10b256c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順の振り返り』。 図に入れる文字: 『書き出して照らす』 『問題を読む』 『声に出して確かめる』。 この場面の説明（文字にしない）: 書き出して、照らし合わせ、問題を読み、声に出す。この流れを通すと、得意だと思っていた分野と、経歴で説明できる分野が、違っていることに気づくかもしれません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c07-wrap.e9c3ce27.png",
+              "sha256": "e9c3ce27c1db2d266e9735123863068280cb1f629e2031eb9972d29061ce084c"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c07-wrap-diagram.1f9a9623.png",
+            "sha256": "1f9a962388c22c643d021f9f6606cb69167446eec6c8ce9751c0ed0096853378",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e9c3ce27c1db2d266e9735123863068280cb1f629e2031eb9972d29061ce084c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「手順の振り返り」と図の文字（書き出して照らす、問題を読む、声に出して確かめる）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-title",
+          "inputSha256": "9c89cc94963daca220a9d29713d36c48851781574409bfe947a2dfbe37bb9beb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 選んだ後にすること』。 図に入れる文字: 『案内の確認』 『経歴票の下書き』 『問題を解く』。 この場面の説明（文字にしない）: 第8章は、科目を決めた後の最初の一歩です。勉強を一気に広げる前に、三つのことだけ整えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-title.fbd3afbe.png",
+              "sha256": "fbd3afbe0456bad141ab27dfb10d710bdc9ba91b84f5259f20d01f973a6449eb"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-title-diagram.585bdf0b.png",
+            "sha256": "585bdf0bfb15463eab628bf470936989baf8c53890ed0f46170bb4bc318faa7c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fbd3afbe0456bad141ab27dfb10d710bdc9ba91b84f5259f20d01f973a6449eb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第8章 選んだ後にすること」と図の文字（案内の確認、経歴票の下書き、問題を解く）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-guide",
+          "inputSha256": "78229d93a956e50b272b973431ddc990465fa7b9a93600e551d5de817e816264",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『その年度の案内を確認』。 図に入れる文字: 『受付期間』 『科目表』 『記入の要領』。 この場面の説明（文字にしない）: 一つ目は、受ける年度の受験申込み案内を開くことです。令和8年度の受付は4月でした。様式や期間、科目表は年度で変わることがあるので、日本技術士会の公表資料で確かめてください。申込の準備はそこから始まります。手数料や提出の方法も、同じ案内に書かれています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-guide.d8dc9264.png",
+              "sha256": "d8dc9264fcac88a0d65784dc7db31c423e638ee6adcea9dc0b062aae6eaf3b24"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-guide-diagram.d6d203f2.png",
+            "sha256": "d6d203f27d551af06d583faae6d7cc3ac353d67d209e1855d4dcce5c68090ba4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d8dc9264fcac88a0d65784dc7db31c423e638ee6adcea9dc0b062aae6eaf3b24"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「その年度の案内を確認」と図の文字（受付期間、科目表、記入の要領）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-draft",
+          "inputSha256": "abb87d971c5896a18937a7f44238337527e7f845b28c92e9ff20d8340beae1ff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経歴票を下書きする』。 図に入れる文字: 『経歴の並び』 『言葉をそろえる』 『提出前に読み返す』。 この場面の説明（文字にしない）: 二つ目は、業務経歴票の下書きです。専門とする事項の言葉を軸に、経歴の並びをそろえます。提出すると直せないので、日を置いて読み返し、事実と合っているか、口頭で説明できるかを確かめてください。固有の工事名は避けて、施設の種類と規模で書くのが無難です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-draft.68accfda.png",
+              "sha256": "68accfdac79429dae563297b415c42cc22250eb42c078360e1f541f59c24929d"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-draft-diagram.3ca18a1c.png",
+            "sha256": "3ca18a1ca6e0f345f3f8ab7433a8a4fa06d1af9569b0a358cb7e47577bcf193f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "68accfdac79429dae563297b415c42cc22250eb42c078360e1f541f59c24929d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「経歴票を下書きする」と図の文字（経歴の並び、言葉をそろえる、提出前に読み返す）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-problem",
+          "inputSha256": "b05276d51178db3ff6b11a0af528466df9426dafd7d1e09cf74b0e1685f72a14",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最新の問題を一度解く』。 図に入れる文字: 『1問を選んで骨子』 『手順と調整』 『書けない所を記録』。 この場面の説明（文字にしない）: 三つ目は、直近の問題から1問を選んで、答案の骨組みを書くことです。2の2なら、調査することと手順、関係者との調整まで並べます。書けなかった所が、これから調べる項目の一覧になります。時間を計ると、書く分量の感覚もつかめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-problem.fa92ee74.png",
+              "sha256": "fa92ee7406131d42f47df43b68675c2d7cf6edeb9f55229c7a02503da963819e"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-problem-diagram.2f86d86a.png",
+            "sha256": "2f86d86ac23eedd4aa3c3bcc25eccc9253796f4a78effeac25c06368d2b7d93e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fa92ee7406131d42f47df43b68675c2d7cf6edeb9f55229c7a02503da963819e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「最新の問題を一度解く」と図の文字（1問を選んで骨子、手順と調整、書けない所を記録）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-answer",
+          "inputSha256": "b4c21da691b5fad45173313109aed6af4084f4b82cf35301ea33e17484538e11",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『知識を手順で使う』。 図に入れる文字: 『2の1で知識』 『2の2で手順』 『3で解決策』。 この場面の説明（文字にしない）: 知識の勉強は、覚えて終わりにしないでください。なぜその技術を選ぶのか、どんな条件で使えるのかまで押さえると、2の1で得た知識が、2の2の手順や、3の解決策の根拠として使えるようになります。科目を決めたら、専門用語を自分の業務の場面と一緒に整理していきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-answer.b4e1956d.png",
+              "sha256": "b4e1956d3d07f2a4b2e15618d727385c40bc14230bd422a715a4446b44624c94"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-answer-diagram.042ec46d.png",
+            "sha256": "042ec46dbfbddaad567dd2cd1e4c78ec6304fe31cd1696b8cbafd357e50ec998",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b4e1956d3d07f2a4b2e15618d727385c40bc14230bd422a715a4446b44624c94"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「知識を手順で使う」と図の文字（2の1で知識、2の2で手順、3で解決策）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-required",
+          "inputSha256": "32e49ccb442e68f12178a6f8efe3b1de91a56c6ed0d5c2a00fa5cae6fae91a1b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『必須科目も並行する』。 図に入れる文字: 『選択科目とは別の土台』 『部門全般の課題』 『早めに書き始める』。 この場面の説明（文字にしない）: 必須科目の準備も忘れないでください。建設部門の全体に関わる社会的な課題を、複数の観点から論じる科目です。選択科目で技術の深さをつくりながら、並行して、答案の型を手で書く練習を始めます。合格の基準は科目ごとにあるので、片方に偏った配分は避けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-required.6c4ccfdf.png",
+              "sha256": "6c4ccfdf3ee4e82fbc427d52049a9b9851f7189f7b52fbc8ef4e7ca82372eaee"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-required-diagram.c8ac1e94.png",
+            "sha256": "c8ac1e942bfa42345e345c54069ada8e50f12096e022b51bf58d1b8fe295cc0d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6c4ccfdf3ee4e82fbc427d52049a9b9851f7189f7b52fbc8ef4e7ca82372eaee"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「必須科目も並行する」と図の文字（選択科目とは別の土台、部門全般の課題、早めに書き始める）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-wrap",
+          "inputSha256": "d562a5662b1fa21d292dbdc76fd21ae4a954ef5d5507ef354379eab5d29ff4dc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込前に整える三つ』。 図に入れる文字: 『案内の確認』 『経歴票の下書き』 『問題を一度解く』。 この場面の説明（文字にしない）: 整えるのは、案内の確認、経歴票の下書き、問題を一度解くこと。この三つを済ませてから、教材を選んでも間に合います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c08-wrap.d55add42.png",
+              "sha256": "d55add4281a790f81c3365bfce7944e3579c3a8f01afcd9d8307a52dfda1c82b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c08-wrap-diagram.533d2b39.png",
+            "sha256": "533d2b39256775b06f0a7a20a1d4e17b811ea2ae831b44ddc94ed5af6a205370",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d55add4281a790f81c3365bfce7944e3579c3a8f01afcd9d8307a52dfda1c82b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「申込前に整える三つ」と図の文字（案内の確認、経歴票の下書き、問題を一度解く）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-title",
+          "inputSha256": "50fc40ce70dd93ba331c85298a858a8af402f78beb35b1bbe9be32089531415a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第9章 通しの確認』。 図に入れる文字: 『問いを聞く』 『考える』 『答え合わせ』。 この場面の説明（文字にしない）: 第9章は、通しの確認です。問いを聞いたら、答えを口に出してから、続きを聞いてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-title.e7862f8a.png",
+              "sha256": "e7862f8a1fe1188fa1c131b5ef2a1179788b203cef160d679d78b38a3def0329"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-title-diagram.743f32b7.png",
+            "sha256": "743f32b708b13fa9f810408930c55d549daf82d1f883fdd9425ea8ac4d0c6cea",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e7862f8a1fe1188fa1c131b5ef2a1179788b203cef160d679d78b38a3def0329"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「第9章 通しの確認」と図の文字（問いを聞く、考える、答え合わせ）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q1",
+          "inputSha256": "2d5c83251007eba686a8f2f17fb07eb370ada10da7e689d875e95f6cb6e9738e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い1 配点』。 図に入れる文字: 『選択科目の合計点は』 『必須科目の点は』。 この場面の説明（文字にしない）: 問いの1です。選択科目の三つの区分を合わせた配点は何点で、必須科目の配点は何点でしょうか。考えてみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-q1.80f20318.png",
+              "sha256": "80f20318985c5f33868e2a231e0279cf4e0312d9047d9d1835806d8ffbaf2aa7"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-q1-diagram.6e26cf28.png",
+            "sha256": "6e26cf28505252ab5e48b8403723d6496b8496fcbb1ed11619b0306e6dfbbd6d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "80f20318985c5f33868e2a231e0279cf4e0312d9047d9d1835806d8ffbaf2aa7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「問い1 配点」と図の文字（選択科目の合計点は、必須科目の点は）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a1",
+          "inputSha256": "746a577e8bf25c9b4d6741eaddd4613619e47118b69dbff218cac76e6a22c3c6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 60点と40点』。 図に入れる文字: 『選択科目は合計60点』 『必須科目は40点』 『それぞれ6割が基準』。 この場面の説明（文字にしない）: 答えは、選択科目が合わせて60点、必須科目が40点です。どちらも6割の得点が合格の基準でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-a1.2216d752.png",
+              "sha256": "2216d7525739b3301d1b8234e5b3fa6f8946ff7b5794607aab46d170ca262fc8"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-a1-diagram.689c5a25.png",
+            "sha256": "689c5a254fe16f42797c39e4b43d89d1e24fcc844c6f3ae0c76da89263770356",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2216d7525739b3301d1b8234e5b3fa6f8946ff7b5794607aab46d170ca262fc8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「答え 60点と40点」と図の文字（選択科目は合計60点、必須科目は40点、それぞれ6割が基準）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q2",
+          "inputSha256": "8ca391b90fa5487c65daf24dbfab9b06c8c162df077daece98ba5321dda28ed8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い2 申込の後』。 図に入れる文字: 『選択科目は変えられるか』 『経歴は直せるか』。 この場面の説明（文字にしない）: 問いの2です。申込書を出した後に、選択科目を変えたり、経歴を書き直したりできるでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-q2.2fe04e8f.png",
+              "sha256": "2fe04e8f5b571b24e2e638330f6a32c26fc46f3b5ed9dbc0a1ec7f33e08b07e3"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-q2-diagram.3077cf9b.png",
+            "sha256": "3077cf9bf66cfb87e372ffa99a635a8b013be212a3b2604af00730638e85a2c4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2fe04e8f5b571b24e2e638330f6a32c26fc46f3b5ed9dbc0a1ec7f33e08b07e3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「問い2 申込の後」と図の文字（選択科目は変えられるか、経歴は直せるか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a2",
+          "inputSha256": "5f7a5455ef1c51af589933dea04096412a121a76dac34761135c30f9dcd1e947",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え どちらもできない』。 図に入れる文字: 『科目も専門事項も変更不可』 『経歴の加筆訂正も不可』 『出す前に確認』。 この場面の説明（文字にしない）: 答えは、どちらもできません。選択科目も専門とする事項も変えられず、経歴や詳しい記述の加筆も訂正もできません。出す前に確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-a2.e7ecdda5.png",
+              "sha256": "e7ecdda53e76f2b78b93fa97e1465ad2085e5df8ea37724516f7cf5c2b9c0857"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-a2-diagram.620600e5.png",
+            "sha256": "620600e5de2dd9ceb460d8eca2ff9b8631500ecefe9fb5221be168f435d4c860",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e7ecdda53e76f2b78b93fa97e1465ad2085e5df8ea37724516f7cf5c2b9c0857"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「答え どちらもできない」と図の文字（科目も専門事項も変更不可、経歴の加筆訂正も不可、出す前に確認）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q3",
+          "inputSha256": "925a9b0212f94d9ef7c607e271b7e2a88e22da8d6311bb19e3550127f44b7407",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い3 ダムの仕事』。 図に入れる文字: 『発電の施設の運用』 『候補の科目は』。 この場面の説明（文字にしない）: 問いの3です。発電用のダムの運用を長く担当してきた人は、どの科目を最初に照らし合わせるでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-q3.9711390b.png",
+              "sha256": "9711390b2f894375c7949402eb15d33e41529d188d6297de2a0d4153816b8dc6"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-q3-diagram.d9a0872e.png",
+            "sha256": "d9a0872e774b34e79bab9769a2c66a3f722a4a9b561e276d2495fc972e4bc094",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9711390b2f894375c7949402eb15d33e41529d188d6297de2a0d4153816b8dc6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「問い3 ダムの仕事」と図の文字（発電の施設の運用、候補の科目は）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a3",
+          "inputSha256": "621993218cde47fb0a04c9e1c50c98c0bdac7654a384f5379075a6b604e19c80",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 電力土木』。 図に入れる文字: 『発電の施設が中心』 『河川の科目と比べる』 『仕事の目的で判断』。 この場面の説明（文字にしない）: 答えは、電力土木です。ただし洪水を防ぐ仕事が中心だったなら、河川、砂防及び海岸・海洋とも比べます。 前回の不合格の理由を直す: 文字: 指定の見出しと3つの文言は一字ずつ一致するが、中央の円の下に指示にない黄色ラベル『電力土木』が追加されている（指定は見出し以外に『発電の施設が中心』『河川の科目と比べる』『仕事の目的で判断』の3つだけで、余計な文言を足さない指示に反する）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-a3.2f16129a.png",
+              "sha256": "2f16129ae0349ab7a205ce58bb79bad3fafd4eae2534bebc8e1d36fc4e719ae2"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-a3-diagram.cdb75daf.png",
+            "sha256": "cdb75daf6947b796663b325c7dbfd1aded6c258226f2873e3950da20569e2e20",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2f16129ae0349ab7a205ce58bb79bad3fafd4eae2534bebc8e1d36fc4e719ae2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し『答え 電力土木』と図中の3句が指示と一字ずつ一致し余計な文字は無い。発電施設(堰堤・放流・建屋・送電鉄塔)と河川の水門の模式図に誤解を招く崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q4",
+          "inputSha256": "55712723d84da1ae73a7e624f8755be6e52bb52029ec20bb6756403a4c865ad7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い4 合格率』。 図に入れる文字: 『率の高い科目へ移るか』 『先に何を確かめるか』。 この場面の説明（文字にしない）: 問いの4です。合格率の高い科目に移ろうと考えたとき、その前に何を確かめるべきでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-q4.18f29d13.png",
+              "sha256": "18f29d13f702ad1cecbc54f9672784ba06a8b0137caceaad97b8ec31ee54fcab"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-q4-diagram.cb374259.png",
+            "sha256": "cb3742597fe261323402f8bb38c4c674d034d97954adc1ea066cd66d5b050f3f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "18f29d13f702ad1cecbc54f9672784ba06a8b0137caceaad97b8ec31ee54fcab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「問い4 合格率」と図の文字（率の高い科目へ移るか、先に何を確かめるか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a4",
+          "inputSha256": "569dbd4b1d8af08bdeaff07cb1b69cfbdd9714259d2648b2823b630c2fb9d1ed",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 書ける経験』。 図に入れる文字: 『経歴で説明できるか』 『答案で書けるか』 『順位は年度で動く』。 この場面の説明（文字にしない）: 答えは、その科目の答案を、自分の業務経験で具体的に書けるかです。率の順位は年度で入れ替わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-a4.3a46bbc8.png",
+              "sha256": "3a46bbc88db591be681255c1b326f7867b682c3c99ecdb421523e601ec66230b"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-a4-diagram.d427374c.png",
+            "sha256": "d427374c2da46bc7b71bfa23a3ebe0b9acf811cda07947fadbf243850d06e6fa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3a46bbc88db591be681255c1b326f7867b682c3c99ecdb421523e601ec66230b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「答え 書ける経験」と図の文字（経歴で説明できるか、答案で書けるか、順位は年度で動く）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q5",
+          "inputSha256": "7a4c5ba3b55fbea00e3175ad9bc8f58159358c8921b97c7a253b01a3f35f3fc1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い5 手順の最初』。 図に入れる文字: 『棚卸しは何で書き出すか』 『次に何と照らすか』。 この場面の説明（文字にしない）: 問いの5です。経歴の棚卸しは、何の言葉で書き出し、次に何と照らし合わせるでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-q5.7f3a205d.png",
+              "sha256": "7f3a205d7b38c4810b1c9007de960e9c1a8301ccc5d2202cd662a1ce5a1bc3ef"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-q5-diagram.204d42eb.png",
+            "sha256": "204d42eb2fc71659073d3e8af07ba8c04daf369c2de6c91f639c91eec900839c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7f3a205d7b38c4810b1c9007de960e9c1a8301ccc5d2202cd662a1ce5a1bc3ef"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「問い5 手順の最初」と図の文字（棚卸しは何で書き出すか、次に何と照らすか）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a5",
+          "inputSha256": "2b74b73d7a2ac7643b2ce2ebcf9212be8e6c6c152c6d1faa6d5b9ca692c32126",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え 動詞と科目表』。 図に入れる文字: 『仕事を動詞で書き出す』 『対象と立場を添える』 『科目表の内容と照合』。 この場面の説明（文字にしない）: 答えは、仕事を動詞で書き出し、科目表の「選択科目の内容」と照らすことです。詰まった問いがあれば、目次から該当の章に戻ってください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-a5.185dfe3d.png",
+              "sha256": "185dfe3d3a32e344e14088dff56a82f39cdeea9cbf22d0f2d9717ac9acf4b1ca"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-a5-diagram.ec8a496f.png",
+            "sha256": "ec8a496fbde20a595256f00a082b390316ffe96fd473ec4fb3cd9e410ea761df",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "185dfe3d3a32e344e14088dff56a82f39cdeea9cbf22d0f2d9717ac9acf4b1ca"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「答え 動詞と科目表」と図の文字（仕事を動詞で書き出す、対象と立場を添える、科目表の内容と照合）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-wrap",
+          "inputSha256": "8aaf0e035d0fe8957d9fda786319924cbaab906ccc8ca1006ac8ca122f9d7020",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『説明できる分野を選ぶ』。 図に入れる文字: 『得意より説明』 『経歴と科目を照合』 『口頭まで一本の筋』。 この場面の説明（文字にしない）: 五つに答えられれば、選ぶための材料はそろっています。得意かどうかより、経歴で説明できるか。この一点から、申込書と答案と面接がつながります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-c09-wrap.7dbec795.png",
+              "sha256": "7dbec79544508dc8a226cab948c9b1efff4c1183e35443d0bf459acfc010e1a6"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/c09-wrap-diagram.ea22d3ca.png",
+            "sha256": "ea22d3caaa26fe17b1e7c86cab84ef42ac1dada99278e5e1a5624625bb875195",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7dbec79544508dc8a226cab948c9b1efff4c1183e35443d0bf459acfc010e1a6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「説明できる分野を選ぶ」と図の文字（得意より説明、経歴と科目を照合、口頭まで一本の筋）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "3fd956e3ae1abb2c4a5d57212b218f80c7a2df8c3571fb564d784014a6d47098",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次は経歴を動詞で書き出す』。 図に入れる文字: 『仕事を3件書き出す』 『科目表と照らす』 『必須科目の教材は概要欄』。 この場面の説明（文字にしない）: 次の行動は一つです。今日、担当してきた仕事を動詞で3件書き出してください。どの選択科目でも共通で要る必須科目の解答集は、概要欄の先頭から確認できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/factory/raw-cta.3b76e681.png",
+              "sha256": "3b76e68187214060ea5b3ac27a1bcf54869b952d8baa19a1a7459c3191f67304"
+            },
+            "generatedAt": "2026-12-27T11:09:22.647Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-sentaku-11-erabikata/work/cta-diagram.50c7307d.png",
+            "sha256": "50c7307dee673a1eb99d61caa41cc2f6a32c976e8faec5eaccb0ae962df0ed00",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3b76e68187214060ea5b3ac27a1bcf54869b952d8baa19a1a7459c3191f67304"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-27T11:09:22.647Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「次は経歴を動詞で書き出す」と図の文字（仕事を3件書き出す、科目表と照らす、必須科目の教材は概要欄）を照合して誤字・余分な文字なし。図の構成は説明と矛盾せず、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261227",
+  "activeBodyRevision": "body-diagram-20261227"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-diagnosis",
+      "headline": [
+        "診断士",
+        "症状から",
+        "劣化を見分ける"
+      ],
+      "accentLine": 2,
+      "subtitle": "候補・調査・判定の順",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-diagnostician/cd-shoujou-rekka-miwake/work/cover-pop.901938bc.png",
+        "sha256": "901938bc996b6147f5e31c9d6afa23ba674036ecfdcf4b7690097f13d1a3b70c",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "d3707547c073bf2a526ece01b368595a5186419befc68b07beae4fa53f8f7f57"
+      }
+    }
+  }
+}

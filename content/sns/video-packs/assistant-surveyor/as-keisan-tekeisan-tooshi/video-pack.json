@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "packId": "as-keisan-tekeisan-tooshi",
+  "exam": "assistant-surveyor",
+  "title": "測量士補｜計算問題を手計算で通す｜関数表・角度・水準・座標・面積",
+  "audience": "測量士補を受け、電卓なしの計算と関数表に不安がある人",
+  "pain": "電卓のない計算で、関数表の引き方や桁・単位・符号を取り違えて手が止まる",
+  "promise": "関数表の読み方から角度・距離・高低・座標・面積の計算の型を、手で最後まで通せるようになる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-assistant-keisan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-assistant-takuitsu/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-keisan-zahyo-suijun/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/primary-r07/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/primary-r04/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "assistant-surveyor-tekeisan-48",
+    "campaign": "as-keisan-tekeisan-tooshi"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 43,
+    "titleCandidates": [
+      "測量士補｜計算問題を手計算で通す｜関数表・角度・水準・座標・面積",
+      "測量士補の計算問題の解き方｜電卓なしで関数表を使う手順",
+      "【聞き流し】測量士補の計算｜角度・高低・座標・面積を筆算で"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "つまずきの原因と動画の順番"
+      },
+      {
+        "at": "1:08",
+        "title": "出題の分野",
+        "body": "5年分の計算問題の分野と定番"
+      },
+      {
+        "at": "3:51",
+        "title": "関数表と桁のそろえ方",
+        "body": "関数表の引き方と手計算の6つの工夫"
+      },
+      {
+        "at": "8:35",
+        "title": "角度の計算",
+        "body": "度分秒・ラジアン・偏心・平均と誤差"
+      },
+      {
+        "at": "15:33",
+        "title": "距離と高低の計算",
+        "body": "水準・重み平均・閉合差・斜距離・曲線"
+      },
+      {
+        "at": "22:53",
+        "title": "座標と方向角",
+        "body": "象限・増分・方向角の引き継ぎ・閉合比"
+      },
+      {
+        "at": "29:19",
+        "title": "面積と土量",
+        "body": "三角形・座標法・平均断面法・縦断曲線"
+      },
+      {
+        "at": "33:51",
+        "title": "縮尺と写真",
+        "body": "長さと面積の換算・写真の縮尺・比高"
+      },
+      {
+        "at": "37:47",
+        "title": "間違え方と通しの確認",
+        "body": "間違え方と六つの問い"
+      }
+    ],
+    "free": [
+      "出題分野の数え方と結果",
+      "関数表の読み方と筆算の工夫",
+      "角度・高低・座標・面積・縮尺の型と架空の例",
+      "確認の問い"
+    ],
+    "paid": [
+      "手計算ドリル48問の問題と解答"
+    ]
+  }
+}

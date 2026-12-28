@@ -1,0 +1,1276 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 5.8,
+      "narration": "試験に落ちた後、勉強量を増やす前に、どこで落ちたかを分けましょう。",
+      "caption": "不合格からの1年の組み直し方",
+      "visual": {
+        "kind": "cover",
+        "heading": "1年の組み直し方",
+        "items": [
+          "技術士第二次試験｜建設部門"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "intro",
+      "start": 5.8,
+      "end": 26.1,
+      "narration": "量を足すだけでは、同じ所でつまずくかもしれません。今回は、結果の受け止め方から、原因の切り分け、申込と筆記までの順番を、章に分けて話します。必要な章だけ、後から戻って聞けます。結果を知った直後は、何から手を付けるか迷いやすいものです。",
+      "caption": "章ごとに戻れる1年の順番",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で組むもの",
+        "items": [
+          "結果の受け止め方",
+          "原因の切り分け",
+          "1年の順番"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "intro-basis",
+      "start": 26.1,
+      "end": 41.6,
+      "narration": "前提を一つ。対象は建設部門の筆記試験です。日程は例年の流れで話すので、受ける年度の日付は公式の案内で確かめてください。時期の区切りは、当サイトの学習記事の目安を土台にしています。",
+      "caption": "日付は受ける年度の案内で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の前提",
+        "items": [
+          "建設部門の筆記",
+          "日程は例年の流れ",
+          "日付は公式で確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 41.6,
+      "end": 52.4,
+      "narration": "第1章は、成績の通知です。何が読み取れて、何は読み取れないかを分けておきます。ここを取り違えると、直す場所の見当が外れます。",
+      "caption": "第1章 結果の受け止め方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 成績の通知",
+        "items": [
+          "読めること",
+          "読めないこと"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-pass",
+      "start": 52.4,
+      "end": 73.9,
+      "narration": "筆記の合格基準は、必須科目と選択科目のそれぞれで、60パーセント以上の得点です。必須科目は40点のうち24点。片方がどれだけ良くても、もう片方が届かなければ合格になりません。不合格だったという結果だけで、両方の科目が弱かったとは決められないのです。",
+      "caption": "必須と選択の両方で60%以上",
+      "visual": {
+        "kind": "points",
+        "heading": "合否は科目ごと",
+        "items": [
+          "必須は40点中24点",
+          "両方で基準が必要"
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-sentaku",
+      "start": 73.9,
+      "end": 94.2,
+      "narration": "選択科目は、三つの区分を合わせた60点のうち、36点が基準です。合否の基準は区分ごとではなく、合計に置かれていると読めます。区分の中身は第6章で説明します。ですから、一つの区分が弱いと思っても、三つ全体でどうだったかを分けて考えます。",
+      "caption": "選択は合計60点中36点",
+      "visual": {
+        "kind": "points",
+        "heading": "選択科目は合計で",
+        "items": [
+          "三つの答案の合計",
+          "60点中36点が基準"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-known",
+      "start": 94.2,
+      "end": 112.1,
+      "narration": "日本技術士会の令和8年度の受験申込み案内では、欠席した人を除き、筆記の合否と成績が郵便で通知されます。通知を開いたら、必須科目と選択科目のどこが基準に届かなかったかを確かめ、手を付ける順の手がかりにします。",
+      "caption": "どちらの科目かを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "通知で見るところ",
+        "items": [
+          "合否と成績の通知",
+          "手を付ける順の手がかり"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-unknown",
+      "start": 112.1,
+      "end": 136.9,
+      "narration": "一方で、一枚ごと、設問ごとの採点の配分は公表されていません。通知の結果から、どの設問で点を落としたかを逆算することはできない、と考えておくほうが安全です。手応えのあった答案が低く見られたのか、不安だった答案が響いたのかは、結果の数字や記号だけでは決まりません。推測は推測として扱います。",
+      "caption": "設問ごとの失点は逆算できない",
+      "visual": {
+        "kind": "points",
+        "heading": "読み取れないこと",
+        "items": [
+          "設問ごとの配分は非公表",
+          "失点箇所は逆算不可"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c01-material",
+      "start": 136.9,
+      "end": 161.6,
+      "narration": "原因を探す材料は、自分の手元にあります。問題用紙の控え、当日の後に書き起こした復元答案、練習で書いた答案です。復元答案とは、提出した答案を思い出して書き直したものです。何も残っていないと思っても、使った練習ノートや、当日に時間が足りなかった場所の記憶が、手がかりになることがあります。",
+      "caption": "材料は手元の答案と控え",
+      "visual": {
+        "kind": "points",
+        "heading": "原因を探す材料",
+        "items": [
+          "問題用紙の控え",
+          "復元答案",
+          "練習の答案"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "c01-noresume",
+      "start": 161.6,
+      "end": 184.7,
+      "narration": "復元答案がない場合は、無理に作り込まないでください。時間がたつほど記憶は薄れます。覚えている設問の選び方と結論だけを書き、推測の部分には印を付けて、次の年は当日のうちに控える、と決めます。どの設問を選び、何を最重要にしたか。それだけでも、後で振り返る足場になります。",
+      "caption": "覚えている範囲と推測を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "控えがない場合",
+        "items": [
+          "覚えている結論だけ",
+          "推測には印",
+          "次は当日に控える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 184.7,
+      "end": 194.8,
+      "narration": "第1章をまとめます。通知で分かるのは合否と成績まで。なぜそうなったかは、控えと答案を読み直して、自分で切り分けます。",
+      "caption": "通知は合否と成績、原因は答案で探す",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "通知は合否と成績",
+          "原因は答案で"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 194.8,
+      "end": 210.1,
+      "narration": "第2章では、落ちた原因を四つの箱に分けます。箱の分け方は、公式の区分ではなく、この動画の整理です。分けておくと、一年の予定に、何を入れて何を後回しにするかが決めやすくなります。",
+      "caption": "第2章 原因の切り分け",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 原因の切り分け",
+        "items": [
+          "四つの箱に分ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c02-four",
+      "start": 210.1,
+      "end": 234.2,
+      "narration": "四つは、知識、問いの読み方、答案の構成、時間です。一つの答案に複数が重なることもあります。大事なのは、全部をまとめて実力不足と呼ばないことです。箱が違えば、次に練習することが変わります。たとえば、覚え直しが必要な人と、時間の使い方を変える人では、毎週やる作業がまったく違います。",
+      "caption": "知識・読み方・構成・時間",
+      "visual": {
+        "kind": "points",
+        "heading": "四つの箱",
+        "items": [
+          "知識",
+          "問いの読み方",
+          "答案の構成",
+          "時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c02-know",
+      "start": 234.2,
+      "end": 258.7,
+      "narration": "一つ目は知識です。言葉の意味は言えるのに、課題や対応策が続かず、二、三行で手が止まる。なぜ必要になり、現場のどこで詰まり、どう直すのか。そこまでの材料がそろっているかを見ます。用語の説明を暗記していても、設問が求めるのは、現状の課題や対応策という動きの説明であることが多いからです。",
+      "caption": "定義で手が止まるなら知識",
+      "visual": {
+        "kind": "points",
+        "heading": "箱1 知識の不足",
+        "items": [
+          "定義は言える",
+          "課題が続かない",
+          "対応策が出ない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c02-read",
+      "start": 258.7,
+      "end": 281.5,
+      "narration": "二つ目は問いの読み方です。聞かれていない背景を厚く書く。問われた項目を落とす。複数と指示されたのに一つで済ませる。知っていることがあっても、問いと答えがずれている状態です。知識のある人ほど、書けることから書き始めて、設問の順番や分量から離れていくことがあります。",
+      "caption": "問いと答えのずれを見る",
+      "visual": {
+        "kind": "points",
+        "heading": "箱2 問いの読み方",
+        "items": [
+          "聞かれない話が厚い",
+          "項目の書き落とし",
+          "指示の見落とし"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c02-read-check",
+      "start": 281.5,
+      "end": 305.8,
+      "narration": "確かめ方は単純です。設問を、中心となる言葉、目指すところ、前提の条件、求められた項目に分けます。そして答案のどの段落が、どの項目に答えたかを線で結びます。結べない項目が直す場所です。観点を先に述べる、複数挙げる、といった書き方の指示にも印を付けておくと、形の上の落ち度も拾えます。",
+      "caption": "設問を分けて答案と結ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "読み方の点検",
+        "items": [
+          "中心の言葉",
+          "目指すところ",
+          "前提の条件",
+          "求められた項目"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c02-build",
+      "start": 305.8,
+      "end": 327.3,
+      "narration": "三つ目は答案の構成です。項目は一通り書いたのに、課題と解決策と心配事がつながっていない。段落の一文目を拾い読みしても、主張が追えない。そんな状態がここに入ります。文章が上手かどうかではなく、読む人が、問いと答えの対応をたどれるかどうかを確かめます。",
+      "caption": "つながりと結論の位置を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "箱3 答案の構成",
+        "items": [
+          "課題と解決策が別々",
+          "結論が段落の後ろ",
+          "拾い読みで追えない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "c02-build-check",
+      "start": 327.3,
+      "end": 351.1,
+      "narration": "点検するときは、各段落の一文目だけを書き出して、続けて読みます。次に、選んだ課題、その解決策、解決策から生まれる心配事を矢印で結びます。途中で切れる所があれば、構成の問題です。途中で言葉が変わり、設問で使われた語が見出しや一文目から消えていないかも、同じときに見ておきます。",
+      "caption": "一文目を続けて読む",
+      "visual": {
+        "kind": "points",
+        "heading": "構成の点検",
+        "items": [
+          "一文目を書き出す",
+          "課題から対策へ結ぶ",
+          "切れ目を探す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "c02-time",
+      "start": 351.1,
+      "end": 375.8,
+      "narration": "四つ目は時間です。最後の設問が薄い、空欄がある、見直せなかった。原因は知識の不足ではなく、何分でどこまで書くかを決めていなかった、という場合があります。練習のときの記録で確かめます。知っていたのに書けなかった設問があれば、書き始める前の読み方と、途中の時計の見方を振り返ってください。",
+      "caption": "最後の薄さは時間も疑う",
+      "visual": {
+        "kind": "points",
+        "heading": "箱4 時間",
+        "items": [
+          "最後の設問が薄い",
+          "空欄が残る",
+          "見直せない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/shiken-toujitsu-tejun/article.mdx"
+    },
+    {
+      "sceneId": "c02-mini",
+      "start": 375.8,
+      "end": 400.5,
+      "narration": "手元に答案がないときは、短い診断から始める手があります。架空の練習問題です。地方で担い手が減る中、道路施設の点検と補修をどう続けるか。課題を三つ、最重要の理由、解決策、新しい心配事を書きます。点検できる人の確保、記録の使い方、直す順番の決め方など、違う角度の課題を探してみてください。",
+      "caption": "15分の診断で弱い欄を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "架空の練習問題",
+        "items": [
+          "課題を三つ",
+          "最重要の理由",
+          "解決策",
+          "新しい心配事"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c02-mini-read",
+      "start": 400.5,
+      "end": 423.4,
+      "narration": "目安は15分です。課題が同じ見方に偏れば、資料の読み方を練習します。理由が書けなければ骨組み作り、心配事が空欄なら、解決策への反対意見を考える練習へ。空欄の場所が、次の練習先になります。点数を付けるためのものではありません。書けなかった欄を見つけることが目的です。",
+      "caption": "空欄の場所が次の練習先",
+      "visual": {
+        "kind": "points",
+        "heading": "診断の読み方",
+        "items": [
+          "偏りは読み方",
+          "理由なしは骨組み",
+          "空欄は反対意見"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c02-pick",
+      "start": 423.4,
+      "end": 445,
+      "narration": "最後に、四つの箱のうち、先に直すものを一つか二つに絞ります。根拠になった答案の箇所も一緒に書き留めてください。一週間ほど後に同じ問題をもう一度分解すると、見方が変わったかを比べられます。直す箱を全部にすると、何が変わったのか分からなくなりがちです。",
+      "caption": "先に直す箱を絞って記録",
+      "visual": {
+        "kind": "points",
+        "heading": "切り分けの出口",
+        "items": [
+          "直す箱を一つか二つ",
+          "根拠の箇所を記録",
+          "後で解き直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 445,
+      "end": 458.9,
+      "narration": "第3章は一年の順番です。結果が出た後、申込まで、そして筆記まで。何をいつ始めるかを並べます。予定表は、細かい時間割より、まず節目の順番を置くところから作ります。",
+      "caption": "第3章 時期ごとの順番",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 1年の順番",
+        "items": [
+          "結果の後",
+          "申込まで",
+          "筆記まで"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-anchor",
+      "start": 458.9,
+      "end": 480.8,
+      "narration": "基準になる日は例年、4月の受験申込、7月の筆記試験、11月の合否発表です。勉強の総時間を先に決めるより、この節目から逆にたどって、今の時期の作業を決めるほうが現実的です。筆記の合否を知った時点から、次の筆記までは、例年なら八か月ほどの道のりになります。",
+      "caption": "例年の節目から逆にたどる",
+      "visual": {
+        "kind": "points",
+        "heading": "例年の節目",
+        "items": [
+          "4月 申込",
+          "7月 筆記",
+          "11月 合否発表"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-half",
+      "start": 480.8,
+      "end": 498.7,
+      "narration": "準備の長さは、実務や記述の慣れで大きく違います。半年前後は一つの目安で、合格を約束する期間ではありません。開始が遅れた場合は各時期を縮めますが、テーマを絞ってでも、全文の答案を書いて直す回は残してください。",
+      "caption": "半年前後はひとつの目安",
+      "visual": {
+        "kind": "points",
+        "heading": "期間の考え方",
+        "items": [
+          "経験で差が大きい",
+          "半年前後は目安",
+          "期間は保証でない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-after",
+      "start": 498.7,
+      "end": 521.8,
+      "narration": "結果が出た直後の作業は三つです。答案と控えを集める。第2章の四つの箱に分ける。今年の受験科目で続けるかを考える。新しい参考書を買うのは、直す場所が見えてからでも遅くありません。科目を変えるかどうかは、後の章で触れるとおり、申込書にも影響するので、早めに考え始めます。",
+      "caption": "直後は集めて分けて方針決め",
+      "visual": {
+        "kind": "points",
+        "heading": "結果の後にやる三つ",
+        "items": [
+          "材料を集める",
+          "四つの箱に分ける",
+          "科目の方針"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c03-winter",
+      "start": 521.8,
+      "end": 545.1,
+      "narration": "年明けから2月ごろは着手の時期です。必須科目と選択科目の過去問を眺め、どんなテーマが、どんな形で問われるかをつかみます。まず全体を見渡し、解き切るのは次の段階で構いません。白紙から書けなくても問題ありません。どの分野が繰り返し問われているかを、自分の言葉でメモします。",
+      "caption": "冬は過去問を俯瞰する",
+      "visual": {
+        "kind": "points",
+        "heading": "年明けから2月ごろ",
+        "items": [
+          "テーマを見渡す",
+          "問われ方をつかむ",
+          "申込書の下書き"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-winter-apply",
+      "start": 545.1,
+      "end": 567.5,
+      "narration": "同じ時期に、申込書の下書きも始めます。4月に入ってから書き出すと、書類に追われて筆記の勉強が止まりやすくなります。書類は、勉強とは別の作業として予定に入れておきます。下書きを早く作れば、第三者に読んでもらって直す時間も取れます。経歴の確かめ直しにも使えます。",
+      "caption": "申込書は別の作業として確保",
+      "visual": {
+        "kind": "points",
+        "heading": "書類を先に動かす",
+        "items": [
+          "下書きは年明けから",
+          "筆記と別枠にする"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-spring",
+      "start": 567.5,
+      "end": 592,
+      "narration": "3月から5月ごろは、組み立ての時期です。過去問で答案の骨組みをいくつも作り、手元で再現できるようになったら、本番と同じ字数で全文を書き始めます。全文の答案は、この時期から人の目も入れます。課題、解決策、残る心配事まで、骨組みの段階で一度つないでおくと、全文で書き直す手間が減ります。",
+      "caption": "春は骨組みから全文答案へ",
+      "visual": {
+        "kind": "points",
+        "heading": "3月から5月ごろ",
+        "items": [
+          "骨組みを作る",
+          "全文を書き始める",
+          "人の目を入れる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-summer",
+      "start": 592,
+      "end": 614.6,
+      "narration": "6月から筆記の直前までは、仕上げの時期です。新しい知識を増やすより、時間内に書き切る練習に重みを移します。本番と同じ手書きと字数で、最後の行まで埋める感覚を固めます。骨組みは作れるのに答案が最後まで埋まらない、という状態を、本番の前に解いておくことが目標です。",
+      "caption": "直前は時間内に書き切る",
+      "visual": {
+        "kind": "points",
+        "heading": "6月から直前",
+        "items": [
+          "知識の追加より演習",
+          "手書きと同じ字数",
+          "最後まで埋める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-weekly",
+      "start": 614.6,
+      "end": 636,
+      "narration": "一週間の中では、役割を分けると続けやすくなります。平日はテーマの要点だけを短く書き留め、休日にその中の一つを選んで、600字ほどの文章に手書きで仕上げます。手書きに慣れておくと、漢字が出てこない、書く速さが足りない、といった弱点に早く気づけます。",
+      "caption": "平日は要点、休日は文章",
+      "visual": {
+        "kind": "points",
+        "heading": "一週間の回し方",
+        "items": [
+          "平日は要点を書き留め",
+          "休日は手書きで文章"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c03-count",
+      "start": 636,
+      "end": 656.5,
+      "narration": "進み具合は、勉強した時間だけでは見えません。本番の形で何本書き、何本直したかを残します。読んで分かったことと、時間内に書けることの間には、開きがあるからです。ノートを読み返しただけの週と、一本書き切った週は、同じ時間でも中身が違います。",
+      "caption": "進み具合は書いた本数で見る",
+      "visual": {
+        "kind": "points",
+        "heading": "進み具合の測り方",
+        "items": [
+          "書いた本数",
+          "直した本数",
+          "時間内に書けたか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 656.5,
+      "end": 673.4,
+      "narration": "順番の芯はこうです。先に分ける、次に組み立てる、最後に時間の中で書く。予定が崩れた週は、この順に立ち返ってください。順番が見えていれば、遅れが出ても、どこから取り戻すかを落ち着いて決められます。",
+      "caption": "分ける、組み立てる、書き切る",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "分ける",
+          "組み立てる",
+          "書き切る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 673.4,
+      "end": 694.1,
+      "narration": "第4章は申込書です。業務経歴票を見直すかどうかは、早めに判断します。業務経歴票は、実務の経歴を証明する書類です。採点される書類ではありませんが、口頭試験の質問で参考にされます。去年の文は点検してから使い、筆記の勉強とは別に時間を取ります。",
+      "caption": "第4章 申込書を見直すか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 申込書と経歴",
+        "items": [
+          "業務経歴票を早めに点検"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c04-why",
+      "start": 694.1,
+      "end": 713,
+      "narration": "見直しの大きな分かれ目は、受験科目を変えるかどうかです。科目を変えれば、選択科目の答案と業務経歴の両方を組み直すことになります。合格率の数字だけで移らず、自分の仕事を具体的に書ける科目かどうかを、先に確かめてください。",
+      "caption": "科目変更は書ける経験で判断",
+      "visual": {
+        "kind": "points",
+        "heading": "受験科目の見直し",
+        "items": [
+          "答案を組み直す",
+          "経歴も組み直す",
+          "書ける経験が先"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "sceneId": "c04-field",
+      "start": 713,
+      "end": 738.7,
+      "narration": "次に、専門とする事項を決めます。自分の専門分野を短い言葉で申告する欄です。調査、設計、維持管理など、繰り返し担ってきた仕事の動詞を書き出し、公表されている科目表の語と重ねると、言葉を選びやすくなります。広すぎる言葉だと詳しく書く業務を選ぶ理由が弱くなり、狭すぎると関連する経歴が足りなくなります。",
+      "caption": "専門とする事項を先に決める",
+      "visual": {
+        "kind": "points",
+        "heading": "専門とする事項",
+        "items": [
+          "仕事の動詞を書き出す",
+          "科目表の語と重ねる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c04-lock",
+      "start": 738.7,
+      "end": 763.2,
+      "narration": "令和8年度の案内では、申込書を出した後は、技術部門、選択科目、専門とする事項を変えられず、経歴や詳しい記述の訂正もできません。受ける年度の案内を読み、提出前に確かめてください。急いで出してから言葉を直したくなっても、間に合いません。下書きの段階で、誰かに読んでもらう時間を取ります。",
+      "caption": "提出後は変更できない",
+      "visual": {
+        "kind": "points",
+        "heading": "提出前の注意",
+        "items": [
+          "部門と科目は変更不可",
+          "記述の訂正も不可",
+          "年度の案内を確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c04-detail",
+      "start": 763.2,
+      "end": 785.8,
+      "narration": "詳しく書く欄は、720字以内です。目的、立場と役割、技術の中身と課題、技術の成果を整理します。工事の紹介で字数を使い切らず、自分が何を考え、どう判断したかを厚くします。役割は、補助として関わったことではなく、自分が考えて責任を持った部分が伝わる言い方にします。",
+      "caption": "720字は自分の判断を厚く",
+      "visual": {
+        "kind": "points",
+        "heading": "業務内容の詳細",
+        "items": [
+          "目的",
+          "立場と役割",
+          "課題と中身",
+          "技術の成果"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c04-stock",
+      "start": 785.8,
+      "end": 810.1,
+      "narration": "書き始める前に、対象の業務を四つに分けて棚卸しします。背景と立場、課題の設定、提案とその理由、成果の評価です。比べた案と、選ばなかった理由まで書き出すと、口頭で聞かれたときの備えにもなります。試行錯誤の末にたまたまうまくいった、という書き方より、理由の筋道が見える形を目指します。",
+      "caption": "四つに分けて棚卸し",
+      "visual": {
+        "kind": "points",
+        "heading": "経験の棚卸し",
+        "items": [
+          "背景と立場",
+          "課題の設定",
+          "提案と理由",
+          "成果の評価"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 810.1,
+      "end": 827.1,
+      "narration": "申込書の章の結論です。専門の言葉を決め、経歴の行をその言葉でそろえ、話せる事実だけを書く。確かめられない数字は足しません。案件名や個人名など、特定につながる言葉は、種類や規模の表現に置き換えます。",
+      "caption": "話せる事実だけで書類を作る",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "言葉を決める",
+          "経歴をそろえる",
+          "事実だけ書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 827.1,
+      "end": 840.7,
+      "narration": "第5章は必須科目です。全員が受ける科目で、答案用紙は3枚、合わせて1800字。順番を決めて立て直します。知識を増やすのと並行して、答案を組む練習を始めます。",
+      "caption": "第5章 必須科目の立て直し",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 必須科目",
+        "items": [
+          "3枚で1800字"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c05-order",
+      "start": 840.7,
+      "end": 861.2,
+      "narration": "練習は三段階で進めます。過去問の設問を分解する。骨組みを作る。時間を計って全文を書く。いきなり全文に入ると、筋の切れ目に気づきにくいので、骨組みの段階を飛ばさないのが基本です。骨組みとは、課題と解決策を短い言葉で並べた下書きのことです。",
+      "caption": "分解、骨組み、全文の順",
+      "visual": {
+        "kind": "points",
+        "heading": "三段階の練習",
+        "items": [
+          "設問を分解",
+          "骨組みを作る",
+          "時間を計って全文"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c05-split",
+      "start": 861.2,
+      "end": 887.3,
+      "narration": "分解では、解答を書かずに設問だけを扱います。三回読み、一回目は話題、二回目は線を引き、三回目は線の漏れを確かめます。それから自分の言葉の問いに言い直し、観点を並べて絞ります。ここまでで10分ほどが目安です。時間を区切ると、読み方の癖が見えます。同じ問題を一週間後にもう一度分解して、比べるのも手です。",
+      "caption": "書かずに分解だけ練習",
+      "visual": {
+        "kind": "points",
+        "heading": "分解だけの練習",
+        "items": [
+          "一回目は話題",
+          "二回目は線を引く",
+          "三回目は線の漏れ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c05-view",
+      "start": 887.3,
+      "end": 909.7,
+      "narration": "課題は、思いついた順に並べず、先に見方を広げます。技術、経済、社会、環境、安全などです。似た内容を言い換えて三つ並べても、多面的とは言いにくくなります。設問の目指すところに効くものを選びます。住民への対応や法令の遵守といった、行政の側の見方も、幅を広げます。",
+      "caption": "見方を広げてから三つに絞る",
+      "visual": {
+        "kind": "points",
+        "heading": "課題の見つけ方",
+        "items": [
+          "技術と経済",
+          "社会と環境",
+          "安全",
+          "重なりを避ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c05-frame",
+      "start": 909.7,
+      "end": 934.9,
+      "narration": "骨組みは、課題、解決策、新しい心配事、倫理と社会の持続性、という流れがよく現れます。ただし基準は、その年の問題文の問いの数、順番、条件です。型に合わせて、聞かれていない話を足さないでください。四つの問いがすべて出るとは限りません。問題文の言葉をそのまま見出しに写すと、書き落としを防げます。",
+      "caption": "型より当年の問題文が基準",
+      "visual": {
+        "kind": "points",
+        "heading": "よく現れる流れ",
+        "items": [
+          "課題",
+          "解決策",
+          "心配事と対策",
+          "倫理と持続性"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c05-why",
+      "start": 934.9,
+      "end": 958.9,
+      "narration": "解決策を書くときは、最も重要な課題を選んだ理由を一文で添えます。そして心配事は、一般的な災害の話ではなく、自分の解決策を実行したから生じる副作用にします。そこで線がつながります。解決策は一つで終わらせず、施設や技術の面と、制度や人の面に分けて考えると、書き足しやすくなります。",
+      "caption": "理由と副作用で線をつなぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "つながりの要",
+        "items": [
+          "選んだ理由",
+          "解決策の副作用",
+          "副作用への対策"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c05-material",
+      "start": 958.9,
+      "end": 981.3,
+      "narration": "材料は、テーマごとに三段のノートにします。一段目は背景と位置づけ、二段目は現状と課題、三段目は対応策と今後です。埋まらない段は、空欄で残します。そこが次に調べる場所です。白書や法律の名前は、解決策がその方向をどう具体化するかまで書けると、根拠として働きます。",
+      "caption": "テーマを三段のノートに",
+      "visual": {
+        "kind": "points",
+        "heading": "三段ノート",
+        "items": [
+          "背景と位置づけ",
+          "現状と課題",
+          "対応策と今後"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c05-full",
+      "start": 981.3,
+      "end": 1003.7,
+      "narration": "骨組みが手元で再現できるようになったら、全文へ進みます。一つのテーマを覚え込むより、問いが変わったとき、ノートのどの材料を使うかを選び直せるかを確かめます。清書をした後は、設問が求めた説明を書き漏らしていないかを照らし合わせ、足りない知識はノートへ戻します。",
+      "caption": "問いに合わせて材料を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "全文で確かめる",
+        "items": [
+          "骨組みを再現",
+          "問いに合わせて選ぶ",
+          "字数に合わせる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1003.7,
+      "end": 1021.3,
+      "narration": "必須科目で追うのは、知識の量ではなく対応の線です。問いに分け、理由を添え、副作用まで結ぶ。そこを一問ずつ確かめます。直すたびに、前の答案と何が変わったかを一言残しておくと、次の練習が選びやすくなります。",
+      "caption": "問いと答えの線を一問ずつ",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "問いに分ける",
+          "理由を添える",
+          "副作用まで結ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1021.3,
+      "end": 1035.7,
+      "narration": "第6章は選択科目です。合わせて6枚の答案を、三つの区分に分けて書きます。区分ごとに問われる力が違います。まとめて一つの勉強として扱わず、区分に合わせて練習を分けます。",
+      "caption": "第6章 選択科目の立て直し",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 選択科目",
+        "items": [
+          "三つの区分で6枚"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c06-kinds",
+      "start": 1035.7,
+      "end": 1058.7,
+      "narration": "区分は、問題番号でいう、ローマ数字の二の一、二の二、そして三の、三つです。二の一は専門知識で1枚。二の二は、業務を進める手順などを示す応用の力で2枚。三は、分野の課題を解く問題解決の力で3枚です。知識を聞く問いと、手順を聞く問いでは、用意する材料の形も変わります。",
+      "caption": "三つの区分で問う力が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "区分と枚数",
+        "items": [
+          "二の一は知識で1枚",
+          "二の二は応用で2枚",
+          "三は問題解決で3枚"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c06-first",
+      "start": 1058.7,
+      "end": 1078.2,
+      "narration": "建設部門の選択科目は11あるので、まず一つに決めます。立て直しは、二の一の専門知識から固める順が勧められます。そこで覚えた中身は、二の二や三の根拠になり、必須科目の具体例にも使えます。必須科目の骨組み作りは並行して進めます。",
+      "caption": "専門知識を土台にする",
+      "visual": {
+        "kind": "points",
+        "heading": "始める順番",
+        "items": [
+          "二の一が土台",
+          "二の二と三へ広げる",
+          "必須は並行"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c06-collect",
+      "start": 1078.2,
+      "end": 1102,
+      "narration": "材料の拾い先は、選択科目の過去問を5年分以上、法律や計画や白書、それに学会誌、業界紙、専門誌です。過去問だけでは既出の論点にとどまり、白書だけでは建前で止まりやすくなります。白書に載る前の新しい動きは、学会誌や専門誌に出ることがあります。違う種類の資料を行き来してください。",
+      "caption": "複数の資料を往復する",
+      "visual": {
+        "kind": "points",
+        "heading": "材料の拾い先",
+        "items": [
+          "過去問5年分以上",
+          "法律と白書",
+          "学会誌と業界紙"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c06-priority",
+      "start": 1102,
+      "end": 1125.6,
+      "narration": "拾う順も決めます。最初は、過去問に何度も出た言葉。次に、白書で独立した項目になっている言葉。最後に、新しい技術や制度改正の言葉です。全部を並べて追いかけないようにします。限られた時間では、出題の実績があり、白書でも大きく扱われる言葉から仕上げると、無駄が出にくくなります。",
+      "caption": "出題実績の多い言葉から",
+      "visual": {
+        "kind": "points",
+        "heading": "拾う順番",
+        "items": [
+          "過去問の頻出語",
+          "白書の項目",
+          "新技術と制度改正"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c06-drill",
+      "start": 1125.6,
+      "end": 1147.7,
+      "narration": "練習には、過去問を一問選び、自分のノートのどの段が使えるかに丸を付ける方法があります。使える段が見つからなければ、そのテーマはまだ育っていない、という合図です。このとき、ノートをそのまま写すのではなく、問いの条件に合わせて言葉を選び直すことも練習します。",
+      "caption": "使える段に丸を付ける",
+      "visual": {
+        "kind": "points",
+        "heading": "ノートの点検",
+        "items": [
+          "過去問を一問",
+          "使える段に丸",
+          "足りない段を補う"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/keyword-note-tsukurikata/article.mdx"
+    },
+    {
+      "sceneId": "c06-steps",
+      "start": 1147.7,
+      "end": 1172,
+      "narration": "書き出しでは、求められた立場と動詞を先に確認します。手順を聞かれているのに説明だけを並べる、といったずれは、専門知識があっても起こります。区分ごとの指示を問題文から拾ってください。どの立場で、何を、いくつ答えるのか。書き始める前に余白へ書き出しておくと、途中で迷いにくくなります。",
+      "caption": "区分ごとの指示を拾う",
+      "visual": {
+        "kind": "points",
+        "heading": "指示の確認",
+        "items": [
+          "立場を確認",
+          "動詞を確認",
+          "手順か説明か"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1172,
+      "end": 1188.7,
+      "narration": "選択科目は、一つの科目、三つの力。専門知識を土台にして、手順と解決の練習へ広げる、と覚えておいてください。行き詰まったら、今週はどの力を練習していたのかを確かめ直すと、立て直しやすくなります。",
+      "caption": "知識を土台に手順と解決へ",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "科目は一つ",
+          "力は三つ",
+          "知識が土台"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1188.7,
+      "end": 1201.1,
+      "narration": "第7章は、人の目の入れ方です。いつから、どのくらい見てもらうかを考えます。添削という言葉にこだわらず、他人の目を一度入れる工程として考えます。",
+      "caption": "第7章 人に見てもらう",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 人の目",
+        "items": [
+          "時期と回数の考え方"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c07-why",
+      "start": 1201.1,
+      "end": 1227.3,
+      "narration": "一人で直すと、書いたつもりの内容を頭の中で補ってしまうことがあります。問いに答えているか、筋が通っているかは、書いた本人には見えにくいところです。技術の取り違えも、同じように見落としがちです。塩害と中性化のように、似た現象の説明を取り違えていても、書いた本人は気づかないまま覚えてしまうことがあります。",
+      "caption": "自分では見えにくい所がある",
+      "visual": {
+        "kind": "points",
+        "heading": "人の目が要る理由",
+        "items": [
+          "書いたつもりで補う",
+          "筋の切れ目",
+          "取り違え"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/secondary-study-method/article.mdx"
+    },
+    {
+      "sceneId": "c07-when",
+      "start": 1227.3,
+      "end": 1247.5,
+      "narration": "時期は、全文の答案が書けるようになった春が一つの目安です。直前にまとめて出すと、指摘を受けても直して試す時間が残りません。早く見せて、直した答案をもう一度書く余裕を作ります。春に一本見てもらえば、同じ癖を夏まで持ち越さずに済みます。",
+      "caption": "春から早めに見てもらう",
+      "visual": {
+        "kind": "points",
+        "heading": "見せる時期",
+        "items": [
+          "全文が書けたら",
+          "直す時間を残す",
+          "直前に集中させない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c07-count",
+      "start": 1247.5,
+      "end": 1272.3,
+      "narration": "回数に、決まった正解はありません。大切なのは、指摘を受ける、直す、次の答案で直ったかを確かめる、を複数回まわせることです。これが一度きりにならないよう、間隔から予定を組みます。本数の多さだけを目標にすると、直さないまま次へ進みがちです。指摘は一覧にして、次に書くときの確認項目にします。",
+      "caption": "回数より直して確かめる輪",
+      "visual": {
+        "kind": "points",
+        "heading": "回数の考え方",
+        "items": [
+          "指摘を受ける",
+          "直して書く",
+          "次で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c07-ask",
+      "start": 1272.3,
+      "end": 1290,
+      "narration": "見てもらう前に、指示の抜け、結論の位置、誤字を自分で点検します。相手は職場の先輩の技術士や勉強の仲間でも構いません。案件が分かる名前は一般化し、迷った所を添えて、問いとの対応と筋の通り方を聞いてください。",
+      "caption": "先に自分で点検して渡す",
+      "visual": {
+        "kind": "points",
+        "heading": "渡す前の準備",
+        "items": [
+          "先に自分で点検",
+          "先輩や仲間も",
+          "対応と筋を聞く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/goukaku-pattern-koumuin/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 1290,
+      "end": 1305.5,
+      "narration": "人の目は、仕上げの飾りではなく途中の点検です。直せる時間があるうちに入れてください。指摘を受けて納得できない所は、問題文に戻って、どちらの読み方が条件に合うかを確かめてください。",
+      "caption": "直せるうちに見てもらう",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "途中の点検",
+          "直す時間を残す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1305.5,
+      "end": 1318.1,
+      "narration": "最後の第8章は、通しの確認です。問いを聞いたら、いったん止めて、答えを考えてから続きを聞いてください。ここまでの内容から、五つの問いを出します。",
+      "caption": "第8章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 通しの確認",
+        "items": [
+          "問い、考える、答え"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1318.1,
+      "end": 1331,
+      "narration": "一つ目の問いです。筆記の合格基準は、必須科目と選択科目を足し合わせて60パーセント、という理解で合っていますか。理由も合わせて、考えてみてください。",
+      "caption": "問い1　合格基準は合算か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "二科目の合算で60%？"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1331,
+      "end": 1347,
+      "narration": "答えは、違います。必須科目と選択科目のそれぞれで、60パーセント以上が必要です。選択科目の中は、三つの区分の合計で考えます。片方の手応えがよくても、もう片方を後回しにしないでください。",
+      "caption": "答え　科目ごとに60%以上",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "合算ではない",
+          "科目ごとに60%以上"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "c08-q2",
+      "start": 1347,
+      "end": 1363,
+      "narration": "二つ目の問いです。複数の解決策を求められ、詳しい解決策を一つだけ書きました。原因を分ける箱は、知識、読み方、構成、時間のどれを疑いますか。四つのうちどれか、理由と一緒に考えてください。",
+      "caption": "問い2　どの箱を疑うか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "解決策が一つだけ",
+          "疑う箱は？"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c08-a2",
+      "start": 1363,
+      "end": 1378.8,
+      "narration": "まず疑うのは、問いの読み方です。指示の数を落としています。二つ目が思い付かなかったのなら、知識の箱も合わせて確かめてください。次の練習では、求められた数に印を付けてから書き始めます。",
+      "caption": "答え　読み方の箱",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "問いの読み方",
+          "指示の数を確認",
+          "知識も確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/setsumon-bunkai/article.mdx"
+    },
+    {
+      "sceneId": "c08-q3",
+      "start": 1378.8,
+      "end": 1393.4,
+      "narration": "三つ目の問いです。解決策を実行した後の心配事として、大きな地震が起こることを書きました。このままでよいでしょうか。自分の解決策との関係を思い出して、考えてみてください。",
+      "caption": "問い3　地震を書けばよいか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "心配事に大地震を書く？"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c08-a3",
+      "start": 1393.4,
+      "end": 1413.9,
+      "narration": "そのままでは弱い答えです。自分の解決策を実行したために生じる副作用を書き、対策まで結びます。設問が地震対策でも、解決策との関係を示します。たとえば、新しい技術で省人化する案なら、初めの費用や、担当者が使い方を覚える時間が候補になります。",
+      "caption": "答え　解決策の副作用を書く",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "解決策の副作用",
+          "対策まで結ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    },
+    {
+      "sceneId": "c08-q4",
+      "start": 1413.9,
+      "end": 1426.9,
+      "narration": "四つ目の問いです。開始が遅れたので、知識の詰め込みに専念して、全文の答案は本番で初めて書く。この計画はどうでしょう。第3章の順番を思い出してください。",
+      "caption": "問い4　全文は本番が初回でよいか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "知識だけで本番へ？"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c08-a4",
+      "start": 1426.9,
+      "end": 1443.9,
+      "narration": "おすすめしません。テーマを絞ってでも、時間を計って全文を書き、直す回を残します。分かることと、書けることは別だからです。本番で初めて書くと、時間の使い方も、字数の感覚も、その場で手探りになります。",
+      "caption": "答え　書いて直す回を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "答え4",
+        "items": [
+          "テーマを絞る",
+          "全文を書いて直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gakushuu-jikan-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c08-q5",
+      "start": 1443.9,
+      "end": 1454.5,
+      "narration": "五つ目の問いです。申込書を出した後に、専門とする事項をもっと合う言葉へ直せるでしょうか。第4章で話した、提出後の扱いです。",
+      "caption": "問い5　提出後に直せるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5",
+        "items": [
+          "専門とする事項は直せる？"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-a5",
+      "start": 1454.5,
+      "end": 1465.3,
+      "narration": "令和8年度の案内では、直せません。だから提出の前に、言葉と経歴の並びを確かめます。受ける年度の案内も必ず読み直してください。",
+      "caption": "答え　提出前に確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "答え5",
+        "items": [
+          "令和8年度は変更不可",
+          "年度の案内を再確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "sceneId": "c08-action",
+      "start": 1465.3,
+      "end": 1486.5,
+      "narration": "次の行動は一つです。控えや答案を一つ取り出し、知識、読み方、構成、時間の四つの箱のうち、先に直すものを書き出してください。根拠になる箇所にも印を付けます。一つに絞れなくても、二つまでにします。次に書く一本で、そこが変わったかを確かめてください。",
+      "caption": "次は直す箱を書き出す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動は一つ",
+        "items": [
+          "答案を一つ出す",
+          "直す箱を書く",
+          "根拠に印"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/suikou-checklist/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1486.5,
+      "end": 1504.2,
+      "narration": "必須科目の答案がどこまで具体化されるかを読みたい方へ、発注者の視点でまとめた必須科目の模範解答の教材があります。収録の内容は、概要欄から確認してください。自分の答案と比べる材料の一つとして使ってください。",
+      "caption": "必須科目の模範解答は概要欄",
+      "visual": {
+        "kind": "points",
+        "heading": "必須科目の模範解答",
+        "items": [
+          "発注者の視点",
+          "収録は概要欄で確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/toan-kousei-template/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261227",
+    "coverRevision": "cover-pop-20261227",
+    "layout": "diagram-led"
+  }
+}

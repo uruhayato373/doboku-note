@@ -1,0 +1,1883 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 6.6,
+      "narration": "積算の金額は、どこから来たのか。順番と確かめどころを、数量の段から追います。",
+      "caption": "数量から予定価格まで　積算の流れ",
+      "visual": {
+        "kind": "cover",
+        "heading": "数量から予定価格まで",
+        "items": [
+          "積算の流れ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "hook",
+      "start": 6.6,
+      "end": 28.1,
+      "narration": "先に答えを言います。積算は、計算の速さより、根拠をそろえる仕事です。数量と単価、歩掛と経費の一つずつに、どこから来たかを言えるようにします。つまり、他の人に聞かれて答えられる状態が目標です。なお、ぶがかりは、歩くという字に、掛け算の掛けと書きます。",
+      "caption": "積算は根拠をそろえる仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "根拠をそろえる仕事",
+        "items": [
+          "数量と単価",
+          "歩掛と経費",
+          "理由の記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "who",
+      "start": 28.1,
+      "end": 46.7,
+      "narration": "向いているのは、積算を初めて担当する発注者の職員と、役所の設計書の中身を知りたい建設会社の若手です。耳で聞くだけでも追えるように話します。難しい式は少なめにして、何を開き、何を見るのかという行動の形でお伝えします。",
+      "caption": "初めての担当者と若手へ",
+      "visual": {
+        "kind": "points",
+        "heading": "こんな人に向けて",
+        "items": [
+          "積算を初めて持つ職員",
+          "建設会社の若手"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "map",
+      "start": 46.7,
+      "end": 70.0,
+      "narration": "前半は全体の流れと数量。中ほどで単価と歩掛、経費の積み上げ。後半でシステムとの照合と設計書の見方、最後に通しの問いです。迷った章には、概要欄の目次から戻れます。一度に全部覚える必要はありません。今の仕事で手が止まっている章から聞いても、話が通じるように区切っています。",
+      "caption": "章ごとに戻れる九つの章",
+      "visual": {
+        "kind": "points",
+        "heading": "九つの章で進む",
+        "items": [
+          "全体と数量",
+          "単価と歩掛",
+          "経費と照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "misread",
+      "start": 70.0,
+      "end": 92.2,
+      "narration": "誤解しやすいのは、システムの画面に合計が出れば積算は終わり、という考えです。合計が出ることと、その数字を説明できることは別です。根拠は、人が残さないと消えてしまいます。決裁の後で理由を聞かれたときに、画面の数字を読み上げるだけでは、答えたことになりません。",
+      "caption": "画面の合計は答えではない",
+      "visual": {
+        "kind": "points",
+        "heading": "誤解しやすい前提",
+        "items": [
+          "合計が出る",
+          "根拠は別",
+          "理由は人が残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "habit",
+      "start": 92.2,
+      "end": 115.6,
+      "narration": "運営者は発注者の側で仕事を始めたころ、最初の教育係から、事実を確かめ、勉強し、手帳に記録して、自分で考えて進めるよう教わりました。積算でも、この順番がそのまま使えます。分からない言葉が出たら書き留め、基準を開いて照らし、自分の理解を作ってから相談する。この繰り返しです。",
+      "caption": "事実を確かめて記録する",
+      "visual": {
+        "kind": "points",
+        "heading": "仕事の土台",
+        "items": [
+          "事実を確認",
+          "勉強と記録",
+          "自分で考える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 115.6,
+      "end": 125.0,
+      "narration": "第1章は、積算の全体の流れと、予定価格の位置づけです。全体を先に知ると、今の作業がどこにあるかが分かります。",
+      "caption": "第1章 全体の流れと予定価格",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 全体の流れ",
+        "items": [
+          "予定価格の位置",
+          "積み上げの順"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-flow",
+      "start": 125.0,
+      "end": 147.1,
+      "narration": "流れは、こうです。図面から数量を拾う。単価と歩掛を当てて、工事そのものの費用を出す。そこに経費を積み、決裁を経て予定価格になります。この順番が、この動画の道しるべです。途中の一段で誤ると、後ろの段はすべてその数字を引き継ぎます。だから段ごとに見るのです。",
+      "caption": "数量から予定価格への順番",
+      "visual": {
+        "kind": "points",
+        "heading": "積算の流れ",
+        "items": [
+          "数量を拾う",
+          "単価と歩掛",
+          "経費を積む",
+          "予定価格"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-yotei",
+      "start": 147.1,
+      "end": 169.7,
+      "narration": "予定価格は、仕様書や設計書をもとに、競争にかける仕事の価格をあらかじめ定めたものです。入札では上限として働き、これを超えた入札は、落札者になれないのが原則です。金額の役割が分かると、なぜ根拠まで問われるのかも見えてきます。入札の公正さを支える物差しだからです。",
+      "caption": "予定価格は入札の上限",
+      "visual": {
+        "kind": "points",
+        "heading": "予定価格の役割",
+        "items": [
+          "仕様書と設計書",
+          "総額で予定",
+          "入札の上限"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c01-law",
+      "start": 169.7,
+      "end": 193.5,
+      "narration": "国の契約の決まりは、予定価格を総額で定めるとしています。取引の実例価格、需給の状況、工事の難しさ、数量の多い少ない、期間の長さなどを考えて、適正に定めるという考え方です。つまり、設計書の合計に印を押すだけではなく、その総額が妥当かを考える仕事が含まれている、ということです。",
+      "caption": "実例価格や条件を見て定める",
+      "visual": {
+        "kind": "points",
+        "heading": "価格を決める視点",
+        "items": [
+          "取引の実例",
+          "需給と難しさ",
+          "数量と期間"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-local",
+      "start": 193.5,
+      "end": 218.2,
+      "narration": "自治体の契約では、地方自治法と施行令が出発点です。予定価格の制限の範囲内で、最低の価格を申し込んだ相手と契約するのが原則です。算定の細かい決まりは、手元の財務規則や要領を開きます。国の決まりと自分の団体の決まりは、同じとは限りません。条文を読むときは、どちらの話かを意識してください。",
+      "caption": "自治体は条文と手元の規程",
+      "visual": {
+        "kind": "points",
+        "heading": "自治体の場合",
+        "items": [
+          "地方自治法",
+          "施行令",
+          "団体の規程"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-quality",
+      "start": 218.2,
+      "end": 249.6,
+      "narration": "公共工事の品質確保の法律は、発注者に、労務や資材の取引価格、保険料、工期などの実態を映した積算をして、予定価格を適正に定めるよう求めています。工事を行う会社が、担い手を育て、確保していけるだけの適正な利潤を確保できるようにすることも、求められています。価格を低く抑えること自体が目的ではありません。実態に合った積算が、工事の品質と担い手を支えるという考え方です。",
+      "caption": "実態を映した積算が責務",
+      "visual": {
+        "kind": "points",
+        "heading": "法律が求める積算",
+        "items": [
+          "労務と資材の価格",
+          "保険料と工期",
+          "適正な利潤"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-bugiri",
+      "start": 249.6,
+      "end": 269.4,
+      "narration": "適正な積算でできた設計書の金額から、一部を差し引くことは、歩切り、読みはぶぎり、と呼ばれます。この法律の規定に反するとされ、国は各機関に、厳に行わないよう求めています。切り詰めたい事情があっても、額だけを落とすことはできません。",
+      "caption": "設計書の金額を削らない",
+      "visual": {
+        "kind": "points",
+        "heading": "歩切りはしない",
+        "items": [
+          "適正な積算",
+          "一部を差し引く",
+          "法の規定に反する"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c01-secret",
+      "start": 269.4,
+      "end": 293.7,
+      "narration": "価格を知る立場になると、注意も必要です。公表していない予定価格を入札前に事業者へ教えることは、法律で処罰の対象になります。問い合わせを受けたら、一人で答えず、上司と団体の手順に沿ってください。雑談の中の何気ない一言にも気をつけます。迷ったら、答えを持ち帰って相談するのが安全です。",
+      "caption": "価格は外に漏らさない",
+      "visual": {
+        "kind": "points",
+        "heading": "知る立場の注意",
+        "items": [
+          "入札前は慎重に",
+          "一人で答えない",
+          "処罰の定め"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c01-two",
+      "start": 293.7,
+      "end": 318.4,
+      "narration": "建設会社の若手の方へ。発注者の予定価格と、会社が入札する金額、そして受注後に原価を管理する実行予算は、それぞれ別の数字です。どれの話かを最初にそろえると、会話がかみ合います。会社の側で実行予算を組むときも、入札の金額と同じものとして扱わないことが、後の赤字に早く気づく助けになります。",
+      "caption": "発注者と受注者の数字は別",
+      "visual": {
+        "kind": "points",
+        "heading": "別々の三つの数字",
+        "items": [
+          "発注者の予定価格",
+          "受注者の入札額",
+          "実行予算"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c01-year",
+      "start": 318.4,
+      "end": 341.0,
+      "narration": "この動画の構成は、国の積算要領を例にしています。率や歩掛は年度で改定され、自治体ごとの基準もあります。まず、いつの版で積算するのかを、表紙と適用日で見てください。前の年の設計書を手本にするときは特に、数字をそのまま写さず、版の違いを見比べてから使ってください。",
+      "caption": "基準は年度と団体で変わる",
+      "visual": {
+        "kind": "points",
+        "heading": "版を確かめる",
+        "items": [
+          "国の積算要領",
+          "自治体の基準",
+          "積算した年度"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c01-wrap",
+      "start": 341.0,
+      "end": 352.7,
+      "narration": "要点を言い直します。積算は数量から予定価格へ順に積み上げる仕事で、予定価格は入札の上限です。次は、最初の材料になる数量を見ていきます。",
+      "caption": "流れと役割を押さえる",
+      "visual": {
+        "kind": "points",
+        "heading": "第1章の要点",
+        "items": [
+          "数量から価格へ",
+          "予定価格は上限",
+          "版を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 352.7,
+      "end": 362.3,
+      "narration": "第2章は、数量の拾い方です。要領、控除、丸めの三つを押さえます。金額は単価だけでなく、数量でも大きく動きます。",
+      "caption": "第2章 数量を拾う",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 数量を拾う",
+        "items": [
+          "算出要領",
+          "控除と丸め"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-source",
+      "start": 362.3,
+      "end": 387.5,
+      "narration": "数量は、平面図や縦断図、横断図、構造図から拾います。最後は、工種と数量と規格をまとめた工事数量総括表に集まります。どの図のどの値から出たかを、一行ずつたどれるようにしておきます。出どころが追えない数量は、後で正しいかどうかを見る手がかりがなくなります。余白に図面番号を書くだけでも違います。",
+      "caption": "図面から何を拾うか",
+      "visual": {
+        "kind": "points",
+        "heading": "数量の出どころ",
+        "items": [
+          "平面図と断面図",
+          "構造図",
+          "数量総括表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-guide",
+      "start": 387.5,
+      "end": 413.0,
+      "narration": "国の土木工事数量算出要領は、数量の計算を、数学の公式のほか、平均断面法や平均面積法などで行うと定めています。掛け算と割り算は、書かれた順に進め、四捨五入して位を止める約束です。約束がそろっていると、拾う人が替わっても同じ考え方で数量が出ます。団体が独自の要領を持つ場合は、そちらを先に開きます。",
+      "caption": "拾い方は算出要領にそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "数量の約束事",
+        "items": [
+          "算出要領",
+          "平均断面法",
+          "平均面積法"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-order",
+      "start": 413.0,
+      "end": 438.5,
+      "narration": "同じ図面を二人で拾っても、数字が少し違うことがあります。原因は、丸める順番の違いにあることが多いのです。どの位で止めるか、つまり位止めは、要領の表にそろえてから計算を始めてください。少しのずれでも、理由が分からないと不信につながります。どの位で止めたかを、計算書に書いておくと話が早く進みます。",
+      "caption": "丸める順番で数字がずれる",
+      "visual": {
+        "kind": "points",
+        "heading": "丸めの扱い",
+        "items": [
+          "位を決める",
+          "順番を守る",
+          "版を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-first",
+      "start": 438.5,
+      "end": 462.8,
+      "narration": "確認の順番は、金額への影響が大きいものからです。土量や舗装面積のような大きな数量の丸めと式の順序を先に見て、小さな数量はその後にします。全部を同じ重さで見ると、時間が足りなくなります。見終えた印を計算書に付けておけば、どこまで見たかが自分にも分かり、引き継ぎのときにも役立ちます。",
+      "caption": "大きい数量から先に確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "確認の優先順位",
+        "items": [
+          "土量や舗装面積",
+          "金額が大きい順",
+          "細部は後"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-display",
+      "start": 462.8,
+      "end": 494.2,
+      "narration": "数位、つまりどの位までの数字で表すかという約束は、計算の途中と、設計書に載せるときとで、別に決まっています。載せるときは、小数ではなく整数の位でまとめる工種もあります。要領には、設計表示の数位に満たない数量の変更は、設計変更の対象にしない定めがあります。小さな差の扱いを聞かれたときの手がかりになります。どの工種を何の位で表すかは、要領の表と団体の定めで見ます。",
+      "caption": "設計書に載せる数位",
+      "visual": {
+        "kind": "points",
+        "heading": "設計表示の数位",
+        "items": [
+          "別の表で定まる",
+          "四捨五入",
+          "数位未満は対象外"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-deduct",
+      "start": 494.2,
+      "end": 522.0,
+      "narration": "次は控除、つまり構造物の体積などから差し引くかどうかです。要領は、コンクリートの中の鉄筋や、内径三十センチ以下の水抜き穴などを、引かなくてよいものとして一覧にしています。一覧にない開口を、同じ扱いにはできません。引かない理由は、量がごくわずかで、全体の数量への影響が小さいからです。影響が大きそうなら、方針を相談します。",
+      "caption": "引くもの引かないもの",
+      "visual": {
+        "kind": "points",
+        "heading": "控除の考え方",
+        "items": [
+          "僅少なものは引かない",
+          "一覧がある",
+          "項目で読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+    },
+    {
+      "sceneId": "c02-pipe",
+      "start": 522.0,
+      "end": 546.0,
+      "narration": "寸法の基準がある例が、コンクリート構造物の中の水抜き穴や管類です。内径が三十センチ以下なら、引かなくてよい側に入ります。超える場合は、この項目には当てはまりません。寸法は図面の記載から読み取り、感覚で判断しないでください。どの項目を当てたかを、注記に残すと確認が楽になります。",
+      "caption": "水抜き穴は径に線がある",
+      "visual": {
+        "kind": "points",
+        "heading": "寸法で決まる項目",
+        "items": [
+          "内径30センチ以下",
+          "水抜き穴や管",
+          "超えれば別"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+    },
+    {
+      "sceneId": "c02-opening",
+      "start": 546.0,
+      "end": 569.8,
+      "narration": "一平方メートル未満という基準もありますが、舗装や床版、盛土の中にある建造物の話です。壁や頂版の開口に、そのまま当てはめてはいけません。どの項目の基準かを、計算書の注記と照らします。一覧にない開口は、差し引くのが原則と考えて、団体の要領と数量計算書の凡例で方針を見てください。",
+      "caption": "一平方メートルの線は別物",
+      "visual": {
+        "kind": "points",
+        "heading": "線の当てはめ方",
+        "items": [
+          "舗装や床版の建造物",
+          "盛土中の建造物",
+          "開口は別"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+    },
+    {
+      "sceneId": "c02-cad",
+      "start": 569.8,
+      "end": 592.0,
+      "narration": "コンピューターで図面を扱うシステム、いわゆるCADの体積は、そのまま信じません。要領も、結果を適宜確かめたうえで使うとしています。開口や穴を引いた体積なのかを聞いてから、手計算と比べます。体積の差が開口や穴の大きさと合えば、原因は控除の扱いだと分かります。",
+      "caption": "図面のモデルが何を引いたか",
+      "visual": {
+        "kind": "points",
+        "heading": "CADの数量",
+        "items": [
+          "結果を確認",
+          "差し引きの範囲",
+          "別の計算で照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+    },
+    {
+      "sceneId": "c02-saigai",
+      "start": 592.0,
+      "end": 617.5,
+      "narration": "運営者は入って一年目に大きな災害があり、被災箇所の設計書を作り、復旧の額を出して国の査定を受けました。説明する相手がいる書類だからこそ、数量は、他の人が図面まで遡れる形で残すと考えてください。査定の相手でも、上司でも、受注者でも、同じ図面と同じ数字を見れば話ができる。それが数量の目指す形です。",
+      "caption": "他人がたどれる数量に",
+      "visual": {
+        "kind": "points",
+        "heading": "災害復旧の設計書",
+        "items": [
+          "被災箇所の設計書",
+          "復旧の額",
+          "説明する相手"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c02-wrap",
+      "start": 617.5,
+      "end": 637.8,
+      "narration": "この章のまとめです。数量は、出どころと要領の約束がそろってはじめて使えます。引くかどうかは一覧で、丸めは位と順番を見る。次は、実際の土量を一つ計算します。数量が崩れると、後の単価や経費をどれだけ丁寧に積んでも、金額は正しくなりません。",
+      "caption": "出どころと丸めをそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "第2章の要点",
+        "items": [
+          "出どころ",
+          "控除の一覧",
+          "丸めの位"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 637.8,
+      "end": 648.9,
+      "narration": "第3章は、土量の計算を一つ、検算まで通します。これから使う数は、架空の例です。手元に紙があれば、一緒に書きながら聞いてください。",
+      "caption": "第3章 土量の計算を1つ通す",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 土量の計算",
+        "items": [
+          "架空の例",
+          "検算まで"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-idea",
+      "start": 648.9,
+      "end": 672.3,
+      "narration": "平均断面法は、隣り合う二つの断面積を足して二で割り、その間の距離を掛けます。区間ごとに求めて、最後に全部足すのが手順です。読み上げると、両端の平均、掛ける距離です。断面が急に変わる区間では、平均で近似していることを忘れないでください。実際の地形と少し違う場合があります。",
+      "caption": "両端の平均に距離を掛ける",
+      "visual": {
+        "kind": "points",
+        "heading": "平均断面法",
+        "items": [
+          "両断面の平均",
+          "距離を掛ける",
+          "区間を足す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-setup",
+      "start": 672.3,
+      "end": 694.4,
+      "narration": "架空の道路の切土で、測点が三つあるとします。断面積は、順に十二点四、十五点七、九点六平方メートルです。測点と測点の間は、どちらも二十メートルとします。実際の仕事では、この断面積は横断図に記入された値から写し取ります。写した値が正しいかも、後で照らします。",
+      "caption": "架空の切土 三つの断面",
+      "visual": {
+        "kind": "points",
+        "heading": "例の条件",
+        "items": [
+          "断面積 12.4・15.7・9.6",
+          "間隔20メートル",
+          "架空の数"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-digit",
+      "start": 694.4,
+      "end": 716.6,
+      "narration": "先に数位をそろえます。国の要領では、断面積は小数第一位まで、平均断面積は小数第二位まで、土量は小数第一位までです。手元の団体が別の数位を定めていないかも見ます。先に約束を決めておくと、途中で迷いません。二で割った結果だけは、位が一つ増えることに注意します。",
+      "caption": "先に数位をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "数位の約束",
+        "items": [
+          "断面積は小数1位",
+          "平均は小数2位",
+          "土量は小数1位"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-first",
+      "start": 716.6,
+      "end": 736.4,
+      "narration": "最初の区間です。十二点四と十五点七を足して二で割ると、十四点零五。これに二十メートルを掛けると、二百八十一点零立方メートルになります。読み替えると、平均の面積が十四点零五平方メートルで、その形が二十メートル続くと考える計算です。",
+      "caption": "最初の区間の計算",
+      "visual": {
+        "kind": "points",
+        "heading": "第1区間",
+        "items": [
+          "12.4と15.7",
+          "平均14.05",
+          "土量281.0"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-second",
+      "start": 736.4,
+      "end": 757.9,
+      "narration": "次の区間です。十五点七と九点六の平均は、十二点六五。二十メートルを掛けて、二百五十三点零立方メートルです。二つを足すと、合計は五百三十四点零立方メートルになります。二区間の結果を足すときは、足し忘れた区間がないか、測点の並びを指でたどると安心です。",
+      "caption": "次の区間の計算",
+      "visual": {
+        "kind": "points",
+        "heading": "第2区間",
+        "items": [
+          "15.7と9.6",
+          "平均12.65",
+          "土量253.0"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-check",
+      "start": 757.9,
+      "end": 781.7,
+      "narration": "検算は、別の道を通ります。両端の断面積を半分にし、中の断面積は丸ごと足して、距離を掛けます。六点二と十五点七と四点八で二十六点七、二十倍して五百三十四。一致しました。この方法が使えるのは、距離がすべて同じときです。区間の長さがそろわないときは、区間ごとに求め直して比べます。",
+      "caption": "別の式で同じ答えか確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "検算の式",
+        "items": [
+          "6.2＋15.7＋4.8＝26.7",
+          "26.7×20＝534",
+          "距離が同じとき"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-range",
+      "start": 781.7,
+      "end": 809.5,
+      "narration": "もう一つ、大きさの見当もつけます。二つの区間を合わせた長さは四十メートルです。全部が一番小さい九点六なら三百八十四、一番大きい十五点七なら六百二十八。合計はその間に入っています。大きく外れたら、入力や単位を疑います。この見当は細かな誤りを見つける道具ではありません。桁や単位の大きな取り違えを早く捕まえるためのものです。",
+      "caption": "桁の見当もつける",
+      "visual": {
+        "kind": "points",
+        "heading": "大きさの確認",
+        "items": [
+          "9.6×40＝384",
+          "15.7×40＝628",
+          "534はこの間"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-source",
+      "start": 809.5,
+      "end": 832.4,
+      "narration": "式が合っても、元の値が違えば答えは違います。断面積が横断図の記入と一致するか、測点を取り違えていないかを見ます。曲線の区間は、どこの距離を使ったかも見てください。道路の掘削は中心線の距離が標準です。河川の堤防などは基準にする線が違うので、要領の該当箇所を開きます。",
+      "caption": "断面積は横断図と照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "入力の元を確かめる",
+        "items": [
+          "横断図の値",
+          "測点の取り違え",
+          "距離の扱い"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-jump",
+      "start": 832.4,
+      "end": 855.7,
+      "narration": "断面積が急に変わる区間では、途中の断面を足すかが問題になります。国の要領に、何割変われば足すという線は見当たりません。設計図書を開き、必要なら設計者に意図を聞きます。設計図書で確かめられた断面は採り、確かめられないまま数字だけが動くなら、受け入れる前に確認を求めます。",
+      "caption": "断面を足すかは設計図書で",
+      "visual": {
+        "kind": "points",
+        "heading": "急に変わる区間",
+        "items": [
+          "割合の基準はない",
+          "設計図書で確認",
+          "意図を聞く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-cut",
+      "start": 855.7,
+      "end": 878.1,
+      "narration": "切土と盛土は、別々に集計します。横断構造物がある箇所は、盛土量から引く行があることもあります。要領の条件に合うかを、計算書の注記と構造図に照らしてください。混ぜて一つの合計にすると、どちらがいくら動いたのか分からなくなり、後の単価や運搬の計算にも影響します。",
+      "caption": "切土と盛土は分けて数える",
+      "visual": {
+        "kind": "points",
+        "heading": "取り違えを防ぐ",
+        "items": [
+          "切土と盛土",
+          "別々に集計",
+          "控除の行も"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c03-wrap",
+      "start": 878.1,
+      "end": 897.2,
+      "narration": "第3章の締めです。土量は数位をそろえて区間ごとに計算し、別の式で比べ、元の図と照らします。次は、数量に当てる単価の話に移ります。計算そのものは難しくありません。丁寧さが問われるのは、入力する値と、その出どころのほうです。",
+      "caption": "二つの道で同じ答えに",
+      "visual": {
+        "kind": "points",
+        "heading": "第3章の要点",
+        "items": [
+          "数位をそろえる",
+          "別の式で検算",
+          "元の図と照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 897.2,
+      "end": 907.0,
+      "narration": "第4章は、単価です。どこから探すのかと、いつの単価なのかを分けて見ます。単価は、費用の大きさを直接動かす値です。",
+      "caption": "第4章 単価の決め方と時点",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 単価",
+        "items": [
+          "探す順番",
+          "いつの単価か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-basic",
+      "start": 907.0,
+      "end": 930.8,
+      "narration": "設計書に載る単位あたりの価格を、設計単価と呼びます。国の要領は、材料の価格を原則として入札時の市場価格とし、買入れの価格や費用、現場までの運賃を合わせて決めるとしています。だから、同じ材料でも、調べた時点や運ぶ場所が違えば、値が違うことがあります。条件ごと記録してください。",
+      "caption": "設計単価は市場の価格から",
+      "visual": {
+        "kind": "points",
+        "heading": "設計単価とは",
+        "items": [
+          "入札時の市場価格",
+          "買入れの費用",
+          "現場までの運賃"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-order",
+      "start": 930.8,
+      "end": 951.8,
+      "narration": "国の運用では、まず担当の地方整備局などが定めた単価、次に物価資料の実勢価格、次に定期の特別調査を当たります。それでも無いときに、臨時の特別調査か見積りです。下の段へ進むほど、理由の記録が大事になります。どの段で見つけたのかを、資料名と一緒に控えます。",
+      "caption": "探す順は上から",
+      "visual": {
+        "kind": "points",
+        "heading": "国の運用の順番",
+        "items": [
+          "設定単価",
+          "物価資料",
+          "特別調査",
+          "見積り"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-public",
+      "start": 951.8,
+      "end": 975.9,
+      "narration": "メーカーの希望販売価格のような公表価格は、実際の取引の価格と違うことがあります。そのまま積算に入れず、割引率の表示があれば反映するなど、実勢に近づける扱いにします。割引の表示がない場合の扱いは、手元の基準を開くか、担当の上司に相談してください。独断で率を決めないことが大切です。",
+      "caption": "公表価格はそのまま使わない",
+      "visual": {
+        "kind": "points",
+        "heading": "公表価格の扱い",
+        "items": [
+          "希望の売値",
+          "実勢と違う",
+          "割引を反映"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-limit",
+      "start": 975.9,
+      "end": 1001.6,
+      "narration": "国の例には、金額の線があります。材料の単価に、その工事で使う数量を掛けた額が、百万円未満で、しかも単価が十万円未満なら、見積りで決められます。自治体の線は違うことがあるので、手元の要領で見ます。線を超える場合は、特別な調査で決める側に入ります。数量が増えると調達額も増えるので、途中で見直します。",
+      "caption": "見積りで済むかは金額で",
+      "visual": {
+        "kind": "points",
+        "heading": "国の例の金額の線",
+        "items": [
+          "調達100万円未満",
+          "単価10万円未満",
+          "自治体は別"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-cond",
+      "start": 1001.6,
+      "end": 1024.4,
+      "narration": "見積りを頼むときは、形や寸法、品質、規格、数量、納入場所、有効期限を、全社に同じ内容で示します。条件が違う見積りを並べて平均しても、比べたことにはなりません。返ってきた価格が、実際の取引の価格として妥当かも見ます。三社の数字がそろっただけで安心しないでください。",
+      "caption": "見積りは条件をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "依頼の条件",
+        "items": [
+          "形状と規格",
+          "数量と場所",
+          "有効期限"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-three",
+      "start": 1024.4,
+      "end": 1048.4,
+      "narration": "国の土木の運用では、見積りは原則三社以上から取り、異常な値を除いた平均の価格を採ります。見積書が多いときは、最も多い価格を採る扱いです。営繕など別の基準は、方法が違います。どの方法で値を出したのかを書いておかないと、後から計算し直したときに、数字が合わなくなることがあります。",
+      "caption": "三社以上で異常値を除く",
+      "visual": {
+        "kind": "points",
+        "heading": "国の土木の運用",
+        "items": [
+          "原則3社以上",
+          "異常値を除く",
+          "平均か最頻"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c04-outlier",
+      "start": 1048.4,
+      "end": 1071.3,
+      "narration": "一社だけ高いときも、すぐには外しません。運搬費や別の規格が入っていないか、内訳を見て、必要なら聞き取ります。外すときは、高いからではなく、確かめた事実を理由に書きます。反対に、安すぎる一社にも同じ目を向けます。条件の読み違いや抜けがないかを確かめてから判断します。",
+      "caption": "高い一社は理由を聞く",
+      "visual": {
+        "kind": "points",
+        "heading": "外れた見積り",
+        "items": [
+          "内訳を見る",
+          "根拠を求める",
+          "理由を書く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/quotation-based-price-record/article.mdx"
+    },
+    {
+      "sceneId": "c04-record",
+      "start": 1071.3,
+      "end": 1103.9,
+      "narration": "見積書の写しは、相手が何と言ったかの記録です。なぜ採ったかは、書かない限り残りません。依頼の条件、社数と日付、外した値と理由、採用値の出し方、確認に使った資料を残します。会計検査院の報告では、防衛省の見積りの方式について、当時、見積りを保存しただけで妥当性を確かめた根拠資料が残っておらず、検証できないと指摘され、改善の処置が取られました。自治体の見積りとは型が違う事例です。",
+      "caption": "採否の理由を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "記録に書くこと",
+        "items": [
+          "依頼条件",
+          "外した理由",
+          "採用の方法"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/quotation-based-price-record/article.mdx"
+    },
+    {
+      "sceneId": "c04-month",
+      "start": 1103.9,
+      "end": 1127.0,
+      "narration": "次は時点です。資材単価を、どの月の物価資料から取るかは、団体の基準で違います。工事を起こす決裁、いわゆる執行伺いの月を使う例も、公告の月を使う例もあるので、自分の団体の基準日を開いて見てください。執行伺いから公告まで何か月も空けば、使う月の号が変わることがあります。",
+      "caption": "単価の月は団体の基準で",
+      "visual": {
+        "kind": "points",
+        "heading": "いつの単価か",
+        "items": [
+          "執行伺いの月",
+          "公告の月",
+          "基準で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "sceneId": "c04-guide",
+      "start": 1127.0,
+      "end": 1150.1,
+      "narration": "国の運用の指針は、可能な限り最新の労務単価と、入札月の資材や機材の実勢価格を反映する方向を示しています。離れていそうなら、見積りなどと比べて妥当性を見ます。可能な限りという言葉は、必ず入札月の値という意味ではありません。だから団体の基準と、使った月の説明が要ります。",
+      "caption": "入札の月の実勢を意識する",
+      "visual": {
+        "kind": "points",
+        "heading": "国の指針の方向",
+        "items": [
+          "最新の労務単価",
+          "入札月の実勢",
+          "可能な限り"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "sceneId": "c04-labor",
+      "start": 1150.1,
+      "end": 1180.0,
+      "narration": "公共工事設計労務単価は、新しい値と適用日が公表されます。ある改定のときの国の通知は、新単価の適用日以降に契約する工事を旧単価で積算していた場合、新単価にもとづく請負代金額へ変更するとしています。改定のたびに、その年の通知を開いてください。既に契約した工事にも、条項や協議の申し出で対応する扱いがあります。契約日が適用日の前か後かを、まず見ます。",
+      "caption": "労務単価は適用日で切り替わる",
+      "visual": {
+        "kind": "points",
+        "heading": "労務単価の切替え",
+        "items": [
+          "適用日を確認",
+          "契約日の前後",
+          "特例の定め"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "sceneId": "c04-timeline",
+      "start": 1180.0,
+      "end": 1202.1,
+      "narration": "説明の道具として、積算した日、単価の月、公告、入札、契約の日付を、一本の線に並べます。どの日を基準にその月を選んだかを一行添えると、後で聞かれても答えられます。表にする必要はありません。日付を順に書き並べるだけでも、間が空きすぎている所が目で分かります。",
+      "caption": "日付を一本の線に並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "説明の道具",
+        "items": [
+          "積算日と単価の月",
+          "公告と入札",
+          "契約日"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "sceneId": "c04-again",
+      "start": 1202.1,
+      "end": 1226.2,
+      "narration": "入札が不調になって出し直すときは、日程を急ぎがちです。単価を前回のままにしていないかを、必ず見ます。前回の積算日と次の公告日の間隔を見て、見直すか、そのまま使う理由を残します。入札で落札者が出なかったときは、なぜだったのかを考える機会でもあります。価格と条件の両方を見直します。",
+      "caption": "再入札は単価を見直す",
+      "visual": {
+        "kind": "points",
+        "heading": "不調の後",
+        "items": [
+          "日程を急がない",
+          "単価の点検",
+          "理由の記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "sceneId": "c04-wrap",
+      "start": 1226.2,
+      "end": 1247.9,
+      "narration": "要点はこうです。単価は決められた順で探し、見積りなら条件と採否の理由を残し、どの月の値かを日付で説明する。順番、採否の理由、適用の月。この三つがそろえば、単価について聞かれても、資料を開きながら落ち着いて説明できます。続いて、量を表す歩掛に進みます。",
+      "caption": "順番と日付で説明する",
+      "visual": {
+        "kind": "points",
+        "heading": "第4章の要点",
+        "items": [
+          "上から探す",
+          "条件と理由",
+          "適用の日付"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1247.9,
+      "end": 1256.4,
+      "narration": "第5章は、歩掛と、標準の歩掛に当てはまらないときの進め方です。単価と組になる、もう一つの材料です。",
+      "caption": "第5章 歩掛と見積り",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 歩掛",
+        "items": [
+          "標準の歩掛",
+          "無いときの対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-what",
+      "start": 1256.4,
+      "end": 1279.7,
+      "narration": "歩掛は、ある仕事を一単位こなすのに必要な、機械や労務、材料の量を表したものです。単価が値段なら、歩掛は量です。この二つを掛けて費用を作る、と覚えると混乱しません。例えば、一定の量を施工するのに何人の作業者と、どの機械が何時間かかるか。これを単位あたりにそろえた形です。",
+      "caption": "歩掛は量を表す",
+      "visual": {
+        "kind": "points",
+        "heading": "歩掛とは",
+        "items": [
+          "機械の量",
+          "労務の量",
+          "材料の量"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-std",
+      "start": 1279.7,
+      "end": 1303.3,
+      "narration": "国の運用では、歩掛は土木工事標準歩掛と物価資料によります。標準歩掛には閲覧に制限のある基準書もあり、自治体には独自の歩掛もあります。どの基準を当てたかを書いておきます。基準の名前と版を控えておけば、後から同じ所を開いて照らせます。自団体の基準があれば、そちらを先に見ます。",
+      "caption": "まず標準の歩掛を使う",
+      "visual": {
+        "kind": "points",
+        "heading": "決め方の出発点",
+        "items": [
+          "土木工事標準歩掛",
+          "物価資料",
+          "手元の基準"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-fit",
+      "start": 1303.3,
+      "end": 1328.0,
+      "narration": "標準の値は、多くの現場の調査にもとづくものです。狭い場所や時間の制約など、条件が違うと合わないことがあります。違いを感じたら、どこが合わないのかを言葉にし、現場の写真や図面を添えて相談してください。標準を使えないと決めたときは、理由を根拠資料に残します。自分の感覚で数字を変えません。",
+      "caption": "現場に合うかを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "条件との照合",
+        "items": [
+          "施工の方法",
+          "現場の制約",
+          "上司と相談"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c05-none",
+      "start": 1328.0,
+      "end": 1350.4,
+      "narration": "標準に無い工種は、特別な調査か見積りで歩掛を決めます。見積りは原則三社以上から取り、平均か最も多い歩掛を採る扱いです。なぜ標準が使えないかを、先に書いておきます。依頼するときは、工事の条件を同じ内容で伝えます。条件が違えば、歩掛の差は条件の差かもしれません。",
+      "caption": "標準に無いときは調査か見積り",
+      "visual": {
+        "kind": "points",
+        "heading": "標準に無い場合",
+        "items": [
+          "特別調査",
+          "見積り",
+          "理由を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-change",
+      "start": 1350.4,
+      "end": 1374.9,
+      "narration": "標準の歩掛に無い工種を変更で積算するとき、国の運用は、施工者の見積りを取り、妥当性を確かめたうえで採る扱いです。当初の積算とは取り方が違うので、どちらの場面かを区別します。変更の場面では、当初の積算の根拠も開いて、何が変わったのかを項目ごとに比べると、説明が組み立てやすくなります。",
+      "caption": "標準に無い歩掛を変更積算するとき",
+      "visual": {
+        "kind": "points",
+        "heading": "変更で標準に無いとき",
+        "items": [
+          "施工者の見積り",
+          "妥当性の確認",
+          "採用"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-ratio",
+      "start": 1374.9,
+      "end": 1397.7,
+      "narration": "見積りの額に、庁内の慣例の率を根拠なく掛けて下げることは、避けます。国の通知は、妥当性を確かめていない独自の乗率を使わないよう、地方公共団体に求めています。率を掛ける場合は、市場の実態や同じような工事の実績と比べるなど、妥当と判断した理由を記録に残してください。",
+      "caption": "根拠のない率で下げない",
+      "visual": {
+        "kind": "points",
+        "heading": "乗率の注意",
+        "items": [
+          "独自の率",
+          "確認していない",
+          "説明できない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/quotation-based-price-record/article.mdx"
+    },
+    {
+      "sceneId": "c05-labor",
+      "start": 1397.7,
+      "end": 1421.7,
+      "narration": "労務の費用には、公共工事設計労務単価を使います。職種と地域で値が違うので、全国の平均で計算しません。事業主が負担する必要経費は、この単価に含まれていないことにも注意します。単価が上がったことと、現場で働く人の賃金が上がることは、同じ話ではありません。言葉を分けて使いましょう。",
+      "caption": "労務単価と賃金は別の話",
+      "visual": {
+        "kind": "points",
+        "heading": "単価の意味",
+        "items": [
+          "職種と地域で違う",
+          "必要経費は別",
+          "平均で使わない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-special",
+      "start": 1421.7,
+      "end": 1450.7,
+      "narration": "公共工事の品質確保の法律は、予定価格が原因で入札者や落札者が出ず、もう一度入札する場合や、災害などで通常の積算では適正な予定価格の算定が難しい場合などに、見積りを使った積算を認めています。最初から見積りで、という意味ではありません。使った場合は、なぜ通常の積算では難しかったのか、見積りをどう取ったのかを、決裁の資料に残しておきます。",
+      "caption": "通常の積算が難しい場合",
+      "visual": {
+        "kind": "points",
+        "heading": "見積りで積算できる場面",
+        "items": [
+          "予定価格が原因の不調",
+          "災害などの事情",
+          "必要と認める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-memo",
+      "start": 1450.7,
+      "end": 1473.6,
+      "narration": "記録は長くなくて構いません。標準が使えない理由、当たった資料、見積りの取り方、採用した方法。この四つを一行ずつ残すと、決裁の後の質問にも落ち着いて答えられます。書くのは決めた直後がおすすめです。時間がたつと、なぜ外したのか、なぜ選んだのかが思い出しにくくなります。",
+      "caption": "理由の一行を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "根拠資料の書き方",
+        "items": [
+          "使えない理由",
+          "調べた資料",
+          "見積りの取り方",
+          "採用した方法"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c05-wrap",
+      "start": 1473.6,
+      "end": 1491.3,
+      "narration": "この章で押さえるのは、歩掛は量であること、標準を当てる理由と当てはまらない理由を言えることです。次は、これらを経費まで積み上げます。量の数字は見えにくいからこそ、出どころを書いておくことに意味があります。",
+      "caption": "量の根拠を言えるように",
+      "visual": {
+        "kind": "points",
+        "heading": "第5章の要点",
+        "items": [
+          "標準の適用",
+          "条件の確認",
+          "理由の記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1491.3,
+      "end": 1501.1,
+      "narration": "第6章は、直接工事費から経費を積み上げて、金額の骨組みを作る段です。この章は、費用を段ごとに積み上げていきます。",
+      "caption": "第6章 経費を積み上げる",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 経費",
+        "items": [
+          "直接工事費から",
+          "請負工事費へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-direct",
+      "start": 1501.1,
+      "end": 1523.2,
+      "narration": "直接工事費は、目的物を作るのに直接かかる費用で、材料費と労務費と直接経費で組みます。直接経費には、特許の使用料や水道や電気の料金、機械の費用などがあります。どの費用を直接工事費に入れたのかを把握しておくと、後の経費と重ねて積んでいないかを見比べられます。",
+      "caption": "直接工事費の中身",
+      "visual": {
+        "kind": "points",
+        "heading": "直接工事費",
+        "items": [
+          "材料費",
+          "労務費",
+          "直接経費"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-material",
+      "start": 1523.2,
+      "end": 1546.1,
+      "narration": "材料費は、図面から出る量そのままとは限りません。運搬中や施工中に失われる分を加えた数量に、設計単価を掛けます。どこで損失を見込んでいるかを、基準で見ます。余分を見込みすぎても、足りなすぎても困ります。標準の使用量と損失の扱いは、両方とも基準の表で確かめてください。",
+      "caption": "材料は損失も見込む",
+      "visual": {
+        "kind": "points",
+        "heading": "材料費の量",
+        "items": [
+          "標準の使用量",
+          "運搬の損失",
+          "施工中の損失"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-common",
+      "start": 1546.1,
+      "end": 1570.8,
+      "narration": "共通仮設費は、工事全体に共通する間接の費用です。運搬、準備、事業による損失を防ぐ施設、安全、役務、技術管理、営繕といった費目があります。直接工事費に入れた分と重ねないように見ます。目的物そのものを作る費用ではなく、工事を進めるために要る共通の費用、と考えると区別がつきやすくなります。",
+      "caption": "共通仮設費の費目",
+      "visual": {
+        "kind": "points",
+        "heading": "共通仮設費",
+        "items": [
+          "運搬と準備",
+          "安全と技術管理",
+          "営繕など"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-site",
+      "start": 1570.8,
+      "end": 1594.2,
+      "narration": "現場管理費は、現場を管理するための費用です。労務の管理や安全訓練、税金や公の負担金、保険料などが並びます。受注者の現場事務所で動いている仕事を思い浮かべると分かりやすいです。名前が似た費目があるので、共通仮設費とどちらに入るのかは、要領の定義を開いてから積んでください。",
+      "caption": "現場管理費の費目",
+      "visual": {
+        "kind": "points",
+        "heading": "現場管理費",
+        "items": [
+          "労務の管理",
+          "安全の訓練",
+          "保険と税"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-sum",
+      "start": 1594.2,
+      "end": 1614.9,
+      "narration": "直接工事費に、間接工事費、つまり共通仮設費と現場管理費を足すと、工事原価になります。この二段までが、工事の現場にかかわる費用のまとまりです。この段で金額の大きさを一度見て、不自然に偏っている所がないかを見ておくと、後の確認が楽になります。",
+      "caption": "工事原価までの二段",
+      "visual": {
+        "kind": "points",
+        "heading": "積み上げの式",
+        "items": [
+          "直接工事費",
+          "間接工事費",
+          "工事原価"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-general",
+      "start": 1614.9,
+      "end": 1637.0,
+      "narration": "工事原価に一般管理費等を足すと、工事価格です。そこに消費税等相当額を加えて、請負工事費になります。一般管理費等は、会社を続けて運営する費用と、利益に当たる部分です。段の名前を順に言えると、受注者や上司との会話で、どの段の金額を話しているのかがそろいます。",
+      "caption": "一般管理費等を足して価格に",
+      "visual": {
+        "kind": "points",
+        "heading": "上の段",
+        "items": [
+          "一般管理費等",
+          "工事価格",
+          "税を加える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-rate",
+      "start": 1637.0,
+      "end": 1660.6,
+      "narration": "一般管理費等は、工事原価に率を掛けて出します。国の運用では、率は工事原価の額で決まり、規模が大きいほど低くなります。率の表と式は年度の版で変わるので、写し方に注意します。同じ式でも、原価の額を入れ違えると率がずれます。どの金額を原価として使ったのかを控えておいてください。",
+      "caption": "率は原価の大きさで決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "一般管理費等の率",
+        "items": [
+          "原価が大きいほど低い",
+          "表と式",
+          "年度の版"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-advance",
+      "start": 1660.6,
+      "end": 1682.7,
+      "narration": "見落としやすいのが前払金の割合です。国の運用では、割合が三十五パーセント以下の場合、率に補正の係数を掛けます。前払金の保証がない工事は、この補正の対象外です。契約の条件に書かれた前払金の割合と、積算で使った割合が一致しているかを、起案の段階で見比べます。",
+      "caption": "前払金の割合で補正",
+      "visual": {
+        "kind": "points",
+        "heading": "率の補正",
+        "items": [
+          "前払金の支出割合",
+          "低いと補正",
+          "保証なしは対象外"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-field",
+      "start": 1682.7,
+      "end": 1706.0,
+      "narration": "設計書の率で計算した欄は、中身を知らずに通り過ぎがちです。どの費目に何が含まれるかを一度読むと、受注者から、この費用は入っていますか、と聞かれたときに答えられます。受注者の側も、見積りの段階で同じ費目を読んでいます。定義をそろえておくと、協議が食い違いにくくなります。",
+      "caption": "率計算の欄は定義を読む",
+      "visual": {
+        "kind": "points",
+        "heading": "設計書の率の欄",
+        "items": [
+          "何が含まれるか",
+          "二重に積まない",
+          "聞かれたら答える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-road",
+      "start": 1706.0,
+      "end": 1730.5,
+      "narration": "運営者は、複数の工事が共用する仮設の進入路を、先に出す工事の当初の契約に入れ、受注者に負担を押しつけないように計上しました。一社で調整できない条件は、発注者が整える考え方です。皆さんの工事でも、誰かがやってくれると思っている条件がないか、当初の図書と費用の両方を開いてみてください。",
+      "caption": "共用する仮設は当初の契約に",
+      "visual": {
+        "kind": "points",
+        "heading": "条件を費用に入れる",
+        "items": [
+          "共用の進入路",
+          "先の工事に計上",
+          "受注者に押しつけない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-check",
+      "start": 1730.5,
+      "end": 1754.6,
+      "narration": "そこから使える見方があります。仮設、交通の誘導、搬出入の道、作業できる時間帯といった条件が、設計図書と積算の両方に出てくるかを見ます。片方だけなら、担当に理由を聞きます。条件が現場だけで決まり、書類に残っていないと、後の協議の出発点があいまいになります。早い段階で書き足します。",
+      "caption": "入れたつもりを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "条件の確認",
+        "items": [
+          "仮設と安全",
+          "時間の制約",
+          "搬出入の道"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c06-lower",
+      "start": 1754.6,
+      "end": 1777.5,
+      "narration": "入札の下限側には、低すぎる金額の入札を調べる調査基準価格と、下回ると失格になる最低制限価格の仕組みがあります。国の指針は、入札前には公表しないものとしています。下限の基準は団体ごとに違い、計算の仕組みも変わります。この動画では、入札前の金額を推し量る話はしません。",
+      "caption": "低い札には調査の仕組み",
+      "visual": {
+        "kind": "points",
+        "heading": "下限の考え方",
+        "items": [
+          "調査基準価格",
+          "最低制限価格",
+          "入札前は非公表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c06-wrap",
+      "start": 1777.5,
+      "end": 1798.3,
+      "narration": "章のまとめです。直接工事費と間接の経費で工事原価、そこに一般管理費等を足して工事価格、税を足して請負工事費。この金額を土台に、取引の実例価格や工事の条件から妥当かを考え、決裁を経て予定価格が定まります。次は、システムに入れる前後の確認です。",
+      "caption": "積み上げの骨組みを言える",
+      "visual": {
+        "kind": "points",
+        "heading": "第6章の要点",
+        "items": [
+          "直接と間接",
+          "原価と価格",
+          "率は版で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1798.3,
+      "end": 1806.8,
+      "narration": "第7章は、積算システムに入れる前と、金額が出た後に見ることです。合計が出たあとも、仕事は続きます。",
+      "caption": "第7章 システムの前と後",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 照合",
+        "items": [
+          "入力の前",
+          "出力の後"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-exp",
+      "start": 1806.8,
+      "end": 1831.5,
+      "narration": "運営者は発注者の側で、積算システムの運用を担当し、発注のデータの分析もしました。皆さんに勧めたいやり方は一つです。画面に合計が出ることと、入力が図書と合っていることは、別に見ます。入力する人の目と、照らす人の目は、できれば分けます。一人で作業するときは、時間を置いて見直してください。",
+      "caption": "合計と正しさは別",
+      "visual": {
+        "kind": "points",
+        "heading": "システムを扱う目",
+        "items": [
+          "運用の担当",
+          "データの分析",
+          "入力を疑う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-before",
+      "start": 1831.5,
+      "end": 1855.1,
+      "narration": "入力の前に、数量計算書の合計が、数量総括表の数字と一致するかを見ます。続いて、総括表の規格と図面の規格を比べます。元がずれたまま入れると、計算が正しくても金額が違います。元の段階で食い違いを見つければ、直すのは一か所で済みます。入力した後では、直す場所が何倍にも増えます。",
+      "caption": "入力前に元をそろえる",
+      "visual": {
+        "kind": "points",
+        "heading": "入れる前",
+        "items": [
+          "数量計算書",
+          "数量総括表",
+          "図面の規格"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-year",
+      "start": 1855.1,
+      "end": 1877.7,
+      "narration": "次に、システムで選ぶ設定です。適用する基準の年度、単価の地区と月、工種の区分が、工事の条件と合っているかを見ます。設定は一か所の選び違いが、多くの行に及びます。過去の工事を複写して作った場合は、前の工事の設定が残っていないかを、必ず一つずつ開いて見てください。",
+      "caption": "基準の版と地区を選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "設定の確認",
+        "items": [
+          "適用の年度",
+          "単価の地区",
+          "工種の区分"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-input",
+      "start": 1877.7,
+      "end": 1900.1,
+      "narration": "入力後は、設計書の項目が、数量総括表の工種や細別と対応しているかを、一行ずつ照らします。単位の違い、行の抜け、同じ費用を二か所に積んでいないかを見ます。大きな行から順に照らすと効率的です。単位が立方メートルか平方メートルかの違いは、特に目を止めて確かめます。",
+      "caption": "項目と行の対応を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "入力の照合",
+        "items": [
+          "工種と細別",
+          "単位の違い",
+          "抜けと重複"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-rate",
+      "start": 1900.1,
+      "end": 1924.6,
+      "narration": "金額が出たら、率で計算した欄を見ます。工事原価がいくらで、どの版の率を使い、前払金の補正がかかっているか。一か所は手で計算して、画面の値と比べます。手計算は全部やり直す必要はありません。比べるのは桁だけでなく、率の値そのものです。版や補正の取り違えは、桁が合っていても残るからです。",
+      "caption": "率の欄を手で追う",
+      "visual": {
+        "kind": "points",
+        "heading": "出力の確認",
+        "items": [
+          "原価の段階",
+          "率の版",
+          "補正の有無"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-compare",
+      "start": 1924.6,
+      "end": 1949.1,
+      "narration": "似た条件の工事と、単位あたりの金額を比べるのも有効です。差があること自体は誤りではありません。工種の違いや施工条件の違いで説明できるかを比べ、説明できない差は元に戻って調べます。比べる相手も、同じ年度の単価とは限りません。時点の違いを差し引いて考え、それでも残る差を調べてください。",
+      "caption": "似た工事と比べて違和感を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "見直しの目",
+        "items": [
+          "単位あたりの額",
+          "似た工事との差",
+          "理由を探す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-change",
+      "start": 1949.1,
+      "end": 1971.2,
+      "narration": "途中で数量を直すときは、数量総括表と積算の入力を同時に直し、図面の注記も見ます。片方だけ直すと、次の人には、どちらが正しいのか分からなくなります。変更のたびに同じ手順を踏むと決めておけば、忙しいときでも抜けが減ります。手順を一枚の紙にしておくのも手です。",
+      "caption": "直すときは同時に直す",
+      "visual": {
+        "kind": "points",
+        "heading": "修正の手順",
+        "items": [
+          "総括表",
+          "積算の入力",
+          "図面の注記"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-doc",
+      "start": 1971.2,
+      "end": 1994.1,
+      "narration": "国の共通仕様書では、土木工事の設計図書に、工事数量総括表が含まれます。受注者にとっても契約の根拠です。特記仕様書や図面との違いは、受注者が監督職員へ確認する定めがあります。だから、数量総括表の一行の誤りは、庁内の計算違いでは済まず、契約の内容の食い違いになります。",
+      "caption": "総括表は契約の根拠",
+      "visual": {
+        "kind": "points",
+        "heading": "数量総括表の重み",
+        "items": [
+          "設計図書に含む",
+          "受注者も見る",
+          "食い違いは確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+    },
+    {
+      "sceneId": "c07-history",
+      "start": 1994.1,
+      "end": 2015.3,
+      "narration": "最後に、どの版の基準で、いつ入力し、何を変えたかを残します。日が経ってから同じ計算を追うとき、この記録がなければ、同じ数字に戻れないことがあります。ファイル名に日付と版を入れる、変更理由を一行添える、といった小さな工夫で、後の自分が助かります。",
+      "caption": "版の記録を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "いつの状態か",
+        "items": [
+          "入力の日",
+          "基準の版",
+          "変えた理由"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c07-wrap",
+      "start": 2015.3,
+      "end": 2033.5,
+      "narration": "この章で大事なのは、入力の前に元の資料をそろえ、後で設定と対応と率を見直すことです。次は、決裁の前に設計書を確認する順番に移ります。システムは計算を速くしてくれますが、条件を選んで見直すのは、使う人の仕事です。",
+      "caption": "前と後で二回照らす",
+      "visual": {
+        "kind": "points",
+        "heading": "第7章の要点",
+        "items": [
+          "元をそろえる",
+          "設定を確認",
+          "出力を手で追う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 2033.5,
+      "end": 2043.3,
+      "narration": "第8章は、決裁の前に設計書を確認する順番です。大きいところから絞ります。順番を決めておけば、見落としが減ります。",
+      "caption": "第8章 設計書を見る順番",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 確認の順",
+        "items": [
+          "大きな段から",
+          "細かい行へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-order",
+      "start": 2043.3,
+      "end": 2064.1,
+      "narration": "順番は、金額の構成、単価、歩掛、率、数量、そして図書との照合です。最初に大きな段の積み方を見て、後から行の細部へ降りると、戻る回数が少なくなります。時間がないときほど、この順で上から見てください。上の段の誤りは、下の行を直しても消えません。",
+      "caption": "六つの段で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "確認の順番",
+        "items": [
+          "構成と単価",
+          "歩掛と率",
+          "数量と照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-compose",
+      "start": 2064.1,
+      "end": 2085.6,
+      "narration": "一つ目は、直接工事費から請負工事費までが要領の構成どおりか。二つ目は、単価が決められた順の上から選ばれているか。見積りなら、三社以上かと条件がそろうかを見ます。この二つで段の名前と金額が説明できれば、大きな骨組みは押さえられたと考えてよいでしょう。",
+      "caption": "まず構成の段を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "一段目と二段目",
+        "items": [
+          "直接工事費",
+          "経費の段",
+          "単価の出どころ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-rate",
+      "start": 2085.6,
+      "end": 2107.3,
+      "narration": "三つ目は歩掛。標準を使っているか、使えないなら理由の記録があるか。四つ目は率。一般管理費等の率などが積算した年度の版か、前払金の補正が合っているかです。版の違いは、合計を見ても気づきにくい所です。表紙や条件の欄の記載と、実際の設定を見比べてください。",
+      "caption": "歩掛と率を版で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "三段目と四段目",
+        "items": [
+          "標準歩掛",
+          "使えない理由",
+          "率の年度"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-quantity",
+      "start": 2107.3,
+      "end": 2126.6,
+      "narration": "五つ目は数量。丸めの位と順番、コンピューターの出力の見直し。六つ目は照合で、数量総括表と図面、システムの数量が一致するかを照らします。数量で食い違いが出たら、数量の元の図面まで戻ります。合計の側だけを合わせてはいけません。",
+      "caption": "数量と図書を突き合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "五段目と六段目",
+        "items": [
+          "丸めの位",
+          "CADの確認",
+          "図面と総括表"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c08-note",
+      "start": 2126.6,
+      "end": 2152.0,
+      "narration": "照合では、入札のときの質問回答書も開きます。国の標準の約款、つまり工事の契約条件の決まりでは、質問回答書は設計図書の一部です。回答の数値や条件が、図面や総括表、特記仕様書と食い違わないかを点検します。自分の団体の契約書も開いてください。回答を一行ずつ書き出して、該当する箇所と並べていきます。",
+      "caption": "質問回答も設計図書",
+      "visual": {
+        "kind": "points",
+        "heading": "質問回答書の照合",
+        "items": [
+          "質問回答書",
+          "数量総括表",
+          "図面と照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-fix",
+      "start": 2152.0,
+      "end": 2176.7,
+      "narration": "食い違いがあると、約款では、受注者が監督員に通知して確認を求め、調査の結果を受けて、訂正が必要なら発注者が直します。どれを正すかは、積算の元の資料で判断します。発注者は、元の設計の意図と積算の根拠に照らして、どの書類を直すかを選ぶ立場にいます。急いで片方を正しいと決めないでください。",
+      "caption": "直すのは発注者の側",
+      "visual": {
+        "kind": "points",
+        "heading": "食い違いの扱い",
+        "items": [
+          "受注者の確認請求",
+          "監督員の調査",
+          "図書の訂正"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+    },
+    {
+      "sceneId": "c08-mind",
+      "start": 2176.7,
+      "end": 2200.3,
+      "narration": "建設会社の若手は、金額を推し量ろうとするより、設計図書の数量と条件の書き方を読んでください。分からない点は、入札前の質問の機会で尋ねると、後の協議が整理しやすくなります。発注者の側も、質問を受けることを、設計書の弱い所を知る手がかりだと受け止めると、次の発注に活かせます。",
+      "caption": "受注者が読む箇所",
+      "visual": {
+        "kind": "points",
+        "heading": "建設会社の目線",
+        "items": [
+          "数量の出どころ",
+          "条件の明示",
+          "質問の機会"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    },
+    {
+      "sceneId": "c08-wrap",
+      "start": 2200.3,
+      "end": 2215.3,
+      "narration": "確認は大きい段から順に降り、版と理由を見て、最後に図書と照らします。続いて、通しの問いで理解を試しましょう。順番を紙に書いて手元に置くと、次の設計書でも同じように使えます。",
+      "caption": "大きい段から降りる",
+      "visual": {
+        "kind": "points",
+        "heading": "第8章の要点",
+        "items": [
+          "構成から行へ",
+          "版と理由",
+          "照合で締める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 2215.3,
+      "end": 2224.2,
+      "narration": "第9章は通しの確認です。問いを聞いたら、少し考えてから答えを聞いてください。止めて考えても構いません。",
+      "caption": "第9章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 通しの確認",
+        "items": [
+          "問いと答え",
+          "次の行動"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-q1",
+      "start": 2224.2,
+      "end": 2238.8,
+      "narration": "一つ目。予定価格は、入札の場面でどう働くでしょう。少し考えてください。答えは、上限です。超える金額の入札は、落札者になれないのが原則で、仕様書や設計書をもとに定めます。",
+      "caption": "問い1 予定価格の働き",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "予定価格は",
+          "入札でどう働くか",
+          "考える"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c09-q2",
+      "start": 2238.8,
+      "end": 2259.6,
+      "narration": "二つ目。先ほどの架空の例で、合計が合っているかを見るには何をしますか。思い出してください。この例のように区間の距離がそろっていれば、両端を半分にして中を丸ごと足し、距離を掛ける別の式で確かめ、元の図と照合します。式が二通りで合っても、元の値が違えば答えは違う、という点も忘れないでください。",
+      "caption": "問い2 土量の検算",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "断面積と距離",
+          "平均と合計",
+          "別の式"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "sceneId": "c09-q3",
+      "start": 2259.6,
+      "end": 2285.1,
+      "narration": "三つ目。地方整備局などが定めた単価にも物価資料にも無い材料は、どう進めるでしょう。順番を言ってみてください。まず定期の特別調査を当たり、それでも無ければ、臨時の特別調査か見積りです。金額の線と、条件をそろえることを忘れないでください。見つけた段と、決めた理由を記録に残すところまでが、答えです。",
+      "caption": "問い3 単価が無いとき",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "地方整備局などの単価に無い",
+          "物価資料にも無い",
+          "次の順番は"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-q4",
+      "start": 2285.1,
+      "end": 2303.5,
+      "narration": "四つ目。直接工事費の次に何を足すと工事原価でしょう。一呼吸おいて。答えは共通仮設費と現場管理費です。その後に一般管理費等を足して工事価格、税を加えて請負工事費です。段の名前を声に出すと、記憶に残りやすくなります。",
+      "caption": "問い4 経費の積み順",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4",
+        "items": [
+          "直接工事費",
+          "工事原価",
+          "工事価格"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-q5",
+      "start": 2303.5,
+      "end": 2327.8,
+      "narration": "五つ目。設計表示の数位に満たない数量の差は、どう扱うでしょうか。考えてみてください。国の要領では、設計変更の対象にしない定めがあります。自分の団体の要領がどう定めているかは、使う版を開いて確かめてください。反対に、数位以上の差があるなら、原因を調べて、図書のどこを直すかを見ます。",
+      "caption": "問い5 数位に満たない差",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5",
+        "items": [
+          "小さな数量の差",
+          "設計表示の数位",
+          "要領で確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-q6",
+      "start": 2327.8,
+      "end": 2347.3,
+      "narration": "六つ目。質問回答書と図面の寸法が違っていたら、どちらが正しいのでしょう。実は、字面だけでは決まりません。優先順位の定めを開き、なければ約款の確認の手続きに進みます。どちらも設計図書だから、片方を勝手に選ばない。大事な点です。",
+      "caption": "問い6 回答と図面が違う",
+      "visual": {
+        "kind": "points",
+        "heading": "問い6",
+        "items": [
+          "質問回答書",
+          "契約図面",
+          "手順で直す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+    },
+    {
+      "sceneId": "c09-recap",
+      "start": 2347.3,
+      "end": 2365.9,
+      "narration": "流れをひと息で言います。図面から数量を拾い、単価と歩掛を当てて直接工事費を作り、経費を積んで総額にし、根拠を見直して予定価格にします。どの段でも、数字の出どころと理由を言えるようにする。それがこの動画の中心でした。",
+      "caption": "流れを一息で言い直す",
+      "visual": {
+        "kind": "points",
+        "heading": "全体の言い直し",
+        "items": [
+          "数量と単価",
+          "歩掛と経費",
+          "予定価格"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "c09-action",
+      "start": 2365.9,
+      "end": 2386.7,
+      "narration": "次の行動は一つです。手元の設計書から行を一つ選び、数量を図面まで、単価を出どころまで遡ってください。途中で言えなくなった所が、今日の調べものになります。一行を追い切れたら、次の行へ進みます。少しずつでも、根拠を言える範囲が広がっていきます。",
+      "caption": "次の行動は一行を遡る",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動一つ",
+        "items": [
+          "一行を選ぶ",
+          "図面まで遡る",
+          "単価の根拠"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 2386.7,
+      "end": 2399.4,
+      "narration": "構成、単価、歩掛、数量の見方は、サイトの記事に条文と国の資料へのリンク付きで整理しています。概要欄のリンクから、手元の要領と並べて読んでください。",
+      "caption": "積算の実務は概要欄の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "構成と単価",
+          "数量の確認",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-ichinen",
+  "exam": "civil-construction-1",
+  "title": "自治体の土木担当の1年｜予算・発注・出水・検査",
+  "audience": "土木の公務員を目指す人、配属されたばかりの人、発注者の都合を知りたい建設会社の人",
+  "pain": "予算・発注・現場・災害・検査が、いつどこで重なるのか分からず、後手に回る",
+  "promise": "予算・発注・現場・災害・検査が1年のどこで重なるかが分かり、先回りの準備ができる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx",
+    "campaign": "owner-ichinen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 29,
+    "titleCandidates": [
+      "自治体の土木担当の1年｜予算・発注・出水・検査",
+      "自治体の土木の1年｜予算要求・発注・出水期・完成検査の重なり",
+      "土木の公務員の1年間｜予算と発注と出水期と会計検査を暦で追う"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "3年度が同時に走る理由と、章ごとの戻り方"
+      },
+      {
+        "at": "0:53",
+        "title": "1年の全体の地図",
+        "body": "3つの年度と、月ごとの重なり"
+      },
+      {
+        "at": "2:26",
+        "title": "春：発注の見通しと引き継ぎ",
+        "body": "見通しの公表、平準化、最初の確認"
+      },
+      {
+        "at": "5:16",
+        "title": "梅雨から秋：出水期と災害",
+        "body": "河川工事の制約、点検、被災後の動き"
+      },
+      {
+        "at": "9:47",
+        "title": "夏から秋：決算・監査・会計検査",
+        "body": "成果の説明と、記録の残し方"
+      },
+      {
+        "at": "13:14",
+        "title": "秋から冬：来年度の予算",
+        "body": "要望の振り分け、財源、査定の日程"
+      },
+      {
+        "at": "17:01",
+        "title": "冬：除雪と年度末への工程",
+        "body": "雪への対応と、3月に向けた段取り"
+      },
+      {
+        "at": "18:47",
+        "title": "年度末：検査・支払・繰越し",
+        "body": "完成検査、支払い、年度の区分"
+      },
+      {
+        "at": "21:43",
+        "title": "1年を通して続く仕事",
+        "body": "点検と維持、許可と審査、地元への説明"
+      },
+      {
+        "at": "25:07",
+        "title": "一人で抱えないための工夫",
+        "body": "記録、分担、相談先"
+      },
+      {
+        "at": "27:33",
+        "title": "通しの確認と次の行動",
+        "body": "5つの問いで確かめる"
+      }
+    ],
+    "free": [
+      "1年の暦と3つの年度の重なり",
+      "季節ごとの仕事と理由",
+      "通しの確認の5つの問い"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "法令・約款・国の資料の版が変わっていないかを、元記事の更新で確かめる"
+    ]
+  }
+}

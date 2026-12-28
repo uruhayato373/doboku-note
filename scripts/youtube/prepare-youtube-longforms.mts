@@ -360,8 +360,8 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
   const credit = voicevoxCredit(artifact.rendered.speaker);
   const exam = examMeta(manifest.exam);
   const link = cta(manifest);
-  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定 と重なるため）
-  const heading = manifest.title.startsWith(`${exam.label} `) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
+  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定、【測量士補】測量士補｜計算問題 と重なるため）
+  const heading = [' ', '｜'].some((sep) => manifest.title.startsWith(`${exam.label}${sep}`)) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
   const title = `【${exam.label}】${heading}`;
   if (title.length > 100) throw new Error(`${manifest.packId}: YouTube title が100字超`);
   const description = buildYoutubeFunnelDescription({
@@ -375,8 +375,9 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
     hashtags: exam.hashtags,
   });
   const intentTags: Record<string, string[]> = {
-    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '答案の書き方'],
-    diagnosis: ['施工経験記述', '答案診断'], roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
+    // 区分は資格と題材をまたぐ（howto は計算・科目選び、diagnosis は診断士の劣化にも付く）。特定の題材の語を固定で付けない
+    'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '試験対策'],
+    roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
   };
   return {
     schemaVersion: 1,
