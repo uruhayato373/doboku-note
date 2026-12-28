@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-henkou-seisan/work/cover-pop.e5e2dc62.png",
+        "sha256": "e5e2dc62e93dc9adf098c727464580e60ef07e6886a5f81706c4ac24af6e1dc6",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "c96b572ed87b7dac0ae1446780bb24ad357e0b9622924caac88d6b10ed633f14"
+      }
     }
   }
 }

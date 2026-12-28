@@ -890,17 +890,22 @@
       "narration": "落とし穴は、鉄筋に沿うひびとさび汁を見て、ひびが原因だと取り違えることです。さびが先の型なら、ひびを塞いでも内部の塩分や腐食は残ります。かぶりと腐食の調査が必要です。ひび幅の限界値も、この型では判断の物差しになりにくいとされています。",
       "caption": "塞いでも内部の腐食は残る",
       "visual": {
-        "kind": "compare",
+        "kind": "sheet",
         "heading": "取り違え",
-        "ngLabel": "誤った見方",
-        "okLabel": "調べ直し",
+        "sheetTitle": "取り違え",
         "rows": [
           {
-            "label": "原因",
-            "ng": "ひびが原因",
-            "ok": "内部の腐食を調べる"
+            "label": "誤った見方",
+            "value": "ひびが原因"
+          },
+          {
+            "label": "調べ直し",
+            "value": "内部の腐食を調べる"
           }
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/concrete-diagnostician/textbook-variation/article.mdx"
     },
@@ -1717,8 +1722,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261227",
-    "coverRevision": "cover-pop-20261227",
+    "revision": "body-diagram-20261228",
+    "coverRevision": "cover-pop-20261228",
     "layout": "diagram-led"
   }
 }

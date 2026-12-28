@@ -396,37 +396,6 @@
 完了の条件: 1〜5 に回帰テストがあり npm run test が通る。6 は .claude/agents/ai-image-fidelity-auditor.md か動画の基準の文書に4つの型が書いてある。
 
 
-### [DN-1569] Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める
-タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-27] [期日:2027-01-05]
-
-長尺14本のうち4本は、Codex の画像生成の利用上限（2027-01-03 8:56 に解除）で止まっている。解除後に、下の原稿の修正を入れて画像を作り、保管（stock）まで進める。予約・承認はしない。
-
-状態（2026-12-27）
-- concrete-engineer/ce-haigou-tekeisan-tooshi: 画面確認で不合格（場面22 water-limit・場面63 total-check）。原稿の修正は未コミット（入れると完成動画が原稿より古くなり check-content-registry の R12 で止まる）。内容QAは修正後の原稿で PASS を記録済み。作る画像は3枚
-- concrete-diagnostician/cd-hibiware-mitame: 画面確認で不合格（場面48 c05-pitfall の矢印のラベル「原因」）。原稿の修正は未コミット（同じ理由）。作る画像は1枚、内容QAからやり直す
-- pe-first-stage/pe1-kiso-keisan-matome: 内容QAは PASS（原稿はコミット済み）。作る画像は3枚（c05-newton・c03-table・c03-end）
-- civil-construction-1/c1-kouzou-suiri-kiso: 内容QAは PASS。作る画像は1枚（c03-title）
-
-入れる修正（storyboard.json の該当場面）
-- ce-haigou water-limit の visual: {"kind":"sheet","heading":"水の量の見方","sheetTitle":"水の量の見方","rows":[{"label":"土木の上限の目安","value":"175kg程度"},{"label":"建築の上限の目安","value":"185kg程度"},{"label":"今回の条件","value":"165kg"}],"art":{"type":"sheet"}}
-- ce-haigou total-check の visual: {"kind":"sheet","heading":"前後の合計","sheetTitle":"前後の合計","rows":[{"label":"示方配合の合計","value":"2266kg"},{"label":"現場配合の合計","value":"2266kg"},{"label":"合わないとき","value":"引き忘れか足し忘れ"}],"art":{"type":"sheet"}}
-- ce-haigou q1-wait の items の2つ目を「割るか掛けるか」にする。q1-wait・q2-wait・q3-wait の場面に "thinkSec": 5 を足す（visual の外・sourceRef と同じ階層）
-- cd-hibiware c05-pitfall の visual: {"kind":"sheet","heading":"取り違え","sheetTitle":"取り違え","rows":[{"label":"誤った見方","value":"ひびが原因"},{"label":"調べ直し","value":"内部の腐食を調べる"}],"art":{"type":"sheet"}}
-
-手順
-1. worktree を作り、本体の .tmp/media・.tmp/video-render・.tmp/video-script の4本分を写す（生成済みの画像と監査の記録が入っている）
-2. 上の修正を入れる（ce-haigou の修正後の storyboard の控えは本体の .tmp/longform-14-pending/ にもある。無ければ上の値で入れる）
-3. Workflow video-factory を { stock: true, packs: 4本 } で流す。止まったら video-factory.md「角度・方位・断面の図」の段のとおり、図を表に変える
-4. 採用された表紙を drive-vault-sync の --verify --deep --cloud --commit で照合し、npm run video-factory -- commit --pack を4本
-5. PR（base develop）
-
-完了の条件: npm run stock に4本が保管で出る。npm run video-factory -- gate --pack <作品> --stock が4本とも ok。
-
-**観測（2026-12-27）**　pe1-kiso-keisan-matome が images-exhausted と出るのは、Codex の上限のエラーで生成の回数を使い切ったため（図の誤りではない）。解除後は npm run video-factory -- plan --pack pe-first-stage/pe1-kiso-keisan-matome --retry c05-newton,c03-table,c03-end で回数を戻してから流す。ce-haigou と c1-kouzou も同じ表示なら、未生成の場面を --retry で戻す
-
-**観測（2026-12-28）**　2026-12-28 運営者決定: 上限の解除後、同じ流れで話し手の立場の表記も4本そろえ、保管で止める（予約済み・公開済みは変えない）。(1) civil-construction-1/owner-shinro-hikaku: 場面 stance の語りの2文目を「運営者は、自治体の土木職として発注者の側で仕事をしてきました。建設会社や支援会社の勤務経験はありません。」、caption を「発注者の側の経験から、上下は決めない」、items の1つ目を「発注者の側で仕事」。場面 c02-title の語りの「話し手が以前いた立場の仕事です。」を「話し手が経験してきた立場の仕事です。」。script.md の同じ文と7行目の注記もそろえる。cover-design.json の authority を「発注者の目で解説」。(2) owner-zumen-yomikata: authority を「発注者の目で解説」。(3) c1-ichiji-doko-soumatome と c1-kouzou-suiri-kiso: authority を「総監が解説」。作り直す画像は最大6枚。(1)は内容QAから、ほかは表紙の生成からやり直し、gate --stock まで通す。原稿を先に直すと R12 で止まるので、解除の前には変えない
-
-**観測（2026-12-28）**　2026-12-28: 発注者の実務の長尺6本（civil-construction-1/owner-kensa-zenbu・owner-henkou-seisan・owner-sekisan-nagare・owner-saigai-satei・owner-shashin-dekigata・owner-ichinen）の台本ができた。内容QAは3周目で6本とも BLOCK 0。その後に軽い指摘の文を直したので採点は記録していない（工程の最初のQAで採点し直す）。上限の解除後は、画像待ちの4本と表記の直しを先に済ませてから、この6本を plan から進め、保管で止める。storyboard の imageDesign は plan の前に入れる。画像が多いので上限に注意し、尽きたら続きは解除後にする
 
 
 
@@ -461,6 +430,8 @@
 - 完了条件: 出すと決めた本の `cover.json` すべてに `adoptedImage` があり、採用した画像を目視した記録が残っている。
 
 起票の例外: 運営者が 2026-12-27 に起票を直接指示した
+
+**観測（2026-12-28）**　2026-12-28: 3〜4月に出す6冊（i-03・i-04・i-11・i-12・i-14・j-12）の表紙を作って採用し、private R2 と台帳へ登録した。文字と冊子の中身の数は親と独立の監査の2者で照合。KDP への入稿はしていない。残りは13冊で、分冊を続けるかの判断（DN-1392）を待つ。背景に『スランプ試験』『ポンプ車の打設』を指示すると描写を誤るので pop.scene に入れない
 
 
 ### [DN-1565] ツール 3 ページの note 導線を決め、audit-sns-landing-cta:ci を通す

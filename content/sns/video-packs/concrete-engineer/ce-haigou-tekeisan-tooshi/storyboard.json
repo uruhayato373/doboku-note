@@ -452,13 +452,26 @@
       "narration": "与えられた水の量も、感覚をつかんでおきます。単位水量の上限の目安は、土木の示方書で175キログラム程度、建築の仕様書で185キログラム程度です。今回の165キログラムは、土木の目安にも収まる値です。適用する基準は、問題文の指定を優先してください。",
       "caption": "単位水量165kgは土木の上限目安の内側",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "水の量の見方",
-        "items": [
-          "土木は175程度",
-          "建築は185程度",
-          "今回は165"
-        ]
+        "sheetTitle": "水の量の見方",
+        "rows": [
+          {
+            "label": "土木の上限の目安",
+            "value": "175kg程度"
+          },
+          {
+            "label": "建築の上限の目安",
+            "value": "185kg程度"
+          },
+          {
+            "label": "今回の条件",
+            "value": "165kg"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1403,22 +1416,26 @@
       "narration": "ここで、控えておいた合計を使います。146足す300足す718足す1102は、2266キログラム。示方配合の合計と同じです。水から引いた分が骨材に移っただけなので、同じになるはずです。合わなければ、引き忘れか足し忘れを疑います。",
       "caption": "補正しても合計は2266kgのまま",
       "visual": {
-        "kind": "compare",
+        "kind": "sheet",
         "heading": "前後の合計",
-        "ngLabel": "誤り",
-        "okLabel": "正しい",
+        "sheetTitle": "前後の合計",
         "rows": [
           {
-            "label": "示方配合",
-            "ng": "合計が減る",
-            "ok": "2266kg"
+            "label": "示方配合の合計",
+            "value": "2266kg"
           },
           {
-            "label": "現場配合",
-            "ng": "合計が増える",
-            "ok": "2266kg"
+            "label": "現場配合の合計",
+            "value": "2266kg"
+          },
+          {
+            "label": "合わないとき",
+            "value": "引き忘れか足し忘れ"
           }
-        ]
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
     },
@@ -1774,10 +1791,11 @@
         "heading": "考える時間",
         "items": [
           "小数へ直す",
-          "水を比で割る"
+          "割るか掛けるか"
         ]
       },
-      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx",
+      "thinkSec": 5
     },
     {
       "sceneId": "a1",
@@ -1837,7 +1855,8 @@
           "残りはどう出すか"
         ]
       },
-      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx",
+      "thinkSec": 5
     },
     {
       "sceneId": "a2",
@@ -1897,7 +1916,8 @@
           "水は減らすか"
         ]
       },
-      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx"
+      "sourceRef": "content/site/concrete-engineer/textbook-mix-design/article.mdx",
+      "thinkSec": 5
     },
     {
       "sceneId": "a3",
@@ -2001,8 +2021,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261227",
-    "coverRevision": "cover-pop-20261227",
+    "revision": "body-diagram-20261228",
+    "coverRevision": "cover-pop-20261228",
     "layout": "diagram-led"
   }
 }

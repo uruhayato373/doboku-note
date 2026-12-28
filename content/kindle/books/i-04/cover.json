@@ -1,5 +1,6 @@
 {
   "bookId": "i-04",
+  "adoptedImage": "content/kindle/books/i-04/pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-05.png",
   "accent": "#1E73C8",
   "kicker": "1級土木施工管理技士 第2次検定",
@@ -28,7 +29,7 @@
     ],
     "redBand": "頻出論点と解答の型",
     "navyBand": "穴埋め頻出語句つき",
-    "scene": "コンクリートの打設と品質の試験を行っている橋台の現場",
+    "scene": "鉄筋と型枠を組み終えた橋台の現場。型枠は斜めの支えで固定されている。手前の台には、円柱形のコンクリート供試体が整然と並んでいる。コンクリートの打設中の様子、スランプ試験、ポンプ車は描かない",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }
 }

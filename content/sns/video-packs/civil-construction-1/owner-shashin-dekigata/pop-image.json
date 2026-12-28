@@ -1,0 +1,2731 @@
+{
+  "revisions": {
+    "cover-pop-20261228": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『工事写真』『と出来形』を大きく配置。上部の黄色帯に小さく『発注者の経験で解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-cover.d7f239f8.png",
+          "sha256": "d7f239f88c5fc853456252cdf7f0f43579b52bc16fa6f7a4060c0ca7655a3e73"
+        },
+        "generatedAt": "2026-12-28T10:09:05.860Z"
+      },
+      "copy": {
+        "exam": "civil-construction-1",
+        "headline": [
+          "工事写真",
+          "と出来形"
+        ],
+        "authority": "発注者の経験で解説"
+      },
+      "output": {
+        "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/cover-pop.c61a0720.png",
+        "sha256": "c61a07207cdeb4746615660009121d63d0b3378761efb12db992c5ff1a8a902a",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "d7f239f88c5fc853456252cdf7f0f43579b52bc16fa6f7a4060c0ca7655a3e73"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-28T10:09:05.860Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "帯と見出しの文字が指示どおりで、顔と手の崩れが無く、ヘルメットの表記も正しい",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261228": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "intro-goal",
+          "inputSha256": "a4bbeac44fbf19d9bd67f73ff4791df1f5407ca24897b59d0cbc34e70a8642a3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画で分かること』。 図に入れる文字: 『撮り直せない写真』 『測る回数の数え方』 『規格値の近くの数字』。 この場面の説明（文字にしない）: この動画で分かるのは、撮り直せない写真、数え間違えやすい測定、規格値の近くの数字の扱いです。後半では、値が片側に寄ったときの調べ方、写真の番号の飛び、後の人が使える記録の残し方も扱います。写真と出来形を任された若手と、書類を確認する発注者の職員に向けて、章ごとに戻れる形で話します。数字は国の基準の例なので、手元の自治体の版と見比べてください。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-intro-goal.a8ad75de.png",
+              "sha256": "a8ad75de5129cd65a5fcdcd4ad19347b883b8db60c47ee21fb45746028ef2f76"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/intro-goal-diagram.0de3d802.png",
+            "sha256": "0de3d802f65d3d8173730d050f92f407ddfca00ae224ac3da05a6764073fd5c7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a8ad75de5129cd65a5fcdcd4ad19347b883b8db60c47ee21fb45746028ef2f76"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-myth",
+          "inputSha256": "8f53554c14d0585d6cbdde2c12fe3f227494f6f222495ef36aab5fe8c9b5d295",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『図表の読み方』。 左の列の見出し『思い違い』、右の列の見出し『見ること』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『数字』 左『枠内なら終了』 右『箇所の数と桁』、2行目 項目『写真』 左『あれば十分』 右『行と結べるか』。 この場面の説明（文字にしない）: 始める前に、思い違いを一つ外しておきます。図表の数字が全部枠の中なら終わり、という読み方です。測った箇所が足りているか、桁はどこでそろえたか、写真と表の一行が結べるかは、合否の欄だけでは分かりません。この三つの確かめ方を、順番に見ていきます。 前回の不合格の理由を直す: 誤りの例の列見出しである思い違いに黄色の下線が付いている。両方の列見出しとも下線や黄色の塗りを付けない。絵・アイコン・矢印は描かず、指示の文字だけの表にする。黄色の塗り・下線・きらめきは見出し以外に付けない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-intro-myth.b7a6eba9.png",
+              "sha256": "b7a6eba9490f760aff6faa1d310c2014b8b22b7fc18e8aec2ba46008cd9347ba"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/intro-myth-diagram.313fd497.png",
+            "sha256": "313fd497296bf93619cd7fde6f96bb9fdec93d186e53678929b78afb552c2589",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b7a6eba9490f760aff6faa1d310c2014b8b22b7fc18e8aec2ba46008cd9347ba"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の見出し・項目・値が指示と一字ずつ一致し、誤りの例の側に強調も絵も残っていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-title",
+          "inputSha256": "3cb65bfbc327f4dbe0f88849e94752ad42eecc91afc089590826bd316fb500b8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 役割の違い』。 図に入れる文字: 『出来形・品質・写真』。 この場面の説明（文字にしない）: 第1章は、出来形、品質、写真の役割の違いです。三つを混ぜると、足りない記録に気づきにくくなります。似た言葉に見えても、確かめる中身が違います。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-title.7275a603.png",
+              "sha256": "7275a6036798565d701c4ca9ab56aa84ab394686e5debec36744d7d6b03c7f0e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-title-diagram.15e242f7.png",
+            "sha256": "15e242f7bdc0770d3720c839ad684dc8b336919060a2fe8edef97b9226d8ca66",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7275a6036798565d701c4ca9ab56aa84ab394686e5debec36744d7d6b03c7f0e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-three",
+          "inputSha256": "2a359ed21ec47ca3ac93ab5a8598feca71d5e6cd5ac68cdb936deae0dba31229",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『施工管理の構成』。 図の表題『手段: 工事写真』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『工程管理』 『進み具合』、2行目 『出来形管理』 『形と寸法』、3行目 『品質管理』 『試験の結果』。 この場面の説明（文字にしない）: 国の施工管理基準では、施工管理は工程管理、出来形管理、品質管理で構成されます。工事写真は、その施工管理の手段に位置づけられています。写真は独立した提出物というより、管理を支える道具です。どれか一つを出せば、残りが済むという関係ではありません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-three.a09d8e91.png",
+              "sha256": "a09d8e914f8a07728a14510d0918b1178620d27073f86e3a80674528e03caa3b"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-three-diagram.594741d0.png",
+            "sha256": "594741d007a4517fb245413e798d74bae175bbbc3bdbe0b1de2eca3da3d58902",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a09d8e914f8a07728a14510d0918b1178620d27073f86e3a80674528e03caa3b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-asbuilt",
+          "inputSha256": "5767602150888d4b95b3c2dbeac298a2375ecc406e7d38c99b3aeca2a3c22bcc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『管理図表の形』。 左の列の見出し『足りない』、右の列の見出し『そろう』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『欄』 左『実測値だけ』 右『設計値と実測値』。 この場面の説明（文字にしない）: 出来形は、できた物の形と寸法です。決められた項目を測り、設計の値と実測の値を並べた管理図表にまとめます。受け取る側は最初に、二つの欄が対になっているかを見ます。実測値だけの表は、比べる記録になっていません。記録は測るたびに書いて保管します。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-asbuilt.1f549808.png",
+              "sha256": "1f5498084c7c04fbdc5828c8b9ba0d854f500845eb538e942542e2630ffc807e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-asbuilt-diagram.f4aaa33e.png",
+            "sha256": "f4aaa33edc96741a02c251ff923bbe6ce617afaee70aefbe900c3075f0f5c12a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1f5498084c7c04fbdc5828c8b9ba0d854f500845eb538e942542e2630ffc807e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-quality",
+          "inputSha256": "b268a49ba0df892a06cd1ab211eac76370c22b61d73e8ce5a7d8cf2d851252bd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『別の記録』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『出来形』 『形と寸法を測定』、2行目 『品質』 『性能を試験』。 この場面の説明（文字にしない）: 品質は、材料や施工の性能を試験で確かめるものです。厚さを測っても、コンクリートの強さは分かりません。国の基準では必須の試験を実施し、そのほかは特記仕様書の指定に従います。出来形の図表が揃っても、品質の記録の代わりにはなりません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-quality.a339d3be.png",
+              "sha256": "a339d3bed79ae1a365268e2bdacb47189f45a19db9ad4da033ca48125c154915"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-quality-diagram.f9d9a558.png",
+            "sha256": "f9d9a558b600a349ce098af014d2ad67983b8b5fdd084fa5c39535ea0604dd7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a339d3bed79ae1a365268e2bdacb47189f45a19db9ad4da033ca48125c154915"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-people",
+          "inputSha256": "a6440814a925dd6aad5ceda0c0521851a57c2435921402479ef05a74ed08c690",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三者の役割』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『受注者』 『測って記録』、2行目 『監督職員』 『途中で確認』、3行目 『検査職員』 『給付を確認』。 この場面の説明（文字にしない）: 記録に関わる人も三つに分けて考えます。測って書くのは受注者、施工の途中で確認するのは監督職員、完成や出来た部分を確かめるのは検査職員です。同じ数字を、別の目的で見ています。誰が何のために見るかを知ると、書き残すべき項目も決まってきます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-people.ef3e0c31.png",
+              "sha256": "ef3e0c3176b032e1f1711665cca7f579be62e8858751cb8cbc6cd9880f4ac307"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-people-diagram.3f75cf1e.png",
+            "sha256": "3f75cf1e56b272f8de6c8306626e8e64b9bfa19edec8a98738a7baa65abd262f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ef3e0c3176b032e1f1711665cca7f579be62e8858751cb8cbc6cd9880f4ac307"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-wrap",
+          "inputSha256": "bfde3b9cd3c487c1fe69180c708f0117ef9f9f8e247d097721662e7c012aa9b2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章の要点』。 図に入れる文字: 『出来形は対比』 『品質は試験』 『写真は支える手段』。 この場面の説明（文字にしない）: 第1章の要点です。出来形は設計との対比、品質は試験、写真は管理を支える手段です。手元の記録がどれに当たるかを分けると、次に何が欠けているかを探せます。順番に確かめれば、抜けを早く見つけられます。 前回の不合格の理由を直す: 寸法線が溝の外幅にも内幅にも当たっておらず、どこを測るのか分からない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの要点を上下3行に並べ、矢印は使わない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c01-wrap.b7b4621c.png",
+              "sha256": "b7b4621cb1bd9647db1181dcca3c82a414de2610bf5f411f58d6d19173fd5f77"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c01-wrap-diagram.054fc7bf.png",
+            "sha256": "054fc7bf5b1902c761e38b7b45a247a54e90a167caf6666365232b73bd3efe9d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b7b4621cb1bd9647db1181dcca3c82a414de2610bf5f411f58d6d19173fd5f77"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-title",
+          "inputSha256": "8bb341c8a203894c844ca50798cab8182549cfcee56a93c1e99fecbbdf50e844",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 撮る』。 図に入れる文字: 『全景と近景をつなぐ』。 この場面の説明（文字にしない）: 第2章は、見えなくなる前に撮る話です。全体を写す写真と、寸法に寄った写真を、同じ部材の記録としてつなぎます。撮れる時期を逃すと取り返せないので、この章は早めの段取りの話でもあります。 前回の不合格の理由を直す: 近景の寸法線が部材のどの端にも当たらず宙に浮いている。建築の鉄骨柱の絵で土木の出来形とも合わない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。見出しと指示の1行の文字だけを大きく置く。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-title.0201110a.png",
+              "sha256": "0201110a2e97954c435b613c6910b0cbd1bced48a86df1fbdd00e1b03c4ef4a6"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-title-diagram.08b56e6d.png",
+            "sha256": "08b56e6d99412edf6249ceb33f9b6e9c2ebe5376189341949abb67d6d158aae0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0201110a2e97954c435b613c6910b0cbd1bced48a86df1fbdd00e1b03c4ef4a6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-invisible",
+          "inputSha256": "ebb696696ffac509ef9c727e03f3bdfd4c208f7592d1513969275b448b60fa82",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『隠れる前に撮る』。 図に入れる文字: 『寸法が確認できる写真』 『裏込めは施工中』 『撮り逃すと残らない』。 この場面の説明（文字にしない）: 完成後に見えなくなる部分は、写真管理の国の基準で、出来形の寸法が確認できるように特に注意して撮るとされています。裏込めのように後で隠れる部分は、施工中にしか撮れません。撮り逃すと、記録そのものが残らないことになります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-invisible.196edc84.png",
+              "sha256": "196edc84866950aff9b97735b7f124c6fabfb880b9b2be129bffa118242fa977"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-invisible-diagram.66dc22e3.png",
+            "sha256": "66dc22e3b446bf123b1b48dcd156c0480327c9f17107680b732f9b9a2409fc66",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "196edc84866950aff9b97735b7f124c6fabfb880b9b2be129bffa118242fa977"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-freq",
+          "inputSha256": "e7eae9e57ea0669f6fc4358c9c3224b71d57f66b2a8bcc140d162b169944f1a8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『擁壁の写真の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『裏込めの厚さ』 『120mか1施工箇所に1回』、2行目 『壁の寸法』 『200mか1施工箇所に1回』、3行目 『測定』 『40mごとなど』。 この場面の説明（文字にしない）: 撮る回数と測る箇所の数は、別の定めです。国の場所打ちの擁壁の例では、写真を撮る回数は、裏込めの厚さが120メートルか1施工箇所に1回。壁の厚さ、幅、高さは、型枠を外した後に、200メートルか1施工箇所に1回です。測定は別に40メートルごとなどで決まります。枚数が測定の箇所より少ないだけで、不足とは言えません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-freq.56e79ef3.png",
+              "sha256": "56e79ef3c6ca60901eb1a7de3a6c16b34ee1e4a31253516ee6493349d19175ad"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-freq-diagram.876fea78.png",
+            "sha256": "876fea78a4d9d9db3c8f86b54529e67fc4b37871aa3516771de621b4a401255a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "56e79ef3c6ca60901eb1a7de3a6c16b34ee1e4a31253516ee6493349d19175ad"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-omit",
+          "inputSha256": "6149ecdba9f77da78ac24801c3bdb07ebcd68fc972e830fd6d85166694cb3ea3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出来形写真の省略』。 図に入れる文字: 『後で測れる部分』 『段階確認した箇所』 『部位ごとに判断』。 この場面の説明（文字にしない）: 省略の定めもあります。完成後に測れる部分は、管理の状況が分かる写真を工種ごとに1回撮れば、後は省けます。監督職員などが現場に来て段階確認した箇所も、出来形の写真を省ける扱いです。省けるかは、本当に後で測れるかを部位ごとに見て決めます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-omit.fc039edb.png",
+              "sha256": "fc039edbe59753231a5f279c49f71cc1a944ef402f94a291ce5bcb2eaf04ea39"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-omit-diagram.af671966.png",
+            "sha256": "af671966c1d7d51911e5082de42384f99525edfe9d0f5f7c93febca2a7972ae0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fc039edbe59753231a5f279c49f71cc1a944ef402f94a291ce5bcb2eaf04ea39"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-roles",
+          "inputSha256": "cf753663bfa20d01d63848536ebbc77638f68c90c731006784db24c19c9eae18",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『写真の役割』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『引き』 『どの部材か』、2行目 『寄り』 『寸法を読む』。 この場面の説明（文字にしない）: 次に、全景と近景の役割です。全景、つまり引きの写真は、どの部材がどこにあるかを示します。近景の寄りの写真は、寸法を読むためのものです。一枚に両方を詰め込むと、両方とも読めなくなることがあります。引きの写真では、部材がどこにあるかが分かる距離と向きを選びます。 前回の不合格の理由を直す: 寄りの寸法線の上下の端がH形断面の外縁にそろわず、フランジの途中を指している。絵・アイコン・線は一切描かず、指示の文字だけの表にする。引きと寄りの2行の表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-roles.a01ab283.png",
+              "sha256": "a01ab283136b611ca6f00e91b8178ef5ce38a4ffa18a0dcaf787db9d7b1002bd"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-roles-diagram.b279e3b2.png",
+            "sha256": "b279e3b2bc7143e912c57cf560829e4929ad249e336ad1f424ae564cd7a3722d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a01ab283136b611ca6f00e91b8178ef5ce38a4ffa18a0dcaf787db9d7b1002bd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-name",
+          "inputSha256": "dc606922ea3bd4cc9636b69be724acf70e38c4bcea63c5f04c765670de3ceca3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じ呼び名を使う』。 図に入れる文字: 『黒板と掲示』 『撮影位置図』 『管理項目と図表』。 この場面の説明（文字にしない）: ここからは、定めではなく取り違えを防ぐための整理です。二つを結ぶには、部材の呼び名を撮影の前に一つ決めます。そして、小黒板の位置の欄、引きの写真の掲示、撮影位置図の記号、写真の管理項目、出来形の管理図表で、同じ字を使います。起点の側から順に番号を振ると、平面の図と照らしやすくなります。 前回の不合格の理由を直す: 部材の例がボルトで、語りの壁や構造物と合わない。絵・矢印・枠付きのカードをすべてやめ、見出し「同じ呼び名を使う」の下に「黒板と掲示」「撮影位置図」「管理項目と図表」の3行だけを、同じ大きさの文字で縦に並べた表にする。表は左右に5%以上の余白を取る。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-name.da130ed5.png",
+              "sha256": "da130ed58e488b64b4169bb0a045fb8815a469684248a818bb2527526e155282"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-name-diagram.da0ab81e.png",
+            "sha256": "da0ab81e16503f4b6504e5b96bde44c43ad1136a25358028987d0c8e0d1480da",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "da130ed58e488b64b4169bb0a045fb8815a469684248a818bb2527526e155282"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、表の枠は画面の端で切れておらず、絵や強調による誤りが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-edge",
+          "inputSha256": "a80656ce022e981cdc4bd6ff0136aed57f48ec1aaad1d02251af254d1ab177b4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『寄りで入れるもの』。 図に入れる文字: 『部材の境目』 『測る項目』 『目盛りの両端』。 この場面の説明（文字にしない）: 呼び名の表示が欠けたときに効くのは、画面の中の固定の特徴です。寄りの写真には、目地や端のような部材の境目が一つでも入る位置を選びます。目盛りの両端も入れてください。どこから測ったかが分からない写真は、寸法の記録として弱くなります。項目名を黒板か写真の表題に分けて残すと、厚さと幅の取り違えも防げます。 前回の不合格の理由を直す: 目盛り尺が溝の左右の壁を突き抜けて描かれ、実際にはあり得ない。両端の読み取り位置も分からない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの項目を上下3行に並べ、矢印は使わない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-edge.07da8db6.png",
+              "sha256": "07da8db68f5796647632fda7598441baa9049b012ef0a6b9d833955a676c866f"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-edge-diagram.88e21a18.png",
+            "sha256": "88e21a18214101afef0dc6e62f285915ec899398a0ad269c59845decc39aa6f8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "07da8db68f5796647632fda7598441baa9049b012ef0a6b9d833955a676c866f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-trap",
+          "inputSha256": "2a50a29a3c0740e0fa148f24ca479ce088e1b89bb86286d462665d1cbcdba43a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『穴が二個写った写真』。 左の列の見出し『早合点』、右の列の見出し『確かめる』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『判断』 左『一つ目の壁』 右『まだ未定』、2行目 項目『根拠』 左『穴の数』 右『図と野帳』。 この場面の説明（文字にしない）: ただし、見える物から言えることには限りがあります。架空の例で、壁が三つあり、水抜きの穴は、一つ目の壁が二個、ほかの二つの壁が三個ずつだとします。寄りの写真に穴が二個写っても、一つ目とは決まりません。画面の外に三個目があるかもしれないからです。 前回の不合格の理由を直す: 誤りの例である早合点の側の写真に黄色のきらめきが付いて強調されている。早合点と確かめるの2列の表にする。絵・アイコン・矢印は描かず、指示の文字だけの表にする。黄色の塗り・下線・きらめきは見出し以外に付けない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-trap.aa552138.png",
+              "sha256": "aa55213807ec482a90e75d68aa7951dd283765a956bc977eb7007179b75f9f6d"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-trap-diagram.2675ec5b.png",
+            "sha256": "2675ec5b83bc036fa0974c6776a409a21e575dd6169f6c0ef0d6ab2d1d06a0d3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aa55213807ec482a90e75d68aa7951dd283765a956bc977eb7007179b75f9f6d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の見出し・項目・値が指示と一字ずつ一致し、誤りの例の側に強調も絵も残っていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-trace",
+          "inputSha256": "bf5b5c9558d71c0c9540d91c2908a4b0078afe138ec0c5232e84c9ae5e1600c4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『当てはめる順』。 図に入れる文字: 『特徴を書き出す』 『候補を全部並べる』 『図と日付で絞る』。 この場面の説明（文字にしない）: 呼び名のない写真は、順に当てはめます。写る特徴を言葉で書き出し、合う部材を全部並べ、画面の外に隠れた可能性を残したまま、撮影位置図と測定の日で絞ります。一つに決まらなければ未特定として、受注者に尋ねます。写真の番号が続いているだけでは、同じ部材の証明にはなりません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-trace.49642c59.png",
+              "sha256": "49642c59bbadab5fa7ff39bdd316d6f317094376ccc7efe6a1e43b2fb54aa0f8"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-trace-diagram.7650cf18.png",
+            "sha256": "7650cf1804e3654dcbc2782c79cc9566f50463f1dfdf18553af33cdf2dff3036",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "49642c59bbadab5fa7ff39bdd316d6f317094376ccc7efe6a1e43b2fb54aa0f8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-edit",
+          "inputSha256": "525b9ebb5156d9c7229d0c1197156f15e462a09adad0132efce2f0465d52586b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『情報の持たせ方』。 左の列の見出し『避ける』、右の列の見出し『使う』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『写真』 左『書き足し』 右『そのまま保存』、2行目 項目『説明』 左『画像に記入』 右『管理項目と参考図』。 この場面の説明（文字にしない）: もう一つ、写真に矢印や呼び名を書き足して結ぶ方法は取りません。国の基準は写真の編集を認めていないためです。情報は、写真の管理項目と参考図の側に持たせます。撮影箇所が分かりにくいときは、参考図を撮影と同時に作るのが、基準の立て付けです。 前回の不合格の理由を直す: 工事写真の例が富士山の風景画で、工事の記録の説明と合わない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。避ける列と使う列、写真の行と説明の行の表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-edit.2089bafe.png",
+              "sha256": "2089bafeae50eaa4088bf4526f3c4045047d5955165ee2d3c47b818027700a74"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-edit-diagram.f96ac426.png",
+            "sha256": "f96ac426db96ab7ed1d825b0a06eb148ec8365b269bf524c2e3a393915d68a1b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2089bafeae50eaa4088bf4526f3c4045047d5955165ee2d3c47b818027700a74"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-wrap",
+          "inputSha256": "de6d43b68df1f1b097a3260c83e43e4475d48b646129ff90a05111074743cbef",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章の要点』。 図に入れる文字: 『隠れる前に撮る』 『同じ呼び名で結ぶ』 『図と一緒に残す』。 この場面の説明（文字にしない）: 第2章の要点です。隠れる前に撮り、引きと寄りを一つの呼び名で結び、後からたどれる図を残します。撮影を始める前に、呼び名の付け方を打合せで決めておくと迷いが減ります。 前回の不合格の理由を直す: 隠れる部分や部材の写真として岩や山と湖の風景が描かれ、同じ呼び名の札で別の被写体を結んでいる。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの要点を上下3行に並べ、矢印は使わない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c02-wrap.38959da4.png",
+              "sha256": "38959da47229a55e4c4d97691301cd2a9493dc415fd2eb77f9f96a5bca4c5da2"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c02-wrap-diagram.63a22cae.png",
+            "sha256": "63a22cae02e4c4327a6e520e2184ac4dc78d6042b0d9d25bddce445d772e0b67",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "38959da47229a55e4c4d97691301cd2a9493dc415fd2eb77f9f96a5bca4c5da2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-title",
+          "inputSha256": "9277dbeaed7ab34604ccdc866bcde5b49c69bc02e28ecea6566eff232121d83c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 測定の数』。 図に入れる文字: 『端数の区間に注意』。 この場面の説明（文字にしない）: 第3章は、測る回数の数え方です。施工の延長を割った後の、端数の区間が落とし穴になります。足りない一か所は、完成の後からは測れないことがあります。 前回の不合格の理由を直す: 測定の数え方の章なのに、丸が6個あり、5か所という答えと食い違う。丸と区切りの点をすべて消し、横長の帯を同じ長さの4区間と、短い黄色の端数1区間に線で区切るだけにする。端数の区間から「端数の区間に注意」へ線を引く。見出しと文字は今のまま。数字や丸を描かない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-title.5fbf92e2.png",
+              "sha256": "5fbf92e2d7d3f4270b6f8684a04328aef1a594cbb85776ba75ed0af630f3d240"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-title-diagram.8214b5d2.png",
+            "sha256": "8214b5d2502c290e8de7f2d8e33c76569f999e341cddc0d881c3b0a7e25a8604",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5fbf92e2d7d3f4270b6f8684a04328aef1a594cbb85776ba75ed0af630f3d240"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一致し、同じ長さの4区間と短い端数1区間の帯で丸は無く、引き出し線は端数区間を指し、端で切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-round",
+          "inputSha256": "cf9d0a58d33468a4777f4ebb81dd4bdc07825413fdb027ce42829e71c99b378e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『端数の扱い』。 左の列の見出し『四捨五入』、右の列の見出し『切り上げ』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『2.01のとき』 左『2か所』 右『3か所』。 この場面の説明（文字にしない）: 国の総則では、何メートルにつき一か所という項目は、小数点以下を切り上げた数だけ測ります。四捨五入ではありません。割った値が2.01でも、3か所と数えます。この切り上げは、箇所の数を決める定めで、実測値を丸める話とは別です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-round.c15d84c3.png",
+              "sha256": "c15d84c3527b501e08ac6d4530c6aa90b3a4b2fbaba667cde8bd0bfdd86c637b"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-round-diagram.fcb75489.png",
+            "sha256": "fcb75489c06febdbb4a17ffea838bcd36e61f7675488e14a6bcdb995135ceb49",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c15d84c3527b501e08ac6d4530c6aa90b3a4b2fbaba667cde8bd0bfdd86c637b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-unit",
+          "inputSha256": "f51391d2b792efe5d5da1e68bcef9de0dcc82af161ff41ee2d4cc6861c54e234",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『側溝の基準高』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『単位』 『40mか50m』、2行目 『短い箇所』 『2か所測る』、3行目 『端数』 『切り上げ』。 この場面の説明（文字にしない）: 例として、国の基準のプレキャストのU型側溝では、基準の高さは40メートルにつき一か所、測点の間隔が25メートルなら50メートルごとです。施工箇所が40メートル以下なら、その箇所で2か所測ります。測点の間隔が25メートルの場合は、この区切りが50メートル以下になります。短くても一か所で済ませられません。どの区切りの下限が当たるかを、手元の表で確かめてください。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-unit.f6d63626.png",
+              "sha256": "f6d63626dc161b4972b0082c526f1eb504433942de0b7b791a159940960d72fd"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-unit-diagram.7b2534be.png",
+            "sha256": "7b2534bea72a8fde4fe237e098a842d8a1bbbf569d28464185825bdcef3250e1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f6d63626dc161b4972b0082c526f1eb504433942de0b7b791a159940960d72fd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-split",
+          "inputSha256": "71288158d5ab3655e7b39e40fc74d300b6d9292c3276744be7831f8824d216d3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『数え方の違い』。 左の列の見出し『まとめて』、右の列の見出し『箇所ごと』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『端数』 左『一度だけ』 右『毎回切り上げ』、2行目 項目『下限』 左『消える』 右『効く』。 この場面の説明（文字にしない）: 割る前に、どこまでが一つの施工箇所かを決めます。点在する工事は、箇所ごとに測定の基準を設けるのが原則です。合計の延長をまとめて割ると、短い箇所の下限と、箇所ごとの切り上げが両方消えてしまいます。何メートル離れていれば別の箇所かは、定めに書かれていません。図面と施工計画書、打合せの記録で決めます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-split.fc5359c0.png",
+              "sha256": "fc5359c0ca92f6a8dfcad3939214b81079373f9056549d08b909c1535873dd68"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-split-diagram.966c7cc9.png",
+            "sha256": "966c7cc9688779b7524f4754e71b0fbb45430253e40d9e557db4d191642951b7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fc5359c0ca92f6a8dfcad3939214b81079373f9056549d08b909c1535873dd68"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-ex",
+          "inputSha256": "252714cbf8e6d0de290bd84967a83788f1a2b28303c7de348b6e05792b2189e1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じ延長で比べる』。 左の列の見出し『合計で割る』、右の列の見出し『箇所ごと』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『測定の数』 左『4か所』 右『7か所』。 この場面の説明（文字にしない）: 架空の例で数えます。別々の施工箇所が、110メートル、30メートル、20メートルだとします。合計160メートルを40で割ると4か所です。箇所ごとなら3か所、2か所、2か所で、合わせて7か所。差は3か所になります。どれも別の施工箇所とする前提の計算です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-ex.7a3a0f2d.png",
+              "sha256": "7a3a0f2daa07d50c99b99454706028bf668e0d6896c5f0b27f3a9069b021d5d9"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-ex-diagram.43aca561.png",
+            "sha256": "43aca56160f9027d4a8d66b5cbb023f766cfa01a411d10cf6787d209ebb0742c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7a3a0f2daa07d50c99b99454706028bf668e0d6896c5f0b27f3a9069b021d5d9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-tail",
+          "inputSha256": "e84aac504298780dc617c1c754e5b1037027e0a95e62ea2a6a8c324c15b9214a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『170mを40mで区切る』。 図に入れる文字: 『残りは10m』 『数は5か所』 『位置は計画書で確認』。 この場面の説明（文字にしない）: 切れ目のない一つの箇所でも、端数は残ります。架空の170メートルを40ごとに区切ると、四つの区間の後に10メートル残ります。割った値は4.25なので、5か所です。五つ目をどこに置くかは、この定めだけでは決まらないので、施工計画書で確かめます。 前回の不合格の理由を直す: 残り10mの区間が40mの区間の約6割の長さで描かれ比が合わない。丸印が6個あり、数は5か所という文字と食い違う。絵・アイコン・線は一切描かず、指示の文字だけの表にする。帯の図も丸印も描かず、指示の3つの文字を上下3行に並べる。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-tail.172c7f83.png",
+              "sha256": "172c7f83a1960dbdbff36dc79d14eae0af83dd99e8ae1351d69f475e44658e97"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-tail-diagram.df181d48.png",
+            "sha256": "df181d480f94a5cbe5a050bc538341fc45fbbe97feb8676eb5104c6ba7509061",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "172c7f83a1960dbdbff36dc79d14eae0af83dd99e8ae1351d69f475e44658e97"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-edge",
+          "inputSha256": "83bdc3e73c82c49e7ce7ccbdf104939de33f4b83de2ebe907ad0c25600f6d39e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『80.4mの場合』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『40m単位』 『3か所』、2行目 『50m単位』 『2か所』。 この場面の説明（文字にしない）: 区切りの値の前後も見落としやすい所です。40メートルの単位なら、80メートルまでは2か所で、80.4メートルになると3か所です。50メートルの単位なら、同じ80.4メートルでも2か所。どちらの単位で数えたかを、図表の余白に書いてもらうと後で説明できます。40メートルちょうどが下限の側に入るかも、表の言葉で確かめます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-edge.09fc297d.png",
+              "sha256": "09fc297d482dd8ebc8de78688e69aa1db8206efaac69b0ce8621f846075b2432"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-edge-diagram.0f216238.png",
+            "sha256": "0f21623816c280859204a834e71db08382e4b722114ef33552e6f6c2fdd29fa2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "09fc297d482dd8ebc8de78688e69aa1db8206efaac69b0ce8621f846075b2432"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-item",
+          "inputSha256": "2300f89fc0abece526fc6646727b58498a8ca20d06d9c3e94cfa8a1aafcaa8b8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『項目ごとの単位』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『基準高』 『40mごとなど』、2行目 『延長』 『1施工箇所に1か所』、3行目 『据付写真』 『200mか1施工箇所に1回』。 この場面の説明（文字にしない）: 同じ側溝でも、項目で単位が違います。延長の測定は一つの施工箇所に一か所、据え付けの状況の写真は200メートルか1施工箇所に一回です。基準の高さの数を、延長や写真にそのまま当てないでください。項目を混ぜると、足りているのに不足と指摘したり、その逆が起きたりします。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-item.49dbe324.png",
+              "sha256": "49dbe3241d7c76a1184cc1209da19e2eed12792ef2b407c8048be791fd57671e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-item-diagram.ea20a18a.png",
+            "sha256": "ea20a18a9f5c60a84441cba70e9941b2c27859f85c3fada0074d56122a3f76ea",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "49dbe3241d7c76a1184cc1209da19e2eed12792ef2b407c8048be791fd57671e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-short",
+          "inputSha256": "29b7e360b7a849d903124ce1788149e9187598f280d99b253c817d285403aa2e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『不足が出たら』。 図に入れる文字: 『野帳と計測を確認』 『見えれば追加測定』 『測定日を分ける』。 この場面の説明（文字にしない）: 不足が分かっても、すぐに不合格とは決めません。現場で値を書き留めた野帳や、計測データに写し漏れがないかを尋ね、まだ見えるなら追加で測って測定日を分けます。埋め戻して見えない部分は、確かめられる事と確かめられない事を分け、監督職員と検査の担当で協議します。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-short.1edb3e16.png",
+              "sha256": "1edb3e16e8fdf801e85895fcac68ed692d85433a95d65d5a80178341e08f60e7"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-short-diagram.322aa8c3.png",
+            "sha256": "322aa8c39f771fdde6801ff529215f5113a848f29014465caa81e57215082994",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1edb3e16e8fdf801e85895fcac68ed692d85433a95d65d5a80178341e08f60e7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-wrap",
+          "inputSha256": "4ed76ef2a87d11c0c67e7989b416a60f9152cca38c2c79f6190419874dbeaedd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章の順番』。 図に入れる文字: 『施工箇所を区切る』 『単位を選ぶ』 『切り上げて比べる』。 この場面の説明（文字にしない）: 第3章の要点です。施工箇所を区切り、項目の単位を選び、切り上げて下限を当て、図表の行数と比べる。この順番なら、なぜその数かを説明できます。なお、数が合っていても、測る位置が一部に固まると、全体の状態は分かりません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c03-wrap.07b7b7d6.png",
+              "sha256": "07b7b7d61c5d59a621209476b5738fd4024708ceff531313bae9003a77f2c924"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c03-wrap-diagram.74891ef1.png",
+            "sha256": "74891ef1cb8072728437a7ee6b053f44c68a7661b3a625576f1e8342205ff973",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "07b7b7d61c5d59a621209476b5738fd4024708ceff531313bae9003a77f2c924"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-title",
+          "inputSha256": "b842ad607b6dc3e06464de547e2d23ffcec235fe64665dfc585cfdeb7f7ccb48",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 規格値の際』。 図に入れる文字: 『丸める前に確かめる』。 この場面の説明（文字にしない）: 第4章は、規格値の近くに並んだ数字の扱いです。丸め方一つで、内と外が入れ替わる場面があります。見た目の桁をそろえる作業が、合否を動かしていないかを確かめます。 前回の不合格の理由を直す: 値が上へ増える点の並びに対して限度の線が縦線で引かれ、規格値の上限・下限の向きとして成り立たない。グラフ・虫眼鏡は描かず、見出しと指示の文字だけを大きく置く。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-title.e2cf7814.png",
+              "sha256": "e2cf781418aba2f9f9e4ae15c2d83d7b8b282554ee5b6e0f769fd69e1252e347"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-title-diagram.a3916d6c.png",
+            "sha256": "a3916d6c5812afe32b7754c7e59fbc5f0c37d61d4d83999d0e48e16ec3e4d3c6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e2cf781418aba2f9f9e4ae15c2d83d7b8b282554ee5b6e0f769fd69e1252e347"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-all",
+          "inputSha256": "4fc29c0be9b5cd58e627c9c98139804562ea7cc5396e23085f67a9c62430e063",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合否の読み方』。 左の列の見出し『平均で読む』、右の列の見出し『各値で読む』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『一点外れ』 左『見逃す』 右『気づける』。 この場面の説明（文字にしない）: まず前提です。国の総則では、測定した各実測値が、すべて規格値を満たすことを求めています。測点ごとに測る管理では、平均が入っていても一点外れれば足りません。三次元の面で管理する工種は、別の定め方があります。対比の相手は、整理し直した値ではなく、測った値です。限度ぎりぎりの値が出た測点は、一点ずつ確かめます。 前回の不合格の理由を直す: 列の見出しが2つなのに下が3枠で、項目の一点外れが中央に挟まり、見出しと値の対応が崩れている。左端を項目の列、続けて平均で読むの列と各値で読むの列の3列の表にし、下の行は左から一点外れ、見逃す、気づけるの順にする。絵・アイコン・線は一切描かず、指示の文字だけの表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-all.05ca9d1b.png",
+              "sha256": "05ca9d1b00809e787942a333ff8c457eb7575d999f236714641b846eb2ca87f0"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-all-diagram.6566472c.png",
+            "sha256": "6566472c376b7aa4d903be9441aa9a98b45e4d608d3938feb532fef4ef60415b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05ca9d1b00809e787942a333ff8c457eb7575d999f236714641b846eb2ca87f0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-sign",
+          "inputSha256": "c49bcba17cd7a7075724a0edd0c2e2539dc754db12967706061d1f0b61702480",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ブロック積の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『基準高』 『上下50ミリ』、2行目 『厚さ』 『下側50ミリ』、3行目 『延長』 『下側200ミリ』。 この場面の説明（文字にしない）: 規格値の符号も読みます。ブロック積みの例では、基準の高さは上下どちらにも50ミリの幅です。一方、法面の長さや厚さ、延長は、下回る側の限度だけが書かれています。上回る側の扱いは、設計図書と監督職員への確認によります。厚さは上の端と下の端の二か所を測る決まりです。欄が一つしかない図表は、読み落としを疑います。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-sign.7c02b311.png",
+              "sha256": "7c02b311c2f8b7d89f0f6d8ab55fd975751d781c731326cd296647db09cebfd7"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-sign-diagram.1c290af4.png",
+            "sha256": "1c290af4a010f92e461b2a01fe47fb5532d70db646cf14f8857e111607d2b1f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7c02b311c2f8b7d89f0f6d8ab55fd975751d781c731326cd296647db09cebfd7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-rule",
+          "inputSha256": "3800c0f9687db9ed6f8c76772b96be7318d1ddb8c5514438c0c4c19d6a401363",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『丸め方の根拠』。 図に入れる文字: 『団体の指定を探す』 『無ければ丸める前』 『元の値を残す』。 この場面の説明（文字にしない）: では差を何桁で丸めるのか。国の基準の総則と出来形の表を見るかぎり、差の丸め方の定めは見当たりません。団体の基準が桁を指定していれば、それが根拠です。指定がなければ、丸める前の差で比べる読み方をおすすめします。他の項目の端数の扱いを、そのまま広げることもしません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-rule.338287a2.png",
+              "sha256": "338287a2102532c99292b7a04b57e2297b1b92a708de6f5c63f1c3385267b92d"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-rule-diagram.24bf250e.png",
+            "sha256": "24bf250e4f031bfa53762d83474a8a3cb92f39e5bd7bc46cfbfca0626524e698",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "338287a2102532c99292b7a04b57e2297b1b92a708de6f5c63f1c3385267b92d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-ex",
+          "inputSha256": "ebdf6cf803b3b32556710c542c4e95f27337ab2c0d2ab5fd37a0eaed1b859fe6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じ測定の読み』。 左の列の見出し『先に丸める』、右の列の見出し『元の値で差』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『差』 左『50ミリ低い』 右『51ミリ低い』、2行目 項目『見え方』 左『内側』 右『外れ』。 この場面の説明（文字にしない）: 架空の例です。設計の高さが18.426メートル、実測が18.375メートル、規格値は上下50ミリとします。そのまま引くと51ミリ低く、限度を1ミリ超えます。両方を小数第2位に丸めてから引くと50ミリになり、内側に見えてしまいます。こうした丸めは、悪意がなくても起こります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-ex.1911ed82.png",
+              "sha256": "1911ed82c1f72ef386e07a7fd6ae91d6ae147311ac877803a5818c01ad125a0e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-ex-diagram.bd419677.png",
+            "sha256": "bd4196772bcc85fa7a1c5e93e3edc8569d991bae63223c946d91d7d695063d81",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1911ed82c1f72ef386e07a7fd6ae91d6ae147311ac877803a5818c01ad125a0e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-limit",
+          "inputSha256": "76756ab8758ec865b185a8d43f22dc2a8393812a24c2da55f6140f0c40bb76bf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『率で決まる限度』。 左の列の見出し『丸める』、右の列の見出し『そのまま』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『限度』 左『255ミリ』 右『254.8ミリ』、2行目 項目『不足255ミリ』 左『内側に見える』 右『外れ』。 この場面の説明（文字にしない）: 限度の側を丸める場合も同じです。道路の土を切り下げた法面では、長さが5メートル以上なら、下回る側の限度は長さの4パーセントです。架空の例で、設計の長さを6.37メートル、4パーセントを設計の長さに掛けるとします。限度は254.8ミリなので、不足が255ミリなら超えています。限度を整数の255ミリに丸めると、限度どおりとなり、内側に見えます。ただし0.2ミリの差は測定の精度より小さいこともあるので、読んだ桁と、率を掛ける長さの取り方を、監督職員と受注者で確かめて記録します。 前回の不合格の理由を直す: 誤りの例である「丸める」の列が黄色の枠と塗りで強調され、正しい読み方に見える。表の文字と数値は今のまま、強調を「そのまま」の列へ移し、「丸める」の列は強調なしの同じ太さの線にする",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-limit.4e345da6.png",
+              "sha256": "4e345da69bd7a448c3bf2fffc6812554bb606dfd31fe6ca17e9746a79c40b650"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-limit-diagram.70cde3b5.png",
+            "sha256": "70cde3b54b0761306602329ec10a043f28fed6051f1187bed4ee449807367d03",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4e345da69bd7a448c3bf2fffc6812554bb606dfd31fe6ca17e9746a79c40b650"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-origin",
+          "inputSha256": "3f2c3cc66d84389f2f3e8dfb7bb8be0d120bef2201f975bbbcda916e684a8ca3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確かめる順』。 図に入れる文字: 『野帳や計測データ』 『器械の表示の桁』 『無ければ協議』。 この場面の説明（文字にしない）: 近い値を見つけたら、元の野帳や計測データを出してもらいます。器械の表示がセンチまでなら、ミリの差を議論する材料にはなりにくいので、どの器械で何桁まで読んだかも確かめます。記録がなければ、測り直すか別の記録で確かめるかを協議します。値が限界に寄るときは、監督職員が測定の密度を変えられる定めもあります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-origin.1a339e27.png",
+              "sha256": "1a339e272bf4b8c95fda0302c8768c04321c7271b797565a1d167c27dffc1a81"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-origin-diagram.532c67f9.png",
+            "sha256": "532c67f9772d8c22212627fdf3f4f60ba1b5de80714a95a3e2256f6d26c4c055",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1a339e272bf4b8c95fda0302c8768c04321c7271b797565a1d167c27dffc1a81"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-board",
+          "inputSha256": "27eb4f9e518e906bf059466ffd0af913734413c71957ed790a63348a417c79f2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受注者への聞き方』。 左の列の見出し『避ける』、右の列の見出し『おすすめ』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『問い』 左『直したのでは』 右『丸める前は』。 この場面の説明（文字にしない）: 小黒板の実測の値と図表の桁が違っても、すぐに改ざんを疑いません。丸め方、読み取りの位置、写し間違いが考えられます。黒板は撮った時点の記録なので書き換えません。丸める前はいくつでしたか、と事実を尋ねます。 前回の不合格の理由を直す: 左右の表の枠が画面の左端と右端に接して切れている。項目の列も左の表にしかない。左端を項目の列とした1つの表にまとめる。絵・アイコン・線は一切描かず、指示の文字だけの表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-board.3e8bb51d.png",
+              "sha256": "3e8bb51d79da33e8201f708f577392bbd334436818997c2ebf6873fd10f8c976"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-board-diagram.9dc16ae0.png",
+            "sha256": "9dc16ae038b09ee75aff9ff6f66283e6bfe254a6727203159f9a2ec805ff4249",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3e8bb51d79da33e8201f708f577392bbd334436818997c2ebf6873fd10f8c976"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-agree",
+          "inputSha256": "4f0bfad0e2146d2e4a86a99c00f7a847a0d4717fa4d7b88c00b4658ce6e98b7f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章の要点』。 図に入れる文字: 『元の値を残す』 『丸める前で比べる』 『施工前に合意』。 この場面の説明（文字にしない）: こうした議論は、施工の前に合意しておくと楽になります。何の単位で何桁まで読むか、図表へ写すときに桁を落とすか、差は丸める前から計算するか、率で決まる限度をどう表示するか。決めた内容は打合せ簿に残します。要点は、元の値を残し、どの段で桁を落としたかを見ることです。 前回の不合格の理由を直す: 高さの違う2本の棒の意味が伝わらない。絵・矢印・枠付きのカードをすべてやめ、見出し「第4章の要点」の下に「元の値を残す」「丸める前で比べる」「施工前に合意」の3行だけを、同じ大きさの文字で縦に並べた表にする。表は左右に5%以上の余白を取る。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c04-agree.85f9ff9b.png",
+              "sha256": "85f9ff9ba30686e307df2c1a1a68b5dfe64cb64bb6bd0611c2f2fb2225772c7d"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c04-agree-diagram.3ee399e4.png",
+            "sha256": "3ee399e44432ef7a4b1d92740546beea71bccc287d4fc4dfc361ba0ae60125f0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "85f9ff9ba30686e307df2c1a1a68b5dfe64cb64bb6bd0611c2f2fb2225772c7d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、表の枠は画面の端で切れておらず、絵や強調による誤りが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-title",
+          "inputSha256": "4207603f8cb9f65750a73286b47635b29fea4eb568f89fcda9bfead6abb1626a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 偏り』。 図に入れる文字: 『原因を決めつけない』。 この場面の説明（文字にしない）: 第5章は、合否の欄は通っているのに、数字が片側に寄っている場面です。原因を決めつける前に調べる順番を見ます。寄り続ける値は、測り方と出来上がりの二つの可能性を持っています。 前回の不合格の理由を直す: 段付きの機械の軸とノギスが描かれ、土木の出来形の偏りの説明と合わない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。見出しと指示の1行の文字だけを大きく置く。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-title.8cf40214.png",
+              "sha256": "8cf402145bdbb159e0ea718a6eda1a80cffb24cf7088bc73196d4be4d577abf4"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-title-diagram.4296429d.png",
+            "sha256": "4296429df6f5e136438dc600deb55863d57b693a802666102bf946a1d2054db4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8cf402145bdbb159e0ea718a6eda1a80cffb24cf7088bc73196d4be4d577abf4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-why",
+          "inputSha256": "366a787b21a6679b50b2ec25f0cb27e87052fbadbf7f6b0bfbd1e68d4ba3e640",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『偏りの出方』。 図に入れる文字: 『最初から同じ向き』 『途中から段差』 『少しずつ移る』。 この場面の説明（文字にしない）: 国の総則は、一つ一つの実測値が規格値を満たすことを求めますが、偏りだけで不合格とする定めではありません。それでも、設計と実測を順に並べると、上側ばかり、途中から急に大きい、少しずつ移る、といった形が見えることがあります。数字だけでは原因は決まりません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-why.16822c72.png",
+              "sha256": "16822c72b699175f9f70e00ded310cf9c2fafb77a341cd5632aa63d46aea0258"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-why-diagram.f0b22d9c.png",
+            "sha256": "f0b22d9c7d9061bc004232a774ac20bd4ec8f46a434cf8028492cf41ae65ca63",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "16822c72b699175f9f70e00ded310cf9c2fafb77a341cd5632aa63d46aea0258"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-sign",
+          "inputSha256": "3cc5221aedd5377e1e10191f1e80aeb058a3613ec91815240b35eacf6125d491",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『並べ方』。 図に入れる文字: 『向きをそろえる』 『測点の順』 『施工した日の順』。 この場面の説明（文字にしない）: 並べる前に、差の向きをそろえます。実測から設計を引く、と決めて、高い、長い、厚いをプラスにします。向きが混ざると偏りは隠れます。測点の順と施工した日の順、二通りに並べると、区間で出るのか日付で出るのかを分けられます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-sign.2ddcddea.png",
+              "sha256": "2ddcddea440b6e79535a1e50156581ba8e69bab10f194f2719fde034b60c6768"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-sign-diagram.df3049d9.png",
+            "sha256": "df3049d9f2d54e6de9a0772d455f301d692003abb3bf49f52204fc91cbb7bd71",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2ddcddea440b6e79535a1e50156581ba8e69bab10f194f2719fde034b60c6768"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-cols",
+          "inputSha256": "3b694bc3d821ef94d48ec4bd22fe8d178f6e5f2e77fba299a24fd05849d3440b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『足す列』。 図に入れる文字: 『日付と担当』 『器械と基準の点』 『設計値の版』。 この場面の説明（文字にしない）: 次に条件の列を足します。施工した日と測った日、施工班と測定者、使った器械、高さの基準にした点、使った設計値の版です。埋まらない欄は、記録なしと書きます。値が変わる境目と重なる列が、最初の調査先です。受注者には、この区間の前後で何が変わったかを尋ねます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-cols.a533e5aa.png",
+              "sha256": "a533e5aa3389f1fb4e6af1193c18d5cae1ad5fc296d65dbb0bc393a31068c6f1"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-cols-diagram.b74bbb9b.png",
+            "sha256": "b74bbb9b64fd54589031e8da49fb914505ebb304d76b6c76fe294f7c58c8d0de",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a533e5aa3389f1fb4e6af1193c18d5cae1ad5fc296d65dbb0bc393a31068c6f1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-owner",
+          "inputSha256": "9077d503da1b9eb04838fc9b628665ff540869bce190cb521856f3a47a26f22c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問いかけ方』。 左の列の見出し『決めつけ』、右の列の見出し『事実を聞く』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『聞き方』 左『なぜずれた』 右『何が変わった』。 この場面の説明（文字にしない）: 運営者は発注者の側で仕事をしてきて、最初の教育係から、事実を確認して手帳に記録し、自分で考えてから進めるやり方を教わりました。偏りでも同じ順が使えます。何が変わりましたか、と事実を聞き、原因を決めるのはその後です。記録した事実は、後の打合せでも根拠になります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-owner.f7e28224.png",
+              "sha256": "f7e28224c0eece62cd40c5357d436c1740ca120e4f087da7fe3bacf578dbcc98"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-owner-diagram.bad713c1.png",
+            "sha256": "bad713c10b9f2f1ad7fcaff0d75e891ef2c4d6317ca1b3c48b38f6e205e85476",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f7e28224c0eece62cd40c5357d436c1740ca120e4f087da7fe3bacf578dbcc98"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-remeasure",
+          "inputSha256": "19e213de29c1d664a0b8f63b1b55f84129ab58bc6f795ae7b7afe56d3879fcf3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測り直した結果』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『設計に近づく』 『測定の基準を疑う』、2行目 『同じ値』 『出来上がりを疑う』。 この場面の説明（文字にしない）: 記録を並べても、測り方のずれと出来上がりのずれは区別できません。そこで偏った区間とそうでない区間から数点を選び、別の基準の点から独立して測り直します。値が設計に近づけば測定側、同じなら出来上がり側の可能性が高まります。高さの基準の点の値も、水準測量で確かめます。 前回の不合格の理由を直す: 2行2列の独立した箱で、結果と疑う先の対応が読み取りにくい。指示計や円盤のアイコンは意味が取れない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。1行に結果と疑う先を対にした2行2列の表にし、行の横罫線と左の項目列で対応がひと目で分かるようにする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-remeasure.42df4a17.png",
+              "sha256": "42df4a1766a94c631a1010a13727b15a97db82815e910aab7727148ef98bed82"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-remeasure-diagram.3490cf1b.png",
+            "sha256": "3490cf1b9212c0304384eb11a02d00548ca09b89f9892b3d11dbd0f1c0d809fb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "42df4a1766a94c631a1010a13727b15a97db82815e910aab7727148ef98bed82"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-stake",
+          "inputSha256": "ceeee5a2946700247a673098d611d00a6f97d35248f98defebb661c312d4b036",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確かめる点』。 図に入れる文字: 『目印の基準』 『測定の基準』 『点の登録値』。 この場面の説明（文字にしない）: 一つ注意があります。丁張り、つまり施工の目印を張るときに、測定と同じ基準の点を使っていた場合です。その点の値が間違っていると、目印と測定が同じようにずれるので、出来上がりがずれていても、図表の差は小さく出ます。二つの作業で使った点を、両方確かめます。 前回の不合格の理由を直す: 目印の基準が三脚に載せた市松模様のターゲットで描かれ、語りの丁張り（杭と水平の板による施工の目印）と違う。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの項目を上下3行に並べ、矢印は使わない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-stake.87be2398.png",
+              "sha256": "87be239879f5f1af989c375abc1f0f2048ef4dc9f2b6adada9b2163829ba7031"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-stake-diagram.0f93a480.png",
+            "sha256": "0f93a4804885cfdd1dab51583f619a1f28024b4757a2c38b8e2fba8cdb2261da",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "87be239879f5f1af989c375abc1f0f2048ef4dc9f2b6adada9b2163829ba7031"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-density",
+          "inputSha256": "c2c356d3df141b6d748a686e475827333bc8bc1bb4b78fa80ebb7d9f97fd5c6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測定密度の変更』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『根拠』 『共通仕様書の定め』、2行目 『費用』 『受注者の負担』、3行目 『文書』 『理由も残す』。 この場面の説明（文字にしない）: 偏りを見て、監督職員が測定の密度を増やす場合があります。国の共通仕様書は、均一性を欠いた場合や監督職員が必要と判断した場合などに変更を認め、費用は受注者の負担です。指示の文書には、理由も書いておくと後で追えます。設計図書に合わない部分の手直しは、これとは別の判断です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-density.6e35760b.png",
+              "sha256": "6e35760baf06f87db8bee38a0a576b901e36839a53340d2e3fad3b2bcb0d13b5"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-density-diagram.06cb0355.png",
+            "sha256": "06cb0355909fe25b427108eb6544c344758ce77eea2ef1663d3d3528d63a9254",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6e35760baf06f87db8bee38a0a576b901e36839a53340d2e3fad3b2bcb0d13b5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-record",
+          "inputSha256": "d6fc586347b2e0b739206379daaaf11e96d25f7c69fd9a62609684ef0b7fa9d2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章の要点』。 図に入れる文字: 『順に並べて分ける』 『独立に測り直す』 『元の値も残す』。 この場面の説明（文字にしない）: 調べた結果は、原因が確定しなくても残します。偏りが見えた範囲と値、条件ごとの平均、測り直しの方法と結果、次に取る対応の四つです。元の値は消さず、測り直した値と並べておきます。第5章の要点です。向きをそろえて並べ、条件で分け、別の基準で測り直す。分かった事実と分からない事を分けます。 前回の不合格の理由を直す: 左右のカードの外枠が画面の端で切れている。絵・矢印・枠付きのカードをすべてやめ、見出し「第5章の要点」の下に「順に並べて分ける」「独立に測り直す」「元の値も残す」の3行だけを、同じ大きさの文字で縦に並べた表にする。表は左右に5%以上の余白を取る。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c05-record.ac56ee86.png",
+              "sha256": "ac56ee8667954a6584616ceecfedc92a70465138d822e6e913ae2c11316c8485"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c05-record-diagram.e001caad.png",
+            "sha256": "e001caadaf7b94c12236dce92b0a39eb0fa09fd146638ead6c69e778f9b01622",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ac56ee8667954a6584616ceecfedc92a70465138d822e6e913ae2c11316c8485"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、表の枠は画面の端で切れておらず、絵や強調による誤りが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-title",
+          "inputSha256": "11f7cec96e279a01d07588533fc075760f1c2c82e6b30cf794eea3e0a8b4f1cd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 写真の整理』。 図に入れる文字: 『飛びと重複を仕分ける』。 この場面の説明（文字にしない）: 第6章は、提出する写真フォルダの番号の話です。飛びは何でも不備、という読み方を外すところから始めます。完成図書を受け取る発注者にも、作る側にも役立つ話です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-title.a16a8f07.png",
+              "sha256": "a16a8f0751fe7ade6b89aeb30711eb32ee564b7053b3052b955f579f9fa48f07"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-title-diagram.44daa865.png",
+            "sha256": "44daa8657a49ef71fc5bd5369703ed9d33ec54acab30bc982ea3777de461a8f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a16a8f0751fe7ade6b89aeb30711eb32ee564b7053b3052b955f579f9fa48f07"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-shape",
+          "inputSha256": "603032743e915453ba2b7fcca2f41d87165a0831923959955df0fa9001468dd0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『提出の中身』。 左の列の見出し『一方だけ』、右の列の見出し『両方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『確認』 左『写真の枚数』 右『写真と行の対応』。 この場面の説明（文字にしない）: 国のデジタル写真の基準では、写真を入れるフォルダと、写真ごとの情報をまとめた管理ファイルを提出します。写真の一枚一枚と、管理ファイルの一行一行が対応していることが前提です。片方だけ見ても、過不足は分かりません。写真管理基準は原本を電子媒体に入れて提出するとし、共通仕様書は電子納品をオンラインで行うのを原則にしています。 前回の不合格の理由を直す: 不十分な例である一方だけの側に大きな黄色塗りのフォルダがあり、そちらが強調されて見える。一方だけと両方の2列の表にする。絵・アイコン・矢印は描かず、指示の文字だけの表にする。黄色の塗り・下線・きらめきは見出し以外に付けない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-shape.f08494c1.png",
+              "sha256": "f08494c170d45c4c3cfcb1982d4cd3a16110b14f5e9fcebf1ba71e8f892eca9b"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-shape-diagram.ca8711a0.png",
+            "sha256": "ca8711a09702076779bec169113b594566e042a0fedae2a9828581d571c2515e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f08494c170d45c4c3cfcb1982d4cd3a16110b14f5e9fcebf1ba71e8f892eca9b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の見出し・項目・値が指示と一字ずつ一致し、誤りの例の側に強調も絵も残っていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-gap",
+          "inputSha256": "b21f4f2686d4ad97e54bb060ff054e23b9b973d79aa8539acc1dd4d10b485293",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『番号の状態』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『番号の抜け』 『基準上ありうる』、2行目 『同じ番号が二行』 『直してもらう』。 この場面の説明（文字にしない）: 番号は二つあります。ファイル名の番号と、管理ファイルの中の通し番号です。どちらも途中が抜けて構わず、重ならなければ足ります。撮り直しで除いた写真があれば、番号は飛びます。飛びだけを理由に差し戻す根拠は、この基準にはありません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-gap.373cc917.png",
+              "sha256": "373cc9175c828d5255c8817253cf866c3f8dcdf236f2a7a94f7f4699f923e4f6"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-gap-diagram.becc487e.png",
+            "sha256": "becc487eb4480a736ed6b2db75f54ebfeb9efa57b18a4352486acc4bc4711d5f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "373cc9175c828d5255c8817253cf866c3f8dcdf236f2a7a94f7f4699f923e4f6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-three",
+          "inputSha256": "55fb744c290c31c3ae919659f94ba778ce55a164188dbc44983681bdc2ad01db",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『照らす三つ』。 図に入れる文字: 『ファイル名の一覧』 『管理ファイルの行』 『撮影の頻度の表』。 この場面の説明（文字にしない）: 照らすのは三つです。写真フォルダのファイル名の一覧、管理ファイルの中身、そして撮影の頻度を定めた一覧表です。前の二つをファイル名で並べると、行があるのに写真がない、写真があるのに行がない、が拾えます。通し番号の重なりは、番号の順に並べ替えて探します。同じファイル名を二つの行が指す場合は、意図を確かめます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-three.bcfc6352.png",
+              "sha256": "bcfc6352fef65769dee7d48a16cd69c2a27dba65e3308c1b436b70953339a77e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-three-diagram.c64b1fa6.png",
+            "sha256": "c64b1fa6e4b4d86e37d15a47bff20c235e247c7484e81f206cf2c669e6e69ad9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bcfc6352fef65769dee7d48a16cd69c2a27dba65e3308c1b436b70953339a77e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-miss",
+          "inputSha256": "96b2793c2170fbeb08d41b97e8b75387f942a8b0b8cc4fdf118b4bd93c813a65",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『撮り漏れの確認』。 図に入れる文字: 『月一回なら4か月で4枚』 『3枚なら撮り漏れを確認』 『原本の有無を尋ねる』。 この場面の説明（文字にしない）: 撮り漏れは番号からは分かりません。頻度と比べます。架空の例で、6月から9月の工事で月一回の全景が3枚しかなければ、一か月分の撮り漏れが疑われます。原本が残っていないかを尋ね、撮り直せない場面なら、その事実と代わりの記録を打合せ簿に残します。指示で撮影の回数を増減した工事は、その打合せ簿も根拠です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-miss.bd281d62.png",
+              "sha256": "bd281d6216cd89a001ddb2b62ddd1034ec1f4c86130e5fd3e00bec6385c9b4bc"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-miss-diagram.0401c78e.png",
+            "sha256": "0401c78ea89d16f900fa098efd12b66cf483695e58af347d38368de672437833",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bd281d6216cd89a001ddb2b62ddd1034ec1f4c86130e5fd3e00bec6385c9b4bc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-same",
+          "inputSha256": "4bd2ae46eb8a63a9b427a52e59b6061f155266c65b3da275ac57cbfd936e07f4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『同じに見える写真』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『値が一致』 『中身が同じ』、2行目 『値が違う』 『日時と画面で比較』。 この場面の説明（文字にしない）: 中身が同じファイルが別の名前で二つあるかは、中身から計算する値を比べると拾えます。保存し直した写真は値が変わるので、撮影の日時と画面で比べます。見つけても虚偽と決めつけず、理由を尋ねて、原本から出し直してもらいます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-same.3927f984.png",
+              "sha256": "3927f98416248918f2389de4a1ceb591a116ed3cadaac1ef8df708038c398476"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-same-diagram.ba514cc8.png",
+            "sha256": "ba514cc8fab7cfa502b1dead7643844344ed6e4fcb09cf48616f0cc9f0a39e40",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3927f98416248918f2389de4a1ceb591a116ed3cadaac1ef8df708038c398476"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-reply",
+          "inputSha256": "bf4e8322f3d51f5aec79a0a316d3a1a1cfaacd96428f19de7cc9fefa4d53f428",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『指摘に書く』。 図に入れる文字: 『番号とファイル名』 『不備の種類』 『求める対応』。 この場面の説明（文字にしない）: 指摘を返すときは、写真に不備があります、だけでは直せません。どの番号のどのファイルか、何の種類の不備か、確認、修正、再提出のどれを求めるかを書きます。飛びが気になるだけなら、不備ではなく質問に分けます。監督員の側で画像を直しません。受注者に原本から作り直してもらうのが安全です。 前回の不合格の理由を直す: 左右の枠が画面の端で切れ、左の文字が画面の端に接している。3つの項目を横並びにせず上下3行の表にする。絵・アイコン・線は一切描かず、指示の文字だけの表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-reply.c128f521.png",
+              "sha256": "c128f521fb2bcac33e0d8fffa9ae98d48fe28a374bc31698cc1e9836f367011e"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-reply-diagram.dfe5355e.png",
+            "sha256": "dfe5355e65cfeb02e69fb71da6d842edb3080eaef891414599a90a8339f925af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c128f521fb2bcac33e0d8fffa9ae98d48fe28a374bc31698cc1e9836f367011e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-wrap",
+          "inputSha256": "75567c8eca5001991e6aaa50c6c604ccc738aba6020f3d6cad89b22a80a645c9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章の要点』。 図に入れる文字: 『飛びだけでは不備でない』 『重複は直す』 『漏れは頻度で確認』。 この場面の説明（文字にしない）: 第6章の要点です。飛びは許されることがあり、重なりと対応の食い違いは直し、撮り漏れは撮影頻度と照らす。この三つを分けて返せば、不要な差し戻しを減らせます。 前回の不合格の理由を直す: 漏れの絵が欠けに見えない。絵・矢印・枠付きのカードをすべてやめ、見出し「第6章の要点」の下に「飛びだけでは不備でない」「重複は直す」「漏れは頻度で確認」の3行だけを、同じ大きさの文字で縦に並べた表にする。表は左右に5%以上の余白を取る。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c06-wrap.774b59d8.png",
+              "sha256": "774b59d8a05ee9c5921c0243bad776171e3cb68f7aaf021404ac0c15dafde647"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c06-wrap-diagram.e8c3fe7f.png",
+            "sha256": "e8c3fe7f71fabfa4a817aeb4b55e54c768284c9400a5ba2ad9bedf076c82a0e4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "774b59d8a05ee9c5921c0243bad776171e3cb68f7aaf021404ac0c15dafde647"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、表の枠は画面の端で切れておらず、絵や強調による誤りが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-title",
+          "inputSha256": "4ea9fc469545d3dd005a38711f4e2cb4d48f474de959716ec4bad8d28da99f27",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 記録を残す』。 図に入れる文字: 『後の人が追える形』。 この場面の説明（文字にしない）: 第7章は、残した記録を、後の人が使える形にする話です。検査の担当や、数年後の担当者が、説明を聞かずに追える状態を目指します。説明する人がいなくなっても、記録が語れるかが分かれ目です。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-title.ce329231.png",
+              "sha256": "ce3292310e7e20a9027928012a5586dde519d639d99363a1a4ac3a812d9e576d"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-title-diagram.7ccabc53.png",
+            "sha256": "7ccabc53c697d93194e8bf77a8cc0d54160d36daf5c0b68a37adf82a811899d4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ce3292310e7e20a9027928012a5586dde519d639d99363a1a4ac3a812d9e576d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-prep",
+          "inputSha256": "28661d32efa3db23df9cd0454e5e86373225c076875d58542752e94f0eea70cc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『準備する主な記録』。 図に入れる文字: 『出来形と品質の資料』 『写真と完成図』 『打合せ簿』。 この場面の説明（文字にしない）: 検査に向けて準備する主なものは、出来形の管理の資料、品質の資料、区分ごとに整理した工事写真、完成した図面、そして打合せ簿です。当日にまとめて作ろうとしても間に合いません。着工の時点から、残し方を決めます。何を証明する写真かを、撮る前に言葉にできるかを確かめます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-prep.7d2231ae.png",
+              "sha256": "7d2231aee9cca175fb8ee684a386d153ee9c12f4f066cfb091021c4802625746"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-prep-diagram.9eec9cf7.png",
+            "sha256": "9eec9cf7970288f2b9c9f4bd3f43394ea49800d5c42174641816c2b4a6720297",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7d2231aee9cca175fb8ee684a386d153ee9c12f4f066cfb091021c4802625746"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-law",
+          "inputSha256": "e51050be037c13d9fa379690db7a5450e79edba8d37a97089056d6931bd175db",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『検査の土台』。 図に入れる文字: 『契約と設計の書類』 『出来形の記録』 『実地が原則』。 この場面の説明（文字にしない）: 法令上、地方公共団体の検査は、契約書、仕様書、設計書などの関係書類に基づいて行います。国の検査の基準でも、位置と寸法、出来形の記録を設計図書と比べ、実地で行うのが原則です。記録は、検査の土台になります。手元の契約書と、団体の検査の規程を先に開いてください。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-law.1cc54b61.png",
+              "sha256": "1cc54b61f08303a86569dd2d14a16f1e01ae0f4f808247f9e6727010f9a1a9f0"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-law-diagram.45336d0f.png",
+            "sha256": "45336d0f866d0d2565b4fb663fb7f767f2471faa9b71cfd791ea8e38766e484e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1cc54b61f08303a86569dd2d14a16f1e01ae0f4f808247f9e6727010f9a1a9f0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-sample",
+          "inputSha256": "b18618f9735bba0ff649965ece2a8412cc4db5181325736f8560a8fe98d7e627",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『ブロック積の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『受注者の管理』 『40mに1か所（例）』、2行目 『国の検査』 『100mに1か所以上、100m以下は2か所以上』。 この場面の説明（文字にしない）: 国の検査では、ブロック積みなら100メートルにつき一か所以上、100メートル以下なら二か所以上です。受注者の40メートルごとより粗い抜き取りです。実地で検査できない特別な理由があっても、写真や書類で代えられるのは、主体でない工種と見えない部分に限られます。管理の記録が薄くてよいことにはなりません。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-sample.fd34500b.png",
+              "sha256": "fd34500b13f5507b5260208e35eced7589dbd3833d1f169e19fb2269a064058b"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-sample-diagram.7d8ce3f6.png",
+            "sha256": "7d8ce3f667b67440cb0c8b2c4270ade98382da86abc8cd59a67014dc7cac647c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fd34500b13f5507b5260208e35eced7589dbd3833d1f169e19fb2269a064058b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-four",
+          "inputSha256": "9a2396091d72237cf1f76a3f4074d3fa2c2c3bca67520153d79514d11b178fd9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『残す四つ』。 図に入れる文字: 『写真番号』 『結び付けた部材』 『その根拠』 『残った不明』。 この場面の説明（文字にしない）: 呼び名のない写真を受注者に問い合わせて分かったことは、短くても打合せ簿に残します。写真番号、結び付けた部材、その根拠、残った不明の四つです。根拠が弱いまま結んだ写真は、そうと分かるように書きます。後任が同じ写真を見て、判断をたどれるようにします。聞き方は、答えが記録で返る形にします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-four.83c4e980.png",
+              "sha256": "83c4e980f3167d4e220339f06fc29fdd796748c57304a725b0b99d8150bf56c6"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-four-diagram.fa41dfce.png",
+            "sha256": "fa41dfcee9e2e0ef9640510c9a7ca7a478ecb7eec53e66e763ebf86fb6f9c120",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "83c4e980f3167d4e220339f06fc29fdd796748c57304a725b0b99d8150bf56c6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-owner-ledger",
+          "inputSha256": "c8af434df5bccd6765b15fd24ba41a801123a2525c29b673b8011b3ded0e73f8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『苦労したこと』。 図に入れる文字: 『庁内の調整』 『データの収集』 『使い続けられる仕組み』。 この場面の説明（文字にしない）: 運営者は発注者の側で、施設の台帳を一つにまとめる仕組みづくりを担当しました。苦労したのは庁内の調整、データの収集、使い続けられる仕組みにすることでした。写真の記録も、集めるだけでなく、誰が更新し、どこで引けるかを先に決めておきたいところです。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-owner-ledger.a1048118.png",
+              "sha256": "a1048118e12a273b17d78b219ff0f9df8f3e4a7a9e4f3aa0c9b283791393f32a"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-owner-ledger-diagram.47360213.png",
+            "sha256": "4736021375ceb27a88289b8e653d9b91e0b46825359f3cbc0adecf91510d67ce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a1048118e12a273b17d78b219ff0f9df8f3e4a7a9e4f3aa0c9b283791393f32a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-owner-compare",
+          "inputSha256": "e2e49166cafe8693418181e61a3e4be9dd20d91be24f50f4b0f6abde17d13925",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『効果を示すには』。 左の列の見出し『前の記録なし』、右の列の見出し『前後を残す』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『結果』 左『数字で示せない』 右『同じ項目で比較』。 この場面の説明（文字にしない）: 台帳とは別の仕事の反省です。運営者は道路の新設の工事を監督したとき、現場で打った対策について、前と後を比べられる記録を残していなかったので、工期や費用の効果を数字で示せませんでした。測り方や整理の仕方を変えるなら、始める前の状態を先に記録し、同じ項目で後を比べられるようにしてください。 前回の不合格の理由を直す: 右の図では灰色が前、青が後に見えるのに、前の記録なしの側に灰色の前の棒が描かれ、意味が逆になっている。絵・アイコン・線は一切描かず、指示の文字だけの表にする。2列の表にする。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-owner-compare.116d450e.png",
+              "sha256": "116d450ef13c882fbc3e140022ca41134e06fb132412b503f5b57f33137ac42d"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-owner-compare-diagram.29818727.png",
+            "sha256": "2981872756e5a1df4aca8a70da80a1c27fb156961d236e94f8bdcbfc90251543",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "116d450ef13c882fbc3e140022ca41134e06fb132412b503f5b57f33137ac42d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-wrap",
+          "inputSha256": "f995de80cedc2a574d6e8953b3f31ef9743664404ef841a8ea487451a9b172bd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章の要点』。 図に入れる文字: 『元の値を残す』 『根拠を書く』 『未確認を分ける』。 この場面の説明（文字にしない）: 第7章の要点です。元の値を消さず、判断の根拠と未確認を書き、後の人が同じ順で追える形にする。これが、検査の前に慌てないための土台になります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c07-wrap.7c02714b.png",
+              "sha256": "7c02714b35d8dc842287024122c1d101d5e36044996084a117b18699c52dd305"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c07-wrap-diagram.2eb8e2bb.png",
+            "sha256": "2eb8e2bb349fb0d444a600ef9243d0ff51367bd5a397741a2d0fc37c68ee89eb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7c02714b35d8dc842287024122c1d101d5e36044996084a117b18699c52dd305"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-title",
+          "inputSha256": "17dff40406f33e5faf8a75f48123aa8ee0658a16265f25816c65074104323a69",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 確認』。 図に入れる文字: 『問いを聞いて考える』。 この場面の説明（文字にしない）: 最後の章は、通しの確認です。三つの問いを出します。短い間をおいて答えるので、自分の考えを先に決めてください。答えは、章で確かめた順番に沿って考えます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-title.03acc5a0.png",
+              "sha256": "03acc5a053aa4783b3df2736a9f4d0f089d6472305698c785a41086a30de9a24"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-title-diagram.b04818a6.png",
+            "sha256": "b04818a67022b08f32b52dbd299b81ac8c3d7e3bf752aa8fd187a51bf4f9de24",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "03acc5a053aa4783b3df2736a9f4d0f089d6472305698c785a41086a30de9a24"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-q1",
+          "inputSha256": "053335e5ba50dc6342a88515555305c8aded21943111a9d3af2a470cbab83be3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『一問目』。 図に入れる文字: 『U型側溝の施工箇所は二つ』 『90mと25m』 『40m単位で何か所』。 この場面の説明（文字にしない）: 一問目。架空の側溝の工事で、90メートルと25メートルの離れた二つの施工箇所があります。プレキャストのU型側溝の表で、40メートルの単位を使うとき、基準の高さは何か所測りますか。少し考えてください。 前回の不合格の理由を直す: 90mと25mの2つの施工箇所が全く同じ長さの絵で描かれ、大小が合わない。側溝の絵を描かず、指示の文字だけを大きく置く。答えの数は入れない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-q1.5f6a8d75.png",
+              "sha256": "5f6a8d75a5514623727e668e8adf1bea0de232a6dc18b6a131e6cd13c75d6124"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-q1-diagram.9dff0597.png",
+            "sha256": "9dff059785b00f846ebfd69ff9eeeee4b80c3355fdfe441d80ed5d677a8891fd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5f6a8d75a5514623727e668e8adf1bea0de232a6dc18b6a131e6cd13c75d6124"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-a1",
+          "inputSha256": "010788cd0014c52df14efa6ba5caaae71e502c2d6aefdf11d310ff0b261351a8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1』。 左の列の見出し『まとめて』、右の列の見出し『箇所ごと』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『数』 左『3か所』 右『5か所』。 この場面の説明（文字にしない）: 答えは5か所です。90メートルは切り上げて3か所、25メートルは40メートル以下なので下限の2か所。まとめて115メートルで割ると3か所になり、2か所足りなくなります。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-a1.5eb7da4f.png",
+              "sha256": "5eb7da4ff67ce8e8d3c6826887b5d2c45ddbf920965bc6297767b4a3284d066a"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-a1-diagram.3dda3ded.png",
+            "sha256": "3dda3ded012a1763d0e8023aad9220d74da29e5db65d5b809a07b5b770ab0581",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5eb7da4ff67ce8e8d3c6826887b5d2c45ddbf920965bc6297767b4a3284d066a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-q2",
+          "inputSha256": "5f0f3812eec21654a488d4f7c4f9f355b0747fb6da5ec86802115c64adf576fb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二問目』。 図に入れる文字: 『限度は下側50ミリ』 『元の差は51ミリ』 『丸めると50ミリ』。 この場面の説明（文字にしない）: 二問目。架空の例で、下側の限度が50ミリで、実測から設計を引くと51ミリ低いとします。丸めたら50ミリになる場合、内側と読んでよいでしょうか。 前回の不合格の理由を直す: 下側の限度や低い側の差という高さの話に、横幅を測る寸法線・ノギス・定規が描かれ、向きが合わない。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの条件を上下3行に並べる。答えは入れない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-q2.47e73f18.png",
+              "sha256": "47e73f18939b68e6467f339c5848e22e80039d77e1c50724c0e0dfd95563e016"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-q2-diagram.f5df9132.png",
+            "sha256": "f5df9132558d8bdb5169056bdf9f84263a2cd40e02afedabc178c983eb6e29dc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "47e73f18939b68e6467f339c5848e22e80039d77e1c50724c0e0dfd95563e016"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-a2",
+          "inputSha256": "a0c3fcb576d21f3c32514ff183ef7005b441d499590f9605f619874f98a8b3f0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2』。 図に入れる文字: 『丸める前は外れ』 『器械の桁を確認』 『協議して記録』。 この場面の説明（文字にしない）: 団体に丸めの定めがなければ、丸める前の差で読むのがおすすめです。この例では外れになります。元の記録と器械の桁を確かめ、扱いは監督職員と受注者で協議して、残します。 前回の不合格の理由を直す: 丸める前は外れの図で、点が範囲の右側（大きい側）に外れており、下側の限度を下回るこの例と向きが逆。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの項目を上下3行に並べ、矢印は使わない。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-a2.6ba93239.png",
+              "sha256": "6ba932396d8a0310833c846a4448feb941732ddca39c702ecbd559f6e64ab504"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-a2-diagram.e830a678.png",
+            "sha256": "e830a678242971b37d62cfe58009dc671f1a4b9593766fac279dcea13960f7e3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6ba932396d8a0310833c846a4448feb941732ddca39c702ecbd559f6e64ab504"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-q3",
+          "inputSha256": "71e0a8b89baa72601b5966f6894f0a96e62c857bc652374d6143d192f6880705",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三問目』。 図に入れる文字: 『通し番号が抜ける』 『差し戻す理由か』。 この場面の説明（文字にしない）: 三問目。架空の例で、写真の通し番号に抜けがありました。これだけで不備として差し戻してよいでしょうか。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-q3.e49b2e34.png",
+              "sha256": "e49b2e34d114f909460235ba611183e3a75f6d8109b5c4dc4433f2550d74ac95"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-q3-diagram.f5a164ea.png",
+            "sha256": "f5a164ea4011e99eb97bd1c9ef03b75a4421b682166f9ece36460cd5a5aaf6a7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e49b2e34d114f909460235ba611183e3a75f6d8109b5c4dc4433f2550d74ac95"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-a3",
+          "inputSha256": "4d72137cb5bed5bcc6175c6613b6f3ce98f5374e87bb0c5e4908ed3541c00b8d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3』。 図に入れる文字: 『抜けは許される』 『重なりは直す』 『漏れは頻度で確認』。 この場面の説明（文字にしない）: 抜けだけでは不備と言えません。重なりや、一覧と写真の食い違いを別に確かめ、撮り漏れは撮影の頻度と比べます。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-a3.5e606ff7.png",
+              "sha256": "5e606ff752d4b244eb1555fddcb4438ac15f8ab1a39a54cb79055eb026a5eb64"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-a3-diagram.e5f93a35.png",
+            "sha256": "e5f93a35c6929901ab11b9ae63fd465d1cf8f3051ccd439660c8d59874df34bf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5e606ff752d4b244eb1555fddcb4438ac15f8ab1a39a54cb79055eb026a5eb64"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-next",
+          "inputSha256": "932204571721dc5f1848707481cfe900f3f9b302eee36e02634ddeda2eeaedda",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『部材を一つ選ぶ』 『写真と図と図表を並べる』 『結べない所を直す』。 この場面の説明（文字にしない）: 次の行動は一つです。いま担当している工事から一つの部材を選び、写真、撮影位置の図、管理図表を横に並べて、同じ呼び名で結べるかを確かめてください。結べない所が、検査の前に直す所です。 前回の不合格の理由を直す: 結べない所を直すの絵が割れた部材で、記録の対応を直すのではなく部材の破損を直すように読める。絵・アイコン・線は一切描かず、指示の文字だけの表にする。3つの行動を上から順に3行に並べる。表の枠は左右5%以上の余白を空け、画面の端で切れないようにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-c08-next.cbd47c2e.png",
+              "sha256": "cbd47c2e67d44bd27b7fd22e208ef5dcf3b09ffc62d195205d5d9878f132beaa"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/c08-next-diagram.eaf7c905.png",
+            "sha256": "eaf7c905dedfeed958a0a243042236f424df61b33d57a43fc8cc2a0efd516d84",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cbd47c2e67d44bd27b7fd22e208ef5dcf3b09ffc62d195205d5d9878f132beaa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "作り直し後の画像。指示の文字と一致し、対応・順序・強調の位置が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "b0b170b14a9feb8fbea127048e12ef78105a5ad46d57ee679a7d5e90a2f91c7e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『続きは記事で』。 図に入れる文字: 『測定数の数え方』 『規格値の読み方』 『概要欄のリンク』。 この場面の説明（文字にしない）: 測定の数え方と規格値の読み方は、サイトの出来形管理の記事に整理してあります。概要欄のリンクから開いて、手元の施工管理基準の版と見比べてください。 前回の不合格の理由を直す: 最初の生成から守ること。(1)並べて挙げる項目や要点どうしを矢印や三角でつながず、同じ大きさの枠で並べる。矢印は、語りの中で時間や手続きの順番がはっきりしている場面だけに使う。(2)何も書かない空の箱や楕円、行き先の無い矢印を描かない。(3)指示に無い文字を足さない。(4)問いの場面では、答えが分かる印・矢印・強調を描かない。(5)個数を言う場面では絵の個数を合わせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/factory/raw-cta.cf0af9c0.png",
+              "sha256": "cf0af9c057cba3c88e58d40ef4ce7bc86394579265bf09248be4037ed8ca01c7"
+            },
+            "generatedAt": "2026-12-28T10:09:05.860Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/cta-diagram.3f338b96.png",
+            "sha256": "3f338b96f3829597c4d36662b61e4a20411ce6fbbd5bfd0e46381c0fc62cd9c5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cf0af9c057cba3c88e58d40ef4ce7bc86394579265bf09248be4037ed8ca01c7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T10:09:05.860Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字と一字ずつ一致し、図の構成が語りと矛盾しないことを確認した",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261228",
+  "activeBodyRevision": "body-diagram-20261228"
+}
