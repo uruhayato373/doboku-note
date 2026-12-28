@@ -25081,6 +25081,26 @@
         "ref": ".claude/knowledge/reference/textbook-pdf-archive.md"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1571",
+      "at": "2026-12-29",
+      "task": "動画の量産工程が、並べて作ると判定の消失やコミットの停止を起こす",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-28",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "done",
+      "note": "",
+      "verification": "tests/video-tools-prevent.test.mjs 12件が合格（直す前の実装では9件が不合格）。2026-12-28 の台帳の衝突を merge driver にかけ、手で解いた結果と一致。作りかけの作品がある状態で、合格した作品だけを実際にコミットできた。監査の4つの型は ai-image-fidelity-auditor.md に記載",
+      "commit": "065c8a42f982",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/video-tools-prevent.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
