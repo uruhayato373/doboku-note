@@ -69,9 +69,10 @@
       ],
       "scheduleJst": "毎日 04:17",
       "login": [],
-      "purpose": "Mac の空き容量を見張り、生成物・キャッシュの整理候補を掃除する（ログイン不要）",
+      "purpose": "手元にしか無い素材（動画・Instagram・X・配布 PDF・原本）を Drive へ保存して台帳を develop へ push し（drive-vault-backup）、そのあと Mac の空き容量を見張り、生成物・キャッシュの整理候補を掃除する（ログイン不要）",
       "readers": [
-        "human"
+        "human",
+        "issue:drive-vault-backup"
       ]
     },
     {

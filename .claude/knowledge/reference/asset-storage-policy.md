@@ -31,6 +31,11 @@ Google Drive 側が `config/drive-vault.json`（台帳 `.claude/state/assets/dri
 - **CI は Drive を持たない**。これが 2 行目（`ci`）を分ける唯一の理由。ワークフローから `drive-vault-sync` を呼ばず、
   `asset-inbox-ingest` は Drive 管轄のパスを拒否する。
 - YouTube 改訂版の正本は `content-media` の Drive。予約を実行する CI へ渡す MP4 と表紙は `registry -- stage-youtube-revision` が private R2 の `youtube-revision-assets/` に一時転送し、CI が SHA-256 を照合して復元する。詳細は [content-registry.md](content-registry.md)。
+- **Drive への保存は毎日自動で回る**（2026-12-28）。Mac の 04:17 の掃除の前に `npm run drive-vault-backup -- --commit` が、
+  active な group の素材を本体と全 worktree から探して保存し、前の回までの分がクラウドに上がったかを照合し、台帳だけを
+  develop へ push する。作り直せない素材が Drive と違うときは上書きせず、失敗として Issue（channel `drive-vault-backup`）で
+  知らせる。3 日止まるとセッション開始時に警告が出る。計画だけ見るのは `npm run drive-vault-backup`。
+  新しい種類の素材は `config/drive-vault.json` に group を足せば対象になる。
 - **同じパスが両 tier に一致する状態を作らない**。`check-drive-vault` が `git ls-files ∪ ignore 済み` を走査して衝突を FAIL にする。
 - **Git に残すもの**は変わらない: 記事・SNS の原本（.md / frontmatter / slide-data / caption / status）、真正ベクター .svg、
   各台帳（`manifest.json` / `drive-manifest.json`）と README。note の本文の図は SVG だけを置き、上げる PNG は投稿の直前に

@@ -80,6 +80,11 @@ Codex の `~/.codex/archived_sessions` は保持期間 1 週間（2026-10-15 運
 Drive vault と R2 は「台帳で管理する制作物・原本」の置き場なので、**会話履歴やキャッシュを入れない**
 （`check-drive-vault` の整合が崩れる）。置き場の判断は [asset-storage-policy.md](asset-storage-policy.md) §1。
 
+**掃除の前に素材を Drive へ保存する**（2026-12-28）。`disk-hygiene.sh` は先に `drive-vault-backup --commit` を回す。
+worktree は、Drive に無い素材（ignore 済みの動画・PDF など）が残っていれば消さない。`git worktree remove` は ignore 済みの
+ファイルがあっても拒否しないので、この確認が無いと唯一の実体が黙って消える。手で worktree を外すときも、先に
+`npm run drive-vault-backup` で保存漏れが無いことを確かめる。
+
 ## 6. 導入・確認・解除
 
 ```bash

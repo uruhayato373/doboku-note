@@ -33,6 +33,7 @@ import { join } from 'node:path';
 import {
   loadDriveConfig, resolveVaultRoot, loadDriveManifest, vaultRelFor, vaultAbsFor, realBytesAndHashes, routingFor, toVaultRel, driftDirection,
 } from '../lib/drive-vault.mjs';
+import { DRIVE_SCAN_ROOTS } from '../lib/drive-vault-backup.mjs';
 import { loadConfig as loadR2Config, findSecrets, AUDIENCES, AUDIENCE_RULES } from '../lib/asset-storage.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli, ExitSignal } from '../lib/cli-run.mjs';
@@ -51,8 +52,8 @@ const METADATA_ONLY = argv.includes('--metadata-only');
 const SAMPLE = 30;
 const NAME = 'check-drive-vault';
 
-/** 走査するローカルの根。ここ以外に退避対象は置かない設計（asset-storage.json / drive-vault.json の regex が指す範囲）。 */
-const SCAN_ROOTS = ['content/', '.tmp/video-render/', 'scripts/kindle-dist/', 'content/coconala/assets/', '.claude/state/ocr-audit/', 'scripts/kindle-published/cover-designs/', '.local/archive/'];
+/** 走査するローカルの根。毎日の自動保存と同じ範囲を見る */
+const SCAN_ROOTS = DRIVE_SCAN_ROOTS;
 
 const git = (args) => execFileSync('git', ['-c', 'core.quotepath=false', ...args], { cwd: REPO_ROOT, encoding: 'utf-8', maxBuffer: 512 * 1024 * 1024 });
 
