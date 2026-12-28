@@ -58,6 +58,16 @@ const CENSUS = join(OUT_DIR, 'census.json');
 // 引数は CLI として起動したときだけ読む。weekly-collect は CHECKS を import するので、process.argv を読むと
 // 収集側の `--only <段>` を検査の id と取り違え、import の時点で exit 2 になる（2026-11-24・--only の取り直しが全段で止まっていた）。
 const argv = isCliEntry(import.meta.url) ? process.argv.slice(2) : [];
+// 知らない引数を無視すると、--help や打ち間違いで全検査（数分）が始まり、記録ファイルまで書き換わる（2026-12-28）
+const unknownArgs = [];
+parseCliArgs(
+  { ci: { type: 'boolean' }, 'report-only': { type: 'boolean' }, ops: { type: 'boolean' }, weekly: { type: 'boolean' }, json: { type: 'boolean' }, only: { type: 'string' }, except: { type: 'string' } },
+  argv, { onUnknown: (a) => { unknownArgs.push(a); } },
+);
+if (unknownArgs.length > 0) {
+  process.stderr.write(`[quality-audit] 知らない引数: ${unknownArgs.join(' ')}\n使える引数: --ci | --report-only | --ops | --weekly, --only a,b, --except a,b, --json（引数なしは全検査）\n`);
+  process.exit(2);
+}
 const CI = argv.includes('--ci');
 /**
  * --report-only: ci:false の検査**だけ**を実行し、FAIL があれば exit 1 にする。
