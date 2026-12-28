@@ -41,6 +41,7 @@
 ```bash
 npm run youtube-renders:prune -- --cloud                         # dry-run
 npm run youtube-renders:prune -- --cloud --commit                # 公開済み派生物だけ削除
+npm run youtube-renders:prune -- --drive [--commit]              # Drive 側の重複をゴミ箱へ（条件と戻し方は video-content-policy.md）
 ```
 
 `prune-instagram-video-pack-reels.mjs` は旧224本専用のため現行運用では実行しない。
