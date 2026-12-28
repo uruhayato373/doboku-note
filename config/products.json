@@ -2993,7 +2993,20 @@
         "supersedes": [
           "c-04",
           "c-04-r07"
-        ]
+        ],
+        "draftAsin": "AR598NF923G6",
+        "uploaded": {
+          "epub": {
+            "sha256": "b82ba22a70096af2c31ae861b67b52366265f754f94089e73c1e455086fc0df6",
+            "at": "2026-12-28T16:34:21+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "1e95807d7c171a9c0394a6a40bdb81b9923900ab9b29449087bbe7d2867ee956",
+            "at": "2026-12-28T16:34:21+09:00",
+            "via": "new-draft"
+          }
+        }
       },
       "members": [],
       "includes": [],
@@ -3414,7 +3427,20 @@
         ],
         "supersedes": [
           "c-06"
-        ]
+        ],
+        "draftAsin": "A3E15OG9IHF6IH",
+        "uploaded": {
+          "epub": {
+            "sha256": "427ffa57f63fcfd40280075a1f7c2274bb3f0742140fb82603c7889e6ca0d15c",
+            "at": "2026-12-28T16:32:02+09:00",
+            "via": "new-draft"
+          },
+          "cover": {
+            "sha256": "efe45c16ad2e0de9a7ffa542b2eea26ade3555b7a6b658b775864eb8cd3c9289",
+            "at": "2026-12-28T16:32:02+09:00",
+            "via": "new-draft"
+          }
+        }
       },
       "members": [],
       "includes": [],
