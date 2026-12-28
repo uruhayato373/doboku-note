@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-ichinen/work/cover-pop.526d63bf.png",
+        "sha256": "526d63bfc3e6da90bddb3541f324d50407e6024c50f78aaf505f67887e4edb07",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "6e752caeac4ad240c37d8b2e7bb2f80bff533731e3342fd53f099fe4cd06e3f1"
+      }
     }
   }
 }
