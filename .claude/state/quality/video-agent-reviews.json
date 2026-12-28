@@ -1054,6 +1054,22 @@
       "visualDigest": "28d2b3a036aea12797fb1e056cddc46088167f17b866043fa3b7e078129e8c52",
       "finalDigest": "3b3923b3ba7f525a6604ef1c3deecfbc20b10a3dd2c9cd1d9861452b5cceaddf",
       "contentDigest": "3b3923b3ba7f525a6604ef1c3deecfbc20b10a3dd2c9cd1d9861452b5cceaddf"
+    },
+    "civil-construction-1/owner-ichinen/youtube.longform": {
+      "verdict": "fail",
+      "note": "完成動画(video.90c8a037)の全90場面を確認。順番のない並列の項目が矢印で手順の図になっている: c10-a4(根拠・監督の確認・変更の協議)、c10-a3(期間と条件・点検と重要水防箇所・撤去と退避の基準)、c10-a2(見通し・平準化・工期の仕組み)、intro-goal(この動画で分かること3点)。矢印を外して並列の形にする。文字切れ・字幕との重なり・問いの答えの露出・チャプター時刻の不一致は無し。音声は未確認",
+      "at": "2026-12-28T09:29:30.175Z",
+      "visualDigest": "305b94e84b6e2373363e29de9ac1cbe3a5382fad2c0f578b87eb22051dd6c566",
+      "finalDigest": "a6c432b2af6299f70511f5ea459d5b977ee40c3b25b843e6c41172c311a500e9",
+      "contentDigest": "a6c432b2af6299f70511f5ea459d5b977ee40c3b25b843e6c41172c311a500e9"
+    },
+    "civil-construction-1/owner-kensa-zenbu/youtube.longform": {
+      "verdict": "fail",
+      "note": "矢印が順番の無い項目をつなぐ: c02-sum(要点3つ)・c08-before(所見を閉じる→完成図を整える)。強調の黄色が誤りの例の側: c03-hand(きらめきが誤解の列だけ)・c02-duty(思い込みの列にも下線)。図が語りから検査を落とす: c03-partial(指定部分の完成から直接引渡し)。全85場面の静止画と字幕・チャプター時刻を確認。音声は未確認",
+      "at": "2026-12-28T09:37:22.856Z",
+      "visualDigest": "ca0f0c06e3ee6f5e4754e6960e029d4b516aab4b8d57de535bebf5d523494839",
+      "finalDigest": "921c802dba1f6eec5c1e203f07a21c1ec823f2fbe42737d66841a2c563bf18d7",
+      "contentDigest": "921c802dba1f6eec5c1e203f07a21c1ec823f2fbe42737d66841a2c563bf18d7"
     }
   }
 }
