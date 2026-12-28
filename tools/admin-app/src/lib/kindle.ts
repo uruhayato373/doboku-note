@@ -3,7 +3,6 @@ import { promisify } from 'node:util';
 import { existsSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { findRepoRoot, repoPath } from './repo-root';
-import { loadProjectEntries } from './project';
 import {
   loadKindleCatalog,
   inspectKindleInventory,
@@ -18,6 +17,7 @@ import {
   KINDLE_PLAN_LABELS,
   plansOf,
   nextPlanOf,
+  planDone,
   specContents,
   royaltyHistoryOf,
   kindleSpecPath,
@@ -73,7 +73,7 @@ export interface KindleBookView {
   /** 日本の受取率（0.7 / 0.35）。無ければ null */
   royaltyRate: number | null;
   plans: KindlePlanView[];
-  /** まだ来ていない最初の予定（無ければ過ぎた最後の予定）。overdue=予定日を過ぎた */
+  /** 済んでいない予定のうち最も早いもの。overdue=予定日を過ぎた */
   nextPlan: (KindlePlanView & { overdue: boolean }) | null;
   supersedes: string[];
   supersededBy: string[];
@@ -92,6 +92,7 @@ export interface KindlePlanView {
   date: string;
   price: number | null;
   note: string | null;
+  done: boolean;
 }
 
 export interface KindleRoyaltyView {
@@ -106,28 +107,11 @@ export interface KindleRoyaltyView {
   perBook?: Array<{ bookId: string; title: string; royalty: number; inCatalog: boolean }>;
 }
 
-export interface KindleRelatedDoc {
-  file: string;
-  title: string;
-  href: string;
-}
-
 export interface KindleView {
   books: KindleBookView[];
-  summary: {
-    total: number;
-    byStatus: Record<string, number>;
-    staleCount: number;
-    unknownCount: number;
-    notRebuildableCount: number;
-    /** 予定を持つ冊数と、予定日を過ぎた冊数 */
-    plannedCount: number;
-    overdueCount: number;
-  };
   /** 鮮度検査の状態。ok 以外は freshness が全冊 unknown ＝ stale=0 を健全と読まない。 */
   freshnessState: 'ok' | 'pending' | 'failed';
   royalties: KindleRoyaltyView | null;
-  relatedDocs: KindleRelatedDoc[];
 }
 
 /** `/content` カード用の軽量サマリ（catalog だけ読む・git を呼ばない）。 */
@@ -216,7 +200,7 @@ function readRepoText(relPath: string): string | null {
   }
 }
 
-function planView(p: Record<string, unknown>): KindlePlanView {
+function planView(b: Record<string, unknown>, p: Record<string, unknown>): KindlePlanView {
   const action = String(p.action ?? '');
   return {
     action,
@@ -224,6 +208,7 @@ function planView(p: Record<string, unknown>): KindlePlanView {
     date: String(p.date ?? ''),
     price: typeof p.price === 'number' ? p.price : null,
     note: typeof p.note === 'string' ? p.note : null,
+    done: planDone(b, p),
   };
 }
 
@@ -299,36 +284,19 @@ export async function loadKindleView(): Promise<KindleView> {
     || ((a.seriesVolume ?? Number.MAX_SAFE_INTEGER) - (b.seriesVolume ?? Number.MAX_SAFE_INTEGER))
     || (indexOf.get(a.id)! - indexOf.get(b.id)!));
 
-  const byStatus: Record<string, number> = {};
-  for (const b of bookViews) byStatus[b.status] = (byStatus[b.status] ?? 0) + 1;
-
   const royalties = joinRoyalties(books, royaltiesJson) as KindleRoyaltyView;
-
-  const relatedDocs: KindleRelatedDoc[] = loadProjectEntries()
-    .filter((e) => e.channel.includes('kindle'))
-    .map((e) => ({ file: e.file, title: e.title, href: `/docs/${e.slug}` }));
 
   return {
     books: bookViews,
-    summary: {
-      total: bookViews.length,
-      byStatus,
-      staleCount: freshness.staleIds.length,
-      unknownCount: freshness.unknownIds.length,
-      notRebuildableCount: bookViews.filter((b) => !b.rebuildable).length,
-      plannedCount: bookViews.filter((b) => b.plans.length > 0).length,
-      overdueCount: bookViews.filter((b) => b.nextPlan?.overdue).length,
-    },
     freshnessState,
     royalties,
-    relatedDocs,
   };
 }
 
 /** 台帳の欄（状態の日本語・シリーズ・予定・置き換え・履歴・収録記事・受取の推移）を表示用に整える */
 function ledgerFields(b: Record<string, unknown>, royaltiesJson: unknown, todayKey: string) {
-  const plans = (plansOf(b) as Record<string, unknown>[]).map(planView);
-  const next = nextPlanOf(b, todayKey) as Record<string, unknown> | null;
+  const plans = (plansOf(b) as Record<string, unknown>[]).map((p) => planView(b, p));
+  const next = nextPlanOf(b) as Record<string, unknown> | null;
   const spec = readSpecFile(kindleSpecPath(b.id as string));
   const history = royaltyHistoryOf(b.id as string, royaltiesJson) as { months: KindleBookView['royaltyMonths']; total: number };
   const status = (b.status as string) ?? 'unknown';
@@ -338,7 +306,7 @@ function ledgerFields(b: Record<string, unknown>, royaltiesJson: unknown, todayK
     seriesVolume: typeof b.seriesVolume === 'number' ? b.seriesVolume : null,
     royaltyRate: typeof b.royalty === 'number' ? b.royalty : null,
     plans,
-    nextPlan: next ? { ...planView(next), overdue: String(next.date) < todayKey } : null,
+    nextPlan: next ? { ...planView(b, next), overdue: String(next.date) < todayKey } : null,
     supersedes: strings(b.supersedes),
     supersededBy: strings(b.supersededBy),
     versionHistory: Array.isArray(b.versionHistory) ? (b.versionHistory as KindleBookView['versionHistory']) : [],

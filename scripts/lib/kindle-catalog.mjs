@@ -99,10 +99,9 @@ export function planState(book, plan, todayKey) {
   return plan.date <= weekEnd ? 'due' : 'planned'
 }
 
-/** まだ来ていない最初の予定（todayKey 以降）。無ければ過ぎた予定のうち最後のもの（遅れとして見せる）。無ければ null（純粋） */
-export function nextPlanOf(book, todayKey) {
-  const plans = plansOf(book).filter((p) => p.date)
-  return plans.find((p) => p.date >= todayKey) ?? plans.at(-1) ?? null
+/** 済んでいない予定のうち最も早いもの（予定日を過ぎていれば遅れ）。無ければ null（純粋） */
+export function nextPlanOf(book) {
+  return plansOf(book).find((p) => p.date && !planDone(book, p)) ?? null
 }
 
 /**
