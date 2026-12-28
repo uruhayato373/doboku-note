@@ -1,0 +1,3360 @@
+{
+  "revisions": {
+    "cover-pop-20261228": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『土木担当の』『1年』を大きく配置。上部の黄色帯に小さく『発注者の経験で解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-cover.986de1b9.png",
+          "sha256": "986de1b90125791b3c10424059ab1035f66e4a944ea8f32c1b3702315cb8d13e"
+        },
+        "generatedAt": "2026-12-28T09:38:46.155Z"
+      },
+      "copy": {
+        "exam": "civil-construction-1",
+        "headline": [
+          "土木担当の",
+          "1年"
+        ],
+        "authority": "発注者の経験で解説"
+      },
+      "output": {
+        "path": ".tmp/media/civil-construction-1/owner-ichinen/work/cover-pop.526d63bf.png",
+        "sha256": "526d63bfc3e6da90bddb3541f324d50407e6024c50f78aaf505f67887e4edb07",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "986de1b90125791b3c10424059ab1035f66e4a944ea8f32c1b3702315cb8d13e"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-28T09:38:46.155Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "帯・見出し・ヘルメットの綴りが指示どおりで、顔と手に崩れが無い",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261228": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "intro-goal",
+          "inputSha256": "17c4bb012c26837b14c8be813a82b8ee99792d7015493166a0de170248fc4b22",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画で分かること』。 図に入れる文字: 『何がいつ重なるか』 『理由でつながる流れ』 『先回りの準備』。 この場面の説明（文字にしない）: 予算、発注、現場、災害、検査が一年のどこで重なるのかを、理由でつないで話します。土木の公務員を目指す人、配属されたばかりの人、役所の都合を知りたい建設会社の人に向けた内容です。章に分けたので、知りたい季節から聞き直せます。忙しくなる前に手を打つための話です。 前回の不合格の理由を直す: 順番の無い項目が矢印で手順に見える。絵・矢印・円をすべてやめ、見出し「この動画で分かること」の下に「何がいつ重なるか」「理由でつながる流れ」「先回りの準備」の3行だけを、同じ大きさの文字で縦に並べた表にする。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-intro-goal.03d7601f.png",
+              "sha256": "03d7601f1ebe5fc13632a2ff33fde97979afe434c3cf8a7478795ca2060681a6"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/intro-goal-diagram.a473adaf.png",
+            "sha256": "a473adafcfba47898bcdf0f286323170247e4442b721219e3dea5972a7551524",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "03d7601f1ebe5fc13632a2ff33fde97979afe434c3cf8a7478795ca2060681a6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、並列の項目が矢印なしの表になっていて語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-speaker",
+          "inputSha256": "c6aeccfbdd255678a1d680414dd5352098dc4aaa570fb399e28ed0ac4ecf4f0c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『話し手と根拠』。 図に入れる文字: 『現場と本庁の両方』 『法令と国の資料』 『自治体で違う点は断る』。 この場面の説明（文字にしない）: 運営者は発注者の側で、事務所の現場の仕事と、本庁の計画や予算の仕事の両方を経験してきました。制度の話は、法令や国の公開資料をもとにしたサイトの記事に沿い、自治体ごとに違う点はそのつど断ります。経験として話すところは、そのつど運営者の経験だと断ります。 前回の不合格の理由を直す: 日本地図が実際の形と違う（北海道・四国・九州が分かれて描かれず、列島が一つの塊）。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。見出し『話し手と根拠』と3項目を順番の無い3行で並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-intro-speaker.a717a318.png",
+              "sha256": "a717a318cccb9d070c6492bd8ca57a504f152017f5c5988b361e8df4434a6a40"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/intro-speaker-diagram.59d9655f.png",
+            "sha256": "59d9655fa805c913ad5a2a8a0b64e4494d9184db2c863242dcaf03dd668255f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a717a318cccb9d070c6492bd8ca57a504f152017f5c5988b361e8df4434a6a40"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-title",
+          "inputSha256": "b000d81a9d31a8102377baaa4fa684f3c321f86076ebf3dd13d25ba579849df0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 1年の全体の地図』。 図に入れる文字: 『3つの年度と月の並び』。 この場面の説明（文字にしない）: 第1章は、一年の全体の地図です。細かい手続きに入る前に、年度の区切りと、季節ごとの仕事の並びを先に頭に置いておきます。 前回の不合格の理由を直す: 『3つの年度と月の並び』の下に春・夏・秋の3枠を矢印でつないでおり、季節3つが3つの年度に読める。冬が無く、月の目盛りも8枠で12か月と合わない。図をやめて、見出しと『3つの年度と月の並び』の文字だけにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c01-title.5b1d4b2d.png",
+              "sha256": "5b1d4b2dcc877bad3ba993863682f782a18820c56da011b5d80e0a2fb90c1e9d"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c01-title-diagram.e369f16e.png",
+            "sha256": "e369f16e95298baa73053edee910ea899479a1faef0021ee5d80fedbfc18cda0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5b1d4b2dcc877bad3ba993863682f782a18820c56da011b5d80e0a2fb90c1e9d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-fiscal",
+          "inputSha256": "5b6cc852a915d02055396899d48afa0b13b3f56a0aa332fee591e69702d40654",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『会計年度の区切り』。 図に入れる文字: 『4月1日から3月31日』 『出納閉鎖は5月31日』 『決算はその後』。 この場面の説明（文字にしない）: 地方公共団体の会計年度は、四月一日から翌年の三月三十一日までです。ただし、仕事はそこで切れません。お金の出し入れの整理は、翌年度の五月三十一日まで続き、決算の手続きはさらに後になります。三月に工事が終わっても、机の上の仕事は残るのです。四月の机には、前の年度の書類がまだ載っています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c01-fiscal.508b25e9.png",
+              "sha256": "508b25e9b1e6d7da99d7177c701fbf952819d0a0b25048b3c5633389f728bef1"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c01-fiscal-diagram.fac73afd.png",
+            "sha256": "fac73afda545253955c947bdd3e52d683156161cedd529357ca043abf2ca6864",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "508b25e9b1e6d7da99d7177c701fbf952819d0a0b25048b3c5633389f728bef1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3月31日・5月31日・決算の前後が語りと合い、文字の崩れが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-three",
+          "inputSha256": "325397241d1c0f4a575fc03a57e8f237c42be92c284ff0657c5da59ccaeff940",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『秋の机に並ぶ3つの年度』。 図の表題『秋の机の上』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『今年度』 『工事の監督と検査』、2行目 『来年度』 『予算の要求と調整』、3行目 『前年度』 『決算の説明と監査』。 この場面の説明（文字にしない）: 秋の机を思い浮かべてください。今年度分は工事の監督と検査、来年度分は予算の要求と財政担当との調整、前年度分は決算の説明と監査や会計検査への備えです。小さな自治体ほど、同じ人が同じ週にこの三つを扱います。重なる作りだから忙しいのです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c01-three.617b53af.png",
+              "sha256": "617b53afc4522750fd243ae5fbc67371c09652b2818b2945930de50dfdcc98e9"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c01-three-diagram.feb40fef.png",
+            "sha256": "feb40fef4bda5e406878ddbcb3175233dea3eb99c5f43f3a58601a0457e856ce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "617b53afc4522750fd243ae5fbc67371c09652b2818b2945930de50dfdcc98e9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-spring",
+          "inputSha256": "ec5effa313ad967e468c3b5c379c0c5c8cb312dad496b2a58d2f782d011ee36d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『春から夏の並び』。 図の表題『時期の目安』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『4・5月』 『発注の開始と前年度の整理』、2行目 『梅雨から』 『出水期の備えと対応』、3行目 『夏から』 『決算と監査』。 この場面の説明（文字にしない）: 時期の目安を並べます。四月と五月は、新年度の発注と、前年度の支払いの整理。梅雨に入ると、出水期の備えと台風や豪雨への対応。夏から秋にかけて、前年度の決算の審査と、監査が加わります。まず、この三つを押さえます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c01-spring.5e896e3f.png",
+              "sha256": "5e896e3f2a094060d1234a902faa12c0f484e1474d994803c2309ae05bd1d6e6"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c01-spring-diagram.289c107f.png",
+            "sha256": "289c107fe1624c719e939ec3a7c41027b13fe4347ea692acb61d95eab3057e20",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5e896e3f2a094060d1234a902faa12c0f484e1474d994803c2309ae05bd1d6e6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-winter",
+          "inputSha256": "6c0828d82d386e28ff662297a8799dde92008a82579c55173b9a9309c67a001c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『秋から年度末の並び』。 図の表題『時期の目安』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『秋・冬』 『来年度の予算要求と査定』、2行目 『2・3月』 『議決・検査・繰越し』。 この場面の説明（文字にしない）: 秋から冬は来年度の予算要求と査定、二月と三月は議決、完成検査、実績報告、繰越しが重なります。三月と四、五月は締めと立ち上げが背中合わせの山です。実際の日付は自分の団体の資料で確かめ、前の月に準備を移せないか考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c01-winter.016704fe.png",
+              "sha256": "016704fe22901af9a4a69d32125adb28e66972b2c48c72df0493d9f0b84eb562"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c01-winter-diagram.82aa1eae.png",
+            "sha256": "82aa1eaec14f4db307d0a2f8e8538e824cfcad9f3dbcb54e862bc1c8e43e3d4f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "016704fe22901af9a4a69d32125adb28e66972b2c48c72df0493d9f0b84eb562"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-title",
+          "inputSha256": "6225c437ac923645423ea245518f7b689ce9727c75dcd6d8170e1ee9d93c1f28",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 春の発注と引き継ぎ』。 図に入れる文字: 『見通し・平準化・引き継ぎ』。 この場面の説明（文字にしない）: 第2章は春です。引き継ぎの書類には、やることは並んでいても、それがいつ来て何と重なるのかは書かれていないことがあります。受け取ったら、締切を暦に書き出すところから始めます。異動した直後ほど、この書き出しが役に立ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-title.1231e2f3.png",
+              "sha256": "1231e2f358984feb6ad37f71f71e453e4f68c48304874b4872e1d2e410f509d7"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-title-diagram.78076025.png",
+            "sha256": "78076025f4c2ea2f0ef45a1eb4f5f709da8744e2b53b77ee850e2c52ab6fddc3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1231e2f358984feb6ad37f71f71e453e4f68c48304874b4872e1d2e410f509d7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-dates",
+          "inputSha256": "09b3fefb059f4b54d6bb3adc8b9db9130c39beef03451d1e40205021f8504ada",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最初の週に確かめる3つ』。 図の表題『自分の自治体の日付』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『予算』 『方針から議決まで』、2行目 『河川』 『出水期と工事の扱い』、3行目 『議会』 『会期の予定』。 この場面の説明（文字にしない）: 最初の週に確かめたいのは、予算編成の日程、川ごとの出水期と工事の扱い、議会の会期の三つです。さらに、工事の工期の終わりと国への実績報告の期限も書き足します。三月に締切が集まるようなら、発注の前倒しを考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-dates.aa83a830.png",
+              "sha256": "aa83a8309fa83949e07a377a8c271fa37864baaf5a1f9b43e8fd7dfd13854e3a"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-dates-diagram.cb444e13.png",
+            "sha256": "cb444e13a3255bffb47245de65d361bca8b9fdc9b6786bb118d4e3d8a1b0c3ae",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aa83a8309fa83949e07a377a8c271fa37864baaf5a1f9b43e8fd7dfd13854e3a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-forecast",
+          "inputSha256": "567c2407f9837b9559fea2f4fe036b8f9a925cc05df0192d3738e9570c6f2814",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『発注の見通しを公表する』。 図に入れる文字: 『毎年度公表する』 『変われば直して公表』 『受注者の手配の材料』。 この場面の説明（文字にしない）: 地方公共団体の長は、毎年度の公共工事の発注の見通しを公表し、変われば改めます。名称、場所、期間、入札の時期などを示し、政令では十月一日を目途に見直します。小さな金額の工事は除かれます。受注者が人や機械を手配する材料になる情報です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-forecast.41fdfeb3.png",
+              "sha256": "41fdfeb3a5144ee3a1dd58fc53b5217a96991834445c1a659e215150915054b6"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-forecast-diagram.ee58c761.png",
+            "sha256": "ee58c76165c7338b84340a2f343d0f87f3e6d72d2d1fbeaa835f2d500895aa90",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "41fdfeb3a5144ee3a1dd58fc53b5217a96991834445c1a659e215150915054b6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-leveling",
+          "inputSha256": "3786e5f57ed49361e73eb4086e6415ae462c164fadfc90ef52d571495380a186",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『発注の時期をならす』。 図に入れる文字: 『年度後半に偏る』 『工期の終わりが3月』 『検査と繰越しが重なる』。 この場面の説明（文字にしない）: 発注が年度の後半に偏ると、工期の終わりが三月に集まり、検査と繰越しが同じ時期に重なります。年度末の苦しさは、春の発注の組み方で決まる部分がある、ということです。発注の段取りを春に考える理由はここにあります。受注する会社にとっても、発注の時期は人や機械の手配に関わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-leveling.b3c6273a.png",
+              "sha256": "b3c6273ade25bebb94575214a4cf62dedfae43efd85eae31623864b48c0c04b4"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-leveling-diagram.d613c32b.png",
+            "sha256": "d613c32b8427962d47945391a4530776edbcc77d22bf8a7046ce42ed1d309af9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b3c6273ade25bebb94575214a4cf62dedfae43efd85eae31623864b48c0c04b4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-bid",
+          "inputSha256": "b2e2f708caf54244b62f11cf7eefa6ad26f0a845d088f4da0851f04bb68b8c2b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『入札の公告は3つに分けて読む』。 図に入れる文字: 『競争の相手の決め方』 『価格の上限と下限』 『価格以外の点』。 この場面の説明（文字にしない）: 春は新年度の発注が始まります。入札の公告を読むときは、三つに分けます。誰が参加できる方式か。価格の上限と下限はどう決まるか。価格以外の点も加えて落札者を選ぶのか。建設会社の人も、この順で読むと、応札の前に確かめる点が整理できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-bid.1ac41819.png",
+              "sha256": "1ac41819316bed970dc3966da6a242401131383f5a775b0ca0f6eb7f511369cf"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-bid-diagram.c69fb86f.png",
+            "sha256": "c69fb86f75285ac9d5301b309bd8a8a35db3524a821415e3fc91d7d8a3ca74b9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1ac41819316bed970dc3966da6a242401131383f5a775b0ca0f6eb7f511369cf"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-law",
+          "inputSha256": "3428dc9222238a06e28c9ef6baa51115a2c127f819eaaeb4d281b178cb96a8e2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『年度をまたぐ工期も使う』。 図に入れる文字: 『計画的な発注』 『繰越明許費』 『債務負担行為』。 この場面の説明（文字にしない）: 公共工事の品質確保の法律、いわゆる品確法は、発注者に年度をまたぐ工期の設定も求めています。使う道具は二つです。繰越明許費は、年度内に支出が終わらない経費を予算で認めて翌年度に回すもの。債務負担行為は、今年度の予算の金額を超える債務を契約で負えるように、前もって定めるものです。どちらを使うかは、財政担当と相談して決めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-law.81577058.png",
+              "sha256": "8157705822fc5c3b7f9807c33f46233db3c5e25ea6d4015a2f31610579039135"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-law-diagram.7c7425e5.png",
+            "sha256": "7c7425e5e12ad7d5e2b444366c7bdb5deedeb10fa52e1cbfd21d3201cae29681",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8157705822fc5c3b7f9807c33f46233db3c5e25ea6d4015a2f31610579039135"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-council",
+          "inputSha256": "162485bc8f4198a7aebb00f901ca18eac913ff8f49411d20ff71b9624e0a631d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『議決が要る工事は逆算する』。 図の表題『政令が示す基準（工事）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『市（指定都市を除く）』 『1億5千万円以上』、2行目 『町村』 『5千万円以上』、3行目 『実際』 『団体の条例で確認』。 この場面の説明（文字にしない）: 金額の大きい工事の契約は、議会の議決が必要です。政令の基準では、指定都市を除く市で一億五千万円以上、町村で五千万円以上です。実際の基準は条例で決まります。該当する工事は、議会の会期から逆算して入札の時期を決めます。予定価格を条例と照らして、議案になるかを見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-council.ea4b0e95.png",
+              "sha256": "ea4b0e9518d885f4dad7c730bc6992a9da2401651bde6359090d7b100b30478b"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-council-diagram.c5ae0df5.png",
+            "sha256": "c5ae0df524ad671048c8afb0371905def8587121fa79c30152f64bc8e0e462b6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ea4b0e9518d885f4dad7c730bc6992a9da2401651bde6359090d7b100b30478b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-contract",
+          "inputSha256": "07b8f3f70bd933a756fbb7f0fe5465d31e31649d44c67faddf5c5d8f17b18231",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『契約の後は監督と検査』。 図に入れる文字: 『監督で途中を確かめる』 『検査で完了を確かめる』 『出来た部分も確認』。 この場面の説明（文字にしない）: 契約した後も、職員は適正な履行と完了を確かめるために、監督か検査をします。造るのは受注者ですが、確かめる役目は発注者にあります。春の要点は、自分の団体の日付を暦に書き、見通しを公表して、発注の時期を年間に散らすことです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c02-contract.2cd88bff.png",
+              "sha256": "2cd88bff7cbc379c81bf965c2fdf17977a52a734f75304004c08e6309e7dde30"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c02-contract-diagram.f4ae8661.png",
+            "sha256": "f4ae8661c66bd0ee631893c61f5271580bff1e4489a6611c08b00c9f61027374",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2cd88bff7cbc379c81bf965c2fdf17977a52a734f75304004c08e6309e7dde30"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-title",
+          "inputSha256": "fa7655ce2aa91523075e2b315c273680e42dce26a3237af94cbd0341238f3a40",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 出水期と災害への備え』。 図に入れる文字: 『川の工事・点検・復旧』。 この場面の説明（文字にしない）: 第3章は、梅雨から秋の出水期です。川の水が増えやすいこの期間は、工事の組み方にも、役所の当番や巡視にも影響します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-title.9136568e.png",
+              "sha256": "9136568eb07e112fd3f980a4730df2b616d06f205dc4ce8031193c85c547ffb8"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-title-diagram.c3df864d.png",
+            "sha256": "c3df864d97e1869ac94a658915e6c7a10816a375092e13f5eaa061b4de404545",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9136568eb07e112fd3f980a4730df2b616d06f205dc4ce8031193c85c547ffb8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-meaning",
+          "inputSha256": "561d643fc5763b4771e68845347447499233b992789efbc3d3104d2f2da0b6e8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出水期は梅雨だけではない』。 図に入れる文字: 『融雪の増水』 『梅雨』 『台風の時期』。 この場面の説明（文字にしない）: 出水期は、梅雨だけを指す言葉ではありません。雪解けの増水や台風の時期も含み、川が増水しやすい期間として、管理者が地域や川ごとに定めます。同じ市の中でも、川によって扱いを確かめる必要があります。工事側が梅雨だけと思うと、台風や雪解けの備えが手薄になります。自分の現場がどの川にあるかを、まず地図で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-meaning.dd5ae7e9.png",
+              "sha256": "dd5ae7e91fc4b35aebbb0cb6206a4de22b9f33c445a78601e554c20f62654248"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-meaning-diagram.58257018.png",
+            "sha256": "58257018a18790d770f92717d69fc11ac6831466ee0545060242e5808b82fdce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dd5ae7e91fc4b35aebbb0cb6206a4de22b9f33c445a78601e554c20f62654248"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "融雪・梅雨・台風が矢印なしの並列で描かれ、文字も一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-limit",
+          "inputSha256": "68fa88da6b20137c6f928de16697257daba8d33eff872bed38f38388570ee539",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『国の川と、県や市の川』。 図に入れる文字: 『国の川は出水期は原則工事なし』 『県や市は管理者が定める』 『撤去の日数を逆算』。 この場面の説明（文字にしない）: 国が管理する川では、出水期には原則として河川の工事を行わず、一部の工種は条件付きで施工できます。県や市の川は、期間も条件も管理者が定めます。発注の前に資料で確かめ、川の水をせき止める仮締切りは、撤去に何日かかるかを逆算して、工程を組みます。 前回の不合格の理由を直す: 絵・矢印・地図は一切描かない。指示の文字だけの3行の表にし、各行の文字を大きく置く。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-limit.625c3e55.png",
+              "sha256": "625c3e5519b2eac9111ba4c0c87383e8f5823a76ffb5ad123b88b03fbaa894e1"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-limit-diagram.9a6e7343.png",
+            "sha256": "9a6e73439e1b3adce470fbe58d7eda4e5020b00fe39c16e5ed88025e9197afb1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "625c3e5519b2eac9111ba4c0c87383e8f5823a76ffb5ad123b88b03fbaa894e1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-inspect",
+          "inputSha256": "c7e031963e8e80d7c9781ea7376a160065a65b05517d13ed6d7d76cf57025357",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出水期の前に済ませる点検』。 図に入れる文字: 『巡視と点検』 『堤防や水門・樋門』 『出水期前に実施』。 この場面の説明（文字にしない）: 出水期に入る前には、施設の点検です。河川の管理者には巡視と点検が求められ、堤防や水門、樋門など対象の施設は年一回以上点検します。国の点検の要領では、出水期の前などに定期点検を行います。点検の結果は、出水前の手当てを決める材料です。準用河川を預かる市町村にも、参考になる要領があります。 前回の不合格の理由を直す: 水門・樋門が堤防や川と切り離されて堤内の平地に立っており構造が誤り。対象・内容・時期という並列の項目を矢印でつないで手順に見せている。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-inspect.d3b5a142.png",
+              "sha256": "d3b5a142f9280a0fff097b2abe85c01e628ff70c99166d183a3a4146792e20c0"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-inspect-diagram.9de35ec2.png",
+            "sha256": "9de35ec211a78e044968499f8c60f5e27216646691fda9f1e049727fda96c1fd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d3b5a142f9280a0fff097b2abe85c01e628ff70c99166d183a3a4146792e20c0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-weak",
+          "inputSha256": "a581d2415ca7eb7fac576b4cf211eab6b9a9a815d97f6c237d510c166a3c75c7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『弱い場所を一覧で知る』。 図に入れる文字: 『毎年見直される』 『弱点の種類』 『重要度AとB』。 この場面の説明（文字にしない）: 水防法では、市町村にも区域の水防を十分に果たす責任があります。堤防の弱いところは重要水防箇所という一覧にまとめられ、種類ごとに重要度が二段階で示されます。出水期に堤防を開削する工事や、本堤に影響する工事の箇所などは、これとは別に要注意区間になります。毎年見直されるので当年の版を確かめ、巡視で危険を見つければ管理者へ連絡します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-weak.7db5a729.png",
+              "sha256": "7db5a7294f75a1c65b2df7c4e6da94bbd1806a302a289b082fb4a43fc8f6b616"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-weak-diagram.bd9f8dbe.png",
+            "sha256": "bd9f8dbe7f244bd6d8a75f088630d4ff070c0d4508f54d94586334bcbf720943",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7db5a7294f75a1c65b2df7c4e6da94bbd1806a302a289b082fb4a43fc8f6b616"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-info",
+          "inputSha256": "ce8641a13a5de967f44cedce6349869861b1cc466bb510b2c213a3956658c265",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『洪水の情報と現場の対応』。 図の表題『工事現場の目安（洪水予報河川）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『レベル2』 『退避の準備』、2行目 『レベル3』 『機材撤去を完了』、3行目 『レベル4』 『全員が退避』。 この場面の説明（文字にしない）: 洪水予報で出る情報の名前は、令和8年の五月下旬に改まりました。洪水予報を出す川の工事では、氾濫注意報のレベル2で退避の準備、氾濫警報のレベル3で資機材の撤去を終え、氾濫危険警報のレベル4で全員が退避する、が目安です。ほかの川は出る情報が違うので、着工前に管理者へ確かめ、基準を文書で決めます。警報が出てから始めるのでは遅い場合があります。 前回の不合格の理由を直す: レベル3で『機材撤去を完了』、レベル4で『全員が退避』なのに、どの行の挿絵にも建設機械が川岸に残り、レベル4では水が届いていて本文と矛盾する。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。レベル2・3・4と対応の3行だけにし、機械や川の挿絵を入れない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-info.36afae55.png",
+              "sha256": "36afae55e3cd885039a20501b69ea54de80527815da5de266f5abb22b4656b79"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-info-diagram.a404e420.png",
+            "sha256": "a404e420fb8cc8f8be7f800c1d7b9e7a512ae0d6fe3c3a9a4cffadd804f8daaa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "36afae55e3cd885039a20501b69ea54de80527815da5de266f5abb22b4656b79"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-upstream",
+          "inputSha256": "4edb39689de90ccf244de3134c7ce309b7e3fcfc436fc76435ede9e3719097e4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『頭上の空だけを見ない』。 図に入れる文字: 『上流の雨』 『水位の変化』 『ダムの放流の通知』。 この場面の説明（文字にしない）: 現場の空が晴れていても、川の水位が上がることがあります。水位を左右するのは、上流の流域に降った雨だからです。上流にダムがある川では、放流の影響で時間がたってから水位が上がることもあります。上流の雨と放流の通知を合わせて見ます。空模様だけでなく、流域全体を見て判断します。 前回の不合格の理由を直す: ダムが川をせき止めず、川の脇の岸に建って横から放流する形になっていて、上流にダムがある川として誤り。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。『上流の雨』『水位の変化』『ダムの放流の通知』の3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-upstream.a370f5ca.png",
+              "sha256": "a370f5ca83e04ceb81dea25e5cbc38069517b836e3b0ba12944c2ca76ee54872"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-upstream-diagram.b3c8604b.png",
+            "sha256": "b3c8604b2b6cd74f1001aeb409b5ec5bfca6f0268de3c029ab4bb45bbfd9ae6b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a370f5ca83e04ceb81dea25e5cbc38069517b836e3b0ba12944c2ca76ee54872"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-disaster",
+          "inputSha256": "923a8823f6a601163d40b953ab91642fe375721c4ee4e6ca8e1314bd07066ad0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『被災したら動きが切り替わる』。 図に入れる文字: 『まず巡視と安全確保』 『被害を把握』 『復旧の事業へ』。 この場面の説明（文字にしない）: 台風や豪雨のあとは、まず巡視や危険箇所への対応といった管理の仕事が先に立ちます。その後、被災した施設を直す復旧という事業の仕事に移ります。国が費用の一部を負担する仕組みがあります。二つの仕事が、短い期間で入れ替わっていきます。誰が現場を見て、誰が記録するかを、先に決めておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-disaster.4cdf493c.png",
+              "sha256": "4cdf493c58d11557e69323815075314567d513ec746a99aa6676cb681f0df2b7"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-disaster-diagram.f3f4d851.png",
+            "sha256": "f3f4d85183a6ee932c9bafb5cc8572a9da184c1818406d056a657e74b8108a47",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4cdf493c58d11557e69323815075314567d513ec746a99aa6676cb681f0df2b7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-timeline",
+          "inputSha256": "322f74e3a210e5cda69b516bc35ab3188aedf4d5ec5062c5d29908c2094deb20",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『復旧の手続きの目安』。 図の表題『国の資料の目安』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『報告』 『終息後10日以内』、2行目 『査定』 『通常は被災後2か月以内』、3行目 『応急工事』 『査定を待たず可』。 この場面の説明（文字にしない）: 国の資料では、災害が終わってから十日以内に被害の報告を出し、国の査定は通常、被災後二か月以内に行われます。応急の工事は、査定を待たずに始められます。急ぐ時期と、記録を残す時期が重なります。日数の扱いは、県の担当にも確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-timeline.ddd601ff.png",
+              "sha256": "ddd601ffdb06668c549c72a6386d96733128777ced4fb50f7f59fd1997f872ac"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-timeline-diagram.d90b2c52.png",
+            "sha256": "d90b2c52a3b6ed7329a3ae00784d79f53325904be53539721a8ed412552bcd7f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ddd601ffdb06668c549c72a6386d96733128777ced4fb50f7f59fd1997f872ac"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-photo",
+          "inputSha256": "c38ddadf1d66c4e0713c7288fb03e1207c9c472ec3352a7b6ed93ce279e540a8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『写真は手を付ける前に』。 左の列の見出し『後で撮る』、右の列の見出し『着手の前に撮る』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『被災の姿』 左『もう残っていない』 右『証拠として残る』。 この場面の説明（文字にしない）: 査定の前に工事を始める場所では、被災の状況を示せるものが写真だけになる場合があります。重機を入れる前に撮っておくことが大切です。撮り直せない記録なので、迷ったら先に撮ります。撮った日時と場所も分かるようにしておきます。全景と近景の両方を撮ると、後で説明しやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-photo.c217ebe0.png",
+              "sha256": "c217ebe079122af1d0a75cf96ae7c3760665ccc16c6322a32797a844b7a7b255"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-photo-diagram.3feecf95.png",
+            "sha256": "3feecf9562e92572d815ea1e4661f719300f0aa7d471c2ae6e09b853f0527f68",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c217ebe079122af1d0a75cf96ae7c3760665ccc16c6322a32797a844b7a7b255"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-exp",
+          "inputSha256": "a9057865c97c43fcfebcffdd716149b266794728cc48dbb52d4341286ccf954d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『運営者が担当した災害査定』。 図に入れる文字: 『被災箇所の設計書』 『復旧の額を出す』 『多くの工事を発注』。 この場面の説明（文字にしない）: 運営者は発注者の側で、入って一年目に大きな災害を経験し、災害査定を担当しました。被災箇所の設計書を作り、復旧の額を出し、国の査定を受けて費用を確保しました。そのあと、多くの復旧工事を発注しました。制度の順番を知っていると、次の書類を早く準備できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-exp.df9f89a9.png",
+              "sha256": "df9f89a9b69e0e5a7dc007b62b5a7da566fd6bc74b7f5915f5e692869f7dcfeb"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-exp-diagram.5021c314.png",
+            "sha256": "5021c31435f175ad104ef7dda407e406a0ef18605bae6e3877cc9a70d59d2a2e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "df9f89a9b69e0e5a7dc007b62b5a7da566fd6bc74b7f5915f5e692869f7dcfeb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-after",
+          "inputSha256": "db4fbeece88529b8bd3e05798e9c5670c0af9246b4ddd645e786a25e88a1edc7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『査定の先まで見て暦に入れる』。 図に入れる文字: 『査定の準備』 『復旧工事の発注』 『通常の仕事は続く』。 この場面の説明（文字にしない）: ここから渡せる判断は、査定を終点にしないことです。費用が決まれば復旧工事の発注が続き、通常の仕事も止まりません。この章の要点は、川ごとの期間と条件を確かめ、撤去と退避の基準を先に決め、被災したら手を付ける前に写真を残すことです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c03-after.eeb96b71.png",
+              "sha256": "eeb96b713169c02b7ee4b05f9dfdec4d14804bbe7b3de0498fd061a29849862c"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c03-after-diagram.916a5589.png",
+            "sha256": "916a55894cabc6401be7556d7150fb5c0032a24c9e1c94fcdb79944b230ab255",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "eeb96b713169c02b7ee4b05f9dfdec4d14804bbe7b3de0498fd061a29849862c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-title",
+          "inputSha256": "62dda1c70f1be0fb21cbdb055ebb0547b48415a62944ce926c63bdc5acca008e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 決算と会計検査』。 図に入れる文字: 『前年度を説明する仕事』。 この場面の説明（文字にしない）: 第4章は、夏から秋にかけての決算と監査、会計検査です。前の年度に使ったお金と造ったものを、後から説明する仕事になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-title.8a00e952.png",
+              "sha256": "8a00e95295900855441d23061635a23890221b9b2d905c07079dda5e7e21bb6e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-title-diagram.cf67c8dc.png",
+            "sha256": "cf67c8dc8ebc41f6cb6cb478c426353a5aa7787c671e822718e000313014af1c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8a00e95295900855441d23061635a23890221b9b2d905c07079dda5e7e21bb6e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-settle",
+          "inputSha256": "dadfe6dee120dc5c1bd5c50f777c411c8897dac397231e4703e658cc9e072aba",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『決算が議会に届くまで』。 図の表題『決算の流れ』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『会計管理者』 『3か月以内に長へ提出』、2行目 『長』 『監査委員の審査に付す』、3行目 『長』 『次の予算の会議までに議会の認定へ』。 この場面の説明（文字にしない）: 会計管理者は、出納を閉じてから三か月以内に決算を、知事や市町村長に提出します。知事や市町村長はそれを監査委員の審査に付し、監査委員の意見を付けて、次の通常予算を審議する会議までに、議会の認定にかけます。土木の担当には、この説明の資料づくりが回ってきます。前の年度の担当が異動していることもあるので、資料の場所を確かめます。 前回の不合格の理由を直す: 絵・矢印・地図は一切描かない。指示の文字だけの3行の表にし、各行の文字を大きく置く。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-settle.57a24726.png",
+              "sha256": "57a24726096518a359abf0bd599940b045013bd8b4e1f4c174d0b41be3327867"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-settle-diagram.853ae1b8.png",
+            "sha256": "853ae1b8634635b66dbb2a822a3cbf42f05622c83198e06671baa3b958414c91",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "57a24726096518a359abf0bd599940b045013bd8b4e1f4c174d0b41be3327867"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-result",
+          "inputSha256": "f74f6bfbadd9162e99b69f31323bf2be451a8c6bbf33feafeb416fab83a26255",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『成果を説明する書類』。 図に入れる文字: 『主要な施策の成果』 『予算と同じ事業名』 『数えて確かめられる形』。 この場面の説明（文字にしない）: 認定にかけるときは、主な施策の成果を説明する書類も出します。書き方は自治体の様式で決まります。土木なら、完成した延長や箇所のように数えられる成果を、予算の事業名とそろえて書くと、突き合わせやすくなります。これとは別に、監査委員は財務の事務を毎年度少なくとも一回監査します。聞かれた書類がどこにあるかを、すぐ答えられるようにしておきます。数字の元になった資料も、一緒にまとめておくと安心です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-result.a67e36f7.png",
+              "sha256": "a67e36f7564eabd7b2cd63e362dc0a8f4ae560b4b16207efb5758803f48fe09d"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-result-diagram.ce561dce.png",
+            "sha256": "ce561dce92fd97cc6b18021183d79d8334e9476698405ebe94fb5ed97aa960af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a67e36f7564eabd7b2cd63e362dc0a8f4ae560b4b16207efb5758803f48fe09d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-boa",
+          "inputSha256": "4f4d52122fe5f58757328ce321863d6595b2f08b182acd786a9d53e443c41584",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『会計検査院の検査』。 図に入れる文字: 『国の補助や交付金』 『国の補助を使う自治体の工事も』 『受注者の記録も裏付けになる』。 この場面の説明（文字にしない）: 国の補助を受けた事業には、会計検査院の検査も入ります。国が直接または間接に補助金を出している会計は、検査院が必要と認めれば検査できます。国の補助を使って地方公共団体が発注する工事も、その範囲に入ります。自分の事業に国費が入るかを、最初に確かめておきます。受注した会社が残した記録も、発注者が説明するときの裏付けになります。 前回の不合格の理由を直す: 受注者の記録の書類が、国会議事堂の絵を拡大した虫眼鏡の側から自治体の工事へ向かって出ており、誰の記録がどこへ行くかが逆。虫眼鏡の中が国会の建物で会計検査院にも見えない。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-boa.db37b3e5.png",
+              "sha256": "db37b3e5ca6806cc227f6d8337b0199ca84db91ec913e0e062a3d10f621c616e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-boa-diagram.dd766044.png",
+            "sha256": "dd766044540e179b102f68bd795852aecf4dcf2ee5981b54da7bfffa7db2e6f3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "db37b3e5ca6806cc227f6d8337b0199ca84db91ec913e0e062a3d10f621c616e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-two",
+          "inputSha256": "24897cd396ea565c18c594f790049b628212a72a9b6da04d2106e44f404d6c72",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『検査の2つの形』。 図に入れる文字: 『書面：書類を出して確認』 『実地：現場で帳簿と出来栄え』 『求められれば応じる』。 この場面の説明（文字にしない）: 検査には二つの形があります。書面の検査は、契約書や請求書などの書類を提出して確かめます。実地の検査は、会計検査院の職員が現場に来て、帳簿を確認し、担当者に質問し、工事の出来栄えも見ます。求められれば応じる義務があります。現場に質問が来ることも想定しておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-two.dd4d91a2.png",
+              "sha256": "dd4d91a2d541272ea969f9775bea9889f456a8e7606b993df8c6089c77efcf69"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-two-diagram.0f3aa1a5.png",
+            "sha256": "0f3aa1a599dd610ad57f7608052787a208080685365b50560301b2b5a340f876",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dd4d91a2d541272ea969f9775bea9889f456a8e7606b993df8c6089c77efcf69"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-view",
+          "inputSha256": "da73da22414315d5ffa8d44dbdd77e1e891f8b5819f9b45201ea64b1e2c263ef",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『何を基準に見られるか』。 図に入れる文字: 『正しい表示と法令』 『経済性と効率性』 『目的を果たせたか』。 この場面の説明（文字にしない）: 検査は、表示が正確か、法令や予算どおりかだけを見るのではありません。費用が過大でないか、同じ費用でもっと成果が出せなかったか、そして目的を果たしているかまで見られます。工事の出来栄えは、記録と現地の両方で説明します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-view.c9284c07.png",
+              "sha256": "c9284c07c06793aa20bc4a3689659df42bcb2295162b2ce33f6df1111e19472f"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-view-diagram.9ecceb92.png",
+            "sha256": "9ecceb926b7207cc08a22b1277d585893c0e9ab17d8196e95a1d4a6ab786b658",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c9284c07c06793aa20bc4a3689659df42bcb2295162b2ce33f6df1111e19472f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-timing",
+          "inputSha256": "3b4fe8ba00d5ea1c3b0190788dd82642224de4456f359ace59f16a0275fb6098",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『いつ来るかは読めない』。 図に入れる文字: 『時期と事業は読めない』 『帳簿を保存する』 『説明の根拠を残す』。 この場面の説明（文字にしない）: いつ、どの事業が選ばれるかは、こちらからは読めません。そのため、書類はいつでも説明できる状態にしておきます。社会資本の交付金の帳簿は、交付期間が終わった後、五年間の保存が定められています。検査の直前にまとめて作ろうとしないことです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-timing.8454a636.png",
+              "sha256": "8454a636d53153b741b91abaf2766a55c164c66d21f402cfe3cf1ad151efc1af"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-timing-diagram.80dcb6e4.png",
+            "sha256": "80dcb6e477c90dc88b71fef38911ed168834b79a0dfeb717f63831a1861508f2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8454a636d53153b741b91abaf2766a55c164c66d21f402cfe3cf1ad151efc1af"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-records",
+          "inputSha256": "a45c47d2c4f445adb4205a624dccdfac21fc3f6e15329a9678b8762188ede4db",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『発注者が残す記録』。 図の表題『揃えておく書類』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『契約』 『入札の経緯と変更の協議』、2行目 『設計』 『数量と単価の根拠』、3行目 『監督』 『段階確認と打合せ』。 この場面の説明（文字にしない）: 発注者が残したいのは、入札と契約の経緯、変更の協議の記録、設計の数量や単価の根拠、そして監督と段階確認の記録です。検査の場で問われるのは、後で作った説明ではなく、その場で残した事実です。誰が何をいつ残すかも、施工の前に決めておきます。受注者の側には、出来形の写真や品質の記録が求められます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-records.2ff7fc54.png",
+              "sha256": "2ff7fc54f42d044287a6d4d03c3a242eb25407d1592af89685a45cd213aff744"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-records-diagram.c8ee5d79.png",
+            "sha256": "c8ee5d798fae8eb2dd823067eaf203add9e6cc3b645d834536653659045e7c30",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2ff7fc54f42d044287a6d4d03c3a242eb25407d1592af89685a45cd213aff744"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-case",
+          "inputSha256": "d0c51a465befe426494d2d954a0a9accc71edc25a268b2e77cdcfd1d3e9fc9ca",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『公表されている指摘の例』。 図に入れる文字: 『概算の数量で設計』 『実際は大きく減った』 『変更せず割高に』。 この場面の説明（文字にしない）: 令和4年度の決算検査報告には、概算の数量で設計した仮設が実際は大幅に少なくて済んだのに、設計を変えず割高になった事例があります。要点は、成果を数で示し、根拠を残し、条件が変わったら変更の手続きをすること。備えは日々の記録で作られます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c04-case.a81e024c.png",
+              "sha256": "a81e024c96319874d559ab5d61b703c57d6759f5b373cbda2e9da15d3248bcaa"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c04-case-diagram.a8af7ff7.png",
+            "sha256": "a8af7ff7110bb17e7754e13b617ff12cd634f4672d5da67da57ad52fb7df5870",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a81e024c96319874d559ab5d61b703c57d6759f5b373cbda2e9da15d3248bcaa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-title",
+          "inputSha256": "68d5cda3ffd066f8f84b941f329b0b747754f2813d2d033121887f73242fb595",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 来年度の予算をつくる』。 図に入れる文字: 『要望・財源・日程』。 この場面の説明（文字にしない）: 第5章は、秋から冬の予算づくりです。要求の締切は、事業の中身が固まるのを待ってくれません。要望と点検の結果を、早めに整理します。予算の話は、現場の話とつながっています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-title.dfa7e1c2.png",
+              "sha256": "dfa7e1c299a2fe5f11e28e73b7e292c16426603d0ce6eccb0e47cd5b4e0c0636"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-title-diagram.d741e825.png",
+            "sha256": "d741e82511257e40a7b2a5b0ef695fbf59adb438da12e1a800a2160f7f6fca56",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dfa7e1c299a2fe5f11e28e73b7e292c16426603d0ce6eccb0e47cd5b4e0c0636"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "要望・財源・日程の文字が一致し、振り分けの順と矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-schedule-example",
+          "inputSha256": "3e6acf1ea1fa26921cdd7e5a4786d57a447fc68afce088932575ceeb2ab1f3e6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『予算編成の日程の例』。 図の表題『時期の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『10月』 『方針と各局の要求』、2行目 『11・12月』 『財政の調整』、3行目 『1月』 『市長への報告と査定』、4行目 『2・3月』 『公表と議会の議決』。 この場面の説明（文字にしない）: 例として、ある政令指定都市が公表している流れです。十月に方針と各局の要求、十一月から十二月に財政の調整、一月に市長の査定、二月に予算案の公表、そして三月までに議会の議決です。自分の団体の日程は公開資料で確かめます。自分の日程を知れば、資料を用意し始める月が決まります。秋の現場が忙しい人ほど、早めの準備が効きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-schedule-example.f57a2bad.png",
+              "sha256": "f57a2badd1e69006ff4e866e835a9e9bf943bcdeab31fe564b3fd46ef270f433"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-schedule-example-diagram.51fcdac2.png",
+            "sha256": "51fcdac2fffab2885c6a48380271a792d1845df453503120fc1e0a7db1daba29",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f57a2badd1e69006ff4e866e835a9e9bf943bcdeab31fe564b3fd46ef270f433"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-deadline",
+          "inputSha256": "3699dab1733ed627d759636d6a33e31cb4b9f1d2490e9a87f87eedd2505c9a8a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『議会への提出には期限がある』。 図に入れる文字: 『長が予算を調製』 『都道府県と指定都市：年度開始の30日前まで』 『その他の市と町村：年度開始の20日前まで』。 この場面の説明（文字にしない）: 予算は知事や市町村長がまとめ、年度が始まる前に議会の議決を受けます。議会への提出は、遅くとも、都道府県と指定都市が年度開始の三十日前、その他の市と町村が二十日前です。担当課の要求は、そこから逆算して動きます。締切より前の準備が、担当の余裕を決めます。 前回の不合格の理由を直す: 『長が予算を調製』と都道府県・指定都市の期限が同じ1行に詰め込まれ、長が予算を調製するのは都道府県と指定都市だけのように読める（文字も小さい）。文字だけの表を3行にする。1行目は『長が予算を調製』だけ、2行目は『都道府県と指定都市：年度開始の30日前まで』、3行目は『その他の市と町村：年度開始の20日前まで』。1行に2項目を入れない。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-deadline.f10f66d3.png",
+              "sha256": "f10f66d3f7bd0d4277914c145c835160d03ca3f08a008c5d57838905856cdfb7"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-deadline-diagram.e99dd995.png",
+            "sha256": "e99dd9953d9c326af2bdf78b67962abc89bb3b12f04b232e5c8d5803522b1a4c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f10f66d3f7bd0d4277914c145c835160d03ca3f08a008c5d57838905856cdfb7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行に1項目ずつ分かれ、見出しと3項目の文字と30日・20日が指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-request",
+          "inputSha256": "066446f4db48b784d0c1fab03f18f5f5d9e9009029157d1a5a1675ab00b2ecdb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『要望は受け付けても事業ではない』。 図に入れる文字: 『誰の施設か』 『何で対応するか』 『財源とどの年度』。 この場面の説明（文字にしない）: 地元の要望は、受け付けた時点では事業ではありません。誰の施設か、何で対応するか、財源、年度の順に振り分けます。市の道か県の道かを台帳で確かめ、市の施設でなければ管理者へ引き継ぎ、そのことを要望した人に返すところまでが窓口の仕事です。約束してから国道だと分かる手戻りを防げます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-request.e2d12194.png",
+              "sha256": "e2d12194315b66f616e69a2767ad16f100aa81bd9879c7ffd1b1d51244b6700c"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-request-diagram.2d812c02.png",
+            "sha256": "2d812c02c298e73afdb068bd3958d7eb23828257494a2e3dc4f9aa3ad38c13de",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e2d12194315b66f616e69a2767ad16f100aa81bd9879c7ffd1b1d51244b6700c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-maint",
+          "inputSha256": "8610cfd64c8f2be26473ca296cd58a6937579e19eeb6d2faf405c10655454bfd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『維持修繕か事業化か』。 図に入れる文字: 『局部の不具合は維持修繕』 『幅や線形の変更は事業化』 『危険は順番を待たせない』。 この場面の説明（文字にしない）: 市の施設と分かったら、現地を見ます。穴や側溝の土砂のような局部的な不具合は、維持修繕の中で対応します。幅や線形を変える必要があるものは、事業化を検討します。危険が迫っていれば、順番を待たせません。要望書に載ったからといって、すぐ新しい事業にはしません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-maint.2f711efa.png",
+              "sha256": "2f711efa9bfc4c76c5ab0be215d4caa850dafe1ae2df2278e4cfb9ad00b7be71"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-maint-diagram.465a8a9f.png",
+            "sha256": "465a8a9f6837cf057aecbfe7ea7c3565f379567b9316eb9ccb2f6c212a66c0c3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2f711efa9bfc4c76c5ab0be215d4caa850dafe1ae2df2278e4cfb9ad00b7be71"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-rank",
+          "inputSha256": "8150856bab79755f89078e72af62d6b8f2c92e0f62b4dfb36c4d88fc4408c772",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『順位を付けて理由を残す』。 図に入れる文字: 『危険性と緊急性』 『効果と重要度』 『確認した内容を記録』。 この場面の説明（文字にしない）: 構造を変える要望は一度に実施できないので、危険性や緊急性、効果で順位を付け、現地で見たことを写真と一言で残します。土地の提供が要るなら、地権者の意向と境界も早く見立てます。見送った理由も後から説明できるようにしておきます。要望した人に伝える理由にもなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-rank.7513a1e4.png",
+              "sha256": "7513a1e41dfa5512be95810ba2869f55c1a6b7079512fa543e7eb0e844b9f8a2"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-rank-diagram.a28a33be.png",
+            "sha256": "a28a33be75e4b92a952afbb2325af7a6acf074212914443e313de36fec9169af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7513a1e41dfa5512be95810ba2869f55c1a6b7079512fa543e7eb0e844b9f8a2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-grant",
+          "inputSha256": "d9493d5a4561ad1d979839433d85c106f0174878e6d63256c280f915df6247ac",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『交付金は計画に載せて使う』。 図に入れる文字: 『整備計画を提出』 『毎年度の交付申請』 『終了時に評価』。 この場面の説明（文字にしない）: 社会資本整備総合交付金は、事業を計画に載せて使います。市町村は社会資本総合整備計画を国に出し、毎年度交付を申請し、期間の終わりに評価します。交付が決まる前は、補助の対象になる可能性がある、という言い方にとどめます。要望者に着工の年度を伝えるのは、予算の議決と、国の交付決定を待ってからです。計画の期間は、おおむね三年から五年です。 前回の不合格の理由を直す: 計画の提出先が国会議事堂の絵になっていて、語りの「国に出す」と合わない。左右の円も画面の端で切れている。3つの円を画面の内側に収め、提出先の建物の絵をやめて書類の絵だけにする。3つは語りに順番があるので、円の間の矢印は残す。文字は今のまま",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-grant.85f692c0.png",
+              "sha256": "85f692c0320c750cf9ca537a2d1c3f9b46c21f72390f70e7cd06f4f6e205879d"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-grant-diagram.cc860b9f.png",
+            "sha256": "cc860b9ffb28ae700f2058cd2f75560c6d97909ec73121dd90b43187a4aa17db",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "85f692c0320c750cf9ca537a2d1c3f9b46c21f72390f70e7cd06f4f6e205879d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、国会の絵が無く、提出・毎年度の申請・終了時の評価の矢印が語りの順と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-supplement",
+          "inputSha256": "f08bb21b76c3c1523e5485aa7b28d0c09c05cdcb2e1fa4326dda288dc8fab327",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『予算は成立後も動く』。 図に入れる文字: 『交付の決定が見込みとずれる』 『繰越しの定めを置く』 『国の補正への対応』。 この場面の説明（文字にしない）: 予算は、成立した後も動くことがあります。国の交付の決定が見込みとずれたとき、繰越しの定めを置くとき、国の補正予算に対応するときなどは、補正予算で整えます。通知の時期を見ながら、議会の予定と合わせて準備します。 前回の不合格の理由を直す: 補正予算で対応する並列の3場面を矢印でつなぎ、順に起こる手順に見える。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-supplement.7aff02f5.png",
+              "sha256": "7aff02f5aa55c35da33d4e07e573f2e67b9a585567844d54ba4bb3e82d5df2b4"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-supplement-diagram.d6d8efcf.png",
+            "sha256": "d6d8efcf16d00d0d68d42b07c140578fa1cd547b5ffc92e11f5cc164fdac91af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7aff02f5aa55c35da33d4e07e573f2e67b9a585567844d54ba4bb3e82d5df2b4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-bond",
+          "inputSha256": "8978f49248119feb1bea13f035987242107dc998c82e2e05c3c3623db2c036e3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『市の負担分の財源』。 図に入れる文字: 『一般財源』 『地方債』 『起債担当に確認』。 この場面の説明（文字にしない）: 国の補助を引いた市の負担分は、主に一般財源か地方債で賄います。道路や河川などの建設事業費は、地方債を使える場合があります。日常の維持の経費は、地方財政法の建設事業費の条文には書かれていないので、地方債を担当する人に確かめます。地方債を起こすには、総務大臣か知事との協議が原則必要です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-bond.127a2fa3.png",
+              "sha256": "127a2fa3a5232f673fb19a12f3736462aab0f07760b5381c7a74c730f61c6e68"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-bond-diagram.f7648d23.png",
+            "sha256": "f7648d23ece2251bf63f029867c9661eec375914763acebb87df8dae1ec42d96",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "127a2fa3a5232f673fb19a12f3736462aab0f07760b5381c7a74c730f61c6e68"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-match",
+          "inputSha256": "b47058c855719d5e17773e3bac9bee3319151a1ed3f067ec68c0ce060f1148e9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『財政担当へ持っていく内容』。 図に入れる文字: 『事業の必要性』 『財源の見込み』 『年度をまたぐ事情』。 この場面の説明（文字にしない）: 財政担当には、事業が必要な理由、財源の見込み、用地交渉が年度内に終わらないといった事情をそろえて早く相談します。予算づくりの要点は、振り分けて、順位の理由を残し、財源と年度を見通して要求し、成立後に理由を添えて要望者へ返すことです。共有が遅れるほど、選べる手立ては減っていきます。 前回の不合格の理由を直す: 下向きの大きな矢印の行き先が何も描かれていない。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3項目を矢印なしの3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c05-match.05456cdc.png",
+              "sha256": "05456cdcd376b7fcb51d50a0145a48a55ad0a0b4781bd11da1b6a12e62d71d08"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c05-match-diagram.178fdc3a.png",
+            "sha256": "178fdc3a8195b96b6b64382888e74d8ea570d8a927161d1418c80c3285fd6528",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05456cdcd376b7fcb51d50a0145a48a55ad0a0b4781bd11da1b6a12e62d71d08"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-title",
+          "inputSha256": "22478e70164f7969637e01d6ce50321d860b27c6517aa844965a89991fd4de9e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 冬の仕事と年度末の工程』。 図に入れる文字: 『除雪の当番と工程管理』。 この場面の説明（文字にしない）: 第6章は冬です。雪の降る地域では除雪の仕事が加わりますが、雪の降らない地域には当てはまりません。どの地域でも共通するのは、年度末へ向けた工程の確認です。ここは現場と机の両方を見直す時期です。 前回の不合格の理由を直す: 除雪と工程管理の2つを循環する矢印でつないでおり、互いに回る関係のように読める（本文にその関係は無い）。図をやめて、見出しと『除雪の当番と工程管理』の文字だけにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c06-title.74c0d755.png",
+              "sha256": "74c0d755bc81b068e058a36bd31b58d3a863915303a36178044f751a1f69fd9e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c06-title-diagram.51d0978b.png",
+            "sha256": "51d0978b63b1112ea05e51883118da6f9596a2685366d41d3d8cb813b4a13128",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "74c0d755bc81b068e058a36bd31b58d3a863915303a36178044f751a1f69fd9e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-snow",
+          "inputSha256": "609f1176f3215db093aa44059fa2c7048ffcf1e625dc473b12dcc80795678c2b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『除雪のある地域では』。 図に入れる文字: 『夜間の待機』 『除雪車への同乗』 『地域で大きく違う』。 この場面の説明（文字にしない）: 運営者は発注者の側で、冬の除雪の仕事があり、夜間の待機と、除雪車に同乗する経験をしました。除雪の有無や進め方は、地域によって大きく違います。雪の無い自治体では、この部分は読み替えてください。当番の形は、自分の団体の定めで確かめます。 前回の不合格の理由を直す: 並列の『夜間の待機』『除雪車への同乗』を日本地図を挟んだ矢印でつなぎ、手順に見える。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3項目を矢印と地図なしの3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c06-snow.bfcf7157.png",
+              "sha256": "bfcf715780adca2352f1b03f368edb07179286df6273299921bf1a7d738b31eb"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c06-snow-diagram.28bb165a.png",
+            "sha256": "28bb165ac2887c500a3b86ca1226ae515cbfaf027987949b4f5442ec28829496",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bfcf715780adca2352f1b03f368edb07179286df6273299921bf1a7d738b31eb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-snow-plan",
+          "inputSha256": "55ad50f07573538e0b250e986752e51cb4109a7adb198eaa7f414918ce16220e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『当番を暦に書いて締切と重ねる』。 図に入れる文字: 『当番の予定』 『年度末の締切』 『代わりの担当』。 この場面の説明（文字にしない）: 除雪の当番がある人への提案です。当番の時期を暦に書き、予算の締切や工事の節目と重ねて見ます。重なる週は、書類を前もって仕上げ、急に席を外したときに引き継げる人を決めておくと安心です。予定が崩れる前提で、余白を置く考え方です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c06-snow-plan.5df39396.png",
+              "sha256": "5df39396ce9cee015c3d7d6386158321994630caceec0f8150ed1909a52f115f"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c06-snow-plan-diagram.0726c5b9.png",
+            "sha256": "0726c5b959fa326f43a4979142b0d947741061e11dba2f25c2c2f2f4e21593fd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5df39396ce9cee015c3d7d6386158321994630caceec0f8150ed1909a52f115f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-status",
+          "inputSha256": "6cfb74aca6e0a698b9f19b40133aa46cf380fd5b6b7920b65ad9eb7265819644",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『冬に洗い出す工事の状態』。 図の表題『工事ごとの確認』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『進み』 『予定との差』、2行目 『変更』 『協議が残るか』、3行目 『完成』 『検査の時期』。 この場面の説明（文字にしない）: 冬に入ったら工事を一つずつ確かめます。進みは予定どおりか、変更の協議は残っていないか、検査はいつ入れられるか。現場の条件が設計と違えば、設計図書や代金、工期を適切に変えるのが発注者の責務です。三月に間に合わないものを、この段階で見つけます。受注者と打合せをして、残りの工程を一緒に確認します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c06-status.f671f2af.png",
+              "sha256": "f671f2afbdcf4a04d6db38273a803d3d4fdb608f0c1a69b5fd4a14fa2f4ed42c"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c06-status-diagram.fe78f58c.png",
+            "sha256": "fe78f58c6c695cfaeb2f6c84e12f1e5b15d4b031f4fb0738cf80585d8e3f4c40",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f671f2afbdcf4a04d6db38273a803d3d4fdb608f0c1a69b5fd4a14fa2f4ed42c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-early",
+          "inputSha256": "0f23fa2bc8d83aa6c20f1807b4fdf1e7f6baa4c6a44d5555317daddf9e496d0c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『繰越しの見込みは早く共有』。 図に入れる文字: 『見込みが立った時点』 『財政担当へ相談』 『議会の予定に合わせる』。 この場面の説明（文字にしない）: 繰越明許費は議会の議決を伴う予算で定めるので、終わらない見込みが立った時点で財政担当に相談します。冬の要点は、除雪があれば当番を暦に入れ、どの地域でも工事の状態を早く確かめて、三月に終わらないものは、議会の日程に遅れないよう、財政担当と整理することです。早めに伝えれば、まわりも準備できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c06-early.271bca82.png",
+              "sha256": "271bca825607dc62745f1530124b88336e53512631b1a4003efdd3f6743fc33e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c06-early-diagram.3380e24c.png",
+            "sha256": "3380e24c2bfc32d55a6e75aa8225c3841037f283b409848402fb90c34bddc510",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "271bca825607dc62745f1530124b88336e53512631b1a4003efdd3f6743fc33e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-title",
+          "inputSha256": "4259f685d03a29341609112d2e998969e6d7de00ccbb14b3a14c9c1702e250f5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 年度末の検査と繰越し』。 図に入れる文字: 『検査・支払・繰越し』。 この場面の説明（文字にしない）: 第7章は年度末です。完成の検査、支払い、国への実績報告、繰越しの判断が、同じ月に重なりやすい時期になります。どれも、後ろに次の手続きが続いています。 前回の不合格の理由を直す: 検査→支払→繰越しと矢印でつないでおり、支払いの後に繰り越す順序に読めて誤り。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。見出しと『検査・支払・繰越し』の並びだけにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-title.7634a4cc.png",
+              "sha256": "7634a4cc28a07488378240b7a33eefae7d52b32ae17aa0b3e5545c51f38d9668"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-title-diagram.2273b490.png",
+            "sha256": "2273b4909a813262c993fb9a47c9c26b8eb407c52e3e3bf4d3128c260c138441",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7634a4cc28a07488378240b7a33eefae7d52b32ae17aa0b3e5545c51f38d9668"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-inspect",
+          "inputSha256": "33c0343679304a56ce46bf38672a4d42cb3926c5cf6d50d64b0ff928ca519d1e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『国の標準約款の日数』。 図の表題『国の標準約款の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『完成検査』 『通知から14日以内』、2行目 『完成払』 『請求から40日以内』、3行目 『部分払』 『確認後の請求から14日以内』。 この場面の説明（文字にしない）: 国の標準的な請負契約の約款では、完成の通知を受けてから十四日以内に検査し、合格後の請求から四十日以内に支払います。自治体の工事では、まず自分の団体の契約書と財務規則で日数を確かめます。日数から逆算すれば、完成の遅れが支払いに響く月が分かります。検査の担当者の予定も、早めに押さえておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-inspect.3cf7ea29.png",
+              "sha256": "3cf7ea29e8f67b5524b6840f5e9f3cd1df987569060ccc8847a22a85f45694e1"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-inspect-diagram.2d467c38.png",
+            "sha256": "2d467c381898ccbcf34596ff28e71966f6117ce3aec2fd9ac8e4a0e7f0a17be1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3cf7ea29e8f67b5524b6840f5e9f3cd1df987569060ccc8847a22a85f45694e1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-report",
+          "inputSha256": "f5ddafc2b212d1991f65d8432b98490ca1a5f3689014a8a683615f398a7d9010",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『補助事業は実績報告を出す』。 図に入れる文字: 『事業の完了後に提出』 『国の年度が終わる時も』 『検査の日を先に組む』。 この場面の説明（文字にしない）: 補助事業は、完了したときに、成果を書いた実績報告書を提出します。国の会計年度が終わったときも同様です。報告は完了の後なので、完成検査の予定が後ろへ延びると、書類の準備も詰まります。検査の日を先に決めておく理由です。 前回の不合格の理由を直す: 実績報告の提出の後に『検査の日を先に組む』を矢印でつなぎ、検査が報告より後に読める（実際は完成検査が先）。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3項目を矢印なしの3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-report.aa1fe140.png",
+              "sha256": "aa1fe140dba36fbd147530ea9d5ed11b9c77d5bfccc655ac690788d68a65fb35"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-report-diagram.b5b59c5f.png",
+            "sha256": "b5b59c5f7c19f83b9678ae1ab6f965a1004005c0bd63783a5c7eb0eb671e892a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aa1fe140dba36fbd147530ea9d5ed11b9c77d5bfccc655ac690788d68a65fb35"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-two-kinds",
+          "inputSha256": "d46c72bafebcd721f5d2167923a61abf8dc815f3a06098fd8205fc66afb1c8bd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2つの繰越しの違い』。 図に入れる文字: 『繰越明許費：予算で定める』 『事故繰越し：避けがたい事故』 『繰越明許費の代わりではない』。 この場面の説明（文字にしない）: 繰越しには二つあります。繰越明許費は、終わらない見込みを予算であらかじめ認めておくものです。事故繰越しは、年度内に支出の約束をしたのに、避けがたい事故で支払いが終わらなかった例外で、繰越明許費を予算に入れそこねたときの救済ではありません。遅れが読めるなら、繰越明許費の相談を早く始めます。どちらに当たるかは、財政担当の判断を仰ぎます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-two-kinds.9597c7c2.png",
+              "sha256": "9597c7c26eeab7ff4dd3c17cfac8dd41289371568747b5046fb6301b7763a805"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-two-kinds-diagram.ad4707ff.png",
+            "sha256": "ad4707ff6db8578b6d1fd605f76ba9104c70b78d9ccfa302a6ea2b1793c72f22",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9597c7c26eeab7ff4dd3c17cfac8dd41289371568747b5046fb6301b7763a805"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-split",
+          "inputSha256": "4bc31f89a355cf5f88f218e480bdd016ed7c35d1b0fac50dcd789b914f441fd1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『支払いを年度で分ける』。 図の表題『繰越しの工事の区分』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『前払金』 『団体の運用を確認』、2行目 『部分払』 『団体の運用を確認』、3行目 『完成払』 『引渡しの年度』。 この場面の説明（文字にしない）: 繰り越す工事は支払いを年度で分けます。翌年度に引き渡せば完成払は翌年度の支出ですが、前払金と部分払の扱いは条文だけでは決まらないので団体の運用を確かめます。工期を延ばしたら、前払金の保証事業会社への通知も忘れないようにします。支払いを前年度と繰越しに分けた表を作るなら、決められない欄は空けたまま、確かめる先を書きます。 前回の不合格の理由を直す: 絵・矢印・地図は一切描かない。指示の文字だけの3行の表にし、各行の文字を大きく置く。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-split.27acf343.png",
+              "sha256": "27acf343f718f6ddc501b3484d5600a856c2d5ccfe998642902e563876e85f39"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-split-diagram.c17abbf4.png",
+            "sha256": "c17abbf4d515370296f2c7f39cd146618a798c0c5253dcfdeef009354eb1f09c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "27acf343f718f6ddc501b3484d5600a856c2d5ccfe998642902e563876e85f39"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-calc",
+          "inputSha256": "3f8823b65329a0d51447ceb2f0dd3f26189b55537fb518b1b776b01771c41506",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『繰越計算書と出納閉鎖』。 図に入れる文字: 『繰越計算書を調製』 『次の会議で議会に報告』 『出納閉鎖も5月末』。 この場面の説明（文字にしない）: 繰越しをしたら、翌年度の五月三十一日までに繰越計算書を作り、次の会議で議会に報告します。前年度の出納も同じ五月三十一日で閉じます。前年度の支出として払うものは、この日までに払い終えます。日付が同じなので、まとめて暦に入れます。 前回の不合格の理由を直す: 繰越計算書の調製→議会に報告→出納閉鎖と矢印でつなぎ、出納閉鎖が議会報告の後に読める（出納閉鎖と計算書の期限は5月31日で、報告はその後の会議）。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-calc.c56396e0.png",
+              "sha256": "c56396e0b97f9a34cce8fe19a0ce4b509b48f3f0c13ddc85ecb7254dc927f6ad"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-calc-diagram.5cb06211.png",
+            "sha256": "5cb06211e8663eda9da33349ad350492fb4ac1c9f4cdf2e7c023d1c33351afff",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c56396e0b97f9a34cce8fe19a0ce4b509b48f3f0c13ddc85ecb7254dc927f6ad"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-grant",
+          "inputSha256": "bd10745d6995b6742cfaf99c010bdfa9b3d0af93f87ce768c7711b84023ef552",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『交付金の完了予定も報告』。 図に入れる文字: 『完了予定期日の変更』 『繰越計算書の写し』 『他の補助は各要領』。 この場面の説明（文字にしない）: 社会資本の交付金を充てた事業で、繰越しに伴って完了の予定日が変わるときは、国への報告が必要で、繰越計算書の写しを添えます。ほかの補助事業や団体の内部の規程は、それぞれの定めを確かめます。団体の内部の報告の締切も、合わせて調べます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-grant.1461844b.png",
+              "sha256": "1461844b6832fa75eaafe81a40a84a8c859aab99e829489cc2496bf39db30f96"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-grant-diagram.aba70d47.png",
+            "sha256": "aba70d473d851d00568f1a23397ab6a4324aade2b86baf0194496a5223908f0d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1461844b6832fa75eaafe81a40a84a8c859aab99e829489cc2496bf39db30f96"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-case",
+          "inputSha256": "b0e9bab757c68334facd099ffe147e2c71460d44dad79558c74235579d4239f9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『繰越しには事由が要る』。 図に入れる文字: 『終わるかを日付で判断』 『工期の欄は実際どおり』 『事由を記録する』。 この場面の説明（文字にしない）: 会計検査の報告には、年度内に終わっていて繰り越す理由が無いのに、国の予算を繰り越した補助事業が、不当とされた事例があります。契約書の工期の欄も、実際の工程どおりに書きます。年度末の要点は、検査の日を先に取り、支払いの年度を確かめ、繰り越す理由があるかを日付と工程で確かめて、書類と報告までつなげることです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c07-case.3cf97e82.png",
+              "sha256": "3cf97e82d755d4f0f2b78dc26b4a17854aca87e115c53fde8df2c811ef8d63fa"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c07-case-diagram.8a4a68aa.png",
+            "sha256": "8a4a68aad920e94e4922a09f2d5d8c2ab6f27181451987e4da12de7927080676",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3cf97e82d755d4f0f2b78dc26b4a17854aca87e115c53fde8df2c811ef8d63fa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-title",
+          "inputSha256": "64e5e3b0e92e56af540c4622e338fa6d02225a0d6cc1f8de57b00df86eb8876a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 一年を通して続く仕事』。 図に入れる文字: 『維持管理・審査・説明』。 この場面の説明（文字にしない）: 第8章は、季節の山が無い仕事です。施設を使える状態に保つ仕事、申請を審査する仕事、地元に説明する仕事は、一年中続きます。予定表の空いた所ではなく、先に時間を取る仕事です。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 35.6）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-title.19df2458.png",
+              "sha256": "19df2458e79627f22d1c41ff29d33af2f3f08d4b129f89ec68229f0c38b8dd26"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-title-diagram.c2f455bd.png",
+            "sha256": "c2f455bd4f31c4ec8180982695522ebf490be5194bff9bf2ab8541c80d97c9ec",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "19df2458e79627f22d1c41ff29d33af2f3f08d4b129f89ec68229f0c38b8dd26"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-cycle",
+          "inputSha256": "57f26ac2e7e70ac14ca236502990d2a812c26b75662d529785e1fb56378c4dba",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『管理と事業は回っている』。 図に入れる文字: 『事業で造る』 『供用して管理』 『点検が次の予算へ』。 この場面の説明（文字にしない）: 自治体の土木の仕事は、管理と事業の二つで見渡せます。事業で造った施設は、使い始めると管理の対象になります。点検で傷みが見つかれば、修繕の事業として、また予算の要求に戻ってきます。だから一年の仕事は、直線ではなく輪になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-cycle.da8b91fc.png",
+              "sha256": "da8b91fcf27de582350fa071a4429a3facac6320558a5320155f03623edb8486"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-cycle-diagram.a2ac0388.png",
+            "sha256": "a2ac03883ee1e21e1c68e86850889906460a051df2b39a6281f76714e316b4a5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "da8b91fcf27de582350fa071a4429a3facac6320558a5320155f03623edb8486"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-road",
+          "inputSha256": "4f4d62349aa1d8c0778b7ddf230e8f4e3cc8d273c692ddef078e89844bb96e69",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『橋やトンネルの点検』。 図に入れる文字: 『近づいて目で確認』 『5年に1回が基本』 『年度に割り振る』。 この場面の説明（文字にしない）: 道路の橋やトンネルは、近づいて目で見る点検を五年に一回行うのが基本で、数が多い市町村は年度ごとに割り振ります。早期の措置が必要と診断された橋は、次の点検までに対応すべきとされます。診断の結果は修繕の計画と秋の予算要求の材料です。予算の要求に間に合うように、結果をまとめる時期を決めておきます。 前回の不合格の理由を直す: 点検の方法・頻度・割り振りを矢印でつなぎ、点検して5年たってから年度に割り振る順に読める。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-road.720f1956.png",
+              "sha256": "720f1956531855078318f4c8148a7119d9d5f5f381bac7407a739fc6929af8fe"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-road-diagram.cbf3b24f.png",
+            "sha256": "cbf3b24f5cf3bd3bb21932e4b3ed7d3ffcc4fd623a7c8e928fd36868a05475a1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "720f1956531855078318f4c8148a7119d9d5f5f381bac7407a739fc6929af8fe"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-permit",
+          "inputSha256": "9111a8a9a021dc3e376638796c9b32c4160cb2d3f0fd95a327d4af613eb6ab30",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『占用などの許可の審査』。 図に入れる文字: 『道路の占用』 『河川の許可』 『条件違反への対応』。 この場面の説明（文字にしない）: 道路に電柱や水道管を置くには、道路の管理者の許可が要ります。川の区域の土地や工作物にも、許可の制度があります。条件に違反すれば、取消しや原状回復を命じる場面もあり、審査する側が監督もします。申請の様式や審査の基準は、自治体の規則や要綱で確かめます。 前回の不合格の理由を直す: 並列の『道路の占用』『河川の許可』と『条件違反への対応』を矢印でつなぎ、道路の占用の次に河川の許可を取る手順に見える。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-permit.f1f0d32a.png",
+              "sha256": "f1f0d32aaeb772a5b3ac0d89df33bb09bbaec5ad6d18ec8def8cd333c442e1d0"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-permit-diagram.1b10c447.png",
+            "sha256": "1b10c447f7e52e1a758b58b9f1f9435d6bb6d799a2c724d2f195d8a6919b5903",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f1f0d32aaeb772a5b3ac0d89df33bb09bbaec5ad6d18ec8def8cd333c442e1d0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-exp-dev",
+          "inputSha256": "9eeff74808e3479f33afd716738b7963cf780096a05e6e8856aa9416988c76d5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『開発の審査で見たもの』。 図に入れる文字: 『下流の浸水』 『土砂の流出』 『調整池や沈砂池』。 この場面の説明（文字にしない）: 運営者は発注者の側で、占用の許可や開発行為の審査も担当しました。早さと費用を重んじる申請者に、下流の浸水や土砂の流出を防ぐ調整池や沈砂池を求め、段階に分けた施工を指導しました。 前回の不合格の理由を直す: 「下流の浸水」から調整池へ矢印が入り、浸水した水が池へ流れるように読める。左の2つから池への矢印をやめ、左に「下流の浸水」「土砂の流出」を防ぎたいこととして縦に並べ、右に「調整池や沈砂池」の断面を置き、間は余白だけにする。池の中の水の流れの矢印は残してよい。文字は今のまま",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-exp-dev.e99ce74f.png",
+              "sha256": "e99ce74f9b64d01cc636a0e9a5e863b85e7c8e9f25b11c7904334a26deda1600"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-exp-dev-diagram.6c1045ef.png",
+            "sha256": "6c1045ef41e2385f576804bd7c88a1a9e4a58fb0f861c9792f423bf454f4eda3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e99ce74f9b64d01cc636a0e9a5e863b85e7c8e9f25b11c7904334a26deda1600"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、浸水から池への矢印が無く、池の断面が説明と矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-judge",
+          "inputSha256": "b857b50bb2c272eebd822a6c1449a7957370495fd4798e029fcae0acb911a519",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『審査は下流の人の目で』。 図に入れる文字: 『誰に影響が出るか』 『工事中の水の流れ』 『段階的な進め方』。 この場面の説明（文字にしない）: この経験から使える判断は、申請の敷地の中だけで考えないことです。雨が降ったら水と土がどこへ行くか、下流に誰が住んでいるかを確かめます。建設会社の人は、条件の理由を聞くと対策が立てやすくなります。下流の人の立場から、一度眺めてみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-judge.0f3f2a71.png",
+              "sha256": "0f3f2a713b7c0c1fe83328a1704aa5f834b2b34b88fbe9864bda487b75024dad"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-judge-diagram.45b94521.png",
+            "sha256": "45b9452102aded18e51555b459316252bf4aa9a897891d56633aaaeea2e4e961",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0f3f2a713b7c0c1fe83328a1704aa5f834b2b34b88fbe9864bda487b75024dad"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-exp-explain",
+          "inputSha256": "af3ccd8b0a4760d0451221e9f7d05fefaedb6f446e7f7b24392bf8341c34e688",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『着工の前の地元への説明』。 図に入れる文字: 『住民が来やすい夕方』 『公民館で月1回』 『お知らせも月1回』。 この場面の説明（文字にしない）: 地元への説明についても話します。運営者は、着工の前に沿線の自治会へ、工事の内容と車が通る道と連絡先を説明しました。説明会は住民が来やすい夕方に地域の公民館で月一回開き、お知らせも月一回出しました。工事をする側の会社にとっても、苦情の窓口が分かることは大切です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-exp-explain.ab2d8910.png",
+              "sha256": "ab2d89109bb44a991129e8bd14afd620e1dc32a605fedcfc74ab5ad102d722eb"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-exp-explain-diagram.76400262.png",
+            "sha256": "76400262388edf3bd7c1065b4790a8618b509d4617ee701aa5c3b147d29f7008",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ab2d89109bb44a991129e8bd14afd620e1dc32a605fedcfc74ab5ad102d722eb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-reach",
+          "inputSha256": "bf1f2d332b68895bac7d5e7937ead2ba02cd5f8ed20c784b7af73f68b8cdb46f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『届く形を先に考える』。 図に入れる文字: 『来られる時間』 『近い場所』 『紙でも知らせる』。 この場面の説明（文字にしない）: ここから使える考え方は、説明は内容だけでなく、届く形で決まるということです。住む人が来られる時間と場所を選び、来られない人には紙でも知らせ、困ったときの連絡先を分かるようにしておきます。伝えたという事実より、届いたかを気にします。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 25.4）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-reach.50b048fd.png",
+              "sha256": "50b048fd0e095a151e67a0c39ab646c7ffc665c9cf78c782dbe34dc275f308f5"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-reach-diagram.92fa5a9d.png",
+            "sha256": "92fa5a9d7e42aa07733b421913f4f42a37420d0511c721357a2e442e33e5a5ca",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "50b048fd0e095a151e67a0c39ab646c7ffc665c9cf78c782dbe34dc275f308f5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-docs",
+          "inputSha256": "82aa967bfab984dbba2c7a9417b873089053c75de745d15f00d498cf80cb2433",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『説明資料で先に決める3つ』。 図の表題『資料の準備』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『相手』 『議会か住民か公表か』、2行目 『求めること』 『議決・報告・意見聴取』、3行目 『範囲』 『出せない情報は別紙』。 この場面の説明（文字にしない）: 資料を書く前に、三つを決めます。誰に出すか。議決、報告、意見を聴くなど、何を求めるのか。そして公表してよい範囲です。地権者の氏名は資料に載せません。交渉中の価格のように出せない情報は、配る資料の本体に混ぜず、別に分けます。この三つが決まれば、載せる項目はほぼ絞れます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-docs.cb48d183.png",
+              "sha256": "cb48d183ee802a0d718da3ff100c85fce229d1156874114b67d17d5aaec6b75d"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-docs-diagram.2aa27f5f.png",
+            "sha256": "2aa27f5fd1631b296ac8e42f78af611a06a2b2c5c6e52d43e15d43537b1fda71",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cb48d183ee802a0d718da3ff100c85fce229d1156874114b67d17d5aaec6b75d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-data",
+          "inputSha256": "35e0e58df50c3e91379b508a575c52cec9d6bd1b3b1708eb583377069e90087f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『数字の元は1枚にまとめる』。 図に入れる文字: 『事業の諸元表』 『直すときは元から』 『意見への対応も返す』。 この場面の説明（文字にしない）: 議会と住民の資料で延長や金額や工期が食い違わないよう、元の一覧を一枚作り、聴いた意見には反映の有無と理由を返します。通年の要点は、点検を年度に割り、審査は下流の影響まで見て、説明は届く形で返し、季節の山と重なる週を先に確かめることです。 前回の不合格の理由を直す: 矢印の向きが逆。『直すときは元から』が別の書類から諸元表へ向かい、元が諸元表でないように読める。『意見への対応も返す』は住民側から諸元表へ向かい、返す向きと反対。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。『事業の諸元表』『直すときは元から』『意見への対応も返す』の3行にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c08-data.9c5c13d9.png",
+              "sha256": "9c5c13d9e16b2099995e09fe2926b7a043dc15c03c196ed5da56be47e4b3f14a"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c08-data-diagram.5cf9f296.png",
+            "sha256": "5cf9f2968f8729ad774e37c852a80b251ae8b80f70f21eb97b2d49afd8180218",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9c5c13d9e16b2099995e09fe2926b7a043dc15c03c196ed5da56be47e4b3f14a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-title",
+          "inputSha256": "0cfa5a4a29057e49f6701d56fe91814d3586dce422b31d681ca544a016e47a7e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第9章 一人で抱えない工夫』。 図に入れる文字: 『記録・分担・相談』。 この場面の説明（文字にしない）: 第9章は、重なる仕事を一人で抱えないための工夫です。仕組みで分けるものと、自分の習慣で備えるものの二つを話します。どちらも、忙しい時期が来る前に始めるのがこつです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-title.1f4d1d1b.png",
+              "sha256": "1f4d1d1b50af726ccc2a0c8d1aeb23b406cc55cc4c084559011b05a72821d780"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-title-diagram.8dd319da.png",
+            "sha256": "8dd319dab75438c3670909dd9bc5b9d2c119adda061de531cdd3ca042569d261",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1f4d1d1b50af726ccc2a0c8d1aeb23b406cc55cc4c084559011b05a72821d780"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-reflect",
+          "inputSha256": "3f42332bbf578b2159881963491d94ff03b903da52a58ad2244665acdda2f12c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『運営者の反省』。 図に入れる文字: 『一人で抱え込んだ』 『後輩の育成が後回し』 『効果を数字にできなかった』。 この場面の説明（文字にしない）: 運営者の反省を二つ話します。複数の工事を一人で抱え込み、後輩を育てることまで手が回りませんでした。もう一つは、工夫の前と後を比べられる記録を残さず、工期や費用への効果を数字で示せなかったことです。同じことを繰り返さないための工夫を、次に並べます。 前回の不合格の理由を直す: 順番の無い項目が矢印で手順に見える。絵・矢印・円をすべてやめ、見出し「運営者の反省」の下に「一人で抱え込んだ」「後輩の育成が後回し」「効果を数字にできなかった」の3行だけを、同じ大きさの文字で縦に並べた表にする。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-reflect.b8d6f41c.png",
+              "sha256": "b8d6f41c2d2b23c1e0c70d5bdb8c550983633d83e2e9133c48b262e59bf98e09"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-reflect-diagram.a53eb138.png",
+            "sha256": "a53eb13813a0b7c293f4105ca2086ed37e02df025c459b3719b59296abeb4673",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b8d6f41c2d2b23c1e0c70d5bdb8c550983633d83e2e9133c48b262e59bf98e09"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、並列の項目が矢印なしの表になっていて語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-share",
+          "inputSha256": "e446fcaf6463f2a01978b313ceab0b14ba9f9aed0cd72610cc668236643c4206",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『仮の例：分け方の表』。 図の表題『架空の分担の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『発注』 『担当Aと後輩B』、2行目 『検査』 『日程を課で共有』、3行目 『記録』 『打合せの直後に』。 この場面の説明（文字にしない）: これは架空の例です。発注の準備は担当者と後輩が二人で持ち、検査の日程は課の全員が見える表に置き、打合せの記録はその直後に残します。一人が休んでも、次の人がどこからでも続けられる形にします。誰かが抱え込んでいないかも、表を見れば気づけます。分担を決める打合せは、忙しくなる前の月に開きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-share.6d61351d.png",
+              "sha256": "6d61351df6eeeafe5e9ab73098158de5a7a4a62a5c3ebd209ed0c7e8b182e9a9"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-share-diagram.83273fe6.png",
+            "sha256": "83273fe6da848fee09c0018049898aaa2fd444a40081997284d6a0782d538395",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6d61351df6eeeafe5e9ab73098158de5a7a4a62a5c3ebd209ed0c7e8b182e9a9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-compare-record",
+          "inputSha256": "a1082cb312df4408bb8009968f4a0d3dd52d35b308c7b3fb689c9781cb1f479c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『記録は後で比べられる形に』。 左の列の見出し『後から思い出す』、右の列の見出し『始める前に記録』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『効果の説明』 左『感想だけになる』 右『前後を比べられる』。 この場面の説明（文字にしない）: 対策の効果を説明したいなら、始める前の状態も記録します。終わった後に思い出して書くと、感想になりがちです。何を測るかを先に一つ決め、同じ方法で前と後を残すと、次の予算の説明にも使えます。小さな数字でも、条件をそろえて残せば使えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-compare-record.ad1667b2.png",
+              "sha256": "ad1667b20bfc1625508bb0cd8c0276209e4a9c4257be850694d6706a957830e2"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-compare-record-diagram.5137d029.png",
+            "sha256": "5137d029da2f61f4cb7e72b4387df1a5ed9ce17797d33529c003d9589fe10ed8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ad1667b20bfc1625508bb0cd8c0276209e4a9c4257be850694d6706a957830e2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-exp-habit",
+          "inputSha256": "d5b00c02607731c9642153a4e0ccc89237f7c874ee9f8c728ced9f365c3cf866",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最初に教わった仕事の型』。 図に入れる文字: 『事実を確認する』 『勉強して手帳に記録』 『自分で考えて進める』。 この場面の説明（文字にしない）: 運営者は発注者の側で、最初の教育係から、事実を確認し、勉強し、手帳に記録し、自分で考えて進めるやり方を厳しく教わりました。これが仕事の土台になりました。新しい担当でも、今日から始められる型です。重なる仕事の中でも、事実の確認が起点になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-exp-habit.0b3e936a.png",
+              "sha256": "0b3e936a8b7a950a4f59f577be1e5ca6f3f1a0568db5a85c546c0afd3ee47aed"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-exp-habit-diagram.7cce496e.png",
+            "sha256": "7cce496ee890663505ece435e09669b486290f04209d61a6eaf3712e1aa6745a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0b3e936a8b7a950a4f59f577be1e5ca6f3f1a0568db5a85c546c0afd3ee47aed"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-ask",
+          "inputSha256": "6048d0ddfcc8bcfdf524255818abfced972f33e7784742d56ecdaff3aae687c8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『迷ったときの相談先』。 図の表題『相談する相手の例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『財源』 『財政と起債の担当』、2行目 『情報』 『情報公開や個人情報の担当』、3行目 『契約』 『入札契約の担当』。 この場面の説明（文字にしない）: 迷う内容には相談先があります。財源は財政の担当や地方債の担当。開示してよい情報は、情報公開や個人情報の担当。公表の様式や時期は、入札契約の担当です。一人で調べ尽くす前に、早めに聞きます。相談した内容と回答は、日付を入れて書き留めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-ask.fd628150.png",
+              "sha256": "fd628150fc32a08d17565f5d19b7a82c9aff155335da4e3f7ce064dbab4c1477"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-ask-diagram.8645a9bf.png",
+            "sha256": "8645a9bf65922eead5909e98629c0c07d110eb3ffd986f7e76b30efb146133b3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fd628150fc32a08d17565f5d19b7a82c9aff155335da4e3f7ce064dbab4c1477"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-handover",
+          "inputSha256": "2f1c99565d854e7bf31cafa1ca6306ceb6659eaff122833cbb586de7b6b3fcb1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の人に渡せる形にする』。 図に入れる文字: 『締切を入れた暦』 『判断の根拠』 『未解決の問い』。 この場面の説明（文字にしない）: 異動で次の人がゼロから始めないように、締切を入れた暦、判断の根拠、まだ決まっていない問いを残します。引き継ぎの書類は、異動が決まる前から少しずつ書き足します。この章の要点は、分担を見える形にし、比べられる記録を残し、迷ったら早く聞くことです。最後に、一年の流れを問いで振り返ります。 前回の不合格の理由を直す: 並列の3点（暦・根拠・問い）を矢印でつないで順序のある手順に見せ、受け皿から暦へ戻る線の意味も取れない。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c09-handover.a9711bf2.png",
+              "sha256": "a9711bf22054b1bf49ffcd6cfd7a41e50aef68d825d4b3a753aaad0532dc33cf"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c09-handover-diagram.b166f202.png",
+            "sha256": "b166f20250c90beaabc8a1b2dfa888fdc316168d48c2c2be159efffe54e07288",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a9711bf22054b1bf49ffcd6cfd7a41e50aef68d825d4b3a753aaad0532dc33cf"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-title",
+          "inputSha256": "5587fd6709e048088b78212c1c440f452d9d6edef96800baba3d8867a4cf2988",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第10章 通しの確認』。 図に入れる文字: 『5つの問い』。 この場面の説明（文字にしない）: 第10章は、通しの確認です。問いのあとに少し間を置くので、答えを考えてから続きを聞いてください。 前回の不合格の理由を直す: 文字の無い空の丸が5つ並んでいる。図をやめて、見出し『第10章 通しの確認』と『5つの問い』の文字だけにする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-title.b7ad04f6.png",
+              "sha256": "b7ad04f62085a1d16d783bc08258da8af601a58b3c8d1f20d9888f635d08a2d2"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-title-diagram.7fb9a4dc.png",
+            "sha256": "7fb9a4dcc6be2c56c4757729551e2d5983ff20b3460b3bdd776b88ea368389e2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b7ad04f62085a1d16d783bc08258da8af601a58b3c8d1f20d9888f635d08a2d2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-q1",
+          "inputSha256": "f2ea61a1cb7cc548b584a5205657202d2b868f46fa087ad5f3ceca31b14d5c07",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い1 秋の机に何があるか』。 図に入れる文字: 『今年度は何か』 『来年度は何か』 『前年度は何か』。 この場面の説明（文字にしない）: 一つ目の問いです。秋の机の上に並ぶ、三つの年度の仕事を言えますか。少し考えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-q1.70f0f2c0.png",
+              "sha256": "70f0f2c0cc30df70676c37222aa2b74b6571b2b8d31b4e72234e6f33c150f93e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-q1-diagram.852d2b16.png",
+            "sha256": "852d2b160707b3f7b1352e9855ddf319f847331e29ad65990a771c503440d1db",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "70f0f2c0cc30df70676c37222aa2b74b6571b2b8d31b4e72234e6f33c150f93e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-a1",
+          "inputSha256": "0cd9ca5a7a3eda91b568467aaff2e6fdbf8f5efe845eb2ca357ff719f9f4d54d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1 三つの年度の仕事』。 図に入れる文字: 『今年度の工事』 『来年度の予算要求』 『前年度の決算と監査』。 この場面の説明（文字にしない）: 答えは、今年度の工事、来年度の予算要求、前年度の決算と監査です。言えたら、地図は頭に入っています。 前回の不合格の理由を直す: 同じ時期に並ぶ今年度・来年度・前年度の仕事を矢印でつなぎ、今年度の次に来年度、その次に前年度という順序に読める。図をやめて、指示の文字だけの表にする（矢印・挿絵・地図は描かない）。3行を矢印なしで並べる。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-a1.5c3c66fb.png",
+              "sha256": "5c3c66fb575c970ac7385a75f92dae00738a2027c298183ebfbcbb0ff26cb8f2"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-a1-diagram.e2317597.png",
+            "sha256": "e23175973c29d5b0bbcd7d21f88dfaed428342f4e4b5ee4bee8edf40106b6822",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5c3c66fb575c970ac7385a75f92dae00738a2027c298183ebfbcbb0ff26cb8f2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-q2",
+          "inputSha256": "8af6fe98a12d66a75b6a8c004cc74f3ce0e3dcc019536fbf796fae0be1c1747b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い2 3月の山を和らげるには』。 図に入れる文字: 『春にできることは』。 この場面の説明（文字にしない）: 二つ目です。三月の混雑を和らげるために、春にできることは何でしょうか。考えてみてください。 前回の不合格の理由を直す: 問いの画面なので、答えの手がかりになる絵・記号・矢印を一切描かない。見出しと指示の文字だけを大きく置き、飾りは疑問符1つまでにする。指示に無い文字を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-q2.682723e4.png",
+              "sha256": "682723e4212850186ba625d939a6e93b0458fcf5cf39eb9e3781d5714029859e"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-q2-diagram.f5455c5c.png",
+            "sha256": "f5455c5c6451688975424af3e43b783b9c1eeb8dd7ef3886bf662d3f50131c23",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "682723e4212850186ba625d939a6e93b0458fcf5cf39eb9e3781d5714029859e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-a2",
+          "inputSha256": "5cb048c4e53d63e4876fa65e4852b781d48bd8bdd858113d07b764f9610362a7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2 春にできること』。 図に入れる文字: 『発注の見通しを出す』 『時期を年間に散らす』 『工期の仕組みを早めに検討』。 この場面の説明（文字にしない）: 答えは、発注の見通しを出し、時期を年間に散らし、年度をまたぐ工期の仕組みを早めに検討することです。 前回の不合格の理由を直す: 順番の無い項目が矢印で手順に見える。絵・矢印・円をすべてやめ、見出し「答え2 春にできること」の下に「発注の見通しを出す」「時期を年間に散らす」「工期の仕組みを早めに検討」の3行だけを、同じ大きさの文字で縦に並べた表にする。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-a2.0036c60d.png",
+              "sha256": "0036c60d877e5deb2e247ab71acf16d05349fb2291e2ee1628ac0dd3bdfe41b6"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-a2-diagram.e768ab01.png",
+            "sha256": "e768ab01f35411346d83d91e7fc6a4eebe7ac2999355a22b00d04a0892a825e2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0036c60d877e5deb2e247ab71acf16d05349fb2291e2ee1628ac0dd3bdfe41b6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、並列の項目が矢印なしの表になっていて語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-q3",
+          "inputSha256": "39132e4de83a0c16db26d6d634c2de1c0fc2066350a5c8ebf48922c705341795",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い3 出水期の前に何をするか』。 図に入れる文字: 『何を確かめるか』。 この場面の説明（文字にしない）: 三つ目です。出水期の前に何を確かめますか。少し考えてください。 前回の不合格の理由を直す: 問いの画面なので、答えの手がかりになる絵・記号・矢印を一切描かない。見出しと指示の文字だけを大きく置き、飾りは疑問符1つまでにする。指示に無い文字を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-q3.b00b27c2.png",
+              "sha256": "b00b27c257638608bc14341bf461f521b0f4073d6c2f9b69c0660a519a20c144"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-q3-diagram.df0315c6.png",
+            "sha256": "df0315c6558c27eb7b08e3753a0b097a78bc1de35ae5f9e21e3049a973e9aa07",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b00b27c257638608bc14341bf461f521b0f4073d6c2f9b69c0660a519a20c144"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-a3",
+          "inputSha256": "3836c5c39c5d7daa498b0d7799d24a388431cc1059a6e73f0eb02dcab0b4a325",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3 出水期の前に』。 図に入れる文字: 『川ごとの期間と条件』 『施設と重要水防箇所』 『撤去と退避の基準』。 この場面の説明（文字にしない）: 答えは、川ごとの期間と条件、施設の点検と重要水防箇所、そして撤去と退避の基準です。どれも、増水してから確かめたり決めたりしていては間に合いません。答えに詰まったら、第3章に戻ってください。 前回の不合格の理由を直す: 順番の無い項目が矢印で手順に見える。絵・矢印・円をすべてやめ、見出し「答え3 出水期の前に」の下に「川ごとの期間と条件」「施設と重要水防箇所」「撤去と退避の基準」の3行だけを、同じ大きさの文字で縦に並べた表にする。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-a3.d1dde5d8.png",
+              "sha256": "d1dde5d87b70346b35e266617b3c5a727e4086c76a29dc2c2eef4e4cf1d94b72"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-a3-diagram.fa4c881a.png",
+            "sha256": "fa4c881a5c875887581571e90d6e143a724e41e4a900827f2c312ca636410f12",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d1dde5d87b70346b35e266617b3c5a727e4086c76a29dc2c2eef4e4cf1d94b72"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、並列の項目が矢印なしの表になっていて語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-q4",
+          "inputSha256": "bda068eafac949eb28261abde48722d2b1e98fcd62e994fa0fa3ca048d8357d8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い4 検査への備えは何か』。 図に入れる文字: 『いちばん土台になるものは』。 この場面の説明（文字にしない）: 四つ目です。会計検査への備えで、いちばん土台になるものは何でしょうか。考えてください。 前回の不合格の理由を直す: 問いの画面なので、答えの手がかりになる絵・記号・矢印を一切描かない。見出しと指示の文字だけを大きく置き、飾りは疑問符1つまでにする。指示に無い文字を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-q4.e52bb43e.png",
+              "sha256": "e52bb43e41854f1b936ec0f4dacedf9592d5a270f1e8ef67d78183091a182a54"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-q4-diagram.af0e1cdd.png",
+            "sha256": "af0e1cdd02a0ab6c7df62f9dd857225e2542cc40d0dfef7c19bdbe221f4b41a2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e52bb43e41854f1b936ec0f4dacedf9592d5a270f1e8ef67d78183091a182a54"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-a4",
+          "inputSha256": "875eae415964aca9fcb5a8072cd0cee7b0f327f5c1e6955df83a2adcaa329934",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え4 日々の記録』。 図に入れる文字: 『数量や単価の根拠』 『監督の確認』 『変更の協議』。 この場面の説明（文字にしない）: 答えは、日々の記録です。数量や単価の根拠、監督の確認、変更の協議が、その場で残っていることです。 前回の不合格の理由を直す: 順番の無い項目が矢印で手順に見える。絵・矢印・円をすべてやめ、見出し「答え4 日々の記録」の下に「数量や単価の根拠」「監督の確認」「変更の協議」の3行だけを、同じ大きさの文字で縦に並べた表にする。指示に無い文字（「整理メモ」など）を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-a4.c23ca121.png",
+              "sha256": "c23ca121b47b72458a520fdee0d44d05f672a7467048b66488f138200f3f1bad"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-a4-diagram.9d1e9161.png",
+            "sha256": "9d1e9161ef4c301a5849071e8accbad38dff2a539086142e9161f362cfe2e0e6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c23ca121b47b72458a520fdee0d44d05f672a7467048b66488f138200f3f1bad"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、並列の項目が矢印なしの表になっていて語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-q5",
+          "inputSha256": "cde2440abde480dd21141e3a3beeb7bf2b64f74935701a6e730ef9eeb5e17fa5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い5 要望はどう振り分けるか』。 図に入れる文字: 『四つの点を挙げる』。 この場面の説明（文字にしない）: 五つ目です。地元の要望を予算に載せる前に、どんな四つの点で振り分けますか。考えてみてください。 前回の不合格の理由を直す: 問いの画面なので、答えの手がかりになる絵・記号・矢印を一切描かない。見出しと指示の文字だけを大きく置き、飾りは疑問符1つまでにする。指示に無い文字を足さない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-q5.edb974ae.png",
+              "sha256": "edb974aead3f6f2fa3267780409272a26c7bc1b809ab5d5fe7beab5d68415848"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-q5-diagram.17555897.png",
+            "sha256": "175558976a25e42e4c70cd90a6668c5743a61cc994ef45f612ff592db8417b41",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "edb974aead3f6f2fa3267780409272a26c7bc1b809ab5d5fe7beab5d68415848"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と1字ずつ一致し、前回の指摘の図や矢印が無く、語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-a5",
+          "inputSha256": "e0ae75c89dbd4b1e8cbc99eb3c891f9b84f435b07ff7a453d9c0ded800ecb8ab",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え5 四つの点』。 図に入れる文字: 『誰の施設か』 『何で対応するか』 『財源は何か』 『いつの予算か』。 この場面の説明（文字にしない）: 答えは、誰の施設か、何で対応するか、財源は何か、いつの予算か、の四つです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-a5.b59fb2c0.png",
+              "sha256": "b59fb2c028717edfc171c18155f808d0e1c174894f379e3d937272eb0496e9de"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-a5-diagram.7ae49ffa.png",
+            "sha256": "7ae49ffa54c5a84198bf5269fad3e37f83b106bd2db1d0aa47094b97fe580d38",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b59fb2c028717edfc171c18155f808d0e1c174894f379e3d937272eb0496e9de"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-action",
+          "inputSha256": "8fd3572f9c19cf33d6f5d88bfe1595a34e48f703114e552d34ad86cd8ad16637",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の一歩はひとつ』。 図に入れる文字: 『予算の日程』 『出水期』 『議会の会期』。 この場面の説明（文字にしない）: 次の行動は一つです。自分の自治体の予算編成の日程、出水期、議会の会期を調べて、暦に入れてください。建設会社の人は、発注の見通しと、相手の役所の年度末の山を重ねて見ると、相談の時期が読めてきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-action.4b628b8f.png",
+              "sha256": "4b628b8f08789545f34733ac5abb18a9df8ee1b5c859ade243b7fcc2e42e892f"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-action-diagram.342adfe9.png",
+            "sha256": "342adfe9ba3e635367f240e528876e1c24ff7938e0e050f80c7e43497de72cd9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4b628b8f08789545f34733ac5abb18a9df8ee1b5c859ade243b7fcc2e42e892f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c10-cta",
+          "inputSha256": "2740d6bac0e58150adddeff1557a398a11da01e4aada70fd169e678a26c12042",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『暦に沿った詳しい記事』。 図に入れる文字: 『サイトの「土木担当の1年」』 『条文へのリンク』 『各章の入口』。 この場面の説明（文字にしない）: 一年の動きと根拠の条文は、サイトの「土木担当の1年を暦で読む」という記事にまとめています。概要欄のリンクから、自分の団体の日付を書き込みながら確かめてください。今回はここまでです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/owner-ichinen/work/factory/raw-c10-cta.cc95d717.png",
+              "sha256": "cc95d717d2e974ed5dcc4d1fdbb0daee07c58446f273bd635babab6edc102ea2"
+            },
+            "generatedAt": "2026-12-28T09:38:46.155Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/owner-ichinen/work/c10-cta-diagram.715d10f9.png",
+            "sha256": "715d10f98fce1efb1004427e6b43c01603fd60814390cb1c803d106d3a5cf489",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cc95d717d2e974ed5dcc4d1fdbb0daee07c58446f273bd635babab6edc102ea2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-28T09:38:46.155Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字が指示と一致し、図の内容・並び・向きが語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261228",
+  "activeBodyRevision": "body-diagram-20261228"
+}

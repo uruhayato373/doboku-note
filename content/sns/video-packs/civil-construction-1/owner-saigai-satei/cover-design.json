@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-saigai-satei/work/cover-pop.725ba94f.png",
+        "sha256": "725ba94f101129feefa38645bd2af6d163478194e4320e4ee094327ed76d69ac",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "93a8b7237bd57ee63d657b3255d9111de6e950d36e48c7ed76ab42e8cc4829d3"
+      }
     }
   }
 }

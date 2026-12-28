@@ -1695,8 +1695,8 @@
       }
     },
     "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform": {
-      "videoSha256": "6d861428fb7bd849c508127509ab170209e8e942239b804f1505f42be5757f99",
-      "at": "2026-12-27T08:53:33.737Z",
+      "videoSha256": "a6eb92f7a403e8befcbd97a55bee5546eb3c25082d65b5746b9e682652e076fc",
+      "at": "2026-12-28T09:04:07.384Z",
       "similarity": 0.929,
       "sceneSimilarityMin": 0.68,
       "sceneSimilarityMinScene": 14,
@@ -1877,8 +1877,8 @@
       }
     },
     "civil-construction-1/owner-zumen-yomikata/youtube.longform": {
-      "videoSha256": "46664bae6809b04c9756452558322cb32b876cc1839ab09e3f453531c1d4192d",
-      "at": "2026-12-27T08:08:14.536Z",
+      "videoSha256": "6c8222d1826ac3c63111ccbfd68378c679b9151bb9ac21dc843aa2a4f1107e05",
+      "at": "2026-12-28T09:10:17.330Z",
       "similarity": 0.955,
       "sceneSimilarityMin": 0.824,
       "sceneSimilarityMinScene": 32,
@@ -2450,8 +2450,8 @@
       }
     },
     "civil-construction-1/owner-shinro-hikaku/youtube.longform": {
-      "videoSha256": "d55b5a61c87f9051e7b71a6f22850274c87afaef76e5470f1eb412ba06caf9b0",
-      "at": "2026-12-27T09:56:33.236Z",
+      "videoSha256": "fb94806ae90476daa0ceff12d50ed481b0aa42889b29420377fefd86e55706cd",
+      "at": "2026-12-28T09:36:38.927Z",
       "similarity": 0.978,
       "sceneSimilarityMin": 0.792,
       "sceneSimilarityMinScene": 89,
@@ -2459,28 +2459,8 @@
       "tokenMisreads": [
         {
           "scene": 68,
-          "token": "1号",
-          "expected": "イチゴオ"
-        },
-        {
-          "scene": 68,
-          "token": "36号",
-          "expected": "サンジュウロクゴオ"
-        },
-        {
-          "scene": 68,
-          "token": "1号",
-          "expected": "イチゴオ"
-        },
-        {
-          "scene": 68,
-          "token": "36号",
-          "expected": "サンジュウロクゴオ"
-        },
-        {
-          "scene": 69,
-          "token": "36号",
-          "expected": "サンジュウロクゴオ"
+          "token": "25万",
+          "expected": "ニジュウゴマン"
         },
         {
           "scene": 69,
@@ -2488,11 +2468,11 @@
           "expected": "サンジュウサンマン"
         }
       ],
-      "maxVolumeDb": -1.4,
+      "maxVolumeDb": -1.3,
       "durationGapSec": 0.1,
       "chars": {
-        "expected": 12066,
-        "heard": 11708
+        "expected": 12144,
+        "heard": 11811
       }
     },
     "pe-construction/pe-fugoukaku-ichinen/youtube.longform": {
@@ -2933,6 +2913,1168 @@
       "chars": {
         "expected": 10497,
         "heard": 10213
+      }
+    },
+    "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
+      "videoSha256": "dda9b4cdae35205b79980a2e9bf30c66c7984d73e0f0b9ee36a618dd87ad2a04",
+      "at": "2026-12-28T08:23:40.530Z",
+      "similarity": 0.948,
+      "sceneSimilarityMin": 0.657,
+      "sceneSimilarityMinScene": 88,
+      "sceneCount": 90,
+      "tokenMisreads": [
+        {
+          "scene": 4,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 4,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 5,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 6,
+          "token": "2.55",
+          "expected": "ニイテンゴオゴオ"
+        },
+        {
+          "scene": 10,
+          "token": "0.55",
+          "expected": "レエテンゴオゴオ"
+        },
+        {
+          "scene": 18,
+          "token": "0.55",
+          "expected": "レエテンゴオゴオ"
+        },
+        {
+          "scene": 18,
+          "token": "55",
+          "expected": "ゴジュウゴ"
+        },
+        {
+          "scene": 18,
+          "token": "165",
+          "expected": "ヒャクロクジュウゴ"
+        },
+        {
+          "scene": 18,
+          "token": "300",
+          "expected": "サンビャク"
+        },
+        {
+          "scene": 18,
+          "token": "0.55",
+          "expected": "レエテンゴオゴオ"
+        },
+        {
+          "scene": 19,
+          "token": "0.55",
+          "expected": "レエテンゴオゴオ"
+        },
+        {
+          "scene": 27,
+          "token": "165リットル",
+          "expected": "ヒャクロクジュウゴリットル"
+        },
+        {
+          "scene": 28,
+          "token": "95.2",
+          "expected": "キュウジュウゴオテンニ"
+        },
+        {
+          "scene": 29,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 29,
+          "token": "3150",
+          "expected": "サンゼンヒャクゴジュウ"
+        },
+        {
+          "scene": 31,
+          "token": "165",
+          "expected": "ヒャクロクジュウゴ"
+        },
+        {
+          "scene": 31,
+          "token": "95",
+          "expected": "キュウジュウゴ"
+        },
+        {
+          "scene": 31,
+          "token": "50",
+          "expected": "ゴジュウ"
+        },
+        {
+          "scene": 36,
+          "token": "1000リットル",
+          "expected": "センリットル"
+        },
+        {
+          "scene": 38,
+          "token": "0.60",
+          "expected": "レエテンロクゼロ"
+        },
+        {
+          "scene": 38,
+          "token": "276足",
+          "expected": "ニヒャクナナジュウロクソク"
+        },
+        {
+          "scene": 43,
+          "token": "414リットル",
+          "expected": "ヨンヒャクジュウヨンリットル"
+        },
+        {
+          "scene": 49,
+          "token": "2.65",
+          "expected": "ニイテンロクゴオ"
+        },
+        {
+          "scene": 49,
+          "token": "1097.1",
+          "expected": "センキュウジュウナナテンイチ"
+        },
+        {
+          "scene": 49,
+          "token": "1097キログラム",
+          "expected": "センキュウジュウナナキログラム"
+        },
+        {
+          "scene": 49,
+          "token": "2倍",
+          "expected": "ニバイ"
+        },
+        {
+          "scene": 51,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 52,
+          "token": "1097",
+          "expected": "センキュウジュウナナ"
+        },
+        {
+          "scene": 52,
+          "token": "2.65",
+          "expected": "ニイテンロクゴオ"
+        },
+        {
+          "scene": 58,
+          "token": "718キログラム",
+          "expected": "ナナヒャクジュウハチキログラム"
+        },
+        {
+          "scene": 59,
+          "token": "1097",
+          "expected": "センキュウジュウナナ"
+        },
+        {
+          "scene": 59,
+          "token": "1097",
+          "expected": "センキュウジュウナナ"
+        },
+        {
+          "scene": 59,
+          "token": "1102キログラム",
+          "expected": "センヒャクニキログラム"
+        },
+        {
+          "scene": 62,
+          "token": "146足",
+          "expected": "ヒャクヨンジュウロクソク"
+        },
+        {
+          "scene": 62,
+          "token": "300足",
+          "expected": "サンビャクソク"
+        },
+        {
+          "scene": 62,
+          "token": "718足",
+          "expected": "ナナヒャクジュウハッソク"
+        },
+        {
+          "scene": 64,
+          "token": "19",
+          "expected": "ジュウキュウ"
+        },
+        {
+          "scene": 66,
+          "token": "55",
+          "expected": "ゴジュウゴ"
+        },
+        {
+          "scene": 66,
+          "token": "3キログラム",
+          "expected": "サンキログラム"
+        },
+        {
+          "scene": 66,
+          "token": "704",
+          "expected": "ナナヒャクヨン"
+        },
+        {
+          "scene": 69,
+          "token": "296リットル",
+          "expected": "ニヒャクキュウジュウロクリットル"
+        },
+        {
+          "scene": 70,
+          "token": "1801キログラム",
+          "expected": "センハッピャクイチキログラム"
+        },
+        {
+          "scene": 71,
+          "token": "61パーセント",
+          "expected": "ロクジュウイチパアセント"
+        },
+        {
+          "scene": 72,
+          "token": "1102.6",
+          "expected": "センヒャクニイテンロク"
+        },
+        {
+          "scene": 72,
+          "token": "1103キログラム",
+          "expected": "センヒャクサンキログラム"
+        },
+        {
+          "scene": 72,
+          "token": "1102",
+          "expected": "センヒャクニ"
+        },
+        {
+          "scene": 73,
+          "token": "0.165",
+          "expected": "レエテンイチロクゴオ"
+        },
+        {
+          "scene": 73,
+          "token": "1000",
+          "expected": "セン"
+        },
+        {
+          "scene": 82,
+          "token": "0.45",
+          "expected": "レエテンヨンゴオ"
+        },
+        {
+          "scene": 82,
+          "token": "0.55",
+          "expected": "レエテンゴオゴオ"
+        },
+        {
+          "scene": 85,
+          "token": "0.04",
+          "expected": "レエテンゼロヨン"
+        },
+        {
+          "scene": 85,
+          "token": "750足",
+          "expected": "ナナヒャクゴジュッソク"
+        },
+        {
+          "scene": 85,
+          "token": "162引",
+          "expected": "ヒャクロクジュウニヒキ"
+        },
+        {
+          "scene": 88,
+          "token": "718キログラム",
+          "expected": "ナナヒャクジュウハチキログラム"
+        },
+        {
+          "scene": 88,
+          "token": "146キログラム",
+          "expected": "ヒャクヨンジュウロッキログラム"
+        },
+        {
+          "scene": 89,
+          "token": "JIS判",
+          "expected": "ジスバン"
+        },
+        {
+          "scene": 89,
+          "token": "12問",
+          "expected": "ジュウニモン"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 9760,
+        "heard": 9306
+      }
+    },
+    "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
+      "videoSha256": "4fe1f77b33bd7971cf8edd6d42160ba408dc5b1eedf69084f433f90a055c2713",
+      "at": "2026-12-28T08:26:44.493Z",
+      "similarity": 0.956,
+      "sceneSimilarityMin": 0.662,
+      "sceneSimilarityMinScene": 75,
+      "sceneCount": 90,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 10164,
+        "heard": 9800
+      }
+    },
+    "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform": {
+      "videoSha256": "e05d97d0b495ddabd8b6b370087d52ed2f0ed1d66c35e3a9d52a42957569738d",
+      "at": "2026-12-28T08:32:35.729Z",
+      "similarity": 0.965,
+      "sceneSimilarityMin": 0.762,
+      "sceneSimilarityMinScene": 94,
+      "sceneCount": 119,
+      "tokenMisreads": [
+        {
+          "scene": 5,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 15,
+          "token": "1引",
+          "expected": "イチヒキ"
+        },
+        {
+          "scene": 24,
+          "token": "0.972",
+          "expected": "レエテンキュウナナニイ"
+        },
+        {
+          "scene": 27,
+          "token": "2進",
+          "expected": "ニシン"
+        },
+        {
+          "scene": 28,
+          "token": "10進",
+          "expected": "ジュッシン"
+        },
+        {
+          "scene": 30,
+          "token": "0.25",
+          "expected": "レエテンニイゴオ"
+        },
+        {
+          "scene": 30,
+          "token": "0.125",
+          "expected": "レエテンイチニイゴオ"
+        },
+        {
+          "scene": 30,
+          "token": "0.625",
+          "expected": "レエテンロクニイゴオ"
+        },
+        {
+          "scene": 30,
+          "token": "0.125",
+          "expected": "レエテンイチニイゴオ"
+        },
+        {
+          "scene": 31,
+          "token": "2進",
+          "expected": "ニシン"
+        },
+        {
+          "scene": 32,
+          "token": "k桁",
+          "expected": "ケイケタ"
+        },
+        {
+          "scene": 32,
+          "token": "k乗",
+          "expected": "ケイノ"
+        },
+        {
+          "scene": 32,
+          "token": "k乗",
+          "expected": "ケイノ"
+        },
+        {
+          "scene": 34,
+          "token": "10進",
+          "expected": "ジュッシン"
+        },
+        {
+          "scene": 34,
+          "token": "52",
+          "expected": "ゴジュウニ"
+        },
+        {
+          "scene": 36,
+          "token": "4通",
+          "expected": "ヨンツウ"
+        },
+        {
+          "scene": 39,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 48,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 48,
+          "token": "30足",
+          "expected": "サンジュッソク"
+        },
+        {
+          "scene": 48,
+          "token": "9足",
+          "expected": "キュウソク"
+        },
+        {
+          "scene": 49,
+          "token": "12引",
+          "expected": "ジュウニヒキ"
+        },
+        {
+          "scene": 49,
+          "token": "12",
+          "expected": "ジュウニ"
+        },
+        {
+          "scene": 53,
+          "token": "8引",
+          "expected": "ハチヒキ"
+        },
+        {
+          "scene": 54,
+          "token": "4引",
+          "expected": "ヨンヒキ"
+        },
+        {
+          "scene": 54,
+          "token": "3足",
+          "expected": "サンゾク"
+        },
+        {
+          "scene": 54,
+          "token": "6足",
+          "expected": "ロクソク"
+        },
+        {
+          "scene": 54,
+          "token": "2引",
+          "expected": "ニヒキ"
+        },
+        {
+          "scene": 55,
+          "token": "1行",
+          "expected": "イチギョオ"
+        },
+        {
+          "scene": 58,
+          "token": "xy",
+          "expected": "エックスワイ"
+        },
+        {
+          "scene": 58,
+          "token": "x足",
+          "expected": "エックスアシ"
+        },
+        {
+          "scene": 59,
+          "token": "2乗",
+          "expected": "ニジョオ"
+        },
+        {
+          "scene": 59,
+          "token": "64足",
+          "expected": "ロクジュウヨンソク"
+        },
+        {
+          "scene": 59,
+          "token": "8足",
+          "expected": "ハッソク"
+        },
+        {
+          "scene": 61,
+          "token": "2足",
+          "expected": "ニソク"
+        },
+        {
+          "scene": 61,
+          "token": "3足",
+          "expected": "サンゾク"
+        },
+        {
+          "scene": 74,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 74,
+          "token": "2足",
+          "expected": "ニソク"
+        },
+        {
+          "scene": 74,
+          "token": "12足",
+          "expected": "ジュウニソク"
+        },
+        {
+          "scene": 75,
+          "token": "64足",
+          "expected": "ロクジュウヨンソク"
+        },
+        {
+          "scene": 76,
+          "token": "4足",
+          "expected": "ヨンソク"
+        },
+        {
+          "scene": 76,
+          "token": "16足",
+          "expected": "ジュウロクソク"
+        },
+        {
+          "scene": 82,
+          "token": "D",
+          "expected": "ディイ"
+        },
+        {
+          "scene": 87,
+          "token": "2オーム",
+          "expected": "ニオオム"
+        },
+        {
+          "scene": 90,
+          "token": "3足",
+          "expected": "サンゾク"
+        },
+        {
+          "scene": 91,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 93,
+          "token": "10引",
+          "expected": "ジュウヒキ"
+        },
+        {
+          "scene": 94,
+          "token": "2オーム",
+          "expected": "ニオオム"
+        },
+        {
+          "scene": 94,
+          "token": "2.5アンペア",
+          "expected": "ニイテンゴアンペア"
+        },
+        {
+          "scene": 94,
+          "token": "4オーム",
+          "expected": "ヨンオオム"
+        },
+        {
+          "scene": 100,
+          "token": "2進",
+          "expected": "ニシン"
+        },
+        {
+          "scene": 101,
+          "token": "3問",
+          "expected": "サンモン"
+        },
+        {
+          "scene": 106,
+          "token": "8章",
+          "expected": "ハッショオ"
+        },
+        {
+          "scene": 108,
+          "token": "0.85",
+          "expected": "レエテンハチゴオ"
+        },
+        {
+          "scene": 109,
+          "token": "6桁",
+          "expected": "ロッケタ"
+        },
+        {
+          "scene": 109,
+          "token": "10進",
+          "expected": "ジュッシン"
+        },
+        {
+          "scene": 110,
+          "token": "10進",
+          "expected": "ジュッシン"
+        },
+        {
+          "scene": 110,
+          "token": "44",
+          "expected": "ヨンジュウヨン"
+        },
+        {
+          "scene": 111,
+          "token": "k",
+          "expected": "ケイ"
+        },
+        {
+          "scene": 111,
+          "token": "k",
+          "expected": "ケイ"
+        },
+        {
+          "scene": 112,
+          "token": "k引",
+          "expected": "ケイヒキ"
+        },
+        {
+          "scene": 112,
+          "token": "k引",
+          "expected": "ケイヒキ"
+        },
+        {
+          "scene": 113,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 114,
+          "token": "1足",
+          "expected": "イッソク"
+        },
+        {
+          "scene": 114,
+          "token": "8足",
+          "expected": "ハッソク"
+        },
+        {
+          "scene": 114,
+          "token": "8足",
+          "expected": "ハッソク"
+        },
+        {
+          "scene": 116,
+          "token": "6足",
+          "expected": "ロクソク"
+        },
+        {
+          "scene": 116,
+          "token": "72割",
+          "expected": "ナナジュウニワリ"
+        },
+        {
+          "scene": 118,
+          "token": "PDF合",
+          "expected": "ピイディイエフアイ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 13361,
+        "heard": 12767
+      }
+    },
+    "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform": {
+      "videoSha256": "ae38b718fbcfe8a65b6c12347120a2ba0c6de3007ee92403e7714febad7452e3",
+      "at": "2026-12-28T09:06:28.423Z",
+      "similarity": 0.958,
+      "sceneSimilarityMin": 0.764,
+      "sceneSimilarityMinScene": 33,
+      "sceneCount": 119,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 4,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 4,
+          "token": "1番",
+          "expected": "イチバン"
+        },
+        {
+          "scene": 4,
+          "token": "5番",
+          "expected": "ゴバン"
+        },
+        {
+          "scene": 4,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 9,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 11,
+          "token": "2方",
+          "expected": "ニポオ"
+        },
+        {
+          "scene": 14,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 14,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 15,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 16,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 16,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 18,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 25,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 26,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 35,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 36,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 45,
+          "token": "30平",
+          "expected": "サンジュウタイラ"
+        },
+        {
+          "scene": 45,
+          "token": "10平",
+          "expected": "ジュウタイラ"
+        },
+        {
+          "scene": 45,
+          "token": "5センチ",
+          "expected": "ゴセンチ"
+        },
+        {
+          "scene": 47,
+          "token": "1平",
+          "expected": "イチタイラ"
+        },
+        {
+          "scene": 48,
+          "token": "1平",
+          "expected": "イチタイラ"
+        },
+        {
+          "scene": 48,
+          "token": "1平",
+          "expected": "イチタイラ"
+        },
+        {
+          "scene": 52,
+          "token": "10メートル",
+          "expected": "ジュウメエトル"
+        },
+        {
+          "scene": 62,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 64,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 64,
+          "token": "1平",
+          "expected": "イチタイラ"
+        },
+        {
+          "scene": 64,
+          "token": "49キロニュートン",
+          "expected": "ヨンジュウキュウキロニュウトン"
+        },
+        {
+          "scene": 65,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 67,
+          "token": "5メートル",
+          "expected": "ゴメエトル"
+        },
+        {
+          "scene": 76,
+          "token": "0.6平",
+          "expected": "レエテンロクタイラ"
+        },
+        {
+          "scene": 76,
+          "token": "0.6立",
+          "expected": "レエテンロクダテ"
+        },
+        {
+          "scene": 76,
+          "token": "0.2平",
+          "expected": "レエテンニタイラ"
+        },
+        {
+          "scene": 78,
+          "token": "0.063立",
+          "expected": "レエテンゼロロクサンダテ"
+        },
+        {
+          "scene": 81,
+          "token": "0.5立",
+          "expected": "レエテンゴダテ"
+        },
+        {
+          "scene": 81,
+          "token": "2本",
+          "expected": "ニホン"
+        },
+        {
+          "scene": 84,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 85,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 86,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 87,
+          "token": "1平",
+          "expected": "イチタイラ"
+        },
+        {
+          "scene": 92,
+          "token": "0.3メートル",
+          "expected": "レエテンサンメエトル"
+        },
+        {
+          "scene": 92,
+          "token": "1メートル",
+          "expected": "イチメエトル"
+        },
+        {
+          "scene": 94,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 100,
+          "token": "1未",
+          "expected": "イチヒツジ"
+        },
+        {
+          "scene": 103,
+          "token": "6立",
+          "expected": "ロクダテ"
+        },
+        {
+          "scene": 107,
+          "token": "3メートル",
+          "expected": "サンメエトル"
+        },
+        {
+          "scene": 114,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 117,
+          "token": "A",
+          "expected": "エイ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 13348,
+        "heard": 13054
+      }
+    },
+    "civil-construction-1/owner-ichinen/youtube.longform": {
+      "videoSha256": "3c8928a79b4f66a3ce5bb12debbd52296d20bfc9f984eb04e12531155a0835a7",
+      "at": "2026-12-28T09:44:20.471Z",
+      "similarity": 0.974,
+      "sceneSimilarityMin": 0.727,
+      "sceneSimilarityMinScene": 45,
+      "sceneCount": 90,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 10363,
+        "heard": 10127
+      }
+    },
+    "civil-construction-1/owner-kensa-zenbu/youtube.longform": {
+      "videoSha256": "c539dc5648de52d63140e9a7d10158e1b87a21cc0ea96b572b77743b4cd38a7b",
+      "at": "2026-12-28T10:04:39.272Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.854,
+      "sceneSimilarityMinScene": 64,
+      "sceneCount": 85,
+      "tokenMisreads": [
+        {
+          "scene": 17,
+          "token": "1行",
+          "expected": "イチギョオ"
+        },
+        {
+          "scene": 23,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 45,
+          "token": "1件",
+          "expected": "イッケン"
+        },
+        {
+          "scene": 51,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 58,
+          "token": "6",
+          "expected": "ロク"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 10328,
+        "heard": 10054
+      }
+    },
+    "civil-construction-1/owner-shashin-dekigata/youtube.longform": {
+      "videoSha256": "33b7431cfa94934cd258d834a9c45b4faf7ebc652acf1f416d8d26302b335d66",
+      "at": "2026-12-28T10:13:17.533Z",
+      "similarity": 0.965,
+      "sceneSimilarityMin": 0.788,
+      "sceneSimilarityMinScene": 39,
+      "sceneCount": 73,
+      "tokenMisreads": [
+        {
+          "scene": 11,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 11,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 25,
+          "token": "170メートル",
+          "expected": "ヒャクナナジュウメエトル"
+        },
+        {
+          "scene": 25,
+          "token": "10メートル",
+          "expected": "ジュウメエトル"
+        },
+        {
+          "scene": 25,
+          "token": "4.25",
+          "expected": "ヨンテンニイゴオ"
+        },
+        {
+          "scene": 27,
+          "token": "1施",
+          "expected": "イチホドコセ"
+        },
+        {
+          "scene": 34,
+          "token": "18.426メートル",
+          "expected": "ジュウハッテンヨンニイロクメエトル"
+        },
+        {
+          "scene": 34,
+          "token": "18.375メートル",
+          "expected": "ジュウハッテンサンナナゴオメエトル"
+        },
+        {
+          "scene": 34,
+          "token": "2位",
+          "expected": "ニイ"
+        },
+        {
+          "scene": 39,
+          "token": "5章",
+          "expected": "ゴショオ"
+        },
+        {
+          "scene": 65,
+          "token": "90メートル",
+          "expected": "キュウジュウメエトル"
+        },
+        {
+          "scene": 65,
+          "token": "25メートル",
+          "expected": "ニジュウゴメエトル"
+        }
+      ],
+      "maxVolumeDb": -1.1,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 8689,
+        "heard": 8447
+      }
+    },
+    "civil-construction-1/owner-saigai-satei/youtube.longform": {
+      "videoSha256": "0a3ed2e464ab97246a781433e8d8a6702697ade340c85a9844e75f0cf3220d23",
+      "at": "2026-12-28T11:05:06.632Z",
+      "similarity": 0.972,
+      "sceneSimilarityMin": 0.612,
+      "sceneSimilarityMinScene": 43,
+      "sceneCount": 98,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "60万",
+          "expected": "ロクジュウマン"
+        },
+        {
+          "scene": 10,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 42,
+          "token": "80メートル",
+          "expected": "ハチジュウメエトル"
+        },
+        {
+          "scene": 43,
+          "token": "25パーセント",
+          "expected": "ニジュウゴパアセント"
+        },
+        {
+          "scene": 43,
+          "token": "98メートル",
+          "expected": "キュウジュウハチメエトル"
+        },
+        {
+          "scene": 43,
+          "token": "101メートル",
+          "expected": "ヒャクイチメエトル"
+        },
+        {
+          "scene": 58,
+          "token": "90平",
+          "expected": "キュウジュウタイラ"
+        },
+        {
+          "scene": 71,
+          "token": "60箇",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 71,
+          "token": "30",
+          "expected": "サンジュウ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 11299,
+        "heard": 10760
+      }
+    },
+    "civil-construction-1/owner-henkou-seisan/youtube.longform": {
+      "videoSha256": "7c4e015d4e922d0a0e691f9238273323dd69343719b3e7db5c26e89c5f8f0f7d",
+      "at": "2026-12-28T11:08:38.794Z",
+      "similarity": 0.977,
+      "sceneSimilarityMin": 0.905,
+      "sceneSimilarityMinScene": 87,
+      "sceneCount": 107,
+      "tokenMisreads": [
+        {
+          "scene": 69,
+          "token": "6章",
+          "expected": "ロクショオ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 12810,
+        "heard": 12510
+      }
+    },
+    "civil-construction-1/owner-sekisan-nagare/youtube.longform": {
+      "videoSha256": "6c58e9b2ac38c5c8f7bbe367916a620c3d7308d5db8731f9bfaad9b5637153a2",
+      "at": "2026-12-28T11:11:36.919Z",
+      "similarity": 0.966,
+      "sceneSimilarityMin": 0.817,
+      "sceneSimilarityMinScene": 78,
+      "sceneCount": 117,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 13975,
+        "heard": 13539
       }
     }
   }

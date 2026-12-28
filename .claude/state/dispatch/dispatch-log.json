@@ -25101,6 +25101,54 @@
         "ref": "tests/video-tools-prevent.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1569",
+      "at": "2026-12-28",
+      "task": "Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "updated",
+      "note": "運営者の指示で前倒し。Codex の応答が戻った",
+      "verification": null,
+      "commit": "efd0909af807",
+      "changes": {
+        "期日": "2026-12-31",
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1569",
+      "at": "2026-12-28",
+      "task": "Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "done",
+      "note": "",
+      "verification": "13本（仕上げ4・表記直し4・発注者の実務6、c1-kouzouは重複）で gate --pack <作品> --stock が exit 0、npm run stock に13本とも保管で表示、publishAt なし。画面確認と音声照合は13本とも合格、check-video-content は127件で FAIL 0",
+      "commit": "bdaa5591081d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1566",
+      "at": "2026-12-28",
+      "task": "Kindle 未提出 19 冊の表紙を作り、目視して採用する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "observed",
+      "note": "2026-12-28: 3〜4月に出す6冊（i-03・i-04・i-11・i-12・i-14・j-12）の表紙を作って採用し、private R2 と台帳へ登録した。文字と冊子の中身の数は親と独立の監査の2者で照合。KDP への入稿はしていない。残りは13冊で、分冊を続けるかの判断（DN-1392）を待つ。背景に『スランプ試験』『ポンプ車の打設』を指示すると描写を誤るので pop.scene に入れない",
+      "verification": null,
+      "commit": "bdaa5591081d"
     }
   ]
 }

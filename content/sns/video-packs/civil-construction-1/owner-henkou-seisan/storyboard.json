@@ -123,7 +123,7 @@
       "caption": "根拠は契約の約款にある",
       "visual": {
         "kind": "points",
-        "heading": "契約書に添う約款",
+        "heading": "契約書に添える約款",
         "items": [
           "条件の違いを扱う条",
           "発注者が変える条",
@@ -1377,7 +1377,7 @@
       "sceneId": "c07-timing",
       "start": 1538.8,
       "end": 1564.2,
-      "narration": "国の通達を引いた指針では、契約の変更は、必要が生じた都度に行うのが原則で、軽微な設計変更に伴うものは工期の末でよいとされています。軽微の線は、国の資料には定義が見当たりません。いずれの場合も、支払より後になってはいけません。まとめて結ぶつもりなら、軽微に当たるかを団体の要領で先に確かめます。",
+      "narration": "国の通達を引いた指針では、契約の変更は、必要が生じた都度に行うのが原則で、軽微な設計変更に伴うものは工期の末でよいとされています。軽微の線は、国の資料には定義が見当たりません。この動画の整理では、どちらも、支払より前に済ませます。まとめて結ぶつもりなら、軽微に当たるかを団体の要領で先に確かめます。",
       "caption": "契約の変更は都度が原則",
       "visual": {
         "kind": "sheet",
@@ -1393,7 +1393,7 @@
             "value": "工期の末でよい"
           },
           {
-            "label": "共通",
+            "label": "この動画の整理",
             "value": "支払より前"
           }
         ]
@@ -1660,9 +1660,9 @@
         "kind": "points",
         "heading": "結んで分かる型",
         "items": [
-          "漏れ",
-          "二重",
-          "根拠なし"
+          "漏れ：指示があるのに項目がない",
+          "二重：一つの指示が二つの項目",
+          "根拠なし：確かな根拠がない項目"
         ]
       },
       "sourceRef": "content/site/civil-practice/final-change-design-vs-consultation-reconciliation/article.mdx"
@@ -2058,5 +2058,12 @@
       },
       "sourceRef": "content/site/civil-practice/cost-and-design-change/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261228",
+    "coverRevision": "cover-pop-20261228",
+    "layout": "diagram-led"
+  }
 }

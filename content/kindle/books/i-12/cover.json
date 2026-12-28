@@ -1,5 +1,6 @@
 {
   "bookId": "i-12",
+  "adoptedImage": "content/kindle/books/i-12/pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-05.png",
   "accent": "#1E73C8",
   "kicker": "1級土木施工管理技士 第2次検定",
@@ -29,7 +30,7 @@
     ],
     "redBand": "5管理すべての記入例",
     "navyBand": "品質・安全・工程・施工計画・環境",
-    "scene": "鉄筋を組んだ壁に型枠を建て、ポンプ車でコンクリートを打設している現場",
+    "scene": "壁の鉄筋を格子に組み終え、片面に合板の型枠を建てて斜めの支えで固定している現場。手前に鉄筋の束が置かれている。コンクリートの打設中の様子とポンプ車は描かない",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }
 }

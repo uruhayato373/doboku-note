@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-shashin-dekigata/work/cover-pop.c61a0720.png",
+        "sha256": "c61a07207cdeb4746615660009121d63d0b3378761efb12db992c5ff1a8a902a",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "28686f5c4e77b3c6eda716384b62995b8a0ff1d8c2d0ceff5ee19644da8571d2"
+      }
     }
   }
 }
