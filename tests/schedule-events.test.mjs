@@ -5,7 +5,7 @@ import {
   mapExamCalendar,
   mapXCampaign,
   mapXPosts,
-  mapIgStatus,
+  mapIgPublications,
   mapYoutubeSchedule,
   mapBacklogDue,
   mapKindleCatalog,
@@ -87,13 +87,13 @@ test('mapExamCalendar: 不正な日付形式の event はスキップして skip
 // --- mapXCampaign ----------------------------------------------------------------
 
 test('mapXCampaign: posts[] を plan-slot イベントへ写像する', () => {
-  const json = { posts: [{ date: '2026-09-01', time: '07:15', slot: 'A', exam: 'civil-1', type: '共感フック', funnel: 'linkless' }] };
-  const [ev] = mapXCampaign(json, 'content/sns/x/campaigns/2026-09-civil.json');
+  const json = { posts: [{ date: '2026-09-01', time: '07:15', slot: 'A', exam: 'civil-1', type: '共感フック', funnel: 'linkless', topic: '工事経験の選び方' }] };
+  const [ev] = mapXCampaign(json, 'content/sns/x/campaigns/2026-09-civil.json', () => '1級土木');
   assert.equal(ev.date, '2026-09-01');
   assert.equal(ev.time, '07:15');
   assert.equal(ev.kind, 'plan-slot');
   assert.equal(ev.channel, 'x');
-  assert.match(ev.label, /civil-1/);
+  assert.equal(ev.label, '1級土木: 工事経験の選び方');
 });
 
 // --- mapXPosts -------------------------------------------------------------------
@@ -130,29 +130,22 @@ test('mapXPosts: 日時が無い行は除外し dateless に計上、停止し�
   assert.equal(dateless, 1);
 });
 
-// --- mapIgStatus -------------------------------------------------------------------
+// --- mapIgPublications -------------------------------------------------------------
 
-test('mapIgStatus: reel（単数形）の object 値が拾われる', () => {
-  const json = { reel: { scheduled_at: '2026-12-01T17:00:00.000+09:00' } };
-  const now = Date.parse('2026-08-26T09:00:00+09:00');
-  const { events } = mapIgStatus('cem/pack-01', json, now);
-  assert.equal(events.length, 1);
-  assert.equal(events[0].ref, 'cem/pack-01#reel');
-  assert.equal(events[0].sourcePath, 'content/sns/instagram/cem/pack-01/status.json');
-});
-
-test('mapIgStatus: 文字列値（fail-safe 旧形式）は legacy に計上しイベントを作らない', () => {
-  const json = { keyword: 'fail-safe', carousel: 'posted', reels: 'not_started', posted: true };
-  const { events, legacy, dateless } = mapIgStatus('cem/keyword-packs/fail-safe', json, Date.now());
-  assert.equal(events.length, 0);
-  assert.equal(legacy, 2); // carousel: 'posted' と reels: 'not_started' の2キー
-  assert.equal(dateless, 0);
-});
-
-test('mapIgStatus: posted_at/scheduled_at どちらも無い object は dateless', () => {
-  const json = { carousel: { channel: 'business-suite', posted_at: null, scheduled_at: null } };
-  const { events, dateless } = mapIgStatus('p', json, Date.now());
-  assert.equal(events.length, 0);
+test('mapIgPublications: 公開済みは過ぎても posted、予約は未来だけ reserved で過ぎたら overdue、停止は出さない', () => {
+  const now = Date.parse('2026-12-29T09:00:00+09:00');
+  const pubs = [
+    { id: 'a', format: 'carousel', status: 'published', publishAt: '2026-12-15T20:30:00+09:00', platform: { publishedAt: '2026-12-15T15:30:14.000Z', url: 'https://example.com/a' } },
+    { id: 'b', format: 'reel', status: 'scheduled', publishAt: '2026-12-31T20:30:00+09:00' },
+    { id: 'c', format: 'reel', status: 'scheduled', publishAt: '2026-12-24T20:30:00+09:00' },
+    { id: 'd', format: 'reel', status: 'stopped', publishAt: '2026-12-24T20:30:00+09:00' },
+    { id: 'e', format: 'reel', status: 'draft' },
+  ];
+  const { events, dateless } = mapIgPublications(pubs, 'p', now, (p) => `題 ${p.id}`);
+  assert.deepEqual(events.map((e) => [e.ref, e.status, e.date]), [
+    ['a', 'posted', '2026-12-16'], ['b', 'reserved', '2026-12-31'], ['c', 'overdue', '2026-12-24'],
+  ]);
+  assert.equal(events[0].label, '画像の投稿: 題 a');
   assert.equal(dateless, 1);
 });
 

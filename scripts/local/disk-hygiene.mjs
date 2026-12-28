@@ -26,7 +26,7 @@ import { cleanMain } from './local-resource-clean.mjs';
 import { resolveAuthRoot } from '../lib/playwright-auth-profile.mjs';
 import { listProcesses } from '../lib/process-list.mjs';
 import { loadDriveConfig } from '../lib/drive-vault.mjs';
-import { publishedManifestText, unsavedDriveFiles } from '../lib/drive-vault-backup.mjs';
+import { publishedManifestText, publishedTrashIndex, unsavedDriveFiles } from '../lib/drive-vault-backup.mjs';
 import {
   automationFreshness,
   bytesHuman,
@@ -222,10 +222,12 @@ function cwdInUse(table, path, { commandPattern = null } = {}) {
 
 /** その checkout にだけある素材。照合できなければ「ある」とみなして残す */
 let publishedEntries;
+let publishedTrash;
 function unsavedAssets(path) {
   try {
     publishedEntries ??= JSON.parse(publishedManifestText()).entries;
-    return unsavedDriveFiles(path, loadDriveConfig(), publishedEntries);
+    publishedTrash ??= publishedTrashIndex();
+    return unsavedDriveFiles(path, loadDriveConfig(), publishedEntries, publishedTrash);
   } catch (e) {
     return [`照合できなかった: ${String(e.message).split('\n')[0]}`];
   }

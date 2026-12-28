@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popTexts, DEFAULT_FOOTER } from '../scripts/lib/kindle-pop-cover.mjs'
+import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popSceneErrors, popTexts, DEFAULT_FOOTER } from '../scripts/lib/kindle-pop-cover.mjs'
 import { loadKindleCatalog } from '../scripts/lib/kindle-catalog.mjs'
 import { examPalette, loadImageRules } from '../scripts/lib/image-rules.mjs'
 import { KINDLE_BOOKS_ROOT, REPO_ROOT } from '../scripts/lib/repository-paths.mjs'
@@ -21,6 +21,11 @@ test('生成指示に描く文字が全部入り、先生と画風は共通ル�
   assert.ok(prompt.includes(rules.formats.kindle.frame))
   assert.ok(prompt.includes('#33356B'))
   assert.ok(popTexts(POP).includes(DEFAULT_FOOTER))
+})
+
+test('誤った絵になりやすい題材は生成の前に止め、「描かない」の指定は通す（DN-1571）', () => {
+  assert.match(popSceneErrors({ scene: '現場でスランプ試験をする人' })[0], /スランプ試験/)
+  assert.deepEqual(popSceneErrors({ scene: '橋台の現場。スランプ試験、ポンプ車は描かない' }), [])
 })
 
 test('必須の文言が欠けた pop は生成しない', () => {

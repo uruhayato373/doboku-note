@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { longformPlanHref } from '@/lib/content-plan-links';
 import { readFileSync } from 'node:fs';
-import { PanelCard, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DetailSheet, PanelCard, ScreenTabs, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, FilterBar, FilterChip } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { ChannelAnnualBoard, type BoardChannel } from '@/components/channel-annual-board';
 import { magazines } from '@/lib/content';
@@ -74,6 +74,21 @@ const mon = (ym: string) => `${Number(ym.slice(5))}月`;
 const ICON: Record<string, string> = { exam: '●', result: '◆', application: '■' };
 const COLOR: Record<string, string> = { exam: 'text-[color:var(--accent)]', result: 'text-[color:var(--good)]', application: 'text-[color:var(--ink-muted)]' };
 
+/** 1 か月の欄に最初から出すカードの数。残りはシートで開く */
+const CARDS_SHOWN = 6;
+type Card = { id: string | null; title: string; domain: string | null; wip: boolean; w: { start: string; end: string } | null };
+
+function CardList({ cards }: { cards: Card[] }) {
+  return cards.map((c) => (
+    <div key={c.id ?? c.title} className="mb-[3px]">
+      <span className="text-muted-foreground">{c.domain ?? '—'}</span>{' '}
+      <Link href={`/todo?f=backlog&id=${encodeURIComponent(c.id ?? '')}`}>{c.title}</Link>
+      {c.w!.end !== c.w!.start && <span className="text-muted-foreground">（〜{mon(c.w!.end)}）</span>}
+      {c.wip && <span className="project-warning-text"> 進行中</span>}
+    </div>
+  ));
+}
+
 /**
  * /plan/roadmap — 年間ロードマップ（時間軸は縦＝月の行）。
  * 左: 資格の行事と買い場（exam-calendar.json・翌年の未公表分は昨年度から推定して薄字）。
@@ -82,7 +97,7 @@ const COLOR: Record<string, string> = { exam: 'text-[color:var(--accent)]', resu
  * 設定（期間・買い場の週数）は annual-roadmap.json。年間の方針（注力しない・四半期定例）は annual.md を下部に表示する
  * （年間の画面はここだけ。/todo?f=annual はここへ転送）。
  */
-export default async function RoadmapPage({ searchParams }: { searchParams: Promise<{ tab?: string; view?: string; position?: string; m?: string; e?: string; library?: string; ch?: string }> }) {
+export default async function RoadmapPage({ searchParams }: { searchParams: Promise<{ tab?: string; view?: string; position?: string; m?: string; e?: string; library?: string; ch?: string; range?: string }> }) {
   const sp = await searchParams;
   if (sp.view === 'video') redirect(longformPlanHref(sp));
   const root = findRepoRoot();
@@ -101,6 +116,8 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
     return i < 0 ? 99 : i;
   };
   const thisMonth = jstMonth();
+  const at = Math.max(0, months.indexOf(thisMonth));
+  const shownMonths = sp.range === 'all' ? months : months.slice(at, at + 3);
   const board = sp.tab === 'channels' ? channelBoard(root, calendar, cfg.buyWindowWeeks) : null;
   const magazineNames = new Map(magazines().map((m) => [m.id, m.shortTitle ?? m.title]));
   const lastYear = lastYearSalesByMonth(salesByQualification(loadMarketInputs(root)), months) as Record<
@@ -130,11 +147,14 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
   return (
     <>
       <PageHead title="年間ロードマップ" sub={board ? `計画の期間 ${board.period.start.replace('-', '/')}〜${board.period.end.replace('-', '/')}・4 月始まり` : `${cfg.period.start.replace('-', '/')}〜${cfg.period.end.replace('-', '/')}`} />
-      <FilterBar className="mb-3!">
-        <FilterChip active={!sp.tab} href="/plan/roadmap">ロードマップ</FilterChip>
-        <FilterChip active={sp.tab === 'channels'} href="/plan/roadmap?tab=channels">チャネルの年間の枠</FilterChip>
-        {annualNotes && <FilterChip active={sp.tab === 'policy'} href="/plan/roadmap?tab=policy">年間の方針</FilterChip>}
-      </FilterBar>
+      <ScreenTabs
+        className="mb-3"
+        tabs={[
+          { label: 'ロードマップ', href: '/plan/roadmap', active: !sp.tab },
+          { label: 'チャネルの年間の枠', href: '/plan/roadmap?tab=channels', active: sp.tab === 'channels' },
+          ...(annualNotes ? [{ label: '年間の方針', href: '/plan/roadmap?tab=policy', active: sp.tab === 'policy' }] : []),
+        ]}
+      />
       {sp.tab === 'channels' ? (
         <ChannelAnnualBoard {...board!} nameOf={nameOf} targetLabel={(kind, id) => (kind === 'site-article' ? siteArticleTitle(findRepoRoot(), id) : magazineNames.get(id) ?? id)} active={sp.ch} view={sp.view} positions={wiringPositions(findRepoRoot())} position={sp.position} />
       ) : sp.tab === 'policy' && annualNotes ? (
@@ -143,9 +163,23 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
         </PanelCard>
       ) : (
       <>
-      {before.length > 0 && (
-        <p className="small project-warning-text">時期を過ぎたカード {before.length} 件（時期を見直すか完了を記録）: {before.map((c) => c.id).join(' ')}</p>
-      )}
+      <div className="mb-3 flex flex-wrap items-center gap-4">
+        <FilterBar className="mb-0!">
+          <FilterChip active={sp.range !== 'all'} href="/plan/roadmap">今月から 3 か月</FilterChip>
+          <FilterChip active={sp.range === 'all'} href="/plan/roadmap?range=all">すべての月 {months.length}</FilterChip>
+        </FilterBar>
+        {before.length > 0 && (
+          <DetailSheet trigger={<span className="text-sm project-warning-text underline">時期を過ぎたカード {before.length} 件</span>} title="時期を過ぎたカード" description="時期を見直すか、完了を記録する">
+            <ul className="m-0 list-disc space-y-1 pl-5">
+              {before.map((c) => (
+                <li key={c.id ?? c.title}>
+                  <Link href={`/todo?f=backlog&id=${encodeURIComponent(c.id ?? '')}`}>{c.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </DetailSheet>
+        )}
+      </div>
       <TableFrame>
         <TableHeader>
           <TableRow>
@@ -156,10 +190,10 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
           </TableRow>
         </TableHeader>
         <TableBody>
-          {months.map((m) => (
+          {shownMonths.map((m) => (
             <TableRow key={m} id={`month-${m}`} className={m === thisMonth ? 'bg-[var(--accent-fill)]' : undefined}>
               <TableCell className="align-top font-bold">
-                {m === months[0] || m.endsWith('-01') ? <div className="text-xs text-muted-foreground">{m.slice(0, 4)}</div> : null}
+                {m === shownMonths[0] || m.endsWith('-01') ? <div className="text-xs text-muted-foreground">{m.slice(0, 4)}</div> : null}
                 {mon(m)}
               </TableCell>
               <TableCell className="align-top whitespace-normal text-xs">
@@ -190,14 +224,12 @@ export default async function RoadmapPage({ searchParams }: { searchParams: Prom
                 )}
               </TableCell>
               <TableCell className="align-top whitespace-normal text-xs">
-                {startsIn(m).map((c) => (
-                  <div key={c.id ?? c.title} className="mb-[3px]">
-                    <span className="text-muted-foreground">{c.domain ?? '—'}</span>{' '}
-                    <Link href={`/todo?f=backlog&id=${encodeURIComponent(c.id ?? '')}`}>{c.title}</Link>
-                    {c.w!.end !== c.w!.start && <span className="text-muted-foreground">（〜{mon(c.w!.end)}）</span>}
-                    {c.wip && <span className="project-warning-text"> 進行中</span>}
-                  </div>
-                ))}
+                <CardList cards={startsIn(m).slice(0, CARDS_SHOWN)} />
+                {startsIn(m).length > CARDS_SHOWN && (
+                  <DetailSheet trigger={<span className="underline">ほか {startsIn(m).length - CARDS_SHOWN} 件</span>} title={`${mon(m)}のやること`}>
+                    <CardList cards={startsIn(m).slice(CARDS_SHOWN)} />
+                  </DetailSheet>
+                )}
               </TableCell>
             </TableRow>
           ))}

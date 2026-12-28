@@ -1,4 +1,4 @@
-import { listDocuments, loadDocument, type DocumentEntry, type LoadedDocument } from './document-store';
+import { loadDocument, type LoadedDocument } from './document-store';
 import { rootById } from './document-roots';
 
 /**
@@ -10,12 +10,6 @@ import { rootById } from './document-roots';
  * （2026-08-18 まではここにも root を書いていて、allowlist と二重宣言だった）。
  */
 export const KNOWLEDGE_SOURCE = rootById('knowledge')!;
-
-export type KnowledgeEntry = DocumentEntry;
-
-export function loadKnowledge(): KnowledgeEntry[] {
-  return listDocuments(KNOWLEDGE_SOURCE);
-}
 
 export function loadKnowledgeDocument(slugParts: string[]): LoadedDocument | null {
   return loadDocument(KNOWLEDGE_SOURCE, slugParts);

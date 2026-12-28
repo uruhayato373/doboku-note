@@ -336,7 +336,7 @@
       "work": "ce-kiso-ippon",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-kiso-ippon/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-kiso-ippon/youtube.longform/scene-001",
@@ -491,7 +491,59 @@
         "video": "concrete-engineer/ce-kiso-ippon/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-kiso-ippon/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon/youtube.json#longform",
+      "publishAt": "2026-12-30T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-28T23:02:37.403Z",
+          "digest": "dcea5b6ebcd6a3d840b80d76c1d27b1d40bf1b9e39a1427861e58c1c820c9354"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-28T23:02:37.403Z",
+        "contentSha256": "749b93f9baae3d267700e2f15615456301e13a06b67271960de5c90458055da0"
+      },
+      "times": {
+        "rendered": "2026-12-28T23:03:46.039Z",
+        "uploaded": "2026-12-28T23:13:13.837Z",
+        "scheduled": "2026-12-28T23:13:25.659Z"
+      },
+      "delivery": {
+        "inputSha256": "72f2cf3670eb54117a86f81cee1ac9b73a487a736ad065e1a1b45009f7c00d59",
+        "marker": "dn-single-f65325a5d395d5a51440d0279672cea4fa1fe80c",
+        "uploadRequestedAt": "2026-12-28T23:11:14.715Z",
+        "videoId": "X1xZC-W9CKM",
+        "processedAt": "2026-12-28T23:13:12.977Z",
+        "thumbnailRequestedAt": "2026-12-28T23:13:14.285Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/default.jpg?sqp=CMjYy9kG&rs=AOn4CLCGvewB5VT-WQ6e4hJfdEJXaBtoYQ",
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/mqdefault.jpg?sqp=CMjYy9kG&rs=AOn4CLA2sOOoXNwMJvH7QqQNq2w76TeHvw",
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/hqdefault.jpg?sqp=CMjYy9kG&rs=AOn4CLCc1rjfak5GSP1BSNaY0f2iM180pQ",
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/sddefault.jpg?sqp=CMjYy9kG&rs=AOn4CLCXynCTe2hALpMd1icvsLYCw7dHGA",
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/maxresdefault.jpg?sqp=CMjYy9kG&rs=AOn4CLBndzwjXILeb-kmFzxZHdAB_8lX0w",
+          "https://i9.ytimg.com/vi/X1xZC-W9CKM/fhddefault.jpg?sqp=CMjYy9kG&rs=AOn4CLA-txVjiIGlYg0PmkyArZI36M4s_Q"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:13:19.352Z",
+        "scheduleRequestedAt": "2026-12-28T23:13:21.661Z",
+        "scheduleAt": "2026-12-30T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:13:25.659Z"
+      },
+      "platform": {
+        "id": "X1xZC-W9CKM",
+        "url": "https://www.youtube.com/watch?v=X1xZC-W9CKM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:13:19.352Z"
+      }
     },
     {
       "id": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform",

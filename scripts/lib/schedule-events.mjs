@@ -15,7 +15,7 @@
  *   - exam-calendar   … config/exam-calendar.json（試験日）
  *   - x-campaign      … content/sns/x/campaigns/*.json（X 計画枠）
  *   - x-status        … コンテンツ台帳 content/registry/publications/x/（X 実予約・実投稿。loadXPosts 経由）
- *   - ig-status       … content/sns/instagram/**\/status.json（IG 実予約・実投稿）
+ *   - ig-status       … コンテンツ台帳 content/registry/publications/instagram/（IG 実予約・実投稿）
  *   - youtube-schedule… コンテンツ台帳（content/registry・kind legacy-short の旧 Shorts の公開。youtube-schedule.json は凍結した旧台帳）
  *   - backlog         … .claude/todo/backlog.md の `[期日:]`（タスク期日）
  *
@@ -37,17 +37,18 @@
  */
 import { activeIds } from './qualification-registry.mjs';
 import { mapRevenueCalendar } from './revenue-calendar.mjs';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { basename, dirname, join, relative } from 'node:path';
 import { jstDayTime, todayJst } from './jst-date.mjs';
 import { parseBacklog } from './backlog-lib.mjs';
 import { datasetDir, datasetPath } from './datasets.mjs';
 import { listFiles } from './fs-walk.mjs';
+import { copyTitle, firstLine, loadExamNamer, videoTitler } from './schedule-labels.mjs';
 import { toPosix } from './posix-path.mjs';
+import { loadRegistry } from './content-registry.mjs';
 import { youtubePublications } from './registry-youtube-view.mjs';
 import { loadVideoState } from './registry-video-state.mjs';
 import { loadXPosts } from './registry-x-store.mjs';
-import { parseTweetBlocks } from './x-tweets-md.mjs';
 import { KINDLE_CATALOG_SOURCE, KINDLE_PLAN_LABELS, loadKindleCatalog, planDone, plansOf } from './kindle-catalog.mjs';
 import domainsConfig from '../../config/domains.json' with { type: 'json' };
 
@@ -62,6 +63,7 @@ import domainsConfig from '../../config/domains.json' with { type: 'json' };
  * @property {'planned'|'reserved'|'posted'|'overdue'} status
  * @property {string} label
  * @property {string|null} detail
+ * @property {string} [code]         管理番号（DN-####・EXP-###）。名前には混ぜず、詳細にだけ出す
  * @property {'exam-calendar'|'x-campaign'|'x-status'|'ig-status'|'youtube-schedule'|'backlog'|'note-articles'|'kindle-catalog'|'coconala-catalog'|'video-status'|'experiments'|'business-review'|'revenue-calendar'} sourceId
  * @property {string} sourcePath    repo 相対パス
  * @property {string} ref
@@ -180,11 +182,11 @@ export function mapExamCalendar(json, relPath, onlyExamIds = null) {
  * status は仮に 'planned' を入れる。実予約との消し込みは reconcileXPlan が行う。
  * @returns {ScheduleEvent[]}
  */
-export function mapXCampaign(json, relPath) {
+export function mapXCampaign(json, relPath, examName = () => null) {
   const posts = Array.isArray(json?.posts) ? json.posts : [];
   return posts.map((post, index) => {
     const ref = `${relPath}#${index}`;
-    const label = `${post.slot ?? ''} ${post.exam ?? ''}/${post.type ?? ''}/${post.funnel ?? ''}`.trim();
+    const label = [examName(post.exam), post.topic ?? post.type].filter(Boolean).join(': ') || 'X の投稿枠';
     return {
       id: `x-campaign:${ref}`,
       date: post.date,
@@ -193,7 +195,7 @@ export function mapXCampaign(json, relPath) {
       kind: 'plan-slot',
       status: 'planned',
       label,
-      detail: null,
+      detail: post.topic && post.type ? post.type : null,
       sourceId: 'x-campaign',
       sourcePath: relPath,
       ref,
@@ -205,7 +207,7 @@ export function mapXCampaign(json, relPath) {
  * 台帳の X の投稿（loadXPosts の行）→ ScheduleEvent[]（実予約・実投稿）。
  * 投稿済みは publishedAt（無ければ publishAt）、それ以外は publishAt から日時を取る。停止（retired）の行は予定に出さない。
  * @param {{ folder: string, key: string, phase: string, publishAt?: string|null, publishedAt?: string|null }[]} posts
- * @param {(folder: string, key: string) => string} titleOf 見出し（tweets.md の ## Tweet N: の後ろ）
+ * @param {(post: object) => string} titleOf 予定に出す名前（本文の書き出し）
  * @param {string} relPath sourcePath に載せる台帳のパス
  * @returns {{events: ScheduleEvent[], dateless: number}}
  */
@@ -215,7 +217,7 @@ export function mapXPosts(posts, titleOf, relPath, nowMs) {
   for (const p of posts) {
     if (p.phase === 'retired') continue;
     const ref = `${p.folder}#${p.key}`;
-    const label = titleOf(p.folder, p.key) || ref;
+    const label = titleOf(p) || ref;
     const posted = p.phase === 'posted';
     const dt = jstDayTime(posted ? (p.publishedAt ?? p.publishAt) : p.publishAt);
     if (!dt) { dateless += 1; continue; }
@@ -236,65 +238,38 @@ export function mapXPosts(posts, titleOf, relPath, nowMs) {
   return { events, dateless };
 }
 
-/** IG status.json が持ちうるフォーマットキー。'reels'（複数形）は fail-safe 旧形式にのみ残る。 */
-const IG_FORMAT_KEYS = ['carousel', 'reel', 'reels', 'stories'];
+const IG_FORMAT_LABEL = { carousel: '画像の投稿', reel: 'リール', story: 'ストーリーズ' };
 
 /**
- * instagram/**\/status.json → ScheduleEvent[]（実予約・実投稿）。
- * 値が object のキーのみ有効。文字列値（fail-safe 等の旧形式）は legacy カウントで除外する。
- * @returns {{events: ScheduleEvent[], dateless: number, legacy: number}}
+ * 台帳の Instagram の公開の行 → ScheduleEvent[]（実予約・実投稿）。
+ * 公開済み（published）は実際の公開時刻、それ以外は publishAt から日時を取る。停止（stopped）の行は予定に出さない。
+ * @param {{ id: string, format: string, status: string, publishAt?: string, platform?: { publishedAt?: string } }[]} pubs
+ * @param {(pub: object) => string|null} titleOf 予定に出す名前（投稿文の書き出し）
+ * @returns {{events: ScheduleEvent[], dateless: number}}
  */
-export function mapIgStatus(packRel, json, nowMs) {
+export function mapIgPublications(pubs, relPath, nowMs, titleOf = () => null) {
   const events = [];
   let dateless = 0;
-  let legacy = 0;
-  const packLabel = basename(packRel);
-  for (const formatKey of IG_FORMAT_KEYS) {
-    const value = json?.[formatKey];
-    if (value === undefined) continue;
-    if (typeof value === 'string') { legacy += 1; continue; }
-    if (typeof value !== 'object' || value === null) continue;
-    const ref = `${packRel}#${formatKey}`;
-    const label = `${packLabel} (${formatKey})`;
-    if (value.posted_at) {
-      const dt = jstDayTime(value.posted_at);
-      if (!dt) { dateless += 1; continue; }
-      events.push({
-        id: `ig-status:${ref}`,
-        date: dt.date,
-        time: dt.time,
-        channel: 'instagram',
-        kind: 'post',
-        status: 'posted',
-        label,
-        detail: null,
-        sourceId: 'ig-status',
-        sourcePath: `content/sns/instagram/${packRel}/status.json`,
-        ref,
-      });
-      continue;
-    }
-    if (value.scheduled_at) {
-      const dt = jstDayTime(value.scheduled_at);
-      if (!dt) { dateless += 1; continue; }
-      events.push({
-        id: `ig-status:${ref}`,
-        date: dt.date,
-        time: dt.time,
-        channel: 'instagram',
-        kind: 'post',
-        status: isPastJst(dt.date, dt.time, nowMs) ? 'overdue' : 'reserved',
-        label,
-        detail: null,
-        sourceId: 'ig-status',
-        sourcePath: `content/sns/instagram/${packRel}/status.json`,
-        ref,
-      });
-      continue;
-    }
-    dateless += 1;
+  for (const p of pubs) {
+    if (p.status === 'stopped') continue;
+    const posted = p.status === 'published';
+    const dt = jstDayTime(posted ? (p.platform?.publishedAt ?? p.publishAt) : p.publishAt);
+    if (!dt) { dateless += 1; continue; }
+    events.push({
+      id: `ig-status:${p.id}`,
+      date: dt.date,
+      time: dt.time,
+      channel: 'instagram',
+      kind: 'post',
+      status: posted ? 'posted' : isPastJst(dt.date, dt.time, nowMs) ? 'overdue' : p.status === 'scheduled' ? 'reserved' : 'planned',
+      label: `${IG_FORMAT_LABEL[p.format] ?? '投稿'}: ${titleOf(p) ?? p.id}`,
+      detail: posted ? (p.platform?.url ?? null) : null,
+      sourceId: 'ig-status',
+      sourcePath: relPath,
+      ref: p.id,
+    });
   }
-  return { events, dateless, legacy };
+  return { events, dateless };
 }
 
 /**
@@ -348,7 +323,8 @@ export function mapBacklogDue(cards, todayKey) {
       kind: 'todo-due',
       ...(DOMAIN_BY_LABEL.has(c.domain) ? { domain: DOMAIN_BY_LABEL.get(c.domain) } : {}),
       status: c.due < todayKey ? 'overdue' : 'planned',
-      label: `${c.id ?? ''} ${c.title}`.trim(),
+      label: c.title,
+      ...(c.id ? { code: c.id } : {}),
       detail: null,
       sourceId: 'backlog',
       sourcePath: '.claude/todo/backlog.md',
@@ -505,7 +481,7 @@ export function mapCoconalaCatalog(catalog, relPath) {
 }
 
 /** コンテンツ台帳（loadVideoState）→ 動画パック派生物の公開予定・公開実績（SNS）。 */
-export function mapVideoStatus(json, relPath, todayKey) {
+export function mapVideoStatus(json, relPath, todayKey, titleOf = () => null) {
   const events = [];
   for (const [packId, pack] of Object.entries(json?.packs ?? {})) {
     for (const [kind, d] of Object.entries(pack?.derivatives ?? {})) {
@@ -519,7 +495,7 @@ export function mapVideoStatus(json, relPath, todayKey) {
         const ref = `${packId}/${kind}${items.length > 1 ? `/${i}` : ''}`;
         events.push({
           id: `video-status:${ref}`, date, time: null, channel: 'video', kind: 'post', status,
-          label: `動画 ${kind}: ${packId}`, detail: it?.url ?? null, sourceId: 'video-status', sourcePath: relPath, ref,
+          label: `${kind === 'shorts' ? 'ショート動画' : '動画'}: ${titleOf(packId, kind, it) ?? packId}`, detail: it?.url ?? null, sourceId: 'video-status', sourcePath: relPath, ref,
         });
       });
     }
@@ -536,7 +512,7 @@ export function mapExperiments(list, relPath, todayKey) {
     events.push({
       id: `experiments:${x.id}`, date, time: null, channel: 'experiment', kind: 'check',
       status: date < todayKey ? 'overdue' : 'planned',
-      label: `実験 再計測: ${x.id} ${x.title ?? ''}`.trim(), detail: null, sourceId: 'experiments', sourcePath: relPath, ref: x.id,
+      label: `実験の再計測: ${x.title ?? x.id}`, code: x.id, detail: null, sourceId: 'experiments', sourcePath: relPath, ref: x.id,
     });
   }
   return events;
@@ -629,12 +605,13 @@ function readXCampaigns(rootDir) {
   const errors = [];
   let ok = true;
   try {
+    const examName = loadExamNamer(rootDir);
     const files = readdirSync(dirAbs).filter((f) => f.endsWith('.json')).sort();
     for (const f of files) {
       const relPath = `${dirRel}/${f}`;
       try {
         const json = readJsonFile(join(dirAbs, f));
-        events.push(...mapXCampaign(json, relPath));
+        events.push(...mapXCampaign(json, relPath, examName));
       } catch (err) {
         errors.push({ path: relPath, message: String(err?.message ?? err) });
       }
@@ -658,14 +635,9 @@ function readXStatus(rootDir, nowMs) {
   try {
     // 退避アカウントの行（legacyKey が draft/_archive-… のように _ で始まる階層）は対象外（従来の走査と同じ範囲）。
     const posts = loadXPosts(rootDir).filter((p) => p.folder && !/\/_/.test(p.row.legacyKey ?? ''));
-    const titles = new Map();
-    const titleOf = (folder, key) => {
-      if (!titles.has(folder)) {
-        const f = join(rootDir, 'content/sns/x/draft', folder, 'tweets.md');
-        titles.set(folder, new Map(existsSync(f) ? parseTweetBlocks(readFileSync(f, 'utf8')).map((b) => [b.key, b.title]) : []));
-      }
-      return titles.get(folder).get(key) ?? '';
-    };
+    const examName = loadExamNamer(rootDir);
+    // 本文の無い行は、本文を残していない過去の投稿。資格までしか分からない
+    const titleOf = (p) => [examName(p.exam), firstLine(p.text) ?? 'X の投稿（本文の記録なし）'].filter(Boolean).join(': ');
     const mapped = mapXPosts(posts, titleOf, dirRel, nowMs);
     events.push(...mapped.events);
     dateless += mapped.dateless;
@@ -680,40 +652,15 @@ function readXStatus(rootDir, nowMs) {
 }
 
 function readIgStatus(rootDir, nowMs) {
-  const dirRel = 'content/sns/instagram';
-  const dirAbs = join(rootDir, dirRel);
-  const events = [];
-  const errors = [];
-  let dateless = 0;
-  let legacy = 0;
-  let ok = true;
+  // 公開の状態の正本は台帳。各フォルダの status.json は予約した時点の記録で、公開後に更新されない
+  const relPath = datasetDir('registry.instagram');
   try {
-    // globSync は Node 22+ のため使わない（本リポジトリは Node 20）。readdirSync recursive で自前 walk。
-    const entries = readdirSync(dirAbs, { recursive: true });
-    const statusEntries = entries.filter((e) => basename(e) === 'status.json');
-    for (const entry of statusEntries) {
-      // Windows は '\' 区切りを返す。表示・パス構築は '/' に正規化する。
-      const entryPosix = entry.split('\\').join('/');
-      const packRel = entryPosix.replace(/\/status\.json$/, '');
-      const relPath = `${dirRel}/${entryPosix}`;
-      try {
-        const json = readJsonFile(join(dirAbs, entry));
-        const mapped = mapIgStatus(packRel, json, nowMs);
-        events.push(...mapped.events);
-        dateless += mapped.dateless;
-        legacy += mapped.legacy;
-      } catch (err) {
-        errors.push({ path: relPath, message: String(err?.message ?? err) });
-      }
-    }
+    const pubs = loadRegistry(rootDir).publications.filter((p) => p.channel === 'instagram');
+    const { events, dateless } = mapIgPublications(pubs, relPath, nowMs, (p) => copyTitle(rootDir, p.copy));
+    return { events, report: { id: 'ig-status', label: 'ig-status', path: relPath, ok: true, count: events.length, dateless, legacy: 0, errors: [] } };
   } catch (err) {
-    ok = false;
-    errors.push({ path: dirRel, message: String(err?.message ?? err) });
+    return { events: [], report: { id: 'ig-status', label: 'ig-status', path: relPath, ok: false, count: 0, dateless: 0, legacy: 0, errors: [{ path: relPath, message: String(err?.message ?? err) }] } };
   }
-  return {
-    events,
-    report: { id: 'ig-status', label: 'ig-status', path: dirRel, ok, count: events.length, dateless, legacy, errors: capErrors(errors) },
-  };
 }
 
 function readYoutubeSchedule(rootDir, nowMs) {
@@ -785,7 +732,7 @@ function readNoteArticles(rootDir, todayKey) {
       for (const file of listFiles(dir, { match: (_path, name) => /^article(-[^/\\]+)?\.md$/.test(name) })) {
         const child = `${rel}/${toPosix(relative(dir, file))}`;
         const fm = frontmatterOf(readFileSync(file, 'utf8'));
-        if (fm.notePublishedAt) entries.push({ rel: child, title: basename(dirname(child)), status: fm.noteStatus ?? '', date: fm.notePublishedAt });
+        if (fm.notePublishedAt) entries.push({ rel: child, title: fm.title || basename(dirname(child)), status: fm.noteStatus ?? '', date: fm.notePublishedAt });
       }
     };
     walk(relRoot);
@@ -810,7 +757,7 @@ async function readCoconalaCatalog(rootDir) {
 
 function readVideoStatus(rootDir, todayKey) {
   const relPath = 'content/registry';
-  return readSource('video-status', 'video', relPath, () => mapVideoStatus(loadVideoState(rootDir), relPath, todayKey));
+  return readSource('video-status', 'video', relPath, () => mapVideoStatus(loadVideoState(rootDir), relPath, todayKey, videoTitler(rootDir)));
 }
 
 function readExperiments(rootDir, todayKey) {

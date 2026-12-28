@@ -232,12 +232,13 @@ import {
   KINDLE_STATUSES, KINDLE_PLAN_ACTIONS, plansOf, nextPlanOf, supersedeErrors, retireOrderErrors, planDone, planState, specContents, royaltyHistoryOf,
 } from '../scripts/lib/kindle-catalog.mjs'
 
-test('plansOf は日付の順、nextPlanOf は今日以降の最初の予定・無ければ過ぎた最後の予定', () => {
+test('plansOf は日付の順、nextPlanOf は済んでいない予定のうち最も早いもの', () => {
   const book = { plans: [{ action: 'reprice', date: '2027-03-01' }, { action: 'publish', date: '2026-12-01' }, { action: 'unpublish', date: '2027-05-01' }] }
   assert.deepEqual(plansOf(book).map((p) => p.date), ['2026-12-01', '2027-03-01', '2027-05-01'])
-  assert.equal(nextPlanOf(book, '2026-12-02').date, '2027-03-01')
-  assert.equal(nextPlanOf(book, '2027-06-01').date, '2027-05-01')
-  assert.equal(nextPlanOf({}, '2026-12-01'), null)
+  assert.equal(nextPlanOf(book).date, '2026-12-01')
+  assert.equal(nextPlanOf({ ...book, status: 'live' }).date, '2027-03-01', '出版済みの予定を遅れとして残さない')
+  assert.equal(nextPlanOf({ status: 'unpublished', plans: [{ action: 'unpublish', date: '2026-12-07' }] }), null)
+  assert.equal(nextPlanOf({}), null)
 })
 
 test('supersedeErrors: 相手が無い・逆向きの記録が無いものを出し、対応していれば 0 件', () => {

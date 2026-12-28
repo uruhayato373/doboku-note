@@ -1,4 +1,4 @@
-import { FilterBar, FilterChip } from '@/components/admin';
+import { ScreenTabs } from '@/components/admin';
 
 /**
  * サイドバー 1 項目の中を画面内タブで切り替える（サイドバー側は domains.json の match＋matchAlso）。
@@ -14,7 +14,6 @@ export const TAB_SETS = {
     { href: '/strategy/qualifications', label: '資格一覧' },
     { href: '/strategy/market', label: '展開の判断' },
     { href: '/strategy/demand', label: '悩みと商品候補' },
-    { href: '/strategy/channels', label: 'チャネル設計' },
     { href: '/strategy/competitors', label: '競合' },
   ],
   policy: [
@@ -25,12 +24,6 @@ export const TAB_SETS = {
 
 export default function SectionTabs({ set, current }: { set: keyof typeof TAB_SETS; current: string }) {
   return (
-    <FilterBar>
-      {TAB_SETS[set].map((t) => (
-        <FilterChip key={t.href} href={t.href} active={t.href === current}>
-          {t.label}
-        </FilterChip>
-      ))}
-    </FilterBar>
+    <ScreenTabs className="mb-3" tabs={TAB_SETS[set].map((t) => ({ ...t, active: t.href === current }))} />
   );
 }

@@ -73,7 +73,7 @@ if (asJson) {
     console.log(`${day} (${weekdayLabel(day)})`);
     for (const ev of byDay.get(day)) {
       const time = ev.time ?? '(終日)';
-      console.log(`  ${time} [${ev.channel}/${ev.status}] ${ev.label}`);
+      console.log(`  ${time} [${ev.channel}/${ev.status}] ${ev.code ? `${ev.code} ` : ''}${ev.label}`);
     }
   }
   console.log('');

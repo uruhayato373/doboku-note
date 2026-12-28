@@ -36,6 +36,7 @@
     "removedRunningHeaders": 112,
     "removedPrintPageNumbers": 184,
     "removedChapterFront": 7,
+    "removedFolios": 3,
     "dedentedPages": 0,
     "tables": 81,
     "tablesGfm": 1,
@@ -292,8 +293,8 @@
         90
       ],
       "sourceSha256": "d37c6d5dc5819b7b23395a701911f865dbe60e66fedfb71d844a3edf7705b8f5",
-      "outputSha256": "b5dd8e3b59c61b57bba35d14d6ff1d452c4b7a4492d8044acf983b95c30e2d3a",
-      "outputBytes": 137450,
+      "outputSha256": "761fee62674a6b777695c88c79e2f1d05c3fb3eb7a6609b9264de07bb4692bfd",
+      "outputBytes": 137424,
       "splitBySection": false,
       "sections": [],
       "stats": {
@@ -542,7 +543,7 @@
         202
       ],
       "sourceSha256": "5541af4ee40bf852ddf70075a3d7309b0ef334727b10387e4fc398774ffc9d04",
-      "outputSha256": "2fbaf66391eb1f1980f0fa697876d3659756c316d65d2ae6715fbe93dd2d9cea",
+      "outputSha256": "36df497f9b44c15c6e5164fbcae088905a5c1af13e2993b6e053d043b12ebdb2",
       "outputBytes": 223350,
       "splitBySection": false,
       "sections": [],

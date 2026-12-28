@@ -1,7 +1,6 @@
-import { DataTable, PanelCard, StatCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, PanelCard, ScreenTabs, StatRow, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5 } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { Grid, Section, Stack } from '@/components/layout';
-import SectionTabs from '@/components/SectionTabs';
 import { yen } from '@/lib/format';
 import { loadChannelView, type ChannelId, type Kpi, type ReceiptStatus } from '@/lib/channels';
 
@@ -30,25 +29,30 @@ function kpiTone(k: Kpi): Tone {
   return (lowerIsBetter ? k.actual <= k.target : k.actual >= k.target) ? 'good' : 'warn';
 }
 
-const KPI_COLUMNS: DataTableColumn[] = [
+const MIX_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'item', label: '項目', sortable: false },
+  { key: 'fourP', label: '4P', wrap: true, sortable: false },
+  { key: 'fourC', label: '4C', wrap: true, sortable: false },
+];
+const KPI_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'channel', label: 'チャネル' },
   { key: 'label', label: 'KPI' },
   { key: 'target', label: '目標', num: true },
   { key: 'actual', label: '実績', num: true },
 ];
-const MONTH_COLUMNS: DataTableColumn[] = [
+const MONTH_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'month', label: '月' },
   { key: 'note', label: 'note', num: true },
   { key: 'kdp', label: 'KDP', num: true },
   { key: 'coconala', label: 'ココナラ', num: true },
   { key: 'total', label: '計', num: true },
 ];
-const UNIT_COLUMNS: DataTableColumn[] = [
+const UNIT_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'item', label: '売り方' },
   { key: 'avgPrice', label: '平均価格', num: true },
   { key: 'netPerSale', label: '1 件の手取り', num: true },
 ];
-const QUAL_COLUMNS: DataTableColumn[] = [
+const QUAL_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '資格' },
   { key: 'note', label: 'note', num: true },
   { key: 'kindle', label: 'KDP', num: true },
@@ -63,17 +67,14 @@ export default async function ChannelsPage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHead title="チャネル設計" />
-      <SectionTabs set="market" current="/strategy/channels" />
-      <FilterBar className="mb-3!">
-        {TABS.map((t) => (
-          <FilterChip key={t.id} active={t.id === current} href={t.id === 'numbers' ? '/strategy/channels' : `/strategy/channels?tab=${t.id}`}>
-            {t.label}
-          </FilterChip>
-        ))}
-      </FilterBar>
-      {current === 'numbers' && <Numbers v={v} />}
-      {current === 'mix' && <Mix v={v} />}
-      {current === 'swot' && <Swot v={v} />}
+      <Stack>
+        <ScreenTabs
+          tabs={TABS.map((t) => ({ label: t.label, href: t.id === 'numbers' ? '/strategy/channels' : `/strategy/channels?tab=${t.id}`, active: t.id === current }))}
+        />
+        {current === 'numbers' && <Numbers v={v} />}
+        {current === 'mix' && <Mix v={v} />}
+        {current === 'swot' && <Swot v={v} />}
+      </Stack>
     </>
   );
 }
@@ -114,24 +115,26 @@ function Numbers({ v }: { v: View }) {
 
   return (
     <Stack>
-      <Grid min="sm">
-        <StatCard label={`受取（${v.kgi.lastFullMonth ?? '—'}）`} value={yen(v.kgi.lastFullTotal)} sub={`目標 ${yen(v.kgi.targetYen)}`} />
-        <StatCard label="ココナラ 閲覧（30 日）" value={withUnit(v.coconala.views, '')} />
-        <StatCard label="ココナラ 受注（30 日）" value={withUnit(v.coconala.orders, '')} />
-        <StatCard label="ココナラ 出品中" value={String(v.coconala.listed)} />
-      </Grid>
+      <StatRow
+        items={[
+          { label: `受取（${v.kgi.lastFullMonth ?? '—'}）`, value: yen(v.kgi.lastFullTotal), sub: `目標 ${yen(v.kgi.targetYen)}` },
+          { label: 'ココナラ 閲覧（30 日）', value: withUnit(v.coconala.views, '') },
+          { label: 'ココナラ 受注（30 日）', value: withUnit(v.coconala.orders, '') },
+          { label: 'ココナラ 出品中', value: String(v.coconala.listed) },
+        ]}
+      />
       <Section title="KPI">
-        <DataTable columns={KPI_COLUMNS} rows={kpiRows} pageSize={50} />
+        <DataTable columns={KPI_COLUMNS} rows={kpiRows} />
       </Section>
       <Section title="月別の受取">
-        <DataTable columns={MONTH_COLUMNS} rows={monthRows} pageSize={24} />
+        <DataTable columns={MONTH_COLUMNS} rows={monthRows} />
       </Section>
       <Grid min="md">
         <Section title="1 件あたりの手取り">
-          <DataTable columns={UNIT_COLUMNS} rows={unitRows} pageSize={20} />
+          <DataTable columns={UNIT_COLUMNS} rows={unitRows} />
         </Section>
         <Section title="資格 × チャネルの手取り">
-          <DataTable columns={QUAL_COLUMNS} rows={qualRows} pageSize={20} />
+          <DataTable columns={QUAL_COLUMNS} rows={qualRows} />
         </Section>
       </Grid>
     </Stack>
@@ -152,38 +155,30 @@ function Mix({ v }: { v: View }) {
   const band = (b: View['priceBands'][ChannelId][number]) => `${b.label ? `${b.label} ` : ''}${b.min === b.max ? yen(b.min) : `${yen(b.min)}〜${yen(b.max)}`}`;
   return (
     <Stack>
-      {v.channels.map((c) => (
-        <PanelCard key={c.id} title={CHANNEL_LABEL[c.id]}>
-          <div className="grid grid-cols-[4em_1fr_1fr] gap-x-3 gap-y-1 text-sm">
-            <span />
-            <span className="text-xs text-muted-foreground">4P</span>
-            <span className="text-xs text-muted-foreground">4C</span>
-            {(
-              [
-                ['商品', c.fourP.product, c.fourC.customerValue],
-                [
-                  '価格',
-                  <>
-                    <PriceText text={c.fourP.price} stale={v.priceStale[c.id]?.fourP ?? []} />
-                    <span className="mt-0.5 block text-xs text-muted-foreground tabular-nums">
-                      実際: {v.priceBands[c.id]?.length ? v.priceBands[c.id].map(band).join('・') : '未取得'}
-                    </span>
-                  </>,
-                  <PriceText key="cost" text={c.fourC.cost} stale={v.priceStale[c.id]?.fourC ?? []} />,
-                ],
-                ['売り場', c.fourP.place, c.fourC.convenience],
-                ['販促', c.fourP.promotion, c.fourC.communication],
-              ] as const
-            ).map(([label, p, cc]) => (
-              <div key={label} className="contents">
-                <span className="border-t border-border pt-1 text-xs text-muted-foreground">{label}</span>
-                <span className="border-t border-border pt-1">{p}</span>
-                <span className="border-t border-border pt-1">{cc}</span>
-              </div>
-            ))}
-          </div>
-        </PanelCard>
-      ))}
+      {v.channels.map((c) => {
+        const rows: DataTableRow[] = (
+          [
+            ['商品', c.fourP.product, c.fourC.customerValue],
+            [
+              '価格',
+              <>
+                <PriceText text={c.fourP.price} stale={v.priceStale[c.id]?.fourP ?? []} />
+                <span className="mt-0.5 block text-xs text-muted-foreground tabular-nums">
+                  実際: {v.priceBands[c.id]?.length ? v.priceBands[c.id].map(band).join('・') : '未取得'}
+                </span>
+              </>,
+              <PriceText key="cost" text={c.fourC.cost} stale={v.priceStale[c.id]?.fourC ?? []} />,
+            ],
+            ['売り場', c.fourP.place, c.fourC.convenience],
+            ['販促', c.fourP.promotion, c.fourC.communication],
+          ] as const
+        ).map(([item, fourP, fourC]) => ({ id: item, values: { item, fourP: null, fourC: null }, cells: { fourP, fourC } }));
+        return (
+          <Section key={c.id} title={CHANNEL_LABEL[c.id]}>
+            <DataTable columns={MIX_COLUMNS} rows={rows} />
+          </Section>
+        );
+      })}
     </Stack>
   );
 }

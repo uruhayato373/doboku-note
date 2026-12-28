@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { DataTable, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, FilterSelect, type DataTableColumn, type DataTableRow, type UpTo5, FilterBar, FilterChip } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import SectionTabs from '@/components/SectionTabs';
 import CompetitorEntityPanel from '@/components/competitor-entity-panel';
@@ -24,23 +24,17 @@ const md = (date: string | null) => {
   return `${m}/${d}`;
 };
 
-const COLUMNS: DataTableColumn[] = [
-  { key: 'label', label: 'セラー' },
-  { key: 'exams', label: '資格' },
+const COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'label', label: 'セラー', wrap: true },
   { key: 'services', label: '出品', num: true },
-  { key: 'priceMin', label: '最低', num: true },
-  { key: 'priceMedian', label: '中央', num: true },
-  { key: 'priceMax', label: '最高', num: true },
+  { key: 'priceMedian', label: '価格の中央値', num: true },
   { key: 'sales', label: '累計販売', num: true },
-  { key: 'salesDelta', label: '販売の増分', num: true },
   { key: 'revenue', label: '売上', num: true },
-  { key: 'revenueDelta', label: '売上の増分', num: true },
-  { key: 'rating', label: '評価', num: true },
 ];
 
 function ChannelNav({ current }: { current?: 'coconala' | 'courses' | 'positions' }) {
   return (
-    <FilterBar className="mb-2!">
+    <FilterBar className="mb-3">
       <FilterChip active={current === 'positions'} href="/strategy/competitors?channel=positions">資格別の立ち位置</FilterChip>
       <FilterChip active={current === 'coconala'} href="/strategy/competitors">ココナラ</FilterChip>
       <FilterChip active={current === 'courses'} href="/strategy/competitors?channel=courses">講座の企業</FilterChip>
@@ -57,9 +51,17 @@ function CoursesView({ handle, examLabels }: { handle?: string; examLabels: Reco
       <PageHead title="競合" sub={view.observedDate ? `観測 ${md(view.observedDate)}` : undefined} />
       <SectionTabs set="market" current="/strategy/competitors" />
       <ChannelNav current="courses" />
-      {handle && <FilterBar className="mb-3!"><FilterChip href="/strategy/competitors?channel=courses">すべて {view.rows.length}</FilterChip></FilterBar>}
-      {view.reading && <p className="mb-3 text-sm">{view.reading}</p>}
-      <DataTable columns={COURSE_COLUMNS} rows={rows.map((r) => courseRow(r, examLabels, entityId('courses', r.handle)))} pageSize={50} />
+      {(handle || view.reading) && (
+        <p className="mb-3 flex flex-wrap gap-4 text-sm">
+          {handle && <Link href="/strategy/competitors?channel=courses">すべての講座（{view.rows.length}）</Link>}
+          {view.reading && (
+            <DetailSheet trigger={<span className="underline">読み取れること</span>} title="講座の企業から読み取れること">
+              <DetailText title="まとめ" items={[view.reading]} />
+            </DetailSheet>
+          )}
+        </p>
+      )}
+      <DataTable columns={COURSE_COLUMNS} rows={rows.map((r) => courseRow(r, examLabels, entityId('courses', r.handle)))} />
     </>
   );
 }
@@ -102,30 +104,31 @@ export default async function CompetitorsPage({ searchParams }: { searchParams: 
       <PageHead title="競合" sub={view.fetchedDate ? `取得 ${md(view.fetchedDate)}` : undefined} />
       <SectionTabs set="market" current="/strategy/competitors" />
       <ChannelNav current="coconala" />
-      <FilterBar className="mb-3!">
-        <FilterChip active={!exam} href="/strategy/competitors">
-          すべて {view.rows.length}
-        </FilterChip>
-        {exams.map((id) => (
-          <FilterChip
-            key={id} active={exam === id}
-            href={`/strategy/competitors?exam=${encodeURIComponent(id)}`}
-          >
-            {view.examLabels[id] ?? id} {view.rows.filter((r) => r.exams.includes(id)).length}
-          </FilterChip>
-        ))}
-      </FilterBar>
+      <div className="mb-3">
+        <FilterSelect
+          label="資格"
+          options={[
+            { label: 'すべて', href: '/strategy/competitors', active: !exam, count: view.rows.length },
+            ...exams.map((id) => ({
+              label: view.examLabels[id] ?? id,
+              href: `/strategy/competitors?exam=${encodeURIComponent(id)}`,
+              active: exam === id,
+              count: view.rows.filter((r) => r.exams.includes(id)).length,
+            })),
+          ]}
+        />
+      </div>
 
       {rows.length === 0 ? (
         <p className="text-sm text-muted-foreground">データなし</p>
       ) : (
         <DataTable
+          key={exam ?? 'all'}
           columns={COLUMNS}
           rows={[
             ...(!handle && (!exam || view.self.exams.includes(exam)) ? [toRow(view.self, view.examLabels, undefined, true)] : []),
             ...rows.map((r) => toRow(r, view.examLabels, entityId('coconala', r.handle))),
           ]}
-          pageSize={100}
         />
       )}
     </>
@@ -138,46 +141,33 @@ function toRow(r: CompetitorRow, examLabels: Record<string, string>, entityId?: 
   const exams = r.exams.map((e) => examLabels[e] ?? e).join('・');
   return {
     id: self ? '__self' : r.handle,
-    values: {
-      label: r.label,
-      exams,
-      services: r.services,
-      priceMin: r.priceMin,
-      priceMedian: r.priceMedian,
-      priceMax: r.priceMax,
-      sales: r.sales,
-      salesDelta: r.salesDelta,
-      revenue: r.revenueYen,
-      revenueDelta: r.revenueDeltaYen,
-      rating: r.rating,
-    },
+    values: { label: r.label, services: r.services, priceMedian: r.priceMedian, sales: r.sales, revenue: r.revenueYen },
     cells: {
       label: bold(
-        self ? (
-          r.label
-        ) : (
-          <DetailSheet trigger={r.label} title={r.label}>
-            <DetailText title="変化" items={r.changes} />
-            <a href={`https://coconala.com/users/${r.handle}`} target="_blank" rel="noreferrer">ココナラのページ</a>
-            {entityId && <Link href={`/strategy/competitors?entity=${encodeURIComponent(entityId)}`}>この相手のすべて</Link>}
-          </DetailSheet>
-        ),
+        <DetailSheet trigger={r.label} title={r.label}>
+          <DetailList
+            items={[
+              { label: '資格', value: exams },
+              { label: '価格', value: `最低 ${yen(r.priceMin)}・中央 ${yen(r.priceMedian)}・最高 ${yen(r.priceMax)}` },
+              { label: '販売の増分', value: r.salesDelta === null ? '新規' : `+${r.salesDelta}（${md(r.baseDate)}〜）` },
+              { label: '売上の増分', value: r.revenueDeltaYen === null ? '—' : `+${money(r.revenueDeltaYen, r.revenueEstimated)}` },
+              { label: '評価', value: r.rating ?? '—' },
+              { label: 'ココナラ', value: self ? null : <a href={`https://coconala.com/users/${r.handle}`} target="_blank" rel="noreferrer">ページを開く</a> },
+              { label: 'まとめ', value: entityId ? <Link href={`/strategy/competitors?entity=${encodeURIComponent(entityId)}`}>この相手のすべて</Link> : null },
+            ]}
+          />
+          <DetailText title="変化" items={r.changes} />
+        </DetailSheet>,
       ),
-      exams: bold(<span className="text-xs">{exams}</span>),
       services: bold(r.services ?? '—'),
-      priceMin: bold(yen(r.priceMin)),
       priceMedian: bold(yen(r.priceMedian)),
-      priceMax: bold(yen(r.priceMax)),
       sales: bold(num(r.sales)),
-      salesDelta: bold(r.salesDelta === null ? '新規' : `+${r.salesDelta}（${md(r.baseDate)}〜）`),
       revenue: bold(
         <>
           {money(r.revenueYen, r.revenueEstimated)}
           {r.partial && <span className="text-xs text-muted-foreground">（一部）</span>}
         </>,
       ),
-      revenueDelta: bold(r.revenueDeltaYen === null ? '—' : `+${money(r.revenueDeltaYen, r.revenueEstimated)}`),
-      rating: bold(r.rating ?? '—'),
     },
   };
 }

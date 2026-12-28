@@ -1,16 +1,16 @@
-import { DataTable, DetailSheet, DetailText, PanelCard, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailSheet, DetailText, PanelCard, type DataTableColumn, type DataTableRow, type UpTo5, FilterSelect } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { loadSkills } from '@/lib/registry';
 import { domainList } from '@/lib/domains';
 
 export const dynamic = 'force-dynamic';
 
-const COLUMNS: DataTableColumn[] = [
+const COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'name', label: '名前' },
   { key: 'domain', label: '領域' },
 ];
 
-/** /skills — スキル一覧。事業の領域（正本 domains.json）をタブにし、説明は名前を押すシートに置く。 */
+/** /skills — スキル一覧。事業の領域（正本 domains.json）で絞り込み、説明は名前を押すシートに置く。 */
 export default async function SkillsPage({ searchParams }: { searchParams: Promise<{ dom?: string }> }) {
   const { dom } = await searchParams;
   const { items, errors } = loadSkills();
@@ -39,10 +39,10 @@ export default async function SkillsPage({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <PageHead title="スキル" sub={`${items.length} 件`} />
+      <PageHead title="スキル" />
 
       {errors.length > 0 ? (
-        <PanelCard title={`パース警告 ${errors.length}件`}>
+        <PanelCard title={`読み取れない定義 ${errors.length} 件`}>
           <ul className="text-xs text-muted-foreground">
             {errors.map((e) => (
               <li key={e}>{e}</li>
@@ -51,18 +51,17 @@ export default async function SkillsPage({ searchParams }: { searchParams: Promi
         </PanelCard>
       ) : null}
 
-      <FilterBar className="mb-3!">
-        <FilterChip href="/skills" active={!dom}>
-          すべて
-        </FilterChip>
-        {ids.map((id) => (
-          <FilterChip key={id ?? 'none'} href={`/skills?dom=${id ?? ''}`} active={Boolean(dom) && dom === id}>
-            {label(id)} {items.filter((s) => s.domain === id).length}
-          </FilterChip>
-        ))}
-      </FilterBar>
+      <div className="mb-3">
+        <FilterSelect
+          label="領域"
+          options={[
+            { label: 'すべて', href: '/skills', active: !dom, count: items.length },
+            ...ids.map((id) => ({ label: label(id), href: `/skills?dom=${id ?? ''}`, active: Boolean(dom) && dom === id, count: items.filter((s) => s.domain === id).length })),
+          ]}
+        />
+      </div>
 
-      <DataTable columns={COLUMNS} rows={rows} pageSize={50} filter="名前・領域で絞り込む" />
+      <DataTable columns={COLUMNS} rows={rows} filter="名前・領域で絞り込む" />
     </>
   );
 }

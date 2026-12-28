@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { join } from 'node:path';
-import { DataTable, DetailList, DetailSheet, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, FilterSelect, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
+import { Notice } from '@/components/list-page';
 import { PageHead } from '@/components/ui';
 import { findRepoRoot } from '@/lib/repo-root';
 import {
@@ -18,13 +20,13 @@ import {
 export const dynamic = 'force-dynamic';
 
 /**
- * /schedule — 予約・計画・期日の横断ビュー（読み取り専用）。
+ * /schedule — 予約・計画・期日の横断ビュー（読み取り専用）。月の格子は例外の画面（表の型に載せない）。
  *
  * データは scripts/lib/schedule-events.mjs の collectScheduleEvents を @/lib/schedule 経由で
  * 読むだけ。書き込みUI・予約操作・カレンダー編集はここに一切実装しない（admin は読み取り専用）。
  *
- * `dom`（領域: 試験/商品/SNS/開発/経営）と `ch`（チャネル）で絞り込む。適用範囲: 健全性ストリップは常に5チャネル全部を出す
- * （「データソースは生きているか」という別の関心事のため）。月グリッド・日別ドリルダウン・
+ * `dom`（領域: 試験/商品/SNS/開発/経営）と `ch`（チャネル）で絞り込む。適用範囲: 凡例は常に全チャネルを出し、
+ * 読めないデータ元は絞り込みに関係なく知らせる。月グリッド・日別ドリルダウン・
  * 超過一覧（YouTube 集約行含む）は ch でフィルタする。
  */
 
@@ -71,13 +73,13 @@ const SOURCE_CHANNEL: Record<ScheduleEventView['sourceId'], ScheduleChannel> = {
   'business-review': 'review',
 };
 const WEEK_HEADERS = ['月', '火', '水', '木', '金', '土', '日'];
-const OVERDUE_COLUMNS: DataTableColumn[] = [
+const OVERDUE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'date', label: '日付' },
   { key: 'channel', label: 'チャネル' },
   { key: 'label', label: '内容', wrap: true },
 ];
 
-const DAY_COLUMNS: DataTableColumn[] = [
+const DAY_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'time', label: '時刻' },
   { key: 'channel', label: 'チャネル' },
   { key: 'status', label: '状態' },
@@ -116,45 +118,36 @@ function vscodeLink(relPath: string): string {
   return `vscode://file/${join(findRepoRoot(), relPath).replace(/\\/g, '/')}`;
 }
 
-/** 健全性ストリップ：チャネル別に SourceReport を合算する（ch フィルタの影響を受けない）。 */
-function ChannelHealth({ board }: { board: Awaited<ReturnType<typeof scheduleBoard>> }) {
-  const byChannel = new Map<ScheduleChannel, { count: number; ok: boolean; errors: string[] }>();
-  for (const ch of CHANNEL_ORDER) byChannel.set(ch, { count: 0, ok: true, errors: [] });
-  for (const s of board.sources) {
-    const ch = SOURCE_CHANNEL[s.id];
-    const acc = ch ? byChannel.get(ch) : undefined;
-    if (!acc) continue;
-    acc.count += s.count;
-    if (!s.ok) { acc.ok = false; acc.errors.push(...s.errors.map((e) => `${s.id}: ${e.message}`)); }
-  }
-  const ytOverdue = board.allEvents.filter((e) => e.channel === 'youtube' && e.status === 'overdue').length;
-  const allErrors = [...byChannel.values()].flatMap((v) => v.errors);
+/** 予定の詳細シートの中身（管理番号と記録の場所はここにだけ出す） */
+function detailItems(e: ScheduleEventView) {
+  return [
+    { label: '補足', value: e.detail },
+    { label: '管理番号', value: e.code },
+    { label: '記録の場所', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> },
+  ];
+}
+
+/** 凡例（色とチャネル名）。読めないデータ元があれば先に知らせる（ch フィルタの影響を受けない） */
+function Legend({ board }: { board: Awaited<ReturnType<typeof scheduleBoard>> }) {
+  const failed = board.sources.filter((s) => !s.ok);
   return (
     <>
-      <div className="schedule-health">
-        {CHANNEL_ORDER.map((ch) => {
-          const acc = byChannel.get(ch)!;
-          return (
-            <span key={ch} className={'schedule-health-item' + (acc.ok ? '' : ' bad')}>
-              {ch !== 'exam' ? <span className={`ch-dot ${ch}`} /> : null}
-              {CHANNEL_LABEL[ch]}
-              {acc.ok ? (
-                <span className="n">{acc.count}</span>
-              ) : (
-                <span className="n">読取失敗</span>
-              )}
-              {ch === 'youtube' && ytOverdue > 0 ? (
-                <span className="schedule-health-note">（超過{ytOverdue} = DN-0131）</span>
-              ) : null}
-            </span>
-          );
-        })}
+      {failed.length > 0 && (
+        <Notice tone="bad" label="確認できない">
+          <DetailSheet trigger={<span className="underline">{failed.length} 件のデータを読めなかった</span>} title="読めなかったデータ">
+            <DetailText title="内容" items={failed.flatMap((s) => s.errors.map((e) => `${CHANNEL_LABEL[SOURCE_CHANNEL[s.id]]}: ${e.message}`))} />
+          </DetailSheet>
+        </Notice>
+      )}
+      <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground">
+        {CHANNEL_ORDER.filter((ch) => ch !== 'exam').map((ch) => (
+          <span key={ch} className="inline-flex items-center gap-1">
+            <span className={`ch-dot ${ch}`} />
+            {CHANNEL_LABEL[ch]}
+          </span>
+        ))}
+        <span className="text-destructive">!数字 は超過</span>
       </div>
-      {allErrors.length ? (
-        <div className="schedule-source-errors">
-          {allErrors.map((e, i) => <div key={i}>{e}</div>)}
-        </div>
-      ) : null}
     </>
   );
 }
@@ -176,7 +169,7 @@ function MonthGrid({ month, events, query, today }: { month: string; events: Sch
   const rows = buildMonthMatrix(month);
   const byDay = groupByDay(events);
   return (
-    <TableFrame>
+    <TableFrame tableClassName="table-fixed min-w-[640px]">
       <TableHeader>
         <TableRow>{WEEK_HEADERS.map((w) => <TableHead key={w}>{w}</TableHead>)}</TableRow>
       </TableHeader>
@@ -194,7 +187,7 @@ function MonthGrid({ month, events, query, today }: { month: string; events: Sch
               const dayNum = Number(dateKey.slice(-2));
               const isToday = dateKey === today;
               return (
-                <TableCell key={ci}>
+                <TableCell key={ci} className="align-top whitespace-normal">
                   <Link className="schedule-cell" href={href(query, { d: dateKey })}>
                     <span className={'schedule-day-num' + (isToday ? ' is-today' : '')}>{dayNum}</span>
                     {examEvents.map((e) => (
@@ -227,7 +220,7 @@ function MonthGrid({ month, events, query, today }: { month: string; events: Sch
 function DayDrilldown({ day, events }: { day: string; events: ScheduleEventView[] }) {
   const sorted = [...events].sort((a, b) => (a.time ?? '99:99').localeCompare(b.time ?? '99:99'));
   return (
-    <PanelCard title={`${day}（${weekdayLabel(day)}）の内訳`} className="schedule-day-card mt-4">
+    <Section title={`${day}（${weekdayLabel(day)}）の内訳`}>
       {sorted.length ? (
         <DataTable
           columns={DAY_COLUMNS}
@@ -247,22 +240,18 @@ function DayDrilldown({ day, events }: { day: string; events: ScheduleEventView[
                 label: (
                   <DetailSheet trigger={e.label} title={e.label} description={`${e.date}${e.time ? ` ${e.time}` : ''}`}>
                     <DetailList
-                      items={[
-                        { label: '内容', value: e.detail },
-                        { label: 'ソース', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> },
-                      ]}
+                      items={detailItems(e)}
                     />
                   </DetailSheet>
                 ),
               },
             }),
           )}
-          pageSize={100}
         />
       ) : (
-        <p className="text-sm">この日のイベントはありません</p>
+        <p className="m-0 text-sm">この日の予定はありません</p>
       )}
-    </PanelCard>
+    </Section>
   );
 }
 
@@ -285,13 +274,13 @@ function OverdueCard({
   const ytOldest = ytOverdue.length ? ytOverdue.reduce((min, e) => (e.date < min ? e.date : min), ytOverdue[0].date) : null;
   if (!overdue.length && !ytOverdue.length) {
     return (
-      <PanelCard title={`${month} の超過一覧`} className="schedule-overdue-card mt-4">
-        <p className="text-sm">超過はありません</p>
-      </PanelCard>
+      <Section title={`${month} の超過`}>
+        <p className="m-0 text-sm">超過はありません</p>
+      </Section>
     );
   }
   return (
-    <PanelCard title={`${month} の超過一覧`} className="schedule-overdue-card mt-4">
+    <Section title={`${month} の超過`}>
       <DataTable
         columns={OVERDUE_COLUMNS}
         rows={[
@@ -299,13 +288,13 @@ function OverdueCard({
             ? [
                 {
                   id: 'youtube-aggregate',
-                  values: { date: ytOldest, channel: 'YouTube', label: '公開予約時刻を経過・公開実体は未検証の動画' },
+                  values: { date: ytOldest, channel: 'YouTube', label: '公開の予約時刻を過ぎて、公開を確かめていない動画' },
                   cells: {
                     date: <span className="font-mono">{ytOldest} 〜</span>,
                     channel: <><span className="ch-dot youtube" /> YouTube</>,
                     label: (
                       <span className="schedule-yt-aggregate">
-                        公開予約時刻を経過・公開実体は未検証の動画が <strong>{ytOverdue.length}件</strong>（DN-0131）
+                        公開の予約時刻を過ぎて、公開を確かめていない動画が <strong>{ytOverdue.length}件</strong>
                       </span>
                     ),
                   },
@@ -320,15 +309,14 @@ function OverdueCard({
               channel: <><span className={`ch-dot ${e.channel}`} /> {CHANNEL_LABEL[e.channel]}</>,
               label: (
                 <DetailSheet trigger={e.label} title={e.label} description={e.date}>
-                  <DetailList items={[{ label: 'ソース', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> }]} />
+                  <DetailList items={detailItems(e)} />
                 </DetailSheet>
               ),
             },
           })),
         ]}
-        pageSize={100}
       />
-    </PanelCard>
+    </Section>
   );
 }
 
@@ -350,24 +338,34 @@ export default async function SchedulePage({ searchParams }: { searchParams: Pro
   return (
     <>
       <PageHead title="スケジュール" />
-      <FilterBar>
-        <FilterChip href={href(query, { dom: undefined, ch: undefined })} active={!domain}>すべて</FilterChip>
-        {DOMAINS.map((d) => (
-          <FilterChip key={d.id} href={href(query, { dom: d.id, ch: undefined })} active={domain === d.id}>
-            {d.label}
-          </FilterChip>
-        ))}
-      </FilterBar>
-      <ChannelHealth board={board} />
-      <MonthNav month={month} query={query} />
-      <MonthGrid month={month} events={monthEvents} query={query} today={today} />
-      {day ? <DayDrilldown day={day} events={dayEvents.filter(pick)} /> : null}
-      <OverdueCard
-        month={month}
-        events={monthEvents}
-        allEvents={board.allEvents}
-        showYoutube={(!channel || channel === 'youtube') && (!domain || domain === 'sns')}
-      />
+      <Stack>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <FilterSelect
+            label="領域"
+            options={[
+              { label: 'すべて', href: href(query, { dom: undefined, ch: undefined }), active: !domain },
+              ...DOMAINS.map((d) => ({ label: d.label, href: href(query, { dom: d.id, ch: undefined }), active: domain === d.id })),
+            ]}
+          />
+          <FilterSelect
+            label="チャネル"
+            options={[
+              { label: 'すべて', href: href(query, { ch: undefined }), active: !channel },
+              ...CHANNEL_ORDER.map((ch) => ({ label: CHANNEL_LABEL[ch], href: href(query, { ch }), active: channel === ch })),
+            ]}
+          />
+        </div>
+        <MonthNav month={month} query={query} />
+        <Legend board={board} />
+        <MonthGrid month={month} events={monthEvents} query={query} today={today} />
+        {day ? <DayDrilldown day={day} events={dayEvents.filter(pick)} /> : null}
+        <OverdueCard
+          month={month}
+          events={monthEvents}
+          allEvents={board.allEvents}
+          showYoutube={(!channel || channel === 'youtube') && (!domain || domain === 'sns')}
+        />
+      </Stack>
     </>
   );
 }

@@ -1,21 +1,21 @@
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 import { PageHead } from '@/components/ui';
 import MonthPicker from '@/components/MonthPicker';
-import { Grid, Section, Stack } from '@/components/layout';
-import { Button } from '@/components/ui/button';
+import { Section, Stack } from '@/components/layout';
 import { Progress } from '@/components/ui/progress';
-import { DetailSheet, DetailText, PanelCard, StatCard, StatusBadge, type Tone } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, StatRow, StatusBadge, type Tone, type UpTo5, type DataTableColumn } from '@/components/admin';
 import { monthDay, withUnit, yen } from '@/lib/format';
+import { homeAlerts, loadMonthClose } from '@/lib/revenue-home';
 import { loadKpiView, type ReceiptChannel } from '@/lib/kpi-tree';
 import { jstMonth } from '../../../../scripts/lib/jst-date.mjs';
 
 export const dynamic = 'force-dynamic';
 
 /**
- * トップ = KPI。一目で分かる最小限だけを上に出す: 受取額と目標 → どこから売れたか（チャネル別・資格別の販売額）
- * → 入口（サイト・検索クラスター）。受取額は週次で更新する 3 つの台帳から直接合計し（net-receipts.mjs の monthReceipts）、
- * 月の途中や確定前でも取得分を出す。既定は今月（途中経過）。KPI ツリーの全行と集客の推移は別ページ（下部のカードから開く）（docs/strategy/10_KPIツリー.md）。
+ * トップ = 収益の判断画面。上から、要対応 → 今月の受取と目標 → 月が閉じた収支（受取・費用・差額・広告）
+ * → 資格別の流れ（訪問 → note への案内 → 販売 → 手取り）→ 検索。
+ * 今月は途中なので、収支と流れは直近の閉じた月で出す（過去の月を選んだときはその月）。月は見出しに書く。
+ * 受取額は週次で更新する 3 つの台帳から直接合計する（net-receipts.mjs の monthReceipts）。KPI ツリーの全行は別ページ（docs/strategy/10_KPIツリー.md）。
  */
 const RECEIPT_STATUS: Record<ReceiptChannel['status'], { label: string; tone: Tone }> = {
   final: { label: '確定', tone: 'good' },
@@ -30,34 +30,23 @@ function shiftMonth(month: string, delta: number): string {
   return `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, '0')}`;
 }
 
-/** 横棒。最大値に対する割合で長さを決める。値が無いものは「—」。 */
-function Bars({ rows }: { rows: { label: string; value: number | null }[] }) {
-  const max = Math.max(1, ...rows.map((r) => r.value ?? 0));
-  return (
-    <Stack gap="sm">
-      {rows.map((r) => (
-        <div key={r.label} className="grid grid-cols-[9em_1fr_6em] items-center gap-2 text-xs">
-          <span>{r.label}</span>
-          <Progress value={((r.value ?? 0) / max) * 100} />
-          <span className="text-right tabular-nums">{yen(r.value)}</span>
-        </div>
-      ))}
-    </Stack>
-  );
-}
+const FLOW_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'label', label: '資格', wrap: true },
+  { key: 'visitors', label: '検索の訪問', num: true },
+  { key: 'ctaClicks', label: 'note への案内', num: true },
+  { key: 'noteSales', label: 'note の販売', num: true },
+  { key: 'receipts', label: '手取り', num: true },
+];
 
-/** 詳細ページへの入口。カード全体がリンク。 */
-function LinkCard({ href, title }: { href: string; title: string }) {
-  return (
-    <Link href={href} className="rounded-lg text-inherit no-underline hover:no-underline focus-visible:ring-2 focus-visible:ring-ring">
-      <PanelCard title={title} className="h-full transition-colors hover:bg-muted/40">
-        <div className="flex justify-end text-muted-foreground">
-          <ArrowRight className="size-4" />
-        </div>
-      </PanelCard>
-    </Link>
-  );
-}
+const SEARCH_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'label', label: '区分', wrap: true },
+  { key: 'clicks', label: 'クリック', num: true },
+  { key: 'clicksDiff', label: '前との差', num: true },
+  { key: 'top', label: '上位の語', num: true },
+  { key: 'topDiff', label: '前との差', num: true },
+];
+
+const signed = (n: number) => `${n > 0 ? '+' : ''}${n.toLocaleString('en-US')}`;
 
 export default async function Home({ searchParams }: { searchParams: Promise<{ month?: string }> }) {
   const { month } = await searchParams;
@@ -65,23 +54,30 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
   const v = loadKpiView(month ?? thisMonth);
   const r = v.receiptsLive;
   const rate = r.total != null && v.goal ? r.total / v.goal.value : null;
-  const next = shiftMonth(v.month, 1);
+  const close = loadMonthClose(v.month < thisMonth ? v : loadKpiView(shiftMonth(thisMonth, -1)));
+  const alerts = homeAlerts();
+  const closeLabel = `${Number(close.month.slice(5))}月`;
 
   return (
     <Stack gap="lg">
       <Stack gap="md">
-        <PageHead title="KPI" />
-        <nav className="flex items-center gap-2">
-          <Button asChild variant="outline" size="sm">
-            <Link href={`/?month=${shiftMonth(v.month, -1)}`}>← 前の月</Link>
-          </Button>
+        <PageHead title="収益" />
+        <div>
           <MonthPicker month={v.month} max={thisMonth} basePath="/" />
-          {next <= thisMonth && (
-            <Button asChild variant="outline" size="sm">
-              <Link href={`/?month=${next}`}>次の月 →</Link>
-            </Button>
-          )}
-        </nav>
+        </div>
+
+        {alerts.length > 0 && (
+          <PanelCard title="要対応">
+            <Stack gap="sm">
+              {alerts.map((a) => (
+                <div key={a.id} className="flex items-baseline gap-2 text-sm">
+                  <StatusBadge tone={a.tone}>{a.label}</StatusBadge>
+                  <Link href={a.href}>{a.text}</Link>
+                </div>
+              ))}
+            </Stack>
+          </PanelCard>
+        )}
 
         <PanelCard title="月の受取額（手数料控除後）">
           <div className="flex flex-col gap-3">
@@ -121,39 +117,65 @@ export default async function Home({ searchParams }: { searchParams: Promise<{ m
             </Stack>
           </div>
         </PanelCard>
-
-        <Grid min="lg">
-          <PanelCard title="チャネル別の販売額">
-            <Bars rows={v.channels} />
-          </PanelCard>
-          <PanelCard title="資格別の販売額">
-            <Bars rows={v.qualifications} />
-          </PanelCard>
-        </Grid>
       </Stack>
 
-      <Section title="入口（サイト）">
-        <Grid min="sm">
-          <StatCard label="インデックス率" value={withUnit(v.site.indexRatio, '%')} />
-          <StatCard label="Google クリック" value={withUnit(v.site.gscClicks, '')} sub="この月" />
-          {v.search.clusters.map((c) => (
-            <StatCard
-              key={c.label}
-              label={`${v.search.topLabel}の検索語・${c.label}`}
-              value={String(c.top10)}
-              sub={c.prevTop10 == null ? undefined : `前 ${c.prevTop10}`}
-            />
-          ))}
-        </Grid>
+      <Section title={`${closeLabel}の収支`}>
+        <StatRow
+          items={[
+            { label: '受取', value: yen(close.receipts) },
+            { label: '費用（按分前）', value: yen(close.cost) },
+            {
+              label: '差額',
+              value: yen(close.balance),
+              sub: (
+                <DetailSheet trigger="広告の収入" title={`${closeLabel}の広告の収入`}>
+                  <DetailList
+                    items={[
+                      { label: '転職広告の確定額', value: `${yen(close.affiliate?.value)}${close.affiliate?.partial ? '（取れた案件だけ）' : ''}` },
+                      {
+                        label: 'AdSense（推定）',
+                        value: `${yen(close.adsense?.value)}${close.adsense ? `（${monthDay(close.adsense.period.startDate)}〜${monthDay(close.adsense.period.endDate)}）` : ''}`,
+                      },
+                    ]}
+                  />
+                </DetailSheet>
+              ),
+            },
+          ]}
+        />
       </Section>
 
-      <Section title="詳しく見る">
-        <Grid min="md">
-          <LinkCard href={`/metrics/kpi?month=${v.month}`} title="KPI ツリー" />
-          <LinkCard href="/metrics/traffic" title="集客の推移" />
-          <LinkCard href="/metrics/search-strategy" title="検索キーワード" />
-        </Grid>
+      <Section title={`${closeLabel}の資格別の流れ`}>
+        <DataTable
+          columns={FLOW_COLUMNS}
+          rows={close.flow.map((f) => ({
+            id: f.id,
+            values: { label: f.label, visitors: f.visitors, ctaClicks: f.ctaClicks, noteSales: f.noteSales, receipts: f.receipts },
+            cells: { receipts: yen(f.receipts) },
+          }))}
+        />
       </Section>
+
+      <Section title="検索（直近 28 日と前の 28 日）" note={`インデックス率 ${withUnit(v.site.indexRatio, '%')}・上位の語は ${v.search.topLabel}`}>
+        <DataTable
+          columns={SEARCH_COLUMNS}
+          rows={v.search.clusters.map((c) => {
+            const clicksDiff = c.prevClicks == null ? null : c.clicks - c.prevClicks;
+            const topDiff = c.prevTop10 == null ? null : c.top10 - c.prevTop10;
+            return {
+              id: c.label,
+              values: { label: c.label, clicks: c.clicks, clicksDiff, top: c.top10, topDiff },
+              cells: { clicksDiff: clicksDiff == null ? '—' : signed(clicksDiff), topDiff: topDiff == null ? '—' : signed(topDiff) },
+            };
+          })}
+        />
+      </Section>
+
+      <p className="m-0 flex flex-wrap gap-4 text-sm">
+        <Link href={`/metrics/kpi?month=${v.month}`}>KPI ツリー</Link>
+        <Link href="/metrics/traffic">集客の推移</Link>
+        <Link href="/metrics/search-strategy">検索キーワード</Link>
+      </p>
     </Stack>
   );
 }

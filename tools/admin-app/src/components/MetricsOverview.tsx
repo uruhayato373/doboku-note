@@ -1,5 +1,5 @@
 import { PanelCard, DataTable, type DataTableRow } from '@/components/admin';
-import { Stack } from '@/components/layout';
+import { Section, Stack } from '@/components/layout';
 import LineChart, { type LinePoint } from '@/components/charts/LineChart';
 import { Freshness } from '@/components/ui';
 import {
@@ -53,7 +53,7 @@ export default function MetricsOverview() {
         <LineChart points={sessSeries} color="var(--good)" unit="件/日" />
       </PanelCard>
 
-      <PanelCard title="データの更新">
+      <Section title="データの更新">
         <DataTable
           columns={[
             { key: 'label', label: 'データ' },
@@ -74,7 +74,7 @@ export default function MetricsOverview() {
             cells: { stamp: <Freshness snapshot={snap} /> },
           }))}
         />
-      </PanelCard>
+      </Section>
     </Stack>
   );
 }

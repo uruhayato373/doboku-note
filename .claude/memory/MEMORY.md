@@ -149,4 +149,4 @@
 - [ログインの要る読み取りはしない](feedback_no_adhoc_login_reads.md) — 一時スクリプトは拒否をすり抜ける・公開 API と台帳で調べる
 - [Xcode 更新で git が止まる](reference_xcode_update_blocks_git.md) — 許諾は運営者・DEVELOPER_DIR で回避
 - [Codex 画像の利用上限](reference_codex_image_weekly_limit.md) — 長尺十数本で尽きて約1週間停止・解除後は --retry
-- [通った動画を先にコミット](feedback_commit_passed_videos_before_editing.md) — 原稿を直すと R12 で全コミットが止まる
+- [通った動画を先にコミット](feedback_commit_passed_videos_before_editing.md) — 原稿を直すと、描画し直すまでその作品は R12 でコミットできない

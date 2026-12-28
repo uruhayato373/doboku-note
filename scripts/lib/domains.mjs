@@ -48,3 +48,16 @@ export function frontmatterDomain(text) {
   const line = m?.[1].split(/\r?\n/).find((l) => /^domain:/.test(l));
   return line ? line.slice('domain:'.length).trim() : null;
 }
+
+/** 左メニュー（sidebar）と画面の台帳（domains[].nav）の食い違い。台帳の画面はメニューにちょうど 1 回ずつ置く（純関数）。 */
+export function sidebarErrors(cfg) {
+  const errors = [];
+  const screens = new Set(cfg.domains.flatMap((d) => (d.nav ?? []).map((v) => v.href)));
+  const placed = (cfg.sidebar ?? []).flatMap((g) => g.items.flatMap((i) => i.screens));
+  for (const href of new Set(placed)) {
+    if (!screens.has(href)) errors.push(`sidebar: ${href} が domains[].nav に無い`);
+    if (placed.filter((h) => h === href).length > 1) errors.push(`sidebar: ${href} が 2 回ある`);
+  }
+  for (const href of screens) if (!placed.includes(href)) errors.push(`sidebar: ${href} がメニューのどこにも無い（画面へ辿れない）`);
+  return errors;
+}

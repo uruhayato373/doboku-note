@@ -2997,7 +2997,7 @@
       "work": "pe-sentaku-11-erabikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "rendered",
       "media": {
         "cover": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/scene-001",
@@ -3094,7 +3094,24 @@
         "video": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/video",
         "subtitles": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-construction/pe-sentaku-11-erabikata/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-construction/pe-sentaku-11-erabikata/youtube.json#longform",
+      "publishAt": "2027-01-11T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-28T23:02:41.430Z",
+          "digest": "172af8b61f6fd1a549076655a3108bab7807c8a98643190484e0382cf302afbe"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-28T23:02:41.430Z",
+        "contentSha256": "8855245ff1cc29614576882c81271612b9d15dc8f2529c56ebf2fa30f293146f"
+      },
+      "times": {
+        "rendered": "2026-12-28T23:04:49.834Z"
+      }
     },
     {
       "id": "pe-construction/pe-tunnel-shutsudai-yomikata/youtube.longform",

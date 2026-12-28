@@ -15,6 +15,7 @@ import { pathToFileURL } from 'node:url';
 import sharp from 'sharp';
 import { examPalette, loadImageRules, usesDiagramLed } from './image-rules.mjs';
 import { readDataset } from './dataset-io.mjs';
+import { withDirLock } from './dir-lock.mjs';
 import { readJson, writeJson } from './json-io.mjs';
 import { shortsSlotFill } from './youtube-longform-audit.mjs';
 import { loadRegistry as loadContentRegistry } from './content-registry.mjs';
@@ -257,19 +258,23 @@ export function buildShortPlan(root, pack, key, { date, refs = fileRef } = {}) {
   if (design.qa?.verdict !== 'pass' || design.qa.digest !== designDigest(design)) throw new Error(`${key}: 今の台本の監査 pass が無い。record-script-qa を先に行う`);
   assertInSlot(root, pack, key);
   const label = qualificationShortLabel(loadRegistry(root), exam);
-  const prior = new Map((readPlan(root, pack, shortsPlanPath(pack, key))?.items ?? []).map((i) => [i.id, i]));
-  // 入力が同じ項目は画像と判定を引き継ぐ。生成の指示と参照は今の決まりから組み直す（共通の指示を直したら、次の作り直しから効く）
-  const keep = (item) => (prior.get(item.id)?.inputSha256 === item.inputSha256 ? { ...item, ...prior.get(item.id), basePrompt: item.basePrompt, references: item.references } : item);
   const people = [refs(root, CHARACTER), ...(spec.approvedImage?.path && existsSync(join(root, spec.approvedImage.path)) ? [refs(root, spec.approvedImage.path)] : [])];
-  const base = { attempts: 0, raw: null, audit: null };
-  const items = [
-    keep({ ...base, id: 'cover', kind: 'cover', narration: design.hook, inputSha256: coverInput(spec, design), basePrompt: coverPrompt(design, spec, label, palette, typeOf(root, design), gestureOf(root, design)), references: people }),
-    ...design.beats.map((beat, i) => keep({ ...base, id: `scene-${String(i + 1).padStart(3, '0')}`, kind: 'body', narration: beat.narration, inputSha256: inputOf([beat.narration, beat.heading, beat.diagram]), basePrompt: bodyPrompt(beat, i, label, palette), references: [refs(root, CHARACTER)] })),
-    keep({ ...base, id: 'cta', kind: 'cta', narration: cta, inputSha256: ctaInput(cta, design), basePrompt: design.type ? typedCtaPrompt(label, palette, cta) : ctaPrompt(label, palette), references: people }),
-  ];
-  const plan = { schemaVersion: 1, pack, key, revision: `shorts-pop-${key}-${date}`, items };
-  writeJson(root, shortsPlanPath(pack, key), plan);
-  return plan;
+  const beatRefs = [refs(root, CHARACTER)];
+  // 参照画像を揃えてから排他する。生成や監査の記録が同時に書いた結果を、読んだ時点の計画で消さない（DN-1571）
+  return withDirLock(join(root, shortsPlanPath(pack, key)), () => {
+    const prior = new Map((readPlan(root, pack, shortsPlanPath(pack, key))?.items ?? []).map((i) => [i.id, i]));
+    // 入力が同じ項目は画像と判定を引き継ぐ。生成の指示と参照は今の決まりから組み直す（共通の指示を直したら、次の作り直しから効く）
+    const keep = (item) => (prior.get(item.id)?.inputSha256 === item.inputSha256 ? { ...item, ...prior.get(item.id), basePrompt: item.basePrompt, references: item.references } : item);
+    const base = { attempts: 0, raw: null, audit: null };
+    const items = [
+      keep({ ...base, id: 'cover', kind: 'cover', narration: design.hook, inputSha256: coverInput(spec, design), basePrompt: coverPrompt(design, spec, label, palette, typeOf(root, design), gestureOf(root, design)), references: people }),
+      ...design.beats.map((beat, i) => keep({ ...base, id: `scene-${String(i + 1).padStart(3, '0')}`, kind: 'body', narration: beat.narration, inputSha256: inputOf([beat.narration, beat.heading, beat.diagram]), basePrompt: bodyPrompt(beat, i, label, palette), references: beatRefs })),
+      keep({ ...base, id: 'cta', kind: 'cta', narration: cta, inputSha256: ctaInput(cta, design), basePrompt: design.type ? typedCtaPrompt(label, palette, cta) : ctaPrompt(label, palette), references: people }),
+    ];
+    const plan = { schemaVersion: 1, pack, key, revision: `shorts-pop-${key}-${date}`, items };
+    writeJson(root, shortsPlanPath(pack, key), plan);
+    return plan;
+  });
 }
 
 /** 目で見る前の機械検査。比率・解像度と、下端の無地帯を見る。空なら合格。 */

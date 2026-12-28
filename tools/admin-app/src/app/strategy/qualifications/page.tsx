@@ -1,4 +1,6 @@
-import { DataTable, DetailSheet, DetailText, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone } from '@/components/admin';
+import { DetailList, DetailSheet, DetailText, StatusBadge, type Tone } from '@/components/admin';
+import { ListView, Notice, type ListColumns, type ListRow } from '@/components/list-page';
+import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import SectionTabs from '@/components/SectionTabs';
 import UpcomingEvents from '@/components/UpcomingEvents';
@@ -11,89 +13,90 @@ const PORTFOLIO_LABEL: Record<string, string> = { active: '展開中', candidate
 const PORTFOLIO_TONE: Record<string, Tone> = { active: 'good', candidate: 'neutral', declined: 'info' };
 
 /**
- * /strategy/qualifications — 資格一覧（人が見る画面）。資格・状態・試験日・合格発表・受験者数・合格率だけを出す。
+ * /strategy/qualifications — 資格一覧（人が見る画面）。展開中を先に出し、候補・見送りは切り替えの後ろ。
  *
  * 正本は config/qualification-registry.json（一覧と展開状態）・exam-calendar.json（日程）・
  * exam-stats.json（受験者数）。出典・照合記録・未確認の理由は正本と `npm run exam-ssot-status`
  * （月次レビュー）が持つので、この画面には出さない。正本の不整合があるときだけ警告を出す。
- * 区分（一次・二次など）ごとに試験日・合格発表・受験者数・合格率を横に揃え、過ぎた日付は薄く出す。
+ * 表は次の試験日と合格発表だけ。区分（一次・二次など）ごとの内訳と合格率は名前を押して開く。
  */
-const COLUMNS: DataTableColumn[] = [
-  { key: 'label', label: '資格' },
+const COLUMNS: ListColumns = [
+  { key: 'label', label: '資格', wrap: true },
   { key: 'portfolio', label: '状態' },
-  { key: 'exam', label: '試験日', sortable: false },
-  { key: 'result', label: '合格発表', sortable: false },
+  { key: 'exam', label: '次の試験日', sortable: false },
+  { key: 'result', label: '次の合格発表', sortable: false },
   { key: 'examinees', label: '受験者数', num: true },
-  { key: 'rate', label: '合格率', num: true, sortable: false },
 ];
 
-export default function QualificationsPage() {
-  const view = loadQualificationsView();
+export default async function QualificationsPage({ searchParams }: { searchParams: Promise<{ view?: string }> }) {
+  const { view } = await searchParams;
+  const data = loadQualificationsView();
 
   return (
     <>
       <PageHead title="資格一覧" />
       <SectionTabs set="market" current="/strategy/qualifications" />
-      <UpcomingEvents domain="exam" />
-
-      {view.errors.length > 0 && (
-        <PanelCard title={`正本の不整合 ${view.errors.length} 件`}>
-          <p className="text-sm">正本を直す必要があります。</p>
-        </PanelCard>
-      )}
-
-      <DataTable columns={COLUMNS} rows={view.rows.map(toRow)} pageSize={100} />
+      <Stack>
+        {data.errors.length > 0 && (
+          <Notice tone="bad" label="確認できない">正本の不整合が {data.errors.length} 件あります</Notice>
+        )}
+        <ListView
+          href={(v) => `/strategy/qualifications?view=${v}`}
+          view={view}
+          model={{
+            columns: COLUMNS,
+            rows: data.rows.map(toRow),
+            views: Object.entries(PORTFOLIO_LABEL).map(([id, label]) => ({ id, label })),
+            search: '資格名で絞り込む',
+          }}
+        />
+        <UpcomingEvents domain="exam" />
+      </Stack>
     </>
   );
 }
 
-const Past = ({ past, children }: { past: boolean; children: React.ReactNode }) => (
-  <div className={past ? 'text-muted-foreground' : undefined}>{children}</div>
-);
+type Line = QualificationView['lines'][number];
+const examText = (l: Line) => (l.exam ? monthDay(l.exam.date) : (l.examWindow ?? '—'));
+const resultText = (l: Line) => (l.result ? (l.result.date ? monthDay(l.result.date) : (l.result.window ?? '—')) : '—');
 
-function toRow(r: QualificationView): DataTableRow {
-  const examText = r.lines.map((l) => `${l.stage ? `${l.stage} ` : ''}${l.exam ? monthDay(l.exam.date) : (l.examWindow ?? '—')}`).join(' / ');
-  const resultText = r.lines.map((l) => (l.result ? (l.result.date ? monthDay(l.result.date) : (l.result.window ?? '—')) : '—')).join(' / ');
+/** 区分のうち次に来る日付。日付がまだ無ければ期間の文言、すべて過ぎていれば「—」 */
+function next(lines: Line[], pick: (l: Line) => { date?: string | null; past?: boolean } | null | undefined, text: (l: Line) => string) {
+  const coming = lines
+    .filter((l) => pick(l) && !pick(l)!.past)
+    .sort((a, b) => (pick(a)!.date ?? '9999').localeCompare(pick(b)!.date ?? '9999'))[0] ?? lines.find((l) => !pick(l));
+  if (!coming) return '—';
+  const value = text(coming);
+  return value === '—' || !coming.stage ? value : `${coming.stage} ${value}`;
+}
+
+function toRow(r: QualificationView): ListRow {
+  const exam = next(r.lines, (l) => l.exam, examText);
+  const result = next(r.lines, (l) => l.result, resultText);
   return {
     id: r.id,
-    values: {
-      label: r.label,
-      portfolio: PORTFOLIO_LABEL[r.portfolio] ?? r.portfolio,
-      exam: examText,
-      result: resultText,
-      examinees: r.examineesMax,
-      rate: r.lines.map((l) => l.rate).join(' / '),
-    },
+    views: [r.portfolio],
+    values: { label: r.label, portfolio: PORTFOLIO_LABEL[r.portfolio] ?? r.portfolio, exam, result, examinees: r.examineesMax },
     cells: {
-      label: r.portfolioNote ? (
+      label: (
         <DetailSheet trigger={r.label} title={r.label}>
+          {r.lines.map((l) => (
+            <section key={l.stage}>
+              {l.stage && <h3 className="mb-1 text-sm font-semibold">{l.stage}</h3>}
+              <DetailList
+                items={[
+                  { label: '試験日', value: examText(l) },
+                  { label: '合格発表', value: resultText(l) },
+                  { label: '受験者数', value: l.examinees },
+                  { label: '合格率', value: l.rate },
+                ]}
+              />
+            </section>
+          ))}
           <DetailText title="状態の補足" items={[r.portfolioNote]} />
         </DetailSheet>
-      ) : (
-        r.label
       ),
       portfolio: <StatusBadge tone={PORTFOLIO_TONE[r.portfolio] ?? 'info'}>{PORTFOLIO_LABEL[r.portfolio] ?? r.portfolio}</StatusBadge>,
-      exam: (
-        <div className="text-xs">
-          {r.lines.map((l) => (
-            <Past key={l.stage} past={l.exam?.past ?? false}>
-              {l.stage && <span className="text-muted-foreground">{l.stage} </span>}
-              {l.exam ? monthDay(l.exam.date) : l.examWindow ? <span className="text-muted-foreground">{l.examWindow}</span> : '—'}
-            </Past>
-          ))}
-        </div>
-      ),
-      result: (
-        <div className="text-xs">
-          {r.lines.map((l) => (
-            <Past key={l.stage} past={l.result?.past ?? false}>
-              {l.result ? (l.result.date ? monthDay(l.result.date) : <span className="text-muted-foreground">{l.result.window}</span>) : '—'}
-            </Past>
-          ))}
-        </div>
-      ),
-      examinees: <div className="text-xs">{r.lines.map((l) => <div key={l.stage}>{l.examinees}</div>)}</div>,
-      rate: <div className="text-xs">{r.lines.map((l) => <div key={l.stage}>{l.rate}</div>)}</div>,
     },
   };
 }

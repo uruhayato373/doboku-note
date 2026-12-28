@@ -29,6 +29,9 @@ export interface DataTableColumn {
   sortable?: boolean;
 }
 
+/** 1〜5 個の並び。一覧の列の上限（増やしたい値は行の詳細 DetailSheet へ入れる） */
+export type UpTo5<T> = [T] | [T, T] | [T, T, T] | [T, T, T, T] | [T, T, T, T, T];
+
 /** 行。values は並べ替え・絞り込みに使う生の値、cells は表示（無ければ values を表示する）。 */
 export interface DataTableRow {
   id: string;
@@ -51,13 +54,16 @@ export function DataTable({
   pageSize = 25,
   emptyText = 'データなし',
 }: {
-  columns: DataTableColumn[];
   rows: DataTableRow[];
   /** 絞り込み欄の placeholder。渡したときだけ絞り込み欄を出す */
   filter?: string;
   pageSize?: number;
   emptyText?: React.ReactNode;
-}) {
+} & (
+  | { columns: UpTo5<DataTableColumn>; wide?: undefined }
+  /** 2 軸の比較（資格×チャネルなど）で列を減らすと意味が無くなる表だけ、6 列以上にする理由を wide に書く */
+  | { columns: DataTableColumn[]; wide: string }
+)) {
   const [sorting, setSorting] = React.useState<SortingState>([]);
   const [globalFilter, setGlobalFilter] = React.useState('');
 
@@ -145,7 +151,7 @@ export function DataTable({
                 {row.getVisibleCells().map((cell) => {
                   const c = colOf(cell.column.columnDef.meta);
                   return (
-                    <TableCell key={cell.id} className={cn(c.num && numCol, c.wrap && 'whitespace-normal')}>
+                    <TableCell key={cell.id} className={cn(c.num && numCol, c.wrap && 'min-w-44 whitespace-normal')}>
                       {flexRender(cell.column.columnDef.cell, cell.getContext())}
                     </TableCell>
                   );

@@ -1,5 +1,5 @@
-import { DataTable, FilterBar, FilterChip, PanelCard, StatCard, toDataTable, type DataTableCol } from '@/components/admin';
-import { Grid, Stack } from '@/components/layout';
+import { DataTable, FilterBar, FilterChip, StatRow, toDataTable, type DataTableCol, type UpTo5 } from '@/components/admin';
+import { Stack } from '@/components/layout';
 import SearchMonitorPanel from '@/components/SearchMonitorPanel';
 import SearchTabs from '@/components/SearchTabs';
 import { Freshness, PageHead, SnapshotPicker, fmt } from '@/components/ui';
@@ -10,6 +10,7 @@ import {
   snapshotByFile,
   type SnapshotFile,
 } from '@/lib/snapshots';
+import { pageTitleOf } from '@/lib/page-titles';
 
 export const dynamic = 'force-dynamic';
 
@@ -21,9 +22,9 @@ interface GscRow {
   position: number;
 }
 
-function gscCols(dimLabel: string): DataTableCol<GscRow>[] {
+function gscCols(dimLabel: string, name: (key: string) => string): UpTo5<DataTableCol<GscRow>> {
   return [
-    { key: 'key', label: dimLabel, wrap: true, render: (r) => (r.keys?.[0] ?? '') },
+    { key: 'key', label: dimLabel, wrap: true, render: (r) => name(r.keys?.[0] ?? '') },
     { key: 'clicks', label: 'クリック', num: true, render: (r) => fmt.int(r.clicks) },
     { key: 'impressions', label: '表示', num: true, render: (r) => fmt.int(r.impressions) },
     { key: 'ctr', label: 'CTR', num: true, render: (r) => fmt.pct(r.ctr) },
@@ -57,36 +58,37 @@ export default async function GscPage({
   // スナップショットが無いときは合計を 0 と見せない
   const measured = queryRows.length > 0;
 
+  const snap = tab === 'query' ? querySnap : pageSnap;
+
   return (
     <>
-      <PageHead title="検索（GSC）" sub={qMeta?.startDate ? `期間 ${qMeta.startDate} 〜 ${qMeta.endDate}` : undefined} />
+      <PageHead title="検索" sub={qMeta?.startDate ? `期間 ${qMeta.startDate} 〜 ${qMeta.endDate}` : undefined} />
       <SearchTabs current="/metrics/gsc" />
 
       <Stack>
-      <SearchMonitorPanel />
-      <Grid min="sm">
-        <StatCard label="総クリック（上位100クエリ）" value={measured ? fmt.int(totClicks) : '—'} sub={measured ? undefined : 'データなし'} />
-        <StatCard label="総表示" value={measured ? fmt.int(totImpr) : '—'} sub={measured ? undefined : 'データなし'} />
-        <StatCard label="平均CTR" value={totImpr ? fmt.pct(totClicks / totImpr) : '—'} />
-      </Grid>
+        <SearchMonitorPanel />
+        <StatRow
+          items={[
+            { label: 'クリック（上位100語）', value: measured ? fmt.int(totClicks) : '—', sub: measured ? undefined : 'データなし' },
+            { label: '表示（上位100語）', value: measured ? fmt.int(totImpr) : '—', sub: measured ? undefined : 'データなし' },
+            { label: '平均CTR', value: totImpr ? fmt.pct(totClicks / totImpr) : '—' },
+          ]}
+        />
 
-      <FilterBar className="mb-3!">
-        <FilterChip active={tab === 'query'} href="/metrics/gsc">検索クエリ別</FilterChip>
-        <FilterChip active={tab === 'page'} href="/metrics/gsc?tab=page">ページ別</FilterChip>
-      </FilterBar>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <FilterBar className="mb-0!">
+            <FilterChip active={tab === 'query'} href="/metrics/gsc">検索語</FilterChip>
+            <FilterChip active={tab === 'page'} href="/metrics/gsc?tab=page">ページ</FilterChip>
+          </FilterBar>
+          {tab === 'query' ? <SnapshotPicker basePath="/metrics/gsc" files={queryHistory} current={querySnap?.file ?? ''} /> : null}
+          <Freshness snapshot={snap} />
+        </div>
 
-      {tab === 'query' ? (
-        <PanelCard title="検索クエリ別" description={<Freshness snapshot={querySnap} />}>
-          <Stack gap="sm">
-            <SnapshotPicker basePath="/metrics/gsc" files={queryHistory} current={querySnap?.file ?? ''} />
-            <DataTable {...toDataTable(gscCols('クエリ'), queryRows)} filter="クエリで絞り込み" />
-          </Stack>
-        </PanelCard>
-      ) : (
-        <PanelCard title="ページ別" description={<Freshness snapshot={pageSnap} />}>
-          <DataTable {...toDataTable(gscCols('ページ'), pageRows)} filter="ページで絞り込み" />
-        </PanelCard>
-      )}
+        {tab === 'query' ? (
+          <DataTable key="query" {...toDataTable(gscCols('検索語', (k) => k), queryRows)} filter="検索語で絞り込み" />
+        ) : (
+          <DataTable key="page" {...toDataTable(gscCols('ページ', pageTitleOf()), pageRows)} filter="ページ名で絞り込み" />
+        )}
       </Stack>
     </>
   );

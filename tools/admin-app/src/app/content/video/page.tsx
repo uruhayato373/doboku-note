@@ -1,16 +1,16 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow, PanelCard, StatusBadge, type Tone, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow, StatusBadge, type Tone, type UpTo5, FilterBar, FilterChip, FilterSelect } from '@/components/admin';
+import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
-import { longformPlanHref } from '@/lib/content-plan-links';
 import { videoPackBoard, examLabel, stageClass } from '@/lib/video-board';
 import { STAGE_ORDER, LABELS } from '@/lib/lifecycle';
 
 export const dynamic = 'force-dynamic';
 
-const COLUMNS: DataTableColumn[] = [
+const COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '動画', wrap: true },
   { key: 'stage', label: '段階' },
-  { key: 'title', label: 'タイトル' },
-  { key: 'qa', label: 'QA', num: true },
+  { key: 'qa', label: '採点', num: true },
 ];
 
 /**
@@ -72,16 +72,16 @@ export default async function VideoPackBoard({
         </StatusBadge>
       ),
       title: (
-        <DetailSheet trigger={r.title} title={r.title} description={r.packId}>
+        <DetailSheet trigger={r.title} title={r.title} description={examLabel(r.exam)}>
           <DetailList
             items={[
-              { label: '資格', value: examLabel(r.exam) },
+              { label: '識別名', value: r.packId },
               { label: '悩み', value: r.pain },
-              { label: 'intent', value: r.intent },
-              { label: '主CTA', value: r.cta },
+              { label: '検索の意図', value: r.intent },
+              { label: '誘導先', value: r.cta },
               { label: '台本', value: r.hasScript ? <Link href={`/content/content~sns/video-packs/${r.exam}/${r.slug}/script`}>開く</Link> : null },
               { label: '構成', value: r.hasStoryboard ? '有' : null },
-              { label: 'ファイル', value: <Link href={`/content/content~sns/video-packs/${r.exam}/${r.slug}`}>開く</Link> },
+              { label: '素材一式', value: <Link href={`/content/content~sns/video-packs/${r.exam}/${r.slug}`}>開く</Link> },
             ]}
           />
         </DetailSheet>
@@ -89,7 +89,7 @@ export default async function VideoPackBoard({
       qa: r.qa ? (
         <StatusBadge tone={r.qa.blocks ? 'bad' : 'good'}>
           {r.qa.avg}
-          {r.qa.blocks ? ` / B${r.qa.blocks}` : ''}
+          {r.qa.blocks ? `・要修正 ${r.qa.blocks}` : ''}
         </StatusBadge>
       ) : (
         <span className="text-muted-foreground">—</span>
@@ -101,45 +101,30 @@ export default async function VideoPackBoard({
     <>
       <PageHead title="動画パック" />
 
-      <nav className="project-crumbs" aria-label="パンくず">
-        <Link href={longformPlanHref()}>通常動画の制作・公開管理</Link>
-        {' · '}
-        <Link href="/content">コンテンツ</Link>
-        {' · '}
-        <Link href="/content/lifecycle">ライフサイクル</Link>
-        {' · '}
-        <Link href="/content/content~sns/video-packs">ファイル</Link>
-      </nav>
-
-      {/* 段階（共通ライフサイクル ステージ）*/}
-      <FilterBar>
-        <FilterChip href={link({ stage: 'all' })} active={activeStage === 'all'}>
-          全て {board.rows.length}
-        </FilterChip>
-        {[...STAGE_ORDER, 'unknown']
-          .filter((s) => board.byStage[s])
-          .map((s) => (
-            <FilterChip key={s} href={link({ stage: s })} active={activeStage === s}>
-              {s === 'unknown' ? '不明' : LABELS[s]} {board.byStage[s]}
+      <Stack>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <FilterBar className="mb-0!">
+            <FilterChip href={link({ stage: 'all' })} active={activeStage === 'all'}>
+              すべて {board.rows.length}
             </FilterChip>
-          ))}
-      </FilterBar>
-
-      {/* 資格 */}
-      <FilterBar>
-        <FilterChip href={link({ exam: 'all' })} active={activeExam === 'all'}>
-          全資格
-        </FilterChip>
-        {exams.map((e) => (
-          <FilterChip key={e} href={link({ exam: e })} active={activeExam === e}>
-            {examLabel(e)} {board.rows.filter((r) => r.exam === e).length}
-          </FilterChip>
-        ))}
-      </FilterBar>
-
-      <PanelCard title="企画一覧">
-        <DataTable columns={COLUMNS} rows={rows} filter="packId・タイトルで絞り込む" emptyText="該当なし" />
-      </PanelCard>
+            {[...STAGE_ORDER, 'unknown']
+              .filter((s) => board.byStage[s])
+              .map((s) => (
+                <FilterChip key={s} href={link({ stage: s })} active={activeStage === s}>
+                  {s === 'unknown' ? '不明' : LABELS[s]} {board.byStage[s]}
+                </FilterChip>
+              ))}
+          </FilterBar>
+          <FilterSelect
+            label="資格"
+            options={[
+              { label: '全資格', href: link({ exam: 'all' }), active: activeExam === 'all' },
+              ...exams.map((e) => ({ label: examLabel(e), href: link({ exam: e }), active: activeExam === e, count: board.rows.filter((r) => r.exam === e).length })),
+            ]}
+          />
+        </div>
+        <DataTable columns={COLUMNS} rows={rows} filter="動画の題名で絞り込む" emptyText="該当なし" />
+      </Stack>
     </>
   );
 }

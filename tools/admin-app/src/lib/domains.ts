@@ -4,8 +4,11 @@ import { loadDomains } from '../../../../scripts/lib/domains.mjs';
 export type NavView = { label: string; href: string; kind: string; match: string; matchAlso?: string[]; query?: Record<string, string> };
 export type DomainRoles = { decides: string; review: string[]; gaps: { job: string; by: string; reason: string }[] };
 export type Domain = { id: string; label: string; role: string; manages: string; nav: NavView[]; roles?: DomainRoles };
+export type SidebarItem = { label: string; tabs: NavView[] };
+export type SidebarGroupView = { id: string; label: string; items: SidebarItem[] };
 type DomainsConfig = {
   domains: Domain[];
+  sidebar: { id: string; label: string; items: { label: string; screens: string[] }[] }[];
   documents: Record<string, string>;
   actors?: Record<string, string>;
   documentStewards?: Record<string, { updates: string[]; approves: string }>;
@@ -26,6 +29,21 @@ export function pageDocumentMap(): Record<string, string[]> {
 export function domainList(): Domain[] {
   try {
     return (loadDomains(findRepoRoot()) as { domains: Domain[] }).domains;
+  } catch {
+    return [];
+  }
+}
+
+/** 左メニューの並び（正本 config/domains.json の sidebar）。画面の名前と一致条件は domains[].nav から引く。読めなければ空。 */
+export function sidebarGroups(): SidebarGroupView[] {
+  try {
+    const cfg = loadDomains(findRepoRoot()) as DomainsConfig;
+    const views = new Map(cfg.domains.flatMap((d) => d.nav.map((v) => [v.href, v] as const)));
+    return cfg.sidebar.map((g) => ({
+      id: g.id,
+      label: g.label,
+      items: g.items.map((i) => ({ label: i.label, tabs: i.screens.flatMap((h) => views.get(h) ?? []) })),
+    }));
   } catch {
     return [];
   }

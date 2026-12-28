@@ -12,9 +12,10 @@
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { checkRegistry } from '../lib/content-registry-check.mjs';
-import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { REPO_ROOT } from '../lib/repository-paths.mjs';
 
-const { values: args } = parseArgs({ options: { base: { type: 'string' }, json: { type: 'boolean' }, verbose: { type: 'boolean' } } });
+const { values: args } = parseArgs({ options: { base: { type: 'string' }, root: { type: 'string' }, json: { type: 'boolean' }, verbose: { type: 'boolean' } } });
+const ROOT = args.root ?? REPO_ROOT; // --root はコミットされる中身の写し（scripts/lib/index-snapshot.mjs）で見るとき
 // 比較元: --base か、CI が用意する REGISTRY_BASE（PR は base ブランチ・develop への push は直前のコミット。.github/workflows/ci.yml）
 const { issues, counts } = checkRegistry(ROOT, { base: args.base ?? process.env.REGISTRY_BASE ?? null });
 const by = (sev) => issues.filter((i) => i.severity === sev);

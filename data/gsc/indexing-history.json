@@ -3907,6 +3907,41 @@
         "/exam/civil-construction-1/primary/h27-a",
         "/standards/mlit/sekou-kanri-kijun/8-5"
       ]
+    },
+    {
+      "runId": "2026-12-28T22-40-07Z",
+      "collectedAt": "2026-12-28T22:40:07.823Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 11,
+      "accepted": 6,
+      "alreadyIndexed": 4,
+      "unreadable": 0,
+      "slugs": [
+        "/exam/pe-comprehensive-management/keywords/hr-systems",
+        "/exam/pe-first-stage/primary/r02-management-engineering",
+        "/exam/civil-construction-1/guide/career-salary",
+        "/exam/civil-construction-2/guide/quit-or-stay",
+        "/exam/pe-comprehensive-management/keywords/followership",
+        "/exam/civil-construction-1/primary/h30-b",
+        "/standards/mlit/common/3-2-6",
+        "/exam/pe-comprehensive-management/past-exams/h21-primary",
+        "/exam/pe-comprehensive-management/past-exams/r02-secondary",
+        "/exam/pe-comprehensive-management/keywords/accident-cost",
+        "/exam/pe-comprehensive-management/keywords/location-limited-employee"
+      ],
+      "acceptedSlugs": [
+        "/exam/civil-construction-1/guide/career-salary",
+        "/exam/pe-comprehensive-management/keywords/followership",
+        "/exam/civil-construction-1/primary/h30-b",
+        "/standards/mlit/common/3-2-6",
+        "/exam/pe-comprehensive-management/past-exams/r02-secondary",
+        "/exam/pe-comprehensive-management/keywords/accident-cost"
+      ]
     }
   ]
 }

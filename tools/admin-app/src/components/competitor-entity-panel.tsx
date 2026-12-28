@@ -1,10 +1,11 @@
 import Link from 'next/link';
-import { DataTable, toDataTable, type DataTableCol } from '@/components/admin';
+import { DataTable, toDataTable, type DataTableCol, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { COURSE_COLUMNS, courseRow } from '@/components/competitor-courses';
 import type { EntityAccount, EntityPosition, EntityView } from '@/lib/competitors';
 import { documentLink } from '../../../../scripts/lib/page-documents.mjs';
 
-const ACCOUNT_COLUMNS: DataTableCol<EntityAccount>[] = [
+const ACCOUNT_COLUMNS: UpTo5<DataTableCol<EntityAccount>> = [
   { key: 'channelLabel', label: 'チャネル' },
   {
     key: 'label', label: 'アカウント', wrap: true,
@@ -21,7 +22,7 @@ const ACCOUNT_COLUMNS: DataTableCol<EntityAccount>[] = [
   },
 ];
 
-const POSITION_COLUMNS: DataTableCol<EntityPosition>[] = [
+const POSITION_COLUMNS: UpTo5<DataTableCol<EntityPosition>> = [
   {
     key: 'label', label: '資格', wrap: true,
     render: (p) => <Link href={`/strategy/competitors?channel=positions&position=${encodeURIComponent(p.id)}`}>{p.label}</Link>,
@@ -35,36 +36,35 @@ export default function CompetitorEntityPanel({ view, examLabels }: { view: Enti
   if (!view) return <p className="text-sm text-muted-foreground">この相手は追跡リストに無い</p>;
   const courses = view.accounts.flatMap((a) => (a.course ? [a.course] : []));
   return (
-    <div className="flex flex-col gap-4">
-      {view.exams.length > 0 && <p className="text-sm">対象資格: {view.exams.join('・')}</p>}
-      <section>
-        <h2 className="mb-2 text-sm font-semibold">アカウント</h2>
-        <DataTable {...toDataTable(ACCOUNT_COLUMNS, view.accounts)} pageSize={30} />
-      </section>
+    <Stack gap="lg">
+      {view.exams.length > 0 && <p className="m-0 text-sm">対象資格: {view.exams.join('・')}</p>}
+      <Section title="アカウント">
+        <DataTable {...toDataTable(ACCOUNT_COLUMNS, view.accounts)} />
+      </Section>
       {courses.length > 0 && (
-        <section>
-          <h2 className="mb-2 text-sm font-semibold">講座の観測</h2>
-          <DataTable columns={COURSE_COLUMNS} rows={courses.map((c) => courseRow(c, examLabels))} pageSize={30} />
-        </section>
+        <Section title="講座の観測">
+          <DataTable columns={COURSE_COLUMNS} rows={courses.map((c) => courseRow(c, examLabels))} />
+        </Section>
       )}
-      <section>
-        <h2 className="mb-2 text-sm font-semibold">立ち位置</h2>
+      <Section title="立ち位置">
         {view.positions.length ? (
-          <DataTable {...toDataTable(POSITION_COLUMNS, view.positions)} pageSize={30} />
+          <DataTable {...toDataTable(POSITION_COLUMNS, view.positions)} />
         ) : (
-          <p className="text-sm text-muted-foreground">どの資格の立ち位置にも入っていない</p>
+          <p className="m-0 text-sm text-muted-foreground">どの資格の立ち位置にも入っていない</p>
         )}
-      </section>
+      </Section>
       {view.docs.length > 0 && (
-        <section>
-          <h2 className="mb-2 text-sm font-semibold">文書</h2>
-          <ul className="flex flex-col gap-1 text-sm">
-            {view.docs.map((d) => (
-              <li key={d}><Link href={(documentLink(d) as { href: string }).href}>{d}</Link></li>
-            ))}
+        <Section title="文書">
+          <ul className="m-0 flex flex-col gap-1 text-sm">
+            {view.docs.map((d) => {
+              const link = documentLink(d) as { href: string; label: string };
+              return (
+                <li key={d}><Link href={link.href}>{link.label}</Link></li>
+              );
+            })}
           </ul>
-        </section>
+        </Section>
       )}
-    </div>
+    </Stack>
   );
 }

@@ -15,7 +15,7 @@ export default function CharactersPage() {
   } catch {
     return <>
       <PageHead title="キャラクター素材" />
-      <div className="empty" role="alert">ポーズ台帳を読み込めません。character-poses.json の分類・画像名を確認してください。</div>
+      <div className="empty" role="alert">ポーズの一覧を読み込めません。</div>
     </>;
   }
 }

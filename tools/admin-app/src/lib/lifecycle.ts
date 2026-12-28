@@ -148,7 +148,7 @@ function countUnpublishedSiteDocs(): number {
 }
 
 function noteLifecycle(): ChannelLifecycle {
-  const href = '/product/status?ch=note&tab=magazines';
+  const href = '/product/status?ch=note&view=all';
   const source = 'src/lib/note-magazines.ts（published）';
   try {
     const mags = magazines();

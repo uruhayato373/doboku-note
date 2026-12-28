@@ -34,6 +34,7 @@
     "removedRunningHeaders": 583,
     "removedPrintPageNumbers": 583,
     "removedChapterFront": 49,
+    "removedFolios": 0,
     "dedentedPages": 145,
     "tables": 164,
     "tablesGfm": 6,
@@ -2147,7 +2148,7 @@
         376
       ],
       "sourceSha256": "097eecc7dc7a6bd3827f2d9b9ffc6903b98dac9fcec6d8ef2148aa4b3497e4db",
-      "outputSha256": "74929eb30a15f08e32fa6fbc8d24e29466ddbf08f415f1a1835ca332d00fefa3",
+      "outputSha256": "742e5545747d79f9b437d9e6531277428cb2bc81b4b7d606cabe1cc55b54fb9f",
       "outputBytes": 466962,
       "splitBySection": true,
       "sections": [
@@ -5287,7 +5288,7 @@
         428
       ],
       "sourceSha256": "cbc1b6d68f30686fd173af5888c08398e9da220683e3b699ff38bea32ccfeb76",
-      "outputSha256": "b67fbd830fe692a3a3c15670174274ae23751aed4e65e92c995be141106ac65b",
+      "outputSha256": "6fd084dbbc3a741fb617fe208cf8c5b2c94c1e5f01be2dc52bfcd4192876c840",
       "outputBytes": 31407,
       "splitBySection": false,
       "sections": [
@@ -5981,8 +5982,8 @@
         },
         {
           "number": 17,
-          "title": "コンクリ－ト管理橋上部工（PC箱桁橋）",
-          "headingText": "第17節 コンクリ－ト管理橋上部工（PC箱桁橋）",
+          "title": "コンクリート管理橋上部工（PC箱桁橋）",
+          "headingText": "第17節 コンクリート管理橋上部工（PC箱桁橋）",
           "firstPage": 426,
           "lastPage": 426,
           "articles": [
@@ -11187,7 +11188,7 @@
         555
       ],
       "sourceSha256": "cc3cf3653c13fb7be6c92f45b7782ab652442c0acb85551e5486cce47ce753c1",
-      "outputSha256": "815995d7374bb5815d42acbbd10a6997cfb5ec3dfa2cd6899d95f592e8c5be51",
+      "outputSha256": "53b516d05a2a55c867a4004e2bc88fee75ec492eeb77de1e6fda4c6f924e8e59",
       "outputBytes": 39724,
       "splitBySection": false,
       "sections": [

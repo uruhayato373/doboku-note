@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-sekisan-nagare/work/cover-pop.7b34e042.png",
+        "sha256": "7b34e042a4c3478173f8759371bbc32c01eada59b0f367c9731dec70305839e5",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "06a56c45e6987d4443a3f9bf489c73184df7935209928982d9a2e5b3b0542157"
+      }
     }
   }
 }

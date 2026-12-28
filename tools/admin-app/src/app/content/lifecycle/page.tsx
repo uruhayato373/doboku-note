@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { DataTable, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, PanelCard, StatusBadge } from '@/components/admin';
+import { DataTable, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { allChannelLifecycles, totalsOf, STAGE_ORDER, LABELS, DESCRIPTIONS } from '@/lib/lifecycle';
@@ -22,13 +22,15 @@ export default async function LifecyclePage() {
     { key: 'unknown', label: '不明', num: true },
     { key: 'total', label: '計', num: true },
   ];
+  const zero = <span className="text-muted-foreground">0</span>;
+  const dash = <span className="text-muted-foreground">—</span>;
   const tableRows: DataTableRow[] = rows.map((r) => {
     const stageValues: Record<string, number | null> = {};
     const stageCells: Record<string, React.ReactNode> = {};
     for (const s of STAGE_ORDER) {
       const n = (r.counts as unknown as Record<string, number>)[s];
       stageValues[s] = r.ok ? (n ?? 0) : null;
-      stageCells[s] = r.ok ? (n || <span className="text-muted-foreground">0</span>) : <span className="text-muted-foreground">—</span>;
+      stageCells[s] = r.ok ? n?.toLocaleString() || zero : dash;
     }
     return {
       id: r.id,
@@ -41,41 +43,32 @@ export default async function LifecyclePage() {
           </>
         ),
         ...stageCells,
-        unknown: !r.ok ? (
-          <span className="text-muted-foreground">—</span>
-        ) : r.counts.unknown ? (
-          <StatusBadge tone="bad">{r.counts.unknown}</StatusBadge>
-        ) : (
-          <span className="text-muted-foreground">0</span>
-        ),
-        total: r.ok ? r.total : <span className="text-muted-foreground">—</span>,
+        unknown: !r.ok ? dash : r.counts.unknown ? <StatusBadge tone="bad">{r.counts.unknown}</StatusBadge> : zero,
+        total: r.ok ? r.total.toLocaleString() : dash,
       },
     };
+  });
+  const sum = counts as unknown as Record<string, number>;
+  tableRows.push({
+    id: 'total',
+    values: {
+      channel: '合計',
+      ...Object.fromEntries(STAGE_ORDER.map((s) => [s, sum[s] ?? 0])),
+      unknown: counts.unknown,
+      total: rows.reduce((n, r) => n + (r.ok ? r.total : 0), 0),
+    },
   });
 
   return (
     <>
       <PageHead title="コンテンツ ライフサイクル" />
-
       <Stack>
-        <PanelCard title="合計">
-          <div className="flex flex-wrap items-center gap-2">
-            {STAGE_ORDER.map((s) => (
-              <StatusBadge key={s} tone="neutral" title={DESCRIPTIONS[s]}>
-                {LABELS[s]} {(counts as unknown as Record<string, number>)[s]}
-              </StatusBadge>
-            ))}
-            {counts.unknown > 0 && <StatusBadge tone="bad">不明 {counts.unknown}</StatusBadge>}
-          </div>
-        </PanelCard>
-
-        <PanelCard title="チャネル × 段階">
-          <DataTable columns={columns} rows={tableRows} pageSize={100} />
-        </PanelCard>
-
-        <DetailSheet trigger="ステージの意味" title="ステージの意味">
-          <DetailText title="ステージ" items={[...STAGE_ORDER.map((s) => `${LABELS[s]}: ${DESCRIPTIONS[s]}`), '不明: 共通ステージへ写像できていない']} />
-        </DetailSheet>
+        <DataTable columns={columns} rows={tableRows} wide="チャネル×段階の 2 軸の比較" />
+        <div>
+          <DetailSheet trigger="段階の意味" title="段階の意味">
+            <DetailText title="段階" items={[...STAGE_ORDER.map((s) => `${LABELS[s]}: ${DESCRIPTIONS[s]}`), '不明: どの段階にも当てはめられない']} />
+          </DetailSheet>
+        </div>
       </Stack>
     </>
   );

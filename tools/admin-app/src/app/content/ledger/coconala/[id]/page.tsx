@@ -1,7 +1,7 @@
 import { existsSync } from 'node:fs';
-import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { PanelCard, StatusBadge, KeyValueTable } from '@/components/admin';
+import { DetailSheet, DetailText, KeyValueTable, ScreenTabs, StatusBadge } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { loadLedgerView, readApprovedThumbs } from '@/lib/ledger';
 import { jstDateTime, yen } from '@/lib/format';
@@ -40,65 +40,57 @@ export default async function CoconalaDetailPage({ params }: { params: Promise<{
   const live = row?.live ?? null;
   const issues = live ? [...live.sale, ...live.text, ...live.price] : [];
   const bodyChars = (l.body ?? '').length;
+  const state = row?.detail?.label ?? row?.stageLabel ?? s.status;
 
   return (
     <>
       <PageHead title={s.shortTitle ?? s.title} />
-      <p className="mb-4 flex flex-wrap items-center gap-2">
-        <Link href="/content/ledger?c=coconala">← ココナラの台帳</Link>
-        <StatusBadge tone="neutral">{s.status}{s.pauseReason ? `（${s.pauseReason}）` : ''}</StatusBadge>
-        {s.serviceUrl ? <a href={s.serviceUrl} target="_blank" rel="noopener noreferrer">公開ページ</a> : null}
-      </p>
-
-      <PanelCard title="公開ページとの照合" className="mb-4">
-          {!live ? (
-            <p className="text-sm">出品中ではない</p>
-          ) : !live.checkedAt ? (
-            <p className="text-sm">未照合</p>
-          ) : issues.length === 0 ? (
-            <p><StatusBadge tone="good">一致</StatusBadge> タイトル・キャッチコピー・本文・価格・販売状態が正本と同じ（照合 {jstDateTime(live.checkedAt, { short: true })}）</p>
-          ) : (
-            <ul className="list-disc pl-5">
-              {issues.map((i) => <li key={i}>{i}</li>)}
-            </ul>
-          )}
-          {live?.image ? <p className="mt-2"><StatusBadge tone="warn">画像</StatusBadge> {live.image}</p> : null}
-      </PanelCard>
-
-      <div className="grid gap-4 md:grid-cols-[1fr_320px]">
-        <PanelCard title="出品の内容">
-            <KeyValueTable
-              items={[
-                { label: 'タイトル', value: s.title },
-                { label: 'キャッチコピー', value: l.catchphrase ?? '—' },
-                { label: '価格', value: yen(s.priceYen) },
-                { label: 'オプション', value: l.options?.length ? l.options.map((o) => `${o.title}（+${yen(o.priceYen)}）`).join(' / ') : '—' },
-                { label: 'お届け日数', value: l.deliveryDays != null ? `${l.deliveryDays} 日` : '—' },
-                { label: 'カテゴリ', value: l.category?._labels ?? '—' },
-                { label: '出品日', value: s.listedAt ?? '—' },
-                { label: 'ID', value: s.id },
-              ]}
-            />
-            <h3 className="mt-4 mb-1 font-semibold">本文（{bodyChars} 字）</h3>
-            <pre className="max-h-[480px] overflow-auto whitespace-pre-wrap text-sm">{l.body ?? '—'}</pre>
-            {l.purchaseNote ? (
-              <>
-                <h3 className="mt-4 mb-1 font-semibold">購入にあたってのお願い</h3>
-                <pre className="whitespace-pre-wrap text-sm">{l.purchaseNote}</pre>
-              </>
-            ) : null}
-        </PanelCard>
-
-        <div className="flex flex-col gap-4">
-          <PanelCard title="商品画像">
-              {thumb && thumbLocal && thumbRel ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={`/media/coconala/${thumbRel}`} alt="承認済みの商品画像" className="w-full border" />
-              ) : null}
-              <p className="text-xs">{thumb ? (thumbLocal ? '承認済み' : '承認済み（この端末に無い）') : '承認済みの画像なし'}</p>
-          </PanelCard>
+      <Stack>
+        <ScreenTabs tabs={[]} links={[
+          { label: 'ココナラの台帳', href: '/content/ledger?c=coconala' },
+          ...(s.serviceUrl ? [{ label: '公開ページ', href: s.serviceUrl }] : []),
+        ]} />
+        <div className="flex flex-wrap items-center gap-2 text-sm">
+          <StatusBadge tone="neutral">{state}</StatusBadge>
+          {!live ? <span>出品中ではない</span>
+            : !live.checkedAt ? <span>公開ページとはまだ照合していない</span>
+            : issues.length === 0 ? <><StatusBadge tone="good">公開ページと一致</StatusBadge><span className="text-muted-foreground">{jstDateTime(live.checkedAt, { short: true })}</span></>
+            : <StatusBadge tone="warn">公開ページと違う {issues.length} 件</StatusBadge>}
+          {live?.image ? <StatusBadge tone="warn">画像を確認</StatusBadge> : null}
+          {issues.length || live?.image ? (
+            <DetailSheet trigger="違いの内容" title="公開ページとの違い">
+              <DetailText title="違い" items={issues} />
+              <DetailText title="画像" items={[live?.image]} />
+            </DetailSheet>
+          ) : null}
+          <DetailSheet trigger="本文を読む" title={s.title} description={s.id}>
+            <DetailText title={`本文（${bodyChars} 字）`} items={[l.body]} />
+            <DetailText title="購入にあたってのお願い" items={[l.purchaseNote]} />
+          </DetailSheet>
         </div>
-      </div>
+
+        <Section title="出品の内容">
+          <KeyValueTable
+            items={[
+              { label: 'タイトル', value: s.title },
+              { label: 'キャッチコピー', value: l.catchphrase ?? '—' },
+              { label: '価格', value: yen(s.priceYen) },
+              { label: 'オプション', value: l.options?.length ? l.options.map((o) => `${o.title}（+${yen(o.priceYen)}）`).join(' / ') : '—' },
+              { label: 'お届け日数', value: l.deliveryDays != null ? `${l.deliveryDays} 日` : '—' },
+              { label: 'カテゴリ', value: l.category?._labels ?? '—' },
+              { label: '出品日', value: s.listedAt ?? '—' },
+            ]}
+          />
+        </Section>
+
+        <Section title="商品画像">
+          {thumb && thumbLocal && thumbRel ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={`/media/coconala/${thumbRel}`} alt="承認済みの商品画像" className="w-full max-w-sm border" />
+          ) : null}
+          <p className="m-0 text-xs">{thumb ? (thumbLocal ? '承認済み' : '承認済み（手元に無い）') : '承認済みの画像なし'}</p>
+        </Section>
+      </Stack>
     </>
   );
 }

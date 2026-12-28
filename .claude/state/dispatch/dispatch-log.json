@@ -25061,6 +25061,156 @@
       "note": "2026-12-28: 発注者の実務の長尺6本（civil-construction-1/owner-kensa-zenbu・owner-henkou-seisan・owner-sekisan-nagare・owner-saigai-satei・owner-shashin-dekigata・owner-ichinen）の台本ができた。内容QAは3周目で6本とも BLOCK 0。その後に軽い指摘の文を直したので採点は記録していない（工程の最初のQAで採点し直す）。上限の解除後は、画像待ちの4本と表記の直しを先に済ませてから、この6本を plan から進め、保管で止める。storyboard の imageDesign は plan の前に入れる。画像が多いので上限に注意し、尽きたら続きは解除後にする",
       "verification": null,
       "commit": "c604d6013f8b"
+    },
+    {
+      "id": "DN-1570",
+      "at": "2026-12-28",
+      "task": "rclone の Drive 接続を専用の client_id に切り替える",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-28",
+      "executor": "claude",
+      "session": "0937509637b6d70b70104833",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-28: 共有 client_id の警告 0 件。drive-vault-backup --commit が exit 0（クラウド照合 8,459 件・不一致 0・95 秒）",
+      "commit": "a5d351388c93",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": ".claude/knowledge/reference/textbook-pdf-archive.md"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1571",
+      "at": "2026-12-29",
+      "task": "動画の量産工程が、並べて作ると判定の消失やコミットの停止を起こす",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-28",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "done",
+      "note": "",
+      "verification": "tests/video-tools-prevent.test.mjs 12件が合格（直す前の実装では9件が不合格）。2026-12-28 の台帳の衝突を merge driver にかけ、手で解いた結果と一致。作りかけの作品がある状態で、合格した作品だけを実際にコミットできた。監査の4つの型は ai-image-fidelity-auditor.md に記載",
+      "commit": "065c8a42f982",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/video-tools-prevent.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1569",
+      "at": "2026-12-28",
+      "task": "Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "updated",
+      "note": "運営者の指示で前倒し。Codex の応答が戻った",
+      "verification": null,
+      "commit": "efd0909af807",
+      "changes": {
+        "期日": "2026-12-31",
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1569",
+      "at": "2026-12-28",
+      "task": "Codex の上限が戻ったら、長尺4本の画像を作って保管まで進める",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "done",
+      "note": "",
+      "verification": "13本（仕上げ4・表記直し4・発注者の実務6、c1-kouzouは重複）で gate --pack <作品> --stock が exit 0、npm run stock に13本とも保管で表示、publishAt なし。画面確認と音声照合は13本とも合格、check-video-content は127件で FAIL 0",
+      "commit": "bdaa5591081d",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1566",
+      "at": "2026-12-28",
+      "task": "Kindle 未提出 19 冊の表紙を作り、目視して採用する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "05e8d17e",
+      "outcome": "observed",
+      "note": "2026-12-28: 3〜4月に出す6冊（i-03・i-04・i-11・i-12・i-14・j-12）の表紙を作って採用し、private R2 と台帳へ登録した。文字と冊子の中身の数は親と独立の監査の2者で照合。KDP への入稿はしていない。残りは13冊で、分冊を続けるかの判断（DN-1392）を待つ。背景に『スランプ試験』『ポンプ車の打設』を指示すると描写を誤るので pop.scene に入れない",
+      "verification": null,
+      "commit": "bdaa5591081d"
+    },
+    {
+      "id": "DN-1565",
+      "at": "2026-12-29",
+      "task": "ツール 3 ページの note 導線を決め、audit-sns-landing-cta:ci を通す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "30034346",
+      "outcome": "done",
+      "note": "",
+      "verification": "audit-sns-landing-cta:ci が exit 0（検査216ページ・未配線0）。390px と 1280px で目視",
+      "commit": "88f45da67dde",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "audit-sns-landing-cta:ci"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1564",
+      "at": "2026-12-29",
+      "task": "基準書の章の本文に残る印刷用の文字と長音の化けを取り除く",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "30034346",
+      "outcome": "observed",
+      "note": "2026-12-29: 組版ファイル名・白紙・本文なしは0件。頁番号は番号だけの行が8章74行（多くは図表の数値、一部は原本未確認）。長音は大半を機械の規則で修正し、原本の画像との照合は一部だけ。国交省 共通 3-2 に1件残る。未着手は章の区切りのずれ9章（近畿 必携 15-1・33-1・8-2、東北 参考資料 39-1・44-1・45-1、国交省 施工管理基準 9-3・9-5・9-9）",
+      "verification": null,
+      "commit": "88f45da67dde"
+    },
+    {
+      "id": "DN-1564",
+      "at": "2026-12-29",
+      "task": "基準書の章の本文に残る印刷用の文字と長音の化けを取り除く",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "30034346",
+      "outcome": "released",
+      "note": "残りの9章は次の回に行う",
+      "verification": null,
+      "commit": "88f45da67dde"
+    },
+    {
+      "id": "DN-1567",
+      "at": "2026-12-29",
+      "task": "長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "30034346",
+      "outcome": "observed",
+      "note": "2026-12-29: 6件とも誤りを直した。打込み順序は手元の教科書の原本と一致、示方書の原文は未確認。残りは保管中の長尺の指摘（直すか見送るか）と、note「建設部門二次の難易度と合格率」の筆記合格率「1〜2割」2か所（公開中のため未修正。公式は令和7年度9.8%・令和8年度9.9%）",
+      "verification": null,
+      "commit": "88f45da67dde"
     }
   ]
 }

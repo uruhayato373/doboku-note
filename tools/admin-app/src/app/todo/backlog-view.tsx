@@ -1,8 +1,7 @@
 import Link from 'next/link';
 import type React from 'react';
-import { DataTable, DetailList, DetailSheet, Facet, FacetHead, FacetShell, PanelCard, StatusBadge, FilterBar, FilterChip, type DataTableColumn, type DataTableRow, type FacetItem, type Tone } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, FilterSelect, PanelCard, StatusBadge, FilterBar, FilterChip, type DataTableColumn, type DataTableRow, type FilterOption, type Tone, type UpTo5 } from '@/components/admin';
 import { PageHead } from '@/components/ui';
-import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import BacklogOperation from '@/components/BacklogOperation';
 import { jstDateTime } from '@/lib/format';
@@ -94,13 +93,13 @@ function TodayPanel({ snap }: { snap: Ok }) {
   const s = snap.board.status;
   const d = snap.board.daily;
   return (
-    <PanelCard title="今日の選定" className="mb-3">
+    <PanelCard title="今日の選定">
       <div className="space-y-2 text-sm">
         {!d ? (
           <p>選定を止めました（{snap.board.dailyError}）。件数を 0 とは扱いません。</p>
         ) : d.run.length ? (
           <ul className="space-y-1">
-            {d.run.map((r: { id: string; title: string; lane: string; next: string }) => <IdLine key={r.id} id={r.id} title={r.title} pre={r.lane} post={r.next} />)}
+            {d.run.map((r: { id: string; title: string; lane: string }) => <IdLine key={r.id} id={r.id} title={r.title} pre={r.lane} />)}
           </ul>
         ) : d.next.length && d.capacity === 0 ? (
           <p>
@@ -110,12 +109,14 @@ function TodayPanel({ snap }: { snap: Ok }) {
         ) : (
           <p>今日選ぶ候補はありません。</p>
         )}
-        {d?.handled.length ? <p className="text-xs text-muted-foreground">今日すでに記録したため選ばない: {d.handled.join(' ')}</p> : null}
-        {s.effects.pending.length ? (
-          <section>
-            <h3 className="mb-1 text-sm font-semibold">判定日が来た効果判定（{s.effects.pending.length}件）</h3>
+        {s.effects.pending.length || d?.handled.length ? (
+          <DetailSheet
+            trigger={<span className="text-xs underline">判定日が来た効果判定 {s.effects.pending.length} 件</span>}
+            title="判定日が来た効果判定"
+          >
             <BriefList items={s.effects.pending} />
-          </section>
+            {d?.handled.length ? <p className="text-xs text-muted-foreground">今日すでに記録したため選ばない: {d.handled.join(' ')}</p> : null}
+          </DetailSheet>
         ) : null}
       </div>
     </PanelCard>
@@ -127,12 +128,11 @@ function UpcomingEffects({ snap }: { snap: Ok }) {
   const { upcoming } = snap.board.status.effects;
   if (!upcoming.length) return null;
   return (
-    <PanelCard title={`これからの効果判定（${upcoming.length}件）`} className="mb-3">
-      <details className="text-sm">
-        <summary className="cursor-pointer">作業は終わり、判定日に数字を読むもの。次は {upcoming[0]!.due}</summary>
-        <div className="mt-2"><BriefList items={upcoming} /></div>
-      </details>
-    </PanelCard>
+    <p className="m-0 text-sm">
+      <DetailSheet trigger={<span className="underline">これからの効果判定 {upcoming.length} 件（次は {upcoming[0]!.due}）</span>} title="これからの効果判定" description="作業は終わり、判定日に数字を読むもの">
+        <BriefList items={upcoming} />
+      </DetailSheet>
+    </p>
   );
 }
 
@@ -142,38 +142,33 @@ function LedgerCheck({ snap, access }: { snap: Ok; access: { ok: boolean; reason
   const f = board.status.flow;
   const kinds = [...new Set(board.oversights.map((o) => o.kind))];
   return (
-    <PanelCard title="台帳の点検" className="mt-3">
-      <details className="text-sm">
-        <summary className="cursor-pointer">確認の候補 {board.oversights.length} 件・直近7日の起票 {f.filed7} 件と終了 {f.closed7} 件</summary>
-        <div className="mt-2 space-y-3">
-          {board.oversights.length ? (
-            <div className="grid gap-2 md:grid-cols-2">
-              {kinds.map((kind) => {
-                const items = board.oversights.filter((o) => o.kind === kind);
-                return (
-                  <details key={kind}>
-                    <summary className="cursor-pointer font-medium">{kind}（{items.length}件）</summary>
-                    <ul className="space-y-1">
-                      {items.map((o, i) => (
-                        <li key={o.id + i}>
-                          <Link className="underline underline-offset-2" href={idHref(o.id)}>{o.id}</Link>{'　'}{o.basis}
-                          <span className="text-muted-foreground">{'　'}→ {o.action}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </details>
-                );
-              })}
-            </div>
-          ) : <p>候補はありません。</p>}
-          <p className="text-xs leading-relaxed text-muted-foreground">
-            直近28日間の実装記録 {f.implemented}件、整理 {f.cleanup}件、統合 {f.merged}件、見送り {f.dropped}件、再発 {f.reopened}件、
-            旧完了（分類なし） {f.unclassified}件。期間内起票の実装率は{f.completionRate == null ? '集計不可（起票日の不足または対象なし）' : f.completionRate + '%'}。
-          </p>
-          <SourceBar snap={snap} access={access} />
-        </div>
-      </details>
-    </PanelCard>
+    <p className="m-0 text-sm">
+      <DetailSheet trigger={<span className="underline">台帳の点検（確認の候補 {board.oversights.length} 件）</span>} title="台帳の点検" description={`直近7日の起票 ${f.filed7} 件と終了 ${f.closed7} 件`}>
+        {board.oversights.length ? (
+          kinds.map((kind) => {
+            const items = board.oversights.filter((o) => o.kind === kind);
+            return (
+              <details key={kind}>
+                <summary className="cursor-pointer font-medium">{kind}（{items.length}件）</summary>
+                <ul className="space-y-1">
+                  {items.map((o, i) => (
+                    <li key={o.id + i}>
+                      <Link className="underline underline-offset-2" href={idHref(o.id)}>{o.id}</Link>{'　'}{o.basis}
+                      <span className="text-muted-foreground">{'　'}→ {o.action}</span>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            );
+          })
+        ) : <p>候補はありません。</p>}
+        <p className="text-xs leading-relaxed text-muted-foreground">
+          直近28日間の実装記録 {f.implemented}件、整理 {f.cleanup}件、統合 {f.merged}件、見送り {f.dropped}件、再発 {f.reopened}件、
+          旧完了（分類なし） {f.unclassified}件。期間内起票の実装率は{f.completionRate == null ? '集計不可（起票日の不足または対象なし）' : f.completionRate + '%'}。
+        </p>
+        <SourceBar snap={snap} access={access} />
+      </DetailSheet>
+    </p>
   );
 }
 
@@ -277,51 +272,43 @@ function RankTable({ lane, rows, snap, access, token, docRefs, planPaths }: {
   lane: Lane | 'all'; rows: Row[]; snap: Ok; access: { ok: boolean; reason?: string }; token: string | null;
   docRefs: Map<string, { slug: string; title: string }[]>; planPaths: Map<string, string>;
 }) {
-  const columns: DataTableColumn[] = [
+  const columns: UpTo5<DataTableColumn> = [
     lane === 'operator' ? { key: 'lead', label: '待つ理由' } : lane === 'scheduled' ? { key: 'lead', label: '次に見る日' } : { key: 'lead', label: '順', num: true },
     { key: 'task', label: 'タスク', wrap: true },
+    { key: 'tier', label: '優先' },
+    { key: 'kind', label: '種類' },
+    { key: 'date', label: '期日・確認日' },
   ];
   const data: DataTableRow[] = rows.map((row) => {
     const { card, rank, state } = row;
-    const p = rank.priority;
-    const date = lane === 'scheduled' ? null : card.due ?? rank.check;
+    const date = card.due ?? (lane === 'scheduled' ? null : rank.check) ?? null;
     const lead = lane === 'operator' ? (card.wait === '外部作業' ? '手作業' : card.wait && card.wait !== '観測' ? card.wait : '判断')
       : lane === 'scheduled' ? rank.date ?? '日付なし' : rank.position;
-    const summary = splitTodoBody(card.body).summary;
+    const tier = TIER_LABEL[card.tier] ?? card.tier;
     return {
       id: card.id,
-      values: { lead, task: card.id + ' ' + card.title },
+      values: { lead, task: card.id + ' ' + card.title, tier, kind: card.kind, date },
       cells: {
         task: (
-          <div className="min-w-0 [overflow-wrap:anywhere]">
+          <div className="flex min-w-0 flex-wrap items-baseline gap-2 [overflow-wrap:anywhere]">
             <CardDetail row={row} snap={snap} access={access} token={token} docRefs={docRefs.get(card.id)} planPath={planPaths.get(card.id)} />
-            {summary ? <p className="m-0 mt-0.5 text-xs text-muted-foreground">{summary}</p> : null}
-            <div className="todo-task-meta">
-              <span className="todo-id">{card.id}</span>
-              {lane === 'all' || state === 'wip' ? <StatusBadge tone={STATE[state].tone}>{STATE[state].label}</StatusBadge> : null}
-              {lane === 'now' && state === 'wait' ? <StatusBadge tone="warn">確認日が来た</StatusBadge> : null}
-              <span className="todo-priority"><span className={'tier-dot ' + card.tier} />{TIER_LABEL[card.tier] ?? card.tier}</span>
-              {card.kind ? <span>{card.kind}</span> : null}
-              {row.owner ? <span>{row.owner}</span> : null}
-              {date ? <StatusBadge tone={date < snap.today ? 'bad' : date === snap.today ? 'warn' : 'neutral'}>{card.due ? '期日 ' : '確認日 '}{date}</StatusBadge> : null}
-              {rank.position ? <span>収益 {p.value}・工数 {p.effort}（{p.source === 'card' ? 'カードに記載' : '推定'}{p.evidence ? '・販売記録あり' : ''}）</span> : null}
-            </div>
-            <p className="m-0 mt-0.5 text-xs text-muted-foreground">
-              {rank.position ? PRIORITY_LANE[p.lane] + '／' + p.reason : card.wait && card.resume ? card.resume : lane === 'all' ? rank.unranked : ''}
-            </p>
+            <span className="todo-id">{card.id}</span>
+            {lane === 'all' || state === 'wip' ? <StatusBadge tone={STATE[state].tone}>{STATE[state].label}</StatusBadge> : null}
+            {lane === 'now' && state === 'wait' ? <StatusBadge tone="warn">確認日が来た</StatusBadge> : null}
           </div>
         ),
+        date: date ? <StatusBadge tone={date < snap.today ? 'bad' : date === snap.today ? 'warn' : 'neutral'}>{card.due ? '期日 ' : '確認日 '}{date}</StatusBadge> : '—',
       },
     };
   });
-  return <DataTable columns={columns} rows={data} pageSize={200} emptyText="条件に合うカードはありません。絞り込みを解除してください。" />;
+  return <DataTable key={lane} columns={columns} rows={data} emptyText="条件に合うカードはありません。絞り込みを解除してください。" />;
 }
 
 function ClosedTable({ snap, q }: { snap: Ok; q: string }) {
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   const closed = snap.board.closed.filter((c) => words.every((w) => [c.id, c.title, c.into, ...c.reopenedAs].join(' ').toLowerCase().includes(w)));
-  const columns: DataTableColumn[] = [
-    { key: 'at', label: '終了日' }, { key: 'id', label: 'ID' }, { key: 'title', label: 'タスク', wrap: true },
+  const columns: UpTo5<DataTableColumn> = [
+    { key: 'at', label: '終了日' }, { key: 'title', label: 'タスク', wrap: true },
     { key: 'outcome', label: '結果' }, { key: 'next', label: '行き先', sortable: false }, { key: 'effect', label: '効果判定' },
   ];
   const rows: DataTableRow[] = closed.map((c) => {
@@ -329,21 +316,19 @@ function ClosedTable({ snap, q }: { snap: Ok; q: string }) {
     const effect = c.reviewedAt ? '判定済み ' + c.reviewedAt : c.effectDue ? '未判定（判定日 ' + c.effectDue + '）' : c.outcome === 'done' ? '未確認' : null;
     return {
       id: c.id,
-      values: { at: c.at, id: c.id, title: c.title ?? '（題名の記録なし）', outcome: OUTCOME[c.outcome] ?? c.outcome, next: next.join(' '), effect },
+      values: { at: c.at, title: c.title ?? '（題名の記録なし）', outcome: OUTCOME[c.outcome] ?? c.outcome, next: next.join(' '), effect },
       cells: {
-        id: <Link className="underline" href={href({ v: 'closed', q }, { id: c.id })}>{c.id}</Link>,
+        title: (
+          <span className="flex flex-wrap items-baseline gap-2">
+            {c.title ?? '（題名の記録なし）'}
+            <Link className="todo-id underline" href={href({ v: 'closed', q }, { id: c.id })}>{c.id}</Link>
+          </span>
+        ),
         next: next.length ? <>{next.map((n) => <Link key={n} className="mr-2 underline" href={idHref(n.split(' ')[1]!)}>{n}</Link>)}</> : NONE,
       },
     };
   });
-  return (
-    <>
-      <p className="mb-2 text-xs text-muted-foreground">
-        終了した {closed.length} 件を表示（履歴に終了の記録がある全 {snap.board.closed.length} 件中）。履歴の記録を始める前に閉じた番号は含みません。
-      </p>
-      <DataTable columns={columns} rows={rows} pageSize={50} filter="ID・題名・結果で絞り込む" emptyText="条件に合う終了済みの案件はありません" />
-    </>
-  );
+  return <DataTable key={q} columns={columns} rows={rows} emptyText="条件に合う終了済みの案件はありません" />;
 }
 
 /** ID を指定したときの履歴。台帳に残っていない番号もここで引ける。 */
@@ -352,7 +337,7 @@ function IdPanel({ id, snap, detail }: { id: string; snap: Ok; detail: React.Rea
   const events = historyOf(snap.entries, id) as LedgerEvent[];
   const closed = snap.board.closed.find((c) => c.id === id);
   return (
-    <PanelCard title={id + ' の記録'} className="mb-3">
+    <PanelCard title={id + ' の記録'} >
       <div className="space-y-3 text-sm">
         <p>
           {card ? <>台帳にあります（押すと詳細）: {detail}</>
@@ -423,96 +408,70 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
   const now: BacklogQuery = { l: lane, v: query.v, t: query.t, k: query.k, s: query.s, d: query.d, o: query.o, w: query.w, due: query.due, wk: query.wk, q: q || undefined };
   const filtered = Object.entries(now).some(([key, value]) => key !== 'v' && key !== 'l' && value);
 
-  const facet = (param: keyof BacklogQuery, labels: Record<string, string> | null, pick: (r: Row) => string | null, keys?: string[]): FacetItem[] => {
+  const select = (param: keyof BacklogQuery, label: string, labels: Record<string, string> | null, match: (r: Row, key: string) => boolean, keys: string[]) => {
     const rows = scope(param);
-    const counts = new Map<string, number>();
-    for (const r of rows) { const key = pick(r); if (key) counts.set(key, (counts.get(key) ?? 0) + 1); }
-    const list = (keys ?? [...counts.keys()].sort()).filter((key) => counts.has(key) || now[param] === key);
-    return [
-      { key: '__all', label: 'すべて', count: rows.length, href: href(now, { [param]: undefined }), active: !now[param] },
-      ...list.map((key) => ({ key, label: labels?.[key] ?? key, count: counts.get(key) ?? 0, href: href(now, { [param]: key }), active: now[param] === key })),
+    const counted = keys.map((key) => ({ key, count: rows.filter((r) => match(r, key)).length }));
+    const options: FilterOption[] = [
+      { label: 'すべて', href: href(now, { [param]: undefined }), active: !now[param], count: rows.length },
+      ...counted
+        .filter((o) => o.count > 0 || now[param] === o.key)
+        .map(({ key, count }) => ({ label: labels?.[key] ?? key, href: href(now, { [param]: key }), active: now[param] === key, count })),
     ];
+    return <FilterSelect key={param} label={label} options={options} />;
   };
   const laneCount = (key: Lane) => all.filter((r) => r.rank.lane === key).length;
-  const months = [...new Set(all.flatMap((r) => (r.card.when ?? '').split('..')).filter(Boolean))].sort();
-  const domains = [...new Set(all.map((r) => r.card.domain).filter(Boolean))].sort() as string[];
-  const owners = [...new Set(all.map((r) => r.owner).filter(Boolean))].sort() as string[];
-  const select = 'h-8 rounded-md border bg-background px-2 text-sm dark:border-input';
+  const uniq = (values: (string | null | undefined)[]) => [...new Set(values.filter((v): v is string => Boolean(v)))].sort();
+  const months = uniq(all.flatMap((r) => (r.card.when ?? '').split('..')));
+  const domains = uniq(all.map((r) => r.card.domain));
+  const owners = uniq(all.map((r) => r.owner));
 
   const focus = query.id && /^DN-\d{4}$/.test(query.id) ? query.id : null;
   const focusRow = focus ? all.find((r) => r.card.id === focus) : undefined;
 
-  const rail = (
-    <>
-      <FacetHead clearHref={filtered ? href({ l: lane, v: query.v }, {}) : null} />
-      {lane === 'all' ? <Facet title="状態" items={facet('s', Object.fromEntries(order.map((k) => [k, STATE[k].label])), (r) => r.state, order)} /> : null}
-      <Facet title="優先度" items={facet('t', TIER_LABEL, (r) => r.card.tier, ['high', 'mid', 'low', 'hold'])} />
-      <Facet title="種類" items={facet('k', null, (r) => r.card.kind)} />
-      {lane === 'now' ? null : <Facet title="待つ理由" items={facet('wk', null, (r) => r.card.wait)} />}
-      <Facet title="期限" items={facet('due', DUE, (r) => dueKey(r.card, today), ['over', 'week', 'set', 'none'])} />
-    </>
-  );
+  const selects = view === 'rank' ? [
+    lane === 'all' ? select('s', '状態', Object.fromEntries(order.map((k) => [k, STATE[k].label])), (r, k) => r.state === k, order) : null,
+    select('t', '優先度', TIER_LABEL, (r, k) => r.card.tier === k, ['high', 'mid', 'low', 'hold']),
+    select('k', '種類', null, (r, k) => r.card.kind === k, uniq(all.map((r) => r.card.kind))),
+    lane === 'now' ? null : select('wk', '待つ理由', null, (r, k) => r.card.wait === k, uniq(all.map((r) => r.card.wait))),
+    select('due', '期限', DUE, (r, k) => dueKey(r.card, today) === k, ['over', 'week', 'set', 'none']),
+    select('d', '領域', null, (r, k) => r.card.domain === k, domains),
+    select('o', '担当', { none: '担当なし' }, (r, k) => (k === 'none' ? !r.owner : r.owner === k), ['none', ...owners]),
+    select('w', '時期', null, (r, k) => Boolean(whenCovers(r.card.when, k)), months),
+  ] : null;
 
   return (
     <>
       <PageHead title="バックログ" sub={view === 'rank' ? `今やる ${laneCount('now')}件・進行枠の空き ${board.capacity}` : `終了済み ${board.closed.length}件`} />
-      <FilterBar className="mb-3">
-        {(Object.keys(LANES) as Lane[]).map((key) => (
-          <FilterChip key={key} href={href({}, { l: key })} active={view === 'rank' && lane === key}>{LANES[key]}（{laneCount(key)}）</FilterChip>
-        ))}
-        <FilterChip href={href({}, { l: 'all' })} active={view === 'rank' && lane === 'all'}>すべて（{all.length}）</FilterChip>
-        <FilterChip href={href({}, { v: 'closed' })} active={view === 'closed'}>終了済み（{board.closed.length}）</FilterChip>
-      </FilterBar>
-      <form method="get" action="/todo" className="mb-3 flex flex-wrap items-end gap-2">
-        {(['l', 'v', 't', 'k', 's', 'due', 'wk'] as const).map((key) => now[key] ? <input key={key} type="hidden" name={key} value={now[key]} /> : null)}
-        <label className="flex min-w-[180px] flex-1 flex-col gap-1 text-xs">
-          ID・キーワード
-          <Input name="q" defaultValue={q} maxLength={100} placeholder="DN-1479 / note 同期" />
-        </label>
-        {view === 'rank' ? (
-          <>
-            <label className="flex flex-col gap-1 text-xs">
-              領域
-              <select name="d" defaultValue={query.d ?? ''} className={select}>
-                <option value="">すべて</option>
-                {domains.map((d) => <option key={d}>{d}</option>)}
-              </select>
-            </label>
-            <label className="flex flex-col gap-1 text-xs">
-              担当
-              <select name="o" defaultValue={query.o ?? ''} className={select}>
-                <option value="">すべて</option>
-                <option value="none">担当なし</option>
-                {owners.map((o) => <option key={o}>{o}</option>)}
-              </select>
-            </label>
-            <label className="flex flex-col gap-1 text-xs">
-              時期
-              <select name="w" defaultValue={query.w ?? ''} className={select}>
-                <option value="">すべて</option>
-                {months.map((m) => <option key={m}>{m}</option>)}
-              </select>
-            </label>
-          </>
-        ) : null}
-        <Button type="submit" size="sm" variant="outline">絞り込む</Button>
-      </form>
+      <div className="flex flex-col gap-3">
+        <FilterBar className="mb-0!">
+          {(Object.keys(LANES) as Lane[]).map((key) => (
+            <FilterChip key={key} href={href({}, { l: key })} active={view === 'rank' && lane === key}>{LANES[key]} {laneCount(key)}</FilterChip>
+          ))}
+          <FilterChip href={href({}, { l: 'all' })} active={view === 'rank' && lane === 'all'}>すべて {all.length}</FilterChip>
+          <FilterChip href={href({}, { v: 'closed' })} active={view === 'closed'}>終了済み {board.closed.length}</FilterChip>
+        </FilterBar>
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          {selects}
+          <form method="get" action="/todo" className="flex items-center gap-2">
+            {(['l', 'v', 't', 'k', 's', 'd', 'o', 'w', 'due', 'wk'] as const).map((key) => now[key] ? <input key={key} type="hidden" name={key} value={now[key]} /> : null)}
+            <Input name="q" defaultValue={q} maxLength={100} aria-label="ID・キーワードで探す" placeholder="ID・キーワードで探す（Enter）" className="h-7 w-56 text-xs" />
+          </form>
+          {filtered ? <Link className="text-xs underline" href={href({ l: lane, v: query.v }, {})}>絞り込みを解除</Link> : null}
+        </div>
 
-      {focus ? (
-        <IdPanel id={focus} snap={snap} detail={focusRow ? (
-          <CardDetail row={focusRow} snap={snap} access={access} token={token} docRefs={docRefs.get(focus)} planPath={planPaths.get(focus)} />
-        ) : null} />
-      ) : null}
-      {view === 'closed' ? <ClosedTable snap={snap} q={q} /> : (
-        <>
-          {lane === 'now' ? <TodayPanel snap={snap} /> : lane === 'scheduled' ? <UpcomingEffects snap={snap} /> : null}
-          <FacetShell
-            main={<RankTable lane={lane} rows={visible} snap={snap} access={access} token={token} docRefs={docRefs} planPaths={planPaths} />}
-            rail={rail}
-          />
-          <LedgerCheck snap={snap} access={access} />
-        </>
-      )}
+        {focus ? (
+          <IdPanel id={focus} snap={snap} detail={focusRow ? (
+            <CardDetail row={focusRow} snap={snap} access={access} token={token} docRefs={docRefs.get(focus)} planPath={planPaths.get(focus)} />
+          ) : null} />
+        ) : null}
+        {view === 'closed' ? <ClosedTable snap={snap} q={q} /> : (
+          <>
+            {lane === 'now' ? <TodayPanel snap={snap} /> : lane === 'scheduled' ? <UpcomingEffects snap={snap} /> : null}
+            <RankTable lane={lane} rows={visible} snap={snap} access={access} token={token} docRefs={docRefs} planPaths={planPaths} />
+            <LedgerCheck snap={snap} access={access} />
+          </>
+        )}
+      </div>
     </>
   );
 }

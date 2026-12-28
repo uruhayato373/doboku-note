@@ -3,7 +3,7 @@
  * video-factory.mjs — 通常動画の量産工程の入口。手順は .claude/knowledge/reference/video-factory.md
  *
  *   npm run video-factory -- status [--exam <exam>] [--json] [--all]   全パックの次の工程と、台本待ちの企画（--all で全部）
- *   npm run video-factory -- plan --pack <exam>/<work> [--scope all|cover] [--date YYYYMMDD] [--retry <項目 id,…|all>]
+ *   npm run video-factory -- plan --pack <exam>/<work> [--scope all|cover] [--date YYYYMMDD] [--retry <項目 id,…|all> [--fix "<直す指示>"]]
  *   npm run video-factory -- generate --pack <exam>/<work> [--concurrency 3] [--max-minutes 8]   # 時間切れは exit 3（打ち直すと続きから）
  *   npm run video-factory -- audit-queue --pack <exam>/<work>             監査へ渡す項目
  *   npm run video-factory -- audit-verify --pack <exam>/<work>             監査の直後に未判定・画像なしが 0 件か（exit 1 で止める）
@@ -57,6 +57,8 @@ import { applyReadingDict } from '../lib/sns-common/reading-dict.mjs';
 import { stagedRenderWorks } from '../lib/youtube-single-r2.mjs';
 import { assertCleanTree, dispatchAndWatch, pullRebaseResolvingManifest } from '../lib/publish-sync.mjs';
 import { audioProblems, evaluateGate, nextSlot, planProblems, readPolicy, readingRiskTokens, sceneSimilarity, speechSimilarity, supersededRetirement, tokenMisreads } from '../lib/video-publish-gate.mjs';
+import { commitPack } from '../lib/pack-commit.mjs';
+import { retimeChapters } from '../lib/youtube-chapters.mjs';
 import { weekLimit } from '../lib/youtube-longform-audit.mjs';
 import { mayRelease, releaseOf } from '../lib/video-stock.mjs';
 import { loadPlanAudit, loadScriptQueue } from '../lib/youtube-longform-plan.mjs';
@@ -66,7 +68,7 @@ import { adoptPlan, auditQueue, buildPlan, generatePlan, hydrateAdopted, ledgerV
 const { values: args, positionals } = parseArgs({
   allowPositionals: true,
   options: {
-    stock: { type: 'boolean' }, retry: { type: 'string' }, all: { type: 'boolean' },
+    stock: { type: 'boolean' }, retry: { type: 'string' }, fix: { type: 'string' }, all: { type: 'boolean' },
     pack: { type: 'string' }, pub: { type: 'string' }, exam: { type: 'string' }, scope: { type: 'string' }, date: { type: 'string' }, json: { type: 'boolean' }, r2: { type: 'boolean' },
     concurrency: { type: 'string' }, 'max-minutes': { type: 'string' }, packs: { type: 'string' }, 'publish-at': { type: 'string' }, file: { type: 'string' }, by: { type: 'string' }, avg: { type: 'string' }, blocks: { type: 'string' },
   },
@@ -229,6 +231,8 @@ function preflight() {
   const problems = preflightProblems({
     pub, planProblems: pub ? planProblems(ROOT, pub) : [], cta: read('video-pack.json')?.primaryCta,
     products: readDataset(ROOT, 'config.products').products, siteUrl: (path) => siteArticleUrl(path, routes), cover: read('cover-design.json'),
+    // 制作済みの動画は画像も描画も作り直さないので、台本の問いの形は見ない。一問一答は専用の画面が秒読みを出す
+    scenes: pub?.media?.video || existsSync(join(dir, 'quiz.json')) ? [] : read('storyboard.json')?.scenes,
   });
   console.log(JSON.stringify({ pack, problems }));
   process.exitCode = problems.length ? 1 : 0;
@@ -240,30 +244,52 @@ function preflight() {
  */
 function save() {
   const pack = requirePack();
-  const exam = pack.split('/')[0];
   // 原稿が指す素材を Drive の台帳へ載せてから残す。載せずに commit すると check-media-references が赤になる（2026-11-11）
   // 素材がまだ無い（内容QAで止まった）パックは写すものが無く、sync は対象 0 件を検査不成立で止めるので呼ばない
   const media = listFiles(join(ROOT, '.tmp/media', pack), { match: (_path, name) => /\.[0-9a-f]{8}\.[a-z0-9]+$/.test(name), allowMissing: true });
   if (media.length) execFileSync('npm', ['run', '-s', 'media', '--', 'sync', '--work', pack, '--commit'], { cwd: ROOT, stdio: 'inherit' });
-  const paths = [packDirOf(pack), datasetPath('state.drive-manifest'), ...['registry.works', 'registry.youtube'].map((id) => datasetPath(id, { name: `${exam}.json` }))].filter((p) => existsSync(join(ROOT, p)));
-  execFileSync('git', ['add', '--', ...paths], { cwd: ROOT, stdio: 'inherit' });
-  const staged = spawnSync('git', ['diff', '--cached', '--quiet', '--', ...paths], { cwd: ROOT });
-  if (staged.status === 0) { console.log(JSON.stringify({ pack, saved: false })); return; }
-  execFileSync('git', ['commit', '-m', `content(video): ${pack} の制作の途中の記録を残す`, '--', ...paths], { cwd: ROOT, stdio: 'inherit' });
-  console.log(JSON.stringify({ pack, saved: true }));
+  const paths = [packDirOf(pack), datasetPath('state.drive-manifest')].filter((p) => existsSync(join(ROOT, p)));
+  const saved = commitPack(ROOT, { paths, shared: ownRows(pack, ['registry.works', 'registry.youtube']), message: `content(video): ${pack} の制作の途中の記録を残す` });
+  console.log(JSON.stringify({ pack, saved }));
+}
+
+/** 全作品の行が入る台帳のうち、この作品の行だけをコミットの対象にする（並べて作っているほかの作品の途中の行を入れない・DN-1571） */
+function ownRows(pack, ids) {
+  const [exam, work] = pack.split('/');
+  const KEY = { 'registry.works': 'works', 'registry.youtube': 'publications', 'registry.media': 'media' };
+  return ids.map((id) => ({ path: datasetPath(id, { name: `${exam}.json` }), key: KEY[id], mine: (r) => (id === 'registry.works' ? r.id === work : r.id.startsWith(`${pack}/`)) }));
+}
+
+/**
+ * 採用した表紙を Drive のクラウドの実体と照合し、ファイル ID を台帳へ入れる。無いとコミットの検査 youtube-cover-handoff が止める。
+ * 写した直後は Drive の同期が終わっていないので、30 秒おきに 10 分まで待つ（それまで毎回、手で打っていた・DN-1571）。
+ */
+function verifyCover(pack) {
+  const path = readJsonIf(ROOT, `${packDirOf(pack)}/cover-design.json`)?.covers?.longform?.approvedImage?.path;
+  if (!path || readJsonIf(ROOT, datasetPath('state.drive-manifest'))?.entries?.[path]?.driveFileId) return;
+  const list = join(ROOT, `.tmp/media/${pack}/work/factory/cover-verify.txt`);
+  mkdirSync(join(list, '..'), { recursive: true });
+  writeFileSync(list, `${path}\n`);
+  let last;
+  for (let i = 0; i < 20; i += 1) {
+    if (i) spawnSync('sleep', ['30']);
+    last = spawnSync(process.execPath, ['scripts/storage/drive-vault-sync.mjs', '--group', 'content-media', '--verify', '--deep', '--cloud', '--commit', '--paths-file', list], { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+    if (last.status === 0) { console.log(`表紙をクラウドと照合した: ${path}`); return; }
+  }
+  throw new Error(`表紙をクラウドと照合できない: ${path} ${(last.stderr || last.stdout).trim().slice(-600)}`);
 }
 
 /** 制作記録だけを明示してコミットする。並行作業の変更を巻き込まない */
 function commit() {
   const pack = requirePack();
-  const exam = pack.split('/')[0];
   execFileSync('npm', ['run', '-s', 'media', '--', 'sync', '--work', pack, '--commit'], { cwd: ROOT, stdio: 'inherit' });
+  verifyCover(pack);
   const paths = [
-    packDirOf(pack), ...['registry.works', 'registry.youtube', 'registry.media'].map((id) => datasetPath(id, { name: `${exam}.json` })),
+    packDirOf(pack),
     datasetPath('state.video-agent-reviews'), datasetPath('state.video-audio-checks'), datasetPath('state.ai-image-review-ledger'), datasetPath('state.drive-manifest'),
   ].filter((p) => existsSync(join(ROOT, p)));
-  execFileSync('git', ['add', '--', ...paths], { cwd: ROOT, stdio: 'inherit' });
-  execFileSync('git', ['commit', '-m', `content(video): ${pack} を量産工程で制作する`, '--', ...paths], { cwd: ROOT, stdio: 'inherit' });
+  const made = commitPack(ROOT, { paths, shared: ownRows(pack, ['registry.works', 'registry.youtube', 'registry.media']), message: `content(video): ${pack} を量産工程で制作する` });
+  if (!made) throw new Error(`${pack}: コミットする変更が無い`);
 }
 
 const AUDIO_PATH = datasetPath('state.video-audio-checks');
@@ -385,11 +411,15 @@ function wire() {
     execFileSync('npx', ['tsx', 'scripts/youtube/prepare-youtube-longforms.mts', '--metadata', '--scope', 'single', '--pack-id', work, '--publish-at', publishAt], { cwd: ROOT, stdio: 'inherit' });
   }
   const release = JSON.parse(readFileSync(file, 'utf8'));
+  // 描画し直すと尺が変わり、概要欄のチャプターが前の描画の時刻のまま残る。この動画の描画の記録が手元にあれば合わせる
+  const rendered = readJsonIf(ROOT, `.tmp/video-render/${work}/render-manifest.json`);
+  const sameRender = rendered?.integrity?.mp4Sha256 === mediaById.get(pub.media.video).sha256;
+  const description = sameRender ? retimeChapters(release.longform.description, rendered.scenes) : release.longform.description;
   const { channel } = readDataset(ROOT, 'config.youtube-formats');
   writeFileSync(file, `${JSON.stringify({
     ...release, channel: { id: channel.id, title: channel.title },
     longform: {
-      ...release.longform, categoryId: release.longform.categoryId ?? '27', publishAt: stock ? undefined : publishAt,
+      ...release.longform, description, categoryId: release.longform.categoryId ?? '27', publishAt: stock ? undefined : publishAt,
       r2Key: `video/render/${work}/video.mp4`, thumbnailR2Key: `video/render/${work}/img/00-cover.png`,
       sha256: mediaById.get(pub.media.video).sha256, thumbnailSha256: mediaById.get(pub.media.cover).sha256,
     },
@@ -592,7 +622,7 @@ const commands = {
   status,
   plan: () => {
     // --retry は原稿を変えずに、上限に達した項目・画像が出ずに止まった項目をやり直す（all で止まった項目すべて）
-    if (args.retry) { console.log(JSON.stringify(retryItems(ROOT, requirePack(), args.retry.split(',')))); return; }
+    if (args.retry) { console.log(JSON.stringify(retryItems(ROOT, requirePack(), args.retry.split(','), { fix: args.fix }))); return; }
     const p = buildPlan(ROOT, requirePack(), { scope: args.scope, date: args.date ?? today() });
     console.log(JSON.stringify(summarize(p)));
   },

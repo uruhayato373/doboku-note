@@ -1,6 +1,6 @@
 import { ChannelGantt, type GanttRow } from '@/components/channel-gantt';
 import { layoutLanes } from '../../../../scripts/lib/channel-gantt.mjs';
-import { DetailList, DetailSheet, DetailText, FilterBar, FilterChip, PanelCard, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow } from '@/components/admin';
+import { DetailList, DetailSheet, DetailText, FilterBar, FilterChip, FilterSelect, StatusBadge, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow } from '@/components/admin';
 import { STANCE_STATE, type WiringPosition } from '@/lib/competitor-positions';
 
 export type BoardSlot = {
@@ -102,9 +102,12 @@ function WiringBoard({ channels, positions, current, targetLabel }: { channels: 
   const others = position.stances.filter((stance) => !slots.some((s) => s.stanceId === stance.id));
   return (
     <div className="mt-3 flex flex-col gap-3">
-      <FilterBar>
-        {positions.map((p) => <FilterChip key={p.id} active={p.id === position.id} href={`/plan/roadmap?tab=channels&view=wiring&position=${p.id}`}>{p.label}</FilterChip>)}
-      </FilterBar>
+      <div>
+        <FilterSelect
+          label="資格"
+          options={positions.map((p) => ({ label: p.label, href: `/plan/roadmap?tab=channels&view=wiring&position=${p.id}`, active: p.id === position.id }))}
+        />
+      </div>
       <p className="m-0 text-sm">{position.summary}</p>
       <TableFrame>
         <TableHeader>
@@ -157,40 +160,46 @@ export function ChannelAnnualBoard({ channels, months, marks, notes: planNotes, 
   const notes = shown.flatMap((c) => [...c.errors.map((line) => ({ line, tone: 'project-warning-text' })), ...c.pending.map((line) => ({ line, tone: 'text-muted-foreground' }))].map((n) => ({ ...n, channel: c.label })));
   return (
     <>
-      <FilterBar className="mb-3!">
+      <FilterBar className="mb-3">
         <FilterChip active={!active && view !== 'wiring'} href="/plan/roadmap?tab=channels">すべて</FilterChip>
         {channels.map((c) => <FilterChip key={c.id} active={active === c.id} href={`/plan/roadmap?tab=channels&ch=${c.id}`}>{c.label}</FilterChip>)}
         <FilterChip active={view === 'wiring'} href="/plan/roadmap?tab=channels&view=wiring">配線</FilterChip>
       </FilterBar>
-      <div className="mb-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 text-xs">
-        {view !== 'wiring' && shown.map((c) => (
-          <span key={c.id}>
-            <strong>{c.label}</strong>
-            {c.state !== '運用中' && <span className="project-warning-text">（{c.state}）</span>}
-            {c.metrics.map((m) => <span key={m.label} className="ml-2">{m.label}<span className={m.ok ? 'text-muted-foreground' : 'project-warning-text'}>（{m.state}）</span></span>)}
+      <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
+        {view !== 'wiring' && (
+          <span className="text-muted-foreground">
+            <span className={`inline-block h-3 w-3 rounded-[3px] border align-middle ${CELL.attract}`} /> 集客{' '}
+            <span className={`ml-2 inline-block h-3 w-3 rounded-[3px] border align-middle ${CELL.sell}`} /> 販売
+            <span className="ml-3">● 試験 ◆ 発表 ■ 申込</span>
           </span>
-        ))}
-        <DetailSheet trigger="役割と上限" title="チャネルの役割と上限">
+        )}
+        <DetailSheet trigger={<span className="underline">役割と上限</span>} title="チャネルの役割と上限">
           {shown.map((c) => (
             <section key={c.id}>
               <h3 className="mb-1 text-sm font-semibold">{c.label}</h3>
-              <DetailList items={[{ label: '役割', value: c.role }, { label: '運用', value: c.state }, { label: '本数', value: c.volume ?? `${c.slots.length} 枠・${c.planned} 本（週の上限の合計 ${c.capacity} 本）` }, { label: '週の上限', value: c.weekly }]} />
+              <DetailList
+                items={[
+                  { label: '役割', value: c.role },
+                  { label: '運用', value: c.state },
+                  { label: '本数', value: c.volume ?? `${c.slots.length} 枠・${c.planned} 本（週の上限の合計 ${c.capacity} 本）` },
+                  { label: '週の上限', value: c.weekly },
+                  { label: '指標', value: c.metrics.map((m) => `${m.label}（${m.state}）`).join('・') },
+                ]}
+              />
             </section>
           ))}
           <DetailText title="計画の前提" items={planNotes} />
+          <DetailText title="表の見方" items={['YT・X・IG はチャネル。バーに乗ると全文が出る。', '2027 年度の月は 2026 年度の実績を目安にした仮の月。']} />
         </DetailSheet>
+        {view !== 'wiring' && notes.length > 0 && (
+          <DetailSheet trigger={<span className="project-warning-text underline">確認すること {notes.length} 件</span>} title="確認すること">
+            <ul className="m-0 space-y-1 pl-4">
+              {notes.map((n) => <li key={n.line} className={n.tone}>{n.channel}: {n.line}</li>)}
+            </ul>
+          </DetailSheet>
+        )}
       </div>
-      {view !== 'wiring' && <p className="small text-muted-foreground mt-3! mb-1!">
-        <span className={`inline-block h-3 w-3 rounded-[3px] border align-middle ${CELL.attract}`} /> 集客{" "}<span className={`inline-block h-3 w-3 rounded-[3px] border align-middle ${CELL.sell}`} /> 販売{" "}YT・X・IG はチャネル。● 試験 ◆ 発表 ■ 申込。乗ると全文が出る。2027 年度の月は 2026 年度の実績を目安にした仮の月
-      </p>}
       {view === 'wiring' ? <WiringBoard channels={channels} positions={positions} current={position} targetLabel={targetLabel} /> : <ChannelGantt months={months} rows={ganttRows(shown, months, nameOf, marks)} />}
-      {view !== 'wiring' && notes.length > 0 && (
-        <PanelCard title="確認すること">
-          <ul className="small m-0 pl-4">
-            {notes.map((n) => <li key={n.line} className={n.tone}>{n.channel}: {n.line}</li>)}
-          </ul>
-        </PanelCard>
-      )}
     </>
   );
 }

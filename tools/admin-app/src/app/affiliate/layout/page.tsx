@@ -33,7 +33,12 @@ export default async function AffiliateLayoutPage({ searchParams }: { searchPara
     return (
       <>
         <PageHead title="広告配置" />
-        <p className="text-sm text-muted-foreground">まだ撮影した記録が無い。<code>{SHOTS_COMMAND}</code></p>
+        <p className="flex flex-wrap items-center gap-3 text-sm text-muted-foreground">
+          まだ撮影した記録が無い
+          <DetailSheet trigger="撮影のしかた" title="撮影のしかた">
+            <DetailList items={[{ label: 'コマンド', value: <code className="break-all text-xs">{SHOTS_COMMAND}</code> }]} />
+          </DetailSheet>
+        </p>
       </>
     );
   }
@@ -72,10 +77,10 @@ export default async function AffiliateLayoutPage({ searchParams }: { searchPara
     <>
       <PageHead title="広告配置" sub={`${jstDateTime(manifest.generatedAt, { short: true })} 撮影`} />
       <div className="mb-4">
-        <DataTable columns={columns} rows={rows} pageSize={50} />
+        <DataTable columns={columns} rows={rows} wide="ページの種類×画面幅の比較" />
       </div>
       {current && (
-        <PanelCard title={`${current.label}（${current.path}）`}>
+        <PanelCard title={current.label}>
           <div className="flex flex-col gap-6">
             {viewports.map((v) => (
               <div key={v.id}>
