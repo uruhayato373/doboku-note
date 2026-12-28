@@ -51,6 +51,8 @@ export interface ScheduleEventView {
   status: ScheduleStatus;
   label: string;
   detail: string | null;
+  /** 管理番号（DN-####・EXP-###） */
+  code?: string;
   sourceId: ScheduleSourceId;
   sourcePath: string;
   ref: string;

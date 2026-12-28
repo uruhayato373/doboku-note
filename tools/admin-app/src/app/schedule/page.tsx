@@ -118,6 +118,15 @@ function vscodeLink(relPath: string): string {
   return `vscode://file/${join(findRepoRoot(), relPath).replace(/\\/g, '/')}`;
 }
 
+/** 予定の詳細シートの中身（管理番号と記録の場所はここにだけ出す） */
+function detailItems(e: ScheduleEventView) {
+  return [
+    { label: '補足', value: e.detail },
+    { label: '管理番号', value: e.code },
+    { label: '記録の場所', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> },
+  ];
+}
+
 /** 凡例（色とチャネル名）。読めないデータ元があれば先に知らせる（ch フィルタの影響を受けない） */
 function Legend({ board }: { board: Awaited<ReturnType<typeof scheduleBoard>> }) {
   const failed = board.sources.filter((s) => !s.ok);
@@ -231,10 +240,7 @@ function DayDrilldown({ day, events }: { day: string; events: ScheduleEventView[
                 label: (
                   <DetailSheet trigger={e.label} title={e.label} description={`${e.date}${e.time ? ` ${e.time}` : ''}`}>
                     <DetailList
-                      items={[
-                        { label: '内容', value: e.detail },
-                        { label: '記録の場所', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> },
-                      ]}
+                      items={detailItems(e)}
                     />
                   </DetailSheet>
                 ),
@@ -303,7 +309,7 @@ function OverdueCard({
               channel: <><span className={`ch-dot ${e.channel}`} /> {CHANNEL_LABEL[e.channel]}</>,
               label: (
                 <DetailSheet trigger={e.label} title={e.label} description={e.date}>
-                  <DetailList items={[{ label: '記録の場所', value: <a href={vscodeLink(e.sourcePath)} className="font-mono text-xs">{e.sourcePath}</a> }]} />
+                  <DetailList items={detailItems(e)} />
                 </DetailSheet>
               ),
             },
