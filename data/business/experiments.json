@@ -10875,7 +10875,7 @@
       "target_delta": "公開後 8 週で、(1) 新規記事のクリックが閲覧の 3% 以上 (2) 転職アフィリの発生が月 2 件以上（今は半年で 2 件）。確定は承認の遅れがあるので 3 か月後に読む。届かなければ記事の位置と導線を見直す",
       "status": "running",
       "created_at": "2026-11-03",
-      "next_check_date": "2026-12-29",
+      "next_check_date": "2027-02-26",
       "baseline": {
         "measured_at": "2026-11-03",
         "source": "data/business/product-sales/2026-05〜10・data/analysis/career-funnel.md（2026-10-31）",
@@ -10909,7 +10909,15 @@
         "inboundLinks": [
           "/exam/civil-construction-1/guide/market-value",
           "/exam/civil-construction-2/guide/salary",
-          "/exam/civil-construction-1/guide/career-agent-comparison"
+          "/exam/civil-construction-1/guide/career-agent-comparison",
+          "/exam/civil-construction-1/guide/after-pass",
+          "/exam/civil-construction-2/guide/after-pass",
+          "/exam/pe-construction/guide/after-pass",
+          "/exam/concrete-engineer/guide/r08-answers",
+          "/exam/concrete-chief-engineer/guide/r08-answers",
+          "/exam/civil-construction-1/guide/career-agents",
+          "/exam/pe-construction/guide/career",
+          "/exam/rccm/guide/career-value"
         ]
       },
       "started_at": "2026-11-03",
@@ -10923,9 +10931,14 @@
           "at": "2026-11-30T22:55:06.120Z",
           "event": "extend",
           "note": "月次レビュー（2026-11）: 延長（2026-11-21 → 2026-12-29）。判定は公開後 8 週（2026-12-29）。11 月の発生は未取得"
+        },
+        {
+          "at": "2026-12-28T23:40:00.000Z",
+          "event": "extend",
+          "note": "8 週の判定日（2026-12-29）: 記事の閲覧が 28 日で 1 人しかなく、案件カードの良し悪しは判定できない。足りないのは記事へ来る人なので、案件や文面でなく導線を直した。合格者の多い記事（1級・2級の合格後ページ、二次の解答速報、コンクリート技士・主任技士の解答速報の上部、技術士の合格後ページ）と本文に案内の無かったキャリア記事から線を引き、記事の冒頭に行き先の一覧を置いた。1/8・1/15・2/3 の合格発表を含めて 2027-02-26 に、記事の利用者と career-multi-register のクリックで読み直す。12/29 の前後は分けて読む"
         }
       ],
-      "updated_at": "2026-11-30T22:55:06.120Z"
+      "updated_at": "2026-12-28T23:40:00.000Z"
     },
     {
       "id": "EXP-055",

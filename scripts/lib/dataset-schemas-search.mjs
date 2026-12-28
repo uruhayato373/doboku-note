@@ -257,6 +257,14 @@ const Ga4Sections = z.strictObject({
           propertyId: GA4_PROPERTY,
           rowCount: count('API が返した総行数（クリックと表示の合計）'),
           truncated: z.boolean().describe('上限で打ち切ったか'),
+          clicksByCountry: z
+            .strictObject({
+              japan: count('日本からのクリック'),
+              other: count('日本以外からのクリック'),
+              countries: z.array(z.strictObject({ country: z.string(), clicks: count('クリック'), users: count('利用者') })),
+            })
+            .describe('国で絞らないクリック（ASP の件数との差を海外分と計測漏れに分ける。2026-12-29 以降の取得だけ）')
+            .optional(),
         })
         .superRefine(rangeOrdered),
       rows: z
@@ -300,6 +308,8 @@ const Ga4Sections = z.strictObject({
       rows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')),
       placementRows: z.array(z.looseObject({ eventName: z.string().min(1), placement: z.string(), eventCount: count('イベント件数') })),
       peRows: z.array(z.looseObject({ eventName: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy('eventName', 'eventName')).optional().describe('技術士一次の演習ページのイベント（2026-12-25〜）'),
+      deviceRows: z.array(z.looseObject({ eventName: z.string().min(1), device: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy((r) => [r.eventName, r.device].join('\u0000'), 'eventName×device')).optional().describe('1級土木の演習ページのイベント（端末別・2026-12-29〜）'),
+      peDeviceRows: z.array(z.looseObject({ eventName: z.string().min(1), device: z.string().min(1), eventCount: count('イベント件数'), totalUsers: count('ユーザー数') })).superRefine(uniqueBy((r) => [r.eventName, r.device].join('\u0000'), 'eventName×device')).optional().describe('技術士一次の演習ページのイベント（端末別・2026-12-29〜）'),
     })
     .superRefine((r, ctx) => {
       if (r.meta.placementStatus !== 'available' && r.placementRows.length > 0) flag(ctx, ['placementRows'], `placementStatus が ${r.meta.placementStatus} なのに配置別の行がある`);

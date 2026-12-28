@@ -51,6 +51,8 @@ import {
 } from "../lib/ga4-key-events.mjs";
 import {
   buildAffiliateByPageRequests,
+  buildAffiliateClicksByCountryRequest,
+  parseAffiliateClicksByCountry,
   parseAffiliateByPageRows,
   summarizeAffiliateByPage,
 } from "../lib/ga4-affiliate-by-page.mjs";
@@ -274,6 +276,8 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
   const req = buildAffiliateByPageRequests({ propertyId, startDate, endDate, japanOnly: opts.japanOnly });
   const clicks = await runPageReport(client, req.clicks);
   const impressions = await runPageReport(client, req.impressions);
+  const byCountry = await runReportAll(client, buildAffiliateClicksByCountryRequest({ propertyId, startDate, endDate }));
+  const clicksByCountry = parseAffiliateClicksByCountry(byCountry.rows);
   const rows = parseAffiliateByPageRows(clicks.rows, impressions.rows);
   const data = {
     meta: {
@@ -286,6 +290,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
       rowCount: clicks.rowCount + impressions.rowCount,
       truncated: clicks.truncated || impressions.truncated,
       limited: isLimited(clicks.metadata) || isLimited(impressions.metadata),
+      clicksByCountry,
     },
     rows,
   };
@@ -293,6 +298,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
   console.log(`
 期間: ${startDate} 〜 ${endDate}（アフィリエイト・ページ × ラベル × 面）`);
   console.log(`件数: ${rows.length} 行 / クリック ${sum.clicks}（${sum.clickPages} ページ）/ 表示 ${sum.impressions}${data.meta.truncated ? "（上限で打ち切り）" : ""}`);
+  console.log(`国で絞らないクリック: 日本 ${clicksByCountry.japan} / 日本以外 ${clicksByCountry.other}（${clicksByCountry.countries.slice(0, 5).map((c) => `${c.country} ${c.clicks}`).join("・")}）`);
   if (sum.impressions === 0) {
     // 全サイトで表示 0 は広告が 1 枚も出ていないか取得の異常。0 と記録しない（検査ゼロを PASS と呼ばない）
     console.error("[fetch-ga4-cta-clicks] by-page: 表示が 0 件。広告の計測か取得の異常。出力しない。");

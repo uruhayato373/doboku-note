@@ -37,6 +37,32 @@ export function buildAffiliateByPageRequests({ propertyId, startDate, endDate, j
   return { clicks: base(CLICK_EVENT, true), impressions: base(IMPRESSION_EVENT, false) };
 }
 
+/**
+ * 国別のクリック数（国で絞らない）。ASP の管理画面は海外の機械的なアクセスも数えるが、行は日本だけに絞るので、
+ * 両者の差が「計測漏れ」か「海外分」かをこの件数で分ける（DN-1495）。
+ */
+export function buildAffiliateClicksByCountryRequest({ propertyId, startDate, endDate }) {
+  return {
+    property: propertyId,
+    dateRanges: [{ startDate, endDate }],
+    dimensions: [{ name: "country" }],
+    metrics: [{ name: "eventCount" }, { name: "totalUsers" }],
+    dimensionFilter: eventIs(CLICK_EVENT),
+    orderBys: [{ metric: { metricName: "eventCount" }, desc: true }],
+  };
+}
+
+/** 国別の応答 → { japan, other, countries }。countries は件数の多い順。 */
+export function parseAffiliateClicksByCountry(rows) {
+  const countries = rows.map((row) => ({
+    country: row.dimensionValues?.[0]?.value || "(not set)",
+    clicks: parseInt(row.metricValues?.[0]?.value ?? "0", 10) || 0,
+    users: parseInt(row.metricValues?.[1]?.value ?? "0", 10) || 0,
+  }));
+  const sum = (keep) => countries.filter(keep).reduce((s, r) => s + r.clicks, 0);
+  return { japan: sum((r) => r.country === "Japan"), other: sum((r) => r.country !== "Japan"), countries };
+}
+
 /** GA4 の date（YYYYMMDD）→ YYYY-MM-DD */
 const isoDate = (v) => (/^\d{8}$/.test(v) ? `${v.slice(0, 4)}-${v.slice(4, 6)}-${v.slice(6, 8)}` : v);
 
