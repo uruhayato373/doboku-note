@@ -3874,7 +3874,7 @@
       "work": "owner-sekisan-nagare",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-sekisan-nagare/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-sekisan-nagare/youtube.longform/scene-001",
@@ -4013,7 +4013,42 @@
         "contentSha256": "3fc0bd841cf80251658c198546e1b564e33453ab0cc96612dd1987c54eb04744"
       },
       "times": {
-        "rendered": "2026-12-28T23:05:24.085Z"
+        "rendered": "2026-12-28T23:05:24.085Z",
+        "uploaded": "2026-12-28T23:41:38.212Z",
+        "scheduled": "2026-12-28T23:41:39.088Z"
+      },
+      "delivery": {
+        "inputSha256": "6d615253a0a05e87f901bcd5a767b9cc03023033e6cf9bd50c123b371c83ed94",
+        "marker": "dn-single-f51718c6d0dfe377f0d4d874d29363b26ba8d233",
+        "uploadRequestedAt": "2026-12-28T23:36:29.268Z",
+        "videoId": "jbF28hhmTPU",
+        "processedAt": "2026-12-28T23:38:11.441Z",
+        "thumbnailRequestedAt": "2026-12-28T23:38:12.652Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/default.jpg?sqp=CKTky9kG&rs=AOn4CLB8bWlAf89w_ykbM5ib9HxBepxZMA",
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/mqdefault.jpg?sqp=CKTky9kG&rs=AOn4CLA-4RgWFvq48p4DHAwLkrYUzc2r9w",
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/hqdefault.jpg?sqp=CKTky9kG&rs=AOn4CLANnHZIMZWlj24FpKtsWH7eL7uA1g",
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/sddefault.jpg?sqp=CKTky9kG&rs=AOn4CLCcoubx-5xlcQAE6YOwpVTNy9hLHQ",
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/maxresdefault.jpg?sqp=CKTky9kG&rs=AOn4CLAoES1Sq9Ny3a7vVaiaRFgX5Okaeg",
+          "https://i9.ytimg.com/vi/jbF28hhmTPU/fhddefault.jpg?sqp=CKTky9kG&rs=AOn4CLBk7a68nZvRgUPtw7JJsVhn08DFLQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:38:16.441Z",
+        "scheduleRequestedAt": "2026-12-28T23:38:18.698Z",
+        "scheduleAt": "2027-02-01T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:41:46.841Z"
+      },
+      "platform": {
+        "id": "jbF28hhmTPU",
+        "url": "https://www.youtube.com/watch?v=jbF28hhmTPU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-sekisan-nagare/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:38:16.441Z"
       }
     },
     {
