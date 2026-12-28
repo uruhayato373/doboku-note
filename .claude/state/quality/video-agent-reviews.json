@@ -1064,12 +1064,20 @@
       "contentDigest": "d202b01db9787fcb1e897f55576807b68fcf16001f19441bdffad62cea376459"
     },
     "civil-construction-1/owner-kensa-zenbu/youtube.longform": {
+      "verdict": "pass",
+      "note": "前回不合格の5場面と軽い指摘の10場面の修正を確認。他の場面は静止画の比較で変化なし。チャプター時刻は章の頭と一致。音声は未確認",
+      "at": "2026-12-28T10:03:05.296Z",
+      "visualDigest": "1782351fb4e56baf023853644301a4a40d566219e386f4abb731591719ad4f01",
+      "finalDigest": "5c12cdebf65f6cd7ed762fbacb726a8ddaf6783e20e5d0df0067ffcdbffa2213",
+      "contentDigest": "5c12cdebf65f6cd7ed762fbacb726a8ddaf6783e20e5d0df0067ffcdbffa2213"
+    },
+    "civil-construction-1/owner-shashin-dekigata/youtube.longform": {
       "verdict": "fail",
-      "note": "矢印が順番の無い項目をつなぐ: c02-sum(要点3つ)・c08-before(所見を閉じる→完成図を整える)。強調の黄色が誤りの例の側: c03-hand(きらめきが誤解の列だけ)・c02-duty(思い込みの列にも下線)。図が語りから検査を落とす: c03-partial(指定部分の完成から直接引渡し)。全85場面の静止画と字幕・チャプター時刻を確認。音声は未確認",
-      "at": "2026-12-28T09:37:22.856Z",
-      "visualDigest": "ca0f0c06e3ee6f5e4754e6960e029d4b516aab4b8d57de535bebf5d523494839",
-      "finalDigest": "921c802dba1f6eec5c1e203f07a21c1ec823f2fbe42737d66841a2c563bf18d7",
-      "contentDigest": "921c802dba1f6eec5c1e203f07a21c1ec823f2fbe42737d66841a2c563bf18d7"
+      "note": "c05-record: 左右の枠が画面端で切れている。c03-title: 4区間+端数の図に測点の丸が6個あり、切り上げの数え方(5か所)と合わない。動画350d8a50を全73場面の静止フレームで確認。音声は未確認",
+      "at": "2026-12-28T10:03:56.331Z",
+      "visualDigest": "15349919583964f3949b24323aecbded9e71f2b2eb42a87cb9832f81f3c54a96",
+      "finalDigest": "879a9553b31b7f165fa921ef4fa54f707c4dcda517fca85e0b5d19483aa08787",
+      "contentDigest": "879a9553b31b7f165fa921ef4fa54f707c4dcda517fca85e0b5d19483aa08787"
     }
   }
 }

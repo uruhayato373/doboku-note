@@ -3862,6 +3862,47 @@
         "expected": 10363,
         "heard": 10127
       }
+    },
+    "civil-construction-1/owner-kensa-zenbu/youtube.longform": {
+      "videoSha256": "c539dc5648de52d63140e9a7d10158e1b87a21cc0ea96b572b77743b4cd38a7b",
+      "at": "2026-12-28T10:04:39.272Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.854,
+      "sceneSimilarityMinScene": 64,
+      "sceneCount": 85,
+      "tokenMisreads": [
+        {
+          "scene": 17,
+          "token": "1行",
+          "expected": "イチギョオ"
+        },
+        {
+          "scene": 23,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 45,
+          "token": "1件",
+          "expected": "イッケン"
+        },
+        {
+          "scene": 51,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 58,
+          "token": "6",
+          "expected": "ロク"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 10328,
+        "heard": 10054
+      }
     }
   }
 }
