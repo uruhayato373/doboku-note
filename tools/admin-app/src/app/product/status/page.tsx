@@ -1,84 +1,31 @@
-import Link from 'next/link';
-import { DataTable, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
-import { Stack } from '@/components/layout';
-import { PageHead } from '@/components/ui';
-import { KindlePanel } from '@/components/kindle-panel';
-import { NoteStatusPanel } from '@/components/note-status-panel';
-import { yen } from '@/lib/format';
-import { readCatalog } from '../../../../../../scripts/lib/coconala-catalog.mjs';
+import { ListPage } from '@/components/list-page';
+import { coconalaList } from '@/components/coconala-status-list';
+import { kindleList } from '@/components/kindle-status-list';
+import { noteList } from '@/components/note-status-list';
 
 export const dynamic = 'force-dynamic';
 
-const TABS = [
-  { id: 'note', label: 'note', work: [['記事', '/content/note'], ['画像', '/gallery/note']] },
-  { id: 'coconala', label: 'ココナラ', work: [['原稿', '/content/content~coconala']] },
-  { id: 'kindle', label: 'Kindle', work: [['原稿', '/content/content~kindle']] },
-] as const;
-
-const COCONALA_STATUS: Record<string, string> = { listed: '出品中', published: '出品中', paused: '休止', draft: '下書き', review: '審査中' };
-
-const COCONALA_COLUMNS: DataTableColumn[] = [
-  { key: 'title', label: '出品' },
-  { key: 'status', label: '状態' },
-  { key: 'price', label: '価格', num: true },
+const CHANNELS = [
+  { id: 'note', label: 'note', list: noteList, links: [{ label: '記事', href: '/content/note' }, { label: '画像', href: '/gallery/note' }] },
+  { id: 'coconala', label: 'ココナラ', list: coconalaList, links: [{ label: '原稿', href: '/content/content~coconala' }] },
+  { id: 'kindle', label: 'Kindle', list: kindleList, links: [{ label: '原稿', href: '/content/content~kindle' }] },
 ];
 
 /**
- * /product/status — 販売状態（人が手を打つもの）。チャネルはサイドバーの枝にせずこのページのタブにする
- * （domains.json navRules）。原稿・画像の作業場は各タブ上のリンクから開く。
+ * /product/status — 販売状態（人が手を打つもの）。チャネルはこのページのタブにする（domains.json navRules）。
+ * 見せ方は「一覧」の型（components/list-page.tsx）が決め、ここはチャネルごとの中身を渡すだけ。
  */
-export default async function ProductStatusPage({ searchParams }: { searchParams: Promise<{ ch?: string; tab?: string }> }) {
-  const { ch, tab: inner } = await searchParams;
-  const tab = TABS.find((t) => t.id === ch) ?? TABS[0];
+export default async function ProductStatusPage({ searchParams }: { searchParams: Promise<{ ch?: string; view?: string }> }) {
+  const { ch, view } = await searchParams;
+  const channel = CHANNELS.find((c) => c.id === ch) ?? CHANNELS[0];
   return (
-    <>
-      <PageHead title="販売状態" />
-      <Stack>
-      <FilterBar>
-        {TABS.map((t) => (
-          <FilterChip key={t.id} href={`/product/status?ch=${t.id}`} active={t.id === tab.id}>
-            {t.label}
-          </FilterChip>
-        ))}
-        <span className="small muted ml-auto">
-          {tab.work.map(([label, href]) => (
-            <Link key={href} href={href} className="ml-3">
-              {label}
-            </Link>
-          ))}
-        </span>
-      </FilterBar>
-      {tab.id === 'note' && <NoteStatusPanel tab={inner} />}
-      {tab.id === 'kindle' && <KindlePanel tab={inner} />}
-      {tab.id === 'coconala' && <Coconala />}
-      </Stack>
-    </>
+    <ListPage
+      title="販売状態"
+      tabs={CHANNELS.map((c) => ({ label: c.label, href: `/product/status?ch=${c.id}`, active: c === channel }))}
+      links={channel.links}
+      href={(v) => `/product/status?ch=${channel.id}&view=${v}`}
+      view={view}
+      model={await channel.list()}
+    />
   );
-}
-
-function Coconala() {
-  let rows: { id: string; title: string; shortTitle?: string; status: string; priceYen?: number; serviceUrl?: string; pauseReason?: string }[] = [];
-  try {
-    const c = readCatalog() as Record<string, (typeof rows)[number]>;
-    rows = Object.entries(c).map(([id, v]) => ({ ...v, id }));
-  } catch {
-    return <p className="text-sm text-muted-foreground">ココナラの台帳を読み取れません。</p>;
-  }
-  const order = (s: string) => (s === 'paused' ? 1 : s === 'draft' ? 2 : 0);
-  const tableRows: DataTableRow[] = rows
-    .sort((a, b) => order(a.status) - order(b.status))
-    .map((r) => {
-      const title = r.shortTitle ?? r.title;
-      const status = `${COCONALA_STATUS[r.status] ?? r.status}${r.pauseReason === 'retired' ? '（終了）' : ''}`;
-      return {
-        id: r.id,
-        values: { title, status, price: r.priceYen || null },
-        cells: {
-          title: r.serviceUrl ? <a href={r.serviceUrl} target="_blank" rel="noreferrer">{title}</a> : title,
-          status: r.status === 'paused' ? <span className="text-muted-foreground">{status}</span> : status,
-          price: r.priceYen ? yen(r.priceYen) : '—',
-        },
-      };
-    });
-  return <DataTable columns={COCONALA_COLUMNS} rows={tableRows} pageSize={100} />;
 }
