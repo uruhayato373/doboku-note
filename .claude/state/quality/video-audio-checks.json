@@ -4040,6 +4040,27 @@
         "expected": 11299,
         "heard": 10760
       }
+    },
+    "civil-construction-1/owner-henkou-seisan/youtube.longform": {
+      "videoSha256": "7c4e015d4e922d0a0e691f9238273323dd69343719b3e7db5c26e89c5f8f0f7d",
+      "at": "2026-12-28T11:08:38.794Z",
+      "similarity": 0.977,
+      "sceneSimilarityMin": 0.905,
+      "sceneSimilarityMinScene": 87,
+      "sceneCount": 107,
+      "tokenMisreads": [
+        {
+          "scene": 69,
+          "token": "6章",
+          "expected": "ロクショオ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 12810,
+        "heard": 12510
+      }
     }
   }
 }
