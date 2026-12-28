@@ -896,6 +896,21 @@
             "content/coconala/出品計画_技術士_2026-11.md"
           ],
           "probes": []
+        },
+        {
+          "id": "pc-start",
+          "stage": "学習開始",
+          "text": "申込から筆記・口頭までを通しで示す試験の全体像",
+          "why": "自社の動画は書き方と口頭に寄り、受験を考え始めた人の入口が無い",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "data/youtube/analytics/2026-12-25.json"
+          ],
+          "probes": []
         }
       ],
       "limits": [
@@ -1279,6 +1294,21 @@
           ],
           "evidence": [
             "docs/marketing/08a_YouTube競合分析_コンクリート技士・主任技士_2026-10.md"
+          ],
+          "probes": []
+        },
+        {
+          "id": "ce-start",
+          "stage": "学習開始",
+          "text": "受験資格・出題範囲・勉強の順番を通しで示す試験の全体像",
+          "why": "自社の動画は基礎と配合計算だけで、受験を考え始めた人の入口が無い",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "data/youtube/analytics/2026-12-25.json"
           ],
           "probes": []
         }
