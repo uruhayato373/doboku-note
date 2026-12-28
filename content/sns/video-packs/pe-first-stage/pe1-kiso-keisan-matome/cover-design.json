@@ -20,7 +20,14 @@
         "variant": "plan",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-first-stage/pe1-kiso-keisan-matome/work/cover-pop.aaf4f2e1.png",
+        "sha256": "aaf4f2e1a9b56524705dccce12f8603ce44dbb503dd1870cd73759c5d7409eb6",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "159537e0273a8f18f5a5ef20e7dc46230e770a54bb62ba74c802e8372e0b265e"
+      }
     }
   }
 }
