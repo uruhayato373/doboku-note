@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-saigai-satei",
+  "exam": "civil-construction-1",
+  "title": "災害復旧｜被災の翌日から査定まで（災害査定の流れと写真・設計書）",
+  "audience": "自治体で災害復旧を初めて担当する人と、災害のあと発注者が何をしているか知りたい建設会社の人",
+  "pain": "被災の直後に何を残し、どの順で設計書にまとめて査定に持っていけばよいか分からない",
+  "promise": "被災の翌日から査定を受けるまでに、何をどの順で記録し、どう設計書にまとめるかが分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/disaster-recovery-assessment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/early-confirmation-disaster-assessment/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/emergency-removal-before-photo-range/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/pre-existing-damage-vs-disaster-extent/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/disaster-damage-length-field-to-quantity-consistency/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/original-form-restoration-difficulty-reasons/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/assessment-revision-to-detailed-design-transfer/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/disaster-recovery-assessment/article.mdx",
+    "campaign": "owner-saigai-satei"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 32,
+    "titleCandidates": [
+      "災害復旧｜被災の翌日から査定まで（災害査定の流れと写真・設計書）",
+      "災害査定の流れ｜被災直後の写真から設計書・発注まで【災害復旧の実務】",
+      "災害復旧を初めて担当する人へ｜被災写真の撮り方と査定の準備"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "査定で説明できるかは、被災直後の記録で大きく変わる"
+      },
+      {
+        "at": "0:33",
+        "title": "全体の流れと国の負担の対象",
+        "body": "応急工事から成功認定までの流れと、対象の要件"
+      },
+      {
+        "at": "4:07",
+        "title": "最初の数日",
+        "body": "安全の確認、応急工事、手を付ける前の写真"
+      },
+      {
+        "at": "8:59",
+        "title": "どこまでが今回の災害か",
+        "body": "被災前の傷みとの区別と、被災の延長"
+      },
+      {
+        "at": "13:01",
+        "title": "箇所のまとめ方と原形復旧",
+        "body": "一箇所の数え方と、原形復旧の考え方"
+      },
+      {
+        "at": "17:24",
+        "title": "設計書をつくる",
+        "body": "現地の計測から数量、復旧の額まで同じ数でつなぐ"
+      },
+      {
+        "at": "21:02",
+        "title": "査定で説明する",
+        "body": "実地と机上の区分、早期確認の査定"
+      },
+      {
+        "at": "25:16",
+        "title": "査定のあと",
+        "body": "査定の修正の反映と、工事の発注"
+      },
+      {
+        "at": "28:53",
+        "title": "通しの確認と次の行動",
+        "body": "問いで振り返り、次の一歩を決める"
+      }
+    ],
+    "free": [
+      "手を付ける前に撮る順番",
+      "災害の範囲と一箇所の数え方",
+      "査定の受け方と査定後の写し方",
+      "四つの確認の問い"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "査定方針の解説と事務取扱要綱の版が更新されていないかを、元記事の更新で確かめる"
+    ]
+  }
+}

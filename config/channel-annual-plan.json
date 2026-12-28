@@ -4448,6 +4448,51 @@
       }
     },
     {
+      "id": "owner-practice-long-2027",
+      "exam": "civil-construction-1",
+      "format": "compilation",
+      "title": "発注者の実務を通しで話す長い講義（試行）",
+      "stance": "beyond-owner-eye",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-06"
+      },
+      "anchors": [
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-practice/construction-inspection-types/article.mdx",
+          "content/site/civil-practice/cost-and-design-change/article.mdx",
+          "content/site/civil-practice/cost-estimation-practice/article.mdx",
+          "content/site/civil-practice/disaster-recovery-assessment/article.mdx",
+          "content/site/civil-practice/as-built-management/article.mdx",
+          "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "発注者の目の短い動画（工事検査・設計変更・数量・監督員）は1つの論点だけ。始まりから終わりまで通す説明と、発注者の側での経験は扱っていない",
+      "reason": {
+        "reader": "発注者が何を見て、どの順で判断しているのか、通しで分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "検査・設計変更・積算・災害復旧・出来形・1年の仕事を、発注者の側で仕事をした経験を交えて順に話す",
+        "demand": "実務の記事は検索表示が 28 日で 22,349 回と資格別で 2 位。通しの長い動画の需要は未検証",
+        "evidence": [
+          "data/gsc/reports/2026-12-25.json",
+          "content/site/civil-practice/construction-inspection-types/article.mdx"
+        ],
+        "next": "最初の 1 本で平均視聴時間とサイトへの流入を見て、残りの順番を決める"
+      }
+    },
+    {
       "id": "c1-kiso-rikigaku-2027",
       "exam": "civil-construction-1",
       "format": "compilation",
@@ -5971,6 +6016,66 @@
       "priority": "P2",
       "note": "信頼を築く長尺（2026-12-27 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める",
       "publicationId": "civil-construction-1/owner-shinro-hikaku/youtube.longform"
+    },
+    {
+      "id": "y27-owner-practice-long-1",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-kensa-zenbu/youtube.longform",
+      "title": "工事検査の全部 中間・既済部分・完成で何を見るか",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-practice-long-2",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-henkou-seisan/youtube.longform",
+      "title": "設計変更 最初の協議から精算まで",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-practice-long-3",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-sekisan-nagare/youtube.longform",
+      "title": "数量から予定価格まで 積算の流れ",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-practice-long-4",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-saigai-satei/youtube.longform",
+      "title": "災害復旧 被災の翌日から査定まで",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P1",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-practice-long-5",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-shashin-dekigata/youtube.longform",
+      "title": "工事写真と出来形で手戻りになるところ",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-owner-practice-long-6",
+      "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-ichinen/youtube.longform",
+      "title": "自治体の土木担当の1年",
+      "action": "new",
+      "slot": "owner-practice-long-2027",
+      "priority": "P2",
+      "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
     }
   ]
 }

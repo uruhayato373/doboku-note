@@ -1,0 +1,1597 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0.0,
+      "end": 9.8,
+      "narration": "自治体の土木担当の机には、三つの年度が並びます。今年度の工事、来年度の予算、前年度の締め。忙しい理由はここです。",
+      "caption": "机の上に3つの年度が並ぶ",
+      "visual": {
+        "kind": "cover",
+        "heading": "自治体の土木担当の1年",
+        "items": [
+          "予算・発注・出水・検査"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "intro-goal",
+      "start": 9.8,
+      "end": 32.2,
+      "narration": "予算、発注、現場、災害、検査が一年のどこで重なるのかを、理由でつないで話します。土木の公務員を目指す人、配属されたばかりの人、役所の都合を知りたい建設会社の人に向けた内容です。章に分けたので、知りたい季節から聞き直せます。忙しくなる前に手を打つための話です。",
+      "caption": "どこで重なるかが分かると先回りできる",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で分かること",
+        "items": [
+          "何がいつ重なるか",
+          "理由でつながる流れ",
+          "先回りの準備"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "intro-speaker",
+      "start": 32.2,
+      "end": 53.9,
+      "narration": "運営者は発注者の側で、事務所の現場の仕事と、本庁の計画や予算の仕事の両方を経験してきました。制度の話は、法令や国の公開資料をもとにしたサイトの記事に沿い、自治体ごとに違う点はそのつど断ります。経験として話すところは、そのつど運営者の経験だと断ります。",
+      "caption": "発注者の側の経験と、公開資料",
+      "visual": {
+        "kind": "points",
+        "heading": "話し手と根拠",
+        "items": [
+          "現場と本庁の両方",
+          "法令と国の資料",
+          "自治体で違う点は断る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 53.9,
+      "end": 64.2,
+      "narration": "第1章は、一年の全体の地図です。細かい手続きに入る前に、年度の区切りと、季節ごとの仕事の並びを先に頭に置いておきます。",
+      "caption": "第1章 1年の全体の地図",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 1年の全体の地図",
+        "items": [
+          "3つの年度と月の並び"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c01-fiscal",
+      "start": 64.2,
+      "end": 88.9,
+      "narration": "地方公共団体の会計年度は、四月一日から翌年の三月三十一日までです。ただし、仕事はそこで切れません。お金の出し入れの整理は、翌年度の五月三十一日まで続き、決算の手続きはさらに後になります。三月に工事が終わっても、机の上の仕事は残るのです。四月の机には、前の年度の書類がまだ載っています。",
+      "caption": "年度は3月で切れても、仕事は切れない",
+      "visual": {
+        "kind": "points",
+        "heading": "会計年度の区切り",
+        "items": [
+          "4月1日から3月31日",
+          "出納閉鎖は5月31日",
+          "決算はその後"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 88.9,
+      "end": 109.1,
+      "narration": "秋の机を思い浮かべてください。今年度分は工事の監督と検査、来年度分は予算の要求と財政担当との調整、前年度分は決算の説明と監査や会計検査への備えです。小さな自治体ほど、同じ人が同じ週にこの三つを扱います。重なる作りだから忙しいのです。",
+      "caption": "今年度・来年度・前年度が同時に",
+      "visual": {
+        "kind": "sheet",
+        "heading": "秋の机に並ぶ3つの年度",
+        "sheetTitle": "秋の机の上",
+        "rows": [
+          {
+            "label": "今年度",
+            "value": "工事の監督と検査"
+          },
+          {
+            "label": "来年度",
+            "value": "予算の要求と調整"
+          },
+          {
+            "label": "前年度",
+            "value": "決算の説明と監査"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c01-spring",
+      "start": 109.1,
+      "end": 127.2,
+      "narration": "時期の目安を並べます。四月と五月は、新年度の発注と、前年度の支払いの整理。梅雨に入ると、出水期の備えと台風や豪雨への対応。夏から秋にかけて、前年度の決算の審査と、監査が加わります。まず、この三つを押さえます。",
+      "caption": "4〜5月は立ち上げと締めが背中合わせ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "春から夏の並び",
+        "sheetTitle": "時期の目安",
+        "rows": [
+          {
+            "label": "4・5月",
+            "value": "発注の開始と前年度の整理"
+          },
+          {
+            "label": "梅雨から",
+            "value": "出水期の備えと対応"
+          },
+          {
+            "label": "夏から",
+            "value": "決算と監査"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c01-winter",
+      "start": 127.2,
+      "end": 146.0,
+      "narration": "秋から冬は来年度の予算要求と査定、二月と三月は議決、完成検査、実績報告、繰越しが重なります。三月と四、五月は締めと立ち上げが背中合わせの山です。実際の日付は自分の団体の資料で確かめ、前の月に準備を移せないか考えます。",
+      "caption": "予算づくりと年度末の締めが続く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "秋から年度末の並び",
+        "sheetTitle": "時期の目安",
+        "rows": [
+          {
+            "label": "秋・冬",
+            "value": "来年度の予算要求と査定"
+          },
+          {
+            "label": "2・3月",
+            "value": "議決・検査・繰越し"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 146.0,
+      "end": 164.9,
+      "narration": "第2章は春です。引き継ぎの書類には、やることは並んでいても、それがいつ来て何と重なるのかは書かれていないことがあります。受け取ったら、締切を暦に書き出すところから始めます。異動した直後ほど、この書き出しが役に立ちます。",
+      "caption": "第2章 春の発注と引き継ぎ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 春の発注と引き継ぎ",
+        "items": [
+          "見通し・平準化・引き継ぎ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-dates",
+      "start": 164.9,
+      "end": 183.0,
+      "narration": "最初の週に確かめたいのは、予算編成の日程、川ごとの出水期と工事の扱い、議会の会期の三つです。さらに、工事の工期の終わりと国への実績報告の期限も書き足します。三月に締切が集まるようなら、発注の前倒しを考えます。",
+      "caption": "予算日程・出水期・議会の会期",
+      "visual": {
+        "kind": "sheet",
+        "heading": "最初の週に確かめる3つ",
+        "sheetTitle": "自分の自治体の日付",
+        "rows": [
+          {
+            "label": "予算",
+            "value": "方針から議決まで"
+          },
+          {
+            "label": "河川",
+            "value": "出水期と工事の扱い"
+          },
+          {
+            "label": "議会",
+            "value": "会期の予定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-forecast",
+      "start": 183.0,
+      "end": 203.0,
+      "narration": "地方公共団体の長は、毎年度の公共工事の発注の見通しを公表し、変われば改めます。名称、場所、期間、入札の時期などを示し、政令では十月一日を目途に見直します。小さな金額の工事は除かれます。受注者が人や機械を手配する材料になる情報です。",
+      "caption": "毎年度の公表は法律で決まっている",
+      "visual": {
+        "kind": "points",
+        "heading": "発注の見通しを公表する",
+        "items": [
+          "毎年度公表する",
+          "変われば直して公表",
+          "受注者の手配の材料"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-leveling",
+      "start": 203.0,
+      "end": 226.6,
+      "narration": "発注が年度の後半に偏ると、工期の終わりが三月に集まり、検査と繰越しが同じ時期に重なります。年度末の苦しさは、春の発注の組み方で決まる部分がある、ということです。発注の段取りを春に考える理由はここにあります。受注する会社にとっても、発注の時期は人や機械の手配に関わります。",
+      "caption": "後半に偏ると3月に集まる",
+      "visual": {
+        "kind": "points",
+        "heading": "発注の時期をならす",
+        "items": [
+          "年度後半に偏る",
+          "工期の終わりが3月",
+          "検査と繰越しが重なる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c02-bid",
+      "start": 226.6,
+      "end": 246.6,
+      "narration": "春は新年度の発注が始まります。入札の公告を読むときは、三つに分けます。誰が参加できる方式か。価格の上限と下限はどう決まるか。価格以外の点も加えて落札者を選ぶのか。建設会社の人も、この順で読むと、応札の前に確かめる点が整理できます。",
+      "caption": "方式・価格の幅・選ばれ方",
+      "visual": {
+        "kind": "points",
+        "heading": "入札の公告は3つに分けて読む",
+        "items": [
+          "競争の相手の決め方",
+          "価格の上限と下限",
+          "価格以外の点"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "sceneId": "c02-law",
+      "start": 246.6,
+      "end": 274.6,
+      "narration": "公共工事の品質確保の法律、いわゆる品確法は、発注者に年度をまたぐ工期の設定も求めています。使う道具は二つです。繰越明許費は、年度内に支出が終わらない経費を予算で認めて翌年度に回すもの。債務負担行為は、今年度の予算の金額を超える債務を契約で負えるように、前もって定めるものです。どちらを使うかは、財政担当と相談して決めます。",
+      "caption": "品確法は平準化を発注者の責務に",
+      "visual": {
+        "kind": "points",
+        "heading": "年度をまたぐ工期も使う",
+        "items": [
+          "計画的な発注",
+          "繰越明許費",
+          "債務負担行為"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c02-council",
+      "start": 274.6,
+      "end": 297.4,
+      "narration": "金額の大きい工事の契約は、議会の議決が必要です。政令の基準では、指定都市を除く市で一億五千万円以上、町村で五千万円以上です。実際の基準は条例で決まります。該当する工事は、議会の会期から逆算して入札の時期を決めます。予定価格を条例と照らして、議案になるかを見ます。",
+      "caption": "基準額は条例の別表で確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "議決が要る工事は逆算する",
+        "sheetTitle": "政令が示す基準（工事）",
+        "rows": [
+          {
+            "label": "市（指定都市を除く）",
+            "value": "1億5千万円以上"
+          },
+          {
+            "label": "町村",
+            "value": "5千万円以上"
+          },
+          {
+            "label": "実際",
+            "value": "団体の条例で確認"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c02-contract",
+      "start": 297.4,
+      "end": 316.5,
+      "narration": "契約した後も、職員は適正な履行と完了を確かめるために、監督か検査をします。造るのは受注者ですが、確かめる役目は発注者にあります。春の要点は、自分の団体の日付を暦に書き、見通しを公表して、発注の時期を年間に散らすことです。",
+      "caption": "適正な履行を確かめる仕事",
+      "visual": {
+        "kind": "points",
+        "heading": "契約の後は監督と検査",
+        "items": [
+          "監督で途中を確かめる",
+          "検査で完了を確かめる",
+          "出来た部分も確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 316.5,
+      "end": 326.4,
+      "narration": "第3章は、梅雨から秋の出水期です。川の水が増えやすいこの期間は、工事の組み方にも、役所の当番や巡視にも影響します。",
+      "caption": "第3章 出水期と災害への備え",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 出水期と災害への備え",
+        "items": [
+          "川の工事・点検・復旧"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-meaning",
+      "start": 326.4,
+      "end": 353.0,
+      "narration": "出水期は、梅雨だけを指す言葉ではありません。雪解けの増水や台風の時期も含み、川が増水しやすい期間として、管理者が地域や川ごとに定めます。同じ市の中でも、川によって扱いを確かめる必要があります。工事側が梅雨だけと思うと、台風や雪解けの備えが手薄になります。自分の現場がどの川にあるかを、まず地図で確かめます。",
+      "caption": "期間は川の管理者が定める",
+      "visual": {
+        "kind": "points",
+        "heading": "出水期は梅雨だけではない",
+        "items": [
+          "融雪の増水",
+          "梅雨",
+          "台風の時期"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-limit",
+      "start": 353.0,
+      "end": 373.8,
+      "narration": "国が管理する川では、出水期には原則として河川の工事を行わず、一部の工種は条件付きで施工できます。県や市の川は、期間も条件も管理者が定めます。発注の前に資料で確かめ、川の水をせき止める仮締切りは、撤去に何日かかるかを逆算して、工程を組みます。",
+      "caption": "国の扱いをそのまま当てはめない",
+      "visual": {
+        "kind": "points",
+        "heading": "国の川と、県や市の川",
+        "items": [
+          "国の川は原則工事なし",
+          "県や市は管理者が定める",
+          "撤去の日数を逆算"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-inspect",
+      "start": 373.8,
+      "end": 398.4,
+      "narration": "出水期に入る前には、施設の点検です。河川の管理者には巡視と点検が求められ、堤防や水門、樋門など対象の施設は年一回以上点検します。国の点検の要領では、出水期の前などに定期点検を行います。点検の結果は、出水前の手当てを決める材料です。準用河川を預かる市町村にも、参考になる要領があります。",
+      "caption": "堤防や水門は年1回以上の点検",
+      "visual": {
+        "kind": "points",
+        "heading": "出水期の前に済ませる点検",
+        "items": [
+          "巡視と点検",
+          "堤防や水門・樋門",
+          "出水期前に実施"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-weak",
+      "start": 398.4,
+      "end": 426.9,
+      "narration": "水防法では、市町村にも区域の水防を十分に果たす責任があります。堤防の弱いところは重要水防箇所という一覧にまとめられ、種類ごとに重要度が二段階で示されます。出水期に堤防を開削する工事や、本堤に影響する工事の箇所などは、これとは別に要注意区間になります。毎年見直されるので当年の版を確かめ、巡視で危険を見つければ管理者へ連絡します。",
+      "caption": "重要水防箇所を最新版で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "弱い場所を一覧で知る",
+        "items": [
+          "毎年見直される",
+          "弱点の種類",
+          "重要度AとB"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-info",
+      "start": 426.9,
+      "end": 456.2,
+      "narration": "洪水予報で出る情報の名前は、令和8年の五月下旬に改まりました。洪水予報を出す川の工事では、氾濫注意報のレベル2で退避の準備、氾濫警報のレベル3で資機材の撤去を終え、氾濫危険警報のレベル4で全員が退避する、が目安です。ほかの川は出る情報が違うので、着工前に管理者へ確かめ、基準を文書で決めます。警報が出てから始めるのでは遅い場合があります。",
+      "caption": "退避は早い段階の情報で始める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "洪水の情報と現場の対応",
+        "sheetTitle": "工事現場の目安（洪水予報河川）",
+        "rows": [
+          {
+            "label": "レベル2",
+            "value": "退避の準備"
+          },
+          {
+            "label": "レベル3",
+            "value": "機材撤去を完了"
+          },
+          {
+            "label": "レベル4",
+            "value": "全員が退避"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-upstream",
+      "start": 456.2,
+      "end": 478.8,
+      "narration": "現場の空が晴れていても、川の水位が上がることがあります。水位を左右するのは、上流の流域に降った雨だからです。上流にダムがある川では、放流の影響で時間がたってから水位が上がることもあります。上流の雨と放流の通知を合わせて見ます。空模様だけでなく、流域全体を見て判断します。",
+      "caption": "上流の雨とダムの放流にも注意",
+      "visual": {
+        "kind": "points",
+        "heading": "頭上の空だけを見ない",
+        "items": [
+          "上流の雨",
+          "水位の変化",
+          "ダムの放流の通知"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c03-disaster",
+      "start": 478.8,
+      "end": 503.1,
+      "narration": "台風や豪雨のあとは、まず巡視や危険箇所への対応といった管理の仕事が先に立ちます。その後、被災した施設を直す復旧という事業の仕事に移ります。国が費用の一部を負担する仕組みがあります。二つの仕事が、短い期間で入れ替わっていきます。誰が現場を見て、誰が記録するかを、先に決めておきます。",
+      "caption": "管理の仕事から復旧の事業へ",
+      "visual": {
+        "kind": "points",
+        "heading": "被災したら動きが切り替わる",
+        "items": [
+          "まず巡視と安全確保",
+          "被害を把握",
+          "復旧の事業へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-timeline",
+      "start": 503.1,
+      "end": 522.7,
+      "narration": "国の資料では、災害が終わってから十日以内に被害の報告を出し、国の査定は通常、被災後二か月以内に行われます。応急の工事は、査定を待たずに始められます。急ぐ時期と、記録を残す時期が重なります。日数の扱いは、県の担当にも確かめます。",
+      "caption": "急ぎながら記録を残す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "復旧の手続きの目安",
+        "sheetTitle": "国の資料の目安",
+        "rows": [
+          {
+            "label": "報告",
+            "value": "終息後10日以内"
+          },
+          {
+            "label": "査定",
+            "value": "通常は被災後2か月以内"
+          },
+          {
+            "label": "応急工事",
+            "value": "査定を待たず可"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-photo",
+      "start": 522.7,
+      "end": 546.1,
+      "narration": "査定の前に工事を始める場所では、被災の状況を示せるものが写真だけになる場合があります。重機を入れる前に撮っておくことが大切です。撮り直せない記録なので、迷ったら先に撮ります。撮った日時と場所も分かるようにしておきます。全景と近景の両方を撮ると、後で説明しやすくなります。",
+      "caption": "査定前の着工は写真が証拠になる",
+      "visual": {
+        "kind": "compare",
+        "heading": "写真は手を付ける前に",
+        "ngLabel": "後で撮る",
+        "okLabel": "着手の前に撮る",
+        "rows": [
+          {
+            "label": "被災の姿",
+            "ng": "もう残っていない",
+            "ok": "証拠として残る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-exp",
+      "start": 546.1,
+      "end": 567.8,
+      "narration": "運営者は発注者の側で、入って一年目に大きな災害を経験し、災害査定を担当しました。被災箇所の設計書を作り、復旧の額を出し、国の査定を受けて費用を確保しました。そのあと、多くの復旧工事を発注しました。制度の順番を知っていると、次の書類を早く準備できます。",
+      "caption": "設計書を作り、査定を受けて費用を確保",
+      "visual": {
+        "kind": "points",
+        "heading": "運営者が担当した災害査定",
+        "items": [
+          "被災箇所の設計書",
+          "復旧の額を出す",
+          "多くの工事を発注"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c03-after",
+      "start": 567.8,
+      "end": 587.6,
+      "narration": "ここから渡せる判断は、査定を終点にしないことです。費用が決まれば復旧工事の発注が続き、通常の仕事も止まりません。この章の要点は、川ごとの期間と条件を確かめ、撤去と退避の基準を先に決め、被災したら手を付ける前に写真を残すことです。",
+      "caption": "被災は発注の山も連れてくる",
+      "visual": {
+        "kind": "points",
+        "heading": "査定の先まで見て暦に入れる",
+        "items": [
+          "査定の準備",
+          "復旧工事の発注",
+          "通常の仕事は続く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 587.6,
+      "end": 598.0,
+      "narration": "第4章は、夏から秋にかけての決算と監査、会計検査です。前の年度に使ったお金と造ったものを、後から説明する仕事になります。",
+      "caption": "第4章 決算と会計検査",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 決算と会計検査",
+        "items": [
+          "前年度を説明する仕事"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c04-settle",
+      "start": 598.0,
+      "end": 626.0,
+      "narration": "会計管理者は、出納を閉じてから三か月以内に決算を、知事や市町村長に提出します。知事や市町村長はそれを監査委員の審査に付し、監査委員の意見を付けて、次の通常予算を審議する会議までに、議会の認定にかけます。土木の担当には、この説明の資料づくりが回ってきます。前の年度の担当が異動していることもあるので、資料の場所を確かめます。",
+      "caption": "出納閉鎖の後、3か月以内に提出",
+      "visual": {
+        "kind": "sheet",
+        "heading": "決算が議会に届くまで",
+        "sheetTitle": "決算の流れ",
+        "rows": [
+          {
+            "label": "会計管理者",
+            "value": "3か月以内に長へ"
+          },
+          {
+            "label": "監査委員",
+            "value": "決算を審査"
+          },
+          {
+            "label": "議会",
+            "value": "次の予算の会議までに認定に付す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c04-result",
+      "start": 626.0,
+      "end": 659.8,
+      "narration": "認定にかけるときは、主な施策の成果を説明する書類も出します。書き方は自治体の様式で決まります。土木なら、完成した延長や箇所のように数えられる成果を、予算の事業名とそろえて書くと、突き合わせやすくなります。これとは別に、監査委員は財務の事務を毎年度少なくとも一回監査します。聞かれた書類がどこにあるかを、すぐ答えられるようにしておきます。数字の元になった資料も、一緒にまとめておくと安心です。",
+      "caption": "予算の事業名と数えられる成果",
+      "visual": {
+        "kind": "points",
+        "heading": "成果を説明する書類",
+        "items": [
+          "主要な施策の成果",
+          "予算と同じ事業名",
+          "数えて確かめられる形"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c04-boa",
+      "start": 659.8,
+      "end": 687.8,
+      "narration": "国の補助を受けた事業には、会計検査院の検査も入ります。国が直接または間接に補助金を出している会計は、検査院が必要と認めれば検査できます。国の補助を使って地方公共団体が発注する工事も、その範囲に入ります。自分の事業に国費が入るかを、最初に確かめておきます。受注した会社が残した記録も、発注者が説明するときの裏付けになります。",
+      "caption": "補助が入る事業は検査の対象になる",
+      "visual": {
+        "kind": "points",
+        "heading": "会計検査院の検査",
+        "items": [
+          "国の補助や交付金",
+          "国の補助を使う自治体の工事も",
+          "受注者の記録も裏付けになる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c04-two",
+      "start": 687.8,
+      "end": 710.4,
+      "narration": "検査には二つの形があります。書面の検査は、契約書や請求書などの書類を提出して確かめます。実地の検査は、会計検査院の職員が現場に来て、帳簿を確認し、担当者に質問し、工事の出来栄えも見ます。求められれば応じる義務があります。現場に質問が来ることも想定しておきます。",
+      "caption": "書類を出す検査と、現地を見る検査",
+      "visual": {
+        "kind": "points",
+        "heading": "検査の2つの形",
+        "items": [
+          "書面：書類を出して確認",
+          "実地：現場で帳簿と出来栄え",
+          "求められれば応じる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c04-view",
+      "start": 710.4,
+      "end": 729.2,
+      "narration": "検査は、表示が正確か、法令や予算どおりかだけを見るのではありません。費用が過大でないか、同じ費用でもっと成果が出せなかったか、そして目的を果たしているかまで見られます。工事の出来栄えは、記録と現地の両方で説明します。",
+      "caption": "正しさだけでなく、むだと効果も",
+      "visual": {
+        "kind": "points",
+        "heading": "何を基準に見られるか",
+        "items": [
+          "正しい表示と法令",
+          "経済性と効率性",
+          "目的を果たせたか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c04-timing",
+      "start": 729.2,
+      "end": 749.4,
+      "narration": "いつ、どの事業が選ばれるかは、こちらからは読めません。そのため、書類はいつでも説明できる状態にしておきます。社会資本の交付金の帳簿は、交付期間が終わった後、五年間の保存が定められています。検査の直前にまとめて作ろうとしないことです。",
+      "caption": "いつでも説明できる状態にする",
+      "visual": {
+        "kind": "points",
+        "heading": "いつ来るかは読めない",
+        "items": [
+          "時期と事業は読めない",
+          "帳簿を保存する",
+          "説明の根拠を残す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c04-records",
+      "start": 749.4,
+      "end": 774.6,
+      "narration": "発注者が残したいのは、入札と契約の経緯、変更の協議の記録、設計の数量や単価の根拠、そして監督と段階確認の記録です。検査の場で問われるのは、後で作った説明ではなく、その場で残した事実です。誰が何をいつ残すかも、施工の前に決めておきます。受注者の側には、出来形の写真や品質の記録が求められます。",
+      "caption": "後から作る説明は通りにくい",
+      "visual": {
+        "kind": "sheet",
+        "heading": "発注者が残す記録",
+        "sheetTitle": "揃えておく書類",
+        "rows": [
+          {
+            "label": "契約",
+            "value": "入札の経緯と変更の協議"
+          },
+          {
+            "label": "設計",
+            "value": "数量と単価の根拠"
+          },
+          {
+            "label": "監督",
+            "value": "段階確認と打合せ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c04-case",
+      "start": 774.6,
+      "end": 794.9,
+      "narration": "令和4年度の決算検査報告には、概算の数量で設計した仮設が実際は大幅に少なくて済んだのに、設計を変えず割高になった事例があります。要点は、成果を数で示し、根拠を残し、条件が変わったら変更の手続きをすること。備えは日々の記録で作られます。",
+      "caption": "数量が変わったら設計変更を検討",
+      "visual": {
+        "kind": "points",
+        "heading": "公表されている指摘の例",
+        "items": [
+          "概算の数量で設計",
+          "実際は大きく減った",
+          "変更せず割高に"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 794.9,
+      "end": 809.5,
+      "narration": "第5章は、秋から冬の予算づくりです。要求の締切は、事業の中身が固まるのを待ってくれません。要望と点検の結果を、早めに整理します。予算の話は、現場の話とつながっています。",
+      "caption": "第5章 来年度の予算をつくる",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 来年度の予算をつくる",
+        "items": [
+          "要望・財源・日程"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c05-schedule-example",
+      "start": 809.5,
+      "end": 836.8,
+      "narration": "例として、ある政令指定都市が公表している流れです。十月に方針と各局の要求、十一月から十二月に財政の調整、一月に市長の査定、二月に予算案の公表、そして三月までに議会の議決です。自分の団体の日程は公開資料で確かめます。自分の日程を知れば、資料を用意し始める月が決まります。秋の現場が忙しい人ほど、早めの準備が効きます。",
+      "caption": "公表されている日程の例",
+      "visual": {
+        "kind": "sheet",
+        "heading": "予算編成の日程の例",
+        "sheetTitle": "時期の例",
+        "rows": [
+          {
+            "label": "10月",
+            "value": "方針と各局の要求"
+          },
+          {
+            "label": "11・12月",
+            "value": "財政の調整"
+          },
+          {
+            "label": "1月",
+            "value": "市長への報告と査定"
+          },
+          {
+            "label": "2・3月",
+            "value": "公表と議会の議決"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c05-deadline",
+      "start": 836.8,
+      "end": 858.5,
+      "narration": "予算は知事や市町村長がまとめ、年度が始まる前に議会の議決を受けます。議会への提出は、遅くとも、都道府県と指定都市が年度開始の三十日前、その他の市と町村が二十日前です。担当課の要求は、そこから逆算して動きます。締切より前の準備が、担当の余裕を決めます。",
+      "caption": "年度が始まる前に議決を受ける",
+      "visual": {
+        "kind": "points",
+        "heading": "議会への提出には期限がある",
+        "items": [
+          "長が予算を調製",
+          "市と町村は20日前",
+          "都道府県と指定都市は30日前"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c05-request",
+      "start": 858.5,
+      "end": 882.5,
+      "narration": "地元の要望は、受け付けた時点では事業ではありません。誰の施設か、何で対応するか、財源、年度の順に振り分けます。市の道か県の道かを台帳で確かめ、市の施設でなければ管理者へ引き継ぎ、そのことを要望した人に返すところまでが窓口の仕事です。約束してから国道だと分かる手戻りを防げます。",
+      "caption": "4つに振り分けてから予算に載せる",
+      "visual": {
+        "kind": "points",
+        "heading": "要望は受け付けても事業ではない",
+        "items": [
+          "誰の施設か",
+          "何で対応するか",
+          "財源とどの年度"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c05-maint",
+      "start": 882.5,
+      "end": 904.4,
+      "narration": "市の施設と分かったら、現地を見ます。穴や側溝の土砂のような局部的な不具合は、維持修繕の中で対応します。幅や線形を変える必要があるものは、事業化を検討します。危険が迫っていれば、順番を待たせません。要望書に載ったからといって、すぐ新しい事業にはしません。",
+      "caption": "構造を変えるなら事業化を検討",
+      "visual": {
+        "kind": "points",
+        "heading": "維持修繕か事業化か",
+        "items": [
+          "局部の不具合は維持修繕",
+          "幅や線形の変更は事業化",
+          "危険は順番を待たせない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c05-rank",
+      "start": 904.4,
+      "end": 926.8,
+      "narration": "構造を変える要望は一度に実施できないので、危険性や緊急性、効果で順位を付け、現地で見たことを写真と一言で残します。土地の提供が要るなら、地権者の意向と境界も早く見立てます。見送った理由も後から説明できるようにしておきます。要望した人に伝える理由にもなります。",
+      "caption": "見送った理由も後で説明できる形に",
+      "visual": {
+        "kind": "points",
+        "heading": "順位を付けて理由を残す",
+        "items": [
+          "危険性と緊急性",
+          "効果と重要度",
+          "確認した内容を記録"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c05-grant",
+      "start": 926.8,
+      "end": 954.2,
+      "narration": "社会資本整備総合交付金は、事業を計画に載せて使います。市町村は社会資本総合整備計画を国に出し、毎年度交付を申請し、期間の終わりに評価します。交付が決まる前は、補助の対象になる可能性がある、という言い方にとどめます。要望者に着工の年度を伝えるのは、予算の議決と、国の交付決定を待ってからです。計画の期間は、おおむね三年から五年です。",
+      "caption": "補助が付く前提で約束しない",
+      "visual": {
+        "kind": "points",
+        "heading": "交付金は計画に載せて使う",
+        "items": [
+          "整備計画を提出",
+          "毎年度の交付申請",
+          "終了時に評価"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c05-supplement",
+      "start": 954.2,
+      "end": 972.3,
+      "narration": "予算は、成立した後も動くことがあります。国の交付の決定が見込みとずれたとき、繰越しの定めを置くとき、国の補正予算に対応するときなどは、補正予算で整えます。通知の時期を見ながら、議会の予定と合わせて準備します。",
+      "caption": "補正予算で整える場面を知っておく",
+      "visual": {
+        "kind": "points",
+        "heading": "予算は成立後も動く",
+        "items": [
+          "交付の決定が見込みとずれる",
+          "繰越しの定めを置く",
+          "国の補正への対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c05-bond",
+      "start": 972.3,
+      "end": 997.0,
+      "narration": "国の補助を引いた市の負担分は、主に一般財源か地方債で賄います。道路や河川などの建設事業費は、地方債を使える場合があります。日常の維持の経費は、地方財政法の建設事業費の条文には書かれていないので、地方債を担当する人に確かめます。地方債を起こすには、総務大臣か知事との協議が原則必要です。",
+      "caption": "建設事業費は地方債を使える場合がある",
+      "visual": {
+        "kind": "points",
+        "heading": "市の負担分の財源",
+        "items": [
+          "一般財源",
+          "地方債",
+          "起債担当に確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c05-match",
+      "start": 997.0,
+      "end": 1021.3,
+      "narration": "財政担当には、事業が必要な理由、財源の見込み、用地交渉が年度内に終わらないといった事情をそろえて早く相談します。予算づくりの要点は、振り分けて、順位の理由を残し、財源と年度を見通して要求し、成立後に理由を添えて要望者へ返すことです。共有が遅れるほど、選べる手立ては減っていきます。",
+      "caption": "根拠と見通しをそろえて相談",
+      "visual": {
+        "kind": "points",
+        "heading": "財政担当へ持っていく内容",
+        "items": [
+          "事業の必要性",
+          "財源の見込み",
+          "年度をまたぐ事情"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1021.3,
+      "end": 1037.8,
+      "narration": "第6章は冬です。雪の降る地域では除雪の仕事が加わりますが、雪の降らない地域には当てはまりません。どの地域でも共通するのは、年度末へ向けた工程の確認です。ここは現場と机の両方を見直す時期です。",
+      "caption": "第6章 冬の仕事と年度末の工程",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 冬の仕事と年度末の工程",
+        "items": [
+          "除雪の当番と工程管理"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c06-snow",
+      "start": 1037.8,
+      "end": 1058.0,
+      "narration": "運営者は発注者の側で、冬の除雪の仕事があり、夜間の待機と、除雪車に同乗する経験をしました。除雪の有無や進め方は、地域によって大きく違います。雪の無い自治体では、この部分は読み替えてください。当番の形は、自分の団体の定めで確かめます。",
+      "caption": "除雪の有無と進め方は地域で違う",
+      "visual": {
+        "kind": "points",
+        "heading": "除雪のある地域では",
+        "items": [
+          "夜間の待機",
+          "除雪車への同乗",
+          "地域で大きく違う"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c06-snow-plan",
+      "start": 1058.0,
+      "end": 1077.5,
+      "narration": "除雪の当番がある人への提案です。当番の時期を暦に書き、予算の締切や工事の節目と重ねて見ます。重なる週は、書類を前もって仕上げ、急に席を外したときに引き継げる人を決めておくと安心です。予定が崩れる前提で、余白を置く考え方です。",
+      "caption": "急な対応を見込んで締切を前に寄せる",
+      "visual": {
+        "kind": "points",
+        "heading": "当番を暦に書いて締切と重ねる",
+        "items": [
+          "当番の予定",
+          "年度末の締切",
+          "代わりの担当"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c06-status",
+      "start": 1077.5,
+      "end": 1102.9,
+      "narration": "冬に入ったら工事を一つずつ確かめます。進みは予定どおりか、変更の協議は残っていないか、検査はいつ入れられるか。現場の条件が設計と違えば、設計図書や代金、工期を適切に変えるのが発注者の責務です。三月に間に合わないものを、この段階で見つけます。受注者と打合せをして、残りの工程を一緒に確認します。",
+      "caption": "3月に間に合うかを先に見る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "冬に洗い出す工事の状態",
+        "sheetTitle": "工事ごとの確認",
+        "rows": [
+          {
+            "label": "進み",
+            "value": "予定との差"
+          },
+          {
+            "label": "変更",
+            "value": "協議が残るか"
+          },
+          {
+            "label": "完成",
+            "value": "検査の時期"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c06-early",
+      "start": 1102.9,
+      "end": 1127.9,
+      "narration": "繰越明許費は議会の議決を伴う予算で定めるので、終わらない見込みが立った時点で財政担当に相談します。冬の要点は、除雪があれば当番を暦に入れ、どの地域でも工事の状態を早く確かめて、三月に終わらないものは、議会の日程に遅れないよう、財政担当と整理することです。早めに伝えれば、まわりも準備できます。",
+      "caption": "議決が要るので相談の時期が大事",
+      "visual": {
+        "kind": "points",
+        "heading": "繰越しの見込みは早く共有",
+        "items": [
+          "見込みが立った時点",
+          "財政担当へ相談",
+          "議会の予定に合わせる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 1127.9,
+      "end": 1140.8,
+      "narration": "第7章は年度末です。完成の検査、支払い、国への実績報告、繰越しの判断が、同じ月に重なりやすい時期になります。どれも、後ろに次の手続きが続いています。",
+      "caption": "第7章 年度末の検査と繰越し",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 年度末の検査と繰越し",
+        "items": [
+          "検査・支払・繰越し"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c07-inspect",
+      "start": 1140.8,
+      "end": 1166.0,
+      "narration": "国の標準的な請負契約の約款では、完成の通知を受けてから十四日以内に検査し、合格後の請求から四十日以内に支払います。自治体の工事では、まず自分の団体の契約書と財務規則で日数を確かめます。日数から逆算すれば、完成の遅れが支払いに響く月が分かります。検査の担当者の予定も、早めに押さえておきます。",
+      "caption": "完成通知の後、14日以内に検査",
+      "visual": {
+        "kind": "sheet",
+        "heading": "国の標準約款の日数",
+        "sheetTitle": "国の標準約款の例",
+        "rows": [
+          {
+            "label": "完成検査",
+            "value": "通知から14日以内"
+          },
+          {
+            "label": "完成払",
+            "value": "請求から40日以内"
+          },
+          {
+            "label": "部分払",
+            "value": "確認後の請求から14日以内"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c07-report",
+      "start": 1166.0,
+      "end": 1184.6,
+      "narration": "補助事業は、完了したときに、成果を書いた実績報告書を提出します。国の会計年度が終わったときも同様です。報告は完了の後なので、完成検査の予定が後ろへ延びると、書類の準備も詰まります。検査の日を先に決めておく理由です。",
+      "caption": "検査が後ろへずれると報告も遅れる",
+      "visual": {
+        "kind": "points",
+        "heading": "補助事業は実績報告を出す",
+        "items": [
+          "事業の完了後に提出",
+          "国の年度が終わる時も",
+          "検査の日を先に組む"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c07-two-kinds",
+      "start": 1184.6,
+      "end": 1213.6,
+      "narration": "繰越しには二つあります。繰越明許費は、終わらない見込みを予算であらかじめ認めておくものです。事故繰越しは、年度内に支出の約束をしたのに、避けがたい事故で支払いが終わらなかった例外で、繰越明許費を予算に入れそこねたときの救済ではありません。遅れが読めるなら、繰越明許費の相談を早く始めます。どちらに当たるかは、財政担当の判断を仰ぎます。",
+      "caption": "前もって定めるか、事故で繰り越すか",
+      "visual": {
+        "kind": "points",
+        "heading": "2つの繰越しの違い",
+        "items": [
+          "繰越明許費：予算で定める",
+          "事故繰越し：避けがたい事故",
+          "繰越明許費の代わりではない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/budget-and-funding-sources/article.mdx"
+    },
+    {
+      "sceneId": "c07-split",
+      "start": 1213.6,
+      "end": 1241.4,
+      "narration": "繰り越す工事は支払いを年度で分けます。翌年度に引き渡せば完成払は翌年度の支出ですが、前払金と部分払の扱いは条文だけでは決まらないので団体の運用を確かめます。工期を延ばしたら、前払金の保証事業会社への通知も忘れないようにします。支払いを前年度と繰越しに分けた表を作るなら、決められない欄は空けたまま、確かめる先を書きます。",
+      "caption": "完成払は履行のあった日の年度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "支払いを年度で分ける",
+        "sheetTitle": "繰越しの工事の区分",
+        "rows": [
+          {
+            "label": "前払金",
+            "value": "前年度の扱いを確認"
+          },
+          {
+            "label": "部分払",
+            "value": "団体の運用を確認"
+          },
+          {
+            "label": "完成払",
+            "value": "引渡しの年度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c07-calc",
+      "start": 1241.4,
+      "end": 1261.0,
+      "narration": "繰越しをしたら、翌年度の五月三十一日までに繰越計算書を作り、次の会議で議会に報告します。前年度の出納も同じ五月三十一日で閉じます。前年度の支出として払うものは、この日までに払い終えます。日付が同じなので、まとめて暦に入れます。",
+      "caption": "翌年度の5月31日が節目",
+      "visual": {
+        "kind": "points",
+        "heading": "繰越計算書と出納閉鎖",
+        "items": [
+          "繰越計算書を調製",
+          "次の会議で議会に報告",
+          "出納閉鎖も5月末"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c07-grant",
+      "start": 1261.0,
+      "end": 1281.0,
+      "narration": "社会資本の交付金を充てた事業で、繰越しに伴って完了の予定日が変わるときは、国への報告が必要で、繰越計算書の写しを添えます。ほかの補助事業や団体の内部の規程は、それぞれの定めを確かめます。団体の内部の報告の締切も、合わせて調べます。",
+      "caption": "繰越しを伴う変更は国へ報告",
+      "visual": {
+        "kind": "points",
+        "heading": "交付金の完了予定も報告",
+        "items": [
+          "完了予定期日の変更",
+          "繰越計算書の写し",
+          "他の補助は各要領"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c07-case",
+      "start": 1281.0,
+      "end": 1303.4,
+      "narration": "会計検査の報告には、年度内に終わっていて繰り越す理由が無いのに、国の予算を繰り越した補助事業が、不当とされた事例があります。契約書の工期の欄も、実際の工程どおりに書きます。年度末の要点は、検査の日を先に取り、支払いの年度を確かめ、繰り越す理由があるかを日付と工程で確かめて、書類と報告までつなげることです。",
+      "caption": "終わった事業は繰り越せない",
+      "visual": {
+        "kind": "points",
+        "heading": "繰越しには事由が要る",
+        "items": [
+          "終わるかを日付で判断",
+          "工期の欄は実際どおり",
+          "事由を記録する"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/carryover-works-prior-and-current-year-split/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1303.4,
+      "end": 1318.2,
+      "narration": "第8章は、季節の山が無い仕事です。施設を使える状態に保つ仕事、申請を審査する仕事、地元に説明する仕事は、一年中続きます。予定表の空いた所ではなく、先に時間を取る仕事です。",
+      "caption": "第8章 一年を通して続く仕事",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 一年を通して続く仕事",
+        "items": [
+          "維持管理・審査・説明"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c08-cycle",
+      "start": 1318.2,
+      "end": 1337.7,
+      "narration": "自治体の土木の仕事は、管理と事業の二つで見渡せます。事業で造った施設は、使い始めると管理の対象になります。点検で傷みが見つかれば、修繕の事業として、また予算の要求に戻ってきます。だから一年の仕事は、直線ではなく輪になります。",
+      "caption": "造った施設は預かる仕事になる",
+      "visual": {
+        "kind": "points",
+        "heading": "管理と事業は回っている",
+        "items": [
+          "事業で造る",
+          "供用して管理",
+          "点検が次の予算へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c08-road",
+      "start": 1337.7,
+      "end": 1363.1,
+      "narration": "道路の橋やトンネルは、近づいて目で見る点検を五年に一回行うのが基本で、数が多い市町村は年度ごとに割り振ります。早期の措置が必要と診断された橋は、次の点検までに対応すべきとされます。診断の結果は修繕の計画と秋の予算要求の材料です。予算の要求に間に合うように、結果をまとめる時期を決めておきます。",
+      "caption": "5年に1回を基本に近接して確認",
+      "visual": {
+        "kind": "points",
+        "heading": "橋やトンネルの点検",
+        "items": [
+          "近づいて目で確認",
+          "5年に1回が基本",
+          "年度に割り振る"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c08-permit",
+      "start": 1363.1,
+      "end": 1384.6,
+      "narration": "道路に電柱や水道管を置くには、道路の管理者の許可が要ります。川の区域の土地や工作物にも、許可の制度があります。条件に違反すれば、取消しや原状回復を命じる場面もあり、審査する側が監督もします。申請の様式や審査の基準は、自治体の規則や要綱で確かめます。",
+      "caption": "審査する側が監督する側でもある",
+      "visual": {
+        "kind": "points",
+        "heading": "占用などの許可の審査",
+        "items": [
+          "道路の占用",
+          "河川の許可",
+          "条件違反への対応"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c08-exp-dev",
+      "start": 1384.6,
+      "end": 1399.9,
+      "narration": "運営者は発注者の側で、占用の許可や開発行為の審査も担当しました。早さと費用を重んじる申請者に、下流の浸水や土砂の流出を防ぐ調整池や沈砂池を求め、段階に分けた施工を指導しました。",
+      "caption": "下流の水と土砂を守る条件を求める",
+      "visual": {
+        "kind": "points",
+        "heading": "開発の審査で見たもの",
+        "items": [
+          "下流の浸水",
+          "土砂の流出",
+          "調整池や沈砂池"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c08-judge",
+      "start": 1399.9,
+      "end": 1420.6,
+      "narration": "この経験から使える判断は、申請の敷地の中だけで考えないことです。雨が降ったら水と土がどこへ行くか、下流に誰が住んでいるかを確かめます。建設会社の人は、条件の理由を聞くと対策が立てやすくなります。下流の人の立場から、一度眺めてみてください。",
+      "caption": "申請者と周辺の両方を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "審査は下流の人の目で",
+        "items": [
+          "誰に影響が出るか",
+          "工事中の水の流れ",
+          "段階的な進め方"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/municipal-civil-engineer-work/article.mdx"
+    },
+    {
+      "sceneId": "c08-exp-explain",
+      "start": 1420.6,
+      "end": 1443.2,
+      "narration": "地元への説明についても話します。運営者は、着工の前に沿線の自治会へ、工事の内容と車が通る道と連絡先を説明しました。説明会は住民が来やすい夕方に地域の公民館で月一回開き、お知らせも月一回出しました。工事をする側の会社にとっても、苦情の窓口が分かることは大切です。",
+      "caption": "工事の内容・車の道・連絡先を伝える",
+      "visual": {
+        "kind": "points",
+        "heading": "着工の前の地元への説明",
+        "items": [
+          "住民が来やすい夕方",
+          "公民館で月1回",
+          "お知らせも月1回"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c08-reach",
+      "start": 1443.2,
+      "end": 1463.2,
+      "narration": "ここから使える考え方は、説明は内容だけでなく、届く形で決まるということです。住む人が来られる時間と場所を選び、来られない人には紙でも知らせ、困ったときの連絡先を分かるようにしておきます。伝えたという事実より、届いたかを気にします。",
+      "caption": "相手の時間と場所に合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "届く形を先に考える",
+        "items": [
+          "来られる時間",
+          "近い場所",
+          "紙でも知らせる"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c08-docs",
+      "start": 1463.2,
+      "end": 1486.5,
+      "narration": "資料を書く前に、三つを決めます。誰に出すか。議決、報告、意見を聴くなど、何を求めるのか。そして公表してよい範囲です。地権者の氏名は資料に載せません。交渉中の価格のように出せない情報は、配る資料の本体に混ぜず、別に分けます。この三つが決まれば、載せる項目はほぼ絞れます。",
+      "caption": "出す相手・求めること・公表の範囲",
+      "visual": {
+        "kind": "sheet",
+        "heading": "説明資料で先に決める3つ",
+        "sheetTitle": "資料の準備",
+        "rows": [
+          {
+            "label": "相手",
+            "value": "議会か住民か公表か"
+          },
+          {
+            "label": "求めること",
+            "value": "議決・報告・意見聴取"
+          },
+          {
+            "label": "範囲",
+            "value": "出せない情報は別紙"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c08-data",
+      "start": 1486.5,
+      "end": 1507.0,
+      "narration": "議会と住民の資料で延長や金額や工期が食い違わないよう、元の一覧を一枚作り、聴いた意見には反映の有無と理由を返します。通年の要点は、点検を年度に割り、審査は下流の影響まで見て、説明は届く形で返し、季節の山と重なる週を先に確かめることです。",
+      "caption": "資料ごとに食い違わないように",
+      "visual": {
+        "kind": "points",
+        "heading": "数字の元は1枚にまとめる",
+        "items": [
+          "事業の諸元表",
+          "直すときは元から",
+          "意見への対応も返す"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1507.0,
+      "end": 1521.3,
+      "narration": "第9章は、重なる仕事を一人で抱えないための工夫です。仕組みで分けるものと、自分の習慣で備えるものの二つを話します。どちらも、忙しい時期が来る前に始めるのがこつです。",
+      "caption": "第9章 一人で抱えない工夫",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 一人で抱えない工夫",
+        "items": [
+          "記録・分担・相談"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c09-reflect",
+      "start": 1521.3,
+      "end": 1542.6,
+      "narration": "運営者の反省を二つ話します。複数の工事を一人で抱え込み、後輩を育てることまで手が回りませんでした。もう一つは、工夫の前と後を比べられる記録を残さず、工期や費用への効果を数字で示せなかったことです。同じことを繰り返さないための工夫を、次に並べます。",
+      "caption": "抱え込みと、比べる記録の不足",
+      "visual": {
+        "kind": "points",
+        "heading": "運営者の反省",
+        "items": [
+          "一人で抱え込んだ",
+          "後輩の育成が後回し",
+          "効果を数字にできなかった"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c09-share",
+      "start": 1542.6,
+      "end": 1567.6,
+      "narration": "これは架空の例です。発注の準備は担当者と後輩が二人で持ち、検査の日程は課の全員が見える表に置き、打合せの記録はその直後に残します。一人が休んでも、次の人がどこからでも続けられる形にします。誰かが抱え込んでいないかも、表を見れば気づけます。分担を決める打合せは、忙しくなる前の月に開きます。",
+      "caption": "誰が、いつまでに、何を残すか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仮の例：分け方の表",
+        "sheetTitle": "架空の分担の例",
+        "rows": [
+          {
+            "label": "発注",
+            "value": "担当Aと後輩B"
+          },
+          {
+            "label": "検査",
+            "value": "日程を課で共有"
+          },
+          {
+            "label": "記録",
+            "value": "打合せの直後に"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c09-compare-record",
+      "start": 1567.6,
+      "end": 1587.8,
+      "narration": "対策の効果を説明したいなら、始める前の状態も記録します。終わった後に思い出して書くと、感想になりがちです。何を測るかを先に一つ決め、同じ方法で前と後を残すと、次の予算の説明にも使えます。小さな数字でも、条件をそろえて残せば使えます。",
+      "caption": "対策の前の状態も残す",
+      "visual": {
+        "kind": "compare",
+        "heading": "記録は後で比べられる形に",
+        "ngLabel": "後から思い出す",
+        "okLabel": "始める前に記録",
+        "rows": [
+          {
+            "label": "効果の説明",
+            "ng": "感想だけになる",
+            "ok": "前後を比べられる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c09-exp-habit",
+      "start": 1587.8,
+      "end": 1608.8,
+      "narration": "運営者は発注者の側で、最初の教育係から、事実を確認し、勉強し、手帳に記録し、自分で考えて進めるやり方を厳しく教わりました。これが仕事の土台になりました。新しい担当でも、今日から始められる型です。重なる仕事の中でも、事実の確認が起点になります。",
+      "caption": "事実を確認し、記録し、考えて進める",
+      "visual": {
+        "kind": "points",
+        "heading": "最初に教わった仕事の型",
+        "items": [
+          "事実を確認する",
+          "勉強して手帳に記録",
+          "自分で考えて進める"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c09-ask",
+      "start": 1608.8,
+      "end": 1629.1,
+      "narration": "迷う内容には相談先があります。財源は財政の担当や地方債の担当。開示してよい情報は、情報公開や個人情報の担当。公表の様式や時期は、入札契約の担当です。一人で調べ尽くす前に、早めに聞きます。相談した内容と回答は、日付を入れて書き留めます。",
+      "caption": "抱える前に担当課へ聞く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "迷ったときの相談先",
+        "sheetTitle": "相談する相手の例",
+        "rows": [
+          {
+            "label": "財源",
+            "value": "財政と起債の担当"
+          },
+          {
+            "label": "情報",
+            "value": "情報公開や個人情報の担当"
+          },
+          {
+            "label": "契約",
+            "value": "入札契約の担当"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/explaining-to-residents-and-council/article.mdx"
+    },
+    {
+      "sceneId": "c09-handover",
+      "start": 1629.1,
+      "end": 1653.6,
+      "narration": "異動で次の人がゼロから始めないように、締切を入れた暦、判断の根拠、まだ決まっていない問いを残します。引き継ぎの書類は、異動が決まる前から少しずつ書き足します。この章の要点は、分担を見える形にし、比べられる記録を残し、迷ったら早く聞くことです。最後に、一年の流れを問いで振り返ります。",
+      "caption": "暦・根拠・残った問いを残す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の人に渡せる形にする",
+        "items": [
+          "締切を入れた暦",
+          "判断の根拠",
+          "未解決の問い"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c10-title",
+      "start": 1653.6,
+      "end": 1662.1,
+      "narration": "第10章は、通しの確認です。問いを聞いたら、いったん止めて、答えを考えてから続きを聞いてください。",
+      "caption": "第10章 通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "第10章 通しの確認",
+        "items": [
+          "5つの問い"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c10-q1",
+      "start": 1662.1,
+      "end": 1678.1,
+      "narration": "一つ目の問いです。秋の机の上に並ぶ、三つの年度の仕事を言えますか。少し考えてください。答えは、今年度の工事、来年度の予算要求、前年度の決算と監査です。言えたら、地図は頭に入っています。",
+      "caption": "3つの年度を言えるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1 秋の机に何があるか",
+        "items": [
+          "今年度は何か",
+          "来年度は何か",
+          "前年度は何か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c10-q2",
+      "start": 1678.1,
+      "end": 1693.7,
+      "narration": "二つ目です。三月の混雑を和らげるために、春にできることは何でしょうか。考えてみてください。発注の見通しを出し、時期を年間に散らし、年度をまたぐ工期の仕組みを早めに検討することです。",
+      "caption": "春の発注で何をするか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2 3月の山を和らげるには",
+        "items": [
+          "いつ公表するか",
+          "時期はどう置くか",
+          "工期はどうするか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c10-q3",
+      "start": 1693.7,
+      "end": 1715.4,
+      "narration": "三つ目です。出水期の前に何を確かめますか。少し考えてください。答えは、川ごとの期間と条件、施設の点検と重要水防箇所、そして撤去と退避の基準です。どれも、増水してから確かめたり決めたりしていては間に合いません。答えに詰まったら、第3章に戻ってください。",
+      "caption": "期間の確認と基準の準備",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3 出水期の前に何をするか",
+        "items": [
+          "何の期間か",
+          "何を見るか",
+          "何の基準か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/flood-season-river-work/article.mdx"
+    },
+    {
+      "sceneId": "c10-q4",
+      "start": 1715.4,
+      "end": 1730.5,
+      "narration": "四つ目です。会計検査への備えで、いちばん土台になるものは何でしょうか。考えてください。日々の記録です。数量や単価の根拠、監督の確認、変更の協議が、その場で残っていることです。",
+      "caption": "根拠を日々残す",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4 検査への備えは何か",
+        "items": [
+          "何の根拠か",
+          "何の記録か",
+          "何の経過か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/board-of-audit-inspection/article.mdx"
+    },
+    {
+      "sceneId": "c10-q5",
+      "start": 1730.5,
+      "end": 1744.4,
+      "narration": "五つ目です。地元の要望を予算に載せる前に、どんな四つの点で振り分けますか。考えてみてください。誰の施設か、何で対応するか、財源は何か、いつの予算か、の四つです。",
+      "caption": "予算の前の4つの問い",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5 要望はどう振り分けるか",
+        "items": [
+          "施設は",
+          "対応は",
+          "お金は",
+          "時期は"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/project-request-to-budget/article.mdx"
+    },
+    {
+      "sceneId": "c10-action",
+      "start": 1744.4,
+      "end": 1761.3,
+      "narration": "次の行動は一つです。自分の自治体の予算編成の日程、出水期、議会の会期を調べて、暦に入れてください。建設会社の人は、発注の見通しと、相手の役所の年度末の山を重ねて見ると、相談の時期が読めてきます。",
+      "caption": "自分の暦に3つの日付を入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩はひとつ",
+        "items": [
+          "予算の日程",
+          "出水期",
+          "議会の会期"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    },
+    {
+      "sceneId": "c10-cta",
+      "start": 1761.3,
+      "end": 1776.9,
+      "narration": "一年の動きと根拠の条文は、サイトの「土木担当の1年を暦で読む」という記事にまとめています。概要欄のリンクから、自分の団体の日付を書き込みながら確かめてください。今回はここまでです。",
+      "caption": "概要欄の記事で確認できます",
+      "visual": {
+        "kind": "points",
+        "heading": "暦に沿った詳しい記事",
+        "items": [
+          "サイトの「土木担当の1年」",
+          "条文へのリンク",
+          "各章の入口"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/civil-engineer-annual-cycle/article.mdx"
+    }
+  ]
+}

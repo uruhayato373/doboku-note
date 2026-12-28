@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-sekisan-nagare",
+  "exam": "civil-construction-1",
+  "title": "数量から予定価格まで｜積算の流れ",
+  "audience": "積算を初めて担当する発注者の職員と、発注者の設計書の中身を知りたい建設会社の若手",
+  "pain": "設計書の金額がどこから来たのか、順番と根拠を説明できない",
+  "promise": "図面から拾った数量が、単価と歩掛と経費を通って予定価格になるまでを、順番と確かめどころで説明できる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/cost-estimation-practice/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/quotation-based-price-record/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/unit-price-applicable-month-timeline/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/average-end-area-earthwork-sheet-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/concrete-quantity-non-deduction-list-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/bid-question-answers-vs-drawings-mismatch-check/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/public-works-bidding-methods/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/cost-and-design-change/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/cost-estimation-practice/article.mdx",
+    "campaign": "owner-sekisan-nagare"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 40,
+    "titleCandidates": [
+      "数量から予定価格まで｜積算の流れ",
+      "土木の積算の流れ入門｜数量・単価・歩掛・経費から予定価格まで",
+      "積算を初めて担当する人へ｜予定価格ができるまでの順番と確かめどころ"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "積算は計算より、根拠をそろえる仕事"
+      },
+      {
+        "at": "1:55",
+        "title": "積算の全体の流れと予定価格",
+        "body": "流れと、予定価格の役割と注意"
+      },
+      {
+        "at": "5:52",
+        "title": "数量を拾う",
+        "body": "算出要領・控除・丸め"
+      },
+      {
+        "at": "10:37",
+        "title": "土量の計算を1つ通す",
+        "body": "架空の数で検算まで"
+      },
+      {
+        "at": "14:57",
+        "title": "単価の決め方と時点",
+        "body": "探す順番、見積り、いつの単価か"
+      },
+      {
+        "at": "20:47",
+        "title": "歩掛と標準に無いとき",
+        "body": "標準歩掛と見積り、理由の記録"
+      },
+      {
+        "at": "24:51",
+        "title": "直接工事費から経費を積む",
+        "body": "工事原価、工事価格、請負工事費"
+      },
+      {
+        "at": "29:58",
+        "title": "積算システムの前と後",
+        "body": "入力の元、設定、出力の確かめ"
+      },
+      {
+        "at": "33:53",
+        "title": "設計書を確認する順番",
+        "body": "大きい段から図書の照合まで"
+      },
+      {
+        "at": "36:55",
+        "title": "通しの確認と次の行動",
+        "body": "六つの問いと、次の一歩"
+      }
+    ],
+    "free": [
+      "数量から予定価格までの順番",
+      "架空の土量の計算と検算",
+      "設計書を確認する順番",
+      "通しの確認の問い"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "国の積算要領・数量算出要領・約款の版と、記事の更新を確かめる"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "積算の流れ",
+        "数量→予定価格"
+      ],
+      "accentLine": 1,
+      "subtitle": "単価・歩掛・経費をつなぐ",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "発注者の経験で解説"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}
