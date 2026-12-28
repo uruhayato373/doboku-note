@@ -13,6 +13,15 @@ export const DEFAULT_FOOTER = '技術士（総合技術監理部門）が制作'
 /** 既定のポーズ（承認済みの C 系と同じ） */
 export const DEFAULT_POSE = '本を持って読者に指さすポーズ'
 
+/** 背景に描かせると施工の描写を誤る題材（2026-12-28 に 6 冊中 2 冊を作り直した・DN-1571） */
+const RISKY_SCENE = ['スランプ試験', 'ポンプ車']
+
+/** 誤った絵になりやすい題材が場面にあれば返す。生成の直前だけで見る（採用済みの表紙は止めない）。「描かない」と書く分には構わない */
+export function popSceneErrors(pop) {
+  const drawn = String(pop?.scene ?? '').split('。').filter((part) => !part.includes('描かない')).join('。')
+  return RISKY_SCENE.filter((word) => drawn.includes(word)).map((word) => `pop.scene の「${word}」は誤った絵になりやすい。別の場面にする（描かせないときは「描かない」と書く）`)
+}
+
 /** spec.pop の欠けを返す（空なら合格） */
 export function popErrors(pop) {
   if (!pop || typeof pop !== 'object') return ['spec に pop が無い']

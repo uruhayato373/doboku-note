@@ -20,10 +20,11 @@
 
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
+import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join, sep } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
+import { withDirLock } from './dir-lock.mjs';
 import { REPO_ROOT } from './repository-paths.mjs';
 import { datasetPath } from './datasets.mjs';
 import { loadReferenceSources, transcriptDirsForSource } from './reference-sources.mjs';
@@ -415,25 +416,6 @@ function withBase(m) {
   return m;
 }
 
-/** 台帳の書き込みを排他する（mkdir は原子的）。取れなければ待ち、10 分より古い lock は落ちた書き手の残骸として外す */
-function withManifestLock(path, fn) {
-  const lock = path + '.lock';
-  const deadline = Date.now() + 120_000;
-  for (;;) {
-    try { mkdirSync(lock); break; } catch (e) {
-      if (e.code !== 'EEXIST') throw e;
-      try {
-        const age = Date.now() - Number(readFileSync(join(lock, 'at'), 'utf-8'));
-        if (age > 600_000) { rmSync(lock, { recursive: true, force: true }); continue; }
-      } catch { /* at を書く前の一瞬。待つ */ }
-      if (Date.now() > deadline) throw new Error('drive-vault: 台帳の lock が 2 分取れない（' + lock + '）。別の drive-vault-sync が動いていないか確かめる');
-      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 200);
-    }
-  }
-  try { writeFileSync(join(lock, 'at'), String(Date.now())); return fn(); }
-  finally { rmSync(lock, { recursive: true, force: true }); }
-}
-
 /** 台帳に載せてよいキーだけを通す。絶対パスやローカル固有の値の混入経路を塞ぐ。 */
 const ENTRY_KEYS = ['group', 'vaultPath', 'sha256', 'md5', 'bytes', 'width', 'height', 'regenerable', 'syncedAt', 'verifiedAt', 'adopted', 'driveFileId'];
 export function sanitizeDriveEntry(e) {
@@ -450,7 +432,7 @@ export function sanitizeDriveEntry(e) {
  */
 export function writeDriveManifestAtomic(manifest, cfg = loadDriveConfig(), { path = ACTIVE_MANIFEST_PATH } = {}) {
   mkdirSync(dirname(path), { recursive: true });
-  return withManifestLock(path, () => writeMerged(manifest, cfg, path));
+  return withDirLock(path, () => writeMerged(manifest, cfg, path));
 }
 
 function writeMerged(manifest, cfg, path) {

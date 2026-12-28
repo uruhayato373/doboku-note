@@ -22,8 +22,10 @@ export function checkHandoffEntries(specs, entries) {
  return problems;
 }
 async function main(){
- const paths=listFiles(join(REPO_ROOT,'content/sns/video-packs'),{match:(_p,name)=>name==='cover-design.json'});
- paths.push(join(REPO_ROOT,'content/sns/youtube/cover-design.json'));
+ // --root はコミットされる中身の写し（scripts/lib/index-snapshot.mjs）で見るとき
+ const at=process.argv.indexOf('--root');const root=at>0?process.argv[at+1]:REPO_ROOT;
+ const paths=listFiles(join(root,'content/sns/video-packs'),{match:(_p,name)=>name==='cover-design.json'});
+ paths.push(join(root,'content/sns/youtube/cover-design.json'));
  const specs=paths.flatMap(p=>Object.values(JSON.parse(readFileSync(p,'utf8')).covers??{})).filter(s=>s.approvedImage);
  const manifest=loadDriveManifest();const problems=checkHandoffEntries(specs,manifest.entries);
  if(process.argv.includes('--local')) for(const spec of specs){try{const h=await realBytesAndHashes(join(REPO_ROOT,spec.approvedImage.path));if(h.sha256!==spec.approvedImage.sha256)problems.push('ローカルSHA不一致: '+spec.approvedImage.path);}catch{problems.push('ローカル実体なし: '+spec.approvedImage.path);}}

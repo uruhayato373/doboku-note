@@ -18,6 +18,7 @@
 import { execFileSync, spawn } from 'node:child_process';
 import { availableParallelism } from 'node:os';
 import { datasetDir, datasetPath } from './lib/datasets.mjs';
+import { indexSnapshot } from './lib/index-snapshot.mjs';
 import { runPool } from './lib/worker-pool.mjs';
 import { isCliEntry } from './lib/cli-run.mjs';
 
@@ -137,6 +138,7 @@ export const GATES = [
     // content/sns の文書（json・md・txt）が指す .tmp/media/ の素材が Drive の台帳にあるか。CI にだけあり、pop-image.json の参照の欠けで赤くなった。全量で手元 1 秒前後
     match: (f) => /^content\/sns\/.+\.(json|md|txt)$/.test(f),
     cmd: () => ['node', 'scripts/checks/check-media-references.mjs'],
+    indexRoot: true,
   },
   {
     id: 'admin-pages',
@@ -247,12 +249,14 @@ export const GATES = [
     // 台帳と制作入力の食い違い（R12 など）。比較元（REGISTRY_BASE）は CI だけが用意するので、手元は形と整合だけを見る
     match: (f) => f.startsWith('content/registry/') || f.startsWith('content/sns/video-packs/'),
     cmd: () => ['node', 'scripts/checks/check-content-registry.mjs'],
+    indexRoot: true,
   },
   {
     id: 'youtube-covers',
     // 表紙の設計と、投稿へ進んだ通常動画の採用画像の一致
     match: (f) => f.startsWith('content/sns/video-packs/') || f.startsWith(`${datasetDir('registry.youtube')}/`),
     cmd: () => ['node', 'scripts/checks/check-youtube-covers.mjs'],
+    indexRoot: true,
   },
   {
     id: 'youtube-cover-handoff',
@@ -262,6 +266,7 @@ export const GATES = [
       f.startsWith(`${datasetDir('registry.youtube')}/`) ||
       f === datasetPath('state.drive-manifest'),
     cmd: () => ['node', 'scripts/checks/check-youtube-cover-handoff.mjs'],
+    indexRoot: true,
   },
 ];
 
@@ -347,7 +352,12 @@ export async function runPlan(plan, { exec = spawnGate, concurrency = GATE_CONCU
 
 export async function runGates(staged = stagedFiles()) {
   const plan = planGates(staged);
-  const results = await runPlan(plan);
+  // 全作品を見る動画の検査は、作業コピーでなくコミットされる中身で回す（並べて作っているほかの作品の途中で止めない・DN-1571）
+  const snapshot = plan.some((g) => g.indexRoot) ? indexSnapshot(process.cwd()) : null;
+  let results;
+  try {
+    results = await runPlan(plan.map((g) => (g.indexRoot ? { ...g, cmd: (files) => [...g.cmd(files), '--root', snapshot.root] } : g)));
+  } finally { snapshot?.done(); }
   const failed = [];
   // 出力は計画の順に出す（並行で終わった順に混ぜない）
   for (const [i, g] of plan.entries()) {
