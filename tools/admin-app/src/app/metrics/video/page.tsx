@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, FilterBar, FilterChip } from '@/components/admin';
-import { Stack } from '@/components/layout';
+import { DataTable, DetailList, DetailSheet, PanelCard, StatRow, StatusBadge, type DataTableColumn, type DataTableRow, type Tone, type UpTo5, FilterBar, FilterChip } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { videoOutcomes, derivativeLabel } from '@/lib/video-outcomes';
 import { LABELS } from '@/lib/lifecycle';
@@ -9,27 +9,26 @@ import { examLabel, stageClass } from '@/lib/video-board';
 
 export const dynamic = 'force-dynamic';
 
-const PACK_COLUMNS: DataTableColumn[] = [
+const PACK_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'stage', label: '段階' },
-  { key: 'packId', label: 'packId' },
+  { key: 'title', label: '動画', wrap: true },
   { key: 'sessions', label: 'セッション', num: true },
   { key: 'users', label: 'ユーザー', num: true },
-  { key: 'siteNoteClicks', label: 'サイト→noteクリック', num: true },
+  { key: 'siteNoteClicks', label: 'note へのクリック', num: true },
 ];
 
-const CAMPAIGN_COLUMNS: DataTableColumn[] = [
-  { key: 'campaign', label: 'campaign' },
+const CAMPAIGN_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'campaign', label: '流入の名前' },
   { key: 'sessions', label: 'セッション', num: true },
   { key: 'users', label: 'ユーザー', num: true },
 ];
 
-const YOUTUBE_COLUMNS: DataTableColumn[] = [
-  { key: 'packId', label: 'packId' },
+const YOUTUBE_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '動画', wrap: true },
   { key: 'kind', label: '形式' },
   { key: 'views', label: '視聴回数', num: true },
-  { key: 'duration', label: '平均視聴時間（秒）', num: true },
+  { key: 'duration', label: '平均視聴（秒）', num: true },
   { key: 'percentage', label: '平均視聴率（%）', num: true },
-  { key: 'traffic', label: '主な流入元', sortable: false },
 ];
 
 /** 送客の数。未取得（null）と 0 を薄い字で区別して出す。 */
@@ -51,7 +50,7 @@ export default async function VideoOutcomesPage({ searchParams }: { searchParams
     id: r.packId,
     values: {
       stage: r.stage ? LABELS[r.stage] : '不明',
-      packId: r.packId,
+      title: r.title,
       sessions: r.sessions,
       users: r.activeUsers,
       siteNoteClicks: r.siteNoteClicks,
@@ -62,14 +61,15 @@ export default async function VideoOutcomesPage({ searchParams }: { searchParams
           {r.stage ? LABELS[r.stage] : '不明'}
         </StatusBadge>
       ),
-      packId: (
-        <DetailSheet trigger={<span className="font-mono">{r.packId}</span>} title={r.packId} description={examLabel(r.exam)}>
+      title: (
+        <DetailSheet trigger={r.title} title={r.title} description={examLabel(r.exam)}>
           <DetailList
             items={[
-              { label: '主CTA', value: r.cta ? <span className="font-mono text-xs">{r.cta}</span> : null },
-              { label: 'パック', value: <Link href={`/content/content~sns/video-packs/${r.exam}/${r.slug}`}>開く</Link> },
+              { label: '識別名', value: r.packId },
+              { label: '誘導先', value: r.cta },
+              { label: '企画', value: <Link href={`/content/content~sns/video-packs/${r.exam}/${r.slug}`}>開く</Link> },
               {
-                label: '派生物',
+                label: '投稿先',
                 value:
                   r.derivatives.length === 0
                     ? '未登録'
@@ -77,8 +77,8 @@ export default async function VideoOutcomesPage({ searchParams }: { searchParams
                       <div className="space-y-1">
                         {r.derivatives.map((d) => (
                           <div key={d.key}>
-                            {derivativeLabel(d.key)}: <span className="font-mono">{d.status}</span>
-                            {d.videoId && <span className="text-muted-foreground"> ({d.videoId})</span>}
+                            {derivativeLabel(d.key)}: {d.stageLabel ?? d.status}
+                            {d.url && <a className="ml-1" href={d.url} target="_blank" rel="noreferrer">開く</a>}
                             {d.key.startsWith('shorts') && ['published', 'measured'].includes(d.status) && !d.relatedVideoId && (
                               <span className="ml-1"><StatusBadge tone="bad">関連動画なし</StatusBadge></span>
                             )}
@@ -99,18 +99,29 @@ export default async function VideoOutcomesPage({ searchParams }: { searchParams
   const campaignRows: DataTableRow[] = otherCampaigns.map((c) => ({
     id: c.campaign,
     values: { campaign: c.campaign, sessions: c.sessions, users: c.activeUsers },
-    cells: { campaign: <span className="font-mono text-xs">{c.campaign}</span> },
   }));
-  const youtubeRows: DataTableRow[] = youtubeAnalytics.videos.map((v) => ({
-    id: v.publicationId,
-    values: { packId: v.packId, kind: v.kind, views: v.views, duration: v.averageViewDurationSec, percentage: v.averageViewPercentage,
-      traffic: v.trafficSources.slice().sort((a, b) => b.views - a.views).slice(0, 3).map((s) => `${s.type} ${num(s.views)}`).join(' / ') || null },
-    cells: { packId: <span className="font-mono text-xs">{v.packId}</span>, views: count(v.views),
-      duration: num(v.averageViewDurationSec), percentage: num(v.averageViewPercentage) },
-  }));
+  const titles = new Map(rows.map((r) => [r.packId, r.title]));
+  const youtubeRows: DataTableRow[] = youtubeAnalytics.videos.map((v) => {
+    const title = titles.get(v.packId) ?? v.packId;
+    const traffic = v.trafficSources.slice().sort((a, b) => b.views - a.views).slice(0, 3).map((s) => `${s.type} ${num(s.views)}`).join(' / ');
+    return {
+      id: v.publicationId,
+      values: { title, kind: derivativeLabel(v.kind), views: v.views, duration: v.averageViewDurationSec, percentage: v.averageViewPercentage },
+      cells: {
+        title: (
+          <DetailSheet trigger={title} title={title} description={v.packId}>
+            <DetailList items={[{ label: '主な流入元', value: traffic }]} />
+          </DetailSheet>
+        ),
+        views: count(v.views),
+        duration: num(v.averageViewDurationSec),
+        percentage: num(v.averageViewPercentage),
+      },
+    };
+  });
 
   const TABS = [
-    { id: 'packs', label: 'パック別' },
+    { id: 'packs', label: '動画別' },
     { id: 'youtube', label: 'YouTube視聴' },
     { id: 'data', label: '計測と照合' },
   ];
@@ -120,95 +131,91 @@ export default async function VideoOutcomesPage({ searchParams }: { searchParams
     <>
       <PageHead title="動画成果" />
 
-      <FilterBar className="mb-3!">
-        {TABS.map((x) => (
-          <FilterChip key={x.id} active={x.id === tab} href={x.id === 'packs' ? '/metrics/video' : `/metrics/video?tab=${x.id}`}>
-            {x.label}
-          </FilterChip>
-        ))}
-      </FilterBar>
-
       <Stack>
-      {tab === 'packs' && (
-        <>
-          <FilterBar>
-            <StatusBadge tone="neutral">企画 {rows.length}</StatusBadge>
-            <StatusBadge tone={published.length ? 'good' : 'neutral'}>公開済み {published.length}</StatusBadge>
-            <StatusBadge tone="neutral">送客あり {measurable === null ? '未取得' : measurable}</StatusBadge>
-          </FilterBar>
-          <DataTable columns={PACK_COLUMNS} rows={packRows} filter="packId で絞り込む" />
-        </>
-      )}
+        <FilterBar className="mb-0!">
+          {TABS.map((x) => (
+            <FilterChip key={x.id} active={x.id === tab} href={x.id === 'packs' ? '/metrics/video' : `/metrics/video?tab=${x.id}`}>
+              {x.label}
+            </FilterChip>
+          ))}
+        </FilterBar>
 
-      {tab === 'youtube' && (
-        <>
-          <FilterBar>
-            {youtubeAnalytics.ok ? (
-              <>
-                <StatusBadge tone="good">取得済み</StatusBadge>
-                <StatusBadge tone="neutral">期間 {youtubeAnalytics.period?.startDate} 〜 {youtubeAnalytics.period?.endDate}</StatusBadge>
-                <StatusBadge tone="neutral">対象 {youtubeAnalytics.targets} 本・指標あり {youtubeAnalytics.measured} 本</StatusBadge>
-              </>
-            ) : (
-              <>
-                <StatusBadge tone="neutral">未取得</StatusBadge> {youtubeAnalytics.reason}
-              </>
-            )}
-          </FilterBar>
-          {youtubeAnalytics.ok && <DataTable columns={YOUTUBE_COLUMNS} rows={youtubeRows} filter="packId で絞り込む" />}
-        </>
-      )}
+        {tab === 'packs' && (
+          <>
+            <StatRow
+              items={[
+                { label: '企画', value: rows.length },
+                { label: '公開済み', value: published.length },
+                { label: '送客あり', value: measurable ?? '—', sub: measurable === null ? '未取得' : undefined },
+              ]}
+            />
+            <DataTable key="packs" columns={PACK_COLUMNS} rows={packRows} filter="動画の題名で絞り込む" />
+          </>
+        )}
 
-      {tab === 'data' && (
-        <>
-          <PanelCard title="GA4 の計測">
-            {metrics.ok ? (
-              <FilterBar>
-                <StatusBadge tone="good">取得済み</StatusBadge>
-                <StatusBadge tone="neutral">期間 {metrics.startDate} 〜 {metrics.endDate}</StatusBadge>
-                <StatusBadge tone={(metrics.ageDays ?? 0) > 9 ? 'warn' : 'neutral'}>鮮度 {metrics.ageDays ?? '?'} 日</StatusBadge>
-                <StatusBadge tone="neutral">campaign {metrics.campaignRows} 件</StatusBadge>
-                <StatusBadge tone="neutral">サイト→note {noteClickMetrics.ok ? '取得済み' : '未取得'}</StatusBadge>
-              </FilterBar>
-            ) : (
-              <p><StatusBadge tone="bad">未取得</StatusBadge> {metrics.reason}</p>
-            )}
-          </PanelCard>
+        {tab === 'youtube' && (
+          youtubeAnalytics.ok ? (
+            <>
+              <p className="m-0 text-sm text-muted-foreground">
+                {youtubeAnalytics.period?.startDate} 〜 {youtubeAnalytics.period?.endDate}・指標あり {youtubeAnalytics.measured}/{youtubeAnalytics.targets} 本
+              </p>
+              <DataTable key="youtube" columns={YOUTUBE_COLUMNS} rows={youtubeRows} filter="動画の題名で絞り込む" />
+            </>
+          ) : (
+            <p className="m-0 text-sm"><StatusBadge tone="neutral">未取得</StatusBadge> {youtubeAnalytics.reason}</p>
+          )
+        )}
 
-          <PanelCard title="公開実体の照合">
-            {!verification.exists ? (
-              <StatusBadge tone="neutral">未実行</StatusBadge>
-            ) : (
-              <>
-                <FilterBar>
-                  <StatusBadge tone={verification.findings.length ? 'bad' : 'good'}>
-                    {verification.findings.length ? `ドリフト ${verification.findings.length} 件` : 'ドリフトなし'}
-                  </StatusBadge>
-                  <StatusBadge tone="neutral">照合 {verification.checked} 件</StatusBadge>
-                  <StatusBadge tone={(verification.ageDays ?? 0) > 14 ? 'warn' : 'neutral'}>
-                    {verification.ageDays === null ? '日時不明' : `${verification.ageDays} 日前`}
-                  </StatusBadge>
-                </FilterBar>
-                {verification.findings.length > 0 && (
-                  <ul className="small">
-                    {verification.findings.map((f, i) => (
-                      <li key={i}>
-                        <span className="mono">{f.id}</span> [{f.code}] {f.message}
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </>
-            )}
-          </PanelCard>
-
-          {metrics.ok && otherCampaigns.length > 0 && (
-            <PanelCard title="パック外の campaign">
-              <DataTable columns={CAMPAIGN_COLUMNS} rows={campaignRows} pageSize={100} />
+        {tab === 'data' && (
+          <>
+            <PanelCard title="サイトの流入の計測">
+              {metrics.ok ? (
+                <DetailList
+                  items={[
+                    { label: '期間', value: `${metrics.startDate} 〜 ${metrics.endDate}` },
+                    { label: '取得からの日数', value: <StatusBadge tone={(metrics.ageDays ?? 0) > 9 ? 'warn' : 'good'}>{metrics.ageDays ?? '?'} 日</StatusBadge> },
+                    { label: 'note へのクリック', value: noteClickMetrics.ok ? '取得済み' : '未取得' },
+                  ]}
+                />
+              ) : (
+                <p className="m-0 text-sm"><StatusBadge tone="bad">未取得</StatusBadge> {metrics.reason}</p>
+              )}
             </PanelCard>
-          )}
-        </>
-      )}
+
+            <PanelCard title="公開されているかの照合">
+              {!verification.exists ? (
+                <StatusBadge tone="neutral">未実行</StatusBadge>
+              ) : (
+                <Stack gap="sm">
+                  <p className="m-0 flex flex-wrap items-center gap-2 text-sm">
+                    <StatusBadge tone={verification.findings.length ? 'bad' : 'good'}>
+                      {verification.findings.length ? `食い違い ${verification.findings.length} 件` : '食い違いなし'}
+                    </StatusBadge>
+                    照合 {verification.checked} 件
+                    <StatusBadge tone={(verification.ageDays ?? 0) > 14 ? 'warn' : 'neutral'}>
+                      {verification.ageDays === null ? '日時不明' : `${verification.ageDays} 日前`}
+                    </StatusBadge>
+                  </p>
+                  {verification.findings.length > 0 && (
+                    <ul className="m-0 list-disc pl-5 text-sm">
+                      {verification.findings.map((f, i) => (
+                        <li key={i}>
+                          {titles.get(f.id) ?? f.id}: {f.message}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </Stack>
+              )}
+            </PanelCard>
+
+            {metrics.ok && otherCampaigns.length > 0 && (
+              <Section title="動画以外の流入">
+                <DataTable columns={CAMPAIGN_COLUMNS} rows={campaignRows} />
+              </Section>
+            )}
+          </>
+        )}
       </Stack>
     </>
   );

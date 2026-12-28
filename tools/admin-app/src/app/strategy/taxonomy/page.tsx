@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, type DataTableColumn, type DataTableRow, type UpTo5, FilterBar, FilterChip } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import SectionTabs from '@/components/SectionTabs';
 import { domainList, domainOverview } from '@/lib/domains';
@@ -9,7 +9,7 @@ import { loadDomains } from '../../../../../../scripts/lib/domains.mjs';
 export const dynamic = 'force-dynamic';
 
 /**
- * /strategy/taxonomy — 事業の分類（役割 → 領域 → 画面の種類）。正本 config/domains.json をそのまま表示する。
+ * /strategy/taxonomy — 事業の分類（役割 → 領域 → 画面の種類）。正本の領域の定義をそのまま表示する。
  * 領域タブ: 役割・領域・件数（管理するものは領域名のシート）。画面タブ: 領域ごとの画面を種類別に並べる（分け方の規則はシート）。
  */
 const TABS = [
@@ -18,7 +18,7 @@ const TABS = [
 ] as const;
 type TabId = (typeof TABS)[number]['id'];
 
-const DOMAIN_COLUMNS: DataTableColumn[] = [
+const DOMAIN_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'role', label: '役割' },
   { key: 'label', label: '領域' },
   { key: 'cards', label: 'タスク', num: true },
@@ -76,7 +76,7 @@ export default async function TaxonomyPage({ searchParams }: { searchParams: Pro
     <>
       <PageHead title="事業の分類" />
       <SectionTabs set="policy" current="/strategy/taxonomy" />
-      <FilterBar className="mb-3!">
+      <FilterBar className="mb-3">
         {TABS.map((t) => (
           <FilterChip key={t.id} active={t.id === current} href={t.id === 'domains' ? '/strategy/taxonomy' : `/strategy/taxonomy?tab=${t.id}`}>
             {t.label}
@@ -84,13 +84,13 @@ export default async function TaxonomyPage({ searchParams }: { searchParams: Pro
         ))}
       </FilterBar>
       {current === 'domains' ? (
-        <DataTable columns={DOMAIN_COLUMNS} rows={domainRows} pageSize={100} />
+        <DataTable columns={DOMAIN_COLUMNS} rows={domainRows} />
       ) : (
         <>
-          <DataTable columns={kindColumns} rows={kindRows} pageSize={100} />
+          <DataTable columns={kindColumns} rows={kindRows} wide="領域 × 画面の種類の対応表（列を減らすと対応が読めない）" />
           {cfg.navRules?.length ? (
             <div className="mt-3 text-sm">
-              <DetailSheet trigger="分け方の規則" title="分け方の規則">
+              <DetailSheet trigger={<span className="underline">分け方の規則</span>} title="分け方の規則">
                 <DetailText title="規則" items={cfg.navRules} />
               </DetailSheet>
             </div>

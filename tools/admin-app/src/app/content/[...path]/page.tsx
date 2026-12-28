@@ -1,10 +1,16 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { DataTable, DetailSheet, type DataTableColumn, type UpTo5, type DataTableRow } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { listDirectory, loadDocument } from '@/lib/document-store';
 import { rootById, sourceByPrefix } from '@/lib/document-roots';
 
 export const dynamic = 'force-dynamic';
+
+const COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'name', label: '名前', wrap: true },
+  { key: 'size', label: 'KB', num: true },
+];
 
 /**
  * /content の第 2 段以降。`{filePrefix}~{相対パス}` で「どのルートの」「どこ」かを持つ。
@@ -31,30 +37,25 @@ export default async function ContentDetailPage({ params }: { params: Promise<{ 
     const readme = listing.files.some((f) => f.name === 'README.md')
       ? loadDocument(src, [...rel.split('/').filter(Boolean), 'README'])
       : null;
+    const entries: DataTableRow[] = [
+      ...listing.dirs.map((name): DataTableRow => ({
+        id: `${name}/`,
+        values: { name: `${name}/`, size: null },
+        cells: { name: <Link href={hrefFor(name)}>{name}/</Link> },
+      })),
+      ...listing.files.map((f): DataTableRow => ({
+        id: f.name,
+        values: { name: f.name, size: Math.max(1, Math.round(f.size / 1024)) },
+        cells: f.isDoc ? { name: <Link href={hrefFor(f.name.replace(/\.md$/, ''))}>{f.name}</Link> } : {},
+      })),
+    ];
     return (
       <>
-        <PageHead title={rel || prefix} />
+        <PageHead title={rel.split('/').filter(Boolean).at(-1) ?? prefix!} />
         <nav className="project-crumbs" aria-label="パンくず">
           <Link href="/content">コンテンツ</Link>
         </nav>
-        <div>
-          <ul className="content-listing">
-            {listing.dirs.map((name) => (
-              <li key={name}><Link href={hrefFor(name)}>{name}/</Link></li>
-            ))}
-            {listing.files.map((f) => (
-              <li key={f.name}>
-                {f.isDoc ? (
-                  <Link href={hrefFor(f.name.replace(/\.md$/, ''))}>{f.name}</Link>
-                ) : (
-                  <span className="text-muted-foreground">{f.name}</span>
-                )}
-                <span className="text-muted-foreground"> · {Math.max(1, Math.round(f.size / 1024))} KB</span>
-              </li>
-            ))}
-          </ul>
-          {listing.dirs.length === 0 && listing.files.length === 0 && <p className="text-sm text-muted-foreground">空</p>}
-        </div>
+        <DataTable columns={COLUMNS} rows={entries} filter="名前で絞り込む" emptyText="空" />
         {readme && (
           <article className="knowledge-document">
             <div dangerouslySetInnerHTML={{ __html: readme.html }} />
@@ -74,7 +75,9 @@ export default async function ContentDetailPage({ params }: { params: Promise<{ 
             <Link href="/content">コンテンツ</Link>
           </nav>
           <h1>{document.title}</h1>
-          <code>{document.file}</code>
+          <DetailSheet trigger="ファイルの場所" title={document.title} description={document.file}>
+            {null}
+          </DetailSheet>
         </div>
       </div>
       <article className="knowledge-document">

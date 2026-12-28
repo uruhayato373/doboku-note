@@ -1,4 +1,4 @@
-import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type UpTo5, type DataTableRow } from '@/components/admin';
 import { findRepoRoot } from '@/lib/repo-root';
 import { readDataset } from '../../../../../../scripts/lib/dataset-io.mjs';
 import { loadRegistry } from '../../../../../../scripts/lib/qualification-registry.mjs';
@@ -9,7 +9,7 @@ type Index = { title: string; noteUrl: string };
 type Cta = { marker: string; text: string };
 type Exam = { qualification: string; L2?: Index; topCta?: Cta; bottomCta?: Cta; articleGlob?: string; excludeDirs?: string[] };
 
-const COLUMNS: DataTableColumn[] = [
+const COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'qualification', label: '資格' },
   { key: 'index', label: 'もくじ' },
   { key: 'top', label: '冒頭の案内' },

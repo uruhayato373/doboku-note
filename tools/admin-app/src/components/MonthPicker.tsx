@@ -1,20 +1,14 @@
-'use client';
+import { FilterSelect } from '@/components/admin';
 
-import { useRouter } from 'next/navigation';
-
-/** 月の選択（input type=month）。選ぶと basePath?month=YYYY-MM へ移動する。max は選べる最新月。 */
+/** 月の選択。選ぶと basePath?month=YYYY-MM へ移動する。max は選べる最新月（そこから 24 か月分を並べる）。 */
 export default function MonthPicker({ month, max, basePath }: { month: string; max: string; basePath: string }) {
-  const router = useRouter();
+  const [y, m] = max.split('-').map(Number) as [number, number];
+  const months = Array.from({ length: 24 }, (_, i) => new Date(Date.UTC(y, m - 1 - i, 1)).toISOString().slice(0, 7));
+  if (!months.includes(month)) months.push(month);
   return (
-    <input
-      type="month"
-      aria-label="月を選択"
-      value={month}
-      max={max}
-      onChange={(e) => {
-        if (e.target.value) router.push(`${basePath}?month=${e.target.value}`);
-      }}
-      className="h-8 rounded-md border border-input bg-background px-2 text-sm"
+    <FilterSelect
+      label="月"
+      options={months.map((v) => ({ label: `${v.slice(0, 4)}年${Number(v.slice(5))}月`, href: `${basePath}?month=${v}`, active: v === month }))}
     />
   );
 }

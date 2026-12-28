@@ -1,14 +1,11 @@
-import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { DataTable, FilterBar, FilterChip, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, FilterBar, FilterChip, FilterSelect, ScreenTabs, StatusBadge, type DataTableColumn, type DataTableRow, type FilterOption, type ScreenLink, type ScreenTab, type UpTo5 } from '@/components/admin';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
-import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { ATTENTION, listViews, type ListView } from '@/lib/list-view';
 
-type C = DataTableColumn;
 /** 一覧の列は 5 つまで。増やしたい値は行の詳細（DetailSheet）へ入れる（6 列以上は型検査で止まる） */
-export type ListColumns = [C] | [C, C] | [C, C, C] | [C, C, C, C] | [C, C, C, C, C];
+export type ListColumns = UpTo5<DataTableColumn>;
 
 /** views＝この行を出す切り替えの id。要対応の行には ATTENTION を入れる */
 export type ListRow = DataTableRow & { views: string[] };
@@ -24,26 +21,33 @@ export type ListModel = {
   search: string;
 };
 
-/**
- * 「一覧」の型。並びは 見出し → タブ（画面の移動・下線）→ 切り替え（絞り込み・丸い札）→ 表 1 つ で固定する。
- * 最初は要対応だけを出し、無ければ 1 行で済ませる。表はカードに入れず、行の詳細は名前を押して右に開く（DetailSheet）。
- */
-export function ListPage({
-  title,
-  tabs,
-  links,
-  href,
-  view,
-  model,
-}: {
-  title: string;
-  tabs: { label: string; href: string; active: boolean }[];
-  links?: { label: string; href: string }[];
+type ListProps = {
   /** 切り替えの id → URL */
   href: (view: string) => string;
   view?: string;
   model: ListModel;
-}) {
+  /** 資格・月など選択肢の多い絞り込み。rows は選んだ条件で絞ったものを渡す */
+  selects?: { label: string; options: FilterOption[] }[];
+};
+
+/**
+ * 「一覧」の型。並びは 見出し → タブ（画面の移動・下線）→ 切り替え（絞り込み・丸い札）→ 表 1 つ で固定する。
+ * 最初は要対応だけを出し、無ければ 1 行で済ませる。表はカードに入れず、行の詳細は名前を押して右に開く（DetailSheet）。
+ */
+export function ListPage({ title, sub, tabs, links, ...list }: ListProps & { title: string; sub?: string; tabs?: ScreenTab[]; links?: ScreenLink[] }) {
+  return (
+    <>
+      <PageHead title={title} sub={sub} />
+      <Stack>
+        {tabs?.length || links?.length ? <ScreenTabs tabs={tabs ?? []} links={links} /> : null}
+        <ListView {...list} />
+      </Stack>
+    </>
+  );
+}
+
+/** 一覧の切り替えと表。見出しを別に持つ画面（数字やグラフと並ぶ画面）はこれだけを置く */
+export function ListView({ href, view, model, selects = [] }: ListProps) {
   const { columns, rows, views, attention, search } = model;
   const { shown, current } = listViews(rows, views, Boolean(attention), view);
   const visible: DataTableRow[] = rows
@@ -52,49 +56,36 @@ export function ListPage({
   const clear = current.id === ATTENTION && visible.length === 0;
 
   return (
-    <>
-      <PageHead title={title} />
-      <Stack>
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b">
-          <Tabs>
-            <TabsList variant="line">
-              {tabs.map((t) => (
-                <TabsTrigger key={t.href} href={t.href} active={t.active}>
-                  {t.label}
-                </TabsTrigger>
+    <Stack>
+      {shown.length > 1 || selects.length ? (
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          {shown.length > 1 ? (
+            <FilterBar className="mb-0!">
+              {shown.map((v) => (
+                <FilterChip key={v.id} href={href(v.id)} active={v.id === current.id}>
+                  {v.label} {v.count}
+                </FilterChip>
               ))}
-            </TabsList>
-          </Tabs>
-          {links?.length ? (
-            <span className="flex gap-3 text-xs">
-              {links.map((l) => (
-                <Link key={l.href} href={l.href}>
-                  {l.label}
-                </Link>
-              ))}
-            </span>
+            </FilterBar>
           ) : null}
-        </div>
-        <FilterBar className="mb-0!">
-          {shown.map((v) => (
-            <FilterChip key={v.id} href={href(v.id)} active={v.id === current.id}>
-              {v.label} {v.count}
-            </FilterChip>
+          {selects.map((s) => (
+            <FilterSelect key={s.label} {...s} />
           ))}
-        </FilterBar>
-        {attention?.problems.map((p) => <Notice key={p} tone="bad" label="確認できない">{p}</Notice>)}
-        {current.note ? <p className="m-0 text-xs text-muted-foreground">{current.note}</p> : null}
-        {clear ? (
-          attention?.problems.length ? null : <Notice tone="good" label="要対応なし">{attention?.checked}</Notice>
-        ) : (
-          <DataTable key={current.id} columns={columns} rows={visible} filter={visible.length > 10 ? search : undefined} />
-        )}
-      </Stack>
-    </>
+        </div>
+      ) : null}
+      {attention?.problems.map((p) => <Notice key={p} tone="bad" label="確認できない">{p}</Notice>)}
+      {current.note ? <p className="m-0 text-xs text-muted-foreground">{current.note}</p> : null}
+      {clear ? (
+        attention?.problems.length ? null : <Notice tone="good" label="要対応なし">{attention?.checked}</Notice>
+      ) : (
+        <DataTable key={current.id} columns={columns} rows={visible} filter={visible.length > 10 ? search : undefined} />
+      )}
+    </Stack>
   );
 }
 
-function Notice({ tone, label, children }: { tone: 'good' | 'bad'; label: string; children: ReactNode }) {
+/** 状態の札と 1 行の説明 */
+export function Notice({ tone, label, children }: { tone: 'good' | 'warn' | 'bad'; label: string; children: ReactNode }) {
   return (
     <p className="m-0 flex flex-wrap items-center gap-2 text-sm">
       <StatusBadge tone={tone}>{label}</StatusBadge>

@@ -1,21 +1,27 @@
-import { DataTable, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, StatusBadge, type DataTableColumn, type UpTo5, type DataTableRow } from '@/components/admin';
+import { Section } from '@/components/layout';
 import { pastExamLedgerSummary } from '@/lib/past-exam-ledger';
+import docMeta from '../../../../../src/config/doc-meta-index.json';
 
-const LEDGER_COLUMNS: DataTableColumn[] = [
+const LEDGER_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '資格' },
   { key: 'total', label: '問題', num: true },
-  { key: 'done', label: '転記の照合済み', num: true },
-  { key: 'noSourceQuestion', label: '原典なし', num: true },
-  { key: 'official', label: '公式正答 確認済み', num: true },
-  { key: 'noSourceAnswer', label: '正答 PDF なし', num: true },
+  { key: 'done', label: '本文の照合', num: true },
+  { key: 'official', label: '公式正答の確認', num: true },
+  { key: 'noSource', label: '原典なし', num: true },
 ];
-const PENDING_COLUMNS: DataTableColumn[] = [
+const PENDING_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '資格' },
-  { key: 'article', label: '記事' },
+  { key: 'article', label: '記事', wrap: true },
   { key: 'done', label: '照合済み / 問題', num: true },
   { key: 'noSource', label: '原典なし', num: true },
 ];
 const pct = (n: number, d: number) => (d ? `${Math.floor((n / d) * 100)}%` : '—');
+const docs = (docMeta as unknown as { docs: Record<string, { title?: string; shortTitle?: string }> }).docs;
+const titleOf = (article: string) => {
+  const d = docs[article.replace(/\//g, '-')];
+  return d?.shortTitle ?? d?.title ?? article;
+};
 
 /** 過去問の照合（問題台帳）。資格ごとの照合率と、照合が終わっていない記事 */
 export default function PastExamLedgerPanel() {
@@ -26,9 +32,16 @@ export default function PastExamLedgerPanel() {
     const official = e.answer.official ?? 0;
     return {
       id: e.qualification,
-      values: { label: e.label, total: e.total, done, noSourceQuestion: e.sourceMissing.question, official, noSourceAnswer: e.sourceMissing.answer },
+      values: { label: e.label, total: e.total, done, official, noSource: e.sourceMissing.question },
       cells: {
-        label: <>{e.label}{e.present ? null : <> <StatusBadge tone="bad">台帳なし</StatusBadge></>}</>,
+        label: (
+          <span className="inline-flex flex-wrap items-center gap-1.5">
+            <DetailSheet trigger={e.label} title={e.label}>
+              <DetailList items={[{ label: '原典なしの問題', value: e.sourceMissing.question }, { label: '正答の資料なし', value: e.sourceMissing.answer }]} />
+            </DetailSheet>
+            {e.present ? null : <StatusBadge tone="bad">記録なし</StatusBadge>}
+          </span>
+        ),
         done: <StatusBadge tone={done === e.total && e.total ? 'good' : done ? 'warn' : 'bad'}>{done}（{pct(done, e.total)}）</StatusBadge>,
         official: `${official}（${pct(official, e.total)}）`,
       },
@@ -36,18 +49,16 @@ export default function PastExamLedgerPanel() {
   });
   const pendingRows: DataTableRow[] = pending.map((a) => ({
     id: a.article,
-    values: { label: a.label, article: a.article, done: a.done, noSource: a.noSource },
-    cells: { article: <code>{a.article}</code>, done: `${a.done} / ${a.total}` },
+    values: { label: a.label, article: titleOf(a.article), done: a.done, noSource: a.noSource },
+    cells: { done: `${a.done} / ${a.total}` },
   }));
   return (
     <>
-      <PanelCard title="過去問の照合（問題台帳）">
-        <DataTable columns={LEDGER_COLUMNS} rows={ledgerRows} pageSize={100} />
-      </PanelCard>
+      <DataTable columns={LEDGER_COLUMNS} rows={ledgerRows} />
       {pending.length ? (
-        <PanelCard title={`照合が終わっていない記事 ${pending.length} 本`}>
-          <DataTable columns={PENDING_COLUMNS} rows={pendingRows} filter={pending.length > 30 ? '資格・記事で絞り込む' : undefined} />
-        </PanelCard>
+        <Section title={`照合が終わっていない記事 ${pending.length} 本`}>
+          <DataTable columns={PENDING_COLUMNS} rows={pendingRows} filter="資格・記事で絞り込む" />
+        </Section>
       ) : null}
     </>
   );

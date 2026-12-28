@@ -1,6 +1,7 @@
-import type { ReactNode } from 'react';
 import Link from 'next/link';
+import { DataTable, DetailList, DetailSheet, DetailText, FilterSelect, type DataTableColumn, type DataTableRow, type FilterOption, type UpTo5 } from '@/components/admin';
 import { PageHead } from '@/components/ui';
+import { Input } from '@/components/ui/input';
 import { listDocuments, matchesQuery } from '@/lib/document-store';
 import { type RootDescriptor } from '@/lib/document-roots';
 import { loadProjectEntries } from '@/lib/project';
@@ -12,20 +13,10 @@ import {
   DOC_RETENTION_LABELS,
 } from '@/lib/doc-taxonomy';
 
-interface CardModel {
-  key: string;
-  href: string;
-  title: string;
-  summary: string;
-  file: string;
-  metaChips: ReactNode;
-  footer?: ReactNode;
-}
-
 /**
  * ルート descriptor 1 つ分の一覧ビュー（read-only）。
  *
- * /docs・/knowledge・/plans が同じ実装を通る。Markdown が SSOT で、HTML はリクエスト時に
+ * /docs・/knowledge・/plans が同じ実装を通る。題名・領域・更新日の表で、要約やファイルは「概要」に置く。Markdown が SSOT で、HTML はリクエスト時に
  * 生成して保存しない。編集導線は持たない（詳細画面の VS Code リンクのみ）。
  *
  * `docs` ルートは `category` を領域（先頭ディレクトリ・project.ts の sectionLabel）として使い、
@@ -33,6 +24,16 @@ interface CardModel {
  * 出さない（frontmatter に channel を持つ docs が 0 本で、全件「横断」になるため）。
  * /knowledge・/plans は taxonomy を持たないため、この 2 props を渡さなければ従来どおり動く。
  */
+interface DocModel {
+  file: string;
+  href: string;
+  title: string;
+  summary: string;
+  area: string;
+  modifiedAt: string;
+  extra: { label: string; value: string | null }[];
+}
+
 /** 一覧は更新の新しい順（日付は git の最終コミット日。同日は題名順）。 */
 const newestFirst = (a: { modifiedAt: string; title: string }, b: { modifiedAt: string; title: string }) =>
   b.modifiedAt.localeCompare(a.modifiedAt) || a.title.localeCompare(b.title, 'ja');
@@ -52,6 +53,7 @@ export function DocRootView({
   retention?: string;
 }) {
   const isDocs = descriptor.id === 'docs';
+  const areaLabel = isDocs ? '領域' : '分類';
 
   const docEntries = isDocs ? loadProjectEntries() : null;
   const plainEntries = isDocs ? null : listDocuments(descriptor);
@@ -63,7 +65,7 @@ export function DocRootView({
         .map(([value, label]) => ({ value, label }))
     : [...new Set((plainEntries ?? []).map((e) => e.category))].sort().map((c) => ({ value: c, label: c }));
 
-  const cards: CardModel[] = docEntries
+  const docs: DocModel[] = docEntries
     ? docEntries
         .filter((e) => {
           if (!matchesQuery(e.searchText, query)) return false;
@@ -74,105 +76,80 @@ export function DocRootView({
         })
         .sort(newestFirst)
         .map((e) => ({
-          key: e.file,
+          file: e.file,
           href: `${descriptor.routeBase}/${e.slug}`,
           title: e.title,
           summary: e.summary,
-          file: e.file,
-          metaChips: (
-            <>
-              <span className="chip">{e.sectionLabel}</span>
-              <span className="chip chip-outline">{DOCUMENT_TYPE_LABELS[e.documentType]}</span>
-              {e.retention === 'temporary' && <span className="chip doc-badge-temporary">一時記録</span>}
-              <span>{e.modifiedAt.slice(0, 10)}</span>
-            </>
-          ),
-          footer:
-            e.channel.length > 0 ? (
-              <div className="doc-channel-chips">
-                {e.channel.map((c) => (
-                  <span className="chip chip-outline" key={c}>
-                    {DOC_CHANNEL_LABELS[c]}
-                  </span>
-                ))}
-              </div>
-            ) : undefined,
+          area: e.sectionLabel,
+          modifiedAt: e.modifiedAt.slice(0, 10),
+          extra: [
+            { label: '目的', value: DOCUMENT_TYPE_LABELS[e.documentType] },
+            { label: '保持区分', value: DOC_RETENTION_LABELS[e.retention] },
+            { label: 'チャネル', value: e.channel.map((c) => DOC_CHANNEL_LABELS[c]).join('・') || null },
+          ],
         }))
     : (plainEntries ?? [])
         .filter((e) => (!category || e.category === category) && matchesQuery(e.searchText, query))
         .sort(newestFirst)
         .map((e) => ({
-          key: e.file,
+          file: e.file,
           href: `${descriptor.routeBase}/${e.slug}`,
           title: e.title,
           summary: e.summary,
-          file: e.file,
-          metaChips: (
-            <>
-              <span className="chip">{e.category}</span>
-              <span>{Math.max(1, Math.round(e.size / 1024))} KB</span>
-              <span>{e.modifiedAt.slice(0, 10)}</span>
-            </>
-          ),
+          area: e.category,
+          modifiedAt: e.modifiedAt.slice(0, 10),
+          extra: [{ label: '大きさ', value: `${Math.max(1, Math.round(e.size / 1024))} KB` }],
         }));
 
-  const hasFilter = Boolean(query.trim() || category || (isDocs && (documentType || retention)));
+  /** 今の絞り込みを保ったまま 1 つだけ差し替えた URL */
+  const params = { q: query, category, documentType, retention };
+  const hrefWith = (key: keyof typeof params, value: string) => {
+    const next = new URLSearchParams(Object.entries({ ...params, [key]: value }).filter(([, v]) => v));
+    return next.size ? `${descriptor.routeBase}?${next}` : descriptor.routeBase;
+  };
+  const options = (key: keyof typeof params, list: { value: string; label: string }[]): FilterOption[] =>
+    [{ value: '', label: 'すべて' }, ...list].map((o) => ({ label: o.label, href: hrefWith(key, o.value), active: params[key] === o.value }));
+
+  const columns: UpTo5<DataTableColumn> = [
+    { key: 'title', label: '題名', wrap: true },
+    { key: 'area', label: areaLabel },
+    { key: 'updated', label: '更新日' },
+  ];
+  const rows: DataTableRow[] = docs.map((d) => ({
+    id: d.file,
+    values: { title: d.title, area: d.area, updated: d.modifiedAt },
+    cells: {
+      title: (
+        <span className="inline-flex flex-wrap items-center gap-x-3">
+          <Link href={d.href} className="underline-offset-4 hover:underline">{d.title}</Link>
+          <DetailSheet trigger={<span className="text-muted-foreground">概要</span>} title={d.title} description={d.area}>
+            <DetailText title="概要" items={[d.summary || '説明はありません。']} />
+            <DetailList items={[...d.extra, { label: 'ファイル', value: <code className="break-all text-xs">{d.file}</code> }]} />
+          </DetailSheet>
+        </span>
+      ),
+    },
+  }));
 
   return (
     <>
-      <PageHead
-        title={descriptor.label}
-        sub={`${cards.length} / ${totalCount} 件 · ${descriptor.filePrefix}/（read-only）`}
-      />
+      <PageHead title={descriptor.label} sub={`${docs.length} / ${totalCount} 件`} />
 
-      <form className="knowledge-toolbar">
-        <input
-          name="q"
-          type="search"
-          defaultValue={query}
-          placeholder="タイトル・本文・パスを検索"
-          aria-label={`${descriptor.label}を検索`}
-        />
-        <select name="category" defaultValue={category} aria-label={isDocs ? '領域' : '分類'}>
-          <option value="">{isDocs ? '全領域' : '全分類'}</option>
-          {categories.map((c) => (
-            <option value={c.value} key={c.value}>{c.label}</option>
-          ))}
-        </select>
+      <div className="mb-3 flex flex-wrap items-center gap-3">
+        <form className="w-full max-w-xs">
+          {Object.entries({ category, documentType, retention }).map(([k, v]) => (v ? <input key={k} type="hidden" name={k} value={v} /> : null))}
+          <Input key={query} name="q" type="search" defaultValue={query} placeholder="題名・本文を検索して Enter" aria-label={`${descriptor.label}を検索`} />
+        </form>
+        {categories.length > 1 && <FilterSelect label={areaLabel} options={options('category', categories)} />}
         {isDocs && (
           <>
-            <select name="documentType" defaultValue={documentType} aria-label="目的">
-              <option value="">全目的</option>
-              {DOCUMENT_TYPES.map((t) => (
-                <option value={t} key={t}>{DOCUMENT_TYPE_LABELS[t]}</option>
-              ))}
-            </select>
-            <select name="retention" defaultValue={retention} aria-label="保持区分">
-              <option value="">全区分</option>
-              {DOC_RETENTIONS.map((r) => (
-                <option value={r} key={r}>{DOC_RETENTION_LABELS[r]}</option>
-              ))}
-            </select>
+            <FilterSelect label="目的" options={options('documentType', DOCUMENT_TYPES.map((t) => ({ value: t, label: DOCUMENT_TYPE_LABELS[t] })))} />
+            <FilterSelect label="保持区分" options={options('retention', DOC_RETENTIONS.map((r) => ({ value: r, label: DOC_RETENTION_LABELS[r] })))} />
           </>
         )}
-        <button type="submit">絞り込む</button>
-        {hasFilter && <Link href={descriptor.routeBase}>クリア</Link>}
-      </form>
-
-      <div className="knowledge-grid">
-        {cards.map((item) => (
-          <Link className="knowledge-card" href={item.href} key={item.key}>
-            <div className="knowledge-card-meta">{item.metaChips}</div>
-            <h2>{item.title}</h2>
-            <p>{item.summary || '説明はありません。'}</p>
-            {item.footer}
-            <code>{item.file}</code>
-          </Link>
-        ))}
       </div>
-      {cards.length === 0 && (
-        <div className="empty">{totalCount === 0 ? descriptor.emptyState : '一致する文書はありません。'}</div>
-      )}
+
+      <DataTable columns={columns} rows={rows} emptyText={totalCount === 0 ? descriptor.emptyState : '一致する文書はありません。'} />
     </>
   );
 }

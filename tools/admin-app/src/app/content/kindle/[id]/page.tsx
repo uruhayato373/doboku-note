@@ -4,6 +4,7 @@ import { PageHead } from '@/components/ui';
 import { loadKindlePreview } from '@/lib/kindle';
 import { StatusBadge } from '@/components/admin';
 import { jstDateTime } from '@/lib/format';
+import { kindleStatusToStage, STAGE_LABELS, stageDetail } from '../../../../../../../scripts/lib/content-lifecycle.mjs';
 
 export const dynamic = 'force-dynamic';
 
@@ -21,15 +22,15 @@ export default async function KindlePreviewPage({ params }: { params: Promise<{ 
       <PageHead title={v.title} />
       <p className="mb-4 flex items-center gap-2">
         <Link href="/content/kindle">← Kindle</Link>
-        <StatusBadge tone="neutral">{v.status}</StatusBadge>
+        <StatusBadge tone="neutral">{stageDetail('kindle', v.status)?.label ?? STAGE_LABELS[kindleStatusToStage(v.status) as keyof typeof STAGE_LABELS] ?? v.status}</StatusBadge>
         {v.pages && <span className="text-xs text-muted-foreground">{v.pages.length} ページ・{jstDateTime(v.generatedAt, { short: true })}</span>}
       </p>
 
       {v.matchesEpub === false && (
-        <p className="project-warning-text mb-4 text-sm">EPUB が更新されています（プレビューは古い）</p>
+        <p className="project-warning-text mb-4 text-sm">本の中身を直した後の画像ではありません（古い画像です）</p>
       )}
       {!v.pages && (
-        <p className="mb-4 text-sm text-muted-foreground">プレビュー未生成</p>
+        <p className="mb-4 text-sm text-muted-foreground">ページの画像はまだありません</p>
       )}
 
       <div className="grid grid-cols-[repeat(auto-fill,minmax(240px,1fr))] gap-3">
@@ -47,7 +48,7 @@ export default async function KindlePreviewPage({ params }: { params: Promise<{ 
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={p.url} alt={`${i + 1} ページ`} loading="lazy" className="w-full border" />
             </a>
-            <figcaption className="text-xs text-muted-foreground">{i + 1}・{p.item.split('/').pop()}</figcaption>
+            <figcaption className="text-xs text-muted-foreground">{i + 1}</figcaption>
           </figure>
         ))}
       </div>

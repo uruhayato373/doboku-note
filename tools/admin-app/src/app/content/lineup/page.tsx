@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { numCol, PanelCard, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, StatusBadge, type Tone } from '@/components/admin';
+import { numCol, DetailSheet, DetailText, FilterBar, FilterChip, FilterSelect, TableBody, TableCell, TableFrame, TableHead, TableHeader, TableRow, StatusBadge, type Tone } from '@/components/admin';
+import { Notice } from '@/components/list-page';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import UpcomingEvents from '@/components/UpcomingEvents';
@@ -51,29 +52,32 @@ export default async function LineupPage({ searchParams }: { searchParams: Promi
       <Stack>
       <UpcomingEvents domain="product" />
 
-      {(configErrors.length > 0 || sourceErrors.length > 0) && (
-        <PanelCard title="読み込みの問題">
-          <ul className="text-sm">
-            {sourceErrors.map((e) => (
-              <li key={e.channel} className="project-warning-text">
-                {e.channel}: {e.message}（未検査）
-              </li>
-            ))}
-            {configErrors.map((e) => (
-              <li key={e} className="project-warning-text">config: {e}</li>
-            ))}
-          </ul>
-        </PanelCard>
-      )}
-
-      <div className="flex justify-between text-sm">
-        <span>{detail && <Link href={query({ q: null })}>← 一覧へ</Link>}</span>
-        {showRetired ? (
-          <Link href={query({ retired: null })}>停止中を隠す</Link>
-        ) : (
-          <Link href={query({ retired: '1' })}>停止中も表示する</Link>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <FilterSelect
+          label="資格"
+          options={[
+            { label: 'すべて', href: query({ q: null }), active: !detail },
+            ...view.rows.filter((r) => r.isFirstStage).map((r) => ({ label: r.qualificationLabel, href: query({ q: r.qualificationId }), active: detail === r.qualificationId })),
+          ]}
+        />
+        <FilterBar className="mb-0!">
+          <FilterChip href={query({ retired: null })} active={!showRetired}>販売中・準備中</FilterChip>
+          <FilterChip href={query({ retired: '1' })} active={showRetired}>停止中も含む</FilterChip>
+        </FilterBar>
+        {unclassified.length > 0 && (
+          <span className="inline-flex items-center gap-2 text-sm">
+            <StatusBadge tone="warn">分類できない商品 {unclassified.length} 件</StatusBadge>
+            <DetailSheet trigger="内訳" title="分類できない商品">
+              <DetailText title="商品" items={unclassified.map((i) => `${channels.find((c) => c.id === i.channel)?.label ?? i.channel}: ${i.title}`)} />
+            </DetailSheet>
+          </span>
         )}
       </div>
+      {sourceErrors.map((e) => (
+        <Notice key={e.channel} tone="bad" label="確認できない">{channels.find((c) => c.id === e.channel)?.label ?? e.channel} の記録を読めません</Notice>
+      ))}
+      {configErrors.length > 0 && <Notice tone="bad" label="確認できない">分類の設定に直すところが {configErrors.length} 件あります</Notice>}
+
       <TableFrame>
         <TableHeader>
           <TableRow>
@@ -91,17 +95,6 @@ export default async function LineupPage({ searchParams }: { searchParams: Promi
         </TableBody>
       </TableFrame>
 
-      {unclassified.length > 0 && (
-        <PanelCard title={`未分類 ${unclassified.length} 件`}>
-          <ul className="text-sm">
-            {unclassified.map((i) => (
-              <li key={`${i.channel}:${i.id}`}>
-                <span className="font-mono">{i.channel}</span> {i.title} <span className="font-mono text-muted-foreground">{i.id}</span>
-              </li>
-            ))}
-          </ul>
-        </PanelCard>
-      )}
       </Stack>
     </>
   );
@@ -168,7 +161,7 @@ function ItemTile({ item: i }: { item: LineupItem }) {
     i.title
   );
   return (
-    <div className="flex items-start gap-2" title={i.note ?? i.id}>
+    <div className="flex items-start gap-2" title={i.note}>
       {i.coverUrl ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={i.coverUrl} alt="" width={48} loading="lazy" className="shrink-0 rounded-sm border border-border" />

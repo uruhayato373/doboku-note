@@ -156,7 +156,7 @@ test('現在地: 下の階層の画面・クエリ違いの層・タブの中の
     process.stdout.write(JSON.stringify(['/', '/metrics/kpi', '/todo', '/todo?f=weekly', '/content', '/content/ledger', '/content/kindle/A-01', '/affiliate', '/affiliate/pages', '/sns/x/plans', '/ops/store?k=data&d=site', '/domains/sns', '/strategy/market', '/docs'].map(at)));
   `);
   assert.deepEqual(JSON.parse(out), [
-    'ホーム/ホーム', 'ホーム/ホーム', 'タスク/バックログ', 'タスク/週間', '管理/ファイル', 'コンテンツ台帳/コンテンツ台帳', '販売状態/販売状態', 'アフィリエイト/成果',
-    'アフィリエイト/ページ別の広告', 'SNS/投稿状況', '管理/データ', '管理/領域の概要', '資格と市場/資格と市場', null,
+    'ホーム/ホーム', 'ホーム/ホーム', 'タスク/バックログ', 'タスク/週間', 'データ/ファイル', 'コンテンツ台帳/コンテンツ台帳', '販売状態/販売状態', 'アフィリエイト/成果',
+    'アフィリエイト/ページ別の広告', 'SNS/投稿状況', 'データ/データ', 'データ/領域の概要', '資格と市場/資格と市場', null,
   ]);
 });

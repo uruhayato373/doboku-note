@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DataTable, FilterBar, FilterChip, PanelCard, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, FilterBar, FilterChip, FilterSelect, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import UpcomingEvents from '@/components/UpcomingEvents';
 import { domainList, domainOverview } from '@/lib/domains';
@@ -10,29 +11,29 @@ export const dynamic = 'force-dynamic';
 
 const TIER: Record<string, string> = { high: '高', mid: '中', low: '低', hold: '判断待ち' };
 
-const CARD_COLUMNS: DataTableColumn[] = [
+const CARD_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'id', label: 'ID' },
   { key: 'title', label: 'タスク', wrap: true },
   { key: 'tier', label: '優先度' },
   { key: 'state', label: '状態' },
 ];
-const MEMBER_COLUMNS: DataTableColumn[] = [
+const MEMBER_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'name', label: '名前' },
   { key: 'kind', label: '種類' },
   { key: 'role', label: '役割' },
   { key: 'target', label: '対象' },
 ];
-const DOC_COLUMNS: DataTableColumn[] = [
+const DOC_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'name', label: '文書' },
   { key: 'updates', label: '更新' },
   { key: 'approves', label: '承認' },
 ];
-const ROLE_COLUMNS: DataTableColumn[] = [
+const ROLE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'item', label: '項目' },
   { key: 'who', label: '担当' },
   { key: 'note', label: '補足', wrap: true },
 ];
-const DATASET_COLUMNS: DataTableColumn[] = [
+const DATASET_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'id', label: 'データ' },
   { key: 'writers', label: '書き手', wrap: true },
 ];
@@ -46,11 +47,12 @@ function docHref(path: string): string {
 }
 
 /**
- * /domains/<id> — 領域の概要。次の予定・やりかけのタスク・使うスキルとエージェント・関連文書を1画面に。
+ * /domains/<id> — 領域の概要。次の予定・やりかけのタスク・使うスキルとエージェント・関連文書を切り替えて見る。
  * 領域の正本は config/domains.json（左メニューの 管理 ＞ 領域の概要 から開く）。
  */
-export default async function DomainPage({ params }: { params: Promise<{ id: string }> }) {
+export default async function DomainPage({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ tab?: string }> }) {
   const { id } = await params;
+  const { tab: tabParam } = await searchParams;
   const o = domainOverview(id);
   if (!o) notFound();
   const { domain, cards, skills, agents, documents, roles, datasets } = o;
@@ -122,42 +124,49 @@ export default async function DomainPage({ params }: { params: Promise<{ id: str
     };
   });
 
+  const tabs = [
+    { id: 'tasks', label: 'タスク', count: cards.length },
+    { id: 'roles', label: '担当', count: roleRows.length },
+    { id: 'data', label: 'データ', count: datasets.length },
+    { id: 'members', label: 'スキル・エージェント', count: members.length },
+    { id: 'docs', label: '文書', count: documents.length },
+  ];
+  const tab = tabs.find((t) => t.id === tabParam)?.id ?? 'tasks';
+
   return (
-    <>
+    <Stack>
       <PageHead title={domain.label} />
-      <FilterBar>
-        {domainList().map((d) => (
-          <FilterChip key={d.id} href={`/domains/${d.id}`} active={d.id === domain.id}>
-            {d.label}
+      <FilterSelect label="領域" options={domainList().map((d) => ({ label: d.label, href: `/domains/${d.id}?tab=${tab}`, active: d.id === domain.id }))} />
+      <UpcomingEvents domain={domain.id as ScheduleDomain} limit={3} />
+      <FilterBar className="mb-0!">
+        {tabs.map((t) => (
+          <FilterChip key={t.id} href={`/domains/${domain.id}?tab=${t.id}`} active={t.id === tab}>
+            {t.label} {t.count}
           </FilterChip>
         ))}
       </FilterBar>
-      <UpcomingEvents domain={domain.id as ScheduleDomain} />
 
-      <div className="grid cols-2">
-        <PanelCard title={<>担当 <span className="sub">空白 {roles?.gaps.length ?? 0} 件</span></>}>
-          <DataTable columns={ROLE_COLUMNS} rows={roleRows} pageSize={50} emptyText="未設定（領域の正本の roles）" />
-        </PanelCard>
-        <PanelCard title={<>持ち物（データ） <span className="sub">{datasets.length} 件・書き手未記入 {unwritten} 件</span></>}>
-          <DataTable columns={DATASET_COLUMNS} rows={datasetRows} pageSize={20} filter={datasetRows.length > 20 ? 'データ・書き手で絞り込む' : undefined} emptyText="なし" />
-        </PanelCard>
-      </div>
-
-      <PanelCard title={<>タスク <span className="sub">{cards.length} 件</span></>} className="mt-4">
-        <DataTable columns={CARD_COLUMNS} rows={cardRows} pageSize={50} filter={cards.length > 30 ? 'ID・タスクで絞り込む' : undefined} emptyText="なし" />
-      </PanelCard>
-
-      <div className="grid cols-2 mt-4">
-        <PanelCard title={<>スキル・エージェント <span className="sub">{skills.length + agents.length} 件</span></>}>
-          <DataTable columns={MEMBER_COLUMNS} rows={memberRows} pageSize={50} filter={memberRows.length > 30 ? '名前で絞り込む' : undefined} emptyText="なし" />
-        </PanelCard>
-        <PanelCard
-          title={<>文書 <span className="sub">{documents.length} 件</span></>}
-          action={<Link href="/docs" className="text-xs font-normal">すべての文書を探す →</Link>}
-        >
-          <DataTable columns={DOC_COLUMNS} rows={docRows} pageSize={50} filter={docRows.length > 30 ? '文書で絞り込む' : undefined} emptyText="なし" />
-        </PanelCard>
-      </div>
-    </>
+      {tab === 'tasks' && (
+        <DataTable columns={CARD_COLUMNS} rows={cardRows} filter={cards.length > 30 ? 'ID・タスクで絞り込む' : undefined} emptyText="なし" />
+      )}
+      {tab === 'roles' && (
+        <Section title={`担当（空白 ${roles?.gaps.length ?? 0} 件）`}>
+          <DataTable columns={ROLE_COLUMNS} rows={roleRows} emptyText="未設定" />
+        </Section>
+      )}
+      {tab === 'data' && (
+        <Section title={`持ち物（書き手未記入 ${unwritten} 件）`}>
+          <DataTable columns={DATASET_COLUMNS} rows={datasetRows} filter={datasetRows.length > 20 ? 'データ・書き手で絞り込む' : undefined} emptyText="なし" />
+        </Section>
+      )}
+      {tab === 'members' && (
+        <DataTable columns={MEMBER_COLUMNS} rows={memberRows} filter={memberRows.length > 30 ? '名前で絞り込む' : undefined} emptyText="なし" />
+      )}
+      {tab === 'docs' && (
+        <Section title="文書" note={<Link href="/docs" className="text-xs">すべての文書を探す</Link>}>
+          <DataTable columns={DOC_COLUMNS} rows={docRows} filter={docRows.length > 30 ? '文書で絞り込む' : undefined} emptyText="なし" />
+        </Section>
+      )}
+    </Stack>
   );
 }

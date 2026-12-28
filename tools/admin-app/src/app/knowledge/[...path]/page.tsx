@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { DetailList, DetailSheet } from '@/components/admin';
 import { loadKnowledgeDocument } from '@/lib/knowledge';
 
 export const dynamic = 'force-dynamic';
@@ -17,7 +18,9 @@ export default async function KnowledgeDetailPage({ params }: Props) {
         <div>
           <Link href="/knowledge">← ナレッジ一覧</Link>
           <h1>{document.title}</h1>
-          <code>{document.file}</code>
+          <DetailSheet trigger={<span className="text-xs text-muted-foreground">ファイル</span>} title={document.title}>
+            <DetailList items={[{ label: 'ファイル', value: <code className="break-all text-xs">{document.file}</code> }]} />
+          </DetailSheet>
         </div>
       </div>
       <article className="knowledge-document">

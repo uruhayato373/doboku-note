@@ -34,7 +34,7 @@ export default async function KpiTreePage({ searchParams }: { searchParams: Prom
       <PageHead title={`KPI ツリー（${v.month}）`} />
       <Stack>
         <div className="flex items-center gap-3 text-sm">
-          <Link href={`/?month=${v.month}`}>← KPI へ戻る</Link>
+          <Link href={`/?month=${v.month}`}>← ホームへ戻る</Link>
           <MonthPicker month={v.month} max={jstMonth()} basePath="/metrics/kpi" />
         </div>
         <TableFrame>

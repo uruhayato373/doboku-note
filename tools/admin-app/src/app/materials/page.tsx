@@ -1,6 +1,9 @@
 import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, FilterBar } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, ScreenTabs, StatRow, StatusBadge, type DataTableRow, type UpTo5, type DataTableColumn } from '@/components/admin';
+import { ListPage, ListView, Notice, type ListColumns, type ListRow } from '@/components/list-page';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
+import { ATTENTION } from '@/lib/list-view';
 import { findRepoRoot } from '@/lib/repo-root';
 import { expansionReport, sourceSummary, linkedProductsByUnit, siteWiring, DECISION_LABELS } from '../../../../../scripts/lib/content-expansion.mjs';
 import categories from '../../../../../src/config/categories.json';
@@ -65,28 +68,21 @@ const pct = (n: number, d: number) => (d ? `${Math.round((n / d) * 100)}%` : '�
 const ratio = (n: number, d: number) => (d ? (n / d) * 100 : null);
 const Dash = () => <span className="text-muted-foreground">—</span>;
 
-const SOURCE_COLUMNS: DataTableColumn[] = [
+const SOURCE_COLUMNS: ListColumns = [
   { key: 'title', label: '教材', wrap: true },
   { key: 'units', label: '論点', num: true },
   { key: 'content', label: '本文', num: true },
-  { key: 'visual', label: '図解', num: true },
-  { key: 'sns', label: 'SNS', num: true },
   { key: 'products', label: '商品', num: true },
-  { key: 'pages', label: '配線先', num: true },
-  { key: 'shown', label: '検索で表示', num: true },
-  { key: 'planned', label: '展開予定', num: true },
   { key: 'attention', label: '要確認', num: true },
 ];
-const UNIT_COLUMNS: DataTableColumn[] = [
+const UNIT_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'need', label: '論点', wrap: true },
   { key: 'content', label: '本文' },
   { key: 'visual', label: '図解' },
   { key: 'derivative', label: 'SNS' },
-  { key: 'articles', label: '記事', num: true },
-  { key: 'snsFiles', label: 'SNS原稿', num: true },
   { key: 'backlog', label: '展開予定' },
 ];
-const PAGE_COLUMNS: DataTableColumn[] = [
+const PAGE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'title', label: 'ページ', wrap: true },
   { key: 'state', label: '状態' },
   { key: 'units', label: '論点', num: true },
@@ -94,24 +90,8 @@ const PAGE_COLUMNS: DataTableColumn[] = [
   { key: 'clicks', label: 'クリック', num: true },
 ];
 
-/** 本文の割合（対象外を除いた論点に対する内容対応ありの割合）と、100% に届かない理由の内訳。 */
-function ContentCell({ m }: { m: Summary }) {
-  const notes = [
-    m.contentBlocked > 0 && <span key="b" className="project-warning-text">原典待ち {m.contentBlocked}</span>,
-    m.contentPartial > 0 && <span key="p" className="project-warning-text">一部対応 {m.contentPartial}</span>,
-    m.contentUnreviewed > 0 && <span key="u" className="project-warning-text">未確認 {m.contentUnreviewed}</span>,
-    m.contentExcluded > 0 && <span key="e" className="text-muted-foreground">対象外 {m.contentExcluded}</span>,
-  ].filter(Boolean);
-  return (
-    <>
-      {pct(m.content, m.contentTarget)}
-      {notes.length > 0 && <div className="flex flex-col items-end text-[11px] leading-tight">{notes}</div>}
-    </>
-  );
-}
-
 /**
- * /materials — 教材（人が見る画面）。一覧は教材ごとの展開状況（本文・図解・SNS・商品）、
+ * /materials — 教材（人が見る画面）。一覧は教材ごとの本文・商品の割合と要確認の数（最初は要確認のある教材だけ）、
  * `?id=<教材id>` はその教材の論点ごとの展開先と、展開予定（バックログのカード）を出す。論点の行を開くと
  * 判定の理由・根拠の箇所・成果物が確認後に変わったかを出す。`&only=attention` は要確認（未確認・原典待ち・
  * 変更後の再確認）の論点だけに絞る。
@@ -123,8 +103,8 @@ function ContentCell({ m }: { m: Summary }) {
  * 根拠の論点数・同じページを使う他の教材（逆引き）と並べる（siteWiring・派生情報で台帳には書かない）。
  * 教材の本文は出さない（論点と展開状況だけ）。
  */
-export default async function MaterialsPage({ searchParams }: { searchParams: Promise<{ id?: string; only?: string; view?: string }> }) {
-  const { id, only, view } = await searchParams;
+export default async function MaterialsPage({ searchParams }: { searchParams: Promise<{ id?: string; only?: string; view?: string; list?: string }> }) {
+  const { id, only, view, list } = await searchParams;
   let report: { sources: Source[]; issues: string[] };
   let linked: Map<string, string[]>;
   let wiring: Wiring;
@@ -136,7 +116,7 @@ export default async function MaterialsPage({ searchParams }: { searchParams: Pr
     return (
       <>
         <PageHead title="教材" />
-        <p className="text-sm text-muted-foreground">教材の対応表を読み取れません。</p>
+        <p className="text-sm text-muted-foreground">教材の一覧を読み取れません。</p>
       </>
     );
   }
@@ -144,50 +124,28 @@ export default async function MaterialsPage({ searchParams }: { searchParams: Pr
   // 商品＝台帳に記録した商品原稿、または論点の記事へリンクしている note / Kindle（関連商品・派生情報）
   const products = (u: Unit) => [...new Set([...u.productArtifacts.map((a) => a.path), ...(linked.get(u.id) ?? [])])];
   if (source && view === 'site') return <SiteView source={source} wiring={wiring} sources={report.sources} />;
-  return source ? <Detail source={source} products={products} onlyAttention={only === 'attention'} sitePages={wiring.bySource.get(source.sourceId)?.length ?? 0} book={loadBookCoverage(findRepoRoot(), source.sourceId)} /> : <List sources={report.sources} issues={report.issues} products={products} wiring={wiring} />;
+  return source ? <Detail source={source} products={products} only={only} sitePages={wiring.bySource.get(source.sourceId)?.length ?? 0} book={loadBookCoverage(findRepoRoot(), source.sourceId)} /> : <List sources={report.sources} issues={report.issues} products={products} view={list} />;
 }
 
-function List({ sources, issues, products, wiring }: { sources: Source[]; issues: string[]; products: (u: Unit) => string[]; wiring: Wiring }) {
-  const rows: DataTableRow[] = sources.map((s) => {
+function List({ sources, issues, products, view }: { sources: Source[]; issues: string[]; products: (u: Unit) => string[]; view?: string }) {
+  const rows: ListRow[] = sources.map((s) => {
     const m = sourceSummary(s) as Summary;
     const attention = m.pending + m.blocked + m.stale;
     const productUnits = s.units.filter((u) => products(u).length > 0).length;
-    const pages = wiring.bySource.get(s.sourceId) ?? [];
-    const shown = pages.filter((p) => p.impressions > 0).length;
-    const siteHref = `/materials?id=${encodeURIComponent(s.sourceId)}&view=site`;
     return {
       id: s.sourceId,
+      views: attention ? [ATTENTION] : [],
       values: {
         title: s.title,
         units: m.units,
         content: ratio(m.content, m.contentTarget),
-        visual: m.visual,
-        sns: m.sns,
         products: productUnits ? ratio(productUnits, m.units) : null,
-        pages: pages.length || null,
-        shown: pages.length ? ratio(shown, pages.length) : null,
-        planned: m.planned || null,
         attention,
       },
       cells: {
         title: <Link href={`/materials?id=${encodeURIComponent(s.sourceId)}`}>{s.title}</Link>,
-        content: <ContentCell m={m} />,
-        visual: (
-          <>
-            {m.visual}
-            {m.visualNeeded > 0 && <span className="project-warning-text"> +要{m.visualNeeded}</span>}
-          </>
-        ),
-        sns: (
-          <>
-            {m.sns}
-            {m.snsNeeded > 0 && <span className="project-warning-text"> +要{m.snsNeeded}</span>}
-          </>
-        ),
+        content: pct(m.content, m.contentTarget),
         products: productUnits ? pct(productUnits, m.units) : <Dash />,
-        pages: pages.length ? <Link href={siteHref}>{pages.length}</Link> : <Dash />,
-        shown: pages.length ? pct(shown, pages.length) : <Dash />,
-        planned: m.planned || <Dash />,
         attention: attention ? (
           <Link className="project-warning-text" href={`/materials?id=${encodeURIComponent(s.sourceId)}&only=attention`}>{attention}</Link>
         ) : (
@@ -197,39 +155,54 @@ function List({ sources, issues, products, wiring }: { sources: Source[]; issues
     };
   });
   return (
-    <>
-      <PageHead title="教材" />
-      {issues.length > 0 && (
-        <PanelCard title={`台帳の確認が必要 ${issues.length} 件`}>
-          <ul className="text-xs">
-            {issues.map((x) => <li key={x}>{x}</li>)}
-          </ul>
-        </PanelCard>
-      )}
-      <DataTable columns={SOURCE_COLUMNS} rows={rows} pageSize={100} filter="教材で絞り込む" />
-    </>
+    <ListPage
+      title="教材"
+      href={(v) => `/materials?list=${v}`}
+      view={view}
+      model={{
+        columns: SOURCE_COLUMNS,
+        rows,
+        views: [],
+        attention: {
+          checked: `${sources.length} 教材の論点を確認`,
+          problems: issues.length ? [`教材の一覧に直すところが ${issues.length} 件あります（${issues.slice(0, 3).join(' / ')}）`] : [],
+        },
+        search: '教材で絞り込む',
+      }}
+    />
   );
 }
 
-function Detail({ source, products, onlyAttention, sitePages, book }: { source: Source; products: (u: Unit) => string[]; onlyAttention: boolean; sitePages: number; book: BookCoverage | null }) {
+/** 教材の詳細の中の移動（論点 ↔ サイトの配線先） */
+function DetailTabs({ base, site, sitePages }: { base: string; site: boolean; sitePages: number }) {
+  return (
+    <ScreenTabs
+      tabs={[
+        { label: '論点', href: base, active: !site },
+        { label: `サイトのページ ${sitePages}`, href: `${base}&view=site`, active: site },
+      ]}
+      links={[{ label: '教材の一覧', href: '/materials' }]}
+    />
+  );
+}
+
+function Detail({ source, products, only, sitePages, book }: { source: Source; products: (u: Unit) => string[]; only?: string; sitePages: number; book: BookCoverage | null }) {
   const m = sourceSummary(source) as Summary;
-  const units = onlyAttention ? source.units.filter(needsAttention) : source.units;
   const base = `/materials?id=${encodeURIComponent(source.sourceId)}`;
   const siteCount = (u: Unit) => u.artifacts.filter((a) => a.path.startsWith('content/site/')).length;
   const snsCount = (u: Unit) => u.artifacts.filter((a) => a.path.startsWith('content/sns/')).length;
-  const unitRows: DataTableRow[] = units.map((u) => {
+  const unitRows: ListRow[] = source.units.map((u) => {
     const prods = products(u);
     const contentText = label(u.content) + (u.stale ? '・再確認' : '');
     const warnDecision = (d: string) => ['needed', 'unreviewed'].includes(d);
     return {
       id: u.id,
+      views: needsAttention(u) ? [ATTENTION] : [],
       values: {
         need: u.need,
         content: contentText,
         visual: label(u.visual.decision),
         derivative: label(u.derivative.decision),
-        articles: siteCount(u) || null,
-        snsFiles: snsCount(u) || null,
         backlog: (u.backlogIds ?? []).join(' ') || null,
       },
       cells: {
@@ -240,6 +213,8 @@ function Detail({ source, products, onlyAttention, sitePages, book }: { source: 
                 { label: '本文', value: contentText },
                 { label: '図解', value: label(u.visual.decision) },
                 { label: 'SNS', value: label(u.derivative.decision) },
+                { label: '記事の数', value: siteCount(u) || null },
+                { label: 'SNS原稿の数', value: snsCount(u) || null },
                 { label: '確認の深さ', value: evidenceLabels[u.evidenceLevel] ?? u.evidenceLevel },
               ]}
             />
@@ -254,8 +229,6 @@ function Detail({ source, products, onlyAttention, sitePages, book }: { source: 
         content: <State text={contentText} warn={needsAttention(u)} />,
         visual: <State text={label(u.visual.decision)} warn={warnDecision(u.visual.decision)} />,
         derivative: <State text={label(u.derivative.decision)} warn={warnDecision(u.derivative.decision)} />,
-        articles: siteCount(u) || <span className="text-muted-foreground">—</span>,
-        snsFiles: snsCount(u) || <span className="text-muted-foreground">—</span>,
         backlog: (
           <>
             {(u.backlogIds ?? []).map((b) => (
@@ -268,25 +241,38 @@ function Detail({ source, products, onlyAttention, sitePages, book }: { source: 
       },
     };
   });
+  const breakdown = [
+    m.contentBlocked > 0 && `原典待ち ${m.contentBlocked}`,
+    m.contentPartial > 0 && `一部対応 ${m.contentPartial}`,
+    m.contentUnreviewed > 0 && `未確認 ${m.contentUnreviewed}`,
+    m.contentExcluded > 0 && `対象外 ${m.contentExcluded}`,
+  ].filter(Boolean).join('・');
   return (
     <>
       <PageHead title={`教材：${source.title}`} />
-      <div className="small mb-2 flex justify-between">
-        <Link href="/materials">← 教材一覧へ</Link>
-        <span className="muted">
-          論点 {m.units} · 本文 {pct(m.content, m.contentTarget)}
-          {m.contentExcluded > 0 && `（対象外 ${m.contentExcluded} を除く）`}
-          {m.contentBlocked > 0 && ` · 原典待ち ${m.contentBlocked}`}
-          {m.contentPartial > 0 && ` · 一部対応 ${m.contentPartial}`} · 図解 {m.visual} · SNS {m.sns} · 商品 {pct(source.units.filter((u) => products(u).length > 0).length, m.units)}
-        </span>
-      </div>
-      <FilterBar className="small mb-2!">
-        {onlyAttention ? <Link href={base}>すべての論点（{source.units.length}）</Link> : <strong>すべての論点（{source.units.length}）</strong>}
-        {onlyAttention ? <strong>要確認のみ（{units.length}）</strong> : <Link href={`${base}&only=attention`}>要確認のみ（{source.units.filter(needsAttention).length}）</Link>}
-        <Link href={`${base}&view=site`}>サイトの配線先（{sitePages}）</Link>
-      </FilterBar>
-      {book && <BookCoverageLine book={book} />}
-      <DataTable columns={UNIT_COLUMNS} rows={unitRows} filter="論点で絞り込む" />
+      <Stack>
+        <DetailTabs base={base} site={false} sitePages={sitePages} />
+        <StatRow
+          items={[
+            { label: `本文（論点 ${m.units}）`, value: pct(m.content, m.contentTarget), sub: breakdown || undefined },
+            { label: '商品', value: pct(source.units.filter((u) => products(u).length > 0).length, m.units) },
+            { label: '図解', value: m.visual, sub: m.visualNeeded ? `あと ${m.visualNeeded} 必要` : undefined },
+            { label: 'SNS', value: m.sns, sub: m.snsNeeded ? `あと ${m.snsNeeded} 必要` : undefined },
+          ]}
+        />
+        {book && <BookCoverageLine book={book} />}
+        <ListView
+          href={(v) => `${base}&only=${v}`}
+          view={only}
+          model={{
+            columns: UNIT_COLUMNS,
+            rows: unitRows,
+            views: [],
+            attention: { checked: `${source.units.length} 論点を確認`, problems: [] },
+            search: '論点で絞り込む',
+          }}
+        />
+      </Stack>
     </>
   );
 }
@@ -306,89 +292,82 @@ function SiteView({ source, wiring, sources }: { source: Source; wiring: Wiring;
     sections.get(key)!.push(p);
   }
   const shown = pages.filter((p) => p.impressions > 0).length;
+  const measured = Boolean(wiring.gsc.file);
   return (
     <>
       <PageHead title={`教材：${source.title}`} />
-      <div className="small mb-2 flex justify-between">
-        <Link href="/materials">← 教材一覧へ</Link>
-        <span className="muted">
-          配線先 {pages.length} ページ · 検索で表示あり {shown} · 表示 {num(pages.reduce((a, p) => a + p.impressions, 0))} · クリック {num(pages.reduce((a, p) => a + p.clicks, 0))}
-          {wiring.gsc.period && `（${wiring.gsc.period}）`}
-        </span>
-      </div>
-      <FilterBar className="small mb-2!">
-        <Link href={base}>すべての論点（{source.units.length}）</Link>
-        <Link href={`${base}&only=attention`}>要確認のみ（{source.units.filter(needsAttention).length}）</Link>
-        <strong>サイトの配線先（{pages.length}）</strong>
-      </FilterBar>
-      {!wiring.gsc.file && <p className="project-warning-text text-xs">表示・クリックは未取得（0 ではありません）</p>}
-      {pages.length === 0 && <p className="text-sm">配線先のページはありません。</p>}
-      {[...sections].map(([key, list]) => (
-        <div key={key} className="mb-4">
-          <PanelCard title={<>{key} <span className="text-xs font-normal text-muted-foreground">{list.length} ページ</span></>}>
-          <DataTable
-            columns={PAGE_COLUMNS}
-            rows={list.map((p) => {
-              const others = (wiring.byPage.get(p.slug) ?? []).filter((o) => o.sourceId !== source.sourceId);
-              return {
-                id: p.slug,
-                values: {
-                  title: p.title,
-                  state: p.published ? '公開' : '非公開',
-                  units: p.units,
-                  impressions: p.impressions,
-                  clicks: p.clicks,
-                },
-                cells: {
-                  title: (
-                    <DetailSheet trigger={p.title} title={p.title} description={p.slug}>
-                      <DetailList
-                        items={[
-                          { label: '公開', value: p.published ? '公開' : '非公開' },
-                          { label: '論点', value: p.units },
-                          { label: '表示', value: num(p.impressions) },
-                          { label: 'クリック', value: num(p.clicks) },
-                          { label: 'ページ', value: p.url ? <a href={`${SITE_ORIGIN}${p.url}`} target="_blank" rel="noreferrer">{p.url}</a> : null },
-                          { label: 'ほかの教材', value: others.length ? others.map((o) => <div key={o.sourceId}><Link href={`/materials?id=${encodeURIComponent(o.sourceId)}&view=site`}>{titleOf(o.sourceId)}</Link></div>) : null },
-                        ]}
-                      />
-                    </DetailSheet>
-                  ),
-                  state: p.published ? <span className="text-xs">公開</span> : <StatusBadge tone="warn">非公開</StatusBadge>,
-                  impressions: p.impressions ? num(p.impressions) : <span className="text-muted-foreground">0</span>,
-                  clicks: p.clicks ? num(p.clicks) : <span className="text-muted-foreground">0</span>,
-                },
-              };
-            })}
-            pageSize={100}
-            filter={list.length > 30 ? 'ページで絞り込む' : undefined}
-          />
-          </PanelCard>
-        </div>
-      ))}
+      <Stack>
+        <DetailTabs base={base} site sitePages={pages.length} />
+        <StatRow
+          items={[
+            { label: '検索で表示あり', value: measured ? `${shown} / ${pages.length}` : '—' },
+            { label: '表示', value: measured ? num(pages.reduce((a, p) => a + p.impressions, 0)) : '—', sub: wiring.gsc.period ?? undefined },
+            { label: 'クリック', value: measured ? num(pages.reduce((a, p) => a + p.clicks, 0)) : '—' },
+          ]}
+        />
+        {!measured && <Notice tone="warn" label="未取得">検索の表示とクリックはまだ取れていません</Notice>}
+        {pages.length === 0 && <p className="m-0 text-sm">この教材を使っているページはありません。</p>}
+        {[...sections].map(([key, list]) => (
+          <Section key={key} title={`${key}（${list.length} ページ）`}>
+            <DataTable
+              columns={PAGE_COLUMNS}
+              rows={list.map((p): DataTableRow => {
+                const others = (wiring.byPage.get(p.slug) ?? []).filter((o) => o.sourceId !== source.sourceId);
+                return {
+                  id: p.slug,
+                  values: {
+                    title: p.title,
+                    state: p.published ? '公開' : '非公開',
+                    units: p.units,
+                    impressions: measured ? p.impressions : null,
+                    clicks: measured ? p.clicks : null,
+                  },
+                  cells: {
+                    title: (
+                      <DetailSheet trigger={p.title} title={p.title} description={p.slug}>
+                        <DetailList
+                          items={[
+                            { label: 'ページ', value: p.url ? <a href={`${SITE_ORIGIN}${p.url}`} target="_blank" rel="noreferrer">開く</a> : null },
+                            { label: 'ほかの教材', value: others.length ? others.map((o) => <div key={o.sourceId}><Link href={`/materials?id=${encodeURIComponent(o.sourceId)}&view=site`}>{titleOf(o.sourceId)}</Link></div>) : null },
+                          ]}
+                        />
+                      </DetailSheet>
+                    ),
+                    state: p.published ? <span className="text-xs">公開</span> : <StatusBadge tone="warn">非公開</StatusBadge>,
+                    impressions: measured ? num(p.impressions) : <Dash />,
+                    clicks: measured ? num(p.clicks) : <Dash />,
+                  },
+                };
+              })}
+              filter={list.length > 30 ? 'ページで絞り込む' : undefined}
+            />
+          </Section>
+        ))}
+      </Stack>
     </>
   );
 }
 
-/** 原本が全部ページ画像・文字起こしになっているか。除外は理由つき、文字起こしの残りは追うカードか理由つき。 */
+/** 原本が全部ページ画像・文字起こしになっているか。内訳はシートに置く。 */
 function BookCoverageLine({ book }: { book: BookCoverage }) {
   const ocrDone = book.ocr ? book.ocr.complete + book.ocr.notNeeded : 0;
   const ocrTotal = book.imagedPages ?? 0;
   const ok = book.manifestMatchesPlan && book.ocr && ocrDone === ocrTotal;
   return (
-    <div className="small mb-2 flex flex-wrap items-center">
-      <span className={ok ? 'text-muted-foreground' : 'project-warning-text'}>
-        原本 {book.pdfPages} 頁 · 除外 {book.excludedPdfPages} 頁 · ページ画像 {book.imagedPages ?? '—'}
-        {book.manifestMatchesPlan === false && `（計画 ${book.plannedPages} と不一致）`} · 文字起こし {ocrDone}/{ocrTotal}
-        {ocrDone < ocrTotal && (book.ocrUntracked ? '（残りを誰も追っていない）' : `（残りは ${book.ocrTracking}）`)}
-      </span>
-      {book.exclusions.length > 0 && (
-        <span className="ml-3">
-          <DetailSheet trigger="除外の内訳" title="除外の内訳">
-            <DetailText title="除外" items={book.exclusions.map((e) => `${e.pages} 頁（分冊 ${e.files.join(',')}）: ${e.reason}`)} />
-          </DetailSheet>
-        </span>
-      )}
+    <div className="flex flex-wrap items-center gap-2 text-sm">
+      <StatusBadge tone={ok ? 'good' : 'warn'}>{ok ? '本の取り込み 済' : '本の取り込み 途中'}</StatusBadge>
+      <DetailSheet trigger="取り込みの内訳" title="本の取り込み">
+        <DetailList
+          items={[
+            { label: '原本', value: `${book.pdfPages} 頁` },
+            { label: '除外', value: `${book.excludedPdfPages} 頁` },
+            { label: 'ページ画像', value: book.imagedPages == null ? '—' : `${book.imagedPages} 頁${book.manifestMatchesPlan === false ? `（計画 ${book.plannedPages} 頁と合わない）` : ''}` },
+            { label: '文字起こし', value: `${ocrDone} / ${ocrTotal}` },
+            { label: '残り', value: ocrDone < ocrTotal ? (book.ocrUntracked ? '誰も追っていない' : `${book.ocrTracking} で対応`) : null },
+          ]}
+        />
+        <DetailText title="除外の内訳" items={book.exclusions.map((e) => `${e.pages} 頁（分冊 ${e.files.join(',')}）: ${e.reason}`)} />
+      </DetailSheet>
     </div>
   );
 }

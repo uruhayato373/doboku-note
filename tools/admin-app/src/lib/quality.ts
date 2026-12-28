@@ -71,6 +71,21 @@ export interface QualitySummary {
   history: HistoryPoint[];
 }
 
+/** 規則の番号 → 名前。名前の正本は検査スクリプト冒頭の一覧（「 *   1-4 MEDIUM 名前（補足）」の行） */
+export function qualityRuleNames(): Record<string, string> {
+  let src = '';
+  try {
+    src = readFileSync(repoPath('scripts', 'checks', 'lint-mdx-mobile.mjs'), 'utf8');
+  } catch {
+    return {};
+  }
+  const out: Record<string, string> = {};
+  for (const m of src.matchAll(/^ \*\s+(\d+-\d+)\s+(?:HIGH|MEDIUM|LOW)\s+(.+)$/gm)) {
+    out[m[1]!] = m[2]!.split(/（| — |。/)[0]!.replace(/`/g, '').trim();
+  }
+  return out;
+}
+
 export function qualitySummary(): QualitySummary {
   const baseline = readJson<{ counts?: Record<string, Record<string, number>> }>(
     repoPath('.claude', 'state', 'quality', 'lint-baseline.json'),

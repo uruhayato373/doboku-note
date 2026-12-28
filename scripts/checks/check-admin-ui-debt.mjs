@@ -18,6 +18,9 @@
  *   handTable    表を手で組む（<TableFrame> と shadcn の <Table>）。一覧は DataTable（並べ替え・絞り込み・ページ送り）で作り、
  *                行・列の結合や合計行など形の違う表だけ TableFrame に残す
  *   handChip     絞り込みを filterbar・chip のクラスで手で組む（2026-11-06 追加。components/admin の FilterBar・FilterChip を使う）
+ *   tableInCard  表をカード（PanelCard）に入れる（2026-12-28 追加。表は Section の見出しの下か、ページに直に置く）
+ *   looseStat    StatCard をページで直に並べる（StatRow を使う。1 画面 4 つまでを型が守る）
+ *   sideRail     右に常設する欄（<aside>。絞り込みは表の上の FilterBar・FilterSelect、詳細は DetailSheet。文書の目次だけは可）
  *
  * 判定:
  *   基準値（.claude/config/admin-ui-debt-baseline.json）より増えたページがあれば exit 1。
@@ -50,8 +53,11 @@ const RE_UI_CARD = /<Card[\s>]/g;
 const RE_UI_BADGE = /<Badge[\s>]/g;
 const RE_HAND_TABLE = /<TableFrame[\s>]|<Table[\s>]/g;
 const RE_HAND_CHIP = /className="filterbar\b|<Link\b[^>]*className=(\{\s*'chip'|"chip")/g;
-export const KEYS = ['rawCard', 'inlineStyle', 'rawTable', 'rawBadge', 'uiCard', 'uiBadge', 'handTable', 'handChip'];
-const LABEL = { rawCard: '生の card クラス', inlineStyle: 'インライン style', rawTable: '生の <table>', rawBadge: '生の badge クラス', uiCard: 'shadcn の Card の直接利用', uiBadge: 'shadcn の Badge の直接利用', handTable: '手で組んだ表', handChip: '手で組んだ絞り込み' };
+const RE_LOOSE_STAT = /<StatCard[\s>]/g;
+const RE_SIDE_RAIL = /<aside[\s>]/g;
+const RE_PANEL = /<PanelCard\b[\s\S]*?<\/PanelCard>/g;
+export const KEYS = ['rawCard', 'inlineStyle', 'rawTable', 'rawBadge', 'uiCard', 'uiBadge', 'handTable', 'handChip', 'tableInCard', 'looseStat', 'sideRail'];
+const LABEL = { rawCard: '生の card クラス', inlineStyle: 'インライン style', rawTable: '生の <table>', rawBadge: '生の badge クラス', uiCard: 'shadcn の Card の直接利用', uiBadge: 'shadcn の Badge の直接利用', handTable: '手で組んだ表', handChip: '手で組んだ絞り込み', tableInCard: 'カードの中の表', looseStat: 'StatCard の直接利用', sideRail: '右に常設した欄' };
 
 /** ソース 1 本の件数を数える（テストから使う純関数）。 */
 export function countDebt(src) {
@@ -70,7 +76,10 @@ export function countDebt(src) {
   const uiBadge = (src.match(RE_UI_BADGE) || []).length;
   const handTable = (src.match(RE_HAND_TABLE) || []).length;
   const handChip = (src.match(RE_HAND_CHIP) || []).length;
-  return { rawCard, inlineStyle, rawTable, rawBadge, uiCard, uiBadge, handTable, handChip };
+  const tableInCard = (src.match(RE_PANEL) || []).filter((b) => /<DataTable[\s>]|<TableFrame[\s>]/.test(b)).length;
+  const looseStat = (src.match(RE_LOOSE_STAT) || []).length;
+  const sideRail = (src.match(RE_SIDE_RAIL) || []).length;
+  return { rawCard, inlineStyle, rawTable, rawBadge, uiCard, uiBadge, handTable, handChip, tableInCard, looseStat, sideRail };
 }
 
 /** 基準値と比べる（テストから使う純関数）。 */
@@ -106,7 +115,7 @@ function main() {
 
   if (argv.includes('--update')) {
     const doc = {
-      _comment: 'check-admin-ui-debt のラチェット基準値。ページごとの生 card クラス・インライン style・生の <table>・生の badge クラス・shadcn の Card と Badge の直接利用・手で組んだ表の件数。増えたら CI が落ちる。shadcn 部品へ移して減らしたら `node scripts/checks/check-admin-ui-debt.mjs --update` で下げる（DN-0432）。',
+      _comment: 'check-admin-ui-debt のラチェット基準値。ページごとの生 card クラス・インライン style・生の <table>・生の badge クラス・shadcn の Card と Badge の直接利用・手で組んだ表・カードの中の表・StatCard の直接利用・右に常設した欄の件数。増えたら CI が落ちる。shadcn 部品へ移して減らしたら `node scripts/checks/check-admin-ui-debt.mjs --update` で下げる（DN-0432）。',
       _updatedAt: todayJst(),
       totals,
       files: Object.fromEntries(Object.entries(current).sort(([a], [b]) => a.localeCompare(b))),
@@ -136,7 +145,7 @@ function main() {
       console.log(`  info ${i.file}: ${what} ${i.base} → ${i.now}（--update で基準値を下げる）`);
     }
     if (!regressions.length) console.log(`${TAG} ✓ 増えたページなし`);
-    else console.log(`${TAG} components/admin（一覧は DataTable・区画は PanelCard・数字は StatCard・状態は StatusBadge・絞り込みは FacetShell）と components/layout.tsx を使う`);
+    else console.log(`${TAG} components/admin（一覧は DataTable・表の見出しは Section・数字は StatRow・状態は StatusBadge・絞り込みは FilterBar と FilterSelect）と components/layout.tsx を使う`);
   }
   return regressions.length ? 1 : 0;
 }

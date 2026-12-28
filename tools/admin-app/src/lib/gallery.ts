@@ -77,6 +77,7 @@ export interface OgpItem {
   category: string;
   group: string;
   url: string;
+  title: string;
 }
 export interface OgpResult {
   items: OgpItem[];
@@ -94,6 +95,7 @@ export function scanOgp(): OgpResult {
       .map((p) => toPosix(String(p)))
       .filter((p) => p.endsWith('/ogp.png'));
 
+    const docs = readJson<{ docs?: Record<string, { title?: string }> }>(repoPath('src', 'config', 'doc-meta-index.json'))?.docs ?? {};
     const items = rels
       .map((rel) => {
         const slugDir = dirname(rel);
@@ -110,7 +112,7 @@ export function scanOgp(): OgpResult {
             /* keep other */
           }
         }
-        return { rel, category, group, url: `/media/posts/${rel}` };
+        return { rel, category, group, url: `/media/posts/${rel}`, title: docs[slugDir.split('/').join('-')]?.title ?? slugDir };
       })
       .sort((a, b) => a.rel.localeCompare(b.rel));
     return { items, catLabel };
@@ -229,6 +231,21 @@ export interface SnsPack {
 const IMG_RE = /\.(png|webp|jpg|jpeg)$/i;
 const MEDIA_RE = /\.(png|webp|jpg|jpeg|mp4)$/i;
 
+const IG_PARTS: Record<string, string> = { pop: 'ポップ', carousel: 'カルーセル', reel: 'リール', reels: 'リール', stories: 'ストーリーズ', cover: '表紙' };
+
+/** パックの表示名。パックの README の見出し＋中の区分。見出しが無いときはフォルダ名。 */
+function igLabel(igDir: string, packRel: string): string {
+  const parts = packRel.split('/').filter((x) => x !== 'img');
+  for (let n = parts.length; n > 0; n--) {
+    const readme = join(igDir, ...parts.slice(0, n), 'README.md');
+    if (!existsSync(readme)) continue;
+    const title = /^#\s+(.+)$/m.exec(readFileSync(readme, 'utf8'))?.[1]?.trim();
+    const rest = parts.slice(n).map((x) => IG_PARTS[x] ?? x);
+    if (title) return [title, ...rest].join('・');
+  }
+  return parts.join('/');
+}
+
 export function scanSnsPacks(): { packs: SnsPack[] } {
   return memo('sns', () => {
     const SNS = SNS_CONTENT_ROOT;
@@ -268,7 +285,7 @@ export function scanSnsPacks(): { packs: SnsPack[] } {
         packs.push({
           channel: 'instagram',
           rel: `instagram/${packRel}`,
-          label: packRel,
+          label: igLabel(igDir, packRel),
           images: images.sort((a, b) => a.name.localeCompare(b.name)),
         });
       }

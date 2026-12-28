@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { DataTable, DetailList, DetailSheet, Facet, FacetHead, FacetShell, StatusBadge, type DataTableColumn, type DataTableRow, type FacetItem, FilterBar, FilterChip } from '@/components/admin';
+import { DetailList, DetailSheet, ScreenTabs, StatusBadge } from '@/components/admin';
+import { ListView, type ListColumns, type ListRow } from '@/components/list-page';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import FunnelPanel from './FunnelPanel';
@@ -9,31 +9,17 @@ import {
   noteRepoRelPath,
   type NoteArticle,
 } from '@/lib/content';
+import { ATTENTION } from '@/lib/list-view';
 import { noteSyncPlanFromIndex, type SyncItem, type SyncPart } from '@/lib/note-sync';
 
 export const dynamic = 'force-dynamic';
 
 /**
- * note 記事一覧（読み取り専用）。
+ * note 記事一覧（読み取り専用）。最初は要対応（反映が止まっている・テーマが未分類）だけを出し、
+ * 記事区分・テーマ・価格・マガジンは表の上の選択で絞る。
  *
- * 827 本を素で 1 表に流すと目で追えないため、右レールで資格・価格・状態・マガジンを絞り込む。
- * レール実装は components/admin の FacetShell / FacetHead / Facet（/content/ledger と同じ）。
- * JS 不要のリンク遷移だけで動く＝RSC ファーストの方針どおり。
- *
- * 表はタイトル 1 行（＝note で公開しているタイトル）だけを出し、所属マガジンはレールへ寄せる。
- * 2026-08-24 まではタイトルの下に `<br>` でシリーズ名を足していたため 787/827 行が 2 行になり、
- * 一覧の一望性が落ちていた。さらにその値は `noteSeries || noteMagazine` の畳み込みだったが、
- * **この 2 つは別の語彙**で、200 本で値が食い違っていた（例: `総監模範論文-河川コンサルペルソナ` と
- * `総監模範論文-河川コンサル`）。
- *
- *   - `noteMagazine` = 商品（マガジン）への所属ラベル。check-magazine-membership（quality-audit の
- *     ci ゲート）と check-note-price-consistency が**この単位で集計する**
- *   - `noteSeries`   = 編集上の系列マーカー。`noteSeries: 総合案内` は もくじ index の例外判定に使われ、
- *     scripts/checks/check-note-magazine-cta.mjs → note-lint（pre-commit）が読む
- *
- * どちらも生きているが集計単位が違うので、畳み込むと画面の表示と検査の単位がズレる。
- * この表はマガジン（商品）を絞る面なので `noteMagazine` だけを使う。2 語彙の境界をどう引くかは
- * backlog DN-0125。
+ * マガジンの絞り込みは `noteMagazine`（商品への所属ラベル）だけを使う。`noteSeries`（編集上の系列）とは
+ * 集計単位が違うので畳み込まない（DN-0125）。
  */
 
 type Query = { e?: string; t?: string; p?: string; s?: string; m?: string };
@@ -50,17 +36,6 @@ const NO_MAGAZINE = '__none';
  * scripts/lib/content-theme.mjs（config/content-themes.json）が決める。未分類は赤で出す。
  */
 const NO_THEME = '__none';
-
-/**
- * 状態の絞り込み。「反映待ち」「止まっている」は note の記事単位の同期計画（scripts/lib/note-sync-plan.mjs。
- * /content/note-sync・週次・launchd note-sync と同じ判定）が取れたときだけ意味を持つ（DN-0436）。
- */
-const STATES: { key: string; label: string }[] = [
-  { key: 'published', label: '公開済み' },
-  { key: 'unpublished', label: '未公開' },
-  { key: 'ready', label: '反映待ち' },
-  { key: 'blocked', label: '止まっている' },
-];
 
 const PART_LABEL: Record<SyncPart, string> = { body: '本文', cover: 'カバー', tags: 'タグ', title: '題名' };
 
@@ -81,8 +56,8 @@ const CONTENT_TYPES: { key: string; label: string }[] = [
   { key: 'editorial', label: '一般・雑談' },
 ];
 
-const COLUMNS: DataTableColumn[] = [
-  { key: 'title', label: 'タイトル' },
+const COLUMNS: ListColumns = [
+  { key: 'title', label: 'タイトル', wrap: true },
   { key: 'theme', label: 'テーマ' },
   { key: 'pricing', label: '価格' },
   { key: 'published', label: '公開' },
@@ -105,25 +80,11 @@ function countBy(items: NoteArticle[], pick: (item: NoteArticle) => string | nul
   return counts;
 }
 
-/** facet 1 つ分の項目（先頭に「すべて」）。hint はマウスを載せたときの補足。 */
-function facetItems(
-  now: Query,
-  param: keyof Query,
-  active: string | null,
-  total: number,
-  items: { key: string; label: string; count: number; hint?: string }[],
-): FacetItem[] {
-  return [
-    { key: '__all', label: 'すべて', count: total, href: href(now, { [param]: undefined }), active: !active },
-    ...items.map((item) => ({
-      key: item.key,
-      label: item.hint ? <span title={item.hint}>{item.label}</span> : item.label,
-      count: item.count,
-      href: href(now, { [param]: item.key }),
-      active: active === item.key,
-    })),
-  ];
-}
+const TABS = [
+  { id: 'articles', label: '記事', href: '/content/note' },
+  { id: 'funnel', label: '導線', href: '/content/note?view=funnel' },
+];
+const LINKS = [{ label: '反映の状況', href: '/content/note-sync' }];
 
 export default async function ContentNotePage({
   searchParams,
@@ -131,21 +92,19 @@ export default async function ContentNotePage({
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const sp = await searchParams;
-  const viewTabs = (active: 'articles' | 'funnel') => (
-    <FilterBar className="mb-3!">
-      <FilterChip active={active === 'articles'} href="/content/note">記事</FilterChip>
-      <FilterChip active={active === 'funnel'} href="/content/note?view=funnel">導線</FilterChip>
-    </FilterBar>
+  const funnel = sp.view === 'funnel';
+  return (
+    <>
+      <PageHead title="note 記事" />
+      <Stack>
+        <ScreenTabs tabs={TABS.map((t) => ({ label: t.label, href: t.href, active: (t.id === 'funnel') === funnel }))} links={LINKS} />
+        {funnel ? <FunnelPanel /> : <Articles sp={sp} />}
+      </Stack>
+    </>
   );
-  if (sp.view === 'funnel') {
-    return (
-      <>
-        <PageHead title="note 記事" />
-        {viewTabs('funnel')}
-        <FunnelPanel />
-      </>
-    );
-  }
+}
+
+function Articles({ sp }: { sp: Record<string, string | string[] | undefined> }) {
   const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) || null;
   const exam = one(sp.e);
   const contentType = one(sp.t);
@@ -165,125 +124,86 @@ export default async function ContentNotePage({
   const syncByPath = new Map<string, SyncItem>(plan.items.map((s) => [s.path, s]));
   const syncOf = (i: NoteArticle) => syncByPath.get(noteRepoRelPath(i.rel)) ?? null;
   const syncedPaths = new Set(plan.syncedPaths);
-  const isReady = (i: NoteArticle) => plan.ok && syncOf(i)?.status === 'ready';
-  const isBlocked = (i: NoteArticle) => plan.ok && syncOf(i)?.status === 'blocked';
 
-  const matchState = (i: NoteArticle) =>
-    state === 'published' ? i.published
-      : state === 'unpublished' ? !i.published
-        : state === 'ready' ? isReady(i)
-          : state === 'blocked' ? isBlocked(i)
-            : true;
   const matchExam = (i: NoteArticle) => !exam || (exam === NO_THEME ? !i.theme : i.theme === exam);
   const matchContentType = (i: NoteArticle) => !contentType || i.contentType === contentType;
   const matchPricing = (i: NoteArticle) => !pricing || i.pricing === pricing;
   const matchMagazine = (i: NoteArticle) =>
     !magazine ? true : magazine === NO_MAGAZINE ? !i.magazine : i.magazine === magazine;
 
-  const items = all.filter(
-    (i) => matchExam(i) && matchContentType(i) && matchPricing(i) && matchState(i) && matchMagazine(i));
+  const items = all.filter((i) => matchExam(i) && matchContentType(i) && matchPricing(i) && matchMagazine(i));
 
-  // 各facetの件数は「自分以外のfacetを適用した後」で数える。全体数を出すと、絞った状態で
-  // 0 件のはずの選択肢が大きい数字で並び、押しても何も出ないという読み違いになる。
-  const examScope = all.filter((i) => matchContentType(i) && matchPricing(i) && matchState(i) && matchMagazine(i));
-  const typeScope = all.filter((i) => matchExam(i) && matchPricing(i) && matchState(i) && matchMagazine(i));
-  const pricingScope = all.filter((i) => matchExam(i) && matchContentType(i) && matchState(i) && matchMagazine(i));
-  const stateScope = all.filter((i) => matchExam(i) && matchContentType(i) && matchPricing(i) && matchMagazine(i));
-  const magazineScope = all.filter((i) => matchExam(i) && matchContentType(i) && matchPricing(i) && matchState(i));
-
-  const examCounts = countBy(examScope, (i) => i.theme ?? NO_THEME);
-  const typeCounts = countBy(typeScope, (i) => i.contentType);
+  // 選択肢の件数は「自分以外の絞り込みを適用した後」で数える。全体数を出すと、0 件のはずの選択肢が大きい数字で並ぶ
+  const select = (label: string, param: keyof Query, active: string | null, options: { key: string; label: string; count: number }[]) => ({
+    label,
+    options: [
+      { label: 'すべて', href: href(now, { [param]: undefined }), active: !active },
+      ...options
+        .filter((o) => o.count > 0 || o.key === active)
+        .map((o) => ({ label: o.label, count: o.count, href: href(now, { [param]: o.key }), active: active === o.key })),
+    ],
+  });
+  const examCounts = countBy(all.filter((i) => matchContentType(i) && matchPricing(i) && matchMagazine(i)), (i) => i.theme ?? NO_THEME);
+  const typeCounts = countBy(all.filter((i) => matchExam(i) && matchPricing(i) && matchMagazine(i)), (i) => i.contentType);
+  const pricingCounts = countBy(all.filter((i) => matchExam(i) && matchContentType(i) && matchMagazine(i)), (i) => i.pricing);
+  const magazineCounts = countBy(all.filter((i) => matchExam(i) && matchContentType(i) && matchPricing(i)), (i) => i.magazine ?? NO_MAGAZINE);
   const themeLabels = new Map(all.map((i) => [i.theme ?? NO_THEME, i.theme ? i.themeLabel : '未分類']));
-  const pricingCounts = countBy(pricingScope, (i) => i.pricing);
-  const stateCounts = new Map<string, number>([
-    ['published', stateScope.filter((i) => i.published).length],
-    ['unpublished', stateScope.filter((i) => !i.published).length],
-    ['ready', stateScope.filter(isReady).length],
-    ['blocked', stateScope.filter(isBlocked).length],
-  ]);
-  const magazineCounts = countBy(magazineScope, (i) => i.magazine ?? NO_MAGAZINE);
-
   // ラベルは `BK-01` のような社内コードもあるので、note-magazines.ts の shortTitle へ解決して出す。
-  // 絞り込みキーは常に生ラベル（frontmatter の値）なので、写像が古びても絞り込みは壊れない。
-  // 他 facet 適用後に 0 本になる選択肢は隠す — 44 行の死んだ選択肢がレールを埋めると、
-  // 上の短い facet 3 つが画面外へ押し出される。
   const magIndex = magazineLabelIndex();
-  const magazineItems = [...magazineCounts.entries()]
-    .filter(([, n]) => n > 0)
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-    .map(([key, count]) => ({
-      key,
-      count,
-      label: key === NO_MAGAZINE ? '（マガジン未設定）' : magIndex.get(key)?.title ?? key,
-      hint: key === NO_MAGAZINE ? 'noteMagazine を持たない記事' : key,
-    }));
+  const byCount = (m: Map<string, number>) => [...m.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const selects = [
+    select('テーマ', 'e', exam, byCount(examCounts).map(([key, count]) => ({ key, label: themeLabels.get(key) ?? key, count }))),
+    select('記事区分', 't', contentType, CONTENT_TYPES.map((type) => ({ ...type, count: typeCounts.get(type.key) ?? 0 }))),
+    select('価格', 'p', pricing, PRICING.map((p) => ({ ...p, count: pricingCounts.get(p.key) ?? 0 }))),
+    select('マガジン', 'm', magazine, byCount(magazineCounts).map(([key, count]) => ({ key, count, label: key === NO_MAGAZINE ? 'マガジンなし' : magIndex.get(key)?.title ?? key }))),
+  ];
 
-  const examKeys = [...examCounts.entries()].sort((a, b) => b[1] - a[1]).map(([k]) => k);
-  const filtered = Boolean(exam || contentType || pricing || state || magazine);
-
-  const rows: DataTableRow[] = items.map((i) => {
+  const rows: ListRow[] = items.map((i) => {
     const sync = syncOf(i);
+    const blocked = plan.ok && sync?.status === 'blocked';
     const blockerLabel = sync?.blocker ? plan.blockers[sync.blocker]?.label ?? sync.blocker : null;
     const typeLabel = CONTENT_TYPES.find((type) => type.key === i.contentType)?.label ?? i.contentType;
-    const pricingLabel = i.pricing === 'paid' ? '有料' : i.pricing === 'free' ? '無料' : i.pricing === 'membership' ? '会員' : '?';
+    const pricingLabel = i.pricing === 'paid' ? '有料' : i.pricing === 'free' ? '無料' : i.pricing === 'membership' ? '会員' : '—';
     const ctaLabels = i.ctas.filter((c) => CTA_LABEL[c]).map((c) => CTA_LABEL[c]);
     const isSynced = syncedPaths.has(noteRepoRelPath(i.rel));
-    const syncLabel = !plan.ok ? '?'
-      : sync?.status === 'blocked' ? '止'
+    const syncLabel = !plan.ok ? null
+      : blocked ? '止まっている'
         : sync?.status === 'ready' ? sync.parts.map((p) => PART_LABEL[p]).join('・')
-          : i.published ? (isSynced ? '済' : '?') : null;
+          : i.published && isSynced ? '反映済み' : null;
     return {
       id: i.rel,
+      views: [
+        ...(blocked || !i.theme ? [ATTENTION] : []),
+        i.published ? 'published' : 'unpublished',
+        ...(plan.ok && sync?.status === 'ready' ? ['ready'] : []),
+        ...(blocked ? ['blocked'] : []),
+      ],
       values: {
         title: i.title,
         theme: i.theme ? i.themeLabel : '未分類',
         pricing: pricingLabel,
-        published: i.published ? '公開' : '未',
+        published: i.published ? '公開' : '未公開',
         sync: syncLabel,
       },
       cells: {
         title: (
-          <DetailSheet trigger={<span className="block max-w-[28rem] truncate">{i.title}</span>} title={i.title} description={i.rel}>
+          <DetailSheet trigger={i.title} title={i.title} description={i.rel}>
             <DetailList
               items={[
                 { label: '記事区分', value: typeLabel },
                 { label: 'マガジン', value: i.magazine },
                 { label: '導線', value: ctaLabels.join('・') },
-                { label: '同期', value: blockerLabel },
+                { label: '止まっている理由', value: blocked ? blockerLabel : null },
                 { label: 'note', value: i.noteUrl ? <a href={i.noteUrl} target="_blank" rel="noopener noreferrer">公開記事を開く</a> : null },
               ]}
             />
           </DetailSheet>
         ),
-        theme: i.theme ? (
-          <span className="text-muted-foreground">{i.themeLabel}</span>
-        ) : (
-          <StatusBadge tone="bad" title="content-themes.json のどのルールにも当たらない">未分類</StatusBadge>
-        ),
-        pricing: (
-          <StatusBadge tone={i.pricing === 'paid' ? 'info' : i.pricing === 'free' ? 'good' : 'neutral'}>
-            {pricingLabel}
-          </StatusBadge>
-        ),
-        published: i.published ? (
-          <StatusBadge tone="good">公開</StatusBadge>
-        ) : (
-          <StatusBadge tone="warn">未</StatusBadge>
-        ),
-        sync: !plan.ok ? (
-          <StatusBadge tone="neutral">?</StatusBadge>
-        ) : sync?.status === 'blocked' ? (
-          <StatusBadge tone="bad" title={blockerLabel ?? undefined}>止</StatusBadge>
-        ) : sync?.status === 'ready' ? (
-          <span className="inline-flex flex-wrap gap-1" title={sync.parts.map((p) => PART_LABEL[p]).join('・')}>
-            {sync.parts.map((p) => (
-              <StatusBadge key={p} tone="warn">{PART_LABEL[p]}</StatusBadge>
-            ))}
-          </span>
-        ) : i.published && isSynced ? (
-          <StatusBadge tone="good">済</StatusBadge>
-        ) : i.published ? (
-          <StatusBadge tone="neutral" title="同期の索引に無く、反映の判定が無い">?</StatusBadge>
+        theme: i.theme ? <span className="text-muted-foreground">{i.themeLabel}</span> : <StatusBadge tone="bad">未分類</StatusBadge>,
+        pricing: <StatusBadge tone={i.pricing === 'paid' ? 'info' : i.pricing === 'free' ? 'good' : 'neutral'}>{pricingLabel}</StatusBadge>,
+        published: <StatusBadge tone={i.published ? 'good' : 'warn'}>{i.published ? '公開' : '未公開'}</StatusBadge>,
+        sync: syncLabel ? (
+          <StatusBadge tone={blocked ? 'bad' : sync?.status === 'ready' ? 'warn' : 'good'}>{syncLabel}</StatusBadge>
         ) : (
           <span className="text-muted-foreground">—</span>
         ),
@@ -291,59 +211,23 @@ export default async function ContentNotePage({
     };
   });
 
-  const main = (
-    <Stack>
-            <p className="text-sm">
-              {plan.ok ? (
-                <>
-                  反映済み {plan.counts.synced} 本 / 反映待ち <strong>{plan.counts.ready}</strong> 本 / 止まっている <strong>{plan.counts.blocked}</strong> 本（<Link href="/content/note-sync">反映</Link>）
-                </>
-              ) : (
-                <StatusBadge tone="bad">同期計画の取得失敗</StatusBadge>
-              )}
-              {filtered && <span className="ml-3">表示 <strong>{items.length}</strong> / {all.length} 本</span>}
-            </p>
-
-            <DataTable
-              columns={COLUMNS}
-              rows={rows}
-              filter="タイトル・テーマなどで絞り込む"
-              emptyText="該当なし"
-            />
-    </Stack>
-  );
-
-  const rail = (
-    <>
-      <FacetHead clearHref={filtered ? '/content/note' : null} />
-      <Facet
-        title="記事区分"
-        items={facetItems(now, 't', contentType, typeScope.length, CONTENT_TYPES.map((type) => ({ ...type, count: typeCounts.get(type.key) ?? 0 })))}
-      />
-      <Facet
-        title="テーマ"
-        items={facetItems(now, 'e', exam, examScope.length, examKeys.map((key) => ({ key, label: themeLabels.get(key) ?? key, count: examCounts.get(key) ?? 0 })))}
-      />
-      <Facet
-        title="価格"
-        items={facetItems(now, 'p', pricing, pricingScope.length, PRICING.map((p) => ({ ...p, count: pricingCounts.get(p.key) ?? 0 })))}
-      />
-      <Facet
-        title="状態"
-        items={facetItems(now, 's', state, stateScope.length, STATES.map((s) => ({ ...s, count: stateCounts.get(s.key) ?? 0 })))}
-      />
-      <Facet title="マガジン" items={facetItems(now, 'm', magazine, magazineScope.length, magazineItems)} />
-      {!plan.ok ? (
-        <StatusBadge tone="bad">同期は判定不可</StatusBadge>
-      ) : null}
-    </>
-  );
-
   return (
-    <>
-      <PageHead title="note 記事" />
-      {viewTabs('articles')}
-      <FacetShell main={main} rail={rail} />
-    </>
+    <ListView
+      href={(v) => href(now, { s: v })}
+      view={state ?? undefined}
+      selects={selects}
+      model={{
+        columns: COLUMNS,
+        rows,
+        views: [
+          { id: 'published', label: '公開' },
+          { id: 'unpublished', label: '未公開' },
+          { id: 'ready', label: '反映待ち' },
+          ...(state === 'blocked' ? [{ id: 'blocked', label: '止まっている' }] : []),
+        ],
+        attention: { checked: `${items.length} 本の反映とテーマを確認`, problems: plan.ok ? [] : ['note への反映の状況を読めない'] },
+        search: 'タイトル・テーマで絞り込む',
+      }}
+    />
   );
 }

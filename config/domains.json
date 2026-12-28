@@ -664,22 +664,32 @@
       "label": "管理",
       "items": [
         {
-          "label": "管理",
+          "label": "自動実行",
           "screens": [
             "/ops/mac",
             "/ops/ci",
-            "/ops/auth",
+            "/ops/auth"
+          ]
+        },
+        {
+          "label": "文書",
+          "screens": [
             "/plans",
             "/strategy/policy",
             "/knowledge",
             "/agents",
-            "/skills",
-            "/ops/store?k=config",
-            "/ops/store?k=data",
-            "/ops/store?k=state",
+            "/skills"
+          ]
+        },
+        {
+          "label": "データ",
+          "screens": [
             "/content/lifecycle",
             "/content",
-            "/domains/strategy"
+            "/domains/strategy",
+            "/ops/store?k=config",
+            "/ops/store?k=data",
+            "/ops/store?k=state"
           ]
         }
       ]

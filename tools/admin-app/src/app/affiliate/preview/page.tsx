@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PanelCard, FilterBar, FilterChip } from '@/components/admin';
+import { PanelCard, FilterSelect } from '@/components/admin';
 import { Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { affiliatePreviewSurfaces, type PreviewSurface, type PreviewWidth } from '@/lib/affiliate';
@@ -49,16 +49,14 @@ export default async function AffiliatePreviewPage({ searchParams }: { searchPar
   return (
     <>
       <PageHead title="広告の見本" />
-      <FilterBar className="mb-3">
-        {surfaces.map((s) => (
-          <FilterChip key={s.slot} href={`/affiliate/preview?slot=${s.slot}`} active={s.slot === current?.slot}>
-            {s.label}
-            {!s.path && '（見本なし）'}
-          </FilterChip>
-        ))}
-      </FilterBar>
-      <p className="mb-3 text-sm"><Link href="/affiliate/layout">撮影した広告配置</Link></p>
-      {current && !current.path && <p className="text-sm text-muted-foreground">この面の見本ページは未登録（tools/admin-app/src/lib/affiliate.ts の PREVIEW_PAGES）</p>}
+      <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+        <FilterSelect
+          label="面"
+          options={surfaces.map((s) => ({ label: s.path ? s.label : `${s.label}（見本なし）`, href: `/affiliate/preview?slot=${s.slot}`, active: s.slot === current?.slot }))}
+        />
+        <Link href="/affiliate/layout">撮影した広告配置</Link>
+      </div>
+      {current && !current.path && <p className="text-sm text-muted-foreground">この面の見本ページは未登録</p>}
       {current?.path && (
         <Stack gap="lg">
           {(current.variants.length ? current.variants : [null]).map((v) => (

@@ -2,7 +2,7 @@
 
 import { Suspense } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
-import { FilterBar, FilterChip } from '@/components/admin/filter-chips';
+import { ScreenTabs } from '@/components/admin/screen-tabs';
 import type { SidebarGroupView } from '@/lib/domains';
 import { findActive } from './nav-active';
 
@@ -15,18 +15,14 @@ function Tabs({ groups, todoLayers }: Props) {
   const active = findActive(groups, usePathname() ?? '', useSearchParams());
   if (!active || active.item.tabs.length < 2) return null;
   return (
-    // 右上の「文書」ボタン（PageDocLinks）と重ならないよう右を空ける
-    <FilterBar className="pr-24">
-      {active.item.tabs.map((t) => {
+    // 右上の「文書」ボタン（PageDocLinks）と重ならないよう右を空ける（スマホ幅ではボタンがタブの上の行に来る）
+    <ScreenTabs
+      className="mb-3 sm:pr-24"
+      tabs={active.item.tabs.map((t) => {
         const count = t.match === '/todo' ? todoLayers.find((l) => l.id === (t.query?.f || 'backlog'))?.count : undefined;
-        return (
-          <FilterChip key={t.href} href={t.href} active={t === active.tab}>
-            {t.label}
-            {count !== undefined ? ` ${count}` : null}
-          </FilterChip>
-        );
+        return { href: t.href, label: count === undefined ? t.label : `${t.label} ${count}`, active: t === active.tab };
       })}
-    </FilterBar>
+    />
   );
 }
 
