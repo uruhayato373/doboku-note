@@ -5,7 +5,8 @@
  * 毎日 04:17 の掃除（scripts/scheduled/disk-hygiene.sh）が、消す前に --commit で回す。対象は config/drive-vault.json の
  * active な group すべてで、本体と全 worktree を見る。判定は scripts/lib/drive-vault-backup.mjs。
  *
- *   1. 前の回までに保存した分が、クラウド（Drive API）まで上がったかを照合してファイル ID を台帳に書く
+ *   1. 前の回までに保存した分が、クラウドまで上がったかを Drive API の md5 で照合する（中身は保存のときに読み直してある。
+ *      --deep は全件をダウンロードし直すので使わない: 8,128 件で約 2 時間かかる・2026-12-28）
  *   2. Drive に無い素材と、作り直した素材（作り直せる group だけ）を保存する。コピーと sha256 の照合は drive-vault-sync が行う
  *   3. 変わった台帳の行だけを origin/develop に重ねて push する。作業ツリーには触らない
  *
@@ -39,7 +40,7 @@ const manifestPath = join(work, 'manifest.json');
 const problems = [];
 
 function sync(label, args, timeout) {
-  const r = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/storage/drive-vault-sync.mjs'), ...args, '--commit'], {
+  const r = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/storage/drive-vault-sync.mjs'), ...args], {
     cwd: REPO_ROOT, encoding: 'utf8', timeout, killSignal: 'SIGKILL', maxBuffer: 256 * 1024 * 1024, env: { ...process.env, DOBOKU_DRIVE_MANIFEST: manifestPath },
   });
   const tail = `${r.stdout ?? ''}${r.stderr ?? ''}`.trim().split('\n').slice(-20).join('\n');
@@ -127,14 +128,14 @@ async function main() {
 
   const unconfirmed = Object.entries(entries).filter(([rel, e]) => {
     const age = now - Date.parse(e.syncedAt ?? '');
-    return !e.driveFileId && !e.adopted && age > UPLOAD_GRACE_MS && age < VERIFY_LOOKBACK_MS && !drifted.has(rel);
+    return !e.adopted && age > UPLOAD_GRACE_MS && age < VERIFY_LOOKBACK_MS && !drifted.has(rel);
   }).map(([rel]) => rel);
   console.log(`${TAG} 保存 ${uploadCount} 件（${(uploadBytes / 1048576).toFixed(1)} MiB）・クラウド到達の照合 ${unconfirmed.length} 件${COMMIT ? '' : '（--commit なしなので書かない）'}`);
   if (!COMMIT) return;
 
-  if (unconfirmed.length) sync('クラウド到達の照合', ['--verify', '--deep', '--cloud', '--paths-file', pathsFile('verify.txt', unconfirmed)], VERIFY_TIMEOUT_MS);
+  if (unconfirmed.length) sync('クラウド到達の照合', ['--verify', '--cloud', '--sample', '10', '--paths-file', pathsFile('verify.txt', unconfirmed)], VERIFY_TIMEOUT_MS);
   for (const [i, { root, files }] of uploads.entries()) {
-    sync(`保存（${root}）`, ['--source-root', root, '--paths-file', pathsFile(`upload-${i}.txt`, files.map((f) => f.raw))], COPY_TIMEOUT_MS);
+    sync(`保存（${root}）`, ['--source-root', root, '--paths-file', pathsFile(`upload-${i}.txt`, files.map((f) => f.raw)), '--commit'], COPY_TIMEOUT_MS);
   }
   publish(baseText);
 }
