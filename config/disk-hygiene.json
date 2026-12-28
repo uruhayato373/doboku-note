@@ -38,6 +38,9 @@
     "darwin": "~/Library/Logs/doboku-note/disk-hygiene.last-ok",
     "win32": "~/.local/state/doboku-note/logs/disk-hygiene.last-ok"
   },
+  "driveBackupStampPath": {
+    "darwin": "~/Library/Logs/doboku-note/drive-vault-backup.last-ok"
+  },
   "reportOnly": [
     {
       "path": "~/.codex/sessions",

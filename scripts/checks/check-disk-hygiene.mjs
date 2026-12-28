@@ -75,6 +75,8 @@ export async function run({ argv = [], quiet = false } = {}) {
       if (place && place.status === 'fail') say(`worktree の置き場違反。 ${place.detail}`);
       const auto = byId.automation;
       if (auto && auto.status === 'fail') say(auto.detail);
+      const backup = byId['drive-backup'];
+      if (backup && backup.status === 'fail') say(backup.detail);
       const settings = byId['claude-settings'];
       if (settings && settings.status === 'fail') say(`${settings.detail}`);
     }

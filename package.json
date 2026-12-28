@@ -236,6 +236,7 @@
     "check-asset-reentry": "node scripts/checks/check-asset-reentry.mjs --staged",
     "check-asset-reentry:all": "node scripts/checks/check-asset-reentry.mjs --all",
     "drive-vault-sync": "node scripts/storage/drive-vault-sync.mjs",
+    "drive-vault-backup": "node scripts/storage/drive-vault-backup.mjs",
     "check-drive-vault": "node scripts/checks/check-drive-vault.mjs",
     "replay-onto-develop": "node scripts/ops/replay-onto-develop.mjs",
     "check-disk-hygiene": "node scripts/checks/check-disk-hygiene.mjs",

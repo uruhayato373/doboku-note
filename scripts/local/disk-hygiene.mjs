@@ -25,6 +25,8 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { cleanMain } from './local-resource-clean.mjs';
 import { resolveAuthRoot } from '../lib/playwright-auth-profile.mjs';
 import { listProcesses } from '../lib/process-list.mjs';
+import { loadDriveConfig } from '../lib/drive-vault.mjs';
+import { publishedManifestText, unsavedDriveFiles } from '../lib/drive-vault-backup.mjs';
 import {
   automationFreshness,
   bytesHuman,
@@ -218,6 +220,17 @@ function cwdInUse(table, path, { commandPattern = null } = {}) {
 
 // --- collect ---------------------------------------------------------------
 
+/** その checkout にだけある素材。照合できなければ「ある」とみなして残す */
+let publishedEntries;
+function unsavedAssets(path) {
+  try {
+    publishedEntries ??= JSON.parse(publishedManifestText()).entries;
+    return unsavedDriveFiles(path, loadDriveConfig(), publishedEntries);
+  } catch (e) {
+    return [`照合できなかった: ${String(e.message).split('\n')[0]}`];
+  }
+}
+
 /**
  * 全項目を実測して items[] にする。副作用なし。
  * quick=true では du と lsof を使わず 1 秒未満で終える（フックから叩くため）。
@@ -294,15 +307,10 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
       : 0;
     const recentlyActive = adminMtime > 0 && now - adminMtime < t.worktreeIdleHours * 3_600_000;
     const inUse = quick ? 'unknown' : cwdInUse(cwds, wt.path);
-    const verdict = classifyWorktree(wt, {
-      isMain,
-      merged,
-      dirtyPaths: dirty,
-      locked: wt.locked,
-      prunable: wt.prunable,
-      recentlyActive,
-      inUse,
-    });
+    const facts = { isMain, merged, dirtyPaths: dirty, locked: wt.locked, prunable: wt.prunable, recentlyActive, inUse };
+    let verdict = classifyWorktree(wt, facts);
+    // 素材の照合は重いので、ほかのガードを全部通ったものだけ見る
+    if (verdict.decision === 'remove') verdict = classifyWorktree(wt, { ...facts, unsavedAssets: unsavedAssets(wt.path) });
     // quick では inUse を測れないので、merged && clean && idle までを「候補」として数える。
     const isCandidate =
       verdict.decision === 'remove' || verdict.decision === 'prunable' ||
@@ -358,6 +366,19 @@ export function collect({ quick = false, config = loadConfig(), platform = proce
     status: fresh.status === 'ok' ? 'ok' : 'fail',
     bytes: null,
     detail: fresh.reason,
+    actions: [],
+  });
+
+  // --- 素材の Drive への自動保存が生きているか ----------------------------
+  const backup = automationFreshness({
+    stampMtimeMs: mtimeOf(expandPath(config.driveBackupStampPath, platform) ?? ''), now, maxAgeDays: t.automationMaxAgeDays, label: '素材の Drive への自動保存',
+  });
+  items.push({
+    id: 'drive-backup',
+    platform: ['darwin'],
+    status: backup.status === 'ok' ? 'ok' : 'fail',
+    bytes: null,
+    detail: backup.status === 'ok' ? backup.reason : `${backup.reason}（ログ: ~/Library/Logs/doboku-note/disk-hygiene.log・手で回す: npm run drive-vault-backup -- --commit）`,
     actions: [],
   });
 

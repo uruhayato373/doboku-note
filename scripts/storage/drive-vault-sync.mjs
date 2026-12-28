@@ -15,6 +15,7 @@
 //   node scripts/storage/drive-vault-sync.mjs --group X --verify --deep --cloud --commit   # 3 者が一致した行に Drive のファイル ID（driveFileId）と verifiedAt を書く
 //   node scripts/storage/drive-vault-sync.mjs --group X --verify --deep --cloud --commit --paths-file <一覧>  # 一覧（1 行 1 パス）の行だけを照合する（採用表紙だけなど・DN-1038）
 //                                                                                   # local ↔ 台帳 ↔ vault（--cloud で Drive API の md5 も）
+//   node scripts/storage/drive-vault-sync.mjs --paths-file <一覧> [--source-root <別の checkout>] --commit   # 一覧の行だけを保存する（毎日の自動保存 drive-vault-backup が使う）
 //   node scripts/storage/drive-vault-sync.mjs --pull --path 'content/note/技術士総監/x/pdf/' --dry-run # 取り戻す件数と合計サイズ（--commit なしの既定）
 //   node scripts/storage/drive-vault-sync.mjs --pull --path 'content/note/技術士総監/x/pdf/' --commit  # vault → repo
 //   node scripts/storage/drive-vault-sync.mjs --group white-paper-source-pdf --from-vault --commit
@@ -46,6 +47,7 @@ const val = (n, d = null) => { const i = argv.indexOf(n); return i >= 0 && argv[
 const GROUP_ID = val('--group');
 const PATH_PREFIX = val('--path');
 const PATHS_FILE = val('--paths-file');
+const SOURCE_ROOT = val('--source-root', REPO_ROOT);
 const COMMIT = flag('--commit');
 const FROM_R2 = flag('--from-r2');
 const FROM_VAULT = flag('--from-vault');
@@ -68,8 +70,8 @@ const die = (msg, code = 1) => { console.error('[' + NAME + '] FAIL: ' + msg); p
 
 async function main() {
   const cfg = loadDriveConfig();
-  if (!GROUP_ID && !PATH_PREFIX) {
-    die('--group か --path のどちらかが要る。group: ' + cfg.groups.map((g) => g.id).join(' / '));
+  if (!GROUP_ID && !PATH_PREFIX && !PATHS_FILE) {
+    die('--group か --path か --paths-file のどれかが要る。group: ' + cfg.groups.map((g) => g.id).join(' / '));
   }
   const group = GROUP_ID ? cfg.groups.find((g) => g.id === GROUP_ID) : null;
   if (GROUP_ID && !group) die('未知の group "' + GROUP_ID + '"。group: ' + cfg.groups.map((g) => g.id).join(' / '));
@@ -86,16 +88,17 @@ async function main() {
 
 /** ローカルのワークツリー（追跡 ∪ ignore 済み）から Drive group に属するものを列挙する。 */
 function listLocalTargets(cfg, group) {
-  const tracked = git(['ls-files']).split('\n').filter(Boolean);
-  const others = git(['ls-files', '--others', '--ignored', '--exclude-standard']).split('\n').filter(Boolean);
+  const listed = PATHS_FILE
+    ? readFileSync(PATHS_FILE, 'utf8').split('\n').filter(Boolean)
+    : [...git(['ls-files']).split('\n'), ...git(['ls-files', '--others', '--ignored', '--exclude-standard']).split('\n')].filter(Boolean);
   const out = [];
-  for (const raw of new Set([...tracked, ...others])) {
+  for (const raw of new Set(listed)) {
     const rel = toVaultRel(raw);
     if (PATH_PREFIX && !rel.startsWith(toVaultRel(PATH_PREFIX))) continue;
     const g = driveGroupFor(rel, cfg);
     if (!g) continue;
     if (group && g.id !== group.id) continue;
-    const abs = join(REPO_ROOT, raw);
+    const abs = join(SOURCE_ROOT, raw);
     if (!existsSync(abs)) continue;
     out.push({ rel, group: g, source: 'local', abs });
   }

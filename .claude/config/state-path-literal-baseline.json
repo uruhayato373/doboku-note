@@ -30,7 +30,6 @@
     "scripts/checks/check-backlog-health.mjs": 1,
     "scripts/checks/check-cloudflare-metrics-freshness.mjs": 1,
     "scripts/checks/check-datasets.mjs": 3,
-    "scripts/checks/check-drive-vault.mjs": 1,
     "scripts/checks/check-figure-crop-integrity.mjs": 2,
     "scripts/checks/check-git-binary-policy.mjs": 1,
     "scripts/checks/check-handoff-extraction.mjs": 1,
