@@ -10,6 +10,8 @@ import { strict as assert } from "node:assert";
 import test from "node:test";
 import {
   buildAffiliateByPageRequests,
+  buildAffiliateClicksByCountryRequest,
+  parseAffiliateClicksByCountry,
   parseAffiliateByPageRows,
   summarizeAffiliateByPage,
 } from "../scripts/lib/ga4-affiliate-by-page.mjs";
@@ -37,6 +39,17 @@ test("行は日付を YYYY-MM-DD にし、表示の date は null", () => {
   assert.deepEqual(rows[0], { page: "/exam/civil-construction-1/secondary/r07", label: "ビルドジョブ", placement: "article-inline", date: "2026-09-28", eventName: "affiliate_cta_click", eventCount: 2 });
   assert.equal(rows[1].date, null);
   assert.deepEqual(summarizeAffiliateByPage(rows), { clicks: 2, impressions: 300, clickPages: 1 });
+});
+
+test("国別のクリックは国で絞らずに取り、日本と日本以外に分ける", () => {
+  const req = buildAffiliateClicksByCountryRequest({ propertyId: "properties/1", startDate: "2026-12-01", endDate: "2026-12-28" });
+  assert.deepEqual(dims(req), ["country"]);
+  assert.equal(req.dimensionFilter.filter.stringFilter.value, "affiliate_cta_click", "条件はイベント名だけ（国の条件が入ると海外分が消える）");
+  const r = (country, n, u) => ({ dimensionValues: [{ value: country }], metricValues: [{ value: String(n) }, { value: String(u) }] });
+  const got = parseAffiliateClicksByCountry([r("United States", 90, 80), r("Japan", 24, 20), r("", 3, 3)]);
+  assert.equal(got.japan, 24);
+  assert.equal(got.other, 93, "国が不明の分は日本以外に入れる");
+  assert.equal(got.countries[2].country, "(not set)");
 });
 
 test("型: クリックの日付は必須で窓の中、表示は日付なし、同じ行は 1 つ", () => {
