@@ -198,9 +198,9 @@
       "qa": {
         "avg": 2.33,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-28",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "ce3047633c7d16052a21305d239f023f66accf3f5d8364a8143978bae0b1910d"
+        "inputSha256": "a73ac2f3228250723d8e8b5807e0bb1bd6252f6158e15d8b8f17f43a59e0635b"
       }
     },
     {
@@ -489,37 +489,79 @@
       "id": "owner-henkou-seisan",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-henkou-seisan",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "cc7316590f74a43cc22f596524fb8d24e5e3317f664a656850f3ef020e25a1fb"
+      }
     },
     {
       "id": "owner-ichinen",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-ichinen",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "ff3e3af5a1cb6ee3e09979a8ab7573bd7e3e51e754ab3c5d62ca727779989439"
+      }
     },
     {
       "id": "owner-kensa-zenbu",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-kensa-zenbu",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "79fcc31424a6e687c1c2f738456bb762491ff08960a0992175cf584bb609b7b9"
+      }
     },
     {
       "id": "owner-saigai-satei",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-saigai-satei",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "44bcc550ac19287ce2ac0448e41ea51816ee6afef776b2783ec942431104ace0"
+      }
     },
     {
       "id": "owner-sekisan-nagare",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-sekisan-nagare",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "ef93909a0d78077bcc275fc05fabb4b88fc13990f47aaaaba21c7d53931985a9"
+      }
     },
     {
       "id": "owner-shashin-dekigata",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-shashin-dekigata",
-      "format": "compilation"
+      "format": "compilation",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-28",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "607763fe23a385b59100f436dd369c0553b529491a686c5ffad804008d5769f5"
+      }
     },
     {
       "id": "owner-shinro-hikaku",
@@ -529,9 +571,9 @@
       "qa": {
         "avg": 2.5,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-28",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "746e6465bb626ebe134bc64144d80fdafdb458cc1d58712d5a3dd7961f03f312"
+        "inputSha256": "47e5fbc0935cb0d9a38e212fc0cadbc666173431bdd878a31423afaff27247fb"
       }
     },
     {
