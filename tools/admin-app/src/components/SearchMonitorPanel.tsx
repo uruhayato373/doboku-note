@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { DataTable, PanelCard, StatCard, StatusBadge, toDataTable, type DataTableCol, type Tone } from '@/components/admin';
-import { Grid, Stack } from '@/components/layout';
+import { DataTable, DetailSheet, StatRow, StatusBadge, toDataTable, type DataTableCol, type Tone, type UpTo5 } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { findRepoRoot } from '@/lib/repo-root';
 import { jstDateTime, num } from '@/lib/format';
 import { judgeFromRoot, loadSearchMonitor, scopeLabeler } from '../../../../scripts/lib/search-monitor-io.mjs';
@@ -29,14 +29,17 @@ const STATE: Record<Judged['state'], { label: string; tone: Tone }> = {
   unknown: { label: '判定できない', tone: 'neutral' },
 };
 const signed = (v: number | null | undefined, digits: number, unit = '') => (v === null || v === undefined ? '—' : `${v > 0 ? '+' : ''}${v.toFixed(digits)}${unit}`);
-const COLS: DataTableCol<Row>[] = [
-  { key: 'label', label: '母集団', render: (r) => r.label },
-  { key: 'position', label: '順位', num: true, render: (r) => r.c.cur?.position?.toFixed(1) ?? '—' },
-  { key: 'positionDelta', label: '順位の差', num: true, render: (r) => signed(r.c.positionDelta, 1) },
-  { key: 'clicks', label: 'クリック', num: true, render: (r) => (r.c.cur ? num(r.c.cur.clicks) : '—') },
-  { key: 'clicksPct', label: '増減', num: true, render: (r) => signed(r.c.clicksPct, 0, '%') },
-  { key: 'impressions', label: '表示', num: true, render: (r) => (r.c.cur ? num(r.c.cur.impressions) : '—') },
-  { key: 'impressionsPct', label: '増減', num: true, render: (r) => signed(r.c.impressionsPct, 0, '%') },
+/** 値と前の 7 日との差を 1 つのセルに並べる */
+const withDiff = (value: string, diff: string) => (
+  <span>
+    {value} <span className="text-xs text-muted-foreground">{diff}</span>
+  </span>
+);
+const COLS: UpTo5<DataTableCol<Row & { position: number | null; clicks: number | null; impressions: number | null }>> = [
+  { key: 'label', label: '母集団' },
+  { key: 'position', label: '順位（差）', num: true, render: (r) => withDiff(r.c.cur?.position?.toFixed(1) ?? '—', signed(r.c.positionDelta, 1)) },
+  { key: 'clicks', label: 'クリック（増減）', num: true, render: (r) => withDiff(r.c.cur ? num(r.c.cur.clicks) : '—', signed(r.c.clicksPct, 0, '%')) },
+  { key: 'impressions', label: '表示（増減）', num: true, render: (r) => withDiff(r.c.cur ? num(r.c.cur.impressions) : '—', signed(r.c.impressionsPct, 0, '%')) },
 ];
 
 /** データの欠け・計測の停止・案件・注意。何も無ければ何も出さない */
@@ -63,19 +66,24 @@ function Alerts({ judged }: { judged: Judged }) {
   );
 }
 
-/** レビューの画面に出す要約。内訳は検索（GSC）の画面 */
+/** レビューの画面に出す要約。判定の札・1 行の結論・内訳（検索の画面）へのリンクだけ */
 export function SearchMonitorSummary() {
   const judged = judgeFromRoot(findRepoRoot()) as Judged;
   const c = judged.evaluation?.regular;
+  const count =
+    judged.data.issues.length + judged.stopped.length + judged.open.length +
+    (judged.open.length ? 0 : (judged.evaluation?.notices.filter((n) => !['device', 'segment'].includes(n.kind)).length ?? 0));
   return (
-    <Stack gap="sm">
-      <p className="m-0 text-sm">
-        <StatusBadge tone={STATE[judged.state].tone}>{STATE[judged.state].label}</StatusBadge>{' '}
-        {c?.cur ? `速報以外 ${c.cur.startDate.slice(5)}〜${c.cur.endDate.slice(5)}: 順位 ${signed(c.positionDelta, 1)}・クリック ${signed(c.clicksPct, 0, '%')}・表示 ${signed(c.impressionsPct, 0, '%')}` : '比べられない'}{' '}
-        <Link href="/metrics/gsc">内訳</Link>
-      </p>
-      <Alerts judged={judged} />
-    </Stack>
+    <p className="m-0 flex flex-wrap items-center gap-2 text-sm">
+      <StatusBadge tone={STATE[judged.state].tone}>{STATE[judged.state].label}</StatusBadge>
+      {c?.cur ? `順位 ${signed(c.positionDelta, 1)}・クリック ${signed(c.clicksPct, 0, '%')}・表示 ${signed(c.impressionsPct, 0, '%')}（${c.cur.startDate.slice(5)}〜${c.cur.endDate.slice(5)}・速報以外）` : '比べられない'}
+      {count > 0 && (
+        <DetailSheet trigger={<span className="underline">気になる点 {count} 件</span>} title="検索で気になる点">
+          <Alerts judged={judged} />
+        </DetailSheet>
+      )}
+      <Link href="/metrics/gsc">内訳</Link>
+    </p>
   );
 }
 
@@ -98,16 +106,24 @@ export default function SearchMonitorPanel() {
       ]
     : [];
   return (
-    <PanelCard title="7 日間の変化" description={gsc ? `更新 ${jstDateTime(gsc.fetchedAt, { short: true })}` : undefined}>
+    <Section title="7 日間の変化" note={gsc ? `更新 ${jstDateTime(gsc.fetchedAt, { short: true })}` : undefined}>
       <Stack gap="sm">
-        <Grid min="sm">
-          <StatCard label="判定" value={<StatusBadge tone={state.tone}>{state.label}</StatusBadge>} />
-          <StatCard label="期間" value={cur ? `${cur.startDate.slice(5)}〜${cur.endDate.slice(5)}` : '—'} sub="前の 7 日と比較・全地域" />
-          <StatCard label="確定日" value={judged.data.gsc.last ?? '—'} sub={`GA4 ${judged.data.ga4.last ?? '—'}（直近は暫定）`} />
-        </Grid>
+        <StatRow
+          items={[
+            { label: '判定', value: <StatusBadge tone={state.tone}>{state.label}</StatusBadge> },
+            { label: '期間', value: cur ? `${cur.startDate.slice(5)}〜${cur.endDate.slice(5)}` : '—', sub: '前の 7 日と比較・全地域' },
+            { label: '確定日', value: judged.data.gsc.last ?? '—', sub: `GA4 ${judged.data.ga4.last ?? '—'}（直近は暫定）` },
+          ]}
+        />
         <Alerts judged={judged} />
-        {rows.length > 0 ? <DataTable {...toDataTable(COLS, rows)} /> : <p className="m-0 text-sm">日別の履歴が無い</p>}
+        {rows.length > 0 ? (
+          <DataTable
+            {...toDataTable(COLS, rows.map((r) => ({ ...r, position: r.c.cur?.position ?? null, clicks: r.c.cur?.clicks ?? null, impressions: r.c.cur?.impressions ?? null })))}
+          />
+        ) : (
+          <p className="m-0 text-sm">日別の履歴が無い</p>
+        )}
       </Stack>
-    </PanelCard>
+    </Section>
   );
 }

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { DetailList, DetailSheet } from '@/components/admin';
 import { loadDocument } from '@/lib/document-store';
 import { type RootDescriptor } from '@/lib/document-roots';
 
@@ -34,13 +35,13 @@ export function DocDetailView({
             <Link href={descriptor.routeBase}>{descriptor.label}</Link>
           </nav>
           <h1>{document.title}</h1>
-          <code>{document.file}</code>
           {headMeta?.(document)}
           <div className="project-meta">
             <span>最終更新 {document.modifiedAt.slice(0, 10)}</span>
-            <a href={vscode} title="この文書を VS Code で開いて編集する">
-              VS Code で開く（編集はエディタ側で行う）
-            </a>
+            <DetailSheet trigger={<span className="text-muted-foreground">ファイル</span>} title={document.title}>
+              <DetailList items={[{ label: 'ファイル', value: <code className="break-all text-xs">{document.file}</code> }]} />
+              <a href={vscode}>VS Code で開く</a>
+            </DetailSheet>
           </div>
         </div>
       </div>

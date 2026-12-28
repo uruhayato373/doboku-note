@@ -1,4 +1,6 @@
-import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DetailList, DetailSheet, DetailText, StatusBadge } from '@/components/admin';
+import { ListView, type ListColumns, type ListRow } from '@/components/list-page';
+import { ATTENTION } from '@/lib/list-view';
 import { findRepoRoot } from '@/lib/repo-root';
 import { readDataset } from '../../../../../../scripts/lib/dataset-io.mjs';
 import { todayJst } from '../../../../../../scripts/lib/jst-date.mjs';
@@ -8,24 +10,25 @@ type Policy = { id: string; kind: string; title: string; shortTitle?: string; ow
 
 const STALE_DAYS = 180;
 const KIND: Record<string, string> = { plan: '計画', council: '審議会', policy: '施策' };
-const COLUMNS: DataTableColumn[] = [
+const COLUMNS: ListColumns = [
   { key: 'title', label: '計画・施策', wrap: true },
   { key: 'kind', label: '種類' },
   { key: 'checkedAt', label: '確かめた日' },
 ];
 const days = (from: string, to: string) => Math.round((Date.parse(to) - Date.parse(from)) / 86_400_000);
 
-export default function PoliciesPanel() {
+export default function PoliciesPanel({ view }: { view?: string }) {
   const { policies } = readDataset(findRepoRoot(), 'config.policy-registry') as { policies: Policy[] };
   const today = todayJst();
-  const rows: DataTableRow[] = [...policies]
+  const rows: ListRow[] = [...policies]
     .sort((a, b) => a.checkedAt.localeCompare(b.checkedAt))
     .map((p) => {
       const stale = days(p.checkedAt, today) > STALE_DAYS;
       const name = p.shortTitle ?? p.title;
       return {
         id: p.id,
-        values: { title: name, kind: KIND[p.kind] ?? p.kind, checkedAt: p.checkedAt, owner: p.owner },
+        views: stale ? [ATTENTION] : [],
+        values: { title: name, kind: KIND[p.kind] ?? p.kind, checkedAt: p.checkedAt },
         cells: {
           title: (
             <DetailSheet trigger={name} title={p.title} description={p.owner}>
@@ -45,5 +48,17 @@ export default function PoliciesPanel() {
         },
       };
     });
-  return <DataTable columns={COLUMNS} rows={rows} pageSize={100} filter="計画・施策・所管で絞り込む" />;
+  return (
+    <ListView
+      href={(v) => `/content/articles?tab=policies&view=${v}`}
+      view={view}
+      model={{
+        columns: COLUMNS,
+        rows,
+        views: [],
+        attention: { checked: `${policies.length} 件すべて ${STALE_DAYS} 日以内に確かめています`, problems: [] },
+        search: '計画・施策で絞り込む',
+      }}
+    />
+  );
 }

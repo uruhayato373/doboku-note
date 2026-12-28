@@ -1,10 +1,10 @@
 import { PageHead } from '@/components/ui';
-import { Grid, Stack } from '@/components/layout';
-import { TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Stack } from '@/components/layout';
+import { Notice } from '@/components/list-page';
 import { noteSyncPlan, noteSyncRuns, summarizePlan, summarizeRun, type SyncItem, type SyncPart } from '@/lib/note-sync';
 import { NOTE_BASE } from '../../../../../../scripts/lib/site-identity.mjs';
 import { jstDateTime } from '@/lib/format';
-import { DataTable, DetailList, PanelCard, StatCard, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, ScreenTabs, StatRow, StatusBadge, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,14 +17,6 @@ const TABS = [
 type TabId = (typeof TABS)[number]['id'];
 
 const noteUrl = (noteId: string) => `${NOTE_BASE}/n/${noteId}`;
-
-function Title({ item }: { item: SyncItem }) {
-  return (
-    <a href={noteUrl(item.noteId)} target="_blank" rel="noreferrer" className="hover:underline">
-      {item.title}
-    </a>
-  );
-}
 
 function Parts({ item }: { item: SyncItem }) {
   return (
@@ -39,7 +31,7 @@ function Parts({ item }: { item: SyncItem }) {
 
 const partsText = (i: SyncItem) => [...i.parts.map((p) => PART_LABEL[p]), ...(i.needsPdfPull ? ['PDF 取り寄せ'] : [])].join('・');
 
-const BLOCKED_COLUMNS: DataTableColumn[] = [
+const BLOCKED_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'title', label: '記事', wrap: true },
   { key: 'reason', label: '理由' },
   { key: 'parts', label: '未反映' },
@@ -70,28 +62,39 @@ function blockedRows(items: SyncItem[], blockers: Plan['blockers']): DataTableRo
   }));
 }
 
-const READY_COLUMNS: DataTableColumn[] = [
+const READY_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'rank', label: '同期順', num: true },
   { key: 'title', label: '記事', wrap: true },
   { key: 'exam', label: '資格' },
   { key: 'direct', label: '単品（円）', num: true },
-  { key: 'share', label: '誌面按分（円）', num: true },
-  { key: 'views', label: '前月PV', num: true },
   { key: 'parts', label: '未反映' },
 ];
+const yenText = (v: number | null | undefined) => (v == null ? '—' : v.toLocaleString('en-US'));
 
 function readyRows(items: SyncItem[]): DataTableRow[] {
   return items.map((i) => ({
     id: i.path,
-    values: {
-      rank: i.rank ?? null, title: i.title, exam: i.exam ?? null, parts: partsText(i),
-      direct: i.priority?.directYen ?? null, share: i.priority?.magazineShareYen ?? null, views: i.priority?.pageViews ?? null,
+    values: { rank: i.rank ?? null, title: i.title, exam: i.exam ?? null, parts: partsText(i), direct: i.priority?.directYen ?? null },
+    cells: {
+      title: (
+        <DetailSheet trigger={i.title} title={i.title}>
+          <DetailList
+            items={[
+              { label: '単品（円）', value: yenText(i.priority?.directYen) },
+              { label: '誌面按分（円）', value: yenText(i.priority?.magazineShareYen) },
+              { label: '前月PV', value: yenText(i.priority?.pageViews) },
+              { label: 'note', value: <a href={noteUrl(i.noteId)} target="_blank" rel="noreferrer">開く</a> },
+            ]}
+          />
+        </DetailSheet>
+      ),
+      exam: <span className="text-xs">{i.exam}</span>,
+      parts: <Parts item={i} />,
     },
-    cells: { title: <Title item={i} />, exam: <span className="text-xs">{i.exam}</span>, parts: <Parts item={i} /> },
   }));
 }
 
-const RUN_COLUMNS: DataTableColumn[] = [
+const RUN_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'finishedAt', label: '終了' },
   { key: 'articlesUpdated', label: '記事 更新', num: true },
   { key: 'articlesFailed', label: '記事 失敗', num: true },
@@ -117,37 +120,23 @@ function runRows(runs: ReturnType<typeof noteSyncRuns>): DataTableRow[] {
   });
 }
 
-const NONE = '記録なし';
-
-/** 計画（今この画面を開いた時点の計算）と、最終実行（sync-log の最終行）を分けて出す。記録が無い値は「記録なし」 */
-function StatusPanels({ plan, runs }: { plan: Plan; runs: ReturnType<typeof noteSyncRuns> }) {
-  const p = summarizePlan(plan.items);
+/** 最終実行（sync-log の最終行）の結果。記録が無い値は「—」 */
+function LastRun({ runs }: { runs: ReturnType<typeof noteSyncRuns> }) {
   const last = summarizeRun(runs.at(-1));
-  const cell = (v: number | null | undefined) => (v == null ? NONE : String(v));
+  if (!last) return <p className="m-0 text-sm text-muted-foreground">実行の記録がありません。</p>;
+  const cell = (v: number | null | undefined) => v ?? '—';
   return (
-    <Grid min="lg">
-      <PanelCard title="計画" description={`作成: ${jstDateTime(new Date().toISOString(), { short: true })}（表示時に計算）`}>
-        <Grid min="sm">
-          <StatCard label="反映済み" value={cell(plan.counts.synced)} />
-          <StatCard label="反映待ち" value={cell(p.ready)} />
-          <StatCard label="止まっている" value={cell(p.blocked)} />
-          <StatCard label="承認待ち（判断が要る）" value={cell(p.approval)} />
-          <StatCard label="添付の再確認（PDF 取り寄せ要）" value={cell(p.pdfPull)} />
-        </Grid>
-      </PanelCard>
-      <PanelCard title="最終実行" description={last ? `終了: ${jstDateTime(last.finishedAt, { short: true })}` : NONE}>
-        {last ? (
-          <Grid min="sm">
-            <StatCard label="実際に成功" value={cell(last.updated)} />
-            <StatCard label="失敗" value={cell(last.failed)} />
-            <StatCard label="保留（上限・締切）" value={cell(last.deferred)} />
-            <StatCard label="未着手" value={cell(last.unprocessed)} />
-          </Grid>
-        ) : (
-          <p className="m-0 text-sm text-muted-foreground">{NONE}（sync-log に実行がない）</p>
-        )}
-      </PanelCard>
-    </Grid>
+    <>
+      <p className="m-0 text-sm text-muted-foreground">最後の実行 {jstDateTime(last.finishedAt, { short: true })}</p>
+      <StatRow
+        items={[
+          { label: '成功', value: cell(last.updated) },
+          { label: '失敗', value: cell(last.failed) },
+          { label: '保留（上限・締切）', value: cell(last.deferred) },
+          { label: '未着手', value: cell(last.unprocessed) },
+        ]}
+      />
+    </>
   );
 }
 
@@ -157,43 +146,65 @@ export default async function NoteSyncPage({ searchParams }: { searchParams: Pro
   const runs = noteSyncRuns();
   const blocked = plan.items.filter((i) => i.status === 'blocked');
   const ready = plan.items.filter((i) => i.status === 'ready');
-  const tab: TabId = (TABS.find((t) => t.id === tabParam)?.id) ?? (blocked.length ? 'blocked' : 'ready');
+  const tab: TabId = TABS.find((t) => t.id === tabParam)?.id ?? 'blocked';
   const count: Record<TabId, number> = { blocked: blocked.length, ready: ready.length, runs: runs.length };
+  const totals = summarizePlan(plan.items);
 
   return (
-    <Stack>
+    <>
       <PageHead title="note 反映" />
-      {!plan.ok ? (
-        <p className="project-warning-text text-sm">
-          <StatusBadge tone="bad">取得失敗</StatusBadge> {plan.error}
-        </p>
-      ) : (
-        <>
-          <StatusPanels plan={plan} runs={runs} />
-          <TabsList aria-label="反映の状態" className="max-w-full justify-start overflow-x-auto">
-            {TABS.map((t) => (
-              <TabsTrigger key={t.id} href={`/content/note-sync?tab=${t.id}`} active={t.id === tab}>
-                {t.label}
-                <StatusBadge tone={t.id === 'blocked' && count.blocked ? 'warn' : 'info'}>{count[t.id]}</StatusBadge>
-              </TabsTrigger>
+      <Stack>
+        {!plan.ok ? (
+          <Notice tone="bad" label="取得失敗">{plan.error}</Notice>
+        ) : (
+          <>
+            <ScreenTabs
+              tabs={TABS.map((t) => ({ label: `${t.label} ${count[t.id]}`, href: `/content/note-sync?tab=${t.id}`, active: t.id === tab }))}
+              links={[{ label: 'note 記事', href: '/content/note' }]}
+            />
+            <div className="text-sm">
+              <DetailSheet trigger="全体の内訳" title="全体の内訳">
+                <DetailList
+                  items={[
+                    { label: '反映済み', value: plan.counts.synced },
+                    { label: '反映待ち', value: totals.ready },
+                    { label: '止まっている', value: totals.blocked },
+                    { label: '承認待ち（判断が要る）', value: totals.approval },
+                    { label: 'PDF の取り寄せが要る', value: totals.pdfPull },
+                  ]}
+                />
+              </DetailSheet>
+            </div>
+
+            {tab === 'blocked' && (blocked.length ? (
+              <DataTable columns={BLOCKED_COLUMNS} rows={blockedRows(blocked, plan.blockers)} filter="記事・理由で絞り込む" />
+            ) : (
+              <Notice tone="good" label="要対応なし">止まっている記事はありません</Notice>
             ))}
-          </TabsList>
 
-          {tab === 'blocked' && <DataTable columns={BLOCKED_COLUMNS} rows={blockedRows(blocked, plan.blockers)} filter="記事・理由で絞り込む" />}
+            {tab === 'ready' && (
+              <>
+                <div className="text-sm">
+                  <DetailSheet trigger="同期順の決め方" title="同期順の決め方">
+                    <DetailText
+                      title="並び順"
+                      items={['直近90日の単品販売額と、マガジン販売額を全収録記事で均等に割った推定額の合計順です。同額なら単品販売額、前月の閲覧数、作業の軽さを優先します。該当する記録がない欄は「—」です。']}
+                    />
+                  </DetailSheet>
+                </div>
+                <DataTable columns={READY_COLUMNS} rows={readyRows(ready)} filter="記事・資格で絞り込む" />
+              </>
+            )}
 
-          {tab === 'ready' && (
-            <>
-              <p className="text-sm text-muted-foreground">
-                直近90日の単品販売額と、マガジン販売額を全収録記事で均等に割った推定額の合計順です。
-                同額なら単品販売額、前月の閲覧数、作業の軽さを優先します。該当する記録がない欄は「—」です。
-              </p>
-              <DataTable columns={READY_COLUMNS} rows={readyRows(ready)} filter="記事・資格で絞り込む" />
-            </>
-          )}
-
-          {tab === 'runs' && <DataTable columns={RUN_COLUMNS} rows={runRows(runs)} />}
-        </>
-      )}
-    </Stack>
+            {tab === 'runs' && (
+              <>
+                <LastRun runs={runs} />
+                <DataTable columns={RUN_COLUMNS} rows={runRows(runs)} />
+              </>
+            )}
+          </>
+        )}
+      </Stack>
+    </>
   );
 }

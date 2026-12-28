@@ -1,11 +1,11 @@
-import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, type DataTableColumn, type DataTableRow, type UpTo5, FilterSelect } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { loadAgents, type AgentEntry } from '@/lib/registry';
 import { domainList } from '@/lib/domains';
 
 export const dynamic = 'force-dynamic';
 
-const AGENT_COLUMNS: DataTableColumn[] = [
+const AGENT_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'name', label: '名前' },
   { key: 'domain', label: '領域' },
   { key: 'role', label: '役割' },
@@ -48,7 +48,7 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
 
   return (
     <>
-      <PageHead title="エージェント" sub={`${items.length} 件`} />
+      <PageHead title="エージェント" />
 
       {errors.length > 0 ? (
         <PanelCard title={`読み取れない定義 ${errors.length} 件`}>
@@ -60,21 +60,17 @@ export default async function AgentsPage({ searchParams }: { searchParams: Promi
         </PanelCard>
       ) : null}
 
-      <FilterBar>
-        <FilterChip href="/agents" active={!dom}>
-          すべて
-        </FilterChip>
-        {domains.map((d) => {
-          const n = items.filter((a) => a.domain === d.id).length;
-          return n ? (
-            <FilterChip key={d.id} href={`/agents?dom=${d.id}`} active={dom === d.id}>
-              {d.label} {n}
-            </FilterChip>
-          ) : null;
-        })}
-      </FilterBar>
+      <div className="mb-3">
+        <FilterSelect
+          label="領域"
+          options={[
+            { label: 'すべて', href: '/agents', active: !dom, count: items.length },
+            ...domains.map((d) => d.id).filter((id) => items.some((a) => a.domain === id)).map((id) => ({ label: label(id), href: `/agents?dom=${id ?? ''}`, active: Boolean(dom) && dom === id, count: items.filter((a) => a.domain === id).length })),
+          ]}
+        />
+      </div>
 
-      <DataTable columns={AGENT_COLUMNS} rows={rows} pageSize={50} filter="名前・領域で絞り込む" />
+      <DataTable columns={AGENT_COLUMNS} rows={rows} filter="名前・領域で絞り込む" />
     </>
   );
 }

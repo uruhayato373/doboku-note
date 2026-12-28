@@ -86,7 +86,6 @@ const HAND_TABLE_ALLOWED = new Map([
   ['tools/admin-app/src/app/metrics/kpi/page.tsx', 'KPI ツリー（群ごとの tbody と見出し行・階層の字下げ・資格が列）'],
   ['tools/admin-app/src/app/plan/roadmap/page.tsx', '月ごとの工程表（行が #month-YYYY-MM の飛び先・今月の行を塗る・列幅固定）'],
   ['tools/admin-app/src/app/schedule/page.tsx', '月のカレンダー（7 曜日の格子）'],
-  ['tools/admin-app/src/app/todo/page.tsx', '行が #DN-ID の飛び先・行ごとの強調・狭い画面で列を隠す（DataTable は行の id・class・列の表示切替を持たない）'],
   ['tools/admin-app/src/components/channel-annual-board.tsx', '時期順の年間の設計図（1 セルに枠の束・列幅固定・並べ替えない）'],
 ]);
 
@@ -94,4 +93,10 @@ test('手で組んだ表が残る画面は、理由つきの許可リストと�
   const { files } = JSON.parse(readFileSync(join(REPO_ROOT, '.claude/config/admin-ui-debt-baseline.json'), 'utf8'));
   const hand = Object.entries(files).filter(([, c]) => c.handTable > 0).map(([f]) => f).sort();
   assert.deepEqual(hand, [...HAND_TABLE_ALLOWED.keys()].sort());
+});
+
+test('カードの中の表・StatCard の直接利用・右に常設した欄を数え、カードの外の表は数えない', () => {
+  const src = '<PanelCard title="a"><p>x</p></PanelCard><DataTable /><PanelCard title="b"><Stack><DataTable columns={c} /></Stack></PanelCard><StatCard label="x" /><StatRow items={i} /><aside className="w-40">x</aside>';
+  const c = countDebt(src);
+  assert.deepEqual([c.tableInCard, c.looseStat, c.sideRail], [1, 1, 1]);
 });

@@ -9,7 +9,7 @@ export default function TrafficPage() {
   return (
     <>
       <PageHead title="集客の推移" />
-      <p className="small"><Link href="/">← KPI へ戻る</Link></p>
+      <p className="small"><Link href="/">← ホームへ戻る</Link></p>
       <MetricsOverview />
     </>
   );

@@ -1,15 +1,18 @@
 {
-  "_comment": "check-admin-ui-debt のラチェット基準値。ページごとの生 card クラス・インライン style・生の <table>・生の badge クラス・shadcn の Card と Badge の直接利用・手で組んだ表の件数。増えたら CI が落ちる。shadcn 部品へ移して減らしたら `node scripts/checks/check-admin-ui-debt.mjs --update` で下げる（DN-0432）。",
-  "_updatedAt": "2026-12-25",
+  "_comment": "check-admin-ui-debt のラチェット基準値。ページごとの生 card クラス・インライン style・生の <table>・生の badge クラス・shadcn の Card と Badge の直接利用・手で組んだ表・カードの中の表・StatCard の直接利用・右に常設した欄の件数。増えたら CI が落ちる。shadcn 部品へ移して減らしたら `node scripts/checks/check-admin-ui-debt.mjs --update` で下げる（DN-0432）。",
+  "_updatedAt": "2026-12-28",
   "totals": {
     "rawCard": 0,
     "inlineStyle": 1,
     "rawTable": 0,
     "rawBadge": 0,
-    "uiCard": 1,
+    "uiCard": 0,
     "uiBadge": 0,
-    "handTable": 7,
-    "handChip": 0
+    "handTable": 6,
+    "handChip": 0,
+    "tableInCard": 0,
+    "looseStat": 0,
+    "sideRail": 1
   },
   "files": {
     "tools/admin-app/src/app/content/lineup/page.tsx": {
@@ -20,7 +23,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/app/content/series/page.tsx": {
       "rawCard": 0,
@@ -30,7 +36,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/app/metrics/kpi/page.tsx": {
       "rawCard": 0,
@@ -40,17 +49,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
-    },
-    "tools/admin-app/src/app/metrics/search-strategy/page.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 1,
-      "uiBadge": 0,
-      "handTable": 0,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/app/plan/roadmap/page.tsx": {
       "rawCard": 0,
@@ -60,7 +62,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/app/schedule/page.tsx": {
       "rawCard": 0,
@@ -70,17 +75,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
-    },
-    "tools/admin-app/src/app/todo/page.tsx": {
-      "rawCard": 0,
-      "inlineStyle": 0,
-      "rawTable": 0,
-      "rawBadge": 0,
-      "uiCard": 0,
-      "uiBadge": 0,
-      "handTable": 1,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/components/channel-annual-board.tsx": {
       "rawCard": 0,
@@ -90,7 +88,10 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 1,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
     },
     "tools/admin-app/src/components/CharacterCatalog.tsx": {
       "rawCard": 0,
@@ -100,7 +101,23 @@
       "uiCard": 0,
       "uiBadge": 0,
       "handTable": 0,
-      "handChip": 0
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 0
+    },
+    "tools/admin-app/src/components/DocDetailView.tsx": {
+      "rawCard": 0,
+      "inlineStyle": 0,
+      "rawTable": 0,
+      "rawBadge": 0,
+      "uiCard": 0,
+      "uiBadge": 0,
+      "handTable": 0,
+      "handChip": 0,
+      "tableInCard": 0,
+      "looseStat": 0,
+      "sideRail": 1
     }
   }
 }

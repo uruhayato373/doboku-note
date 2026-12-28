@@ -1,3 +1,5 @@
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { loadRegistry } from '../../../../scripts/lib/content-registry.mjs';
 import { loadDriveManifest } from '../../../../scripts/lib/drive-vault.mjs';
 import { jstLabel } from '../../../../scripts/lib/jst-date.mjs';
@@ -103,12 +105,45 @@ const driveManifest = () => {
   }
 };
 
+/** 文面に題名の無い作品（IG のパックなど）は、定義フォルダの動画パック・storyboard の題名か本文の 1 行目を題名にする */
+function definitionTitle(root: string, definition: string | undefined): string | null {
+  if (!definition) return null;
+  const dir = join(root, definition);
+  try {
+    // 動画は定義フォルダの直下、IG は carousel / reels の下に置く
+    const folders = [dir, ...readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => join(dir, d.name))];
+    for (const folder of folders) {
+      for (const file of ['video-pack.json', 'storyboard.json']) {
+        const path = join(folder, file);
+        if (!existsSync(path)) continue;
+        const { title } = JSON.parse(readFileSync(path, 'utf8')) as { title?: unknown };
+        if (typeof title === 'string' && title) return title;
+      }
+      const caption = join(folder, 'caption.txt');
+      const first = existsSync(caption) ? readFileSync(caption, 'utf8').split('\n').find((l) => l.trim())?.trim() : undefined;
+      if (first) return first.length > 40 ? `${first.slice(0, 40)}…` : first;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
 export function loadItemList(): { rows: ItemRow[]; counts: { works: number; publications: number } } {
-  return listView(findRepoRoot(), { driveManifest: driveManifest() });
+  const root = findRepoRoot();
+  const list: { rows: ItemRow[]; counts: { works: number; publications: number } } = listView(root, { driveManifest: driveManifest() });
+  const works = loadRegistry(root).works as { id: string; exam: string; definition?: string }[];
+  const definitions = new Map(works.map((w) => [`${w.exam}/${w.id}`, w.definition]));
+  return {
+    ...list,
+    rows: list.rows.map((r) => (r.title === r.id ? { ...r, title: definitionTitle(root, definitions.get(`${r.exam}/${r.id}`)) ?? r.id } : r)),
+  };
 }
 
 export function loadItemWork(exam: string, workId: string): ItemWork | null {
-  return workView(findRepoRoot(), exam, workId, { driveManifest: driveManifest() });
+  const root = findRepoRoot();
+  const w: ItemWork | null = workView(root, exam, workId, { driveManifest: driveManifest() });
+  return w && w.title === w.work.id ? { ...w, title: definitionTitle(root, w.work.definition) ?? w.work.id } : w;
 }
 
 const scalar = (v: unknown): string | null =>
@@ -188,3 +223,19 @@ export async function loadMediaDetails(w: ItemWork): Promise<Record<string, Medi
 
 /** 台帳の UTC の日時（ISO 8601）を画面用の JST「YYYY-MM-DD HH:MM」にする（scripts/lib/jst-date.mjs の jstLabel）。 */
 export const fmtJstAt = (value: string | null | undefined): string => jstLabel(value);
+
+const WORK_KINDS: Record<string, string> = { 'video-pack': '動画', 'ig-pack': 'Instagram', 'x-thread': 'X' };
+const CHANNELS: Record<string, string> = { youtube: 'YouTube', instagram: 'Instagram', x: 'X' };
+const FORMATS: Record<string, string> = { longform: '通常動画', short: 'ショート', carousel: 'カルーセル', reel: 'リール', compilation: 'まとめ' };
+
+/** 作品の種類の表示名（例: 動画・まとめ）。知らない値は台帳の値のまま出す。 */
+export function workKindLabel(kind: string, format?: string | null): string {
+  const base = WORK_KINDS[kind] ?? kind;
+  return format ? `${base}・${FORMATS[format] ?? format}` : base;
+}
+
+/** 公開先の表示名（例: YouTube 通常動画）。X の投稿は形式が 1 つだけなので「X」とだけ出す。 */
+export function channelLabel(channel: string, format?: string | null): string {
+  const base = CHANNELS[channel] ?? channel;
+  return format && format !== 'post' ? `${base} ${FORMATS[format] ?? format}` : base;
+}

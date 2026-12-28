@@ -9,7 +9,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ r
   const d = loadReview('weekly', run);
   if (!d) return <ReviewUnavailable title="週次レビュー" />;
   return (
-    <Stack gap="lg">
+    <Stack>
       <PageHead title="週次レビュー" />
       <ReviewBody d={d} cadenceId="weekly" tab={tab} base="/metrics/business/weekly" />
     </Stack>

@@ -1,24 +1,19 @@
 import Link from 'next/link';
 import UpcomingEvents from '@/components/UpcomingEvents';
-import { DataTable, DetailList, DetailSheet, DetailText, PanelCard, StatusBadge, type DataTableColumn, type DataTableRow, FilterBar, FilterChip } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, DetailText, StatusBadge, type DataTableColumn, type DataTableRow, type UpTo5, FilterBar, FilterChip } from '@/components/admin';
+import { Section, Stack } from '@/components/layout';
 import { PageHead } from '@/components/ui';
 import { snsBoard, figureBoard } from '@/lib/sns-board';
 import { videoSnsJoin } from '@/lib/video-sns-join';
 import { derivativeLabel } from '@/lib/video-outcomes';
-import { longformPlanHref, roadmapHref } from '@/lib/content-plan-links';
-import { jstDateTime } from '@/lib/format';
+import { jstDateTime, num } from '@/lib/format';
+import { examLabel, videoPackBoard } from '@/lib/video-board';
 import { findRepoRoot } from '@/lib/repo-root';
-import { loadChannelStock, stockCounts } from '../../../../../scripts/lib/channel-stock.mjs';
+import { loadChannelStock } from '../../../../../scripts/lib/channel-stock.mjs';
 
 export const dynamic = 'force-dynamic';
 
-/** done/total を 20 分割の棒に。 */
-function bar(done: number, total: number): string {
-  const n = total > 0 ? Math.round((done / total) * 20) : 0;
-  return '█'.repeat(n) + '░'.repeat(20 - n);
-}
-
-const FIGURE_COLUMNS: DataTableColumn[] = [
+const FIGURE_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'needs', label: '学習テーマ', wrap: true },
   { key: 'state', label: '素材' },
   { key: 'ig', label: 'Instagram' },
@@ -26,40 +21,54 @@ const FIGURE_COLUMNS: DataTableColumn[] = [
 ];
 
 const TABS = [
-  { id: 'figures', label: '図解素材' },
-  { id: 'instagram', label: 'Instagram' },
-  { id: 'x', label: 'X' },
-  { id: 'video', label: 'YouTube・動画' },
-  { id: 'stock', label: '保管と予約' },
+  { id: 'stock', label: '保管と予約', links: [{ label: 'SNS の予定', href: '/schedule?dom=sns' }] },
+  { id: 'figures', label: '図解素材', links: [] },
+  { id: 'instagram', label: 'Instagram', links: [{ label: 'Instagram の画像・動画', href: '/gallery/sns?ch=instagram' }] },
+  { id: 'x', label: 'X', links: [{ label: '月次計画', href: '/sns/x/plans' }, { label: 'X の画像', href: '/gallery/sns?ch=x' }] },
+  { id: 'video', label: '動画', links: [{ label: '動画パック', href: '/content/video' }] },
 ] as const;
 
-const STOCK_COLUMNS: DataTableColumn[] = [
+const CHANNEL_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'channel', label: 'チャネル' },
+  { key: 'stock', label: '保管中', num: true },
+  { key: 'decided', label: '出すと決めた', num: true },
+  { key: 'scheduled', label: '予約済み', num: true },
+];
+
+const STOCK_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '作品', wrap: true },
   { key: 'channel', label: 'チャネル' },
   { key: 'stage', label: '段階' },
-  { key: 'title', label: '作品', wrap: true },
   { key: 'at', label: '日時' },
 ];
 
-const IG_COLUMNS: DataTableColumn[] = [
+const IG_COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'exam', label: '資格' },
-  { key: 'done', label: 'DONE / 合計', num: true },
-  { key: 'progress', label: '進捗' },
-  { key: 'formats', label: 'C / R / S', num: true, sortable: false },
+  { key: 'done', label: '投稿済み', num: true },
+  { key: 'progress', label: '進み', num: true },
+  { key: 'formats', label: 'カルーセル / リール / ストーリー', num: true, sortable: false },
 ];
 
-const X_COLUMNS: DataTableColumn[] = [
-  { key: 'name', label: 'ドラフト' },
-  { key: 'counts', label: '投稿 / 予約投入済 / 未投入計画 / 下書', sortable: false },
-  { key: 'total', label: 'tweet数', num: true },
-  { key: 'updatedAt', label: '最終予定・投稿' },
+const X_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'name', label: '下書きのまとまり' },
+  { key: 'posted', label: '投稿済み', num: true },
+  { key: 'queued', label: '予約投入済み', num: true },
+  { key: 'scheduled', label: '未投入', num: true },
+  { key: 'draft', label: '下書き', num: true },
 ];
 
-const DERIVATIVE_COLUMNS: DataTableColumn[] = [
-  { key: 'packId', label: 'packId' },
-  { key: 'derivative', label: '派生物' },
+const DERIVATIVE_COLUMNS: UpTo5<DataTableColumn> = [
+  { key: 'title', label: '動画', wrap: true },
+  { key: 'derivative', label: '投稿先' },
   { key: 'status', label: '状態' },
-  { key: 'videoId', label: 'videoId' },
+  { key: 'link', label: '公開先', sortable: false },
 ];
+
+const STATUS: Record<string, string> = {
+  draft: '下書き', scheduled: '予約済み', queued: '予約投入済み', posted: '投稿済み', published: '公開済み', stopped: '停止', retired: '停止',
+  qa_passed: '確認済み', approved: '承認済み', uploaded_private: '非公開で投稿済み', stocked: '保管中', measured: '計測済み', unknown: '不明',
+};
+const statusLabel = (s: string) => STATUS[s] ?? s;
 
 const readinessLabel = (r: string) => (r === 'ready' ? '素材準備済' : r === 'restore' ? 'Driveから要復元' : '要確認');
 
@@ -72,18 +81,18 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
   const figures = await figureBoard();
 
   const figureRows: DataTableRow[] = figures.rows.map((row) => {
-    const xStatus = row.x.map((item) => item.status).join(', ') || '未作成';
+    const xStatus = row.x.map((item) => statusLabel(item.status)).join('・') || '未作成';
     return {
       id: row.pack,
-      values: { needs: row.needs, state: readinessLabel(row.readiness), ig: row.igStatus, x: xStatus },
+      values: { needs: row.needs, state: readinessLabel(row.readiness), ig: statusLabel(row.igStatus), x: xStatus },
       cells: {
         needs: (
           <DetailSheet trigger={row.needs} title={row.needs} description={row.pack}>
             <DetailList
               items={[
                 { label: '素材', value: readinessLabel(row.readiness) },
-                { label: 'Drive', value: `${row.archivedCount} / ${row.assets.length}` },
-                { label: '手元', value: `${row.localCount} / ${row.assets.length}` },
+                { label: '保管した画像', value: `${row.archivedCount} / ${row.assets.length}` },
+                { label: '手元の画像', value: `${row.localCount} / ${row.assets.length}` },
                 { label: '元図', value: row.figure ? <a href={`/media/posts/${row.figure.slice('content/site/'.length)}`}>元図を開く</a> : null },
                 { label: 'Instagram', value: <Link href={`/content/content~sns/${row.dir.slice('content/sns/'.length)}`}>原稿を開く</Link> },
                 {
@@ -120,142 +129,155 @@ export default async function SnsBoardPage({ searchParams }: { searchParams: Pro
   const igRows: DataTableRow[] = Object.entries(ig.byExam).map(([exam, s]) => ({
     id: exam,
     values: {
-      exam,
+      exam: examLabel(exam),
       done: s.done,
       progress: s.total > 0 ? s.done / s.total : null,
       formats: `${s.carousel} / ${s.reels} / ${s.stories}`,
     },
     cells: {
-      exam: <span className="font-mono">{exam}</span>,
-      done: `${s.done} / ${s.total}`,
-      progress: <span className="font-mono text-muted-foreground">{bar(s.done, s.total)}</span>,
-      formats: `${s.carousel} / ${s.reels} / ${s.stories}`,
+      done: `${num(s.done)} / ${num(s.total)}`,
+      progress: s.total > 0 ? `${Math.round((s.done / s.total) * 100)}%` : '—',
     },
   }));
 
   const xRows: DataTableRow[] = x.drafts.map((d) => ({
     id: d.name,
-    values: {
-      name: d.name,
-      counts: `${d.counts.posted} / ${d.counts.queued} / ${d.counts.scheduled} / ${d.counts.draft}`,
-      total: d.total,
-      updatedAt: d.updatedAt,
-    },
+    values: { name: d.name, posted: d.counts.posted!, queued: d.counts.queued!, scheduled: d.counts.scheduled!, draft: d.counts.draft! },
     cells: {
-      name: <span className="font-mono">{d.name}</span>,
-      counts: `${d.counts.posted} / ${d.counts.queued} / ${d.counts.scheduled} / ${d.counts.draft}`,
-      updatedAt: <span className="text-muted-foreground">{d.updatedAt ? d.updatedAt.slice(0, 10) : ''}</span>,
+      name: (
+        <DetailSheet trigger={d.name} title={d.name}>
+          <DetailList
+            items={[
+              { label: '投稿の数', value: d.total },
+              { label: '最後の予定・投稿', value: d.updatedAt?.slice(0, 10) },
+              { label: '原稿', value: <Link href={`/content/content~sns/x/draft/${d.name}/tweets.md`}>開く</Link> },
+            ]}
+          />
+        </DetailSheet>
+      ),
     },
   }));
 
   const derivativeRows: DataTableRow[] = join.packDerivatives.flatMap((p) =>
     p.derivatives.map((d): DataTableRow => ({
       id: `${p.packId}-${d.key}`,
-      values: { packId: p.packId, derivative: derivativeLabel(d.key), status: d.status, videoId: d.videoId ?? null },
+      values: { title: p.title, derivative: derivativeLabel(d.key), status: statusLabel(d.status), link: null },
       cells: {
-        packId: (
-          <span className="font-mono">
-            <Link href={`/content/content~sns/video-packs/${p.exam}/${p.slug}`}>{p.packId}</Link>
+        title: <Link href={`/content/content~sns/video-packs/${p.exam}/${p.slug}`}>{p.title}</Link>,
+        status: (
+          <span className="flex flex-wrap items-center gap-1">
+            {statusLabel(d.status)}
+            {d.key.startsWith('shorts') && d.videoId && !d.relatedVideoId && <StatusBadge tone="bad">関連動画なし</StatusBadge>}
           </span>
         ),
-        derivative: <span className="text-xs">{derivativeLabel(d.key)}</span>,
-        status: <span className="font-mono text-xs">{d.status}</span>,
-        videoId: (
-          <span className="font-mono text-xs">
-            {d.videoId ?? <span className="text-muted-foreground">—</span>}
-            {d.key.startsWith('shorts') && d.videoId && !d.relatedVideoId && (
-              <span className="ml-1">
-                <StatusBadge tone="bad">関連動画なし</StatusBadge>
-              </span>
-            )}
-          </span>
-        ),
+        link: d.videoId ? <a href={`https://youtu.be/${d.videoId}`} target="_blank" rel="noreferrer">開く</a> : '—',
       },
     })),
   );
 
-  const current: TabId = TABS.some((t) => t.id === tab) ? (tab as TabId) : 'stock';
+  const current = TABS.find((t) => t.id === tab) ?? TABS[0];
   // 保管と予約は全チャネルの台帳を読むので、開いたときだけ読む
   let stock: ReturnType<typeof loadChannelStock> | null = null;
   let stockError: string | null = null;
-  if (current === 'stock') {
+  if (current.id === 'stock') {
     try { stock = loadChannelStock(findRepoRoot()); } catch (e) { stockError = (e as Error).message; }
   }
-  const stockRows: DataTableRow[] = (stock ?? []).flatMap((c) =>
-    ([['保管中', c.stock], ['出すと決めた', c.decided]] as const).flatMap(([stage, items]) => items.map((s): DataTableRow => ({
-      id: `${c.id}:${s.id}`,
-      values: { channel: c.label, stage, title: s.title, at: s.at },
-      cells: {
-        stage: <StatusBadge tone={stage === '保管中' ? 'neutral' : 'good'}>{stage}</StatusBadge>,
-        title: <>{s.title}<div className="font-mono text-xs text-muted-foreground">{s.id}</div></>,
-        at: s.at ? jstDateTime(s.at) : <span className="text-muted-foreground">日時なし</span>,
-      },
-    }))),
+  // 短尺は作品名が無いので、動画パックの題名で呼ぶ
+  const board = current.id === 'stock' ? videoPackBoard() : null;
+  const packTitles = new Map(board?.ok ? board.rows.map((r) => [`${r.exam}/${r.slug}`, r.title]) : []);
+  const channelRows: DataTableRow[] = (stock ?? []).map((c) => ({
+    id: c.id,
+    values: { channel: c.label, stock: c.stock.length, decided: c.decided.length, scheduled: c.scheduled.length },
+    cells: {
+      channel: (
+        <DetailSheet trigger={c.label} title={c.label} description="作る作業は保管まで。運営者が出すと決めたものだけに日時を付ける。">
+          <DetailText title="出すと決めたら" items={[c.decide]} />
+        </DetailSheet>
+      ),
+    },
+  }));
+  // 手を打つもの（出すと決めたのに予約していない）を先に
+  const stockRows: DataTableRow[] = ([['出すと決めた', 'decided'], ['保管中', 'stock']] as const).flatMap(([stage, key]) =>
+    (stock ?? []).flatMap((c) => c[key].map((s): DataTableRow => {
+      const title = c.id === 'youtube-short' ? `${packTitles.get(s.id.split('/youtube.')[0]) ?? s.title}（ショート）` : s.title;
+      return {
+        id: `${c.id}:${s.id}`,
+        values: { title, channel: c.label, stage, at: s.at },
+        cells: {
+          title: (
+            <DetailSheet trigger={title} title={title} description={c.label}>
+              <DetailList items={[{ label: '識別名', value: s.id }]} />
+            </DetailSheet>
+          ),
+          stage: <StatusBadge tone={key === 'stock' ? 'neutral' : 'good'}>{stage}</StatusBadge>,
+          at: s.at ? jstDateTime(s.at, { short: true }) : '—',
+        },
+      };
+    })),
   );
   return (
     <>
       <PageHead title="投稿状況" />
-      <FilterBar className="mb-3!">
-        {TABS.map((t) => (
-          <FilterChip key={t.id} active={t.id === current} href={t.id === 'stock' ? '/sns' : `/sns?tab=${t.id}`}>
-            {t.label}
-          </FilterChip>
-        ))}
-        <span className="small muted ml-auto">
-          <Link href="/gallery/sns?ch=instagram">Instagram 画像・動画</Link>
-          <Link href="/gallery/sns?ch=x" className="ml-3">X 画像</Link>
-          <Link href="/sns/x/plans" className="ml-3">X の月次計画</Link>
-          <Link href="/content/video" className="ml-3">動画パック</Link>
-          <Link href={roadmapHref()} className="ml-3">年間ロードマップ</Link>
-          <Link href={longformPlanHref()} className="ml-3">通常動画</Link>
-          <Link href="/schedule?dom=sns" className="ml-3">SNS予定</Link>
-        </span>
-      </FilterBar>
-      <UpcomingEvents domain="sns" />
+      <Stack>
+        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <FilterBar className="mb-0!">
+            {TABS.map((t) => (
+              <FilterChip key={t.id} active={t.id === current.id} href={t.id === 'stock' ? '/sns' : `/sns?tab=${t.id}`}>
+                {t.label}
+              </FilterChip>
+            ))}
+          </FilterBar>
+          <span className="flex flex-wrap gap-3 text-xs">
+            {current.links.map((l) => (
+              <Link key={l.href} href={l.href}>{l.label}</Link>
+            ))}
+          </span>
+        </div>
 
-      {current === 'figures' && (
-        <PanelCard title="図解素材">
-          {figures.errors.map(error => <p key={error} className="text-sm text-destructive">{error}</p>)}
-          <DataTable columns={FIGURE_COLUMNS} rows={figureRows} filter="学習テーマで絞り込む" />
-        </PanelCard>
-      )}
+        {current.id === 'stock' && (
+          <>
+            {stockError && <p className="m-0 text-sm text-destructive">読めない: {stockError}</p>}
+            {stock && (
+              <>
+                <Section title="チャネルごとの本数">
+                  <DataTable columns={CHANNEL_COLUMNS} rows={channelRows} />
+                </Section>
+                <Section title="予約していない作品">
+                  <DataTable columns={STOCK_COLUMNS} rows={stockRows} filter="作品・チャネルで絞り込む" emptyText="保管中の作品はない" />
+                </Section>
+              </>
+            )}
+            <UpcomingEvents domain="sns" limit={3} />
+          </>
+        )}
 
-      {current === 'instagram' && (
-        <PanelCard title="Instagram 進捗" description={`投稿済み ${ig.totalDone} / ${ig.total}`}>
-          <DataTable columns={IG_COLUMNS} rows={igRows} pageSize={100} />
-        </PanelCard>
-      )}
+        {current.id === 'figures' && (
+          <>
+            {figures.errors.map((error) => <p key={error} className="m-0 text-sm text-destructive">{error}</p>)}
+            <DataTable key="figures" columns={FIGURE_COLUMNS} rows={figureRows} filter="学習テーマで絞り込む" />
+          </>
+        )}
 
-      {current === 'x' && (
-        <PanelCard title="X ドラフト" description={`投稿 ${x.totals.posted ?? 0} / 予約投入済 ${x.totals.queued ?? 0} / 未投入計画 ${x.totals.scheduled ?? 0} / 下書 ${x.totals.draft ?? 0}`}>
-          <DataTable columns={X_COLUMNS} rows={xRows} filter="ドラフト名で絞り込む" />
-        </PanelCard>
-      )}
+        {current.id === 'instagram' && (
+          <>
+            <p className="m-0 text-sm">投稿済み {num(ig.totalDone)} / {num(ig.total)}</p>
+            <DataTable key="instagram" columns={IG_COLUMNS} rows={igRows} />
+          </>
+        )}
 
-      {current === 'stock' && (
-        <PanelCard title="保管と予約" description="作る作業は保管まで。出す日は週次レビューで保管から選び、運営者が出すと決めたものだけに日時を付ける。">
-          {stockError && <p className="text-sm text-destructive">読めない: {stockError}</p>}
-          {stock && (
-            <>
-              <DetailList items={stock.map((c) => ({ label: c.label, value: `${stockCounts(c)}（出すと決めたら: ${c.decide}）` }))} />
-              <DataTable columns={STOCK_COLUMNS} rows={stockRows} filter="作品・チャネルで絞り込む" pageSize={50} />
-            </>
-          )}
-        </PanelCard>
-      )}
+        {current.id === 'x' && <DataTable key="x" columns={X_COLUMNS} rows={xRows} filter="名前で絞り込む" />}
 
-      {current === 'video' && (
-        <PanelCard title="動画パック 派生物" description={`企画 ${join.packTotal} 件中 制作が動いたもの ${join.packDerivatives.length} 件`}>
-          {join.packDerivatives.length === 0 ? (
-            <p className="text-sm">公開・予約された派生物はありません。</p>
-          ) : (
-            <DataTable columns={DERIVATIVE_COLUMNS} rows={derivativeRows} filter="packId で絞り込む" />
-          )}
-          {join.legacyShorts.ok && (
-            <p className="text-sm">旧 Shorts {join.legacyShorts.total} 本（公開 {join.legacyShorts.byStage.published ?? 0} / 予約 {join.legacyShorts.byStage.scheduled ?? 0} / 停止 {join.legacyShorts.byStage.retired ?? 0}）</p>
-          )}
-        </PanelCard>
-      )}
+        {current.id === 'video' && (
+          <>
+            <DataTable key="video" columns={DERIVATIVE_COLUMNS} rows={derivativeRows} filter="動画の題名で絞り込む" emptyText="公開・予約されたものはまだない" />
+            {join.legacyShorts.ok && (
+              <p className="m-0 text-xs text-muted-foreground">
+                以前のショート {join.legacyShorts.total} 本（公開 {join.legacyShorts.byStage.published ?? 0}・予約 {join.legacyShorts.byStage.scheduled ?? 0}・停止 {join.legacyShorts.byStage.retired ?? 0}）
+              </p>
+            )}
+          </>
+        )}
+      </Stack>
     </>
   );
 }

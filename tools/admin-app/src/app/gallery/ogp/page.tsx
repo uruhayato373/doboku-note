@@ -1,5 +1,6 @@
-import { StatusBadge, FilterBar, FilterChip } from '@/components/admin';
-import Thumb from '@/components/Thumb';
+import { FilterSelect } from '@/components/admin';
+import { Stack } from '@/components/layout';
+import Thumb, { Pager, paginate } from '@/components/Thumb';
 import { PageHead } from '@/components/ui';
 import { GROUP_LABEL, scanOgp } from '@/lib/gallery';
 
@@ -8,7 +9,7 @@ export const dynamic = 'force-dynamic';
 export default async function OgpGallery({
   searchParams,
 }: {
-  searchParams: Promise<{ cat?: string; group?: string }>;
+  searchParams: Promise<{ cat?: string; group?: string; page?: string }>;
 }) {
   const sp = await searchParams;
   const { items, catLabel } = scanOgp();
@@ -20,52 +21,43 @@ export default async function OgpGallery({
   const filtered = items.filter(
     (i) => (activeCat === 'all' || i.category === activeCat) && (activeGroup === 'all' || i.group === activeGroup),
   );
+  const shown = paginate(filtered, sp.page);
 
-  const link = (cat: string, group: string) => {
+  const link = (cat: string, group: string, page = 1) => {
     const q = new URLSearchParams();
     if (cat !== 'all') q.set('cat', cat);
     if (group !== 'all') q.set('group', group);
+    if (page > 1) q.set('page', String(page));
     const s = q.toString();
     return '/gallery/ogp' + (s ? `?${s}` : '');
   };
 
   return (
     <>
-      <PageHead title="OGP ギャラリー" sub={`${items.length} 枚（表示中 ${filtered.length}）`} />
-
-      <FilterBar>
-        <FilterChip href={link('all', activeGroup)} active={activeCat === 'all'}>
-          全資格
-        </FilterChip>
-        {cats.map((c) => (
-          <FilterChip key={c} href={link(c, activeGroup)} active={activeCat === c}>
-            {catLabel[c] ?? c}
-          </FilterChip>
-        ))}
-      </FilterBar>
-      <FilterBar>
-        <FilterChip href={link(activeCat, 'all')} active={activeGroup === 'all'}>
-          全分類
-        </FilterChip>
-        {Object.entries(GROUP_LABEL).map(([g, label]) => (
-          <FilterChip key={g} href={link(activeCat, g)} active={activeGroup === g}>
-            {label}
-          </FilterChip>
-        ))}
-      </FilterBar>
-
-      {filtered.length === 0 ? (
-        <p className="text-sm text-muted-foreground">該当なし</p>
-      ) : (
-        <div className="gallery">
-          {filtered.map((i) => (
-            <Thumb key={i.rel} url={i.url} name={i.rel.replace(/\/ogp\.png$/, '')}>
-              <StatusBadge tone="neutral">{catLabel[i.category] ?? i.category}</StatusBadge>
-              <StatusBadge tone="info">{GROUP_LABEL[i.group] ?? i.group}</StatusBadge>
-            </Thumb>
-          ))}
+      <PageHead title="OGP 画像" sub={items.length === 0 ? undefined : `${filtered.length} 枚`} />
+      <Stack>
+        <div className="flex flex-wrap gap-x-4 gap-y-2">
+          <FilterSelect
+            label="資格"
+            options={['all', ...cats].map((c) => ({ label: c === 'all' ? 'すべて' : (catLabel[c] ?? c), href: link(c, activeGroup), active: activeCat === c }))}
+          />
+          <FilterSelect
+            label="分類"
+            options={[['all', 'すべて'], ...Object.entries(GROUP_LABEL)].map(([g, label]) => ({ label: label!, href: link(activeCat, g!), active: activeGroup === g }))}
+          />
         </div>
-      )}
+
+        {filtered.length === 0 ? (
+          <p className="text-sm text-muted-foreground">{items.length === 0 ? 'OGP 画像は手元に無い' : '該当なし'}</p>
+        ) : (
+          <div className="gallery">
+            {shown.items.map((i) => (
+              <Thumb key={i.rel} url={i.url} name={i.title} />
+            ))}
+          </div>
+        )}
+        <Pager page={shown.page} pages={shown.pages} href={(p) => link(activeCat, activeGroup, p)} />
+      </Stack>
     </>
   );
 }

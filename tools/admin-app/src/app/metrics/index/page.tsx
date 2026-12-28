@@ -51,7 +51,7 @@ export default function IndexPage() {
     <>
       <PageHead title="検索" sub="インデックス率（URL 検査・週次）" />
       <SearchTabs current="/metrics/index" />
-      <DataTable columns={columns} rows={rows} pageSize={100} />
+      <DataTable columns={columns} rows={rows} wide="検査日×重点資格の比較" />
     </>
   );
 }

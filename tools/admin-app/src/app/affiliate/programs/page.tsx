@@ -1,4 +1,4 @@
-import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow } from '@/components/admin';
+import { DataTable, DetailList, DetailSheet, type DataTableColumn, type DataTableRow, type UpTo5 } from '@/components/admin';
 import { PageHead } from '@/components/ui';
 import { affiliateCatalog } from '@/lib/affiliate';
 
@@ -8,7 +8,7 @@ const STATUS: Record<string, string> = { approved: '提携中', applying: '申�
 const ASP: Record<string, string> = { a8: 'A8', moshimo: 'もしも', afb: 'afb' };
 const yen = (v: number | null) => (v == null ? '' : ` ¥${v.toLocaleString('en-US')}`);
 
-const COLUMNS: DataTableColumn[] = [
+const COLUMNS: UpTo5<DataTableColumn> = [
   { key: 'label', label: '案件' },
   { key: 'placement', label: '配置' },
   { key: 'approved', label: '提携中' },
@@ -43,7 +43,7 @@ export default function AffiliateProgramsPage() {
   return (
     <>
       <PageHead title="提携・案件" />
-      <DataTable columns={COLUMNS} rows={rows} pageSize={100} />
+      <DataTable columns={COLUMNS} rows={rows} />
     </>
   );
 }
