@@ -3526,7 +3526,7 @@
       "work": "owner-kensa-zenbu",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-kensa-zenbu/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-kensa-zenbu/youtube.longform/scene-001",
@@ -3633,7 +3633,42 @@
         "contentSha256": "6c9a854bebd7e9cf00c99dfa95fd8e57d71aed2cd4652cf1614e927a7b7dcac4"
       },
       "times": {
-        "rendered": "2026-12-28T23:04:06.645Z"
+        "rendered": "2026-12-28T23:04:06.645Z",
+        "uploaded": "2026-12-28T23:19:24.892Z",
+        "scheduled": "2026-12-28T23:19:37.363Z"
+      },
+      "delivery": {
+        "inputSha256": "19b33cfed6aa320dddd3b160a554c5fcad43e246d51c78cddd85842554851459",
+        "marker": "dn-single-0758e9237d5b7f1feab69741501f298e9cb55320",
+        "uploadRequestedAt": "2026-12-28T23:14:42.144Z",
+        "videoId": "zggWGKnYpII",
+        "processedAt": "2026-12-28T23:19:24.252Z",
+        "thumbnailRequestedAt": "2026-12-28T23:19:25.161Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/zggWGKnYpII/default.jpg?sqp=CPTay9kG&rs=AOn4CLBDslBgjsCzMlJ87gYuZrwNpHm_yg",
+          "https://i9.ytimg.com/vi/zggWGKnYpII/mqdefault.jpg?sqp=CPTay9kG&rs=AOn4CLCetISDWXklOzD76dxm7kJ49H2oqg",
+          "https://i9.ytimg.com/vi/zggWGKnYpII/hqdefault.jpg?sqp=CPTay9kG&rs=AOn4CLAntFS4mKufX3eDeLqsj4Zh0-VUeA",
+          "https://i9.ytimg.com/vi/zggWGKnYpII/sddefault.jpg?sqp=CPTay9kG&rs=AOn4CLA0bqMzoBaf76Fl0O0W0UqyT8bqWA",
+          "https://i9.ytimg.com/vi/zggWGKnYpII/maxresdefault.jpg?sqp=CPTay9kG&rs=AOn4CLC4CmlzSl7Y5AL7hoIeLSwslv-juw",
+          "https://i9.ytimg.com/vi/zggWGKnYpII/fhddefault.jpg?sqp=CPTay9kG&rs=AOn4CLDZXjRiVUniQJJH17CcOTOt4BpRvw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:19:31.723Z",
+        "scheduleRequestedAt": "2026-12-28T23:19:33.432Z",
+        "scheduleAt": "2027-01-04T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:19:37.363Z"
+      },
+      "platform": {
+        "id": "zggWGKnYpII",
+        "url": "https://www.youtube.com/watch?v=zggWGKnYpII",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-kensa-zenbu/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:19:31.723Z"
       }
     },
     {
