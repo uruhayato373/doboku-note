@@ -279,7 +279,7 @@
       "work": "c1-ichiji-doko-soumatome",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-ichiji-doko-soumatome/youtube.longform/scene-001",
@@ -415,7 +415,42 @@
         "contentSha256": "4ca947bb8916f1f5a9ebddb845fa3de676723a1c86987605b869227013dfbbe5"
       },
       "times": {
-        "rendered": "2026-12-28T23:06:08.439Z"
+        "rendered": "2026-12-28T23:06:08.439Z",
+        "uploaded": "2026-12-28T23:50:07.387Z",
+        "scheduled": "2026-12-28T23:50:19.607Z"
+      },
+      "delivery": {
+        "inputSha256": "6f03761630cd968ef3c8c4d2eb144de6d2b4cc3aff5b2cceb5f0e19f1a9def0d",
+        "marker": "dn-single-46528b4a4a452300feb7bfbe2c49c5de6ce37fb0",
+        "uploadRequestedAt": "2026-12-28T23:48:43.741Z",
+        "videoId": "FZVHQqUFCxI",
+        "processedAt": "2026-12-28T23:50:06.609Z",
+        "thumbnailRequestedAt": "2026-12-28T23:50:07.778Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/default.jpg?sqp=CKjry9kG&rs=AOn4CLCTSaW2khrWcNEi9eBCmN_x3n1YnQ",
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/mqdefault.jpg?sqp=CKjry9kG&rs=AOn4CLDfFZm5tKjopwlZvwNF7sc1U15kFw",
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/hqdefault.jpg?sqp=CKjry9kG&rs=AOn4CLARLXWARMphG9pf8OCFdla15LWtYA",
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/sddefault.jpg?sqp=CKjry9kG&rs=AOn4CLAisgemmIjFJU8UGKg7Bx73UsiU9A",
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/maxresdefault.jpg?sqp=CKjry9kG&rs=AOn4CLD1c8yEl3vVi0eZoNKzsx49HtmPoQ",
+          "https://i9.ytimg.com/vi/FZVHQqUFCxI/fhddefault.jpg?sqp=CKjry9kG&rs=AOn4CLD3ZxmD_FQj_Y_lyfCClNx_PRis1Q"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:50:13.587Z",
+        "scheduleRequestedAt": "2026-12-28T23:50:15.737Z",
+        "scheduleAt": "2027-02-08T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:50:19.607Z"
+      },
+      "platform": {
+        "id": "FZVHQqUFCxI",
+        "url": "https://www.youtube.com/watch?v=FZVHQqUFCxI",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-ichiji-doko-soumatome/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:50:13.587Z"
       }
     },
     {
