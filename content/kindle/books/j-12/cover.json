@@ -1,5 +1,6 @@
 {
   "bookId": "j-12",
+  "adoptedImage": "content/kindle/books/j-12/pop-image.json",
   "background": "content/kindle/cover-backgrounds/a-01.png",
   "accent": "#2A7050",
   "kicker": "2級土木施工管理技士 第2次検定",
@@ -29,7 +30,7 @@
     ],
     "redBand": "品質・安全・工程の記入例",
     "navyBand": "施工計画・環境対策の備えつき",
-    "scene": "地域の道路で舗装をローラーで締め固め、脇の法面を保護している現場",
+    "scene": "地域の道路で、舗装を鉄輪のローラー1台で締め固めている現場。運転者は1人だけで前を向く。道路の脇の法面はコンクリートの法枠で保護されている。運転者のほかに背景の人物は描かない",
     "reference": "scripts/kindle-dist/c-05.jpg"
   }
 }
