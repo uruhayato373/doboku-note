@@ -39,6 +39,7 @@
     "removedRunningHeaders": 0,
     "removedPrintPageNumbers": 204,
     "removedChapterFront": 14,
+    "removedFolios": 13,
     "dedentedPages": 2,
     "tables": 103,
     "tablesGfm": 1,
@@ -235,8 +236,8 @@
         82
       ],
       "sourceSha256": "e39a7f9727bbe24f487847f65d2f4dfdc97d3df81789ef7f9f2084380b9e3924",
-      "outputSha256": "f6d6babe92020e21aba83bc36e59129dc6e499921c5cf2f90dd2e0552fbf4b34",
-      "outputBytes": 152702,
+      "outputSha256": "9379b4c8d850df6286c9ed82ad99aa02304196c4c8233d50a6835c0b24466e75",
+      "outputBytes": 152606,
       "splitBySection": false,
       "sections": [],
       "stats": {
@@ -406,8 +407,8 @@
         123
       ],
       "sourceSha256": "1f66fc35578f2ea9adfef89f5ef772ffa240e647c3277e550394ffb38d664e56",
-      "outputSha256": "21a647b5738e2d3210593e22f04e48886f95b7bba5ef65abdafb881b21b61709",
-      "outputBytes": 54361,
+      "outputSha256": "9e0cb0b7386d0db973ac27402d29ae4cb96cc722cb357b2c5f2512eb27d02233",
+      "outputBytes": 54196,
       "splitBySection": false,
       "sections": [],
       "stats": {
@@ -456,8 +457,8 @@
         129
       ],
       "sourceSha256": "700c907270def73f3ef76bd22af16f02fc4d56523c3ad9d732681c830a257c82",
-      "outputSha256": "71a0b2ec55890592cd35fe72e939d65ec705598b84f6d793bc74e0bea71dcd6d",
-      "outputBytes": 10453,
+      "outputSha256": "295464d33bfd83b334649aacbb483f272e57b95af2f768844d0ad2d2e9247a33",
+      "outputBytes": 10442,
       "splitBySection": false,
       "sections": [],
       "stats": {
@@ -540,8 +541,8 @@
         168
       ],
       "sourceSha256": "f31a22f206d7624c6e9decb5667d10e0f235e44f94d17dded607ac67c59f4dd6",
-      "outputSha256": "bf6136e5bbe57e568cdd0c07b1fe36658de1f3690d57d648d189eab21722c7a0",
-      "outputBytes": 53211,
+      "outputSha256": "b93944a54bb32aa124062db6ffedb51b2234662197e76677632e1cf9fc52611f",
+      "outputBytes": 53200,
       "splitBySection": false,
       "sections": [],
       "stats": {
@@ -822,7 +823,7 @@
         234
       ],
       "sourceSha256": "e61faef6a0050f65c5ba66313a98806bc17187a244de2b1a780ee67be6393747",
-      "outputSha256": "919b053b905ce79996ed43f37966771f900c48dde7e2f807b9c4bd42c0eb3694",
+      "outputSha256": "f8db522c636500536e0f6b927defa56888afa0c36a9f3024e91dac45f109ddbe",
       "outputBytes": 110265,
       "splitBySection": false,
       "sections": [],

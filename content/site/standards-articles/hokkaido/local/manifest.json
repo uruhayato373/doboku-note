@@ -35,6 +35,7 @@
     "removedRunningHeaders": 118,
     "removedPrintPageNumbers": 119,
     "removedChapterFront": 25,
+    "removedFolios": 0,
     "dedentedPages": 0,
     "tables": 48,
     "tablesGfm": 1,
@@ -91,7 +92,7 @@
       },
       {
         "page": 45,
-        "text": "第3章   無筋・鉄筋コンクリ-ト"
+        "text": "第3章   無筋・鉄筋コンクリート"
       },
       {
         "page": 46,
@@ -158,8 +159,8 @@
         43
       ],
       "sourceSha256": "3fd6b75cd8383e2997266fed0c450be81380bb8771a50378ffb086c80929bbd2",
-      "outputSha256": "c74711719962b23d853a4492d8d91f44c5fe9df4f8a70812b0809909620b5bc6",
-      "outputBytes": 92880,
+      "outputSha256": "4d3971c59c367aff75933858ed52eeb97fe243494d4a253c24b28662da35f4ad",
+      "outputBytes": 92972,
       "splitBySection": false,
       "sections": [
         {
@@ -213,14 +214,14 @@
             },
             {
               "number": "1-1-2-8",
-              "title": "グリ-ン購入法に基づく特定調達品目調達実績集計調査について",
-              "headingText": "1-1-2-8 グリ-ン購入法に基づく特定調達品目調達実績集計調査について",
+              "title": "グリーン購入法に基づく特定調達品目調達実績集計調査について",
+              "headingText": "1-1-2-8 グリーン購入法に基づく特定調達品目調達実績集計調査について",
               "page": 15
             },
             {
               "number": "1-1-2-9",
-              "title": "グリ-ン購入法に基づく特定調達品目について",
-              "headingText": "1-1-2-9 グリ-ン購入法に基づく特定調達品目について",
+              "title": "グリーン購入法に基づく特定調達品目について",
+              "headingText": "1-1-2-9 グリーン購入法に基づく特定調達品目について",
               "page": 16
             },
             {
@@ -261,8 +262,8 @@
             },
             {
               "number": "1-1-2-16",
-              "title": "ワンデ-レスポンス",
-              "headingText": "1-1-2-16 ワンデ-レスポンス",
+              "title": "ワンデーレスポンス",
+              "headingText": "1-1-2-16 ワンデーレスポンス",
               "page": 20
             },
             {
@@ -562,11 +563,11 @@
     },
     {
       "chapterId": "1-3",
-      "title": "第1編 共通編 第3章 無筋・鉄筋コンクリ-ト",
+      "title": "第1編 共通編 第3章 無筋・鉄筋コンクリート",
       "bookNumber": 1,
       "bookTitle": "共通編",
       "chapterNumber": 3,
-      "chapterTitle": "無筋・鉄筋コンクリ-ト",
+      "chapterTitle": "無筋・鉄筋コンクリート",
       "file": "chapters/1-3.md",
       "firstPage": 45,
       "lastPage": 46,
@@ -578,14 +579,14 @@
         46
       ],
       "sourceSha256": "b5ba2585ed80b2188ccd252560fc670daf91c38d1e584ad095390841d99ec4f0",
-      "outputSha256": "76654a613f7677b64b0a8164fa54b92e43dd3255efcc927e877b87f71631bff0",
-      "outputBytes": 2849,
+      "outputSha256": "ad0dbe164ed0af4a4ab0a6ddc996836d594c41a477958e885f735033e6d0696e",
+      "outputBytes": 2893,
       "splitBySection": false,
       "sections": [
         {
           "number": 3,
-          "title": "レディ-ミクストコンクリ-ト",
-          "headingText": "第3節 レディ-ミクストコンクリ-ト",
+          "title": "レディーミクストコンクリート",
+          "headingText": "第3節 レディーミクストコンクリート",
           "firstPage": 45,
           "lastPage": 45,
           "articles": [
@@ -605,8 +606,8 @@
         },
         {
           "number": 10,
-          "title": "寒中コンクリ-ト",
-          "headingText": "第10節 寒中コンクリ-ト",
+          "title": "寒中コンクリート",
+          "headingText": "第10節 寒中コンクリート",
           "firstPage": 45,
           "lastPage": 45,
           "articles": [
@@ -669,8 +670,8 @@
         59
       ],
       "sourceSha256": "ad521491bf4ef37be2de9a4eb0e26d64df5c5f6857876321404a9cbb18abc01e",
-      "outputSha256": "8694a3cad83df676a06c3924e2816b58a66081b7f08ffedc781cc56f6cd780d8",
-      "outputBytes": 33496,
+      "outputSha256": "57dcf09d9ad41fae3c4654c19e5e14c666d608a7b219d20b40011bece0a423ac",
+      "outputBytes": 33596,
       "splitBySection": false,
       "sections": [
         {
@@ -755,15 +756,15 @@
         },
         {
           "number": 7,
-          "title": "セメントコンクリ-ト製品",
-          "headingText": "第7節 セメントコンクリ-ト製品",
+          "title": "セメントコンクリート製品",
+          "headingText": "第7節 セメントコンクリート製品",
           "firstPage": 50,
           "lastPage": 55,
           "articles": [
             {
               "number": "2-2-7-3",
-              "title": "コンクリ-ト縁石",
-              "headingText": "2-2-7-3 コンクリ-ト縁石",
+              "title": "コンクリート縁石",
+              "headingText": "2-2-7-3 コンクリート縁石",
               "page": 50
             },
             {
@@ -774,14 +775,14 @@
             },
             {
               "number": "2-2-7-5",
-              "title": "コンクリ-トブロック",
-              "headingText": "2-2-7-5 コンクリ-トブロック",
+              "title": "コンクリートブロック",
+              "headingText": "2-2-7-5 コンクリートブロック",
               "page": 50
             },
             {
               "number": "2-2-7-6",
-              "title": "護岸用コンクリ-トブロック（河川工事）",
-              "headingText": "2-2-7-6 護岸用コンクリ-トブロック（河川工事）",
+              "title": "護岸用コンクリートブロック（河川工事）",
+              "headingText": "2-2-7-6 護岸用コンクリートブロック（河川工事）",
               "page": 50
             },
             {
@@ -915,8 +916,8 @@
         74
       ],
       "sourceSha256": "49355383b02cb81ec469318f9901fb832b2caf467fba7fe03d4258436948767c",
-      "outputSha256": "5e9716e561d40e0c3b5ac41df5b82450ce70d61cf0ca09838c25ec5ef2e19b08",
-      "outputBytes": 33964,
+      "outputSha256": "dc95bdcddf776b5faa9f5ccd1032a441ef356e48c91da576d5ee28e9eedca581",
+      "outputBytes": 34028,
       "splitBySection": false,
       "sections": [
         {
@@ -967,8 +968,8 @@
             },
             {
               "number": "3-2-6-12",
-              "title": "コンクリ-ト舗装工",
-              "headingText": "3-2-6-12 コンクリ-ト舗装工",
+              "title": "コンクリート舗装工",
+              "headingText": "3-2-6-12 コンクリート舗装工",
               "page": 66
             },
             {
@@ -1106,8 +1107,8 @@
         81
       ],
       "sourceSha256": "4d947dd37f8bb4a36c9e656a468acf64812ca142d8529d0961537b14e280c5a7",
-      "outputSha256": "5d17e775a5dcc3246d209634f94fbf3e325e63204aa06f25a15c1d5970f32d6d",
-      "outputBytes": 16226,
+      "outputSha256": "a4cbc7b1fb204128a1ba248cdf35da7bf3d770824172ec25e8dac800f6572198",
+      "outputBytes": 16246,
       "splitBySection": false,
       "sections": [
         {
@@ -1125,8 +1126,8 @@
             },
             {
               "number": "6-1-7-14",
-              "title": "コンクリ-トブロック連節工",
-              "headingText": "6-1-7-14 コンクリ-トブロック連節工",
+              "title": "コンクリートブロック連節工",
+              "headingText": "6-1-7-14 コンクリートブロック連節工",
               "page": 79
             },
             {
@@ -1275,8 +1276,8 @@
         86
       ],
       "sourceSha256": "522bb7fe49406d649a99b6052fd0b23cd0d95936aa27d8153e9a123cbbaede3d",
-      "outputSha256": "c83c16d696610d24f9972b40c0cf9edd264e025f293af8ad84fbd010d451d1c4",
-      "outputBytes": 3776,
+      "outputSha256": "a667db16e9533a65d730f115261fc5cb1384bbe2aaac253102e409bf80ef4a6c",
+      "outputBytes": 3780,
       "splitBySection": false,
       "sections": [
         {
@@ -1328,11 +1329,11 @@
     },
     {
       "chapterId": "9-1",
-      "title": "第9編 ダム編 第1章 コンクリ-トダム",
+      "title": "第9編 ダム編 第1章 コンクリートダム",
       "bookNumber": 9,
       "bookTitle": "ダム編",
       "chapterNumber": 1,
-      "chapterTitle": "コンクリ-トダム",
+      "chapterTitle": "コンクリートダム",
       "file": "chapters/9-1.md",
       "firstPage": 86,
       "lastPage": 88,
@@ -1462,8 +1463,8 @@
         93
       ],
       "sourceSha256": "cd97098a968ded2d48682ea6aad9478c9922226f5e3ffc595598d542e622d621",
-      "outputSha256": "3fb9f1a78a55ee10741b1f8298c0a99a5c58a423c72aeda77a0e1725151767ba",
-      "outputBytes": 7129,
+      "outputSha256": "ab25e32e0044aca23f2b491ca9d1c2065002fd2f4ee61c1be3d3e0af80484bb5",
+      "outputBytes": 7139,
       "splitBySection": false,
       "sections": [
         {
@@ -1483,21 +1484,21 @@
         },
         {
           "number": 9,
-          "title": "カルバ-ト工",
-          "headingText": "第9節 カルバ-ト工",
+          "title": "カルバート工",
+          "headingText": "第9節 カルバート工",
           "firstPage": 89,
           "lastPage": 90,
           "articles": [
             {
               "number": "10-1-9-9",
-              "title": "コルゲ-トパイプ工",
-              "headingText": "10-1-9-9 コルゲ-トパイプ工",
+              "title": "コルゲートパイプ工",
+              "headingText": "10-1-9-9 コルゲートパイプ工",
               "page": 89
             },
             {
               "number": "10-1-9-10",
-              "title": "遠心力鉄筋コンクリ-ト管圧入工",
-              "headingText": "10-1-9-10 遠心力鉄筋コンクリ-ト管圧入工",
+              "title": "遠心力鉄筋コンクリート管圧入工",
+              "headingText": "10-1-9-10 遠心力鉄筋コンクリート管圧入工",
               "page": 90
             }
           ]
@@ -1588,8 +1589,8 @@
         114
       ],
       "sourceSha256": "aa1ac899f413973c77b84742cfc93fb453bcb23dbc44c7471d317c8e5c0f1ec1",
-      "outputSha256": "abc59d9d8e04956668c25593df92dcf7f5ee7fee275571065a46d457108ff169",
-      "outputBytes": 53543,
+      "outputSha256": "1560286101feefd468403ea99a952bcd83f6b8a3ac1ef310c37d892ab8858852",
+      "outputBytes": 53613,
       "splitBySection": false,
       "sections": [
         {
@@ -1755,8 +1756,8 @@
         115
       ],
       "sourceSha256": "dc6f0af5b081fd30fabfd828cea92cc15c693a1d87d548bd8a121749a6c390d1",
-      "outputSha256": "4551d6668610bdf624bf86a6e757f1507fbf16c915787b8fe72e9e3e41b1b948",
-      "outputBytes": 894,
+      "outputSha256": "2336f5a1a09926779a1eb342266f70a92136c8cd2af8c59aa1327878921c88ce",
+      "outputBytes": 902,
       "splitBySection": false,
       "sections": [
         {
@@ -1811,11 +1812,11 @@
     },
     {
       "chapterId": "10-5",
-      "title": "第10編 道路編 第5章 コンクリ-ト橋上部",
+      "title": "第10編 道路編 第5章 コンクリート橋上部",
       "bookNumber": 10,
       "bookTitle": "道路編",
       "chapterNumber": 5,
-      "chapterTitle": "コンクリ-ト橋上部",
+      "chapterTitle": "コンクリート橋上部",
       "file": "chapters/10-5.md",
       "firstPage": 115,
       "lastPage": 115,
@@ -2064,11 +2065,11 @@
     },
     {
       "chapterId": "10-7",
-      "title": "第10編 道路編 第7章 コンクリ-トシェッド",
+      "title": "第10編 道路編 第7章 コンクリートシェッド",
       "bookNumber": 10,
       "bookTitle": "道路編",
       "chapterNumber": 7,
-      "chapterTitle": "コンクリ-トシェッド",
+      "chapterTitle": "コンクリートシェッド",
       "file": "chapters/10-7.md",
       "firstPage": 126,
       "lastPage": 127,

@@ -30,6 +30,7 @@ import { join } from 'node:path';
 import { writeMdxFile } from '../lib/mdx-io.mjs';
 import { prepareGroupedTable, projectGroupedChapter, groupedCoverageErrors, groupedArtifact } from '../lib/standards-grouped-tables.mjs';
 import { applyTableOverride, tableKey, tryGfmTable, tryStandardsList } from '../lib/standards-table.mjs';
+import { DROP_LINE, folioTokens, removePrintArtifacts, splitPageNumbers } from '../lib/standards-print-artifacts.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { RE_STANDARD_FIGURE_TITLE, figureLookup, insertAnchoredFigures, isFigureCaption, renderFigureImage, tableFiguresOf } from '../lib/standards-figures.mjs';
 import { editionDuplicateOf } from '../../src/lib/standards-editions.mjs';
@@ -49,6 +50,7 @@ import {
   loadOverrides,
   loadTableOverrides,
   patterns,
+  repairLibraryChouon,
   variantsOf,
 } from '../lib/standards-structure.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
@@ -186,6 +188,10 @@ function renderAmendmentBlock(rows, amendment, { heading, withArticle = false })
 /** 表の node から、版面の行（前後の空行を除く）とキャプション行を切り出す（キャプションは表の 1 行目ではない） */
 function tableLayoutOf(node) {
   const body = node.lines.map((entry) => entry.text.replace(/[\s　]+$/, ''));
+  // 版面をそのまま出すときは、印刷ページ番号の行を除く（鍵・組み直しの照合は body のまま）
+  const printed = node.lines.filter((entry) => !entry.folio).map((entry) => entry.text.replace(/[\s　]+$/, ''));
+  while (printed.length && !printed[0].trim()) printed.shift();
+  while (printed.length && !printed[printed.length - 1].trim()) printed.pop();
   while (body.length && !body[0].trim()) body.shift();
   while (body.length && !body[body.length - 1].trim()) body.pop();
   // キャプション行は表の 1 行目ではないので先に切り離す。渡したままだとヘッダ行として
@@ -195,7 +201,9 @@ function tableLayoutOf(node) {
     caption.push(body.shift());
   }
   while (body.length && !body[0].trim()) body.shift();
-  return { body, caption };
+  printed.splice(0, caption.length);
+  while (printed.length && !printed[0].trim()) printed.shift();
+  return { body, caption, printed };
 }
 
 const stripSpacesForMatch = (text) => text.replace(/[\s　]/g, '');
@@ -427,8 +435,20 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
     else xmlLines.forEach((line) => push(escapeBlockStart(escapeInline(line))));
     xmlLines = [];
   };
-  for (const node of chapter.nodes) {
+  for (let node of chapter.nodes) {
     if (absorbedNodes.has(node)) continue;
+    // 印刷ページ番号の行。文と混ざっていればここで除く（表に取り込む段落の照合は除く前の文字で済んでいる）。
+    // 番号だけの塊は図の置き場所（figures.json の anchor）に使われるので、印を付けて出し、図を入れた後で落とす
+    if (node.role !== 'heading' && node.type !== 'table' && node.lines.some((entry) => entry.folio)) {
+      const kept = node.lines.filter((entry) => !entry.folio);
+      if (kept.length === 0) {
+        push(`${escapeBlockStart(escapeInline(joinWrapped(node.lines)))}${DROP_LINE}`);
+        continue;
+      }
+      // 文の頭に番号が貼り付いていた塊は、落とした跡として前の段落とつなげるようにする
+      if (node.lines[0].folio) push(DROP_LINE);
+      node = { ...node, lines: kept, pages: [...new Set(kept.map((entry) => entry.page))] };
+    }
     if (node.type === 'paragraph' && node.role !== 'heading' && node.lines.length && node.lines.every((line) => RE_XML_LINE.test(line.text))) {
       xmlLines.push(...node.lines.map((line) => line.text.trim()));
       continue;
@@ -459,7 +479,8 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
       continue;
     }
     if (node.type === 'table') {
-      const { body, caption } = tableLayoutOf(node);
+      const { body, caption, printed } = tableLayoutOf(node);
+      const folioTexts = new Set(node.lines.filter((entry) => entry.folio).map((entry) => entry.text.trim()));
 
       const listed = inStandardsList && caption.length === 0 && body.length ? tryStandardsList(body) : null;
       if (listed?.ok) {
@@ -502,10 +523,13 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
         for (const absorbed of override.absorbs ?? []) pendingAbsorbed.delete(absorbed);
         if (applied.kind === 'verbatim') {
           const extra = absorbedParagraphs.get(node) ?? {};
-          push(['```text', ...(extra.before ?? []), ...body, ...(extra.after ?? []), '```'].join('\n'));
+          push(['```text', ...(extra.before ?? []), ...printed, ...(extra.after ?? []), '```'].join('\n'));
         } else {
+          const splitNumbers = splitPageNumbers(applied.parts.filter((part) => part.kind === 'text').map((part) => part.text));
           for (const part of applied.parts) {
-            if (part.kind === 'caption') pushTableCaption(part.text);
+            if ((part.kind === 'text' || part.kind === 'note') && (folioTexts.has(part.text.trim()) || splitNumbers.has(part.text.trim()))) push(`${renderOverridePart(part)}${DROP_LINE}`);
+            else if (part.kind === 'verbatim') push(renderOverridePart({ ...part, lines: part.lines.filter((line) => !folioTexts.has(line.trim())) }));
+            else if (part.kind === 'caption') pushTableCaption(part.text);
             else if (isFigureTitleRow(part, standardFigureTitles)) pushTableCaption(part.rows[0].join(' '));
             else push(renderOverridePart(part));
           }
@@ -529,7 +553,7 @@ function renderChapter(chapter, tableOutcomes = [], tableOverrides = new Map(), 
         ].join('\n'));
       } else {
         // 復元できなかった版面は 1 文字も落とさずそのまま出す（キャプションは上で別に出した）。
-        push(['```text', ...caption, ...body, '```'].join('\n'));
+        push(['```text', ...caption, ...printed, '```'].join('\n'));
       }
       push(`<SourceRef pages="${pages}" kind="table" />`);
       continue;
@@ -727,7 +751,8 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
     const amendmentPages = amendment?.byChapter.get(chapter.chapterId) ?? null;
     const rows = amendment?.rowsByChapter.get(chapter.chapterId) ?? [];
     const groupedRecords = overrides.documents?.[documentKey]?.tableLayout === 'grouped' ? [] : null;
-    const markdown = insertAnchoredFigures(renderChapter(
+    // 長音の化けと印刷用の文字は、表の組み直し（版面が鍵）を済ませた後の出力で直す（DN-1564）
+    const markdown = removePrintArtifacts(repairLibraryChouon(insertAnchoredFigures(renderChapter(
       documentKey === 'mlit/sekou-kanri-kijun' ? { ...chapter, nodes: sekouKanriNodes(chapter) } : chapter,
       tableOutcomes, tableOverrides, chapterTables,
       amendmentPages ? renderAmendmentNote(amendment, rows.length > 0) : null,
@@ -735,7 +760,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
       figureOf,
       transcribedTables,
       { standardFigureTitles: overrides.documents?.[`${document.agencyId}/${document.documentId}`]?.standardFigureTitles === true, groupedRecords },
-    ), documentKey, chapter.chapterId);
+    ), documentKey, chapter.chapterId)), folioTokens(pages, chapter.sourcePages));
     verbatimTables.push(...chapterTables.map((table) => ({ ...table, document: `${document.agencyId}/${document.documentId}` })));
     const file = `chapters/${chapter.chapterId}.md`;
     if (write) writeMdxFile(join(outDir, file), markdown);
@@ -744,7 +769,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
     if (grouped) {
       const errors = groupedCoverageErrors(grouped);
       if (errors.length) throw new Error(errors.join('\n'));
-      if (write) writeFileSync(join(outDir, presentationFile), JSON.stringify(groupedArtifact(grouped), null, 2) + '\n');
+      if (write) writeFileSync(join(outDir, presentationFile), repairLibraryChouon(JSON.stringify(groupedArtifact(grouped), null, 2)) + '\n');
       const reasons = tallyReasons(grouped.tables.map((table) => table.reason));
       console.log(`  [grouped] ${chapter.chapterId}: ${JSON.stringify(reasons)}`);
     }
@@ -834,6 +859,7 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
       removedRunningHeaders: analysis.removed.runningHeaders.length,
       removedPrintPageNumbers: analysis.removed.printPageNumbers.length,
       removedChapterFront: analysis.removed.chapterFront.length,
+      removedFolios: analysis.removed.folios.length,
       dedentedPages: analysis.removed.dedents.length,
       tables: chapters.reduce((sum, c) => sum + c.stats.tables, 0),
       tablesGfm: chapters.reduce((sum, c) => sum + c.stats.tablesGfm, 0),
@@ -860,8 +886,10 @@ export function buildDocument(document, overrides, { write = true, verbatimTable
     chapters,
   };
 
-  if (write) writeMdxFile(join(outDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`);
-  return manifest;
+  // 章・節の題名にも長音の化けがある
+  const serialized = repairLibraryChouon(JSON.stringify(manifest, null, 2));
+  if (write) writeMdxFile(join(outDir, 'manifest.json'), `${serialized}\n`);
+  return JSON.parse(serialized);
 }
 
 function main() {

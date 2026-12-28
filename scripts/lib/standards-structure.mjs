@@ -18,6 +18,7 @@
  * 例外補正はコードへの場当たり的条件追加ではなく config/standards-structure.json へ集約する。
  */
 
+import { chouonRepairer, findSequentialFolios } from './standards-print-artifacts.mjs';
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { datasetPath } from './datasets.mjs';
@@ -378,6 +379,18 @@ function stripPageFurniture(page, header, removed, dedents, printPattern = RE_PR
   return { kept, headerRemoved, printRemoved };
 }
 
+/** 連番で印刷ページ番号と分かった行に folio の印を付ける（同じ文字の行はページの下の方から） */
+function markFolios(lines, folios) {
+  const rest = new Map([...folios].map(([page, texts]) => [page, [...texts]]));
+  for (let i = lines.length - 1; i >= 0; i -= 1) {
+    const targets = rest.get(lines[i].page);
+    const at = targets ? targets.lastIndexOf(trimBoth(lines[i].text)) : -1;
+    if (at < 0) continue;
+    targets.splice(at, 1);
+    lines[i].folio = true;
+  }
+}
+
 /**
  * 章冒頭の扉（`第1編 共通編` / `第3章 無筋・鉄筋コンクリート`）を落とす。
  * ページ側の PageHeader が H1 を出すため本文に重複させない。
@@ -624,13 +637,16 @@ function segmentToBlocks(segment, pageWidths = null) {
   const pageWidth = pageWidths ?? pageWidthsOf(segment);
   const joined = [];
   for (const block of blocks) {
-    const prev = joined[joined.length - 1];
-    const prevLast = prev && ['paragraph', 'item', 'note'].includes(prev.type) ? prev.lines[prev.lines.length - 1] : null;
+    // 印刷ページ番号だけの塊は出力しないので、文のつながりはその前の塊と見る（DN-1564）
+    let back = joined.length - 1;
+    while (back >= 0 && joined[back].lines.every((line) => line.folio)) back -= 1;
+    const prev = joined[back];
+    const prevLast = prev && ['paragraph', 'item', 'note'].includes(prev.type) ? (prev.lines.findLast((line) => !line.folio) ?? null) : null;
     const prevText = prevLast ? trimBoth(prevLast.text) : '';
-    const firstText = block.type === 'paragraph' ? trimBoth(block.lines[0].text) : '';
+    const firstText = block.type === 'paragraph' ? trimBoth((block.lines.find((line) => !line.folio) ?? { text: '' }).text) : '';
     const acrossPage =
       prevLast !== null &&
-      block.lines[0].page > prevLast.page &&
+      block.lines.find((line) => !line.folio)?.page > prevLast.page &&
       displayWidth(prevLast.text.replace(/[\s　]+$/, '')) >= pageWidth.get(prevLast.page) * 0.85 &&
       RE_MID_WORD_END.test(prevText) &&
       RE_MID_WORD_START.test(firstText) &&
@@ -956,6 +972,13 @@ function chaptersFromOutline(bodyPages, override, removed, document) {
   return chapters;
 }
 
+let libraryRepair = null;
+/** 長音の化け（`コンクリ-ト`）を直す関数。語の実在は全文ライブラリの全文書で確かめる（1 プロセスで 1 回作る・DN-1564） */
+export function repairLibraryChouon(text) {
+  libraryRepair ??= chouonRepairer(getCatalog().documents.flatMap((document) => loadDocumentPages(document).flatMap((page) => page.lines)));
+  return libraryRepair(text);
+}
+
 /**
  * 文書全体を解析して章配列・監査記録・rejects を返す。
  * 例外を投げるのは「入力が壊れている」ときだけで、判定不能な行は rejects/review に載せて解析は続ける。
@@ -976,6 +999,11 @@ export function analyzeDocument(document, overrides = {}) {
 
   const frontPages = pages.filter((p) => p.page < bodyStart.page);
   const bodyPages = pages.filter((p) => p.page >= bodyStart.page);
+
+  // 柱より上に残る印刷ページ番号（1 ページに 2 段・下端以外・設定の形に合わないもの）。前後のページとの連番が
+  // 根拠（DN-1564）。表の版面と段落の文字は組み直しの鍵・照合に使うので行を残して印（folio）だけ付け、出力で除く
+  const folios = findSequentialFolios(bodyPages);
+  removed.folios = [];
 
   // 原本の柱の誤植の補正（設定 runningHeaderCorrections）。柱の行は除去するが、章の帰属は設定の章にする。
   // 補正先の章の題名は、その章の柱を正しく持つ他のページから取る（設定に題名を書き写さない）。
@@ -1048,6 +1076,7 @@ export function analyzeDocument(document, overrides = {}) {
       lines.push(...kept);
     }
     lines = stripChapterFront(lines, chapter, removed);
+    markFolios(lines, folios);
 
     // --- 見出しで segment 化 ---
     const context = {
@@ -1147,6 +1176,7 @@ export function analyzeDocument(document, overrides = {}) {
     flush();
     flushTable();
     chapter.nodes = nodes;
+    for (const entry of lines) if (entry.folio) removed.folios.push({ page: entry.page, text: trimBoth(entry.text) });
   }
 
   // --- 行会計: 本文行が全て割り当てられているか ---
