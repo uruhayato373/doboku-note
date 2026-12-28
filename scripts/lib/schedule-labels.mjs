@@ -44,10 +44,9 @@ export function loadExamNamer(rootDir) {
 
 const readIf = (file) => (existsSync(file) ? readFileSync(file, 'utf8') : null);
 
-/** Instagram の投稿フォルダと形式 → 投稿文の書き出し */
-export function igTitle(rootDir, packRel, formatKey) {
-  const dir = formatKey === 'reel' ? 'reels' : formatKey;
-  return firstLine(readIf(join(rootDir, 'content/sns/instagram', packRel, dir, 'caption.txt')));
+/** 投稿文のファイル（台帳の行の copy）→ その書き出し */
+export function copyTitle(rootDir, copy) {
+  return copy ? firstLine(readIf(join(rootDir, copy))) : null;
 }
 
 /** 動画パックの id と派生物 → YouTube に出す題名（youtube.json） */
