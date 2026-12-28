@@ -276,7 +276,7 @@ async function mainAffiliateByPage(client, propertyId, opts, stamp) {
   const req = buildAffiliateByPageRequests({ propertyId, startDate, endDate, japanOnly: opts.japanOnly });
   const clicks = await runPageReport(client, req.clicks);
   const impressions = await runPageReport(client, req.impressions);
-  const byCountry = await runPageReport(client, buildAffiliateClicksByCountryRequest({ propertyId, startDate, endDate }));
+  const byCountry = await runReportAll(client, buildAffiliateClicksByCountryRequest({ propertyId, startDate, endDate }));
   const clicksByCountry = parseAffiliateClicksByCountry(byCountry.rows);
   const rows = parseAffiliateByPageRows(clicks.rows, impressions.rows);
   const data = {
