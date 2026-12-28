@@ -3441,7 +3441,7 @@
       "work": "owner-ichinen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-ichinen/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-ichinen/youtube.longform/scene-001",
@@ -3553,7 +3553,42 @@
         "contentSha256": "5da1b887b9ec92db90be1f2da7cd431c988ac15937630ef81b4d416ca287fd1b"
       },
       "times": {
-        "rendered": "2026-12-28T23:05:53.919Z"
+        "rendered": "2026-12-28T23:05:53.919Z",
+        "uploaded": "2026-12-28T23:47:15.610Z",
+        "scheduled": "2026-12-28T23:47:26.018Z"
+      },
+      "delivery": {
+        "inputSha256": "d717d97e3f41ea9081ec1aee10f29c3c770792004404191d60b06d7d0b9f2470",
+        "marker": "dn-single-d1449780b964b73fabecd243c61951587707cfab",
+        "uploadRequestedAt": "2026-12-28T23:45:38.041Z",
+        "videoId": "yOTBdqDkYJs",
+        "processedAt": "2026-12-28T23:47:14.767Z",
+        "thumbnailRequestedAt": "2026-12-28T23:47:15.939Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/default.jpg?sqp=CPzoy9kG&rs=AOn4CLDx0vn5ewnV9P9hSu2tMPU19CNPmg",
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/mqdefault.jpg?sqp=CPzoy9kG&rs=AOn4CLCupO1jHnw3aH6UQCMZtt1_fmSrmA",
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/hqdefault.jpg?sqp=CPzoy9kG&rs=AOn4CLDOLozSDBh-5uuAmHcYX0UbQ57oJQ",
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/sddefault.jpg?sqp=CPzoy9kG&rs=AOn4CLCVnmaxFVwUasJPDILHr6CrnTYQ2A",
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/maxresdefault.jpg?sqp=CPzoy9kG&rs=AOn4CLCXKr9VQL5RbTaVClWw5xgNq39MbA",
+          "https://i9.ytimg.com/vi/yOTBdqDkYJs/fhddefault.jpg?sqp=CPzoy9kG&rs=AOn4CLAEZzMy2DN2FuWKQ2BDAGeog-LY_w"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:47:19.407Z",
+        "scheduleRequestedAt": "2026-12-28T23:47:22.183Z",
+        "scheduleAt": "2027-02-08T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:47:26.018Z"
+      },
+      "platform": {
+        "id": "yOTBdqDkYJs",
+        "url": "https://www.youtube.com/watch?v=yOTBdqDkYJs",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-ichinen/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:47:19.407Z"
       }
     },
     {
