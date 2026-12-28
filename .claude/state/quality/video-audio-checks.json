@@ -3979,6 +3979,67 @@
         "expected": 8689,
         "heard": 8447
       }
+    },
+    "civil-construction-1/owner-saigai-satei/youtube.longform": {
+      "videoSha256": "0a3ed2e464ab97246a781433e8d8a6702697ade340c85a9844e75f0cf3220d23",
+      "at": "2026-12-28T11:05:06.632Z",
+      "similarity": 0.972,
+      "sceneSimilarityMin": 0.612,
+      "sceneSimilarityMinScene": 43,
+      "sceneCount": 98,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "60万",
+          "expected": "ロクジュウマン"
+        },
+        {
+          "scene": 10,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 42,
+          "token": "80メートル",
+          "expected": "ハチジュウメエトル"
+        },
+        {
+          "scene": 43,
+          "token": "25パーセント",
+          "expected": "ニジュウゴパアセント"
+        },
+        {
+          "scene": 43,
+          "token": "98メートル",
+          "expected": "キュウジュウハチメエトル"
+        },
+        {
+          "scene": 43,
+          "token": "101メートル",
+          "expected": "ヒャクイチメエトル"
+        },
+        {
+          "scene": 58,
+          "token": "90平",
+          "expected": "キュウジュウタイラ"
+        },
+        {
+          "scene": 71,
+          "token": "60箇",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 71,
+          "token": "30",
+          "expected": "サンジュウ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 11299,
+        "heard": 10760
+      }
     }
   }
 }

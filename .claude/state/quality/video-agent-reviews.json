@@ -1078,6 +1078,30 @@
       "visualDigest": "81283efdd106833b8b0761345edab73a2c4bf55e6b1aa0b74a9aeb4237ef995f",
       "finalDigest": "b7f75a9abe604b6fcc087387a0ac2d6bd031c526f90f7c6133208cd797a5a045",
       "contentDigest": "b7f75a9abe604b6fcc087387a0ac2d6bd031c526f90f7c6133208cd797a5a045"
+    },
+    "civil-construction-1/owner-sekisan-nagare/youtube.longform": {
+      "verdict": "pass",
+      "note": "再確認(117場面・video 6c58e9b2): c09-recapは語りの順の表、問い6場面に3秒の無音とカウントダウンあり、直した場面と答え6場面を画面確認、他の場面は前回と同じ、チャプター時刻と概要欄は一致。音声の内容は未確認",
+      "at": "2026-12-28T11:04:38.031Z",
+      "visualDigest": "0fefc2dd2347f92cedb49ccfb3454bd430116ba64763a3c1fb1868f419f245f3",
+      "finalDigest": "a222fd00a59f1b0775246646505fa5ca3b3b0386ca419bfc3076fa0a06eb6048",
+      "contentDigest": "a222fd00a59f1b0775246646505fa5ca3b3b0386ca419bfc3076fa0a06eb6048"
+    },
+    "civil-construction-1/owner-saigai-satei/youtube.longform": {
+      "verdict": "pass",
+      "note": "完成動画(sha256 0a3ed2e4)の全98場面を場面末尾のフレームで確認し、問い4場面はカウントダウンと答えの非表示も確認。章時刻は実位置と一致、架空例の計算は一致。軽微点のみ(c01-rateの段数の絵など)。保管止め(予約・公開しない)。音声は未確認",
+      "at": "2026-12-28T11:02:44.750Z",
+      "visualDigest": "531e284d080fda1957f88107d58674042ecf7fd3d38c6ffc9ba6cf9bca4fd699",
+      "finalDigest": "b0ed47eec100f4267064eff905bc1731aaead30870afe9d3509c0064b2ba0828",
+      "contentDigest": "b0ed47eec100f4267064eff905bc1731aaead30870afe9d3509c0064b2ba0828"
+    },
+    "civil-construction-1/owner-henkou-seisan/youtube.longform": {
+      "verdict": "pass",
+      "note": "107場面の静止フレーム・表紙・字幕台本・概要欄・チャプター10件の時刻を確認（動画sha256 7c4e015d）。矢印のある場面は語りに順番あり、問いの画面に答えは無く3秒のカウントダウンあり。軽い点のみ（字幕の語の途中改行、一部の表の長体、装飾図の意味の弱さ）。音声は聞いていない。保管のみで予約・公開はしない作品",
+      "at": "2026-12-28T11:02:52.932Z",
+      "visualDigest": "a3b8d3309d0ad946ed514db449c4a34ff90f48b7a1d61f95465b0f7719d49d9f",
+      "finalDigest": "f91f7662cfd6181ab2dcb2dfe0c6a83f370ffd1fa116754a48934438f510e023",
+      "contentDigest": "f91f7662cfd6181ab2dcb2dfe0c6a83f370ffd1fa116754a48934438f510e023"
     }
   }
 }
