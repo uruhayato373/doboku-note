@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
+import { Ga4Reports } from '../scripts/lib/dataset-schemas-search.mjs';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { latestReportRef, readJsonOrReport, writeReport } from '../scripts/lib/metric-reports.mjs';
@@ -134,6 +135,9 @@ test('API の応答 → 行 → 保存 → 読み戻しで、行と集計（端�
     writeReport(root, 'ga4.quiz-funnel', data);
     const restored = readJsonOrReport(root, latestReportRef(root, 'ga4.quiz-funnel'));
     for (const key of ['rows', 'peRows', 'deviceRows', 'peDeviceRows']) assert.deepEqual(restored[key], data[key], key);
+    // 書き手が足した項目を型が知らないと、CI の書き戻しで週次の計測が丸ごと記録に入らない（2026-12-29 に発覚）
+    const unknown = Ga4Reports.shape.reports.safeParse({ 'quiz-funnel': restored }).error?.issues.filter((i) => i.code === 'unrecognized_keys') ?? [];
+    assert.deepEqual(unknown, []);
     const summary = summarizeQuizPremiumFunnel(restored);
     assert.deepEqual(summary, summarizeQuizPremiumFunnel(data));
     assert.equal(summary.deviceStages.civil1.mobile.find((s) => s.event === 'quiz_start').users, 3);
