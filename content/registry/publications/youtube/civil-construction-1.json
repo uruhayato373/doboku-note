@@ -4056,7 +4056,7 @@
       "work": "owner-shashin-dekigata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-shashin-dekigata/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-shashin-dekigata/youtube.longform/scene-001",
@@ -4151,7 +4151,42 @@
         "contentSha256": "d4592016c1038850465bf4925d7e4a2a4f67c248d882836e17f359ec128f68ee"
       },
       "times": {
-        "rendered": "2026-12-28T23:05:39.816Z"
+        "rendered": "2026-12-28T23:05:39.816Z",
+        "uploaded": "2026-12-28T23:44:10.200Z",
+        "scheduled": "2026-12-28T23:44:19.266Z"
+      },
+      "delivery": {
+        "inputSha256": "a466ee10d15186c1f3ea60e051c35bad9ef57b10acb4edf3671c1d12c33995f4",
+        "marker": "dn-single-7a8f027072960294242fdfc0155a7984d0793ca0",
+        "uploadRequestedAt": "2026-12-28T23:42:55.700Z",
+        "videoId": "YDohv7Y-CU0",
+        "processedAt": "2026-12-28T23:44:09.635Z",
+        "thumbnailRequestedAt": "2026-12-28T23:44:10.425Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/default.jpg?sqp=CNDmy9kG&rs=AOn4CLAQr_DtDMiCBDehcocAfaFdloigXQ",
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/mqdefault.jpg?sqp=CNDmy9kG&rs=AOn4CLD_RfgDu3_w0FqejPD2FQ-HPn5QVg",
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/hqdefault.jpg?sqp=CNDmy9kG&rs=AOn4CLBlGujnaQ3NFe1rFHWNgFOG0KP_YA",
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/sddefault.jpg?sqp=CNDmy9kG&rs=AOn4CLDG55zQJZz3Kum8sw2mjq9ouRM-xg",
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/maxresdefault.jpg?sqp=CNDmy9kG&rs=AOn4CLAHG-KrEYPmAIpI26ASfzGzk-3Cng",
+          "https://i9.ytimg.com/vi/YDohv7Y-CU0/fhddefault.jpg?sqp=CNDmy9kG&rs=AOn4CLCXEu2FIoXNo3xjxwFHcaw12D0Ugg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:44:13.881Z",
+        "scheduleRequestedAt": "2026-12-28T23:44:15.646Z",
+        "scheduleAt": "2027-02-01T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:44:19.266Z"
+      },
+      "platform": {
+        "id": "YDohv7Y-CU0",
+        "url": "https://www.youtube.com/watch?v=YDohv7Y-CU0",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-shashin-dekigata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:44:13.881Z"
       }
     },
     {
