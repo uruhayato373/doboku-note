@@ -23,7 +23,7 @@ import { parseCliArgs } from '../lib/cli-args.mjs'
 import { generateWithCodexAsync } from '../lib/codex-image.mjs'
 import { examPalette, loadImageRules } from '../lib/image-rules.mjs'
 import { artifactRelPaths, kindleBookFile, kindleCoverSpecPath, loadKindleCatalog } from '../lib/kindle-catalog.mjs'
-import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popTexts } from '../lib/kindle-pop-cover.mjs'
+import { buildKindlePopPrompt, kindleRatioOk, popCatalogErrors, popErrors, popSceneErrors, popTexts } from '../lib/kindle-pop-cover.mjs'
 import { todayJst } from '../lib/jst-date.mjs'
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs'
 
@@ -55,7 +55,7 @@ function coverDest(id) {
 
 async function generate(id) {
   const spec = readSpec(id)
-  const errors = popErrors(spec.pop)
+  const errors = [...popErrors(spec.pop), ...popSceneErrors(spec.pop)]
   if (errors.length) { console.error(`ABORT ${id}: ${errors.join(' / ')}`); process.exit(1) }
   // Codex の枠を使う前に、表紙の文字を台帳の書名・副題と照合する（元の本の pop を写した文字の残りで作り直さない）
   const mismatch = popCatalogErrors(spec.pop, catalogRow(spec.bookId ?? id))

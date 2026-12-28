@@ -9,6 +9,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { parseArgs } from 'node:util';
 import { loadDriveManifest } from '../lib/drive-vault.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { readDatasetIf } from '../lib/dataset-io.mjs';
@@ -30,8 +31,10 @@ export function missingMedia(files, entries) {
 }
 
 if (isCliEntry(import.meta.url)) {
+  // --root はコミットされる中身の写し（scripts/lib/index-snapshot.mjs）で見るとき。文書の一覧は git から取る
+  const root = parseArgs({ options: { root: { type: 'string' } } }).values.root ?? REPO_ROOT;
   const listed = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', 'content/sns'], { cwd: REPO_ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }).split('\n').filter((f) => TEXT.test(f));
-  const files = listed.map((file) => ({ file, text: readFileSync(join(REPO_ROOT, file), 'utf8') }));
+  const files = listed.map((file) => ({ file, text: readFileSync(join(root, file), 'utf8') }));
   const { checked, missing } = missingMedia(files, loadDriveManifest().entries);
   const lost = readDatasetIf(REPO_ROOT, 'state.media-lost')?.lost ?? [];
   const recorded = new Set(lost.map((row) => `${row.path}|${row.referencedBy}`));
