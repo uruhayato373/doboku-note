@@ -3711,7 +3711,7 @@
       "work": "owner-saigai-satei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-saigai-satei/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-saigai-satei/youtube.longform/scene-001",
@@ -3831,7 +3831,42 @@
         "contentSha256": "736039c137438355fd3a9da29c4407ba7141e493740add90929a6c769ca4bafe"
       },
       "times": {
-        "rendered": "2026-12-28T23:04:33.567Z"
+        "rendered": "2026-12-28T23:04:33.567Z",
+        "uploaded": "2026-12-28T23:28:09.488Z",
+        "scheduled": "2026-12-28T23:28:18.646Z"
+      },
+      "delivery": {
+        "inputSha256": "03f15393a23d4d1677ec013b98b3a1200b281b7007b68fcf382d8408491e993a",
+        "marker": "dn-single-50e93e702bd5ec9383c298561b7cbbcceafe6979",
+        "uploadRequestedAt": "2026-12-28T23:25:00.452Z",
+        "videoId": "XNMef_XZdJw",
+        "processedAt": "2026-12-28T23:28:08.685Z",
+        "thumbnailRequestedAt": "2026-12-28T23:28:09.758Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/default.jpg?sqp=CMzfy9kG&rs=AOn4CLCAEdDKsTnN-eQas7JuXpbXn6e-zA",
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/mqdefault.jpg?sqp=CMzfy9kG&rs=AOn4CLBXu-gLaTDtcATTyoDBc_JPFlPbzQ",
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/hqdefault.jpg?sqp=CMzfy9kG&rs=AOn4CLArJg1biHlBGrCAg9VJF8v-uo2QLA",
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/sddefault.jpg?sqp=CMzfy9kG&rs=AOn4CLBsNzb0doyZxQdNrKx_zELFKeRkdA",
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/maxresdefault.jpg?sqp=CMzfy9kG&rs=AOn4CLBDIUvVHbxVqgh5lNkNWHKMLbzKQw",
+          "https://i9.ytimg.com/vi/XNMef_XZdJw/fhddefault.jpg?sqp=CMzfy9kG&rs=AOn4CLByHGz7VQxYcdJ-Pvh3SVnvAVgy4g"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:28:13.093Z",
+        "scheduleRequestedAt": "2026-12-28T23:28:14.898Z",
+        "scheduleAt": "2027-01-11T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:28:18.646Z"
+      },
+      "platform": {
+        "id": "XNMef_XZdJw",
+        "url": "https://www.youtube.com/watch?v=XNMef_XZdJw",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-saigai-satei/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:28:13.093Z"
       }
     },
     {
