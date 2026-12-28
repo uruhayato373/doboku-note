@@ -2997,7 +2997,7 @@
       "work": "pe-sentaku-11-erabikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/cover",
         "scene-001": "pe-construction/pe-sentaku-11-erabikata/youtube.longform/scene-001",
@@ -3110,7 +3110,42 @@
         "contentSha256": "8855245ff1cc29614576882c81271612b9d15dc8f2529c56ebf2fa30f293146f"
       },
       "times": {
-        "rendered": "2026-12-28T23:04:49.834Z"
+        "rendered": "2026-12-28T23:04:49.834Z",
+        "uploaded": "2026-12-28T23:32:22.819Z",
+        "scheduled": "2026-12-28T23:32:33.647Z"
+      },
+      "delivery": {
+        "inputSha256": "1246301c3b5d283b3897b4cf500b750bc7640374ab2f4ac1ca7abd254ce524a9",
+        "marker": "dn-single-08c3509594bacfbfa0cd3639c9c77102401268af",
+        "uploadRequestedAt": "2026-12-28T23:30:24.880Z",
+        "videoId": "_-nlipdv0nM",
+        "processedAt": "2026-12-28T23:32:22.093Z",
+        "thumbnailRequestedAt": "2026-12-28T23:32:23.196Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/default.jpg?sqp=CPjhy9kG&rs=AOn4CLDgVNayxenzUdwkfb8B-93hFCJ1iw",
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/mqdefault.jpg?sqp=CPjhy9kG&rs=AOn4CLDDlaeghem4kI6YDMNYNnskQrORRQ",
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/hqdefault.jpg?sqp=CPjhy9kG&rs=AOn4CLCZxL2zn6bxSAgJHmLB1vXR4P7QvA",
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/sddefault.jpg?sqp=CPjhy9kG&rs=AOn4CLB2UOoC5pCaE3wNOW97KieZHTzI3Q",
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/maxresdefault.jpg?sqp=CPjhy9kG&rs=AOn4CLDc3SlfLNvH3isfllmw-JZ724J7VA",
+          "https://i9.ytimg.com/vi/_-nlipdv0nM/fhddefault.jpg?sqp=CPjhy9kG&rs=AOn4CLBvZME5mNNZqX3PnySrh67_pubLPQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:32:27.660Z",
+        "scheduleRequestedAt": "2026-12-28T23:32:29.640Z",
+        "scheduleAt": "2027-01-11T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:32:33.646Z"
+      },
+      "platform": {
+        "id": "_-nlipdv0nM",
+        "url": "https://www.youtube.com/watch?v=_-nlipdv0nM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-sentaku-11-erabikata/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:32:27.660Z"
       }
     },
     {
