@@ -4061,6 +4061,21 @@
         "expected": 12810,
         "heard": 12510
       }
+    },
+    "civil-construction-1/owner-sekisan-nagare/youtube.longform": {
+      "videoSha256": "6c58e9b2ac38c5c8f7bbe367916a620c3d7308d5db8731f9bfaad9b5637153a2",
+      "at": "2026-12-28T11:11:36.919Z",
+      "similarity": 0.966,
+      "sceneSimilarityMin": 0.817,
+      "sceneSimilarityMinScene": 78,
+      "sceneCount": 117,
+      "tokenMisreads": [],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 13975,
+        "heard": 13539
+      }
     }
   }
 }
