@@ -21,7 +21,7 @@ import { ensureVoicevox } from '../lib/voicevox-engine.mjs';
 
 const { values: args, positionals } = parseArgs({
   allowPositionals: true,
-  options: { exam: { type: 'string' }, json: { type: 'boolean' }, pack: { type: 'string' }, key: { type: 'string' }, file: { type: 'string' }, by: { type: 'string' }, verdict: { type: 'string' }, reason: { type: 'string' }, retry: { type: 'string' } },
+  options: { exam: { type: 'string' }, json: { type: 'boolean' }, pack: { type: 'string' }, key: { type: 'string' }, file: { type: 'string' }, by: { type: 'string' }, verdict: { type: 'string' }, reason: { type: 'string' }, retry: { type: 'string' }, fix: { type: 'string' } },
 });
 const [command] = positionals;
 const { pack, key } = args;
@@ -46,8 +46,8 @@ const print = (value) => console.log(JSON.stringify(value, null, 2));
 
 const commands = {
   plan: () => {
-    // --retry は台本を変えずに、上限に達した項目・画像が出ずに止まった項目をやり直す（all で止まった項目すべて）
-    if (args.retry) { print(retryItems(ROOT, pack, args.retry.split(','), { path })); return; }
+    // --retry は台本を変えずに、上限に達した項目・画像が出ずに止まった項目をやり直す（all で止まった項目すべて）。--fix で直す指示を渡せる
+    if (args.retry) { print(retryItems(ROOT, pack, args.retry.split(','), { path, fix: args.fix })); return; }
     const plan = buildShortPlan(ROOT, pack, key, { date: todayJst().replaceAll('-', '') });
     print({ revision: plan.revision, items: plan.items.map((i) => i.id) });
   },

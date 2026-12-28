@@ -11,6 +11,7 @@ import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 import { generateWithCodexAsync } from './codex-image.mjs';
+import { withDirLock } from './dir-lock.mjs';
 import { resolveVaultRoot, vaultAbsFor } from './drive-vault.mjs';
 import { readJson, writeJson } from './json-io.mjs';
 import { normalizeLearningFrame } from './learning-frame.mjs';
@@ -33,11 +34,12 @@ const { coverStyle: COVER_STYLE, character: CHARACTER, bodyStyle: BODY_STYLE } =
 export const NOTE_MAX_CHARS = 15;
 const COMPOSITION = {
   compare: '左右2つの枠を比べ、右を強調する構図',
-  grid: '同じ大きさの枠を並べる構図',
-  sheet: '整理メモの用紙を描き、行ごとに欄を分ける構図',
+  grid: '同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない',
+  // 「整理メモの用紙」と書くと、その語が画像に描かれた（2026-12-28 DN-1571）
+  sheet: '罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない',
   steps: '左から右へ進む段階の図',
   mapping: '左の問いから右の行動へ矢印で結ぶ対応図',
-  recap: '番号付きの大きな枠を横に並べる構図',
+  recap: '番号付きの大きな枠を横に並べる構図。枠どうしを矢印や線で結ばない',
   closing: '教材のノートを中央に置く構図。価格とURLは描かない',
 };
 
@@ -48,6 +50,20 @@ export const packDirOf = (pack) => `content/sns/video-packs/${pack}`;
 
 export function readPlan(root, pack, path = planPath(pack)) {
   return existsSync(join(root, path)) ? readJson(root, path) : null;
+}
+
+/**
+ * plan.json を排他して読み直し、mutate した計画を書く。画像の生成は長く、その間に監査の記録や plan が同じファイルを書く。
+ * 読んだ時点の計画を丸ごと書き戻すと相手の変更が消える（2026-12-28 に監査の判定 110 件が消えた・DN-1571）。
+ */
+function updatePlan(root, pack, path, mutate) {
+  return withDirLock(join(root, path), () => {
+    const plan = readPlan(root, pack, path);
+    if (!plan) throw new Error(`${pack}: 先に plan を作る`);
+    const result = mutate(plan);
+    writeJson(root, path, plan);
+    return result ?? plan;
+  });
 }
 
 /** 参照画像を手元へ揃える。.tmp/media に無ければ Drive から写す */
@@ -107,6 +123,7 @@ export function buildBodyPrompt(scene, exam) {
     ...rowsPrompt(scene.visual),
     art.center ? `図の中央に『${oneLine(art.center)}』。` : '',
     art.note ? `図の下、下端の字幕の帯より上に『${oneLine(art.note)}』の全文を省かずに入れる。${oneLine(art.note).length > NOTE_MAX_CHARS ? 'この注記は2行に分け、横幅を図の幅の内側に収めて、左右の端に近づけない。' : ''}` : '',
+    scene.thinkSec ? '視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。' : '',
     `この場面の説明（文字にしない）: ${oneLine(scene.narration)}`,
   ].filter(Boolean).join(' ');
 }
@@ -125,7 +142,8 @@ export function buildCoverPrompt(spec, exam) {
   ].join(' ');
 }
 
-const coverInput = (spec) => hash(JSON.stringify(spec.headline ?? []));
+// 表紙に描く文字は見出しと肩書き。肩書きを見ないと、直しても前の表紙が採用されたまま残る（DN-1571）
+const coverInput = (spec) => hash(JSON.stringify({ headline: spec.headline ?? [], authority: spec.pop?.authority ?? null }));
 
 /**
  * 作業の計画を作る。原稿が同じ項目は、生成済みの画像と判定を引き継ぐ。
@@ -141,39 +159,47 @@ export function buildPlan(root, pack, { scope = 'all', date, refs = fileRef } = 
   if (isQuizPack(join(root, dir)) || isScreenDemoBoard(board)) scope = 'cover';
   const spec = readJson(root, `${dir}/cover-design.json`).covers?.longform;
   if (!spec) throw new Error(`${pack}: cover-design.json に longform が無い`);
-  const prior = new Map((readPlan(root, pack)?.items ?? []).map((i) => [i.id, i]));
-  const keep = (item, scene) => {
-    const old = prior.get(item.id);
-    if (!old) return item;
-    // 本文は旧形式のハッシュ（語り・出典を含む）の記録も同じ入力として引き継ぐ。表紙は一致のみ
-    const matches = scene ? popSceneHashMatches(scene, old.inputSha256) : old.inputSha256 === item.inputSha256;
-    if (!matches) return item;
-    // 合格済みの画像は、指示を改善しても作り直さない。未合格の項目は新しい指示で回数を数え直す
-    if (old.audit?.verdict === 'ok' || old.basePrompt === item.basePrompt) {
-      const kept = { ...item, ...old, inputSha256: item.inputSha256 };
-      // 語りだけが変わったときは画像を残し、判定だけを取り消して再監査にする（旧形式の記録は語りが同じ）
-      if (scene && old.narrationSha256 && old.narrationSha256 !== item.narrationSha256) kept.audit = null;
-      if (scene) kept.narrationSha256 = item.narrationSha256;
-      return kept;
+  const coverRefs = [refs(root, COVER_STYLE), refs(root, CHARACTER)];
+  const bodyRefs = scope === 'all' ? [refs(root, BODY_STYLE)] : [];
+  return withDirLock(join(root, planPath(pack)), () => {
+    const prior = new Map((readPlan(root, pack)?.items ?? []).map((i) => [i.id, i]));
+    const keep = (item, scene) => {
+      const old = prior.get(item.id);
+      if (!old) return item;
+      // 本文は旧形式のハッシュ（語り・出典を含む）の記録も同じ入力として引き継ぐ。表紙は一致のみ
+      // 表紙は、肩書きを入力に含める前の記録（見出しだけのハッシュ）も、指示が同じなら同じ入力とみなす
+      const matches = scene ? popSceneHashMatches(scene, old.inputSha256)
+        : old.inputSha256 === item.inputSha256 || (old.basePrompt === item.basePrompt && old.inputSha256 === hash(JSON.stringify(spec.headline ?? [])));
+      if (!matches) return item;
+      // 合格済みの画像は、指示を改善しても作り直さない。未合格の項目は新しい指示で回数を数え直す
+      if (old.audit?.verdict === 'ok' || old.basePrompt === item.basePrompt) {
+        // 監査へ渡す指示は今の原稿のものにする（古い語りのまま渡すと、直した語りと照合できない）。描いたときの指示は prompt に残る
+        const kept = { ...item, ...old, inputSha256: item.inputSha256, basePrompt: item.basePrompt };
+        if (old.raw) kept.prompt = old.prompt ?? old.basePrompt;
+        // 語りだけが変わったときは画像を残し、判定だけを取り消して再監査にする（旧形式の記録は語りが同じ）
+        if (scene && old.narrationSha256 && old.narrationSha256 !== item.narrationSha256) kept.audit = null;
+        if (scene) kept.narrationSha256 = item.narrationSha256;
+        return kept;
+      }
+      return item;
+    };
+    const items = [keep({
+      id: 'cover', kind: 'cover', inputSha256: coverInput(spec), basePrompt: buildCoverPrompt(spec, exam),
+      references: coverRefs,
+      attempts: 0, raw: null, audit: null,
+    })];
+    if (scope === 'all') {
+      for (const scene of board.scenes.slice(1)) {
+        items.push(keep({
+          id: scene.sceneId, kind: 'body', inputSha256: popSceneHash(scene), narrationSha256: popNarrationHash(scene), basePrompt: buildBodyPrompt(scene, exam),
+          references: bodyRefs, attempts: 0, raw: null, audit: null,
+        }, scene));
+      }
     }
-    return item;
-  };
-  const items = [keep({
-    id: 'cover', kind: 'cover', inputSha256: coverInput(spec), basePrompt: buildCoverPrompt(spec, exam),
-    references: [refs(root, COVER_STYLE), refs(root, CHARACTER)],
-    attempts: 0, raw: null, audit: null,
-  })];
-  if (scope === 'all') {
-    for (const scene of board.scenes.slice(1)) {
-      items.push(keep({
-        id: scene.sceneId, kind: 'body', inputSha256: popSceneHash(scene), narrationSha256: popNarrationHash(scene), basePrompt: buildBodyPrompt(scene, exam),
-        references: [refs(root, BODY_STYLE)], attempts: 0, raw: null, audit: null,
-      }, scene));
-    }
-  }
-  const plan = { schemaVersion: 1, pack, scope, revision: `body-diagram-${date}`, coverRevision: `cover-pop-${date}`, items };
-  writeJson(root, planPath(pack), plan);
-  return plan;
+    const plan = { schemaVersion: 1, pack, scope, revision: `body-diagram-${date}`, coverRevision: `cover-pop-${date}`, items };
+    writeJson(root, planPath(pack), plan);
+    return plan;
+  });
 }
 
 /**
@@ -224,50 +250,55 @@ export async function generatePlan(root, pack, { concurrency = 3, generate = gen
   let noOutput = 0;
   const one = async (item) => {
     const prompt = item.fix ? `${item.basePrompt} 前回の不合格の理由を直す: ${item.fix}` : item.basePrompt;
+    // 結果は、書く直前に読み直した計画の自分の項目だけへ重ねる。作っている間に原稿が変わった項目へは書かない
+    const save = (change) => updatePlan(root, pack, file, (fresh) => {
+      const now = fresh.items.find((i) => i.id === item.id);
+      if (!now || now.raw || now.inputSha256 !== item.inputSha256 || now.basePrompt !== item.basePrompt) return '作っている間に原稿か計画が変わったので採らない';
+      return change(now, fresh);
+    });
     const out = await generate(prompt, null, { images: item.references.map((r) => join(root, r.path)) });
     if (!out) {
       noOutput += 1;
-      item.noOutput = (item.noOutput ?? 0) + 1;
-      item.lastError = '画像が出なかった';
-      log(`${item.id}: 画像が出なかった`);
+      log(`${item.id}: ${save((now) => { now.noOutput = (now.noOutput ?? 0) + 1; return (now.lastError = '画像が出なかった'); })}`);
       return;
     }
-    item.attempts += 1;
-    item.noOutput = 0;
+    const tried = (now) => { now.attempts += 1; now.noOutput = 0; };
     const bytes = await fitAspect(await sharp(readFileSync(out)).png().toBuffer(), aspect);
     const issues = await inspect(bytes, item.kind);
-    if (issues.length) { item.fix = issues.join('／'); item.lastError = item.fix; log(`${item.id}: ${item.fix}`); return; }
+    if (issues.length) { log(`${item.id}: ${save((now) => { tried(now); return (now.fix = now.lastError = issues.join('／')); })}`); return; }
     const sha256 = hash(bytes);
-    // 別の場面と同じ画像は、並列の実行で別の画像を取り違えた疑いがある（DN-1036）。採らずに作り直しへ回す
-    const twin = plan.items.find((other) => other !== item && other.raw?.sha256 === sha256);
-    if (twin) { item.lastError = `${twin.id} と同じ画像（取り違えの疑い）`; log(`${item.id}: ${item.lastError}`); return; }
     const path = `.tmp/media/${pack}/work/factory/raw-${item.id}.${sha256.slice(0, 8)}.png`;
     mkdirSync(dirname(join(root, path)), { recursive: true });
     writeFileSync(join(root, path), bytes);
-    Object.assign(item, { raw: { path, sha256 }, prompt, audit: null, lastError: null });
-    writeJson(root, file, plan);
-    log(`${item.id}: ok`);
+    log(`${item.id}: ${save((now, fresh) => {
+      tried(now);
+      // 別の場面と同じ画像は、並列の実行で別の画像を取り違えた疑いがある（DN-1036）。採らずに作り直しへ回す
+      const twin = fresh.items.find((other) => other !== now && other.raw?.sha256 === sha256);
+      if (twin) return (now.lastError = `${twin.id} と同じ画像（取り違えの疑い）`);
+      Object.assign(now, { raw: { path, sha256 }, prompt, audit: null, lastError: null });
+      return 'ok';
+    })}`);
   };
   await Promise.all(Array.from({ length: concurrency }, async () => {
     while (next < todo.length) await one(todo[next++]);
   }));
-  writeJson(root, file, plan);
-  return { ...summarize(plan), attempted: todo.length, unreachable: todo.length > 0 && noOutput === todo.length };
+  return { ...summarize(readPlan(root, pack, file)), attempted: todo.length, unreachable: todo.length > 0 && noOutput === todo.length };
 }
 
 /**
  * 上限に達した項目・画像が出ずに止まった項目の回数と理由を戻す。ids に 'all' を含めば止まった項目すべて。
  * 原稿を変えずにやり直す唯一の経路（buildPlan は原稿が同じなら回数ごと引き継ぐ）。
+ * 直す指示は、渡した fix か、最後の監査の不合格の理由を残す。消すと同じ誤りの画像がまた出る（DN-1571）。
  */
-export function retryItems(root, pack, ids, { path: file = planPath(pack) } = {}) {
-  const plan = readPlan(root, pack, file);
-  if (!plan) throw new Error(`${pack}: 先に plan を作る`);
-  const all = ids.includes('all');
-  const unknown = ids.filter((id) => id !== 'all' && !plan.items.some((i) => i.id === id));
-  if (unknown.length) throw new Error(`${pack}: 計画に無い項目 ${unknown.join(', ')}`);
-  const targets = plan.items.filter((i) => !i.raw && (all ? stuck(i) : ids.includes(i.id)));
-  for (const item of targets) Object.assign(item, { attempts: 0, noOutput: 0, fix: null, lastError: null });
-  writeJson(root, file, plan);
+export function retryItems(root, pack, ids, { path: file = planPath(pack), fix = null } = {}) {
+  let targets = [];
+  const plan = updatePlan(root, pack, file, (plan) => {
+    const all = ids.includes('all');
+    const unknown = ids.filter((id) => id !== 'all' && !plan.items.some((i) => i.id === id));
+    if (unknown.length) throw new Error(`${pack}: 計画に無い項目 ${unknown.join(', ')}`);
+    targets = plan.items.filter((i) => !i.raw && (all ? stuck(i) : ids.includes(i.id)));
+    for (const item of targets) Object.assign(item, { attempts: 0, noOutput: 0, fix: fix ?? item.rejected?.at(-1)?.reason ?? null, lastError: null });
+  });
   return { reset: targets.map((i) => i.id), ...summarize(plan) };
 }
 
@@ -299,21 +330,19 @@ export function auditQueue(root, pack, { path = planPath(pack), label = (i) => `
 /** 判定を記録する。fail は画像を外し、理由を次の生成へ渡す。 */
 export function recordAudit(root, pack, verdicts, { by, path = planPath(pack) }) {
   if (!by) throw new Error('判定した担当の名前が要る');
-  const plan = readPlan(root, pack, path);
-  if (!plan) throw new Error(`${pack}: 先に plan を作る`);
-  const byId = new Map(plan.items.map((i) => [i.id, i]));
-  for (const v of verdicts) {
-    const item = byId.get(v.figKey);
-    if (!item?.raw) throw new Error(`判定の対象が無い: ${v.figKey}`);
-    if (!['ok', 'fail'].includes(v.verdict) || String(v.reason ?? '').length < 8) throw new Error(`${v.figKey}: 判定は ok/fail と 8 字以上の理由が要る`);
-    if (v.verdict === 'ok') item.audit = { verdict: 'ok', reason: v.reason, by, sha: item.raw.sha256 };
-    else {
-      item.rejected = [...(item.rejected ?? []), { sha: item.raw.sha256, reason: v.reason }];
-      Object.assign(item, { raw: null, audit: null, fix: v.reason });
+  return summarize(updatePlan(root, pack, path, (plan) => {
+    const byId = new Map(plan.items.map((i) => [i.id, i]));
+    for (const v of verdicts) {
+      const item = byId.get(v.figKey);
+      if (!item?.raw) throw new Error(`判定の対象が無い: ${v.figKey}`);
+      if (!['ok', 'fail'].includes(v.verdict) || String(v.reason ?? '').length < 8) throw new Error(`${v.figKey}: 判定は ok/fail と 8 字以上の理由が要る`);
+      if (v.verdict === 'ok') item.audit = { verdict: 'ok', reason: v.reason, by, sha: item.raw.sha256 };
+      else {
+        item.rejected = [...(item.rejected ?? []), { sha: item.raw.sha256, reason: v.reason }];
+        Object.assign(item, { raw: null, audit: null, fix: v.reason });
+      }
     }
-  }
-  writeJson(root, path, plan);
-  return summarize(plan);
+  }));
 }
 
 /** ok の判定が揃った計画を採用する。原稿が変わった項目・判定の無い項目があれば何も書かない。 */
@@ -326,7 +355,8 @@ export async function adoptPlan(root, pack, { now }) {
   const scenes = new Map(board.scenes.map((s) => [s.sceneId, s]));
   const stale = [], unaudited = [];
   for (const item of plan.items) {
-    const current = item.kind === 'cover' ? coverInput(design.covers.longform) : scenes.has(item.id) ? popSceneHash(scenes.get(item.id)) : null;
+    const legacyCover = item.kind === 'cover' && item.basePrompt === buildCoverPrompt(design.covers.longform, pack.split('/')[0]);
+    const current = item.kind === 'cover' ? (legacyCover ? item.inputSha256 : coverInput(design.covers.longform)) : scenes.has(item.id) ? popSceneHash(scenes.get(item.id)) : null;
     if (current !== item.inputSha256 && !(scenes.has(item.id) && popSceneHashMatches(scenes.get(item.id), item.inputSha256))) stale.push(item.id);
     if (!item.raw || item.audit?.verdict !== 'ok' || item.audit.sha !== item.raw.sha256) unaudited.push(item.id);
   }
@@ -484,12 +514,25 @@ export function nextStage(f) {
 }
 
 /**
+ * 本文の問いの場面（sceneId が …-q1 の形）に考える間が無い・同じ場面で答えを言うものを返す。
+ * 完成動画の画面確認で初めて不合格になり、場面を分けて画像も描画も作り直した（2026-12-28 DN-1571）。
+ */
+function questionProblems(scenes) {
+  return scenes.flatMap((s) => {
+    if (!s.thinkSec && !/-q\d+$/.test(s.sceneId)) return [];
+    const problems = s.thinkSec ? [] : [`${s.sceneId}: 問いの場面に考える間（thinkSec）が無い`];
+    if (/(答え|正解)は/.test(s.narration ?? '')) problems.push(`${s.sceneId}: 問いと同じ場面で答えを言う（答えは次の場面に分ける）`);
+    return problems;
+  });
+}
+
+/**
  * 画像を作る前に、無料で決まる関門の項目を見る（DN-1068）。空なら合格。
  * 計画にない・送り先が解決できない・表紙の設計が無いパックが、画像・描画・画面確認の費用を払った後の関門で初めて落ちていた。
- * @param {{ pub: object|null, planProblems: string[], cta: object|undefined, products: object[], siteUrl: (path: string) => string, cover: object|null }} f
+ * @param {{ pub: object|null, planProblems: string[], cta: object|undefined, products: object[], siteUrl: (path: string) => string, cover: object|null, scenes?: object[] }} f
  */
-export function preflightProblems({ pub, planProblems, cta, products, siteUrl, cover }) {
-  const problems = [];
+export function preflightProblems({ pub, planProblems, cta, products, siteUrl, cover, scenes = [] }) {
+  const problems = questionProblems(scenes);
   if (!pub) problems.push('公開行が無い（registry -- import-video-pack で載せ、年間計画の行に publicationId を結ぶ）');
   problems.push(...planProblems);
   const product = (channel) => products.find((p) => p.channel === channel && p.id === cta?.targetId);

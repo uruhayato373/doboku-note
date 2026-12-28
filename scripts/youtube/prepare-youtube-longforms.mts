@@ -31,6 +31,7 @@ import { loadVideoState, saveVideoState } from '../lib/registry-video-state.mjs'
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { isCompilationPack } from '../lib/video-compilation.mjs';
 import { authorityNotice } from '../lib/youtube-authority-notice.mjs';
+import { chapterStarts, clock, isChapterScene } from '../lib/youtube-chapters.mjs';
 
 const PACKS_ROOT = join(ROOT, 'content/sns/video-packs');
 const CHANNEL = { id: 'UCHRnXPqoc0Hls8nXiK_ZYqA', title: 'doboku-note' } as const;
@@ -327,31 +328,10 @@ function examMeta(exam: TargetExam) {
   return { label, tags, hashtags: `#${label.replace(/\s+/g, '')} #${extra} #試験対策` };
 }
 
-function clock(sec: number) {
-  const s = Math.floor(sec);
-  const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
-  return h ? `${h}:${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}` : `${m}:${String(r).padStart(2, '0')}`;
-}
-
 /** 総まとめの概要欄チャプター（0:00 始まり）。章の区切り画面 cNN-title の字幕（第N章 題）と、実尺の開始時刻から作る */
 function compilationChapters(dir: string, rendered: any) {
-  const captions = readJsonAt(join(dir, 'storyboard.json')).scenes
-    .filter((scene: any) => /^c\d{2}-title$/.test(scene.sceneId)).map((scene: any) => scene.caption);
-  const starts: Array<[number, string]> = [];
-  let t = 0;
-  for (const scene of rendered.scenes) {
-    if (/^c\d{2}-title$/.test(scene.sceneId)) starts.push([t, captions[starts.length]]);
-    if (typeof scene.actualSec !== 'number') throw new Error(`${scene.sceneId}: 実尺がない（音声付きで描画してから）`);
-    t += scene.actualSec;
-  }
-  if (!starts.length || starts.length !== captions.length) throw new Error(`章の区切り画面の数（${starts.length}）が章の数（${captions.length}）と違う`);
-  // YouTube のチャプターは 0:00 始まり・各10秒以上でないと表示されない。冒頭が10秒未満なら第1章を 0:00 にする
-  if (starts[0][0] < 10) starts[0][0] = 0; else starts.unshift([0, 'はじめに']);
-  starts.forEach(([at], i) => {
-    const next = i + 1 < starts.length ? starts[i + 1][0] : t;
-    if (Math.floor(next) - Math.floor(at) < 10) throw new Error(`チャプター ${clock(at)} が10秒未満`);
-  });
-  return starts.map(([at, label]) => `${clock(at)} ${label}`);
+  const captions = readJsonAt(join(dir, 'storyboard.json')).scenes.filter(isChapterScene).map((scene: any) => scene.caption);
+  return chapterStarts(rendered.scenes, captions).map(([at, label]: [number, string]) => `${clock(at)} ${label}`);
 }
 
 function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existing: any) {

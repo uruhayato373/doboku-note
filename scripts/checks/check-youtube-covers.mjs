@@ -86,7 +86,10 @@ async function live(reg, mediaById) {
 }
 
 async function main() {
-  const reg = loadRegistry(REPO_ROOT);
+  // --root はコミットされる中身の写し（scripts/lib/index-snapshot.mjs）で見るとき
+  const at = process.argv.indexOf('--root');
+  const root = at > 0 ? process.argv[at + 1] : REPO_ROOT;
+  const reg = loadRegistry(root);
   const mediaById = new Map(reg.media.map((m) => [m.id, m]));
   if (process.argv.includes('--live')) {
     const r = await live(reg, mediaById);
@@ -99,10 +102,10 @@ async function main() {
   const specs = new Map();
   const specOf = (pub) => {
     const key = `${pub.exam}/${pub.work}`;
-    if (!specs.has(key)) specs.set(key, readJsonIf(REPO_ROOT, `content/sns/video-packs/${key}/cover-design.json`)?.covers?.longform ?? null);
+    if (!specs.has(key)) specs.set(key, readJsonIf(root, `content/sns/video-packs/${key}/cover-design.json`)?.covers?.longform ?? null);
     return specs.get(key);
   };
-  const designs = reg.works.filter((w) => w.kind === 'video-pack' && existsSync(join(REPO_ROOT, w.definition, 'cover-design.json')));
+  const designs = reg.works.filter((w) => w.kind === 'video-pack' && existsSync(join(root, w.definition, 'cover-design.json')));
   const designIssues = designs.flatMap((w) => designProblems(specOf({ exam: w.exam, work: w.id })).map((m) => `${w.exam}/${w.id}: ${m}`));
   const { checked, problems } = ledgerProblems(reg.publications, mediaById, specOf);
   console.log(`check-youtube-covers: 表紙の設計 ${designs.length} 件 / 投稿へ進んだ通常動画 ${checked} 本 / 違反 ${designIssues.length + problems.length} 件`);

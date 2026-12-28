@@ -53,6 +53,7 @@ title: 動画の量産工程（通常動画・ショート）
 npm run video-factory -- plan --pack <資格>/<作品>
 npm run video-factory -- generate --pack <資格>/<作品>
 npm run video-factory -- plan --pack <資格>/<作品> --retry <項目 id|all>   # 上限・停止の項目を原稿を変えずにやり直す
+npm run video-factory -- plan --pack <資格>/<作品> --retry <項目 id> --fix "<直す指示>"   # 原稿を変えると直す指示は消えるので、要るときは入れ直す
 npm run video-factory -- audit-queue --pack <資格>/<作品>
 npm run video-factory -- audit-verify --pack <資格>/<作品>   # 監査の直後。未判定・画像なしが 1 件でもあれば exit 1（workflow は不合格 0 として通さない）
 npm run video-factory -- record-audit --pack <資格>/<作品> --file <判定の JSON> --by ai-image-fidelity-auditor
@@ -75,6 +76,10 @@ npm run video-factory -- unapprove --pack <資格>/<作品>   # slot-expired の
 
 角度・方位・断面の形など、寸法や向きが正しくないと誤りになる図は、生成では描けない（測量の方向角の図は 9 回続けて不合格・2026-12-27）。`plan --retry` を重ねず、その場面の `visual` を `sheet` にして `"art": { "type": "sheet" }` を足し、式と数値を行で見せる。語りは変えない。原稿が変わるので内容の再確認と `record-qa` をやり直す。
 
+監査で同じ場面が 2 回落ちたら、絵と矢印をやめて文字だけの表（`sheet`）にする。順番の無い項目の矢印、避ける側の黄色の強調、問いの画面に見える答え、端の切れは監査で落とす（基準は `ai-image-fidelity-auditor`）。
+
+問いは `…-q1`、答えは次の `…-a1` の場面に分け、問いに `thinkSec` を入れる。無いと `preflight` が画像の前に止める（DN-1571）。
+
 本文の画面で考える間（`thinkSec`）を取る場面は、秒読みが下端の字幕の帯に出る（一問一答の画面は従来の位置）。完成動画の題名を変えると画面確認の記録が外れるので、題名は画面確認の前に決める。
 
 ## Workflow で回す
@@ -90,7 +95,9 @@ node --env-file=<.env.local> scripts/youtube/video-factory.mjs cleanup --packs <
 
 一問一答・無料模試（`quiz.json` を持つパック）は、計画が自動で表紙だけになる（本文の画面はデータから描く）。
 
-`finish` のコミットが `youtube-cover-handoff`（Drive のファイル ID が無い）で止まったら、採用した表紙のパスを 1 行ずつ書いた一覧を渡して `node scripts/storage/drive-vault-sync.mjs --group content-media --verify --deep --cloud --commit --paths-file <一覧>` を実行し、コミットし直す（2026-12-22）。
+`commit`（`finish` も同じ）は、採用した表紙をクラウドの実体と照合してから、その作品の行だけを台帳からコミットする。並べて作っているほかの作品の途中の行は入らず、検査もコミットされる中身で行うので、ほかの作品の途中では止まらない（DN-1571）。照合は Drive の同期を 10 分まで待つ。それでも表紙を照合できないと出たら、Google ドライブのアプリの同期を確かめて打ち直す。
+
+概要欄のチャプターの時刻は、`wire` が手元の描画の実尺に合わせ直す。描画し直したら `wire` も打ち直す。
 
 ## 保管と、出すと決めた作品
 
@@ -187,6 +194,7 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 - `whisper-cli` に全編を渡すと途中を飛ばす。`-mc 0` でも安定しない。一定秒数で切っても文の途中で飛ぶので、文の間で 12 秒以上ごとに切る（2026-11-05 に 0.62 の誤判定を確認。実際は 0.8 台）。
 - `youtube-single-publish.yml` の同時実行グループは待機を 1 本しか持たない。まとめて流すと途中が取り消されるので `publish` は 1 本ずつ待つ（2026-11-05）。
 - `publish` の順序（DN-1103・DN-1072）: 最初に追跡中ファイルの未コミットを検査し（あれば転送・commit の前に止まる）、`git pull --rebase` してから転送する。pull で `drive-manifest.json` だけが競合したときは、両側が足したキーを両方残して続ける（`scripts/lib/publish-sync.mjs`。同じキーが別の値なら解かずに止まる）。ワークフローは dispatch の前の最新 run id を控え、それより新しい run を待つ（`youtube-daily-release` も同じ `dispatchAndWatch`）。
+- 毎日の自動保存が `drive-manifest.json` に数千件を足すので、動画の PR は台帳で衝突する。手元で `git merge origin/develop` すれば merge driver（`scripts/merge-drive-manifest.mjs`）が素材ごとに合わせる。GitHub の画面では解けない。効かないときは `npm run pre-commit:install` で登録する（DN-1571）。
 - 画像の入力ハッシュは `caption` と `visual` だけ。語り（narration）・出典だけの変更は画像を残して判定を取り消し、再監査にする（`narrationSha256`）。旧形式のハッシュ（語り・出典を含む）の記録も同じ入力として受け入れる（`popSceneHashMatches`）。
 - アップロードは API の別枠（Video Uploads per day = 100・2026-11-11 に GCP コンソールで実測）で、`publish` は本数を数えて止めない。旧前提の「1 本 1,600 ユニット・日次 10,000 で 1 日 4 本」は外した（DN-1433）。割当の超過は結果不明になり再送できないので、100 本に近い量を一度に流さない。
 - エージェントの `npm run` はセッションの場所で動く。worktree で回すときは `( cd <root> && … )` を指示しないと、判定がメインのチェックアウトへ書かれる（2026-11-05）。

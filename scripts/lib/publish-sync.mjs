@@ -11,6 +11,15 @@ export const PUBLISH_WORKFLOW = 'youtube-single-publish.yml';
 
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
+/** 保管の記録（いつ写した・照合した・Drive のファイル ID）を除いた、素材そのものの中身 */
+const content = ({ syncedAt: _s, verifiedAt: _v, driveFileId: _d, ...rest }) => rest;
+/** 同じ素材を両側が別々に登録した行は、クラウドと照合した側（driveFileId あり）、次に照合の新しい側を残す */
+function sameAsset(o, t) {
+  if (!o?.sha256 || !t?.sha256 || !same(content(o), content(t))) return null;
+  if (Boolean(o.driveFileId) !== Boolean(t.driveFileId)) return o.driveFileId ? o : t;
+  return String(o.verifiedAt ?? '') > String(t.verifiedAt ?? '') ? o : t;
+}
+
 /** 追跡中のファイルに未コミットの変更が無いこと。あれば何もしないうちに止める（転送や commit の後で止めない・DN-1103） */
 export function assertCleanTree(root, { git = (...a) => execFileSync('git', a, { cwd: root, encoding: 'utf8' }) } = {}) {
   const dirty = git('status', '--porcelain', '--untracked-files=no').split('\n').filter(Boolean);
@@ -19,7 +28,8 @@ export function assertCleanTree(root, { git = (...a) => execFileSync('git', a, {
 
 /**
  * drive-manifest の 3 方向マージ。両側が項目を足しただけなら両方を残す。
- * 同じキーを両側が別の値に変えた場合・ヘッダ（version・note）が両側で食い違う場合は解かずに例外にする。
+ * 同じ素材（sha256 などが同じ）の登録日時だけが違う行は sameAsset で片方を選ぶ。
+ * 同じキーを両側が別の中身に変えた場合・ヘッダ（version・note）が両側で食い違う場合は解かずに例外にする。
  * 返すのは serializeDriveManifest で書ける形。
  */
 export function mergeDriveManifests(base, ours, theirs) {
@@ -28,6 +38,8 @@ export function mergeDriveManifests(base, ours, theirs) {
     if (same(o, t)) return o;
     if (same(o, b)) return t;
     if (same(t, b)) return o;
+    const picked = sameAsset(o, t);
+    if (picked) return picked;
     conflicts.push(key);
     return o;
   };

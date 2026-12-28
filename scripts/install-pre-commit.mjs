@@ -176,7 +176,10 @@ if (!process.env.DOBOKU_HOOKS_DIR) {
     execFileSync("git", ["config", "--local", "merge.dispatch-log.name", "dispatch-log.json の末尾追記を両方残して合わせる"], { maxBuffer: 1024 * 1024 });
     execFileSync("git", ["config", "--local", "merge.dispatch-log.driver", "node scripts/merge-dispatch-log.mjs %O %A %B"], { maxBuffer: 1024 * 1024 });
     console.log("✓ merge driver 'dispatch-log' registered (scripts/merge-dispatch-log.mjs)");
+    execFileSync("git", ["config", "--local", "merge.drive-manifest.name", "drive-manifest.json を素材ごとに合わせる"], { maxBuffer: 1024 * 1024 });
+    execFileSync("git", ["config", "--local", "merge.drive-manifest.driver", "node scripts/merge-drive-manifest.mjs %O %A %B"], { maxBuffer: 1024 * 1024 });
+    console.log("✓ merge driver 'drive-manifest' registered (scripts/merge-drive-manifest.mjs)");
   } catch (e) {
-    console.warn(`! merge driver の登録に失敗（dispatch-log.json の衝突は手で解消）: ${e.message}`);
+    console.warn(`! merge driver の登録に失敗（dispatch-log.json・drive-manifest.json の衝突は手で解消）: ${e.message}`);
   }
 }
