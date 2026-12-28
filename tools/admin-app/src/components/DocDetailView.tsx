@@ -25,7 +25,7 @@ export function DocDetailView({
   const document = loadDocument(descriptor, path);
   if (!document) notFound();
 
-  const vscode = `vscode://file/${document.absolute.replace(/\\/g, '/')}`;
+  const vscode = `vscode://file/${document.absolute.split(/[\\/]/).map(encodeURIComponent).join('/')}`;
 
   return (
     <>
