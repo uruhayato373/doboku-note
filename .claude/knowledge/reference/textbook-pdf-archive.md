@@ -46,8 +46,9 @@ rclone config create doboku-r2 s3 provider Cloudflare \
   endpoint "https://$CLOUDFLARE_ACCOUNT_ID.r2.cloudflarestorage.com" region auto
 
 # Drive 側（新規・ブラウザ OAuth・人が1回だけ）
-rclone config create doboku-gdrive drive
-# 対話プロンプトでブラウザが開くので Google アカウントでログイン・許可する
+# client_id は Google Cloud の obsidian プロジェクトの既存クライアントを使う（rclone の共有 client_id は 2026 年中に停止・DN-1570）。
+# 出力には認可の値が含まれるので /dev/null へ捨てる。設定済みのものを直すときは create を update に変える
+rclone config create doboku-gdrive drive $(node -p 'const c=require(process.env.HOME+"/.config/google-drive-mcp/gcp-oauth.keys.json").installed;`client_id ${c.client_id} client_secret ${c.client_secret}`') scope drive > /dev/null
 ```
 
 `--verify --cloud`（後述）は `doboku-gdrive` リモートを使って Drive API の md5 を照合する。リモート未設定なら fail-closed（検証不成立）で止まる。

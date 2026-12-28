@@ -68,14 +68,6 @@
 
 ## 🔴 高 — 重要度が高い
 
-### [DN-1570] rclone の Drive 接続を専用の client_id に切り替える
-タグ: [領域:管理] [時期:2026-12] [種類:不具合] [起票:2026-12-28] [期日:2026-12-31]
-
-**起点**: 2026-12-28。rclone が「共有の client_id は 2026 年中に停止する」と警告している。`doboku-gdrive:` は共有のものを使っており、止まると毎朝の `drive-vault-backup` のクラウド照合が失敗する（保存自体はマウント経由なので続く）。
-
-**やること**（運営者）: Google Cloud で Drive API 用の OAuth クライアント（デスクトップアプリ）を作り、`rclone config` で `doboku-gdrive` に設定して認可し直す。
-
-**完了条件**: `npm run drive-vault-backup -- --commit` が exit 0 で終わり、共有 client_id の警告が出ない。
 
 
 

@@ -25061,6 +25061,26 @@
       "note": "2026-12-28: 発注者の実務の長尺6本（civil-construction-1/owner-kensa-zenbu・owner-henkou-seisan・owner-sekisan-nagare・owner-saigai-satei・owner-shashin-dekigata・owner-ichinen）の台本ができた。内容QAは3周目で6本とも BLOCK 0。その後に軽い指摘の文を直したので採点は記録していない（工程の最初のQAで採点し直す）。上限の解除後は、画像待ちの4本と表記の直しを先に済ませてから、この6本を plan から進め、保管で止める。storyboard の imageDesign は plan の前に入れる。画像が多いので上限に注意し、尽きたら続きは解除後にする",
       "verification": null,
       "commit": "c604d6013f8b"
+    },
+    {
+      "id": "DN-1570",
+      "at": "2026-12-28",
+      "task": "rclone の Drive 接続を専用の client_id に切り替える",
+      "kind": "不具合",
+      "tier": "high",
+      "filed": "2026-12-28",
+      "executor": "claude",
+      "session": "0937509637b6d70b70104833",
+      "outcome": "done",
+      "note": "",
+      "verification": "2026-12-28: 共有 client_id の警告 0 件。drive-vault-backup --commit が exit 0（クラウド照合 8,459 件・不一致 0・95 秒）",
+      "commit": "a5d351388c93",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": ".claude/knowledge/reference/textbook-pdf-archive.md"
+      },
+      "plan": null
     }
   ]
 }
