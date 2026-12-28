@@ -3269,7 +3269,7 @@
       "work": "owner-henkou-seisan",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/owner-henkou-seisan/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-henkou-seisan/youtube.longform/scene-001",
@@ -3398,7 +3398,42 @@
         "contentSha256": "f76c4a743dc20eecf0a2177a76cf1bf82eda474be9135d086922f8500fa64e23"
       },
       "times": {
-        "rendered": "2026-12-28T23:04:19.028Z"
+        "rendered": "2026-12-28T23:04:19.028Z",
+        "uploaded": "2026-12-28T23:23:38.618Z",
+        "scheduled": "2026-12-28T23:23:50.780Z"
+      },
+      "delivery": {
+        "inputSha256": "8e254fb643d99bead8b6329dd141ddf6df62c9b6a722016e5166a0eefa5a8fd1",
+        "marker": "dn-single-f90bfc70df68fc545d515ad50f16cbf3699c2dac",
+        "uploadRequestedAt": "2026-12-28T23:21:08.043Z",
+        "videoId": "h7cjmQzAWmw",
+        "processedAt": "2026-12-28T23:23:38.018Z",
+        "thumbnailRequestedAt": "2026-12-28T23:23:38.912Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/default.jpg?sqp=CKDdy9kG&rs=AOn4CLDkjUPxa25usWbmCIFtddRm3RaGsw",
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/mqdefault.jpg?sqp=CKDdy9kG&rs=AOn4CLBo_CydDWWsRv5zta60YKJjdA5fLg",
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/hqdefault.jpg?sqp=CKDdy9kG&rs=AOn4CLAK_chplFEgC5BM6AU5JNFb-6l1VQ",
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/sddefault.jpg?sqp=CKDdy9kG&rs=AOn4CLBSGsKVg7DHc959KlI_PRV2DiN4GA",
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/maxresdefault.jpg?sqp=CKDdy9kG&rs=AOn4CLAogzUIcXiCW5CocAMVNDg9Q_ta7g",
+          "https://i9.ytimg.com/vi/h7cjmQzAWmw/fhddefault.jpg?sqp=CKDdy9kG&rs=AOn4CLCbdgbSZNDrP4kBeYr43DIb8tQpqQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-28T23:23:45.688Z",
+        "scheduleRequestedAt": "2026-12-28T23:23:47.266Z",
+        "scheduleAt": "2027-01-04T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-28T23:23:50.780Z"
+      },
+      "platform": {
+        "id": "h7cjmQzAWmw",
+        "url": "https://www.youtube.com/watch?v=h7cjmQzAWmw",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/owner-henkou-seisan/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-28T23:23:45.688Z"
       }
     },
     {
