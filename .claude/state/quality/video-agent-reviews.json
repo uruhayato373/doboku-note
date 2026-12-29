@@ -1230,6 +1230,14 @@
       "visualDigest": "abd1963fc04de0c9961f0a2fcd5e1aa8dd5d7d0d989635f5e50dc99f07f04464",
       "finalDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592",
       "contentDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592"
+    },
+    "it-passport/ip-shiken-zentaizou/youtube.longform": {
+      "verdict": "fail",
+      "note": "動画の修正は不要、保留理由はリンク先のみ(直前の同日 pass 記録はリンク先の本番確認前で、これで置き換える)。説明文CTAの本番記事 https://doboku-note.com/exam/it-passport/guide/overview が2026-12-29時点で旧版のままで、新制度は『2027年度から始める予定・シラバス案Ver.0.1』、試験の休止・新申込サイト・試験要綱Ver.2.1.0の記載が無く、動画の内容と時期が合わない。手元の記事は更新済み。本番反映を確かめてから再判定する。表紙・場面19枚(欠け0)・題名・台本順は目視で問題なし(軽微: 場面4は下部が茶色帯で字幕は読める、新分野の区切りが中黒で4分野にも読める)。数値と日程はexam-calendar・手元記事・exam-statsと一致、評価92問は新要綱でも確認。音声は未確認。",
+      "at": "2026-12-29T02:32:16.392Z",
+      "visualDigest": "ede8ba2b37e0217c60841c6e15505fd763ab9426ed8e1fe494d8cb6bb2ee5dff",
+      "finalDigest": "7f4b63bd9a4875e30e44bfbfb5bfb8d3fb61166d8ecb5a914cad3dcdb15c9ab9",
+      "contentDigest": "7f4b63bd9a4875e30e44bfbfb5bfb8d3fb61166d8ecb5a914cad3dcdb15c9ab9"
     }
   }
 }

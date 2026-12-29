@@ -5052,6 +5052,213 @@
         "expected": 3946,
         "heard": 3841
       }
+    },
+    "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "9ad96ceef8830d601bb69f5a8ece7c83321b325d4069480a63bbf87db540230f",
+      "at": "2026-12-29T02:32:00.721Z",
+      "similarity": 0.971,
+      "sceneSimilarityMin": 0.945,
+      "sceneSimilarityMinScene": 13,
+      "sceneCount": 19,
+      "tokenMisreads": [
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 3,
+          "token": "2026年",
+          "expected": "ニセンニジュウロクネン"
+        },
+        {
+          "scene": 3,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 4,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 4,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 4,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 6,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 7,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 7,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 7,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 8,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 11,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 11,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 11,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 13,
+          "token": "CBT方",
+          "expected": "シイビイティイカタ"
+        },
+        {
+          "scene": 15,
+          "token": "2進",
+          "expected": "ニシン"
+        },
+        {
+          "scene": 16,
+          "token": "CBT化",
+          "expected": "シイビイティイカ"
+        },
+        {
+          "scene": 17,
+          "token": "A",
+          "expected": "エイ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3815,
+        "heard": 3766
+      }
+    },
+    "administrative-scrivener/gs-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "89ed027040d065b8e33649b48af635d7b8b72bed6c4e011a210e7dcd9eebeaf9",
+      "at": "2026-12-29T02:32:59.842Z",
+      "similarity": 0.971,
+      "sceneSimilarityMin": 0.931,
+      "sceneSimilarityMinScene": 11,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "5割",
+          "expected": "ゴワリ"
+        },
+        {
+          "scene": 1,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 4,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 5,
+          "token": "244点",
+          "expected": "ニヒャクヨンジュウヨンテン"
+        },
+        {
+          "scene": 5,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 5,
+          "token": "4点",
+          "expected": "ヨンテン"
+        },
+        {
+          "scene": 6,
+          "token": "5肢",
+          "expected": "ゴシ"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "40パーセント",
+          "expected": "ヨンジュッパアセント"
+        },
+        {
+          "scene": 8,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 9,
+          "token": "5万",
+          "expected": "ゴマン"
+        },
+        {
+          "scene": 10,
+          "token": "2日",
+          "expected": "フツカ"
+        },
+        {
+          "scene": 11,
+          "token": "1万",
+          "expected": "イチマン"
+        },
+        {
+          "scene": 12,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 18,
+          "token": "5割",
+          "expected": "ゴワリ"
+        },
+        {
+          "scene": 19,
+          "token": "1",
+          "expected": "イチ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3757,
+        "heard": 3633
+      }
     }
   }
 }
