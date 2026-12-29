@@ -24,6 +24,14 @@
       },
       "history": [
         {
+          "year": "R8",
+          "fiscalYear": 2026,
+          "stages": {
+            "first": { "examinees": 50012, "passers": 24927, "passRate": 49.8 }
+          },
+          "source": "https://www.jctc.jp/kentei/info/datasheets20260813.pdf"
+        },
+        {
           "year": "R6",
           "fiscalYear": 2024,
           "stages": {
@@ -40,9 +48,9 @@
           }
         }
       ],
-      "note": "R6 から第一次の実務経験要件が撤廃され19歳以上で受検可能になり、第一次が R5→R6 で +55.4% に急増（R7 は R6 比 -6.8%）。合格率は 49.5%→44.4%→43.1% と低下傾向。",
+      "note": "R6 から第一次の実務経験要件が撤廃され19歳以上で受検可能になり、第一次が R5→R6 で +55.4% に急増（R7 は R6 比 -6.8%）。合格率は 49.5%→44.4%→43.1% と下がり、R8 は 49.8%。R8 は第一次のみ公表のため history に置き、第二次の公表後に latest へ移す。",
       "verification": {
-        "checkedAt": "2026-09-26",
+        "checkedAt": "2026-12-29",
         "checkedBy": "self",
         "unresolved": [],
         "pending": [],
