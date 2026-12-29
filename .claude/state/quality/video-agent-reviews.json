@@ -1017,8 +1017,8 @@
     },
     "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
       "verdict": "pass",
-      "note": "再描画(video 4fe1f77b)を確認。場面38は下段が伸び縮みの両矢印になり解消。場面48と表紙は前回と同じ画像。場面90枚・欠け0、完成動画の場面順は1-90で一致。ほかの場面はファイルのハッシュが前回と同じ。音声は未確認",
-      "at": "2026-12-28T08:01:08.290Z",
+      "note": "表紙と90場面の一覧を確認し、表紙・題名が中身と合う。一覧の縮小画像で切れ・重なり・誤字は見当たらず。場面順は台本と一致、章の時刻はレンダーマニフェストと一致。有料CTAはまるごとパック1件(公開中)と無料の関連解説。試験日の記述なし。幅の限界値は版と環境の条件付き、出典は台本に記載(原記事との再照合はしていない)。説明文の定型に「受検年度」とある(診断士は通常「受験」、軽微)。音声と動画本体の再生は確認していない",
+      "at": "2026-12-29T00:16:24.259Z",
       "visualDigest": "c4fbec4465d0f96bbfcf4033cdc6ca2ed63066b7fb60c3913eba94dea6689f3f",
       "finalDigest": "d02c1dc4f1dfbe13b9bbc4de0fc8e151cbdf79a4b91e5f2467694dfc5fe24c4b",
       "contentDigest": "d02c1dc4f1dfbe13b9bbc4de0fc8e151cbdf79a4b91e5f2467694dfc5fe24c4b"
@@ -1033,19 +1033,19 @@
     },
     "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙・題名は中身と一致。101場面(欠け0)を一覧で確認し、数値のある6場面は原寸で確認、切れ・重なり・誤字は見当たらない。場面順は台本と一致。概要欄のチャプター時刻はレンダーマニフェストと一致。有料CTAは診断士まるごとの1件(ほかは無料解説リンク1件)で台帳の noteUrl と一致。試験日の記述なし。1.2/2.0kg/m3・中性化残り10mmはサイト本文と整合。数例は架空と明示。音声は未確認。",
-      "at": "2026-12-27T11:05:11.820Z",
-      "visualDigest": "367602e93c2869f9d7f7040254a946937bf22018c3de431ff34814ce4eb00f66",
-      "finalDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290",
-      "contentDigest": "56847d68f9e7902dc3e8281f990aa3fbcb32b418ffc0f726a63fee3fcc694290"
+      "note": "表紙・題名・場面101枚(欠け0)の一覧と一部の原寸を確認。場面の順序は台本と一致し、文字の切れ・重なり・誤字は見当たらない。章の時刻は字幕と一致。有料CTAは診断士まるごと1本で資格と合う。試験日の記述なし。制作者の資格はconfig/author-qualifications.jsonと一致。音声と動画の再生は未確認",
+      "at": "2026-12-29T00:20:08.558Z",
+      "visualDigest": "0743d8c98057d987b4c69b8d347a0e34fb16411b99b1ec65f9038b1b69ae0fcb",
+      "finalDigest": "f2aaab9e9958c3b265e4a6de3dbf0a15c3fe732cba0630004a0a1e27853c6b33",
+      "contentDigest": "f2aaab9e9958c3b265e4a6de3dbf0a15c3fe732cba0630004a0a1e27853c6b33"
     },
     "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform": {
-      "verdict": "pass",
-      "note": "再確認(video ae38b718): 差し替え7場面(c02-seesaw・c03-cb・c04-circle・c06-double・c10-a1・c10-a4・c10-a5)は文字の表で数値が語りと一致。ほか112枚は前回確認した画像とハッシュ一致。チャプター時刻は章の頭と一致。音声は未確認",
-      "at": "2026-12-28T08:44:02.648Z",
-      "visualDigest": "7666d4cc4c1c393bd166728af2af6c9450de2467297179e3d14b8bd87f793be2",
-      "finalDigest": "5f928366679f6ed6c98a5d1e49cd96685214a9de960573ccd939ac067ca070a5",
-      "contentDigest": "5f928366679f6ed6c98a5d1e49cd96685214a9de960573ccd939ac067ca070a5"
+      "verdict": "fail",
+      "note": "場面087「水平な管」: 左のマノメーターの水面の高さに引いた破線に「位置の高さは同じ」と書いてあり、圧力水頭の水面を位置の高さと読み違える。破線を外すか管の中心軸に引き直す。場面113「答え3」: 「速度水頭が増える」の吹き出しが変化前(左)の小さい区画を指している。変化後(右)の区画を指すように直し、前後の棒がどちらの管かも示す。軽微: 場面046の図は上の部分の中心が5の高さに描かれていない(下の中心1に対し約3.2)。表紙・題名・場面順・CTA・試験日の記述に問題は見当たらない。場面の確認は一覧画像と一部の原寸のみ。音声は未確認",
+      "at": "2026-12-29T00:25:03.277Z",
+      "visualDigest": "bb2aa05efa7e121d449e9236ea4b27f378048722b0b33f4afe9c62c5e642932c",
+      "finalDigest": "02e139c1939251b2abf1fc540c970573cd56f756a10e561d8442c3214728f598",
+      "contentDigest": "02e139c1939251b2abf1fc540c970573cd56f756a10e561d8442c3214728f598"
     },
     "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform": {
       "verdict": "pass",

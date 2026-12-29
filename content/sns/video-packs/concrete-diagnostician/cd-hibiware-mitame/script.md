@@ -218,6 +218,7 @@
 - `content/site/concrete-diagnostician/textbook-assessment/article.mdx`
 - `content/site/concrete-diagnostician/primary-exercise-01/article.mdx`
 - `content/site/concrete-diagnostician/primary-exercise-05/article.mdx`
+- `content/site/concrete-chief-engineer/primary-construction/article.mdx`
 
 ### 数値の出どころと検算
 
