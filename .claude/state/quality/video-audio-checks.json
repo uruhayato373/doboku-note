@@ -5568,6 +5568,67 @@
         "expected": 3870,
         "heard": 3768
       }
+    },
+    "building-construction-1/bc-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "54afa2e423ab03ce5f8d524f890d1d30155f43c064568632ef8b87d704e16238",
+      "at": "2026-12-29T03:44:33.670Z",
+      "similarity": 0.965,
+      "sceneSimilarityMin": 0.905,
+      "sceneSimilarityMinScene": 13,
+      "sceneCount": 27,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 12,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 17,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 18,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 18,
+          "token": "12月",
+          "expected": "ジュウニガツ"
+        },
+        {
+          "scene": 18,
+          "token": "2月",
+          "expected": "ニガツ"
+        },
+        {
+          "scene": 19,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 19,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 20,
+          "token": "1級",
+          "expected": "イッキュウ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3742,
+        "heard": 3594
+      }
     }
   }
 }
