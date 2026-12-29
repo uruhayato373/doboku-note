@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "packId": "bc-shiken-zentaizou",
+  "exam": "building-construction-1",
+  "title": "建築施工管理技士 試験の全体像｜1級・2級の受検資格と勉強の順番",
+  "audience": "1級か2級の建築施工管理を受けようと考え始めた人",
+  "pain": "1級と2級のどちらから受けるか、第一次と第二次の中身が分からない",
+  "promise": "受検資格、試験の中身、合否、日程、勉強の順番が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/building-construction/guide-niji-kotaekata/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/building-construction/guide-niji-difficulty/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/building-construction/guide-niji-kakomon-keikou/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/building-construction/guide-1kyu-keiken-kijutsu/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/building-construction/guide-2kyu-keiken-kijutsu/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mlit.go.jp/report/press/content/002050476.pdf",
+      "title": "国土交通省 令和９年度 技術検定の概要（日程）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/ken1/index.html",
+      "title": "建設業振興基金 1級建築施工管理技術検定のご案内（令和8年度の受検資格・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/ken2/",
+      "title": "建設業振興基金 2級建築施工管理技術検定のご案内（令和8年度の受検資格・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/r08_1K_tebiki.pdf",
+      "title": "令和8年度 1級建築 受検の手引（合格基準・成績通知）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/r08_2K_1ji2ji_tebiki.pdf",
+      "title": "令和8年度 2級建築 第一次・第二次検定 受検の手引（合格基準・検定科目）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/kekka_r07_1k.pdf",
+      "title": "令和7年度 1級建築施工管理技術検定 結果表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/kekka_r07_2k.pdf",
+      "title": "令和7年度 2級建築施工管理技術検定 結果表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/r08_1kj_mondai.pdf",
+      "title": "令和8年度 1級建築施工管理技術検定 第二次検定問題"
+    },
+    {
+      "type": "external",
+      "url": "https://www.fcip-shiken.jp/pdf/r08_2kj_mondai.pdf",
+      "title": "令和8年度 2級建築施工管理技術検定 第二次検定問題"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/building-construction/guide-niji-kotaekata/article.mdx",
+    "campaign": "bc-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "建築施工管理技士 試験の全体像｜1級・2級の受検資格と勉強の順番",
+      "1級と2級どちらから？建築施工管理の受検資格と第一次・第二次の違い"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと範囲",
+        "body": "2段階の検定と級の選び方"
+      },
+      {
+        "at": "2:04",
+        "title": "受検資格",
+        "body": "第一次の年齢、第二次の実務経験、旧受検資格"
+      },
+      {
+        "at": "4:02",
+        "title": "中身と合否",
+        "body": "問題の形、経験記述、合格基準、合格率"
+      },
+      {
+        "at": "6:28",
+        "title": "日程と申込",
+        "body": "令和9年度の日程と申込の流れ"
+      },
+      {
+        "at": "8:05",
+        "title": "勉強の順番",
+        "body": "確認、過去問、記録、記述"
+      }
+    ],
+    "free": [
+      "制度・日程・勉強の順番"
+    ],
+    "paid": [
+      "経験記述の解答例"
+    ]
+  }
+}

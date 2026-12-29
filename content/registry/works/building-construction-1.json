@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "building-construction-1",
+  "works": [
+    {
+      "id": "bc-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/building-construction-1/bc-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 1,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "aab799ba6e854a6d85a44cb3f7ef9943da4636faea6a638cfafa8dfde021656e"
+      }
+    }
+  ]
+}

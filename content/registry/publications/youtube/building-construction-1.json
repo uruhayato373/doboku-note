@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "building-construction-1",
+  "publications": [
+    {
+      "id": "building-construction-1/bc-shiken-zentaizou/youtube.longform",
+      "work": "bc-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_blocked"
+    }
+  ]
+}
