@@ -22,7 +22,7 @@
           "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-cover.fa471a14.png",
           "sha256": "fa471a14a21b25af9b9ca9e4faf598177b375c02e08219736375587caeeb69a8"
         },
-        "generatedAt": "2026-12-29T01:39:23.104Z"
+        "generatedAt": "2026-12-29T01:58:40.025Z"
       },
       "copy": {
         "exam": "pe-fisheries",
@@ -45,7 +45,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-29T01:39:23.104Z",
+        "checkedAt": "2026-12-29T01:58:40.025Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "指定の文字4件とヘルメットのdoboku-noteが一字ずつ一致し、先生の顔・手指・服装に破綻がない",
         "userImageReview": "pending"
@@ -76,7 +76,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-map.634a3f33.png",
               "sha256": "634a3f33164e78b9d2fee5d974ae3d10ce472098831aac36c13c5215acd8b13d"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/map-diagram.3cfc4a98.png",
@@ -90,7 +90,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと6枠の文字が指示どおりで、枠を矢印で結ばず端の切れもない",
             "userReview": "pending",
@@ -113,7 +113,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-premise.e194f3ff.png",
               "sha256": "e194f3ffe141afd881d1732f788f7b86f9c9d62670ad2107977274f139aec4e9"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/premise-diagram.23fcb9f6.png",
@@ -127,7 +127,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出し・列見出し・2行の文字が指示と一致し、左右の対応と右の強調が語りに合う",
             "userReview": "pending",
@@ -136,10 +136,10 @@
         },
         {
           "sceneId": "eligibility",
-          "inputSha256": "20faceec6cb70cea36a71206ab4c5404ad716bb007061b49136d88711fed1d0f",
+          "inputSha256": "b89c83fd9c783c096acab04ba035fe3ef263496049c574ae21b6de687cf43b73",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0F6E5F と濃色 #0A4F44の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『資格』 『一次合格か指定課程』、2行目 『経路1』 『指導技術士の補助 4年超』、3行目 『経路2』 『監督者の下 4年超』、4行目 『経路3』 『業務全体 7年超』。 この場面の説明（文字にしない）: 受験資格は、申込みの時点で2つを両方満たすことです。1つ目は、技術士補となる資格。第一次試験の合格か、指定された教育課程の修了です。2つ目は業務経歴で、次の3つの経路のどれか1つを満たします。指導技術士の補助が4年超、監督者の下の業務が4年超、または業務全体で7年超です。まず自分の経歴を年月で書き出し、どの経路が使えそうかを確かめてください。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0F6E5F と濃色 #0A4F44の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『資格』 『一次合格か指定課程』、2行目 『経路1』 『指導技術士の補助 4年超』、3行目 『経路2』 『資格取得後・監督者の下 4年超』、4行目 『経路3』 『業務全体 7年超』。 この場面の説明（文字にしない）: 受験資格は、申込みの時点で2つを両方満たすことです。1つ目は、技術士補となる資格。第一次試験の合格か、指定された教育課程の修了です。2つ目は業務経歴で、次の3つの経路のどれか1つを満たします。指導技術士の補助が4年超、技術士補となる資格を得た後の、監督者の下の業務が4年超、または業務全体で7年超です。まず自分の経歴を年月で書き出し、どの経路が使えそうかを確かめてください。",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -147,26 +147,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-eligibility.265a2627.png",
-              "sha256": "265a262729a2fd9c5b77975962c821951f523ab617f37de2763a49016839cdc0"
+              "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-eligibility.4e78d36c.png",
+              "sha256": "4e78d36ceafb3d6910e0cd2338942ecc727c52a7ae6c739918218b2880e4256b"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
-            "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/eligibility-diagram.43a3800e.png",
-            "sha256": "43a3800e9922f88e32e4b303e18b187531465c029828ba477f1a9a840bbb57b1",
+            "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/eligibility-diagram.09916a7e.png",
+            "sha256": "09916a7e463ccbd4ba5ce585c22bd197cd207140044f05def2e43c9689ac9530",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "265a262729a2fd9c5b77975962c821951f523ab617f37de2763a49016839cdc0"
+            "sourceSha256": "4e78d36ceafb3d6910e0cd2338942ecc727c52a7ae6c739918218b2880e4256b"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "資格と3経路の4行の文字と年数が指示どおりで、表の構成に破綻がない",
+            "reason": "見出し「受験資格」と表4行の文字を指示と1字ずつ照合して一致し、余計な文字・崩れ・矢印・強調の偏りなし。端の切れもなく下部は字幕用の無地（見出し上の余白は約19pxで指示の5%より狭いが切れていない）",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -187,7 +187,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-eligibility-count.b0ada847.png",
               "sha256": "b0ada8477ad43bf5432511991059817334f16373b893d89fd142b31032ada784"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/eligibility-count-diagram.6bc8e8d7.png",
@@ -201,7 +201,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4行の項目と値が指示の文字列と一字ずつ一致し、表に破綻がない",
             "userReview": "pending",
@@ -224,7 +224,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-format.97a6c865.png",
               "sha256": "97a6c865f65377a7df7f8ff616948a719e3ae755b587f1d3681d0166e2a8b437"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/format-diagram.5d25f1c1.png",
@@ -238,7 +238,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "必須Ⅰ・Ⅱ-1・Ⅱ-2・Ⅲの枚数と配点が指示どおりで、文字の崩れがない",
             "userReview": "pending",
@@ -261,7 +261,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-ask.86f96808.png",
               "sha256": "86f968084c890f8f6f8d8a31df1e889338ac97ed8c956ad4dce235274b14fd4e"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/ask-diagram.768dfade.png",
@@ -275,7 +275,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "3区分の文字が指示どおりで、枠を結ぶ線はなく、アイコンも語りと矛盾しない",
             "userReview": "pending",
@@ -298,7 +298,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-subjects.29ede2fd.png",
               "sha256": "29ede2fd866c6389f2b49a195e72d660d9a0d584e55ffedc40296d2d6f365efa"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/subjects-diagram.0f0e33c2.png",
@@ -312,7 +312,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "3科目と内容の文字が指示と一致し、表に破綻がない",
             "userReview": "pending",
@@ -335,7 +335,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-choose.99151138.png",
               "sha256": "99151138eaba27412539cfeac4ac2c0ae4324cf181eade019274c73a517658bd"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/choose-diagram.0b4e711b.png",
@@ -349,7 +349,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4つの軸の文字が指示どおりで、枠を結ばず、アイコンに破綻がない",
             "userReview": "pending",
@@ -372,7 +372,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-numbers.033cff4d.png",
               "sha256": "033cff4dfe247cdadbf77d7e482ac04491de82761e1c5eb5250b9c9265e93cc3"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/numbers-diagram.cdf5f930.png",
@@ -386,7 +386,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4区分の受験者数と合格率が指示どおりで、文字の崩れがない",
             "userReview": "pending",
@@ -409,7 +409,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-required.7a6fb286.png",
               "sha256": "7a6fb286bd9579bd5345a961550751dd66d0af8f3b8a8b0b1cd3699d2ee47366"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/required-diagram.32ba6273.png",
@@ -423,7 +423,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つのラベルは指示の文字と一字ずつ一致。課題、解決策、懸念と対策、倫理と持続可能性の順は語りの答案の骨格どおりで、図の崩れや端の切れも無い",
             "userReview": "pending",
@@ -446,7 +446,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-themes.ec1d5850.png",
               "sha256": "ec1d58504c90a9add0e7bb9c5e18b9a8bba9178607adec94679f35070ff61ad2"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/themes-diagram.5e5d86be.png",
@@ -460,7 +460,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4テーマの対が指示の文字列と一致し、表に破綻がない",
             "userReview": "pending",
@@ -483,7 +483,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-criteria.5f87e040.png",
               "sha256": "5f87e0405c3f99122b22f98c409ebb29d38ac4f0497ffe2389a257a2b607fc7c"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/criteria-diagram.e3e458c3.png",
@@ -497,7 +497,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "年度と60%以上の2条件、判定の文が指示どおりで、表に破綻がない",
             "userReview": "pending",
@@ -520,7 +520,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-oral.97fb51c9.png",
               "sha256": "97fb51c9eff8c53a1c003e0c81d576a820c4db0241e017faeb59b8ac085714e5"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/oral-diagram.7c4252f3.png",
@@ -534,7 +534,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4項目の名称と配点が指示の文字列と一致し、文字の崩れがない",
             "userReview": "pending",
@@ -557,7 +557,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-schedule.2684ca27.png",
               "sha256": "2684ca27e13b297b1a2578330ee46709c1e7f97c5f7c1d300e648080ff814417"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/schedule-diagram.6ba6b5ca.png",
@@ -571,7 +571,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "6行の日程と手数料の表記が指示と一字ずつ一致し、表に破綻がない",
             "userReview": "pending",
@@ -594,7 +594,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-order.a82734ad.png",
               "sha256": "a82734ada8480ded5675380ba9469a4285f2da1ca23faadfa745bc34469939fa"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/order-diagram.667f08a3.png",
@@ -608,7 +608,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "5段階の文字が指示どおりで、左から右の矢印は語りの順番と一致する",
             "userReview": "pending",
@@ -631,7 +631,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-why-first.6467ea51.png",
               "sha256": "6467ea51216852dc149dd68b26c1d0316cf5fac8e3101cc360226156bef3f5e0"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/why-first-diagram.f51db82a.png",
@@ -645,7 +645,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4ラベルは指示と一字ずつ一致。必須ⅠとⅢは矢印なしの1枠にまとまり、Ⅱ-2、Ⅱ-1へ進む並びは語りの順と合う。左右の枠は端から約36pxあり切れは無い",
             "userReview": "pending",
@@ -668,7 +668,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-practice.2be0a3d2.png",
               "sha256": "2be0a3d2b069acd04e95b262509248981c6da5917538ad67102ddd16fdf53452"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/practice-diagram.2092e183.png",
@@ -682,7 +682,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "4段階の文字が指示どおりで、矢印の順が練習の手順の語りと一致する",
             "userReview": "pending",
@@ -705,7 +705,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-recap.bf2347f7.png",
               "sha256": "bf2347f7e416daaca34c481378e446d565d4eb394412aec81c01fe28b367ca83"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/recap-diagram.69322643.png",
@@ -719,7 +719,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "番号付き4枠の文字が指示どおりで、枠を結ばず端の切れもない",
             "userReview": "pending",
@@ -742,7 +742,7 @@
               "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/factory/raw-cta.b478c29d.png",
               "sha256": "b478c29d400c8b734ce4c460868e81fe4f10fb34ab0ca55ac3f2251477c99474"
             },
-            "generatedAt": "2026-12-29T01:39:23.104Z"
+            "generatedAt": "2026-12-29T01:58:40.025Z"
           },
           "output": {
             "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/cta-diagram.532e6683.png",
@@ -756,7 +756,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T01:39:23.104Z",
+            "checkedAt": "2026-12-29T01:58:40.025Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの記事名は指示の文字と一字ずつ一致し、誤字や余計な文字は無い。ノート中央の構図で価格やURLも無く、破綻や端の切れも無い",
             "userReview": "pending",
