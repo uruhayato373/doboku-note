@@ -1,0 +1,734 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #16365C と濃色 #0E2645、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『技術士 総監』『試験の』『全体像』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-cover.188a9dae.png",
+          "sha256": "188a9dae971fe75aa87c8ef361cfcecb0c9e629f34f150d5dcfc23b26549952f"
+        },
+        "generatedAt": "2026-12-29T01:10:42.175Z"
+      },
+      "copy": {
+        "exam": "pe-comprehensive-management",
+        "headline": [
+          "技術士 総監",
+          "試験の",
+          "全体像"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/cover-pop.c00ca338.png",
+        "sha256": "c00ca3383a7626a4c0ae2104808053e7256201d55683721e3a9f98eedfc1d29f",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "188a9dae971fe75aa87c8ef361cfcecb0c9e629f34f150d5dcfc23b26549952f"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T01:10:42.175Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指定の4つの文字列とヘルメットのdoboku-noteが一字ずつ一致し、先生の顔・眼鏡・作業服に破綻が無い",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "b9400422081cc7498a1d9229d515baaf9861e046c69f8680da02deb227f70365",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に答え』。 図に入れる文字: 『5つの管理を横断して調整する試験』 『択一式・記述式・口頭がある』 『受験資格→経歴票→学習の順で進める』。 この場面の説明（文字にしない）: 答えを先に言います。総監は、専門技術の深さを競うより、5つの管理を横断して、ぶつかる要求を調整する力を問う試験です。筆記には択一式と記述式があり、そのあと口頭があります。準備は、受験資格の確認、業務経歴の整理、管理の知識、答案の練習の順です。経歴が先なのは、記述と口頭の土台になるからです。総監は一般部門の上位の試験というより、問われる力が違う別の試験だと考えると、準備の方向を誤りにくくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-answer.0ac69f34.png",
+              "sha256": "0ac69f3432bc472a922522ffcd99ce540807b816d32c61681eea405441867ad2"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/answer-diagram.1cb00859.png",
+            "sha256": "1cb0085903f1fa0f9fc7cf49d86d2fafcd164ea349a82da0e3234cc7ba280907",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0ac69f3432bc472a922522ffcd99ce540807b816d32c61681eea405441867ad2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の文字が指示と一致し、矢印は語りの準備順で、端の切れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "premise",
+          "inputSha256": "172d7a43dc2e1c8805dc22d48fafa37c94f1dd1956ec7d70a8ea54a460d153af",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『一般部門との違い』。 左の列の見出し『一般部門』、右の列の見出し『総監』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『問われる力』 左『専門技術の深さ』 右『管理の広さと統合』、2行目 項目『筆記の形式』 左『記述式』 右『択一式と記述式』、3行目 項目『答案の軸』 左『専門の解決策』 右『管理間の調整』。 この場面の説明（文字にしない）: よくある誤解は、一般部門の勉強をそのまま深めればよい、というものです。橋の補強工法なら、一般部門では技術の妥当性が中心になります。総監では、費用、人の確保、情報、安全、周囲の環境まで見て、対立したときに何を優先するかを考えます。この切り替えが、最初の関門です。専門の知識は土台として使いますが、それだけを深く書いても、管理の間の調整は示せません。一般部門に合格した人ほど、ここで考え方を切り替える必要があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-premise.00f7a30d.png",
+              "sha256": "00f7a30d35294a0eb9a54eb8c37196b12b6c7e1b7a38aa1475f44f6ab1b8fc31"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/premise-diagram.ddb46dec.png",
+            "sha256": "ddb46decdf0df6cfe305fccc7ee8316b106d11f9b4bd8561e6a89d05e0bdd62b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "00f7a30d35294a0eb9a54eb8c37196b12b6c7e1b7a38aa1475f44f6ab1b8fc31"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2列3行の比較表の見出しと全セルが指示と一致し、語りの違いと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "five",
+          "inputSha256": "02cb1d92da2bbeacb6d43f2a33348fb4c125e3f2995aa2014d652a3a3ed848da",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『5つの管理』。 図に入れる文字: 『経済性管理』 『人的資源管理』 『情報管理』 『安全管理』 『社会環境管理』。 この場面の説明（文字にしない）: 5つの管理は、経済性、人的資源、情報、安全、社会環境です。それぞれを別々に並べるだけでは足りません。文部科学省のキーワード集も、互いに関連づけて進めることが望ましいとし、選択肢が相反したり、トレードオフになりやすいと指摘しています。工期を縮めれば安全対策の費用が増える、といった対立を扱うのが総監です。経済性は品質や工程、原価。人的資源は組織や人の育成。情報は情報の活用や管理。安全はリスクと事故の防止。社会環境は環境への影響です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-five.a181e8b7.png",
+              "sha256": "a181e8b7d86c82723ca7a3933dd7947ed737f47bd69128ca6f97329244a76a0e"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/five-diagram.ff417acd.png",
+            "sha256": "ff417acd806e0ade02781ac167ba75a1e24c2b597688af4e67abd54bb712abd2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a181e8b7d86c82723ca7a3933dd7947ed737f47bd69128ca6f97329244a76a0e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "5管理の名称が正しく全頂点が相互に結ばれ、経済性と安全の対立の印は語りの例と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "68ef1de3b927a9ce1411fb30c11499cdcfd40f786c8e6c5e6f964cd593bfca14",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『総監の経歴（令和9年度の通知）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『経路1』 『技術士補として補助 7年超』、2行目 『経路2』 『監督者の下で業務 7年超』、3行目 『経路3』 『科学技術の業務 10年超』、4行目 『経路3の特例』 『他部門の二次合格者は7年超』。 この場面の説明（文字にしない）: 受験資格です。技術士補となる資格があることに加え、次の経歴のどれかが要ります。指導技術士の補助や、監督者の下の業務なら7年を超える。それ以外の科学技術の業務なら10年を超える。ただし、すでに総監以外の部門の二次試験に合格した人なら、7年を超えれば該当します。一般部門の4年と7年より長いので、まず年数を数えてください。大学院の研究期間を差し引ける扱いや、経路の期間を合算できる扱いもあります。自分の経歴を年表にして、どの経路で超えるかを確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-eligibility.8301c502.png",
+              "sha256": "8301c5024ec44441d766049c48a5a0c777af6ad652ea8cde3a1a73f34191a515"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/eligibility-diagram.c3c44898.png",
+            "sha256": "c3c44898a369d55a2cc9f6850ae97b2976bbd4ea853f90779849baaeadedefa0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8301c5024ec44441d766049c48a5a0c777af6ad652ea8cde3a1a73f34191a515"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4経路の項目と年数が指示と一字ずつ一致し、特例の対応も語りどおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "exempt",
+          "inputSha256": "c44af258d448273688a9bd59086010991fb9033adc6c7e55e87f9ef1c4e3716a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『選択科目の扱い』。 図に入れる文字: 『対応する部門に合格済みなら免除』 『一般部門と同じ年に併願もできる』 『併願は一般側が不合格だと総監も不合格』。 この場面の説明（文字にしない）: 総監には、必須科目のほかに選択科目があります。すでに第二次試験に合格していて、対応する部門と科目で受ける場合は、選択科目が免除されます。未取得なら、一般部門と総監を同じ年に併願できます。ただし令和8年度の案内では、併願の選択科目の得点は一般部門の結果を使うため、そちらが不合格だと総監も不合格です。併願の扱いになるのは、二つの選択科目が対応している場合だけです。迷うときは、案内の対応表で自分の組み合わせを確かめます。 前回の不合格の理由を直す: 本文: 右側の図は合格印の付いた2枚の書類から下向き矢印で両方の×印へつながり、併願すると両方とも不合格になるように読める。語りは一般側が不合格の場合に総監も不合格という条件で、図に一般側と総監の区別も条件も無い",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-exempt.7a44bd55.png",
+              "sha256": "7a44bd5548719b90700be7db592d6ef75b703fc1c2c554bc20cb58477d5cfa03"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/exempt-diagram.2a88cc88.png",
+            "sha256": "2a88cc88adad9b3cb3341da614912095cd546e6d12be41abe645bbbcdb58ffcd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7a44bd5548719b90700be7db592d6ef75b703fc1c2c554bc20cb58477d5cfa03"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の3文は指示の文字と1字ずつ一致し、余計な文字はない。免除・併願・一般側不合格から総監不合格への関係は語りと一致し、下端は無地。上の余白は約17pxで指示の5%より狭いが切れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "written",
+          "inputSha256": "6ce50d5993f9771c415f7fe492afcadd101b28c57ff5f509af550e882ce9c148",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『総監の必須科目（令和8年度の案内）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『択一式』 『40問全問解答・50点・2時間』、2行目 『記述式』 『600字×5枚以内・50点』、3行目 『記述の時間』 『3時間30分』。 この場面の説明（文字にしない）: 試験の中身です。令和8年度の受験申込み案内では、必須科目は2つの形式です。択一式は40問を全問解答して50点、時間は2時間。記述式は600字の用紙5枚以内で50点、3時間30分です。択一は5つの管理の知識を広く問い、記述は与えられた条件に対して、自分の考えを組み立てて書きます。記述は、一つの管理の話に絞らず、複数の管理にまたがる形で書く練習が要ります。択一の知識が、記述の根拠の材料にもなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-written.6581e504.png",
+              "sha256": "6581e5045c3497f4bd1eb84baff6cc9eff91c8a22f7eccba455ad681ba7b138c"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/written-diagram.f0799eb9.png",
+            "sha256": "f0799eb985837a22a4bf96e9c1bdfa71ed479200cfaee1963d98f5aca7a6bc25",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6581e5045c3497f4bd1eb84baff6cc9eff91c8a22f7eccba455ad681ba7b138c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "択一式・記述式・記述の時間の値が指示と一致し、表の対応に崩れが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "selective",
+          "inputSha256": "8d27c749c34220f77023bb27d0460cbf83777e08a0276b9de38dd37a9025756f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『選択科目（免除でない場合）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技術部門全般』 『600字×3枚・40点』、2行目 『専門知識・応用』 『600字×3枚・30点』、3行目 『問題解決・課題』 『600字×3枚・30点』。 この場面の説明（文字にしない）: 免除がない人は、選択科目も受けます。選んだ技術部門全般の問題が40点、専門知識と応用能力が30点、問題解決と課題遂行が30点で、それぞれ600字の用紙3枚です。一般部門の筆記と同じ内容なので、免除かどうかで、必要な勉強の量が大きく変わります。最初に確かめたい点です。免除の有無は、申し込む前に分かります。分からないまま勉強を始めると、後から必要な量が膨らむことになるので、最初に確定させましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-selective.54ff209b.png",
+              "sha256": "54ff209b1f80e1d25bc481292f0b26c383b15df902d533cc416bc0b5ca22fb98"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/selective-diagram.d57c3310.png",
+            "sha256": "d57c3310a79d5d1bd53a0b4ce55227dda9d34566957e845deed81da981052318",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "54ff209b1f80e1d25bc481292f0b26c383b15df902d533cc416bc0b5ca22fb98"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3科目の枚数と配点が指示と一致し、行の対応も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass",
+          "inputSha256": "e400b1623fe7cb1c89c2b53bc76b18f247cae548ecbc3101add31807de0bae6f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合否の決まり方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須（択一＋記述）』 『100点中60点以上』、2行目 『選択の全般の問題』 『60%以上』、3行目 『選択の専門の問題』 『合わせて60%以上』。 この場面の説明（文字にしない）: 合否の決まり方です。必須科目は、択一式と記述式を合わせた100点で、60パーセント以上が基準です。片方だけの足切りは、合否決定基準には示されていません。ただ、どちらかに偏る戦い方は、もう片方の負担が大きくなります。選択科目がある人は、全般の問題と専門の問題のそれぞれで60パーセント以上が要ります。択一は積み上げた知識が点に出やすく、記述は答案の作り方で差がつきます。両方を伸ばす計画にすると、どちらかが崩れても受け止めやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-pass.cbc85705.png",
+              "sha256": "cbc857051009093d641dd77883a14a656f018e34610aac0c3eb67757835859a1"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/pass-diagram.1c04b29e.png",
+            "sha256": "1c04b29e9f8c624c7075efe375a10692c5ff3f0f73bb6b0736a152d8211162ee",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cbc857051009093d641dd77883a14a656f018e34610aac0c3eb67757835859a1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行の項目と合格基準が指示と一致し、表に崩れが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "oral",
+          "inputSha256": "8fc35322706b272f2b3cc22ecb9c5008e43ae64632360b8a8945252d4a45d755",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『口頭試験（必須科目に対応）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『経歴及び応用能力』 『60点』、2行目 『体系的専門知識』 『40点』、3行目 『合格基準』 『各60%以上』、4行目 『時間』 『20分・10分程度延長あり』。 この場面の説明（文字にしない）: 筆記に合格すると、口頭試験です。必須科目に対応する部分は、経歴及び応用能力が60点、体系的専門知識が40点で、それぞれ60パーセント以上が基準です。時間は20分で、10分程度の延長があります。選択科目も受ける人は、一般部門と同じ4項目の試問が加わります。経歴を話せても、管理の知識が出ないと足りません。業務経歴と筆記の記述式の答案を踏まえて試問されます。経歴のどの場面で、どの管理がぶつかり、何を優先したのかを、短く説明できるようにします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-oral.fbaf619c.png",
+              "sha256": "fbaf619c1e40ceef51c9dce4e0a315d63c78522c03ffb87a477281f8fce58bb4"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/oral-diagram.4039c8af.png",
+            "sha256": "4039c8afc7b150889eaa4ffcbcaccc1ae636775ba300a5d94b51af8f7e2130a9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fbaf619c1e40ceef51c9dce4e0a315d63c78522c03ffb87a477281f8fce58bb4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "口頭の配点・基準・時間の4行が指示と一字ずつ一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "application",
+          "inputSha256": "672cef11220748222df965750a32f05f053e696505b7e87a3d72645abd38ab54",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込の業務経歴』。 図に入れる文字: 『経歴の行は決められた様式に記入』 『業務内容の詳細は720字以内』 『5つの管理の視点で書く』。 この場面の説明（文字にしない）: 申込では、業務経歴と、720字以内の業務内容の詳細を、決められた様式に書きます。総監を申し込む場合は、5つの管理の視点で書くことが求められています。別紙の経歴票を付ける形は、令和8年度の案内では無効です。どの管理とどの管理が対立し、どう調整したのかが読める形にしておくと、記述と口頭の準備がつながります。業務内容の詳細は、成果まで書いて終わりにします。進行中の業務なら、その時点の到達点を書きます。書いた業務が、口頭で話す材料になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-application.ceb4aa27.png",
+              "sha256": "ceb4aa278c619a1039544425944014601817154442b5b7e68ec1e263f5592534"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/application-diagram.9e41a5f7.png",
+            "sha256": "9e41a5f70fd9ced4b95594537e6bd502d25b637e6872c9695938366a4dab2369",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ceb4aa278c619a1039544425944014601817154442b5b7e68ec1e263f5592534"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が指示と一致し、様式・文章・5管理の絵に破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "apply",
+          "inputSha256": "1eb05a5db998562c8280f524e9c1457c1b7b2e9c7fdd28e9f3d253205e021b5f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度の申込』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込書の請求』 『3月24日から』、2行目 『WEB申込』 『4月1日〜14日17時』、3行目 『郵送』 『4月1日〜15日消印』、4行目 『手数料』 『1技術部門 20,500円』。 この場面の説明（文字にしない）: ここからは、令和9年度の数字です。申込は、WEBが4月1日から14日の17時まで、郵送が4月1日から15日の消印まで。申込書の請求は3月24日からです。手数料は1技術部門で20,500円で、併願なら2部門分になります。様式の細部は、令和9年度の受験申込み案内で確かめてください。配点と時間は、令和8年度の値です。受付期間を過ぎた申込は受理されません。勤務先の証明が必要な欄があるので、依頼は早めに済ませてください。手数料の払込も、期間内に終える必要があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-apply.17f48066.png",
+              "sha256": "17f4806652818840ac99199ff334a476a7bb5784bdd454397c9b44c1036561f2"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/apply-diagram.295b116e.png",
+            "sha256": "295b116e18fad64724660a0305ca17c96c4cc8a8964e92e0a21321589a3ff32d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "17f4806652818840ac99199ff334a476a7bb5784bdd454397c9b44c1036561f2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "請求日・申込期間・手数料の4行が指示と一字ずつ一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule",
+          "inputSha256": "e0269c630a556029fb9936394d9e12d26d509ea5f9094371fac606f32f5733ca",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度の日程』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須の筆記』 『2027年7月18日』、2行目 『選択の筆記』 『2027年7月19日』、3行目 『筆記の合否』 『2027年11月』、4行目 『口頭（東京都）』 『2027年12月〜2028年1月』、5行目 『最終合格の公告』 『2028年3月』。 この場面の説明（文字にしない）: 総監の必須科目の筆記は、2027年7月18日です。選択科目は翌19日で、免除の人は18日だけです。筆記の合否は2027年11月、口頭は12月から2028年1月の間の通知される日に東京で行われ、合格の公告は2028年3月です。申込の締切から筆記までは3か月ほどなので、経歴と知識の準備は前の年から始めると楽になります。口頭の日時は指定や変更ができません。通知が届いたら、まず仕事の予定を調整してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-schedule.a4bbee4d.png",
+              "sha256": "a4bbee4d54ab18767ccbd613643f9801ca94d9e8cdbaf7dd76084270cbd8727f"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/schedule-diagram.82b95c77.png",
+            "sha256": "82b95c778dce73e5c4ce54239e31083dc52e7361b4e9dc175ba61b6201489e9f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a4bbee4d54ab18767ccbd613643f9801ca94d9e8cdbaf7dd76084270cbd8727f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "5行の項目と年月日が指示と一致し、時系列の並びも正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-first",
+          "inputSha256": "aa7592df483bb4a853c421dc78521d03d996e9cf33f2ae14547af68c17b0978d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『順番1』。 図に入れる文字: 『受験資格と免除を確かめる』 『キーワード集で5管理の範囲を見渡す』 『過去問を速読して問われ方を知る』。 この場面の説明（文字にしない）: ここからの勉強の順番は、本動画の整理です。最初に受験資格と免除の有無を確かめ、次に文部科学省のキーワード集で5つの管理の範囲を見渡し、過去問を速読します。全部覚える前に、何がどの形で問われるかを知るためです。この段階では正答率は気にせず、用語を知らない分野に印を付けていきます。受験資格が足りない、免除だと思っていたのに違った、という見落としは、勉強の量の見積もりを大きく崩します。最初の確認が、いちばん手間の少ない作業です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-order-first.86fbbb81.png",
+              "sha256": "86fbbb8112305e7528d1de0c079bbaee2bd707b845e31370d0f8aec5601fe11d"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/order-first-diagram.a90ba51b.png",
+            "sha256": "a90ba51b50adbba1d35c0acf76bd6d2f74d8c9390c87216e69a3b2049666f332",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "86fbbb8112305e7528d1de0c079bbaee2bd707b845e31370d0f8aec5601fe11d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が指示と一致し、矢印は語りの勉強の順と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-mid",
+          "inputSha256": "f883eb3008ef14cbbc345832f2c1f09f6fc151258dd88250334f002f629c1c9f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『順番2』。 図に入れる文字: 『業務を書き出し5管理に当てはめる』 『択一は分野ごとに演習』 『計算問題の型を身につける』。 この場面の説明（文字にしない）: 次は申込の前後です。自分の業務を書き出し、5つの管理のどれに当たるかを当てはめます。これは経歴票の材料であり、記述の具体例にもなります。並行して、択一式を分野ごとに演習します。計算が出る分野は、解き方の型が決まっているので、早めに身につけると後が楽になります。日々の仕事で、どこに対立があったかをメモしておくと、記述の具体例が増えます。キーワードの用語で、自分の判断を言い換える練習にもなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-order-mid.0687042c.png",
+              "sha256": "0687042c89bf7ce35898743fc4bdeaf6a92a3d262c99cfc24f7acae5148b85be"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/order-mid-diagram.54a87648.png",
+            "sha256": "54a87648381d9d9ed406e0bc38c91d36e59b2e8e50f46484ba7b86b9b3de354c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0687042c89bf7ce35898743fc4bdeaf6a92a3d262c99cfc24f7acae5148b85be"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が指示と一致し、並列の項目は枝分かれで示して順序を作っていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-late",
+          "inputSha256": "8e5c342658f226c403cbca47ea02ebb9b7eb75e8f8d2ef7430aed7a4f8c0e765",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『順番3』。 図に入れる文字: 『過去問の題材で骨子を作る』 『2つの管理の対立を言葉にする』 『時間を計って手で書く』。 この場面の説明（文字にしない）: 筆記の前は、記述の練習です。過去問の題材で骨子を作り、どの2つの管理が対立するか、どう調整するか、残るリスクは何かを言葉にします。そのあと時間を計って、手で書きます。知っていることと、600字の用紙5枚を時間内に書き切ることは別の力です。仕上げは、知識と時間配分の確認です。同じ骨格を、題材を変えて繰り返し使えるようにします。直前は、新しい範囲を広げるより、解いた問題と書いた骨子の見直しに時間を使います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-order-late.bb90641c.png",
+              "sha256": "bb90641c39cd0699d39ada42f8790cbdd0252cc3b231b53aef5363a6f438e323"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/order-late-diagram.4f5a0d40.png",
+            "sha256": "4f5a0d400d570a85c3a31f178d76ae5a1fd5123528686de961e5740b047fc6b5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bb90641c39cd0699d39ada42f8790cbdd0252cc3b231b53aef5363a6f438e323"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が指示と一致し、矢印は骨子・対立の言語化・手書きの語りの順と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "d2a5312163f1a248727c16c39f6f632535c645a678c0028957cca0ae1eebae1a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『受験資格』 『7年超か10年超の経歴』、2行目 『筆記』 『択一と記述・合計60%』、3行目 『口頭』 『必須分の2項目・各60%』、4行目 『順番』 『資格→出題→経歴→答案』。 この場面の説明（文字にしない）: まとめます。受験資格は経歴の年数と免除の有無の確認から。必須の筆記は、択一と記述の合計で60パーセント以上。口頭は、必須科目分の2項目がそれぞれ60パーセント以上で、選択科目がある人は加わる4項目も同じです。筆記後は答案を思い出して残し、経歴と合わせて口頭に備えます。今日やるなら、自分の業務を5つ書き出し、どの管理が対立したかを一言添えてみてください。経歴と知識の両方を使う試験なので、どちらかだけを先に仕上げようとせず、並行して進めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-summary.f0bf3471.png",
+              "sha256": "f0bf3471b84f530ba601c3e9ebcea1d169d691d1baa4e8b8a4e08189953d47d6"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/summary-diagram.ffdd0774.png",
+            "sha256": "ffdd07742def1d982846c31187732056ea2bbcda330e8f723eccda4725cf5cc2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f0bf3471b84f530ba601c3e9ebcea1d169d691d1baa4e8b8a4e08189953d47d6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4行の項目と値が指示と一字ずつ一致し、表に崩れが無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next",
+          "inputSha256": "6227685525cf2f517748e6efe4aa73c14f7a006d9c9271c8eb6b10769ff6ccce",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『いまの段階で次に見る』。 左の列の見出し『いまの状況』、右の列の見出し『次の回』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『出願前』 左『経歴票を書きたい』 右『業務経歴票の書き方』、2行目 項目『筆記前』 左『答案の型を知りたい』 右『論文の3層構造』、3行目 項目『筆記後』 左『口頭に備えたい』 右『口頭でのトレードオフ』。 この場面の説明（文字にしない）: 次に見るものです。出願の準備なら、このチャンネルの、業務経歴票の書き方の回へ。記述の構成で迷う人は、論文の3層構造の回があります。筆記を終えた人は、口頭でトレードオフを話す回が使えます。自分がいまどの段階かで、選んでください。総監の勉強は長く続くので、いまの段階に合う回を一つずつ使ってください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-next.3a59d1f5.png",
+              "sha256": "3a59d1f51117ca3f99bbd72618b14fb0594dc834a19cf45403d2c4aa9c7b7cbe"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/next-diagram.2862f9cb.png",
+            "sha256": "2862f9cb4ff1ae767a248ee4acf8f4a7d6589a8b0eaa455e3b4ccf8f43c67176",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3a59d1f51117ca3f99bbd72618b14fb0594dc834a19cf45403d2c4aa9c7b7cbe"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2列3行の文字が指示と一致し、状況から次の回への矢印の対応も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "83898547cb6e87991222b1db144089629a80f0e54f854811386d0a9a9159f362",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄の総監の概要の記事を読む』 『受験する年度の公式案内を確かめる』。 この場面の説明（文字にしない）: 総監が何を目指す資格なのか、5つの管理の全体像は、概要欄の総合技術監理の概要の記事で確かめられます。申し込む前には、日本技術士会の、受験する年度の案内を必ず確認してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/factory/raw-cta.6de5bcaa.png",
+              "sha256": "6de5bcaa251d324fe6af6847ddafc3d74c8acc933e652e6220e78f1b7a7d84df"
+            },
+            "generatedAt": "2026-12-29T01:10:42.175Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/cta-diagram.71d8027f.png",
+            "sha256": "71d8027fc47b923422bc599032d57d14c5eb354c97f0ff68592ef679b9f4f9bb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6de5bcaa251d324fe6af6847ddafc3d74c8acc933e652e6220e78f1b7a7d84df"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:10:42.175Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2つの行動の文字が指示と一致し、矢印は記事で概要を知り申込前に公式案内を確かめる流れと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

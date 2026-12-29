@@ -4248,6 +4248,82 @@
         "expected": 3671,
         "heard": 3521
       }
+    },
+    "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "181aebf03f03b61844779c4e882477f4c2c090781f75d50181cf6beb18114138",
+      "at": "2026-12-29T01:22:26.016Z",
+      "similarity": 0.953,
+      "sceneSimilarityMin": 0.889,
+      "sceneSimilarityMinScene": 8,
+      "sceneCount": 19,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 3,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 4,
+          "token": "10年",
+          "expected": "ジュウネン"
+        },
+        {
+          "scene": 6,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 8,
+          "token": "100点",
+          "expected": "ヒャクテン"
+        },
+        {
+          "scene": 10,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 11,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 11,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 11,
+          "token": "1技",
+          "expected": "イチワザ"
+        },
+        {
+          "scene": 13,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 16,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 17,
+          "token": "3層",
+          "expected": "サンソオ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3652,
+        "heard": 3545
+      }
     }
   }
 }
