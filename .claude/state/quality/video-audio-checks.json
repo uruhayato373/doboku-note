@@ -3222,9 +3222,9 @@
       }
     },
     "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform": {
-      "videoSha256": "e05d97d0b495ddabd8b6b370087d52ed2f0ed1d66c35e3a9d52a42957569738d",
-      "at": "2026-12-28T08:32:35.729Z",
-      "similarity": 0.965,
+      "videoSha256": "0aa19146ce85c8ad11bf54684377074ce198b36489e21303a31b7129a299ceea",
+      "at": "2026-12-29T01:30:22.845Z",
+      "similarity": 0.963,
       "sceneSimilarityMin": 0.762,
       "sceneSimilarityMinScene": 94,
       "sceneCount": 119,
@@ -3365,11 +3365,6 @@
           "expected": "ニヒキ"
         },
         {
-          "scene": 55,
-          "token": "1行",
-          "expected": "イチギョオ"
-        },
-        {
           "scene": 58,
           "token": "xy",
           "expected": "エックスワイ"
@@ -3405,6 +3400,11 @@
           "expected": "サンゾク"
         },
         {
+          "scene": 73,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
           "scene": 74,
           "token": "6",
           "expected": "ロク"
@@ -3435,9 +3435,9 @@
           "expected": "ジュウロクソク"
         },
         {
-          "scene": 82,
-          "token": "D",
-          "expected": "ディイ"
+          "scene": 85,
+          "token": "4オーム",
+          "expected": "ヨンオオム"
         },
         {
           "scene": 87,
@@ -3481,8 +3481,8 @@
         },
         {
           "scene": 101,
-          "token": "3問",
-          "expected": "サンモン"
+          "token": "1群",
+          "expected": "イチグン"
         },
         {
           "scene": 106,
@@ -3496,8 +3496,8 @@
         },
         {
           "scene": 109,
-          "token": "6桁",
-          "expected": "ロッケタ"
+          "token": "2進",
+          "expected": "ニシン"
         },
         {
           "scene": 109,
@@ -3573,8 +3573,8 @@
       "maxVolumeDb": -1.3,
       "durationGapSec": 0,
       "chars": {
-        "expected": 13361,
-        "heard": 12767
+        "expected": 13375,
+        "heard": 12762
       }
     },
     "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform": {

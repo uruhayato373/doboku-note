@@ -416,10 +416,13 @@
         "kind": "points",
         "heading": "多数決の検算",
         "items": [
-          "正常0個の確率",
-          "正常1個の確率",
-          "1から引いて確かめる"
-        ]
+          "3個とも故障 0.001",
+          "1個だけ正常 0.027",
+          "1−0.028＝0.972"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/r05-basic/article.mdx"
     },
@@ -682,15 +685,15 @@
       "sceneId": "c03-table-ex",
       "start": 796.7,
       "end": 816.5,
-      "narration": "たとえば、入力が両方0の行だけ結果が1で、ほかの三行は0の表を考えます。この形は、片方の否定と、もう片方の否定の、論理積です。両方0のときは、否定がどちらも1になって成り立ちます。片方でも1があると0になるので、条件に合います。",
-      "caption": "00だけ1ならNOR",
+      "narration": "たとえば、Aが1でBが0の行だけ結果が0で、ほかの三行は1の表を考えます。候補の式が、Aの否定と、Bの論理和なら、表に合います。Aが1でBが0のときは、どちらも0になるので結果は0です。ほかの三行は、Aが0か、Bが1なので、1になります。",
+      "caption": "A＝1、B＝0だけ0の表を代入で確かめる",
       "visual": {
         "kind": "points",
         "heading": "代入の例",
         "items": [
-          "入力が両方0で出力1",
-          "他の3行は出力0",
-          "答えは否定どうしの積"
+          "A＝1、B＝0の行だけ出力0",
+          "他の3行は出力1",
+          "式は「Aの否定」またはB"
         ]
       },
       "sourceRef": "content/site/pe-first-stage/r08-basic/article.mdx"
@@ -912,10 +915,14 @@
         "kind": "points",
         "heading": "逆行列を計算する",
         "items": [
-          "行列式は2",
-          "入れ替えと符号反転",
-          "2で割る"
-        ]
+          "元の行列：上 4, 3　下 2, 2",
+          "行列式 8−6＝2",
+          "入れ替えと符号反転：上 2, −3　下 −2, 4",
+          "2で割る：上 1, −1.5　下 −1, 2"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/guide-matrix-vector-calculation/article.mdx"
     },
@@ -1048,10 +1055,13 @@
         "kind": "points",
         "heading": "発散を計算する",
         "items": [
-          "x²をxで微分して2x",
-          "3yをyで微分して3",
-          "z²をzで微分して2z"
-        ]
+          "成分 (x², 3y, z²)、点 (1, 2, 3)",
+          "微分して 2x、3、2z",
+          "代入して 2＋3＋6＝11"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/r02-basic/article.mdx"
     },
@@ -1262,7 +1272,7 @@
       "sceneId": "c05-weights",
       "start": 1448.3,
       "end": 1465.5,
-      "narration": "係数は組で覚えます。台形則は、刻み幅を2で割って、1、2、1の重みを掛けた合計です。シンプソン則は、刻み幅を3で割って、1、4、1の重みです。中央の重みが違うだけでなく、前に掛ける割り方も違います。",
+      "narration": "係数は、点が3つの場合を組で覚えます。台形則は、刻み幅を2で割って、1、2、1の重みを掛けた合計です。シンプソン則は、刻み幅を3で割って、1、4、1の重みです。中央の重みが違うだけでなく、前に掛ける割り方も違います。",
       "caption": "台形は1,2,1 シンプソンは1,4,1",
       "visual": {
         "kind": "points",
@@ -1608,10 +1618,13 @@
         "kind": "points",
         "heading": "式を解く",
         "items": [
-          "Aは10ボルト",
-          "流入は2オーム側",
-          "流出は4オーム2本"
-        ]
+          "A 10V、B 0V、AC 2Ω、CB 4Ω 2本",
+          "(10−V)/2＝2×V/4",
+          "V＝5ボルト"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-first-stage/guide-resistance-circuit-calculation/article.mdx"
     },
@@ -2044,8 +2057,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261228",
-    "coverRevision": "cover-pop-20261228",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
     "layout": "diagram-led"
   }
 }
