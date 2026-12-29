@@ -345,7 +345,7 @@
       "work": "cd-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-001",
@@ -387,7 +387,42 @@
         "contentSha256": "437988cdddd47ea4cd1be37fa7017ed2aa4a081ad9002f3836e19c0c78bbef7f"
       },
       "times": {
-        "rendered": "2026-12-29T03:13:00.657Z"
+        "rendered": "2026-12-29T03:13:00.657Z",
+        "uploaded": "2026-12-29T03:21:09.335Z",
+        "scheduled": "2026-12-29T03:21:17.557Z"
+      },
+      "delivery": {
+        "inputSha256": "6a06b22ec6474c3f15ce34f9a0e889bc1e39c282e8dc24259990be23245beb05",
+        "marker": "dn-single-b2d8f58f74300442def17d9cbe4ac338a0db1545",
+        "uploadRequestedAt": "2026-12-29T03:20:23.752Z",
+        "videoId": "k6AT31GISMc",
+        "processedAt": "2026-12-29T03:21:08.614Z",
+        "thumbnailRequestedAt": "2026-12-29T03:21:09.477Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/k6AT31GISMc/default.jpg?sqp=CODNzNkG&rs=AOn4CLDy-IE0Za00ZOi4pb4eihPh42wFRw",
+          "https://i9.ytimg.com/vi/k6AT31GISMc/mqdefault.jpg?sqp=CODNzNkG&rs=AOn4CLDm8hqfSITvqXlEOWmSXL2Y20AV5A",
+          "https://i9.ytimg.com/vi/k6AT31GISMc/hqdefault.jpg?sqp=CODNzNkG&rs=AOn4CLBWg9UCFhBH26T9UsY18vgklz-EQQ",
+          "https://i9.ytimg.com/vi/k6AT31GISMc/sddefault.jpg?sqp=CODNzNkG&rs=AOn4CLDvSd0S5TbZY9k9hsdfFhhYirUOew",
+          "https://i9.ytimg.com/vi/k6AT31GISMc/maxresdefault.jpg?sqp=CODNzNkG&rs=AOn4CLB8BIaRRfWvUmXCY6ogxJU2O6kl0g",
+          "https://i9.ytimg.com/vi/k6AT31GISMc/fhddefault.jpg?sqp=CODNzNkG&rs=AOn4CLAcdV1XSyOuOPyG57pkBFykRquGFA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:21:12.583Z",
+        "scheduleRequestedAt": "2026-12-29T03:21:13.997Z",
+        "scheduleAt": "2027-01-06T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:21:17.557Z"
+      },
+      "platform": {
+        "id": "k6AT31GISMc",
+        "url": "https://www.youtube.com/watch?v=k6AT31GISMc",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:21:12.583Z"
       }
     },
     {
