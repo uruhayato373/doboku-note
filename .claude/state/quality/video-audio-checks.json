@@ -409,14 +409,29 @@
       }
     },
     "civil-construction-2/c2-juken-junjo-2027/youtube.longform": {
-      "videoSha256": "760f3ecf7cdf3cb26444b27aec5b156b965c1145777dcfd3eee112b06d0c5a0a",
-      "at": "2026-11-10T12:46:39.136Z",
-      "similarity": 0.984,
+      "videoSha256": "8ce2c5d8a33c549446089b874c41b3d703e507ba13b420902b94c107b29e1400",
+      "at": "2026-12-29T01:26:33.896Z",
+      "similarity": 0.964,
+      "sceneSimilarityMin": 0.755,
+      "sceneSimilarityMinScene": 7,
+      "sceneCount": 13,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 12,
+          "token": "PDF",
+          "expected": "ピイディイエフ"
+        }
+      ],
       "maxVolumeDb": -1.4,
-      "durationGapSec": 0.1,
+      "durationGapSec": 0,
       "chars": {
-        "expected": 1525,
-        "heard": 1495
+        "expected": 1537,
+        "heard": 1457
       }
     },
     "pe-comprehensive-management/sokan-kojutsu-tachiba/youtube.longform": {
