@@ -284,7 +284,14 @@
     {
       "id": "c1-shiken-zentaizou",
       "kind": "video-pack",
-      "definition": "content/sns/video-packs/civil-construction-1/c1-shiken-zentaizou"
+      "definition": "content/sns/video-packs/civil-construction-1/c1-shiken-zentaizou",
+      "qa": {
+        "avg": 1.83,
+        "blocks": 1,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "98020c44b8d6ddb4bdf27b128b5596f57d587fb50912cce4157306d9133df067"
+      }
     },
     {
       "id": "c1-tensaku-nagare",
