@@ -113,7 +113,7 @@
       "work": "cd-hibiware-mitame",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/scene-001",
@@ -223,6 +223,9 @@
         "by": "policy",
         "at": "2026-12-29T01:11:50.492Z",
         "contentSha256": "e13b43daf021b87a9269012d095b322afc0ae98d44b818e4e1204354e081e1d4"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:41:18.970Z"
       }
     },
     {
@@ -354,7 +357,7 @@
       "work": "cd-shoujou-rekka-miwake",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/scene-001",
@@ -475,6 +478,9 @@
         "by": "policy",
         "at": "2026-12-29T01:11:56.302Z",
         "contentSha256": "cc887e9471618fcd648363bd91e1325fca4bb693f7e002be4afc9559fd55fa83"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:57.496Z"
       }
     }
   ]

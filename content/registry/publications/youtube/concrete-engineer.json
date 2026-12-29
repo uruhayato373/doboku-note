@@ -233,7 +233,7 @@
       "work": "ce-haigou-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/scene-001",
@@ -343,6 +343,9 @@
         "by": "policy",
         "at": "2026-12-29T01:11:54.357Z",
         "contentSha256": "192e11a3420e3f0994d7762ed826793b53f5b524a5476f055b3e57eec783c2fd"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:24.830Z"
       }
     },
     {
@@ -611,7 +614,7 @@
       "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/scene-001",
@@ -721,6 +724,9 @@
         "by": "policy",
         "at": "2026-12-29T01:11:49.630Z",
         "contentSha256": "633ececc846c5ac4d0bd7d010fa092deeffb67a7af1c38841b5a26d72da6eaef"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:41:03.535Z"
       }
     }
   ]

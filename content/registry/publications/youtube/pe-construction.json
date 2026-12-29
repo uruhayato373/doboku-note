@@ -820,7 +820,7 @@
       "work": "pe-fugoukaku-ichinen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/cover",
         "scene-001": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/scene-001",
@@ -916,6 +916,9 @@
         "by": "policy",
         "at": "2026-12-29T01:11:53.447Z",
         "contentSha256": "b10e75cd12f23f96be87a0f628bedec549ef76849bd5e6c2695f635a73719ab8"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:13.334Z"
       }
     },
     {
