@@ -1,0 +1,771 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #8A5A2B と濃色 #64401C、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『行政書士』『試験の』『全体像』を大きく配置。上部の黄色帯に小さく『試験合格者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-cover.f67187b1.png",
+          "sha256": "f67187b196ac2ff9fe2619e25ca88f061c5391512a99c514a6458ca5f9788277"
+        },
+        "generatedAt": "2026-12-29T02:22:51.919Z"
+      },
+      "copy": {
+        "exam": "administrative-scrivener",
+        "headline": [
+          "行政書士",
+          "試験の",
+          "全体像"
+        ],
+        "authority": "試験合格者"
+      },
+      "output": {
+        "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/cover-pop.c1706853.png",
+        "sha256": "c17068533f0a9248cb0011752594496353934a209d3cd29fce5b828f5bf681d6",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "f67187b196ac2ff9fe2619e25ca88f061c5391512a99c514a6458ca5f9788277"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T02:22:51.919Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指定文字の試験合格者・行政書士・試験の・全体像とヘルメットのdoboku-noteを1字ずつ照合して一致し、先生の容姿と手指にも破綻が無い",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "7ae6eccff53d02248123553cad20d312cc760b37d28e0e96d1ed949e02771244",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に答え』。 図に入れる文字: 『年齢・学歴に関係なく受けられる』 『法令5割・基礎4割・全体6割』 『行政法と民法を軸に積む』。 この場面の説明（文字にしない）: 答えを先に言います。行政書士試験は、年齢や学歴に関係なく受けられます。合格するには、法令が5割、基礎知識が4割、全体が6割の3つを、すべて満たす必要があります。勉強は、制度と日程を確かめ、過去問で出方を知り、行政法と民法を軸にして、記述を積み上げ、基礎知識は並行して触れる進め方がおすすめです。これは本動画の整理で、公式の区分ではありません。なぜこの順番なのかも、後で理由を話します。 前回の不合格の理由を直す: 矢印: 「受けられる」「合格の3条件」「勉強の軸」は並列の3つの答えなのに矢印でつながれ、合格条件の後に勉強するという語りに無い順序・因果になっている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-answer.1de6004d.png",
+              "sha256": "1de6004d481e21718d1aa4f6bc16dfd46e24ee7fbb25a873bdcc9dd5a58422b5"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/answer-diagram.38b40823.png",
+            "sha256": "38b40823c148e0dc3eb1719f1fae3752424036b13af7809d55650a8de7404f74",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1de6004d481e21718d1aa4f6bc16dfd46e24ee7fbb25a873bdcc9dd5a58422b5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3項目の文字は指示と一字ずつ一致。扉・3つのチェック・本の図は語りと合い端の切れもない。本の重なり部の線に軽い途切れと歪みがあるが、内容の誤読は生まない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "scope",
+          "inputSha256": "43ae4cd92b349696d404d0f76efd5d3fc671e390e3d8f02427cbdaf3ee0763b5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格と登録』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『試験の合格』 『資格を得る経路の一つ』、2行目 『名乗って業務』 『行政書士名簿への登録が必要』。 この場面の説明（文字にしない）: この動画では、受験資格、試験の形と配点、合否の決まり方、申し込みから合格までの流れ、勉強の順番を話します。初めに一つ区別しておきます。試験に合格することと、行政書士として仕事をすることは別です。合格は資格を得る経路の一つで、名乗って業務をするには、行政書士名簿への登録が必要です。この動画は、試験の入口を整理する回です。また、ここで話す手数料や日付は、年度で変わります。受ける年の案内で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-scope.60a0d5dd.png",
+              "sha256": "60a0d5ddb8d7e91ad0b2ea165150d1d6e648168d79a4e22dad1e848307fa0c95"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/scope-diagram.c7258551.png",
+            "sha256": "c72585518ed5544a38764d1f3e19c9bc15deee6976efcc033b56480a1acee3d1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "60a0d5ddb8d7e91ad0b2ea165150d1d6e648168d79a4e22dad1e848307fa0c95"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2行の項目・値が指示の文字と一致し、合格と登録の対応も語りどおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "8c109d3f3c55929d1240ee23a05b9ce2a3e6444900b9a4c76c6e7d639f094fef",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『年齢』 『問わない』、2行目 『学歴』 『問わない』、3行目 『国籍』 『問わない』、4行目 『実務経験』 『問わない』。 この場面の説明（文字にしない）: 受験資格です。年齢、学歴、国籍などに関係なく、誰でも受験できます。実務経験も要りません。だから、法律を学んだことがない人も、働きながらの人も、思い立った年に挑戦できます。ただし、受けられることと、合格の準備が整うことは別の話です。法律に初めて触れる場合は、日常の言葉と法律の言葉が違うところから慣れていく必要があります。まず条文と事例を読む時間を、生活の中のどこに置くかを決めると始めやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-eligibility.73c587d0.png",
+              "sha256": "73c587d0489cb72069580a210e9d7522ce6fce35f5e5d039ea3ef70b39113344"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/eligibility-diagram.f3a4276d.png",
+            "sha256": "f3a4276dbfd6451d6fb3f8d74cd251ecae36563bd46ed8a060f8ab25932dda5b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "73c587d0489cb72069580a210e9d7522ce6fce35f5e5d039ea3ef70b39113344"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと年齢・学歴・国籍・実務経験の各行「問わない」が指示の文字と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "format",
+          "inputSha256": "0830308d1750b4c58956974520cfb47c0d6a0a4318056560e6ff5a157418e461",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『試験の形』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『時間』 『13:00〜16:00』、2行目 『法令等』 『46問（択一・記述）』、3行目 『基礎知識』 『14問（択一）』、4行目 『記述』 『40字程度』。 この場面の説明（文字にしない）: 試験の形です。時間は午後1時から4時までの3時間。法令等の科目が46問、基礎知識の科目が14問の、合わせて60問です。法令等は、5つの選択肢から選ぶ問題と、空欄を埋める多肢選択式、それに40字程度で書く記述式があります。基礎知識は選択式だけです。3時間で法律の文章を読み、最後に自分の言葉でも書く試験です。当日は午後0時20分までに着席する必要があります。試験室への入室は、午前11時50分から始まります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-format.7e092379.png",
+              "sha256": "7e09237964c142373d40c5c5063e2f26f472141c858150e90136d370c96648e9"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/format-diagram.28c879bf.png",
+            "sha256": "28c879bf3976f9de15bb01fb36588c4cb16eddf695a5d89d1688fad9d089f834",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7e09237964c142373d40c5c5063e2f26f472141c858150e90136d370c96648e9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "時間・法令等46問・基礎知識14問・記述40字程度の文字が指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "points",
+          "inputSha256": "ce3d2adb64baf166291ad9399da79019faf0066ea25fd7b779ac024bd575ec91",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度の配点』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『5肢択一 40問』 『160点』、2行目 『多肢選択 3問』 『24点』、3行目 『記述 3問』 『60点』、4行目 『基礎知識 14問』 『56点』。 この場面の説明（文字にしない）: 配点は、令和7年度の合否判定基準で見ると、5肢択一式が40問で160点、多肢選択式が3問で24点、記述式が3問で60点です。ここまでが法令等の244点。基礎知識は14問で56点。合計は300点です。記述は1問20点なので、1問の重みが大きいことが分かります。多肢選択式は、空欄1つが2点です。5肢択一式は1問4点です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-points.3eee309d.png",
+              "sha256": "3eee309d85486a283ac1dafeed4e14809dd9b5032fe19dc54c0548094bf1d61b"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/points-diagram.78f93ef1.png",
+            "sha256": "78f93ef1e31dce2a07409198a9a472196ed59db3937566e76733f9ab27892dcb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3eee309d85486a283ac1dafeed4e14809dd9b5032fe19dc54c0548094bf1d61b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "配点4行の問数と点数が指示の文字と一致し、合計も語りの300点と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "weight",
+          "inputSha256": "7b9b3409dab35f00f0274962c35b649964c7c184b6c81870bc6a44efa5e36af9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度の5肢択一と記述』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『行政法・5肢択一』 『19問・76点』、2行目 『行政法・記述』 『1問・20点』、3行目 『民法・5肢択一』 『9問・36点』、4行目 『民法・記述』 『2問・40点』、5行目 『5肢択一と記述の計』 『172点』。 この場面の説明（文字にしない）: 次に科目の重みです。令和7年度の問題を数えると、5肢択一の40問のうち、行政法の範囲が19問、民法が9問でした。記述式は、行政法が1問、民法が2問です。この2科目だけで、5肢択一と記述を合わせて172点になります。憲法や商法、基礎法学より先に時間を配る理由が、ここにあります。多肢選択式の分は、この数に入れていません。ただし、分野の問題数は年度の問題で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-weight.9561bbe9.png",
+              "sha256": "9561bbe9afe7529f2e8bd42aeab71e604d9f23228d86e843fa12a582a6443e59"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/weight-diagram.003c747a.png",
+            "sha256": "003c747a4b798f53d0aaf09789abdc743dcc9dc65161e72eebf948952353a766",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9561bbe9afe7529f2e8bd42aeab71e604d9f23228d86e843fa12a582a6443e59"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表5行の科目・問数・点数・計172点が指示の文字と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass",
+          "inputSha256": "85eb67a73f6bc8e3275e5b9898bbadd719a9924b1c70d72849cd824f42a12723",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格の3条件』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『法令等』 『122点以上（50%）』、2行目 『基礎知識』 『24点以上（40%）』、3行目 『全体』 『180点以上（60%）』。 この場面の説明（文字にしない）: 合否の決まり方です。条件は3つあり、すべて満たす必要があります。法令等の科目が満点の50パーセント以上。基礎知識の科目が満点の40パーセント以上。全体が満点の60パーセント以上です。令和7年度の配点では、法令が122点、基礎知識が24点、合計が180点以上になります。なお、試験の難しさに応じて、基準が補正されることがあります。基準点と自分の得点は、合否通知書で通知されます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-pass.f18b10fa.png",
+              "sha256": "f18b10fa9b4c24e213cdce12029556457f8f0c1b84aba3719e69743ef202dd9c"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/pass-diagram.89548de0.png",
+            "sha256": "89548de073af013353d2a3a7c945c0add2900509fa17d4dbcd7a834ad90a8cb4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f18b10fa9b4c24e213cdce12029556457f8f0c1b84aba3719e69743ef202dd9c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3条件の点数と割合が指示の文字と一致し、束ねる線も順序を作らない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cutoff",
+          "inputSha256": "fabbfeb33d2286e7e428cd6ecdb91e5d31aad28483c00fb838074d6d83eb513b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『足切りに注意』。 図に入れる文字: 『基礎知識は24点＝6問が下限』 『法令だけでは合格できない』 『基準未達なら記述は採点されないことも』。 この場面の説明（文字にしない）: この条件で気をつけたいのは、基礎知識の足切りです。24点は、1問4点なので、14問中6問の正解にあたります。令和7年度の基準では、基礎知識が5問以下だと、法令でどれだけ点を取っても不合格です。後回しにしすぎると、ここで落ちることがあります。また、択一の採点の段階で基準に届かない場合は、記述式の採点が行われないことがあります。択一の土台が先です。過去問を解くときは、総得点だけでなく、法令と基礎知識を分けて記録すると、足りない側が早く分かります。 前回の不合格の理由を直す: 本文: 24点=6問の下限を示す横棒の目盛りが左端から約63%の位置にあり、56点中24点(14問中6問、約43%)と量が食い違う。「法令だけでは合格できない」の矢印も白紙の紙片を指し、意味が読めない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-cutoff.44674e72.png",
+              "sha256": "44674e72ae96f3d3bfd87288a07edc4224e0197c88045c5f1f2f4ffe3a1bd880"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/cutoff-diagram.bd88116c.png",
+            "sha256": "bd88116c2a06c81e225cf6391858d87770bd7bdb810baa6aec582d4fca3b42a6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "44674e72ae96f3d3bfd87288a07edc4224e0197c88045c5f1f2f4ffe3a1bd880"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は指示と一字ずつ一致。マスは14個で塗り6個と下限の印が語りと合い、法令のみ高く基礎が基準未満で止まる図と記述を採点しない図も矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "eb403fcf89e83119d5fd17996a771a9f33c771677522c497ad5fb778d8492edb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格率』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和7年度 受験者』 『50,163人』、2行目 『令和7年度 合格者』 『7,292人』、3行目 『令和7年度 合格率』 『14.54%』、4行目 『令和6年度 合格率』 『12.90%』。 この場面の説明（文字にしない）: 合格率も見ておきます。センターの結果では、令和7年度は受験者が5万163人、合格者が7292人で、14.54パーセントでした。令和6年度は12.90パーセントです。受けた人の7人に1人前後という水準です。数字は易しさの保証でも、諦める理由でもありません。合格基準の180点まで、何が足りないかを自分の過去問の点で測るのが確かです。同じ年の申込者は6万3845人でした。年度で数字は変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-rate.76f68384.png",
+              "sha256": "76f683848040c8251f465f9c2100a3983e5a8ab6061e13db508894b09e2ff4ae"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/rate-diagram.0de917cc.png",
+            "sha256": "0de917ccd66723aa959e93b71183e47d5ed858b7b5886aeefcddbdc3ea01bec3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "76f683848040c8251f465f9c2100a3983e5a8ab6061e13db508894b09e2ff4ae"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "受験者・合格者・合格率の数値が指示の文字と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cycle",
+          "inputSha256": "20e67d5f1c504b6259de08323036e0896eab68a619af94450b3b6ea753968611",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『年に1回の試験』。 図に入れる文字: 『例年は11月の第2日曜日』 『試験場所は7月の第2週に公示』 『令和9年度の日程は未公表』。 この場面の説明（文字にしない）: 日程です。行政書士試験は年に1回で、例年は11月の第2日曜日です。試験場所は、毎年7月の第2週に公示されます。令和9年度の試験日は、この動画の制作時点では公表されていません。ここからは、直近の令和8年度の例で流れを話します。令和9年度の日付は、必ず試験研究センターの案内で確かめてください。前の年と同じ日だと思い込んで予定を組むと、ずれることがあります。 前回の不合格の理由を直す: 矢印: 「11月の試験日」「7月の公示」「令和9年度は未公表」の順に矢印でつながれ、11月の後に7月の公示があるような語りに無い順序になっている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-cycle.b90d00dd.png",
+              "sha256": "b90d00dd2bc0fac8fa7a24e4344dec5b89cedcc40769644086f2a0bc7231c75d"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/cycle-diagram.7f31ed9c.png",
+            "sha256": "7f31ed9c9efa3852645b08d6cf9d13bb303179d833c8da7a29cc61cac01fe8ad",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b90d00dd2bc0fac8fa7a24e4344dec5b89cedcc40769644086f2a0bc7231c75d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文は指示と一字ずつ一致。暦と掲示の紙の図は日程と公示の説明に合い、余計な文字や数字、端の切れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "apply",
+          "inputSha256": "7221bc16b29839531e355947a9265d52ce6a435e5cd88c98c441edd859fc82d2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度の申込』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『ネット』 『7/21〜8/24 17時』、2行目 『郵送』 『8/17 消印まで』、3行目 『手数料』 『10,400円』、4行目 『ネットの追加』 『370円』。 この場面の説明（文字にしない）: 令和8年度の申し込みは、インターネットが7月21日から8月24日の午後5時まで、郵送が8月17日の消印まででした。受験手数料は1万400円です。インターネットの場合は、システム手数料370円が別にかかります。郵送のほうが締め切りが早いので、郵送を選ぶ人は特に注意が必要です。願書は早めにそろえてください。一度払い込んだ手数料は、試験が実施されない場合などを除き、返されません。申し込む前に、当日の予定も確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-apply.6bf99c27.png",
+              "sha256": "6bf99c27d50e35eb48b226bb773c05c43a4f3a2cc8e3eaef5909b3ec884d89b4"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/apply-diagram.bca7e940.png",
+            "sha256": "bca7e94061b4b9bc89c6bc0a141c71d284b932ceb0b6883a4acc38b1329811bd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6bf99c27d50e35eb48b226bb773c05c43a4f3a2cc8e3eaef5909b3ec884d89b4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "ネット・郵送の期限と手数料10,400円・追加370円が指示の文字と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "flow",
+          "inputSha256": "042f946307d7458f13f9db81fa6f4d109852b0eb3a8e8dddbbe23abb2a7e1918",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度の流れ』。 図に入れる文字: 『10月に受験票が届く』 『11月に受験する』 『翌年1月に合格発表の予定』 『法令は4月1日現在が基準』。 この場面の説明（文字にしない）: 申し込んだ後は、令和8年度の例では、10月19日頃に受験票が発送され、11月8日に試験、翌年1月27日に合格発表の予定です。合格証は2月に発送の予定です。出題される法令は、その年の4月1日現在で施行されているものです。改正があった分野は、古い参考書や古い過去問の説明が、現在の法律と違うことがあります。試験場には駐車場と駐輪場の用意がないので、公共交通機関で行く前提で計画してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-flow.e51289bb.png",
+              "sha256": "e51289bb725e47a91e8bb15174a3aded6a46c71fe75a90fd141f55d50e46ca03"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/flow-diagram.385845a2.png",
+            "sha256": "385845a25a7a8eef2fb61d2749fe7209a6ff1b8af10be663210344df130e772e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e51289bb725e47a91e8bb15174a3aded6a46c71fe75a90fd141f55d50e46ca03"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "10月・11月・翌年1月の実際の順序を矢印で示し、指定の4文言が一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order",
+          "inputSha256": "c36e8e06b421294051ad4a4bb2ba4f10e3e79d9a08520920e4e88b4432a21c5b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勉強の順番』。 図に入れる文字: 『制度と日程を確かめる』 『過去問で出方を知る』 『行政法と民法を固める』 『記述と多肢に慣れる』 『残りの科目』 『基礎知識は並行して少しずつ』。 この場面の説明（文字にしない）: では、勉強の順番です。一番目は、制度と日程の確認。二番目は、過去問を1年分読んで、出方を知ること。三番目は、行政法と民法。四番目は、記述と多肢選択。五番目は、憲法などの残りの科目です。全部を同じ重みで始めると、大きい科目が薄くなります。行政法と民法は配点が大きいので、先に土台を作ります。基礎知識は56点で足切りもあるので、並行して少しずつ触れます。途中で点が伸び悩んだら、順番を崩すのではなく、どの段で止まっているかを確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-order.a00fee8d.png",
+              "sha256": "a00fee8d94a81c1786518a9a57f37d85571c9e93b576cd29a2ad5f30461587db"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/order-diagram.736a9653.png",
+            "sha256": "736a9653f017e688b1ffcf09019c8f239f9036bda17c1d9cdea7b3592f7539a1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a00fee8d94a81c1786518a9a57f37d85571c9e93b576cd29a2ad5f30461587db"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "5段階の順番が語りどおりで基礎知識は並行の帯になり、指定文字が一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-past",
+          "inputSha256": "5482b09a2fd37bdb74890de85522a2027771836b3edb0a06fec449d7280e84b5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『過去問から始める理由』。 図に入れる文字: 『問われる言い方が分かる』 『時間のかかる科目が分かる』 『テキストの読み方が決まる』。 この場面の説明（文字にしない）: 過去問を先にするのは、何がどんな言い方で問われるかを、テキストを読む前に知るためです。最初は解けなくてかまいません。誰が誰に何を求める問題か、という形だけを確かめます。どの科目にどれだけ時間がかかるかも分かり、テキストの読み方も決まります。サイトには、過去問の問題と解説があり、解いた後に論点のページへ戻れるようにしています。合格の180点は、記述を含む300点満点の基準です。掲載のない問題もあるので、解いた点との比較は目安にとどめ、記述は解答例と見比べて別に確かめます。 前回の不合格の理由を直す: 矢印: 過去問から始める3つの理由(言い方・時間のかかる科目・読み方)は並列なのに矢印でつながれ、語りに無い順序・因果になっている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-why-past.53f2ba87.png",
+              "sha256": "53f2ba870aed6b99c43f6d644158f8c35291aea4db1a5856be6f67fe0cf58318"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/why-past-diagram.05175595.png",
+            "sha256": "0517559575b8b7adea86c2c4c4a60522fb59aa958a1da6c69820bac1373c23e8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "53f2ba870aed6b99c43f6d644158f8c35291aea4db1a5856be6f67fe0cf58318"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3項目の文字は指示と一字ずつ一致。問題文と虫眼鏡、束と時計、開いた本の図は語りに合い、矢印や崩れ、端の切れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "core",
+          "inputSha256": "33aea474d5dad6542b04d9fa0d216bbc905f05dd0c48c8b2613ba5eab08bdfbc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2科目の読み方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『行政法の軸』 『手続と救済』、2行目 『行政法の手がかり』 『決定者と争い方』、3行目 『民法の軸』 『誰と誰の関係』、4行目 『民法の手がかり』 『出来事を並べる』。 この場面の説明（文字にしない）: 行政法は、手続と救済の順に整理します。行政庁が何かをする前の手続が行政手続法、後から争う方法が不服審査と訴訟です。誰が何を決めて、誰がどこで争えるかを、紙に並べてみてください。民法は、登場する人が増えやすいので、誰と誰の関係を問うているのかを、問題ごとに確かめる習慣が効きます。行政法総論で、行政の行為の種類と効力を先に押さえると、手続の条文が読みやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-core.7b121df8.png",
+              "sha256": "7b121df854c9270599e2a6829d1d6ae57b25f2aa03128e6fce1eb21521fb4f34"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/core-diagram.5826b2e1.png",
+            "sha256": "5826b2e1bab75da22582c80b9bb4ec52816066a838a42b1834bbaa3e2de327e0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7b121df854c9270599e2a6829d1d6ae57b25f2aa03128e6fce1eb21521fb4f34"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "行政法と民法の軸と手がかりの4行が指示の文字と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "writing",
+          "inputSha256": "ed51fa42482255fbc112166f30adaf27bdd2d236b93904e91a3d9e9f367bcf38",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『記述式の準備』。 図に入れる文字: 『問われていることを先に読む』 『誰に・何を・どんな要件かをメモ』 『一文を書いて要素を確かめる』。 この場面の説明（文字にしない）: 記述式は、問われていることを先に読みます。誰に対して、どんな要件で、何を請求するのか。指定された部分だけをメモしてから、40字程度の一文にします。行政法なら、被告や訴えの種類を書く場面があり、民法なら、請求の根拠や期限を残す場面があります。書いたら、解答例と見比べて、抜けた法律の要素を確かめます。多肢選択式は、候補を隠して本文を先に読み、空欄に入る言葉の役割を考えてから選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-writing.a6cc506a.png",
+              "sha256": "a6cc506a68015a4ebe16470706a1d91ecaf1d01d835c843d456489c9c1debea0"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/writing-diagram.2ffd372b.png",
+            "sha256": "2ffd372bacf25e1304c8b744739b5ea7018e058dd120c5fafee0cd789a109531",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a6cc506a68015a4ebe16470706a1d91ecaf1d01d835c843d456489c9c1debea0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "読む・メモ・書いて確かめるの順序が語りどおりで、指定文字が一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "others",
+          "inputSha256": "62a18cc7eede5d1a71eb6fad91faa40df0c15f5cec01b821536a3f888b55555c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『残りの科目』。 図に入れる文字: 『基礎知識は早くから少しずつ』 『憲法は判断の主体を分けて読む』 『商法と基礎法学は後半に絞る』。 この場面の説明（文字にしない）: 基礎知識は、一般知識、行政書士法などの関係する法令、情報と個人情報保護、文章理解から出ます。足切りがあるので、直前だけでなく、早いうちから少しずつ触れてください。憲法は、誰の主張か、原審の考えか、最高裁の判断かを分けて読むと整理しやすくなります。基礎法学と商法は、範囲を絞って後半に回すのが現実的です。情報の分野は、誰が、どのデータを、何のために扱うかを追うと読みやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-others.6c80b8e1.png",
+              "sha256": "6c80b8e18c50e228bf468450f95d1a7697bd30e90d1f4ea05f952c64485877f9"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/others-diagram.5354dd2d.png",
+            "sha256": "5354dd2d550b54364eb883a19a1d13db8e0fe2c806c963293153901c84ba1805",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6c80b8e18c50e228bf468450f95d1a7697bd30e90d1f4ea05f952c64485877f9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "残りの科目の3項目が指示の文字と一致し、語りと矛盾する図形は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "c37ba29febe5cee7b7fe1d1d27747e34d32cb7c7f1fbf5f16cb350d9753f73f6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 図に入れる文字: 『受験資格の制限なし』 『合格は3つの条件』 『過去問、行政法と民法、記述』 『基礎知識は並行・足切りに注意』。 この場面の説明（文字にしない）: まとめます。受験資格の制限はありません。合格は、法令が5割、基礎知識が4割、全体が6割の3条件です。試験は年に1回で、令和9年度の日程はまだ公表されていません。勉強は、過去問で出方を知り、行政法と民法を軸に記述を積み、基礎知識は並行して触れます。まず、今の自分が解ける問題を確かめるところから始めてください。点が足りない科目が分かれば、次の1週間の学び方も決まります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-summary.43ceccac.png",
+              "sha256": "43ceccac8a83146846ec9f25ff8fd617782ae53e801a7128f4cf559fda78c28a"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/summary-diagram.c0a444d1.png",
+            "sha256": "c0a444d1fb738df6f3f8afadee2cb502db98621a55a6febff075708cd8deb772",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "43ceccac8a83146846ec9f25ff8fd617782ae53e801a7128f4cf559fda78c28a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "まとめの4項目が指示の文字と一致し、矢印で順序を作っていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "183c52fdc3a99c3a95f6bea7d207a982a6cf9ffd68df072534e2bd4a935bfcff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #8A5A2B と濃色 #64401Cの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄の行政法総論の記事を読む』 『確認問題を1つ解く』 『試験の案内を確かめる』。 この場面の説明（文字にしない）: 次に見るものです。行政法を始めるときの記事として、概要欄の行政法総論の記事を開いてみてください。市役所から届く文書を例に、行政の行為を見分ける視点と、確認問題があります。まず1つ解いてみてください。申し込む前には、行政書士試験研究センターの最新の案内も確かめてください。表や配点の数字を一度に覚える必要はありません。今日は、受けたい年の11月を予定表に書くところから始めれば十分です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/factory/raw-cta.0f7d1aff.png",
+              "sha256": "0f7d1aff3b7f0034fb8ce9a1ba2d19f5d51ce3433f0c76081963d2991e687934"
+            },
+            "generatedAt": "2026-12-29T02:22:51.919Z"
+          },
+          "output": {
+            "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/cta-diagram.912d6cee.png",
+            "sha256": "912d6cee1ba777eae80c8e280131fa09d89095e2db661885ed366506b9aad1b6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0f7d1aff3b7f0034fb8ce9a1ba2d19f5d51ce3433f0c76081963d2991e687934"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:22:51.919Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "記事を読む・問題を解く・申込前に案内を確かめるの順が語りと矛盾せず、指定文字が一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

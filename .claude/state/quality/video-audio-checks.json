@@ -5259,6 +5259,57 @@
         "expected": 3757,
         "heard": 3633
       }
+    },
+    "pipe-work-1/pwk-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "6fe7d6a00138154f0f2d59a4bea81d98573bb656d3bb06a6678ea06d862adb90",
+      "at": "2026-12-29T02:34:17.593Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.914,
+      "sceneSimilarityMinScene": 19,
+      "sceneCount": 26,
+      "tokenMisreads": [
+        {
+          "scene": 6,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 11,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 13,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 16,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 16,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 17,
+          "token": "1日",
+          "expected": "イチニチ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3665,
+        "heard": 3578
+      }
     }
   }
 }

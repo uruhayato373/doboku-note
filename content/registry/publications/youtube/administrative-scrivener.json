@@ -8,7 +8,33 @@
       "work": "gs-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_blocked"
+      "status": "qa_passed",
+      "media": {
+        "cover": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/administrative-scrivener/gs-shiken-zentaizou/youtube.json#longform"
     }
   ]
 }
