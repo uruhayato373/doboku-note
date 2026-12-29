@@ -22,7 +22,7 @@
           "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-cover.887d09c2.png",
           "sha256": "887d09c2bf8ddda7515b7345aa17e8b4e0dc79b8c490b3a290570c15177840e5"
         },
-        "generatedAt": "2026-12-29T03:38:27.427Z"
+        "generatedAt": "2026-12-29T03:51:31.800Z"
       },
       "copy": {
         "exam": "building-construction-1",
@@ -45,7 +45,7 @@
       },
       "review": {
         "status": "ai-reviewed",
-        "checkedAt": "2026-12-29T03:38:27.427Z",
+        "checkedAt": "2026-12-29T03:51:31.800Z",
         "by": "ai-image-fidelity-auditor",
         "reason": "表紙の4つの文字列とヘルメットのdoboku-noteが指示どおりで、先生の顔・眼鏡・ひげ・服装は参照と一致し切れも無い",
         "userImageReview": "pending"
@@ -76,7 +76,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-answer.90eb9c35.png",
               "sha256": "90eb9c355378c762da49f72038a9ab07129e39348f0d171026d7eb4928518696"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/answer-diagram.88ebf254.png",
@@ -90,7 +90,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの文字列が指示と一字ずつ一致し、第一次から第二次への矢印は2段階の語りに沿う",
             "userReview": "pending",
@@ -113,7 +113,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-scope.84c71017.png",
               "sha256": "84c71017cdd55103d02abbcad6061b557a304ee8c8bb5c2c630516bcdf08d6f4"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/scope-diagram.21bc09e9.png",
@@ -127,7 +127,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと5項目の文字が指示どおりで、矢印や答えの混入、端の切れは無い",
             "userReview": "pending",
@@ -150,7 +150,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-two-stage.9f2b5df1.png",
               "sha256": "9f2b5df1249b9e94031280ba8ecbd0c45ab10c2ef0fb16df7cfa3ba09bc8be60"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/two-stage-diagram.4ebce2d8.png",
@@ -164,7 +164,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字が指示どおりで、合格から技士補・技士への矢印と級ごとの要件が語りと合う",
             "userReview": "pending",
@@ -187,7 +187,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-why-two.118de187.png",
               "sha256": "118de187fba649b81aa14a1f9407d5fe8bca83e054b138d49189d59b2667887e"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/why-two-diagram.79f46176.png",
@@ -201,7 +201,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "文字が指示どおりで、第一次から第二次への順序の矢印と本とクレーンの絵が語りと矛盾しない",
             "userReview": "pending",
@@ -224,7 +224,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-orderer.7f6d590b.png",
               "sha256": "7f6d590b58c17306c310d3d86467d065b21795663062c39e1ecd739e95fb4c93"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/orderer-diagram.7ea475ab.png",
@@ -238,7 +238,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと3つの文字列が指示と一字ずつ一致し、項目は矢印でつながれず並列で、絵の崩れや端の切れは無い",
             "userReview": "pending",
@@ -261,7 +261,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-age.7efd337f.png",
               "sha256": "7efd337f0060551719cc5634c4834717c3d9decc09c80220bb9c0a586100dd10"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/age-diagram.eecc13a3.png",
@@ -275,7 +275,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の4行の項目と値が指示と一字ずつ一致し、矢印は無い",
             "userReview": "pending",
@@ -298,7 +298,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-second-1.461ae919.png",
               "sha256": "461ae91988bee09f437a35b3f075b1ead7628d0143ab838b4d9b1cee20d835eb"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/second-1-diagram.b969fa86.png",
@@ -312,7 +312,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の4行の文字と数値が指示どおりで、矢印や崩れた字は無い",
             "userReview": "pending",
@@ -335,7 +335,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-second-2.2034b686.png",
               "sha256": "2034b686d9167bde6d6fc2dc63933eb02a091f85bddef52c9cf71b57e59e5b8a"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/second-2-diagram.e455dc08.png",
@@ -349,7 +349,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の4行の文字と数値が指示どおりで、矢印や崩れた字は無い",
             "userReview": "pending",
@@ -372,7 +372,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-old.a05bd94d.png",
               "sha256": "a05bd94d452caa45de2405823be55efc147cc27df487e317464e80f1eb47b016"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/old-diagram.b398b1d0.png",
@@ -386,7 +386,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "旧と新の2列3行の文字が指示どおりで、片側だけの強調は無い",
             "userReview": "pending",
@@ -409,7 +409,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-which.d6e99015.png",
               "sha256": "d6e990157a1ad94d6c06cf42719d2f38de2bd336272e36dba811ad3ba0d746ab"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/which-diagram.2046dae0.png",
@@ -423,7 +423,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの文字列が指示どおりで、並列の項目は矢印でなく束ね線でつながれ、切れは無い",
             "userReview": "pending",
@@ -446,7 +446,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-first-content.39d74cc7.png",
               "sha256": "39d74cc768704c8389c52dd328427757b2fb5be9c0a04ad935e029e712410bef"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/first-content-diagram.59c755d6.png",
@@ -460,7 +460,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "2列3行の比較表の文字が指示と一字ずつ一致し、片側だけの強調は無い",
             "userReview": "pending",
@@ -483,7 +483,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-first-scope.db5375b8.png",
               "sha256": "db5375b84d5aef2208ebb15e3e897a4e2da245130ee0fab6836e7e6c6473c7bc"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/first-scope-diagram.76c7e61f.png",
@@ -497,7 +497,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "3分野と下の注記の文字が指示どおりで、順序を示す矢印は無い",
             "userReview": "pending",
@@ -520,7 +520,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-second-format.f73f5f2f.png",
               "sha256": "f73f5f2f76ba25c41f9895c3f0ced6eee0bd4eee3da94a61d1894541e827b9bc"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/second-format-diagram.9649ed91.png",
@@ -534,7 +534,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の5行の文字と問数・時間が指示どおりで、崩れた字は無い",
             "userReview": "pending",
@@ -543,10 +543,10 @@
         },
         {
           "sceneId": "keiken",
-          "inputSha256": "ae52d0e4f99b11cb0c29c16e90bc963c2c3a8ddf6bc9370058109b9b6e6e7594",
+          "inputSha256": "3400521c456676ec5331ce4d1525e0129442f64d31ce167901bba5fcc15a0df8",
           "generation": {
             "tool": "image_gen",
-            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #9A6B1E と濃色 #744F12の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経験記述は条件を読む』。 図に入れる文字: 『示される工事を読み取る』 『提案や作業内容と理由』 『書けない内容の但し書き』 『自分の経験を根拠にする』。 この場面の説明（文字にしない）: 第二次の最初の関門が経験記述です。令和8年度の1級は、問題用紙に工事の概要が示され、現場作業の軽減策を提案する形でした。2級は、新築、解体、改修の工事から一つ選び、品質の確保を書く形でした。どちらも、覚えた文章を写すのではなく、条件を読んで、自分の経験を根拠に組み立てます。",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #9A6B1E と濃色 #744F12の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経験記述は条件を読む』。 図に入れる文字: 『示される工事を読み取る』 『提案や作業内容と理由』 『書けない内容の但し書き』 『1級は考え、2級は経験』。 この場面の説明（文字にしない）: 第二次の最初の関門が経験記述です。令和8年度の1級は、問題用紙に工事の概要が示され、現場作業の軽減策を提案する形でした。2級は、新築、解体、改修の工事から一つ選び、品質の確保を書く形でした。1級は示された立場で自分の考えを、2級は自分の経験を踏まえて書きます。どちらも、覚えた文章を写すだけでは条件に合いません。 前回の不合格の理由を直す: 矢印: 『示される工事を読み取る』『提案や作業内容と理由』『書けない内容の但し書き』の3つの丸を矢印でつないでいるが、語りにこの順序は無く、指示にも矢印は無い。無い手順・因果を作る。見出しと図の文字は指示どおりで誤字は無い",
             "references": [
               {
                 "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
@@ -554,26 +554,26 @@
               }
             ],
             "output": {
-              "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-keiken.10a4ca9c.png",
-              "sha256": "10a4ca9c70131f490d4769bb0a492760aae1592044147909bcd99a269cbbc470"
+              "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-keiken.8b549eaa.png",
+              "sha256": "8b549eaa7a574f1ecd34b137962d3c9a6a75d6994cd4e5f8730d63a8e6dacc71"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
-            "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/keiken-diagram.01087c2b.png",
-            "sha256": "01087c2bb7c32f87d8efd470a9a2853cc7d4bff6bd5e6f2f1392457c128388e6",
+            "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/keiken-diagram.474f72c2.png",
+            "sha256": "474f72c212c4d3083d2777159aec92cbc1cf89c6e5d892a48d98740f8f155515",
             "width": 1920,
             "height": 1080
           },
           "normalization": {
             "mode": "full-frame-v1",
-            "sourceSha256": "10a4ca9c70131f490d4769bb0a492760aae1592044147909bcd99a269cbbc470"
+            "sourceSha256": "8b549eaa7a574f1ecd34b137962d3c9a6a75d6994cd4e5f8730d63a8e6dacc71"
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "見出しと4つの文字列が指示どおりで、3つの読み取りから経験を根拠にする形が語りと合う",
+            "reason": "見出し・3つの円・下段の文字を指示と1字ずつ照合して一致。余分な文字・矢印・強調の偏り・端の切れは無く、3点の並列と1級・2級の対比が語りと合う",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -594,7 +594,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-pass.735c22f8.png",
               "sha256": "735c22f87991d61a2319428bfae2b2ac076b410c92058caef17a35e7bb0d63f0"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/pass-diagram.0d8e69b0.png",
@@ -608,7 +608,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の5行の文字と割合が指示どおりで、切れや崩れた字は無い",
             "userReview": "pending",
@@ -631,7 +631,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-rate.e1f7dcf1.png",
               "sha256": "e1f7dcf184832b6e8e6b0ba3c2b7871f06722d377916cb7d6b36c19f9c4b3491"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/rate-diagram.76e4f0bc.png",
@@ -645,7 +645,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の4行の区分と合格率が指示と一字ずつ一致する",
             "userReview": "pending",
@@ -668,7 +668,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-dates-1.b309ca90.png",
               "sha256": "b309ca90472cb645a6901120724c7baeb66596fc284334f74d20cfcfcb4cf9df"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/dates-1-diagram.dfa39cff.png",
@@ -682,7 +682,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "1級の日程表5行の日付が指示と一字ずつ一致する",
             "userReview": "pending",
@@ -705,7 +705,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-dates-2.691b2559.png",
               "sha256": "691b25595056c40d5c6e2f4352fbdbf8adabdf5c33070ab433bd22aaf7b278bc"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/dates-2-diagram.591313f7.png",
@@ -719,9 +719,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "2級の日程表5行の日付が指示と一字ずつ一致する",
+            "reason": "見出しと5行10欄の項目・日付を指示と1字ずつ照合して一致。罫線の表で行を矢印で結ばず、文字の崩れや端の切れも無い",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -742,7 +742,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-fee.08625123.png",
               "sha256": "08625123b0bd4f13495bddca3d6bf535ff147f920fdfcf586345a57b8ff511a1"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/fee-diagram.496d4945.png",
@@ -756,7 +756,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "手数料表4行の区分と金額が指示と一字ずつ一致する",
             "userReview": "pending",
@@ -779,7 +779,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-flow.3ea8f930.png",
               "sha256": "3ea8f93048576dbb4d04c60aa509718cd4fc8877fc81a8b13afb5c7ba426c049"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/flow-diagram.1b2e98d6.png",
@@ -793,7 +793,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "5段階の文字が指示どおりで、矢印の順序は語りの流れと合う",
             "userReview": "pending",
@@ -816,7 +816,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-order.522c7f84.png",
               "sha256": "522c7f841184111792201d70209b658270051cbd246e56c5b7e7f53f3314c947"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/order-diagram.d378a7f3.png",
@@ -830,7 +830,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "番号つき4段階の文字が指示どおりで、矢印の順序はまとめの語りと合う",
             "userReview": "pending",
@@ -853,7 +853,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-niji-practice.4a86667b.png",
               "sha256": "4a86667bb05d6fedd5952ce454cfc85ee74b39193df3bc51e7a05450e2a9792d"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/niji-practice-diagram.ce1574df.png",
@@ -867,7 +867,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4つの文字列が指示どおりで、絵と矛盾する印や矢印は無い",
             "userReview": "pending",
@@ -890,7 +890,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-timeline.a30e4d16.png",
               "sha256": "a30e4d16a241ed102d58c746b151c78c5ec05d1cc7cdf311855cf904de74d3f4"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/timeline-diagram.c83973f4.png",
@@ -904,7 +904,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと4行の項目・値を指示の文字と1字ずつ照合し誤字・余分な文字なし。対応の並びも語りと一致し、矢印・強調の偏り・端の切れもない",
             "userReview": "pending",
@@ -927,7 +927,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-summary.c8226fa4.png",
               "sha256": "c8226fa438e5c2a2dd6c560897c3d9450aea6ccc08895f4aca95cba1ece026db"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/summary-diagram.de9f9dde.png",
@@ -941,9 +941,9 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
-            "reason": "5つの文字列が指示と一字ずつ一致し、確認から記述への矢印は語りの順序どおりで、上の余白は狭いが文字の切れは無い",
+            "reason": "見出しと4組の文字(年齢・経験、60%以上、2月と7月、確認→過去問→記録→記述)が指示どおりで誤字なし。矢印は語りの勉強順に一致し、図の崩れや文字の欠けは無い",
             "userReview": "pending",
             "continuousListening": "not-performed"
           }
@@ -964,7 +964,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-next.27ed0da5.png",
               "sha256": "27ed0da5382638f4a547c2873d916757dcb150c04e93ae02475760ccc4463c9f"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/next-diagram.bdfd8e6f.png",
@@ -978,7 +978,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "表の3行の文字が指示どおりで、矢印や崩れた字は無い",
             "userReview": "pending",
@@ -1001,7 +1001,7 @@
               "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/factory/raw-cta.926c0638.png",
               "sha256": "926c0638ff8606c755e22d618554c8243c852800a032d3d2a748282eadc455ac"
             },
-            "generatedAt": "2026-12-29T03:38:27.427Z"
+            "generatedAt": "2026-12-29T03:51:31.800Z"
           },
           "output": {
             "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/cta-diagram.a4f5f183.png",
@@ -1015,7 +1015,7 @@
           },
           "review": {
             "status": "ai-reviewed",
-            "checkedAt": "2026-12-29T03:38:27.427Z",
+            "checkedAt": "2026-12-29T03:51:31.800Z",
             "by": "ai-image-fidelity-auditor",
             "reason": "見出しと2つの文字列が指示と一字ずつ一致し、並列の案内は矢印でつながれず、切れや崩れは無い",
             "userReview": "pending",

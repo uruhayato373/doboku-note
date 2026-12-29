@@ -5570,11 +5570,11 @@
       }
     },
     "building-construction-1/bc-shiken-zentaizou/youtube.longform": {
-      "videoSha256": "54afa2e423ab03ce5f8d524f890d1d30155f43c064568632ef8b87d704e16238",
-      "at": "2026-12-29T03:44:33.670Z",
-      "similarity": 0.965,
-      "sceneSimilarityMin": 0.905,
-      "sceneSimilarityMinScene": 13,
+      "videoSha256": "cdf7aae004c225b085952cdd5cd2d01ca20141b4e3a861b9c2e9d1efd521dcd1",
+      "at": "2026-12-29T03:53:33.784Z",
+      "similarity": 0.959,
+      "sceneSimilarityMin": 0.859,
+      "sceneSimilarityMinScene": 15,
       "sceneCount": 27,
       "tokenMisreads": [
         {
@@ -5586,6 +5586,16 @@
           "scene": 12,
           "token": "3",
           "expected": "サン"
+        },
+        {
+          "scene": 15,
+          "token": "8年",
+          "expected": "ハチネン"
+        },
+        {
+          "scene": 15,
+          "token": "1級",
+          "expected": "イッキュウ"
         },
         {
           "scene": 17,
@@ -5618,16 +5628,16 @@
           "expected": "ニキュウ"
         },
         {
-          "scene": 20,
-          "token": "1級",
-          "expected": "イッキュウ"
+          "scene": 24,
+          "token": "2月",
+          "expected": "ニガツ"
         }
       ],
       "maxVolumeDb": -1.4,
-      "durationGapSec": 0.1,
+      "durationGapSec": 0,
       "chars": {
-        "expected": 3742,
-        "heard": 3594
+        "expected": 3767,
+        "heard": 3572
       }
     }
   }
