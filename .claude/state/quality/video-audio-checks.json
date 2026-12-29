@@ -2916,11 +2916,11 @@
       }
     },
     "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
-      "videoSha256": "dda9b4cdae35205b79980a2e9bf30c66c7984d73e0f0b9ee36a618dd87ad2a04",
-      "at": "2026-12-28T08:23:40.530Z",
+      "videoSha256": "e85123023b06436ccbe7437f429d5360a0a6098c9b4bd8764f69f8ca77f40fc1",
+      "at": "2026-12-29T01:02:42.662Z",
       "similarity": 0.948,
-      "sceneSimilarityMin": 0.657,
-      "sceneSimilarityMinScene": 88,
+      "sceneSimilarityMin": 0.654,
+      "sceneSimilarityMinScene": 87,
       "sceneCount": 90,
       "tokenMisreads": [
         {
@@ -2950,23 +2950,8 @@
         },
         {
           "scene": 18,
-          "token": "0.55",
-          "expected": "レエテンゴオゴオ"
-        },
-        {
-          "scene": 18,
           "token": "55",
           "expected": "ゴジュウゴ"
-        },
-        {
-          "scene": 18,
-          "token": "165",
-          "expected": "ヒャクロクジュウゴ"
-        },
-        {
-          "scene": 18,
-          "token": "300",
-          "expected": "サンビャク"
         },
         {
           "scene": 18,
@@ -2992,11 +2977,6 @@
           "scene": 29,
           "token": "1立",
           "expected": "イチダテ"
-        },
-        {
-          "scene": 29,
-          "token": "3150",
-          "expected": "サンゼンヒャクゴジュウ"
         },
         {
           "scene": 31,
@@ -3049,19 +3029,14 @@
           "expected": "センキュウジュウナナキログラム"
         },
         {
-          "scene": 49,
-          "token": "2倍",
-          "expected": "ニバイ"
+          "scene": 51,
+          "token": "465",
+          "expected": "ヨンヒャクロクジュウゴ"
         },
         {
           "scene": 51,
           "token": "1立",
           "expected": "イチダテ"
-        },
-        {
-          "scene": 52,
-          "token": "1097",
-          "expected": "センキュウジュウナナ"
         },
         {
           "scene": 52,
@@ -3087,6 +3062,11 @@
           "scene": 59,
           "token": "1102キログラム",
           "expected": "センヒャクニキログラム"
+        },
+        {
+          "scene": 60,
+          "token": "5",
+          "expected": "ゴ"
         },
         {
           "scene": 62,
@@ -3139,6 +3119,11 @@
           "expected": "ロクジュウイチパアセント"
         },
         {
+          "scene": 71,
+          "token": "55パーセント",
+          "expected": "ゴジュウゴパアセント"
+        },
+        {
           "scene": 72,
           "token": "1102.6",
           "expected": "センヒャクニイテンロク"
@@ -3165,18 +3150,8 @@
         },
         {
           "scene": 82,
-          "token": "0.45",
-          "expected": "レエテンヨンゴオ"
-        },
-        {
-          "scene": 82,
           "token": "0.55",
           "expected": "レエテンゴオゴオ"
-        },
-        {
-          "scene": 85,
-          "token": "0.04",
-          "expected": "レエテンゼロヨン"
         },
         {
           "scene": 85,
@@ -3210,10 +3185,10 @@
         }
       ],
       "maxVolumeDb": -1.3,
-      "durationGapSec": 0.1,
+      "durationGapSec": 0,
       "chars": {
-        "expected": 9760,
-        "heard": 9306
+        "expected": 9777,
+        "heard": 9273
       }
     },
     "concrete-diagnostician/cd-hibiware-mitame/youtube.longform": {
