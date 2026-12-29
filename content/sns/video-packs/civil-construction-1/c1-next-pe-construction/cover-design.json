@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/cover-pop.ee3726a3.png",
+        "sha256": "ee3726a318df316373cb6257c5219b9f534b3fd86aba54fc4e340457a0b0adcc",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "abc13ab982181f381be475f9805c5840aeb1c21ef06ed6be57bc0f9c338435eb"
+      }
     }
   }
 }

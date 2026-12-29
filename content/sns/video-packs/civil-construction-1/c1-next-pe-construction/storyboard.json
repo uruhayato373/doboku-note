@@ -917,13 +917,22 @@
       "narration": "三つ目。1枚を約20分で書いてみて、時間と字数を計ります。字数は上限の9割前後を目安にします。書き切れるかどうかは、書いてみないと分かりません。",
       "caption": "確認3　一枚を計って書く",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "確認3",
-        "items": [
-          "1枚を約20分で書く",
-          "字数は上限の9割前後",
-          "時間と字数を計る"
-        ]
+        "sheetTitle": "1枚を計って書く",
+        "rows": [
+          {
+            "label": "時間",
+            "value": "約20分"
+          },
+          {
+            "label": "字数",
+            "value": "上限の9割前後"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
     },
@@ -1027,5 +1036,12 @@
       },
       "sourceRef": "content/site/civil-construction-1/guide-vs-pe/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
+    "layout": "diagram-led"
+  }
 }

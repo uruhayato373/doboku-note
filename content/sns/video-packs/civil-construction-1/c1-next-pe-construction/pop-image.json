@@ -1,0 +1,1733 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1E73C8 と濃色 #155293、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『1級の次の』『技術士』『同じ記述でも別』を大きく配置。上部の黄色帯に小さく『総監・元発注者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-cover.c205a502.png",
+          "sha256": "c205a50208b50f799ea78e568e73645d26d872bf46673fc816892b338c47a5db"
+        },
+        "generatedAt": "2026-12-29T01:31:42.508Z"
+      },
+      "copy": {
+        "exam": "civil-construction-1",
+        "headline": [
+          "1級の次の",
+          "技術士",
+          "同じ記述でも別"
+        ],
+        "authority": "総監・元発注者"
+      },
+      "output": {
+        "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/cover-pop.ee3726a3.png",
+        "sha256": "ee3726a318df316373cb6257c5219b9f534b3fd86aba54fc4e340457a0b0adcc",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "c205a50208b50f799ea78e568e73645d26d872bf46673fc816892b338c47a5db"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T01:31:42.508Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指定の4つの文字列とヘルメットのdoboku-noteが正確で、先生の顔・眼鏡・ひげ・服装・手指に破綻なし",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "814f6a2ce32312751dfdd1a80fb0dc25e22e0d4109538ba6f75aba5ac78e3402",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今日の答え』。 図に入れる文字: 『書く中身：事実から判断の理由へ』 『答える相手：自分の工事から設問の問いへ』 『骨格と点の取り方も別』。 この場面の説明（文字にしない）: 先に答えです。一つ目、書く中身が違う。事実から、判断の理由へ。二つ目、答える相手が違う。自分の工事から、設問が示す問題へ。三つ目、骨格と点の取り方が違う。この三つです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-answer.6984adb4.png",
+              "sha256": "6984adb42bea8c5e4b3b06b8d5a8840fea160e11d0984c7e079173742906b546"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/answer-diagram.83c3598c.png",
+            "sha256": "83c3598c21c352203d2521f24e37adfce8a9eb3d7e89226f6391a2b7a5fe1cea",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6984adb42bea8c5e4b3b06b8d5a8840fea160e11d0984c7e079173742906b546"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の文字が指示どおりで、行ごとの変化を示すアイコンが語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "stance",
+          "inputSha256": "9406f5ced37f32a2e95f70cc893a4f150475900b1f75eb0782a97ab336116893",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の見方』。 左の列の見出し『しないこと』、右の列の見出し『すること』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『実績』 左『語る』 右『語らない』、2行目 項目『数字』 左『推測で出す』 右『記事と公式の値』、3行目 項目『合格』 左『保証する』 右『保証しない』。 この場面の説明（文字にしない）: 見方を先に言います。語るのは、サイトの記事の整理を動画向けに組み直した内容です。受験や合格の実績は語りません。合格も保証せず、数字は記事と公式の公表値だけを使います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-stance.e7179853.png",
+              "sha256": "e7179853017a9f8c19d92268ed651bde87c8ba4d67e2f37d1b2a0d8f37e3342e"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/stance-diagram.ad2c0bfa.png",
+            "sha256": "ad2c0bfad13ba7a3e47618f5e10b5f3cbd0115e55ac3caa649a380b6a246b1ee",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e7179853017a9f8c19d92268ed651bde87c8ba4d67e2f37d1b2a0d8f37e3342e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行2列の項目と値が指示どおりの対応で並び、表の崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "scope",
+          "inputSha256": "fa68ec5a8d2aa5600a6a31cd790dbabfab8ebaf9c2cea0f824529fa0f067ae6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の範囲』。 図に入れる文字: 『扱う：記述の性質の違い』 『扱う：受ける前の確認』 『扱わない：資格を取る順序』。 この場面の説明（文字にしない）: 取る順序や、次にどの資格を選ぶかは、別の動画で扱っています。この動画は、記述の性質の違いだけに絞ります。受ける前に確かめることも、最後に三つにまとめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-scope.2029f7fe.png",
+              "sha256": "2029f7fe43c98e0fa5bab48a5561ec3fc3b0cfd2494a8dd1d056fb3c0906874b"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/scope-diagram.383c419e.png",
+            "sha256": "383c419e55ffbce92a17e30d9525efc83c56414b0da4ffdc532d9bc9f518ac25",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2029f7fe43c98e0fa5bab48a5561ec3fc3b0cfd2494a8dd1d056fb3c0906874b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "扱う2件と扱わない1件の区分と文字が語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m1-title",
+          "inputSha256": "0464261deb6cd0a1a8e191561c2ae552b7920ed9f10d45d6982fbb9d4280aa8a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『思い込み1』。 図に入れる文字: 『経験記述に慣れた』 『同じ要領で書ける』 『現場経験があれば足りる』。 この場面の説明（文字にしない）: 一つ目の思い込み。1級の経験記述を書き慣れたから、技術士の記述式も同じ要領で書ける。現場の経験があれば足りる、という考えです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m1-title.b9f5eaf5.png",
+              "sha256": "b9f5eaf5b18dabc2284e271f6c174cc3ee1f3dc57c84617cae1658e9fffbc83a"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m1-title-diagram.b95019ea.png",
+            "sha256": "b95019eaf73ff75f8ad9f49a3bdde3d510f0ee3243b79973ced57c85990c5a65",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b9f5eaf5b18dabc2284e271f6c174cc3ee1f3dc57c84617cae1658e9fffbc83a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、慣れと現場経験から同じ要領で書けるという思い込みの流れが語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "law",
+          "inputSha256": "1e830b0d4e54cf68dc6c0426fa59d5b4d608701c385b85cfc130c48fbd3a471a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの資格の根拠』。 左の列の見出し『1級土木施工管理技士』、右の列の見出し『技術士』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『根拠法』 左『建設業法』 右『技術士法』、2行目 項目『役割の中心』 左『配置技術者』 右『高度専門技術者』、3行目 項目『記述の中心』 左『施工経験』 右『課題と解決策』。 この場面の説明（文字にしない）: まず前提です。記事によると、施工管理技士は建設業法が定める配置技術者の資格、技術士は技術士法が定める高度専門技術者の称号です。試験で問う能力も、別の方向を向いています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-law.a0089b76.png",
+              "sha256": "a0089b7692cb7a16a80a9c561d348f475ec0e553eea417f7f5b0cdf928dd1940"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/law-diagram.5f798e70.png",
+            "sha256": "5f798e703fcf9ec1f45cbbfd71c7e93a5a50cdd8a8c460ea0f46aea5cd620b4d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a0089b7692cb7a16a80a9c561d348f475ec0e553eea417f7f5b0cdf928dd1940"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "根拠法・役割・記述の中心の対応が語りと一致し、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c1-kind",
+          "inputSha256": "cb1049c2d4cd604e8f09d9ae4f91d2e9bee115fa77ae21763050705ca8aa1166",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1級の第二次検定の記述』。 図に入れる文字: 『実際の施工経験に基づく』 『品質・安全・工程の論述』 『現場の判断と管理手法の実践』。 この場面の説明（文字にしない）: 1級の第二次検定の記述は、実際の施工経験に基づく品質、安全、工程の論述が中心です。現場での判断力と、管理手法の実践が見られると、記事は整理しています。 前回の不合格の理由を直す: 本文(矢印): 施工経験に基づく、品質・安全・工程の論述、現場の判断と管理手法という順番の無い並列の説明を矢印でつなぎ、語りに無い順序を作っている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-c1-kind.fc705277.png",
+              "sha256": "fc705277e992343e8a64c7370600dfc9c2bf3adf90a2535fa600c5340a27d961"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/c1-kind-diagram.59f4d16c.png",
+            "sha256": "59f4d16c529c56ae741a53628d4cbe18760b4eec3ace6505629079cb5e3f5346",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fc705277e992343e8a64c7370600dfc9c2bf3adf90a2535fa600c5340a27d961"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つのラベルは指示どおりで誤字なし。クレーン・書類・図面の絵に破綻はなく、下部の字幕域も空いている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pe-kind",
+          "inputSha256": "c5bea39387e9f7b7c392fae3a06753a250dbe50f77b86ce818e6f33ebd865245",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技術士（建設部門）の記述』。 図に入れる文字: 『課題の分析』 『解決策の提案』 『リスクへの対応』。 この場面の説明（文字にしない）: 技術士の建設部門は、技術的な課題の分析、解決策の提案、リスクへの対応を、論理的に記述する形式です。記事は、問われる論理の深さと抽象度が違うと整理しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-pe-kind.956921e2.png",
+              "sha256": "956921e28d0ed913f2430f799708804f271319eedbc195d616b81b2821589de9"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/pe-kind-diagram.4d2f4034.png",
+            "sha256": "4d2f4034e7e961f19e06d2d15b2bde084ad7cf3e1f5caf8c9af8bc3e21094aaf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "956921e28d0ed913f2430f799708804f271319eedbc195d616b81b2821589de9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目の文字が正確で、課題から解決策、リスク対応への論理の順が記事の整理と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "fact-vs-why",
+          "inputSha256": "92fe2372cc8fae163ca77182a06dba8720da12be171210a4af4429960328d9c3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『書く中心の違い』。 左の列の見出し『1級で慣れた形』、右の列の見出し『技術士で求められる形』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『書く中心』 左『何をやったか』 右『なぜその判断か』、2行目 項目『触れること』 左『実施した処置』 右『トレードオフと代替案』。 この場面の説明（文字にしない）: 1級の記述に慣れていると、何をやったか、という事実の記述になりがちだと、記事は注意しています。技術士では、なぜその判断をしたか、何がトレードオフだったか、代替案をなぜ採らなかったかを書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-fact-vs-why.ddba5fc1.png",
+              "sha256": "ddba5fc103110f0d560631399310454eeedf460dc126b5d7836711ca31909450"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/fact-vs-why-diagram.8ff5af51.png",
+            "sha256": "8ff5af51443c887cb8db28fd7a580172cb4307c9d3765b0a4c6c67841af9560e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ddba5fc103110f0d560631399310454eeedf460dc126b5d7836711ca31909450"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2行2列の対応と文字が指示どおりで、強調の偏りなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "ex-fact",
+          "inputSha256": "b95a6595cc8786d95374e3ed7224733b71f858c02a24b2777067bb6a696c6c5d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：排水対策』。 図の表題『事実だけの書き方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『書いた文』 『側溝を増設した』、2行目 『理由』 『書いていない』、3行目 『比べた案』 『書いていない』。 この場面の説明（文字にしない）: 架空の短い例で見ます。大雨のあとに路面へ水が出る場所の、排水対策を書くとします。事実だけで書くと、側溝を増設した、で終わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-ex-fact.d0fb499b.png",
+              "sha256": "d0fb499bed8fae23583737cd948817dbd4c0305eab831134b15e7538297744e9"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/ex-fact-diagram.23aab371.png",
+            "sha256": "23aab371a57dc753b822c7ac381c92cdcdcc2d9c8c756bc179ba7dc2ff1ba417",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d0fb499bed8fae23583737cd948817dbd4c0305eab831134b15e7538297744e9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と3行の項目・値が指示どおりで、架空の例である旨も見出しにある",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "ex-judge",
+          "inputSha256": "6710faaa59b1127eaf5b9644dda9a8adf567dc0fe609bd3e418f357f91c7b094",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：排水対策』。 図の表題『判断まで書いた形』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『比べた案』 『増設と地下排水の追加』、2行目 『選んだ理由』 『用地と維持管理』、3行目 『残るリスク』 『堆積。点検で補う』。 この場面の説明（文字にしない）: 判断まで書くと、側溝の増設と地下排水の追加を比べ、用地と維持管理の面から増設を選んだ。堆積で能力が落ちるリスクは、点検で補う。こう変わります。これは本動画の独自の例です。 前回の不合格の理由を直す: 文字: 指示にある図の表題「判断まで書いた形」が画像に無く、前の場面の事実だけの書き方との対比が図から分からない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-ex-judge.12d747ee.png",
+              "sha256": "12d747eefa0a720c16a4158446213762540638f3a65386be16ce9be2d0c72c08"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/ex-judge-diagram.25e3ab4b.png",
+            "sha256": "25e3ab4b366e0dec84a728081acbcd4a4acb7fd34867ac603dcf6705b3b705e3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "12d747eefa0a720c16a4158446213762540638f3a65386be16ce9be2d0c72c08"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "架空の例の見出し、表題、3行の項目と値は指示の文字と一字ずつ一致し、対応もずれていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "material",
+          "inputSha256": "e96fc90e2238519eeb7880c630fa1389350e9205623f296e2273ad167c6a1e24",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『事実を材料にする』。 図に入れる文字: 『事実』 『根拠』 『判断の理由』。 この場面の説明（文字にしない）: 事実が要らないという意味ではありません。施工経験は、判断の根拠として並べ直す材料になります。記事も、経験した事実を、技術的な判断の根拠として再構成する準備が必要と述べています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-material.890d70eb.png",
+              "sha256": "890d70eb15222079ead7ef46286c1e582845fd64906fb745d1fe4d00133297e1"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/material-diagram.eb035815.png",
+            "sha256": "eb0358150bcfb26a8cb73c585ac2463471793df021e54db241a1ab723b7f3335",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "890d70eb15222079ead7ef46286c1e582845fd64906fb745d1fe4d00133297e1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "事実・根拠・判断の理由の順が語りの並べ直しと合い、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m1-fix",
+          "inputSha256": "14f2afe639d66f485a99786a51f37676560426c5a056bbdb1d231ad21e2cf3b2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『一つ目の見直し』。 図に入れる文字: 『事実の横に「なぜ」を置く』 『事実だけの文を探す』 『比べた案を一つ足す』。 この場面の説明（文字にしない）: 一つ目のまとめです。書いた事実の横に、なぜ、を置けるか確かめます。事実だけの文が並んでいたら、そこが技術士の記述では足りない所です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m1-fix.1fa48360.png",
+              "sha256": "1fa48360f7b40c3b9c757d8b5647133c005ed21fffe863568fc4d789089383d8"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m1-fix-diagram.dec3ebca.png",
+            "sha256": "dec3ebca228dd229b8a14237c17524e24f783843e312c8bb62d8ce23441414cf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1fa48360f7b40c3b9c757d8b5647133c005ed21fffe863568fc4d789089383d8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの見直し項目の文字が正確で、並列項目を矢印でつないでいない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m2-title",
+          "inputSha256": "b58970ee2adc1b3c9a277f9268950a7e1ce61525bd00a0de0753174737ce3bc1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『思い込み2』。 図に入れる文字: 『自分の工事を詳しく書く』 『現場が主役』 『1級と同じ答え方』。 この場面の説明（文字にしない）: 二つ目の思い込み。技術士の記述式も、自分が経験した工事を詳しく書けば評価される。1級と同じで、自分の現場が主役だ、という考えです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m2-title.64d3787d.png",
+              "sha256": "64d3787d719eb36491d1125046558729fe7d11d97707112656a9ff8b2eb114d0"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m2-title-diagram.97c00be2.png",
+            "sha256": "97c00be2cbea8f747e1690fec2b70ff7cb90e8f1572a0accb82920b74e9055e4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "64d3787d719eb36491d1125046558729fe7d11d97707112656a9ff8b2eb114d0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、現場を主役に詳しく書くという思い込みを表し、重機の構造に破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "own",
+          "inputSha256": "3df21a6ea9adfa72b8663ee273ba6eb3ba6700e985fe241ca0d7690da1a9f194",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1級の経験記述』。 図に入れる文字: 『自分が経験した工事を選ぶ』 『工事概要と立場を書く』 『経験していなければ失格』。 この場面の説明（文字にしない）: 1級の経験記述は、自分が経験した工事を選び、工事概要と立場を書きます。経験した工事でないと判明した場合は失格、という注意が問題に付きます。主役は自分の工事です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-own.ced0bef5.png",
+              "sha256": "ced0bef57f453ddd26b6dc783e877811076cb6a94ae05c7db99aea8110b14ab2"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/own-diagram.3dd93883.png",
+            "sha256": "3dd938838dbc2e19833c5c5a7224a5aee8302be75a78536a8d7ef7b8593f6ac0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ced0bef57f453ddd26b6dc783e877811076cb6a94ae05c7db99aea8110b14ab2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、工事を選んで概要と立場を書く順と失格の注意が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "setsumon",
+          "inputSha256": "6b40c3dbb159a1111f28435b5c9ea023de8ecaf8429de3b3e76a526236f2531d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技術士の設問の例』。 図に入れる文字: 『小問1』 『小問2』 『小問3』。 この場面の説明（文字にしない）: 技術士の設問は、課題を三つ挙げよ、最も重要なものを選んで解決策を示せ、新たに生じるリスクと対策を述べよ、のように、複数の小問が連なります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-setsumon.bded71ef.png",
+              "sha256": "bded71ef275e5c008cdc51538f11bc78d9e78f51330b2290f0ff6817dec9a436"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/setsumon-diagram.a196d849.png",
+            "sha256": "a196d849c23d0a839f5ead3c689acc94f850618b63566bf87c06bf3d9360ca45",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bded71ef275e5c008cdc51538f11bc78d9e78f51330b2290f0ff6817dec9a436"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "小問1から3が順に連なり、語りの課題・解決策・新たなリスクと合う。端切れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "kinds",
+          "inputSha256": "d07c4ef0d8925ec22f358cdb3a1c51612048e589749b8452434ee07ec3fe5523",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答案の枚数』。 図の表題『建設部門の記述式』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須I』 『3枚（約1,800字）』、2行目 『選択II-1』 『1枚（約600字）』、3行目 『選択II-2』 『2枚（約1,200字）』、4行目 『選択III』 『3枚（約1,800字）』。 この場面の説明（文字にしない）: 建設部門の記述式は、科目ごとに答案の枚数が違います。必須科目1は3枚で約1,800字、選択のII-1は1枚、II-2は2枚、IIIは3枚です。1枚は約600字です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-kinds.93d9d06a.png",
+              "sha256": "93d9d06ac4584a21900d5958d6069f10a24dcfd198c424d3564be338ea6c487b"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/kinds-diagram.b3281a8e.png",
+            "sha256": "b3281a8e9755bbb7dbe87870ecdd5e6a93662bbc7e2c0b8a541e69266556c2c2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "93d9d06ac4584a21900d5958d6069f10a24dcfd198c424d3564be338ea6c487b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と4科目の枚数・字数が指示どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "topic-given",
+          "inputSha256": "fae38c5191d73f4a48f5b4e44bc48dc1aedea6bc167c520fef84930d25a17c67",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答える相手』。 左の列の見出し『1級の経験記述』、右の列の見出し『技術士の記述式』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『主役』 左『自分の工事』 右『設問の問い』、2行目 項目『経験の役割』 左『書く中身そのもの』 右『解決策を具体にする材料』。 この場面の説明（文字にしない）: つまり、答える相手は自分の工事ではなく、設問が示す問題です。施工の経験は、解決策を具体にするための材料として使います。主役は設問の問いです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-topic-given.5cb16737.png",
+              "sha256": "5cb16737c1f6e415f7df19d2465830f3797f24e38b5e0f52b03a50c5d687181d"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/topic-given-diagram.83f03c8d.png",
+            "sha256": "83f03c8d0dcce35aa654408bb2cfac25ee30828b785f8c3a3368558e5ceaf66d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5cb16737c1f6e415f7df19d2465830f3797f24e38b5e0f52b03a50c5d687181d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2行2列の対応と文字が指示どおりで、語りの主役の説明と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "viewpoint",
+          "inputSha256": "1a8b4debdfbf3e1a141a8a7b57f3fd34af1406d445c850d28bef30ec11c30e0e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『課題の扱い』。 左の列の見出し『1級の経験記述』、右の列の見出し『技術士の記述式』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『課題の数』 左『一つに絞る』 右『観点を立てて複数』、2行目 項目『選び方』 左『現場に固有の危険や条件』 右『重複のない観点から選ぶ』。 この場面の説明（文字にしない）: 課題の扱い方も違います。1級の記事は、課題を一つに絞って深く書くよう勧めています。技術士では、安全、品質、コスト、工期、環境などの観点を立て、重複のない課題を複数選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-viewpoint.1588ba58.png",
+              "sha256": "1588ba58e7cced1372ee2b3e52615287d8d5020a06486b61dc697e9caccf2dac"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/viewpoint-diagram.07bfd320.png",
+            "sha256": "07bfd320d33350036fda53af5ccc4f4252cff9921a4d8ff8cd724e857c4721c9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1588ba58e7cced1372ee2b3e52615287d8d5020a06486b61dc697e9caccf2dac"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2行2列の対応と文字が指示どおりで語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "decompose",
+          "inputSha256": "7c6889cfa22ab3fb9fc06e127fed9f50e379f29bf5b4edb75923467d61024f36",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『設問を問いに分ける』。 図に入れる文字: 『分ける』 『対応させる』 『条件を残す』。 この場面の説明（文字にしない）: 技術士の記述式で多い失点は、知識不足より、問いの取りこぼしだと記事は述べています。書く前に設問を小問に分け、見出しと一対一にします。1級の設問は欄が決まっているので、この癖は付きにくい。これは本動画の見立てです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-decompose.94def31d.png",
+              "sha256": "94def31dd0bf7257782fd6904c1792247293ad0970f6decfc0aa6bad5107a913"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/decompose-diagram.0e7ec620.png",
+            "sha256": "0e7ec6207517e795c962cfe43b06aa2fb7f529e6133ffe659fcc47e48b632153",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "94def31dd0bf7257782fd6904c1792247293ad0970f6decfc0aa6bad5107a913"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、分割、対応付け、条件の書き残しという手順の図に破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m2-fix",
+          "inputSha256": "4394336cea828a30ec3b6ea38d3ff63765cd31e23cf6c74c122b21772c42f8ad",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つ目の見直し』。 図に入れる文字: 『主役は設問の問い』 『経験は材料として選ぶ』 『観点を立てて課題を選ぶ』。 この場面の説明（文字にしない）: 二つ目のまとめです。主役を自分の工事から、設問の問いへ移します。経験は、問いに答えるための材料として、あとから選びます。 前回の不合格の理由を直す: 本文: 漏斗が3つの図形を1つに絞る形で、観点を立てて課題を複数選ぶという動画の説明と個数が矛盾する。複数の課題が出る図にする",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m2-fix.1717e016.png",
+              "sha256": "1717e01625bd6f7d657027d269e5c5842638ceb56af0fc00ceb520205a8e05f9"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m2-fix-diagram.0e206bea.png",
+            "sha256": "0e206bead9c8eb321f2e99a3c1081cab22867ca101981e3446ef85052e80b93e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1717e01625bd6f7d657027d269e5c5842638ceb56af0fc00ceb520205a8e05f9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つのラベルは指示どおり。経験は材料として問いの側へ入る矢印で、語りと矛盾せず、端の切れもない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m3-title",
+          "inputSha256": "70c68f24ea3033b91e7d7ee04b614aad1042e89c0aa5a1bbeb31b78c638acb30",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『思い込み3』。 図に入れる文字: 『四つの欄を使い回す』 『骨格は同じはず』 『形さえ合えば書ける』。 この場面の説明（文字にしない）: 三つ目の思い込み。課題、検討、処置、評価という経験記述の骨格を、そのまま使い回せば、技術士の答案も組み立てられる、という考えです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m3-title.e1453691.png",
+              "sha256": "e1453691e1cde8010f89d3816ad5857a0c789f35ba2a25a24f827638f6da187b"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m3-title-diagram.fe189651.png",
+            "sha256": "fe18965198e27162685f3a3178d841f5933a974e78222e6bb626c94dc4313a0a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e1453691e1cde8010f89d3816ad5857a0c789f35ba2a25a24f827638f6da187b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、四つの欄の同じ形を使い回す思い込みを表す",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "four",
+          "inputSha256": "6d3da4860ddf260ba0d9e361dc0ee2964a0ca87b37bdf860d56dfb004393004f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1級の経験記述の骨格』。 図に入れる文字: 『課題』 『検討』 『処置』 『評価』。 この場面の説明（文字にしない）: 1級の骨格は、現場状況と技術的課題、検討した項目、対応処置、評価の流れです。一つの現場の中で、課題から評価まで一本の線でつなぎます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-four.e3d100b1.png",
+              "sha256": "e3d100b1cc7100874e8e0791e6ad9de6385973a87084937d4a86b2721048662a"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/four-diagram.c614c9e6.png",
+            "sha256": "c614c9e6f5f90168d0273b521973f1febe82da7c57b8f59351e34bd46108ece2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3d100b1cc7100874e8e0791e6ad9de6385973a87084937d4a86b2721048662a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "課題・検討・処置・評価の4段が順につながり語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "skeleton",
+          "inputSha256": "28b91d9b5de6d9d4aa8f5723f38f1957570ac0ad68961e36d93afa8e8c695f79",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技術士の記述式の骨格』。 図に入れる文字: 『背景』 『課題』 『解決策』 『効果とリスク』。 この場面の説明（文字にしない）: 技術士の骨格は、現状と背景、課題、解決策、効果とリスクです。記事は、設問の種別を問わず、この論理の連鎖で各ブロックを組み立てると一貫すると整理しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-skeleton.ca1c5936.png",
+              "sha256": "ca1c5936734217afe2ca040f28029e60de7bb18d1d1cf705ae48c426cbb523f5"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/skeleton-diagram.08df04e0.png",
+            "sha256": "08df04e05b87ac772dc16c74f7fd349b56e35e8cd5296333ba695c0e4b836839",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ca1c5936734217afe2ca040f28029e60de7bb18d1d1cf705ae48c426cbb523f5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "背景・課題・解決策・効果とリスクの4段が順につながり語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "diff-skeleton",
+          "inputSha256": "de76e1bbf8e23e36a4beb05b1b6acd0f286a4812b8f15105f57a7b23810f6f17",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『骨格の両端』。 左の列の見出し『1級の経験記述』、右の列の見出し『技術士の記述式』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『始まり』 左『現場状況』 右『現状・背景』、2行目 項目『真ん中』 左『検討と対応処置』 右『課題と解決策』、3行目 項目『終わり』 左『処置の評価』 右『効果とリスク』。 この場面の説明（文字にしない）: 違いは両端に出ます。始まりは、現場状況か、社会的な背景や制度か。終わりは、処置の評価か、効果と新たに生じるリスクか。同じ四段でも、置く中身が変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-diff-skeleton.3d3651c8.png",
+              "sha256": "3d3651c837aa39678e9497ee99cd16814f74208cfecd4d650920df9897626044"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/diff-skeleton-diagram.2de03d96.png",
+            "sha256": "2de03d96f448e7c3d0816369e4de9def042f16aed346d1302cbd92b00425bac5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3d3651c837aa39678e9497ee99cd16814f74208cfecd4d650920df9897626044"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行2列の対応と文字が指示どおりで、強調は両端の項目名だけ",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "risk",
+          "inputSha256": "8cdc970bb6b35b08e41993d8cfcea005eb537e8257337a020f7f7a1496d73057",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技術士の終わり方』。 図に入れる文字: 『解決策の効果』 『新たに生じるリスク』 『そのリスクへの対策』。 この場面の説明（文字にしない）: 終わりの違いは大きいです。技術士では、書いた解決策に対して、実行後に新たに生じるリスクと、その対策まで書きます。最後の小問を書き忘れるのが致命的な失点だと、記事は注意しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-risk.8524d725.png",
+              "sha256": "8524d725e65347a9bd3a51a33ccd34235500c726b122a1aea89e4421c8607d27"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/risk-diagram.7c56ea05.png",
+            "sha256": "7c56ea056e0c393c8e14d9a54b9b019c1e83ed5f538338e78750d03d39c77966",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8524d725e65347a9bd3a51a33ccd34235500c726b122a1aea89e4421c8607d27"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "効果、新たなリスク、対策の順が語りと一致し、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "concrete",
+          "inputSha256": "94cfec6a39f1c43443b9cd6eb7671be5afdc61e1da0c8369f45f31d55101d3e4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『共通すること』。 図に入れる文字: 『一般論で止めない』 『誰が・何を・どの基準で』 『具体の一文を置く』。 この場面の説明（文字にしない）: 共通する点もあります。DXを推進する、品質を確保する、と書いて止めない。誰が、何を、どの基準で行うかまで書く。この具体化は、1級でも技術士でも同じです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-concrete.76f71aac.png",
+              "sha256": "76f71aac788a961b2993580b52fca1379cb19543f917719292f2706f94763805"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/concrete-diagram.64ef9d6e.png",
+            "sha256": "64ef9d6e1efc7f4236c264cc408082a25a8fc15727486ee4f553e291a72fd168",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "76f71aac788a961b2993580b52fca1379cb19543f917719292f2706f94763805"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、一般論から具体の一文へ進む流れが語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "m3-fix",
+          "inputSha256": "7b03c5ab8e8ec9d1b5403031e997789cfa47c95680c0c69ccaf841e6572c372a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三つ目の見直し』。 図に入れる文字: 『始まりは背景と現状』 『終わりは効果とリスク』 『四段に置き直す』。 この場面の説明（文字にしない）: 三つ目のまとめです。骨格の形は似ていても、始まりと終わりで置く中身が違います。使い回さず、技術士の四段に置き直します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-m3-fix.f892ee84.png",
+              "sha256": "f892ee84cb531b2d33317f44b8bff2e80b50150dbc42bf4bd4ce52da0aa377e5"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/m3-fix-diagram.3523b266.png",
+            "sha256": "3523b266db4fb2ca3328f83aad8fd310102fbdac831fef44606c8f92e9f0b9c7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f892ee84cb531b2d33317f44b8bff2e80b50150dbc42bf4bd4ce52da0aa377e5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "階段が4段で、始まりと終わりの注記が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "time-title",
+          "inputSha256": "bdedacf67b93ff3d3fa579aaed5bcec8f2257a6b210f3cfa5b776374d04889a9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『数字の見方』。 図に入れる文字: 『記事と公式の公表値』 『年度は公式資料で確認』 『推測の数字は使わない』。 この場面の説明（文字にしない）: ここからは、受ける前に確かめたい、点と時間の数字です。数字は、サイトの記事と公式の公表値を使います。受験する年度の公式資料で、必ず確かめてください。 前回の不合格の理由を直す: 本文(矢印): 公表値を使う、年度を公式で確認、推測の数字を使わないという並列の方針を矢印でつなぎ、語りに無い順序を作っている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-time-title.e31ac684.png",
+              "sha256": "e31ac68413e5d72c7c1cedcbdfba27ac10b234794838f49044a5daf22f070b3d"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/time-title-diagram.feca5c00.png",
+            "sha256": "feca5c00517280a41b863ac07e278aa56313f7693d9b32b6f3d4dbaacaadf173",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e31ac68413e5d72c7c1cedcbdfba27ac10b234794838f49044a5daf22f070b3d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つのラベルは指示どおりで誤字なし。余計な数字はなく、右端の文字も切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "speed",
+          "inputSha256": "181db248edcda62be5cd03f7e37c0259294af5123971ae1590c92f4c2cae703e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『書く速度の目安』。 図の表題『答案用紙』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『1枚』 『600字（24字×25行）』、2行目 『1枚の時間』 『約20分』、3行目 『3枚の設問』 『構想の時間はわずか』。 この場面の説明（文字にしない）: 答案用紙は1枚が600字、24字で25行です。記事は、1枚を約20分で書き切る速度を目安にしています。3枚の設問なら、構想に使える時間はわずかです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-speed.f33c000f.png",
+              "sha256": "f33c000f0a41c5f87d167a10a90976f42bd9c48058ca6111fa5aa3290eeaf359"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/speed-diagram.6e2cb921.png",
+            "sha256": "6e2cb9214280d22929b8b736d066aeb07e3aa99ffe27aa4f420568cf9fe0e624",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f33c000f0a41c5f87d167a10a90976f42bd9c48058ca6111fa5aa3290eeaf359"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と3行の字数・時間が指示どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "score",
+          "inputSha256": "5e1c11f47f2953e607e71399b4e6dd7ca7d5069546ef66a67ae946b908b3b8e3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『筆記試験の数字』。 図の表題『令和8年度の案内（記事の値）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須I』 『40点／24点以上』、2行目 『選択II-1』 『10点』、3行目 『選択II-2』 『20点』、4行目 『選択III』 『30点（選択計60点で36点以上）』。 この場面の説明（文字にしない）: 筆記の数字です。必須科目1は40点で、24点以上。選択科目は、II-1が10点、II-2が20点、IIIが30点で、合計60点のうち36点以上が基準です。令和8年度の案内を確かめた記事の値です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-score.bcbb4252.png",
+              "sha256": "bcbb4252d8e451073d55395f71969ceb51a18d1224345287ec91f8a22045460a"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/score-diagram.dc0b969e.png",
+            "sha256": "dc0b969e504c1fa2111bce5fcbdd98a585f7ee883478e3199b1728a88d8f208c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bcbb4252d8e451073d55395f71969ceb51a18d1224345287ec91f8a22045460a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と4科目の配点・基準が指示どおりで語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "each",
+          "inputSha256": "bda6be1d54efcabfc8f8963fb5a8daab8b8a7a4894add8baa1a9177f33ad9843",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『基準の考え方』。 左の列の見出し『できないこと』、右の列の見出し『必要なこと』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『必須と選択』 左『一方で他方を補う』 右『それぞれが基準以上』、2行目 項目『割合』 左『半分でよい』 右『どちらも60%以上』。 この場面の説明（文字にしない）: 合格基準は、どちらも60%以上の得点です。必須と選択は、それぞれが基準を満たす必要があります。必須で稼いで、選択を補うことはできません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-each.5fbf46c4.png",
+              "sha256": "5fbf46c477cb6e6d070e1b35cd3ade2033b0bfe0d534e211a43408482334ce4b"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/each-diagram.7b512846.png",
+            "sha256": "7b5128468255b9db6189cc8c2539af61a8af3936b8fc5f93c46614b6d89ea051",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5fbf46c477cb6e6d070e1b35cd3ade2033b0bfe0d534e211a43408482334ce4b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2行2列の対応と文字が指示どおりで語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "76679ba73048364ae5c8fc93246e126508cc128883c5758226aee2e2f67a338d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格率の目安』。 図の表題『公表値』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『1級 第二次』 『28.7%〜41.2%（R3〜R7）』、2行目 『技術士 建設部門』 『9.3%（R7・最終）』、3行目 『出どころ』 『技術士は日本技術士会』。 この場面の説明（文字にしない）: 合格率も見ます。1級の第二次検定は、令和3年度から7年度で、28.7%から41.2%の間です。技術士の建設部門は、日本技術士会の統計で、令和7年度の最終合格率が9.3%でした。受験者のうち、口頭試験まで通った人の割合です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-rate.09bfc947.png",
+              "sha256": "09bfc947849a61e6fb5b968f0ea2021e63ecd68260d842ee6616053e309b8c97"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/rate-diagram.1bb9740e.png",
+            "sha256": "1bb9740eeda245817b5b990b4d17cb03948a95a6e5b91dfa67a7691c094d1bef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "09bfc947849a61e6fb5b968f0ea2021e63ecd68260d842ee6616053e309b8c97"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と3行の合格率・出どころが指示どおりで語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "not-ranking",
+          "inputSha256": "442b581fc380c645c57d4ad3de3c21460794c5d10c4e434750b8926cc124ff86",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『記事の捉え方』。 図に入れる文字: 『難しいか簡単かではない』 『別の能力を問う試験』 『どちらが上かで見ない』。 この場面の説明（文字にしない）: ただし、記事は、難しい、簡単、という比べ方より、別の能力を問う試験と捉えるのが適切だと述べています。どちらが上か、ではなく、問われるものが違う、という見方です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-not-ranking.e1c72674.png",
+              "sha256": "e1c72674d1c773666ecb024aaa108fc2386dce8da6d935be5aa77919688aace9"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/not-ranking-diagram.abe61e7d.png",
+            "sha256": "abe61e7d427335a76bb06fc607817af6d1fea923b75d20c5963cc1ab6de875e4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e1c72674d1c773666ecb024aaa108fc2386dce8da6d935be5aa77919688aace9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、上下を比べない捉え方の図に誤解を招く要素なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "oral",
+          "inputSha256": "168b9e108b9c2230b5482f79866286cb21f10938646831af3bd6e4d14e547403",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『口頭試験』。 図の表題『記事の値』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『受ける人』 『筆記の合格者だけ』、2行目 『試問時間』 『20分（延長10分程度）』、3行目 『踏まえるもの』 『答案と業務経歴』。 この場面の説明（文字にしない）: 筆記の先には口頭試験があります。筆記の合格者だけが受け、試問は20分、延長は10分程度です。実施大綱は、筆記の記述式答案と業務経歴を踏まえて行うとしています。答案は、口頭で説明を求められる前提で組みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-oral.f0f08d5e.png",
+              "sha256": "f0f08d5e713fdb75a6873ac2be11f2057772347aaab0d28c0cec7717eb0270c4"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/oral-diagram.ec85ba98.png",
+            "sha256": "ec85ba98133eb3dba4701462c37389de1146b5ed1cb5b0e4dec7b1740a29fd6b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f0f08d5e713fdb75a6873ac2be11f2057772347aaab0d28c0cec7717eb0270c4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表題と3行の値が指示どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligible",
+          "inputSha256": "ac263be868b11ead19f6292d49df1bbce0770e94e803f10b558308317bd13347",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格の確認』。 図に入れる文字: 『第一次合格などが前提』 『指導の下なら4年超』 『それ以外は通算7年超』。 この場面の説明（文字にしない）: 受験資格も確かめます。建設部門の第二次試験は、第一次試験の合格などが前提です。実務経験は、技術士補の補助や監督者の指導の下なら4年を超える期間、そうでなければ通算7年を超える期間が基本です。大学院の期間で変わる場合もあります。日本技術士会の最新情報を見てください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-eligible.811e5477.png",
+              "sha256": "811e54774260e21be717840ab33292fe8c1fe98480c2de7cad92e454d9f9755b"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/eligible-diagram.3d9b8581.png",
+            "sha256": "3d9b858129c773d873557a1a025794769f51b48e190b2b460431684add2bb5c6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "811e54774260e21be717840ab33292fe8c1fe98480c2de7cad92e454d9f9755b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "前提と2つの実務経験の分岐が語りと一致し、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sum",
+          "inputSha256": "311c8af1593d496766dc55d2016a5c7bf2753e86a4531418681fd111ec951452",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『三つの違い』。 左の列の見出し『1級の経験記述』、右の列の見出し『技術士の記述式』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『書く中身』 左『事実』 右『判断の理由』、2行目 項目『答える相手』 左『自分の工事』 右『設問の問い』、3行目 項目『骨格の両端』 左『現場状況から評価』 右『背景からリスク』。 この場面の説明（文字にしない）: ここまでを整理します。一つ目、書く中身は、事実から判断の理由へ。二つ目、答える相手は、自分の工事から設問の問いへ。三つ目、骨格は、始まりと終わりの中身が違います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-sum.a8e694e3.png",
+              "sha256": "a8e694e3b941ef4a3e59b3bace0697aef9812e459ef964c33f86a0387bf49a40"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/sum-diagram.83ac6b2e.png",
+            "sha256": "83ac6b2e742aca2f1ae68d2723c3cacd4bc87700a2e0d7b8b525bb644fb9ea4f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a8e694e3b941ef4a3e59b3bace0697aef9812e459ef964c33f86a0387bf49a40"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行2列の対応と文字が指示どおりで語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check-title",
+          "inputSha256": "2b67ba3264c04059cbe609cbe6fbb94cfc162c277525ec559ff7ac72d6c3920e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受ける前の三つの確認』。 図に入れる文字: 『設問を問いに分けてみる』 『事実に判断の理由を足す』 『1枚を約20分で書いてみる』。 この場面の説明（文字にしない）: では、受ける前に何を確かめるか。大がかりな準備ではなく、手元で今日できる確認を三つに絞ります。結果で、自分に足りない所が見えてきます。 前回の不合格の理由を直す: 端の切れ: 右端の文字「1枚を約20分で書いてみる」の末尾が画面の右端に数ピクセル以内で接している",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-check-title.dadfbb04.png",
+              "sha256": "dadfbb0485d746148d6d6b22983efa44cddb7af31fd209060775b1729a5866a9"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/check-title-diagram.3ebd0817.png",
+            "sha256": "3ebd081736b3b90158829a15f91d71a870390ecd6ed5f5dff7ac6dd897e9f8cb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dadfbb0485d746148d6d6b22983efa44cddb7af31fd209060775b1729a5866a9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つのラベルは指示どおりで誤字なし。分ける・理由を足す・時間を計る絵はそれぞれの項目に対応している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check1",
+          "inputSha256": "2f74b4eeaeb361ab30c16524addfddd4f2c904985e4e1d390f598dc6a12301f0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認1』。 図に入れる文字: 『過去問の設問を一つ選ぶ』 『小問に分ける』 『見出しと一対一にする』。 この場面の説明（文字にしない）: 一つ目。過去問の設問を一つ選び、小問に分けて、見出しを立ててみます。サイトでは、建設部門の過去問を、令和元年度から令和8年度まで無料で公開しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-check1.4658ab4a.png",
+              "sha256": "4658ab4a2f5df02a073c09e0545f577205db6d7b146edb061970e95271a6c3aa"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/check1-diagram.00f0a34c.png",
+            "sha256": "00f0a34cf5521a32e5ee1d84915acf7427439548a160b740bc6b920543c12480",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4658ab4a2f5df02a073c09e0545f577205db6d7b146edb061970e95271a6c3aa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの文字が正確で、設問を選び、分け、見出しと一対一にする順が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check2",
+          "inputSha256": "15a98f155d5c70576c926c33aee75b817b4b9293ef2100223f69f4043182ca76",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『事実に理由を足す』。 図に入れる文字: 『経験』 『比べた案』 『選んだ理由』。 この場面の説明（文字にしない）: 二つ目。自分の施工経験を一つ選び、何をしたかの横に、比べた案と選んだ理由を書き足してみます。足せない所が、判断の理由を普段言葉にしていない所です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-check2.ee9d1729.png",
+              "sha256": "ee9d172929409aadd721a13c8e0bfabf90e0da6fb3c20ce1b6ffe7be50329056"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/check2-diagram.28ccdefd.png",
+            "sha256": "28ccdefd06158954fdf98d619262322626d33f38aac0142cde3c64263f7625a8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ee9d172929409aadd721a13c8e0bfabf90e0da6fb3c20ce1b6ffe7be50329056"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "経験に比べた案と選んだ理由を足す構成が語りと合い、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check3",
+          "inputSha256": "ef1da892c15ebe20965991bc2bc28cdc367ff9656a2dcdfee2d45d863937032e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確認3』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 図の表題『1枚を計って書く』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『時間』 『約20分』、2行目 『字数』 『上限の9割前後』。 この場面の説明（文字にしない）: 三つ目。1枚を約20分で書いてみて、時間と字数を計ります。字数は上限の9割前後を目安にします。書き切れるかどうかは、書いてみないと分かりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-check3.e9aae76b.png",
+              "sha256": "e9aae76b265a6213f9ce623b7d3019d640e657ddc4d64f2ea0074f03c7b8bb77"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/check3-diagram.6911af64.png",
+            "sha256": "6911af64bbf4ef8d0c364b0a0c7dc268937f863d8ac2bda8fe11c02059851564",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e9aae76b265a6213f9ce623b7d3019d640e657ddc4d64f2ea0074f03c7b8bb77"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "確認3・1枚を計って書く・時間・約20分・字数・上限の9割前後を1字ずつ照合し一致。罫線の表で行を分け矢印や余計な文字は無く、切れも無い(上端の余白は17pxと指示の5%より狭い)。下端は字幕用の無地",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "official",
+          "inputSha256": "32852540761f9d3fb41b3bbdf89a99c7bc87cc9ac57a75a403cfc703b7b22fff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『公式で確かめること』。 図に入れる文字: 『日程』 『受験資格の要件』 『配点と合格の基準』。 この場面の説明（文字にしない）: 試験の日程、受験資格の要件、配点は、年度で変わることがあります。この動画の数字は記事と公式の公表値で、受験する年度の公式の案内で、必ず確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-official.cd94afd4.png",
+              "sha256": "cd94afd46d5ac3660e029b9c805d866d18a4c954c3a8111158e5f4a0f0a1dbab"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/official-diagram.789e4ed9.png",
+            "sha256": "789e4ed920dd4cf12027dacb59d76f01ad44224492c7a3cb9a206f4ce77f3cd9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cd94afd46d5ac3660e029b9c805d866d18a4c954c3a8111158e5f4a0f0a1dbab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "日程・受験資格の要件・配点と合格の基準の3項目が正確で並列に置かれている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "limit",
+          "inputSha256": "1ad509babfdb0b4238b77de78078dce7a3305553247715152c5b53e002b501ee",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の限界』。 左の列の見出し『言っていないこと』、右の列の見出し『言っていること』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『採点』 左『基準を断言する』 右『公表分だけ確認』、2行目 項目『経験記述』 左『無駄になる』 右『材料として生きる』、3行目 項目『合格』 左『保証する』 右『保証しない』。 この場面の説明（文字にしない）: この動画の限界です。採点の基準そのものは、ここで説明できません。1級の経験記述の経験が無駄になる、という話でもありません。経験は、判断の材料として生きます。合格も保証しません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-limit.6ecfbdb4.png",
+              "sha256": "6ecfbdb436cc8be85f733db8590283d303c6ffba5322e2c19a49d76f73fd003e"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/limit-diagram.35bb7071.png",
+            "sha256": "35bb70715e47d55a1ab70e8ab3926cf82c3fa247adc953450dc1c835531cde4a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6ecfbdb436cc8be85f733db8590283d303c6ffba5322e2c19a49d76f73fd003e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3行2列の対応と文字が指示どおりで語りと一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "recap",
+          "inputSha256": "06baf11e2269afd18f0a0a434cb074d8bd12deda197f1496a73923155fce9226",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 図に入れる文字: 『書く中身は判断の理由』 『答える相手は設問の問い』 『三つの確認を先に試す』。 この場面の説明（文字にしない）: まとめます。同じ記述でも、書く中身、答える相手、骨格が違います。受ける前に、設問の分解、判断の理由、1枚20分の三つを確かめてください。 前回の不合格の理由を直す: 本文(矢印): 書く中身、答える相手、三つの確認という並列のまとめを矢印でつなぎ、語りに無い順序・因果を作っている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-recap.fb10b698.png",
+              "sha256": "fb10b698d1f47f7db82d0b6101800e4856d3bffb43921eb2cfe5eae9e4603c29"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/recap-diagram.f1ca3150.png",
+            "sha256": "f1ca3150b03d153cf7eb16a8c906b03a7ea9c347bc9f49bcefe6f28d8b4404c7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fb10b698d1f47f7db82d0b6101800e4856d3bffb43921eb2cfe5eae9e4603c29"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "まとめの見出しと3つの円の文字は指示どおりで誤字なし。並列で矢印はなく、絵の崩れもない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next",
+          "inputSha256": "686cf3eefecf90dc288e7d4511ff9ed1cee9f88618a3d4bff2c55403c2b1f58d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次に観る動画』。 図に入れる文字: 『資格を取る順序を決める』 『次に取る資格を一つに絞る』 『リンクは関連動画から』。 この場面の説明（文字にしない）: 次に観るなら、資格を取る順序を三つの問いで決める動画と、1級の次に取る資格を一つに絞る動画があります。どちらも関連動画に置いています。この動画では、順序は扱っていません。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 35.6）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-next.61120934.png",
+              "sha256": "611209340f0b64117aca9f1229ecebff56415890cf4a265adafc8d8745dc1377"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/next-diagram.a53e8f2b.png",
+            "sha256": "a53e8f2bb1819f5ad7ff25dd87f152922710136c54d75703c6e96c27fb23475f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "611209340f0b64117aca9f1229ecebff56415890cf4a265adafc8d8745dc1377"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2本の動画を並列に置き、文字が正確で語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "e2bd7f8110ac04701ccaef1e9ec4a39b6994912a946ec2c5436d7a97d11c1bbe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1E73C8 と濃色 #155293の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『記事で確かめる』。 図に入れる文字: 『施工管理技士と技術士の違い』 『役割・難易度・受験資格』 『リンクは概要欄から』。 この場面の説明（文字にしない）: 施工管理技士と技術士の違いを、記事で確かめたい人は、概要欄のサイト記事を見てください。役割、難易度、受験資格、キャリア接続を、自分の言葉で整理できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/factory/raw-cta.7d9fecdd.png",
+              "sha256": "7d9fecdd560640251f995f765e700f8fb6f0aa897e1c52255def7215b75b6667"
+            },
+            "generatedAt": "2026-12-29T01:31:42.508Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-1/c1-next-pe-construction/work/cta-diagram.987b50b3.png",
+            "sha256": "987b50b3f9e3ba9d7d0c8ab9d2dc37bc44b671617ba1f44afbfb841b24a38974",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7d9fecdd560640251f995f765e700f8fb6f0aa897e1c52255def7215b75b6667"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:31:42.508Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "記事名と概要欄への案内の文字が指示どおりで破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}
