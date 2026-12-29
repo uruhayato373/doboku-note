@@ -147,8 +147,9 @@
       "accent": "#9C3D1E"
     },
     "building-construction": {
-      "comment": "建築施工管理技士。note の商品が無いので common と同じブロンズを明示で列挙する。",
-      "dir": "建築",
+      "comment": "建築施工管理技士。note の記事が無く、動画の表紙と画面だけで使う（videoOnly）。common と同じブロンズを明示で列挙する。",
+      "videoOnly": true,
+      "dir": "建築施工管理",
       "qualification": "building-construction-1",
       "hue": "bronze",
       "base": "#9A6B1E",
