@@ -8,7 +8,7 @@
       "work": "fe-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-001",
@@ -49,7 +49,42 @@
         "contentSha256": "e2f9ce8fdd427aaa27c9b6694d444b608eaba0a7b4cbad5d436ad9d343eb6797"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:50.924Z"
+        "rendered": "2026-12-29T03:14:50.924Z",
+        "uploaded": "2026-12-29T03:54:55.613Z",
+        "scheduled": "2026-12-29T03:55:04.315Z"
+      },
+      "delivery": {
+        "inputSha256": "025b2a8c31086cd396c947a1c9b548a62b845983527cecd77d8a55d0ba795ac4",
+        "marker": "dn-single-5cb6c755d26552f66747655dc816384b89e8fc15",
+        "uploadRequestedAt": "2026-12-29T03:53:39.398Z",
+        "videoId": "ETiKMop3gfI",
+        "processedAt": "2026-12-29T03:54:54.804Z",
+        "thumbnailRequestedAt": "2026-12-29T03:54:55.751Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/default.jpg?sqp=COjbzNkG&rs=AOn4CLDHgfhCyH-STsn_9xxkMuul5mbQcg",
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/mqdefault.jpg?sqp=COjbzNkG&rs=AOn4CLAECEXJT4FjOWsTGoX9wxFDStiQsQ",
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/hqdefault.jpg?sqp=COjbzNkG&rs=AOn4CLBE21mhjVxik3K0aM6Rvr33l-aUSQ",
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/sddefault.jpg?sqp=COjbzNkG&rs=AOn4CLBpW1L_7A9Vcp5tA3g315QHbjTZ6g",
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/maxresdefault.jpg?sqp=COjbzNkG&rs=AOn4CLB_9nwGbeDGtSbEGlAF9ZCo8zdLfQ",
+          "https://i9.ytimg.com/vi/ETiKMop3gfI/fhddefault.jpg?sqp=COjbzNkG&rs=AOn4CLCKu8GVMeWY7JtUu0gXTlAIT7L4CA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:54:59.072Z",
+        "scheduleRequestedAt": "2026-12-29T03:55:00.790Z",
+        "scheduleAt": "2027-01-13T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:55:04.315Z"
+      },
+      "platform": {
+        "id": "ETiKMop3gfI",
+        "url": "https://www.youtube.com/watch?v=ETiKMop3gfI",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/fundamental-information-engineer/fe-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:54:59.072Z"
       }
     }
   ]
