@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "packId": "ce-shiken-zentaizou",
+  "exam": "concrete-engineer",
+  "title": "試験の全体像｜受験資格から勉強の順番まで",
+  "audience": "コンクリート技士を受けようと決めたが、受験資格・出題範囲・勉強の順番が分からない人",
+  "pain": "受験資格、出題範囲、合否の決まり方、申込の流れ、勉強の順番のどこから確かめればよいか分からない",
+  "promise": "受験資格、試験の中身、合否の決まり方、申込から登録までの流れ、勉強の順番と次に見るものが分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/guide-eligibility-2026/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/standards-articles/chubu/common/chapters/1-3.md"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/pdf/gis_2026_tbk.pdf",
+      "title": "2026年度コンクリート技士試験 受験申込みの手引き（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/pdf/gishi_2026_20260605.pdf",
+      "title": "コンクリート技士試験・コンクリート主任技士試験 受験のご案内 2026年度（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/chart/gs_schedule.html",
+      "title": "資格取得までのスケジュール（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/info/situation_2025.html",
+      "title": "2025年度 コンクリート技士・主任技士 試験結果の概況（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/info/situation_2024.html",
+      "title": "2024年度 コンクリート技士・主任技士 試験結果の概況（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/gishi/info/situation_2023.html",
+      "title": "2023年度 コンクリート技士・主任技士 試験結果の概況（日本コンクリート工学会）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/concrete-engineer/guide-overview/article.mdx",
+    "campaign": "ce-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

@@ -41,6 +41,18 @@
       }
     },
     {
+      "id": "ce-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou",
+      "qa": {
+        "avg": 2,
+        "blocks": 1,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "f7d04edcb04efe2dce8ebf0faf06a468fc92982dfffb046e8350bae244e3816b"
+      }
+    },
+    {
       "id": "ce-uchikomi-zenjitsu-dakkei",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei",
