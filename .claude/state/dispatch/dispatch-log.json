@@ -25239,6 +25239,26 @@
       "note": "2026-12-29: 保管中だった長尺は指摘のあった場面を作り直し（スランプ21cmの例外、混和材と混和剤、逆行列の計算、角度と単位などを現物で確認）、全本を予約した。動画の残件は無し。残りは公開中の note「建設部門二次の難易度と合格率」の筆記合格率「1〜2割」2か所（article.md の56行と125行）だけ。運営者の承認後に直して閉じる",
       "verification": null,
       "commit": "db617eb448ba"
+    },
+    {
+      "id": "DN-1567",
+      "at": "2026-12-29",
+      "task": "長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "done",
+      "note": "",
+      "verification": "記事6件の誤りを修正（打込み順序は手元の教科書の原本と照合。示方書の原文は未入手）、長尺の指摘は作り直して予約、note の筆記合格率2か所を約1割へ直し公開APIで旧文言0・新文言2を確認",
+      "commit": "ddd8ece96389",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "memory",
+        "ref": "feedback_factcheck_guide_facts"
+      },
+      "plan": null
     }
   ]
 }

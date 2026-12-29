@@ -389,28 +389,6 @@
 
 
 
-### [DN-1567] 長尺の台本づくりで見つかったサイト記事の誤りの疑い6件を一次資料で確かめる
-タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-27]
-
-要約: 長尺動画の台本づくり（2026-12-27）で、書き手と内容QAがサイト記事の誤り・食い違いの疑いを6件見つけた。一次資料で確かめ、誤りなら直す。台本ではどれも使っていない。
-
-起点（どれも未確認の疑い）:
-- content/site/concrete-diagnostician/textbook-variation/article.mdx: 「せん断は主引張応力方向に沿う斜めひび割れ」。ひび割れは主引張応力と直交する向きに入るので、逆の可能性
-- content/site/civil-construction-1/textbook-concrete-placement/article.mdx:100: 「離れた複数の打込み口から同時に打ち始め」。civil-practice/concrete-placement-order は複数方向からの合流を避けるとしていて食い違う
-- content/site/pe-first-stage/guide-calculus-numerical-calculation/article.mdx: 令和3年度 I-3-2 を「三次関数の積分と三点の関数値の関係」と説明。r03-basic の解説は2点ガウス求積
-- content/site/pe-first-stage/r05-basic/article.mdx の ExamPoint: 多数決が単一の要素より信頼度を高めると条件なしで書いている（部品の信頼度が0.5より高い場合に限る）
-- content/site/civil-construction-1/guide-hydraulics-basics/article.mdx: 問題A No.5 を「土木一般」と書く。guide-structural-mechanics-basics は「工学基礎 No.1〜5」
-- content/site/pe-comprehensive-management/r07-primary/article.mdx の28問の解説: 警戒レベル5を「既に災害発生」と書く。公式の定義と照合する
-
-同じ調査で、暑中の打込み温度の上限（35度と38度）、気泡間隔係数（250μm以下と200〜250μm以下）、筆記の合格率の言い方（1〜2割とおおむね1割未満）、全産業の平均給与（約460万円と478万円）が記事どうしで違うことも分かった。基準の出どころが違うだけのものは直さず、出どころを書き足すかを判断する。
-
-完了条件: 6件それぞれについて、一次資料（示方書・公式の正答と解説・気象庁や内閣府の定義）で確かめた結果を残し、誤りは直して refresh-indexes を通す。
-
-**観測（2026-12-27）**　保管中の長尺10本（未予約）に、内容QAと画面確認で合否に影響しない指摘が残る。予約の前に直すか見送るかを決める（直すと画像・音声・内容QA・画面確認のやり直し）。ce-uchikomi c02-slump: スランプ21cmの許容差に高性能AE減水剤・呼び強度27以上の前後2.0cmの例外が無い／ce-haigou: other-conds が混和材・混和剤を語りで言わない、density-units の誤りの列が語りと食い違って見える／cem-takuitsu: c08-law・c04-employ の画面と語りの語の不一致、c06-rate に掛ける数が無い／pe-fugoukaku: c03-winter・c05-full の画面の項目が語りに無い／pe1: c04-inverse-ex ほか3場面は画面だけで計算を追えない、c03-table-ex が r08-basic I-2-5 と同じ形／c1-kouzou: c02-resolve ほかに角度と単位が無い／cd-hibiware c04-flow: 内側が膨らむ場合の根拠が出典に無い／cd-shoujou: 凍結を凍害にそろえる／develop 済みの as-keisan・ce-uchikomi の youtube.json に固定タグ「答案の書き方」が残る（直すと画面確認の記録が外れる）、cem-5kanri の説明文に元の題名の引用が残る
-
-**観測（2026-12-29）**　2026-12-29: 6件とも誤りを直した。打込み順序は手元の教科書の原本と一致、示方書の原文は未確認。残りは保管中の長尺の指摘（直すか見送るか）と、note「建設部門二次の難易度と合格率」の筆記合格率「1〜2割」2か所（公開中のため未修正。公式は令和7年度9.8%・令和8年度9.9%）
-
-**観測（2026-12-29）**　2026-12-29: 保管中だった長尺は指摘のあった場面を作り直し（スランプ21cmの例外、混和材と混和剤、逆行列の計算、角度と単位などを現物で確認）、全本を予約した。動画の残件は無し。残りは公開中の note「建設部門二次の難易度と合格率」の筆記合格率「1〜2割」2か所（article.md の56行と125行）だけ。運営者の承認後に直して閉じる
 
 
 ### [DN-1566] Kindle 未提出 19 冊の表紙を作り、目視して採用する
