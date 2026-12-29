@@ -31,6 +31,7 @@ import { renderQuizMarkdown } from '../lib/quiz-markdown.mjs';
 import { QUIZ_CONTENT_CSS, quizTokensCss } from '../lib/quiz-style.mjs';
 import { SOURCES, buildDataset } from './build-quiz-data.mjs';
 import { qualificationOfQuizExam, readLedger, unreadyForApp } from '../lib/past-exam-ledger.mjs';
+import { withUnits } from '../lib/ios-quiz-units.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
 
 const NAME = 'build-ios-quiz-bundle';
@@ -92,14 +93,15 @@ export const APP_YEAR_CODE = /^[hr]\d{2}(?:-retry|z|k)?$/;
 
 /** 1 問の表示用 HTML をそろえる（無ければ Markdown から作る）。画像の参照はアプリ内へ書き換える */
 export function toBundleQuestion(q) {
-  const html = (h, text, options) => rewriteImageSrcs(h ?? (text ? renderQuizMarkdown(text, options) : ''));
+  // 解説の正誤の印（絵文字）は、アプリの正答の印（緑）と紛れない ○× にする
+  const html = (h, text, options) => rewriteImageSrcs(h ?? (text ? renderQuizMarkdown(text, options) : '')).replaceAll('✅', '○').replaceAll('❌', '×');
   return {
     ...q,
     bodyHtml: html(q.bodyHtml, q.body, { blanks: true }),
     options: q.options.map((o) => ({ ...o, html: html(o.html, o.text) })),
     explanations: q.explanations.map((e) => ({ ...e, html: html(e.html, e.text) })),
     // 記述ごとの解説（①〜・ア〜）。本文の HTML の画像もアプリ内へ書き換える
-    ...(q.statements?.length ? { statements: q.statements.map((s) => ({ ...s, html: html(s.html, s.text) })), statementsHtml: rewriteImageSrcs(q.statementsHtml) } : {}),
+    ...(q.statements?.length ? { statements: q.statements.map((s) => ({ ...s, html: html(s.html, s.text) })), statementsHtml: rewriteImageSrcs(q.statementsHtml).replaceAll('✅', '○').replaceAll('❌', '×') } : {}),
   };
 }
 
@@ -147,11 +149,20 @@ function main() {
   const allowRemoved = (argValue('--allow-removed') || '').split(',').map((s) => s.trim()).filter(Boolean);
   const cacheDir = join(REPO_ROOT, '.tmp', 'ios-bundle-cache');
 
+  // 単元（単元別の演習）と解答枠（模試の解答数）を付ける。並びが表と違う年度があれば止める
+  const unitProblems = [];
   const datasets = app.exams.map((exam) => {
     const source = SOURCES.find((s) => s.exam === exam);
     if (!source) throw new Error(`build-quiz-data の SOURCES に ${exam} が無い`);
-    return buildDataset(source);
+    const { dataset, problems } = withUnits(buildDataset(source));
+    unitProblems.push(...problems.map((p) => `${exam}/${p}`));
+    return dataset;
   });
+  if (unitProblems.length) {
+    for (const p of unitProblems.slice(0, 10)) console.error(`  単元を割り当てられない ${p}`);
+    console.error(`[${NAME}] 単元を割り当てられない問題・年度 ${unitProblems.length} 件（scripts/lib/ios-quiz-units.mjs の表を直す）。書き出さない`);
+    process.exit(1);
+  }
   const total = datasets.reduce((n, ds) => n + ds.questions.length, 0);
   if (total === 0) {
     console.error(`[${NAME}] 対象 0 問（書き出し不成立）`);
