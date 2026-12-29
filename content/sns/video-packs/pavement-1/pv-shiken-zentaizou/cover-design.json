@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pavement-1/pv-shiken-zentaizou/work/cover-pop.894d82c6.png",
+        "sha256": "894d82c678056e62b89d044eb87b62b72e2e70ed9d4d6b72a2166531956ad5de",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "0281fcb92a7e46efa01405a9f7b8778ab19d622f5bc0ca5c3acb9d01e929f3ac"
+      }
     }
   }
 }

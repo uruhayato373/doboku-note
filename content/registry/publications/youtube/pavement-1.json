@@ -8,7 +8,33 @@
       "work": "pv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_blocked"
+      "status": "qa_passed",
+      "media": {
+        "cover": "pavement-1/pv-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "pavement-1/pv-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "pavement-1/pv-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/pavement-1/pv-shiken-zentaizou/youtube.json#longform"
     }
   ]
 }
