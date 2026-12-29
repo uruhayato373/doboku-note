@@ -78,6 +78,8 @@ function writeJson(path: string, value: unknown) {
 }
 
 function loadPacks(exam: TargetExam) {
+  // 対象に足しただけで、まだ動画パックが無い資格もある
+  if (!existsSync(join(PACKS_ROOT, exam))) return [];
   return readdirSync(join(PACKS_ROOT, exam), { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => {
