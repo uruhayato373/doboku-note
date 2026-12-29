@@ -25,6 +25,18 @@
       "path": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx"
     },
     {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-grading-and-partial-credit/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "config/exam-calendar.json"
+    },
+    {
+      "type": "site",
+      "path": "config/exam-stats.json"
+    },
+    {
       "type": "external",
       "url": "https://www.jctc.jp/exam/doboku-2/",
       "title": "全国建設研修センター 2級土木施工管理技術検定（令和9年度の日程・受検資格・手数料）"
@@ -67,7 +79,7 @@
         "body": "2段階の試験と受ける順番"
       },
       {
-        "at": "0:45",
+        "at": "0:59",
         "title": "しくみと受検資格",
         "body": "技士補・技士、第一次と第二次の条件"
       },
@@ -77,12 +89,12 @@
         "body": "出題の範囲、合格基準、合格率"
       },
       {
-        "at": "6:00",
+        "at": "6:12",
         "title": "日程と申込",
         "body": "令和9年度の日程と手数料"
       },
       {
-        "at": "8:00",
+        "at": "8:21",
         "title": "勉強の順番",
         "body": "過去問、工事の記録、経験記述"
       }
