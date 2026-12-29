@@ -945,11 +945,11 @@
     },
     "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform": {
       "verdict": "pass",
-      "note": "題名修正後の再確認。新題名は表紙・中身と一致し、資格名の重複は解消。説明文2行目は旧表記「技術士 総監｜…」の引用が残るが内容の食い違いは無い(軽微)。表紙と場面118枚の一覧で切れ・重なり・誤字は見当たらず、順序は台本どおり。有料CTAはnoteマガジン1件(tradeoff-5kanri)、他は無料解説リンク。試験の枠の記述はサイト記事と一致し合格の約束なし。音声と動画の再生は未確認",
-      "at": "2026-12-27T08:27:28.665Z",
+      "note": "表紙と全118場面の一覧、台本、説明文を確認。題名と表紙は中身と一致し、場面順は台本どおり、一覧で文字の切れ・重なり・誤字は見当たらない。章の時刻は字幕と一致。記述式の枠(3時間30分・600字5枚・択一と合算)はサイト記事と一致。有料CTAはnote 5管理クロストレードオフの1つ(ほかに無料解説のリンク、HTTP 200)。合格の約束なし。確認していないもの: 音声、動画の通し再生、各場面の原寸表示",
+      "at": "2026-12-29T00:31:39.086Z",
       "visualDigest": "bcb45139b6db9e99845b65059ff7e709d1a57e8ffaf3198941f90273f7049e37",
-      "finalDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab",
-      "contentDigest": "ac56445820fe92b9106bae80c2b2bfcf2cd3a8ede7acfa6cb59f235ce066a0ab"
+      "finalDigest": "2cba4b3a0d974e865f143ee0e27641652c627048dc9a69aa04de9bbdbf43aab2",
+      "contentDigest": "2cba4b3a0d974e865f143ee0e27641652c627048dc9a69aa04de9bbdbf43aab2"
     },
     "concrete-engineer/ce-kiso-ippon/youtube.longform": {
       "verdict": "pass",
@@ -969,35 +969,35 @@
     },
     "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙・題名・全122場面の一覧シート（6枚は拡大）・台本を確認。切れ・重なり・誤字は見当たらず、章順は台本と一致、架空例の計算は台本と画面で整合。CTAは手計算ドリル（noteのURLは200）で無料記事は補助。持ち物は解き方ガイドの令和8年の記載と一致。音声は未確認、動画ファイルの再生は未確認（尺43:08のみ確認）。軽微: ずれ122.5mm・偏心50秒の画面に『1ラジアン20万秒とする』の前提が出ない（ナレーション台本にはある）。タグに『答案の書き方』（択一試験には合いにくい）",
-      "at": "2026-12-27T08:44:26.490Z",
+      "note": "表紙と場面一覧7枚(122場面・欠け0)を確認、一部は原寸。題名・台本の順序・CTA(有料ドリル1本と無料記事の補助)・日程表現・出題数(解き方ガイドと一致)に問題なし。軽微: scene-038/039の角度図は模式で値の縮尺どおりではない(039は弧に小さな描画の乱れ)。全場面の原寸確認、音声、動画本体の再生は未確認",
+      "at": "2026-12-29T00:31:54.041Z",
       "visualDigest": "e0abb799406e658db99fd95c1b8c9353832626c511ee057f47e6d772c19a4fb9",
-      "finalDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1",
-      "contentDigest": "2456f637eea8656f51ce06850f4ee267671932d2f60e8ac7c950c96f1f8293a1"
+      "finalDigest": "f057008b54a8b68510ff3a1bbf673701429de5e2962e494773c6e1d1ebd4e1a6",
+      "contentDigest": "f057008b54a8b68510ff3a1bbf673701429de5e2962e494773c6e1d1ebd4e1a6"
     },
     "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙・全90場面の一覧を目視。前回不合格の場面22 water-limit・63 total-checkは差し替え後を原寸と動画フレームで確認し問題なし。数値・順序・章時刻・CTAは台本と一致。音声は未確認",
-      "at": "2026-12-28T07:37:03.361Z",
-      "visualDigest": "b2d9c187c9fe43ab411c35206c206c4fb4979b3f74a73ac353ab8cb1090b2379",
-      "finalDigest": "baac4be8499a61718bf9f21f7d1bc5eb8833a21eae984964530dc9ea9084a9a9",
-      "contentDigest": "baac4be8499a61718bf9f21f7d1bc5eb8833a21eae984964530dc9ea9084a9a9"
+      "note": "表紙と全90場面(一覧)を確認。題名一致・章順は台本どおり・計算値は台本の検算と一致・目立つ切れや重なり無し。商品CTAは1つ(ce-mix-jis-practice、products.jsonで公開中・12問と一致)、ほかに無料解説へのリンク1件。試験日の記述なし。音声は未確認。",
+      "at": "2026-12-29T00:49:36.014Z",
+      "visualDigest": "7f90fcff025b68c3fa8ef2d89d113de6d521320c8cb24bc32079a7c2d74a2e7f",
+      "finalDigest": "1ccf71e050c71cce4f6b5bf7e316763c8bc59ac60ec9217af3b5f0cd5c71bb2a",
+      "contentDigest": "1ccf71e050c71cce4f6b5bf7e316763c8bc59ac60ec9217af3b5f0cd5c71bb2a"
     },
     "pe-construction/pe-fugoukaku-ichinen/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全76場面のシートを確認。一部の場面と章の開始位置は動画(sha ac070036)のコマで照合。章順は台本と一致、有料CTAは必須I模範解答集の1本(ほかに無料解説リンク1本)、日程は例年表現で exam-calendar と矛盾なし。表紙に建設部門の表記は無い(題名にはある)。音声は未確認。",
-      "at": "2026-12-27T10:24:05.555Z",
-      "visualDigest": "9616ed47eb8b1cd56cdff064a64601cc980d989b06a7c72ac641c7edd4b773c4",
-      "finalDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4",
-      "contentDigest": "acb1fbacb547c67c15507470ad4c30daa3ba35bfd43a5eb65fa74870a99832d4"
+      "note": "表紙・題名・場面76枚(001は表紙)を確認し、切れ・重なり・誤字は見当たらず、順序は台本と一致。合格基準60%(必須40点中24点・選択60点中36点)・4月申込/7月筆記/11月発表は台本と暦に矛盾なし。説明欄の主CTAは建設部門必須I教材1件(ほかに無料の関連解説リンク1件)。軽微: 概要欄の章名が場面の章題と一部異なる。音声・動画本体の再生は未確認",
+      "at": "2026-12-29T00:46:53.869Z",
+      "visualDigest": "685748e2d0abe2c1d66365ebd6c6aa783eef037f0f1de4a95086bff7740862d6",
+      "finalDigest": "0ab08b5a641824d4feedbb4ea8152a867ac9bf417571705b328cbfa84d1220b5",
+      "contentDigest": "0ab08b5a641824d4feedbb4ea8152a867ac9bf417571705b328cbfa84d1220b5"
     },
     "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙・題名は中身と一致。場面一覧108枚と動画から約20秒ごとに抜いた画面で、切れ・重なり・誤字は見当たらず、順序は台本と一致。主CTAはnote択一過去問PDF(令和元〜7年度)の1つで、無料解説は補助リンク(動画方針どおり)。試験日の記述は無く、合格の約束も無い。年数と合計307/720は台本の集計表と整合(問題ごとの分類は未再集計)。音声は未確認、リンクの到達確認も未実施。",
-      "at": "2026-12-27T10:45:26.011Z",
-      "visualDigest": "7f1dd5cf3b35863cf796c4da5fa544cade7ec217fd3e60c0b36680ecb37d0806",
-      "finalDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913",
-      "contentDigest": "f8f83392e18d554fa12c55927dc725c50c9257a6bb1dbed911626b08a4548913"
+      "note": "表紙と場面一覧108枚(欠け0)を台本と照合。表紙・題名は中身に合い、一覧上で切れ・重なり・誤字は見当たらず、順序は台本どおり。主CTAはnote択一PDF1件(台帳の公開商品・令和元〜7年度280問と一致、ほかは無料解説の補助リンク)。試験日の記述なし、基準日4月1日の説明はr05/r07/r08記事と一致。合格の約束なし。年数の集計は台本の割当表を採用し再計算せず。音声と動画の再生は未確認。",
+      "at": "2026-12-29T00:56:22.573Z",
+      "visualDigest": "03902c117e090539316a910ce8dd3198425a893d2f8552a6cc528cce37f1dea6",
+      "finalDigest": "f135392cf47ebdd4eedacc5a496f4828d69f783a4ce005be61f2bc8e2475f259",
+      "contentDigest": "f135392cf47ebdd4eedacc5a496f4828d69f783a4ce005be61f2bc8e2475f259"
     },
     "civil-construction-1/owner-shinro-hikaku/youtube.longform": {
       "verdict": "pass",
@@ -1025,11 +1025,11 @@
     },
     "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全90場面の一覧を確認。表紙・題名と中身が一致し、場面順は台本どおり。一覧の解像度で切れ・重なり・誤字は見当たらない。概要欄のチャプター時刻はレンダーマニフェスト(28:46)と一致、主CTAはnote教材1本(ce-mix-jis-practice)と無料の解説リンク。試験日の記述なし。軽微:タグの「答案の書き方」は四肢択一の技士と合いにくい。未確認:音声・動画の再生、基準値の原典照合",
-      "at": "2026-12-27T10:35:38.008Z",
-      "visualDigest": "8b9389674184afb245e3c8a315facd8ec352dd34449223f5ee43bad788c881b0",
-      "finalDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e",
-      "contentDigest": "f5954ddb981c5cde45841c5038f74ded71664dd607b0de6ba7ef374102b8fd6e"
+      "note": "表紙・題名・全90場面の一覧(一部は原寸)・台本・説明文を確認。章の時刻は字幕と一致、CTAのnote教材は公開済み扱い(原稿frontmatter)、日程の記述なし。軽微: 一問目(scene-079)の図が中央を強調し答えを示唆し、矢印の向きがscene-012と逆。音声は未確認。動画の通し視聴はしていない",
+      "at": "2026-12-29T00:59:41.280Z",
+      "visualDigest": "e5b7ef81d5e4844a2e3bd64f09d0ff5d2e99db36fa854bc21ecea4e9d42683e7",
+      "finalDigest": "97a574ec29be3288b8a1f7132cdb80efa83c85489e745bccdeb33f90151b6ce2",
+      "contentDigest": "97a574ec29be3288b8a1f7132cdb80efa83c85489e745bccdeb33f90151b6ce2"
     },
     "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform": {
       "verdict": "pass",
@@ -1102,6 +1102,22 @@
       "visualDigest": "a3b8d3309d0ad946ed514db449c4a34ff90f48b7a1d61f95465b0f7719d49d9f",
       "finalDigest": "f91f7662cfd6181ab2dcb2dfe0c6a83f370ffd1fa116754a48934438f510e023",
       "contentDigest": "f91f7662cfd6181ab2dcb2dfe0c6a83f370ffd1fa116754a48934438f510e023"
+    },
+    "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform": {
+      "verdict": "fail",
+      "note": "場面9(4:05-4:40)の台本・字幕が「2025年度より前の受講者は、もう一度受ける」で、画面の「2025年度以前は再受講」と食い違う。修了証は2年間有効(記事: 2027年度は2026年度か2027年度の講習が必要)なので2025年度の受講者も再受講が必要だが、「より前」だと2025年度は受け直さなくてよいと読める。ナレーションと字幕を「2025年度以前」(または「2025年度までの」)に直して音声・動画を作り直す。表紙・場面20枚の文字・日程・費用・合格率に他の指摘なし。音声は未確認",
+      "at": "2026-12-29T00:55:53.041Z",
+      "visualDigest": "b34036595237ad5e6f48ffc952bf840053f0c6329326ce5f50d0758a5a4b752f",
+      "finalDigest": "54e1cf6fe669371fc449ded910e9b674ec59fb45a78f47384795356c6897f191",
+      "contentDigest": "54e1cf6fe669371fc449ded910e9b674ec59fb45a78f47384795356c6897f191"
+    },
+    "rccm/rccm-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と場面一覧20枚(欠け0)を確認し、主な場面は原寸で確認。文字の切れ・重なり・誤字は見当たらず、順序は台本と一致。CTAはサイトの全体像記事1件。日程はexam-calendarと一致し、令和7年度の合格基準と合格率34.4%は公式の合格発表ページと一致。表紙の「験」の上に小さな描画の跡があるが可読性に影響なし。音声と完成動画の再生は未確認",
+      "at": "2026-12-29T00:58:58.227Z",
+      "visualDigest": "853444b5f111877d4a17657cf60af5d874e79ebda44c3479dd7fd6d1f64502c3",
+      "finalDigest": "b219de220aec357018fa63a515de91e945b4309ede83b90dd6d7ac78fc52da9e",
+      "contentDigest": "b219de220aec357018fa63a515de91e945b4309ede83b90dd6d7ac78fc52da9e"
     }
   }
 }
