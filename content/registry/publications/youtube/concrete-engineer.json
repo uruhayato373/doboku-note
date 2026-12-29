@@ -233,7 +233,7 @@
       "work": "ce-haigou-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/scene-001",
@@ -345,7 +345,42 @@
         "contentSha256": "192e11a3420e3f0994d7762ed826793b53f5b524a5476f055b3e57eec783c2fd"
       },
       "times": {
-        "rendered": "2026-12-29T02:42:24.830Z"
+        "rendered": "2026-12-29T02:42:24.830Z",
+        "uploaded": "2026-12-29T03:05:26.841Z",
+        "scheduled": "2026-12-29T03:05:36.897Z"
+      },
+      "delivery": {
+        "inputSha256": "056876415acd21fc0892d3072de61380537a382b1b3389dccd86ceb8f4b2e8a4",
+        "marker": "dn-single-55758ee70e4fd98f71205df7c0f0730ed040f02f",
+        "uploadRequestedAt": "2026-12-29T03:03:28.721Z",
+        "videoId": "xRDo7YtbZ5w",
+        "processedAt": "2026-12-29T03:05:26.183Z",
+        "thumbnailRequestedAt": "2026-12-29T03:05:27.101Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/default.jpg?sqp=CNzGzNkG&rs=AOn4CLAgKdWaGB7HPMdIQyuNgd6Q6NFXYA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/mqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLB_1Lxff6vNhnntnkjMm5Peen16AA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/hqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLCoRESkXyqjJzOiuK__7uskMMOKAA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/sddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLAcV5tRN9dOgNdVv61qOtvnnUQS1g",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/maxresdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLBMslyZfsO5Ku-PJJsI1wAUyxKjwg",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/fhddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLBa8uLMQ97ERlFCQrct74eIpZTtgA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:05:30.780Z",
+        "scheduleRequestedAt": "2026-12-29T03:05:32.799Z",
+        "scheduleAt": "2027-01-02T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:05:36.897Z"
+      },
+      "platform": {
+        "id": "xRDo7YtbZ5w",
+        "url": "https://www.youtube.com/watch?v=xRDo7YtbZ5w",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:05:30.780Z"
       }
     },
     {
