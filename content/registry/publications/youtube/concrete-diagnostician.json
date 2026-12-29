@@ -392,7 +392,7 @@
       "work": "cd-shoujou-rekka-miwake",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/scene-001",
@@ -515,7 +515,42 @@
         "contentSha256": "cc887e9471618fcd648363bd91e1325fca4bb693f7e002be4afc9559fd55fa83"
       },
       "times": {
-        "rendered": "2026-12-29T02:42:57.496Z"
+        "rendered": "2026-12-29T02:42:57.496Z",
+        "uploaded": "2026-12-29T03:12:03.630Z",
+        "scheduled": "2026-12-29T03:12:13.438Z"
+      },
+      "delivery": {
+        "inputSha256": "86239bbfaca7dff72ae82fbf104eda746db9e3faf28a58fd6c9370b7f79cf540",
+        "marker": "dn-single-5e5f2ddc03db02f5916cd1ccb3ed956ab91a8386",
+        "uploadRequestedAt": "2026-12-29T03:09:59.365Z",
+        "videoId": "CoR3bQFV4XM",
+        "processedAt": "2026-12-29T03:12:02.986Z",
+        "thumbnailRequestedAt": "2026-12-29T03:12:04.036Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/default.jpg?sqp=CIjJzNkG&rs=AOn4CLDTDJkVdIR4SmawPzT1Ae0rLI-bTg",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/mqdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLCQFCkyKhjiOepsrgaxk-nSc_nVAQ",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/hqdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLDeqDp2oe9qGiFpx5cG9N2yARYYRA",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/sddefault.jpg?sqp=CIjJzNkG&rs=AOn4CLBbhhb4kR6WEIYEtS9Z9obFYB2A1A",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/maxresdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLA3mY5Xx1_1-6lyjd9x55Fk3rAM-Q",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/fhddefault.jpg?sqp=CIjJzNkG&rs=AOn4CLD3-RwGEM8v9cjPIGgazVHFlXGz1Q"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:12:07.611Z",
+        "scheduleRequestedAt": "2026-12-29T03:12:09.580Z",
+        "scheduleAt": "2027-01-03T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:12:13.438Z"
+      },
+      "platform": {
+        "id": "CoR3bQFV4XM",
+        "url": "https://www.youtube.com/watch?v=CoR3bQFV4XM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:12:07.611Z"
       }
     }
   ]
