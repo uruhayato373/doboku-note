@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "fundamental-information-engineer",
+  "works": [
+    {
+      "id": "fe-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/fundamental-information-engineer/fe-shiken-zentaizou",
+      "qa": {
+        "avg": 2,
+        "blocks": 3,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "257a4934ef417bef88df4ffdf30fa206850ae14bd8a6f08a2452f17b91227563"
+      }
+    }
+  ]
+}
