@@ -19,7 +19,7 @@ import { join, resolve } from 'node:path';
 
 import { COCONALA_SERVICES } from '../../src/lib/coconala-services.ts';
 import { NOTE_MAGAZINES } from '../../src/lib/note-magazines.ts';
-import { loadRegistry, qualificationLabel, qualificationShortLabel } from '../lib/qualification-registry.mjs';
+import { loadRegistry } from '../lib/qualification-registry.mjs';
 import { SITE_ORIGIN } from '../lib/site-identity.mjs';
 import { loadSiteRoutes, siteArticleUrl } from '../lib/site-links.mjs';
 import { setUtmParams } from '../lib/utm-contract.mjs';
@@ -29,6 +29,7 @@ import { voicevoxCredit } from '../lib/voicevox-credit.mjs';
 import { buildYoutubeFunnelDescription, reviseYoutubeFunnelDescription } from '../lib/youtube-funnel-description.mjs';
 import { loadVideoState, saveVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
+import { longformExamMeta, longformTitle } from '../lib/youtube-longform-exam.mjs';
 import { isCompilationPack } from '../lib/video-compilation.mjs';
 import { authorityNotice } from '../lib/youtube-authority-notice.mjs';
 import { chapterStarts, clock, isChapterScene } from '../lib/youtube-chapters.mjs';
@@ -41,7 +42,10 @@ const TARGET_EXAMS = [
   'civil-construction-1', 'civil-construction-2',
   'concrete-engineer', 'concrete-chief-engineer', 'pe-first-stage',
   'pe-construction', 'pe-comprehensive-management',
-  'rccm', 'concrete-diagnostician', 'assistant-surveyor',
+  'rccm', 'concrete-diagnostician', 'assistant-surveyor', 'surveyor',
+  'pe-water-supply', 'pe-fisheries',
+  'building-construction-1', 'pipe-work-1', 'pavement-1',
+  'it-passport', 'fundamental-information-engineer', 'applied-information-engineer', 'administrative-scrivener',
 ] as const;
 
 type TargetExam = (typeof TARGET_EXAMS)[number];
@@ -74,6 +78,8 @@ function writeJson(path: string, value: unknown) {
 }
 
 function loadPacks(exam: TargetExam) {
+  // 対象に足しただけで、まだ動画パックが無い資格もある
+  if (!existsSync(join(PACKS_ROOT, exam))) return [];
   return readdirSync(join(PACKS_ROOT, exam), { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((entry) => {
@@ -319,14 +325,17 @@ const EXTRA_KEYWORD: Record<TargetExam, string> = {
   rccm: '建設コンサルタント', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
   'assistant-surveyor': '測量士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
   'concrete-diagnostician': 'コンクリート', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'surveyor': '測量', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'pe-water-supply': '技術士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'pe-fisheries': '技術士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'building-construction-1': '施工管理技士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'pipe-work-1': '施工管理技士', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'pavement-1': '舗装', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'it-passport': 'IT資格', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'fundamental-information-engineer': 'IT資格', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'applied-information-engineer': 'IT資格', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
+  'administrative-scrivener': '法律資格', // qualification-ssot: allow YouTube の追加検索語で資格名ではない
 };
-function examMeta(exam: TargetExam) {
-  const label = qualificationShortLabel(REGISTRY, exam);
-  const extra = EXTRA_KEYWORD[exam];
-  // 動画タグは「正式名・短い名前」、短い名前が正式名と同じならファミリーの語を足す（従来の並びと同じ）
-  const tags = [...new Set([qualificationLabel(REGISTRY, exam), label, ...(label === qualificationLabel(REGISTRY, exam) ? [extra] : [])])];
-  return { label, tags, hashtags: `#${label.replace(/\s+/g, '')} #${extra} #試験対策` };
-}
 
 /** 総まとめの概要欄チャプター（0:00 始まり）。章の区切り画面 cNN-title の字幕（第N章 題）と、実尺の開始時刻から作る */
 function compilationChapters(dir: string, rendered: any) {
@@ -338,11 +347,9 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
   const compilation = isCompilationPack(dir);
   const artifact = assertMedia(manifest.packId, compilation ? 3600 : 1200);
   const credit = voicevoxCredit(artifact.rendered.speaker);
-  const exam = examMeta(manifest.exam);
+  const exam = longformExamMeta(REGISTRY, manifest.exam, manifest.title, EXTRA_KEYWORD[manifest.exam]);
   const link = cta(manifest);
-  // 制作見出しが資格名で始まるときは落とす（【1級土木】1級土木 第一次検定、【測量士補】測量士補｜計算問題 と重なるため）
-  const heading = [' ', '｜'].some((sep) => manifest.title.startsWith(`${exam.label}${sep}`)) ? manifest.title.slice(exam.label.length + 1) : manifest.title;
-  const title = `【${exam.label}】${heading}`;
+  const title = longformTitle(exam.label, manifest.title);
   if (title.length > 100) throw new Error(`${manifest.packId}: YouTube title が100字超`);
   const description = buildYoutubeFunnelDescription({
     intro: `${manifest.audience}向けに、「${manifest.title}」を解説します。`,

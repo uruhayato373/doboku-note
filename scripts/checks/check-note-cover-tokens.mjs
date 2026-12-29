@@ -122,7 +122,12 @@ function main() {
   }
 
   // 2) 死んだエントリ（どの記事 dir からも参照されない宣言）
+  //    note の記事が無く動画だけで使う色は videoOnly と書く。記事ができたら印を外す（外し忘れも違反にする）
   for (const [slug, v] of exams) {
+    if (v.videoOnly) {
+      if (usedSlugs.has(slug)) violations.push({ rule: 'stale-video-only', at: `${TOKENS} exams.${slug}`, msg: 'note の記事があるのに videoOnly が付いている（印を外す）' });
+      continue;
+    }
     if (v.dir && !usedSlugs.has(slug)) {
       violations.push({
         rule: 'dead-entry',
