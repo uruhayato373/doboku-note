@@ -8,7 +8,7 @@
       "work": "sv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "surveyor/sv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-001",
@@ -48,6 +48,9 @@
         "by": "policy",
         "at": "2026-12-29T02:35:25.679Z",
         "contentSha256": "64dd993e2c8081799646f11f3985687b4b8d555450fbd16508502939e1fea8b5"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:14:39.440Z"
       }
     }
   ]

@@ -420,7 +420,7 @@
       "work": "pe1-kiso-keisan-matome",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/cover",
         "scene-001": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/scene-001",
@@ -559,6 +559,9 @@
         "by": "policy",
         "at": "2026-12-29T01:31:10.647Z",
         "contentSha256": "76e2ee3bb378f89d0b866bf9d0635ff08b89207e0b77619506b9efc9e26b531e"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:17.772Z"
       }
     },
     {

@@ -3205,7 +3205,7 @@
       "work": "pe-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-construction/pe-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-001",
@@ -3245,6 +3245,9 @@
         "by": "policy",
         "at": "2026-12-29T01:31:09.341Z",
         "contentSha256": "659043e0cfdf79b749432db727cb179d6e05583baa23f3504f16f960ca6dca49"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:05.740Z"
       }
     },
     {

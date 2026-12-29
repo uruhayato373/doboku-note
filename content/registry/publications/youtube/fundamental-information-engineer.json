@@ -8,7 +8,7 @@
       "work": "fe-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-001",
@@ -47,6 +47,9 @@
         "by": "policy",
         "at": "2026-12-29T02:35:26.883Z",
         "contentSha256": "e2f9ce8fdd427aaa27c9b6694d444b608eaba0a7b4cbad5d436ad9d343eb6797"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:14:50.924Z"
       }
     }
   ]

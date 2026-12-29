@@ -602,7 +602,7 @@
       "work": "ce-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-001",
@@ -642,6 +642,9 @@
         "by": "policy",
         "at": "2026-12-29T01:46:45.628Z",
         "contentSha256": "12cf2fcb6c6b3978fbe474c525283c7e1584f61607aa0b24eb877f42229422e0"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:40.065Z"
       }
     },
     {

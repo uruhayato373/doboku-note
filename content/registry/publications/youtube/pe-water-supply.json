@@ -8,7 +8,7 @@
       "work": "pw-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-001",
@@ -48,6 +48,9 @@
         "by": "policy",
         "at": "2026-12-29T02:10:22.087Z",
         "contentSha256": "bb3aa3dd9659160a8c0028949083ae59bedf426af9ad430b26b960a51d4c9eeb"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:14:17.094Z"
       }
     }
   ]

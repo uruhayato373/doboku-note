@@ -345,7 +345,7 @@
       "work": "cd-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-001",
@@ -385,6 +385,9 @@
         "by": "policy",
         "at": "2026-12-29T01:31:08.813Z",
         "contentSha256": "437988cdddd47ea4cd1be37fa7017ed2aa4a081ad9002f3836e19c0c78bbef7f"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:00.657Z"
       }
     },
     {

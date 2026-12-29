@@ -2079,7 +2079,7 @@
       "work": "c1-kouzou-suiri-kiso",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform/scene-001",
@@ -2218,6 +2218,9 @@
         "by": "policy",
         "at": "2026-12-29T01:54:40.644Z",
         "contentSha256": "13e7361cd84b12d0f76cd3c8aa72567cc50ccd425147047780ae04edb073ce68"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:53.706Z"
       }
     },
     {
@@ -2304,7 +2307,7 @@
       "work": "c1-next-pe-construction",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "civil-construction-1/c1-next-pe-construction/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-next-pe-construction/youtube.longform/scene-001",
@@ -2370,6 +2373,9 @@
         "by": "policy",
         "at": "2026-12-29T01:54:41.201Z",
         "contentSha256": "34d1a693cbddeb9704d5b98685ffa8899df49c7491b7c0e79068e9b23def61fb"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:14:10.820Z"
       }
     },
     {

@@ -191,7 +191,7 @@
       "work": "cem-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/scene-001",
@@ -230,6 +230,9 @@
         "by": "policy",
         "at": "2026-12-29T01:31:09.856Z",
         "contentSha256": "1e4ad279d35592e53f774e06ccd94c38048d3fdaf4cd1bcea86967f86e357a19"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:11.272Z"
       }
     },
     {
