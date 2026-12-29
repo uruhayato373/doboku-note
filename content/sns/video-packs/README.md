@@ -4,7 +4,7 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **130**（更新: 2026-12-29）
+パック数: **129**（更新: 2026-12-29）
 
 ## 1級土木施工管理技士（37）
 
@@ -141,15 +141,14 @@
 | `rccm-mondai1-keiken-kakikata` | RCCM｜問題Ⅰの業務経験の書き方 — 証明書と整合させ、判断を主語に書く | 問題Ⅰで業務の選び方と、技術上・業務上の問題点の書き分けが分からず、業務の説明だけで字数が終わる | howto | 公開 | 台本/構成 | `rccm-mondai1-template` |
 | `rccm-mondai3-ronbun-kata` | RCCM｜問題Ⅲの論文の型 — 骨子・用語の因果・配分・立場 | 問題Ⅲで、テーマが選べない中の備え方と、指定用語の使い方、設問①②の配分が分からず、用語を並べるだけの答案になる | howto | 公開 | 台本/構成 | `rccm-mondai3-magazine` |
 
-## コンクリート技士（5）
+## コンクリート技士（4）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `ce-haigou-kakunin-jun` | コンクリート技士 配合計算を、確認順で1問解き切る | 配合計算で、百分率・単位・空気量・表面水のどこかでずれ、選択肢の数字と合わない | howto | 公開 | 台本/構成 | `ce-mix-jis-practice` |
 | `ce-haigou-tekeisan-tooshi` | コンクリート技士｜配合計算を最初から最後まで手で解く | 配合計算の途中で、次に何を求めるか、割るか掛けるかが分からなくなる | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
 | `ce-kiso-ippon` | コンクリートの基礎を1本で｜材料・配合・施工・劣化 | 材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない | exam-point | 予約 | 台本/構成 | `ce-mix-jis-practice` |
-| `ce-shiken-zentaizou` | コンクリート技士 試験の全体像｜受験資格から勉強の順番まで | 受験資格、出題範囲、合否の決まり方、申込の流れ、勉強の順番のどこから確かめればよいか分からない | roadmap | 未登録 | 台本/構成 | `site-article` |
-| `ce-uchikomi-zenjitsu-dakkei` | コンクリートの打込み｜前日の準備から型枠を外すまで | 打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない | howto | 下書き | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-uchikomi-zenjitsu-dakkei` | コンクリートの打込み｜前日の準備から型枠を外すまで | 打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
 
 ## コンクリート主任技士（14）
 

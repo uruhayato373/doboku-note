@@ -146,6 +146,17 @@
       "soft": "#3F7FAD",
       "accent": "#9C3D1E"
     },
+    "building-construction": {
+      "comment": "建築施工管理技士。note の記事が無く、動画の表紙と画面だけで使う（videoOnly）。common と同じブロンズを明示で列挙する。",
+      "videoOnly": true,
+      "dir": "建築施工管理",
+      "qualification": "building-construction-1",
+      "hue": "bronze",
+      "base": "#9A6B1E",
+      "deep": "#744F12",
+      "soft": "#BC8A36",
+      "accent": "#16365C"
+    },
     "it-passport": {
       "comment": "ITパスポート。サイトの --exam-it-passport（#9a6b1e）と同じブロンズ（common と同色を明示で列挙）。authority は運営者の資格に ITパスポートが無いので持たせない。",
       "dir": "ITパスポート",
