@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "packId": "gs-shiken-zentaizou",
+  "exam": "administrative-scrivener",
+  "title": "試験の全体像｜受験資格・配点と足切り・勉強の順番",
+  "audience": "行政書士試験を受けたいと考え始めた人",
+  "pain": "科目の配点、足切り、記述の扱いと、何から始めるかが分からない",
+  "promise": "受験資格から勉強の順番まで、全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-administration/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-civil/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-writing/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-multiple/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-knowledge/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-constitution/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/textbook-procedure/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/administrative-scrivener/primary-r07-houreitou/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://gyosei-shiken.or.jp/doc/guide/guide.html",
+      "title": "行政書士試験研究センター 令和8年度行政書士試験のご案内"
+    },
+    {
+      "type": "external",
+      "url": "https://gyosei-shiken.or.jp/doc/abstract/abstract.html",
+      "title": "行政書士試験研究センター 試験の概要"
+    },
+    {
+      "type": "external",
+      "url": "https://gyosei-shiken.or.jp/pdf/basis.pdf",
+      "title": "令和7年度行政書士試験合否判定基準"
+    },
+    {
+      "type": "external",
+      "url": "https://gyosei-shiken.or.jp/pdf/r8sample.pdf",
+      "title": "令和8年度行政書士試験案内（サンプル）"
+    },
+    {
+      "type": "external",
+      "url": "https://gyosei-shiken.or.jp/pdf/trans.pdf",
+      "title": "最近10年間における行政書士試験結果の推移"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/administrative-scrivener/textbook-administration/article.mdx",
+    "campaign": "gs-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "行政書士試験の全体像｜受験資格・配点と足切り・勉強の順番",
+      "行政書士を受ける前に｜合格の3条件と勉強の始め方"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと範囲",
+        "body": "合格の条件と登録の違い"
+      },
+      {
+        "at": "1:12",
+        "title": "受験資格と試験の形",
+        "body": "形式と配点"
+      },
+      {
+        "at": "3:22",
+        "title": "合否の決まり方",
+        "body": "3条件と合格率"
+      },
+      {
+        "at": "5:08",
+        "title": "日程と申込",
+        "body": "令和8年度の例"
+      },
+      {
+        "at": "6:48",
+        "title": "勉強の順番",
+        "body": "過去問、行政法と民法、記述"
+      }
+    ],
+    "free": [
+      "受験資格・配点・合否の条件・勉強の順番"
+    ],
+    "paid": [
+      "過去問の解説以外の有料教材の本文"
+    ],
+    "beforeScript": [
+      "令和9年度の日程は未公表。7月の公示と案内が出たら照合する",
+      "配点は令和7年度の合否判定基準"
+    ]
+  }
+}

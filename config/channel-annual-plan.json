@@ -38,10 +38,10 @@
     "calendarBasis": "2027 年度の日程は公式発表前で確定しない。window の月は config/exam-calendar.json の 2026 年度の実績を目安にした仮の月で、anchors の行事が公式に出たら改める。試験日はこの設定へ写さない",
     "frontLoad": {
       "from": "2026-11-13",
-      "to": "2026-12-15",
+      "to": "2027-01-31",
       "weeklyMax": 14,
-      "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。在庫が尽きる 12 月上旬の後は、元の週 2 本（山場 3 本）に戻す（同日の決定・DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json",
-      "decidedAt": "2026-11-12"
+      "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。運営者の決定（2026-12-29）で、在庫 12 本と全資格の試験の全体像 17 本も最短で出すため 1 月末まで延ばした。その後は、元の週 2 本（山場 3 本）に戻す（DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json",
+      "decidedAt": "2026-12-29"
     }
   },
   "metrics": {
@@ -3687,10 +3687,10 @@
       "id": "c1-mindset-next-pe-2027",
       "exam": "civil-construction-1",
       "format": "mindset",
-      "title": "1級の次に技術士を受ける前に（候補）",
+      "title": "1級の次に技術士を受ける前に（試行）",
       "stance": "beyond-next-license",
       "materials": {
-        "status": "proposed",
+        "status": "accepted",
         "packs": [],
         "products": [],
         "make": ""
@@ -4733,6 +4733,688 @@
         ],
         "next": "最初の 1 本で平均視聴時間とサイト・note への流入を見て、残りの順番を決める"
       }
+    },
+    {
+      "id": "c2-zentaizou-2027",
+      "exam": "civil-construction-2",
+      "format": "kanban-survey",
+      "title": "2級土木 試験の全体像（試行）",
+      "stance": "civil-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "firstEarlyApplicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "既存の全体像の動画（c2-niji-gakka-mihon）は第二次だけ。受検の順序の動画は年度の順番だけで、試験の中身は扱っていない",
+      "reason": {
+        "reader": "2級を受けようと決めたが、受検資格・科目・一次と二次の関係が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受検資格、第一次と第二次の中身、勉強の順番を1本で示し、詳しい表はサイトの試験概要で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・論点別の動画とサイトへの移動を見て、ほかの資格（RCCM・総監）へ広げるか決める"
+      }
+    },
+    {
+      "id": "c1-zentaizou-2027",
+      "exam": "civil-construction-1",
+      "format": "kanban-survey",
+      "title": "1級土木 試験の全体像（試行）",
+      "stance": "civil-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "applicationOpen",
+        "first"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "受検の順序（c1-juken-junjo-2027）と一次の出題数（c1-ichiji-derujun-tokuten）は別々の動画。受検資格から二次までを通す説明は無い",
+      "reason": {
+        "reader": "1級を受けようと決めたが、受検資格・一次と二次の中身・始める順番が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受検資格、第一次と第二次の中身、勉強の順番を1本で示し、論点別の動画とサイトの試験概要へつなぐ",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・論点別の動画とサイトへの移動を見て、ほかの資格（RCCM・総監）へ広げるか決める"
+      }
+    },
+    {
+      "id": "pc-zentaizou-2027",
+      "exam": "pe-construction",
+      "format": "kanban-survey",
+      "title": "技術士 建設部門 試験の全体像（試行）",
+      "stance": "pc-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-02",
+        "to": "2027-04"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "公開中の動画は区分ごとの書き方・科目の読み方・口頭試験が中心。申込から筆記・口頭までを通す説明は無い",
+      "reason": {
+        "reader": "技術士を受けようと決めたが、申込の書類から筆記・口頭までの流れと配分が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "申込の書類、必須Ⅰ・選択Ⅱ・Ⅲ、口頭試験の役割と準備の順番を1本で示し、書き方の動画と記事へつなぐ",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・論点別の動画とサイトへの移動を見て、ほかの資格（RCCM・総監）へ広げるか決める"
+      }
+    },
+    {
+      "id": "ce-zentaizou-2027",
+      "exam": "concrete-engineer",
+      "format": "kanban-survey",
+      "title": "コンクリート技士 試験の全体像（試行）",
+      "stance": "ce-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-04",
+        "to": "2027-07"
+      },
+      "anchors": [
+        "applicationOpen",
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/concrete-engineer/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "基礎の長い講義（ce-kiso-ippon）と配合計算はどちらも中身の学習。受験資格・出題範囲・勉強の順番は扱っていない",
+      "reason": {
+        "reader": "技士を受けようと決めたが、受験資格・出題範囲・勉強の順番が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、出題範囲の8つの柱、勉強の順番を1本で示し、基礎の講義と配合計算の動画へつなぐ",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/concrete-engineer/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・論点別の動画とサイトへの移動を見て、ほかの資格（RCCM・総監）へ広げるか決める"
+      }
+    },
+    {
+      "id": "cm-zentaizou-2027",
+      "exam": "pe-comprehensive-management",
+      "format": "kanban-survey",
+      "title": "技術士 総監 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-comprehensive-management/general-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "書き方と口頭の動画が中心で、択一・記述・口頭と受験資格を通す説明は無い",
+      "reason": {
+        "reader": "総監を受けるか考えているが、択一・記述・口頭の役割とほかの部門との違いが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-comprehensive-management/general-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "rc-zentaizou-2027",
+      "exam": "rccm",
+      "format": "kanban-survey",
+      "title": "RCCM 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationDeadline"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/rccm/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "問題Ⅰと問題Ⅲの書き方だけ。4つの問題と CBT の流れを通す説明は無い",
+      "reason": {
+        "reader": "RCCM を受けようと決めたが、受験資格・問題Ⅰ〜Ⅳ・CBT の流れが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/rccm/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "cd-zentaizou-2027",
+      "exam": "concrete-diagnostician",
+      "format": "kanban-survey",
+      "title": "コンクリート診断士 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/concrete-diagnostician/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "問題Bの書き方と合格発表後の進路だけ。講習から試験までを通す説明は無い",
+      "reason": {
+        "reader": "診断士を目指したいが、講習の受講・択一・記述の関係が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/concrete-diagnostician/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "wa-zentaizou-2027",
+      "exam": "pe-water-supply",
+      "format": "kanban-survey",
+      "title": "技術士 上下水道部門 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-water-supply/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "上下水道部門を受けようと決めたが、科目の選び方と筆記・口頭の流れが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-water-supply/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "fi-zentaizou-2027",
+      "exam": "pe-fisheries",
+      "format": "kanban-survey",
+      "title": "技術士 水産部門 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pe-fisheries/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "水産部門を受けようと決めたが、科目の選び方と筆記・口頭の流れが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pe-fisheries/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "bc-zentaizou-2027",
+      "exam": "building-construction-1",
+      "format": "kanban-survey",
+      "title": "1級・2級建築施工管理技士 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/building-construction/guide-niji-kotaekata/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "1級と2級のどちらから受けるか、第一次と第二次の中身が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/building-construction/guide-niji-kotaekata/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "pw-zentaizou-2027",
+      "exam": "pipe-work-1",
+      "format": "kanban-survey",
+      "title": "1級・2級管工事施工管理技士 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "applicationOpen"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pipe-work/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "1級と2級のどちらから受けるか、第一次と第二次の中身が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pipe-work/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "pv-zentaizou-2027",
+      "exam": "pavement-1",
+      "format": "kanban-survey",
+      "title": "1級・2級舗装施工管理技術者 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/pavement/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "一般試験と応用試験の違いと、何から勉強するかが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/pavement/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "su-zentaizou-2027",
+      "exam": "surveyor",
+      "format": "kanban-survey",
+      "title": "測量士・測量士補 試験の全体像（試行）",
+      "stance": "beyond-exam-overview",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/surveyor/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "測量士補の計算の動画だけ。測量士と測量士補の違いと試験を通す説明は無い",
+      "reason": {
+        "reader": "測量士と測量士補のどちらを受けるか、午前と午後の違いが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/surveyor/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "ip-zentaizou-2027",
+      "exam": "it-passport",
+      "format": "kanban-survey",
+      "title": "ITパスポート 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/it-passport/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "ITパスポートを受けたいが、出題分野・合格基準・CBT の受け方が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/it-passport/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "fe-zentaizou-2027",
+      "exam": "fundamental-information-engineer",
+      "format": "kanban-survey",
+      "title": "基本情報技術者 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/fundamental-information-engineer/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "科目Aと科目Bの違いと、何から勉強するかが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/fundamental-information-engineer/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "ap-zentaizou-2027",
+      "exam": "applied-information-engineer",
+      "format": "kanban-survey",
+      "title": "応用情報技術者 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "exam"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/applied-information-engineer/guide-overview/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "午前と午後の違いと、制度の切り替わりにどう備えるかが分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/applied-information-engineer/guide-overview/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
+    },
+    {
+      "id": "gs-zentaizou-2027",
+      "exam": "administrative-scrivener",
+      "format": "kanban-survey",
+      "title": "行政書士 試験の全体像（試行）",
+      "stance": "overview-start",
+      "materials": {
+        "status": "accepted",
+        "packs": [],
+        "products": [],
+        "make": ""
+      },
+      "role": "attract",
+      "window": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "anchors": [
+        "written"
+      ],
+      "primaryCta": {
+        "kind": "site-article",
+        "targets": [
+          "content/site/administrative-scrivener/textbook-administration/article.mdx"
+        ]
+      },
+      "reuse": "new",
+      "reuseNote": "この資格の動画は無い",
+      "reason": {
+        "reader": "行政書士を受けたいが、科目の配点・足切り・記述の扱いと勉強の順番が分からない",
+        "harm": "A（資格の取得）。合格という目標への近道を探している",
+        "value": "受験資格、試験の中身、合否の決まり方、勉強の順番を通しで示し、詳しい表はサイトの記事で読む",
+        "demand": "主任技士の全体像の動画は 28 日で 108 回再生（うち検索 83 回・2026-11-26〜12-23）。試験直前の数字なので、この資格での需要は未検証",
+        "evidence": [
+          "data/youtube/analytics/2026-12-25.json",
+          "content/site/administrative-scrivener/textbook-administration/article.mdx"
+        ],
+        "next": "公開 28 日後に、検索からの再生・平均視聴時間・サイトへの移動を資格どうしで比べ、続きを作る資格を決める"
+      }
     }
   ],
   "entries": [
@@ -5721,11 +6403,11 @@
       "id": "y27-c1-mindset-next-pe-1",
       "exam": "civil-construction-1",
       "publicationId": "civil-construction-1/c1-next-pe-construction/youtube.longform",
-      "title": "1級の次に技術士を受ける前に（候補）",
+      "title": "1級の次に技術士を受ける前に",
       "action": "new",
       "slot": "c1-mindset-next-pe-2027",
       "priority": "P3",
-      "note": "候補。先の 4 本の結果を見てから採否を決める。章立ては未着手（video-pack.json の outline）"
+      "note": "運営者が未公開の長尺をすべて公開すると決めた（2026-12-29）。台本を公式の値で直して制作する"
     },
     {
       "id": "y27-pc-kanban-goukaku-1",
@@ -6076,6 +6758,179 @@
       "slot": "owner-practice-long-2027",
       "priority": "P2",
       "note": "信頼を築く長尺（2026-12-28 運営者が採用）。台本から作り、完成したら保管で止める。出す日は週次で決める"
+    },
+    {
+      "id": "y27-c2-zentaizou-1",
+      "exam": "civil-construction-2",
+      "title": "2級土木 試験の全体像",
+      "action": "new",
+      "slot": "c2-zentaizou-2027",
+      "deadline": "2027-03-03",
+      "priority": "P1",
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は第一次（前期）の申込開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "civil-construction-2/c2-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-c1-zentaizou-1",
+      "exam": "civil-construction-1",
+      "title": "1級土木 試験の全体像",
+      "action": "new",
+      "slot": "c1-zentaizou-2027",
+      "deadline": "2027-03-23",
+      "priority": "P1",
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受検申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "civil-construction-1/c1-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-pc-zentaizou-1",
+      "exam": "pe-construction",
+      "title": "技術士 建設部門 試験の全体像",
+      "action": "new",
+      "slot": "pc-zentaizou-2027",
+      "deadline": "2027-04-01",
+      "priority": "P1",
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受験申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "pe-construction/pe-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-ce-zentaizou-1",
+      "exam": "concrete-engineer",
+      "title": "コンクリート技士 試験の全体像",
+      "action": "new",
+      "slot": "ce-zentaizou-2027",
+      "priority": "P2",
+      "note": "試験の全体像（2026-12-29 運営者が採用）。2027年度の日程は未公表なので、公表後に期限を入れる。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "concrete-engineer/ce-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-cm-zentaizou-1",
+      "exam": "pe-comprehensive-management",
+      "title": "技術士 総監 試験の全体像",
+      "action": "new",
+      "slot": "cm-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-rc-zentaizou-1",
+      "exam": "rccm",
+      "title": "RCCM 試験の全体像",
+      "action": "new",
+      "slot": "rc-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "rccm/rccm-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-cd-zentaizou-1",
+      "exam": "concrete-diagnostician",
+      "title": "コンクリート診断士 試験の全体像",
+      "action": "new",
+      "slot": "cd-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-wa-zentaizou-1",
+      "exam": "pe-water-supply",
+      "title": "技術士 上下水道部門 試験の全体像",
+      "action": "new",
+      "slot": "wa-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-water-supply/pw-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-fi-zentaizou-1",
+      "exam": "pe-fisheries",
+      "title": "技術士 水産部門 試験の全体像",
+      "action": "new",
+      "slot": "fi-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-fisheries/pf-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-bc-zentaizou-1",
+      "exam": "building-construction-1",
+      "title": "1級・2級建築施工管理技士 試験の全体像",
+      "action": "new",
+      "slot": "bc-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "building-construction-1/bc-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-pw-zentaizou-1",
+      "exam": "pipe-work-1",
+      "title": "1級・2級管工事施工管理技士 試験の全体像",
+      "action": "new",
+      "slot": "pw-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-pv-zentaizou-1",
+      "exam": "pavement-1",
+      "title": "1級・2級舗装施工管理技術者 試験の全体像",
+      "action": "new",
+      "slot": "pv-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pavement-1/pv-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-su-zentaizou-1",
+      "exam": "surveyor",
+      "title": "測量士・測量士補 試験の全体像",
+      "action": "new",
+      "slot": "su-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "surveyor/sv-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-ip-zentaizou-1",
+      "exam": "it-passport",
+      "title": "ITパスポート 試験の全体像",
+      "action": "new",
+      "slot": "ip-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "it-passport/ip-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-fe-zentaizou-1",
+      "exam": "fundamental-information-engineer",
+      "title": "基本情報技術者 試験の全体像",
+      "action": "new",
+      "slot": "fe-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-ap-zentaizou-1",
+      "exam": "applied-information-engineer",
+      "title": "応用情報技術者 試験の全体像",
+      "action": "new",
+      "slot": "ap-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform"
+    },
+    {
+      "id": "y27-gs-zentaizou-1",
+      "exam": "administrative-scrivener",
+      "title": "行政書士 試験の全体像",
+      "action": "new",
+      "slot": "gs-zentaizou-2027",
+      "priority": "P1",
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform"
     }
   ]
 }

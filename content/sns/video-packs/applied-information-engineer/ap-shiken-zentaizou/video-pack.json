@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "packId": "ap-shiken-zentaizou",
+  "exam": "applied-information-engineer",
+  "title": "試験の全体像｜2027年3月の最後の後期と新制度、勉強の順番",
+  "audience": "応用情報技術者の受験を考え始め、いまの試験を受けるか新制度を待つか迷う人",
+  "pain": "午前と午後の違いと、制度の切り替わりにどう備えるかが分からない",
+  "promise": "受験の条件から合否、申込、新制度、勉強の順番まで、全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/applied-information-engineer/guide-gogo-erabikata/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html",
+      "title": "IPA 令和8年度の申込受付期間及び試験実施期間"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/2026/r08kou_exam.html",
+      "title": "IPA 令和8年度後期試験について（受験申込み・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/dbu78f0000005u03-att/youkou_ver1_5_7.pdf",
+      "title": "IPA 試験要綱 Ver.1.5.7（現行制度の合格基準・多段階選抜）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/faq.html",
+      "title": "IPA 試験に関するよくある質問（免除制度）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/reports/toukei.html",
+      "title": "IPA 統計情報（令和7年度の合格率）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/pressrelease/2026/press20261222.html",
+      "title": "IPA プレス発表 情報処理技術者試験の新試験制度の内容について（2026-12-22）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
+      "title": "IPA 2027年度以降の試験制度について"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/dbu78f00000061ay-att/shiken_youkou_ver2_1_0.pdf",
+      "title": "IPA 新試験制度の試験要綱 Ver.2.1.0"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/applied-information-engineer/guide-overview/article.mdx",
+    "campaign": "ap-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 11,
+    "titleCandidates": [
+      "応用情報技術者 試験の全体像｜2027年3月の最後の後期と新制度、勉強の順番",
+      "応用情報を受ける前に｜最後の後期の申込と新制度、勉強の順番"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと範囲",
+        "body": "今の試験の終了と選ぶ道"
+      },
+      {
+        "at": "0:59",
+        "title": "試験の中身と合否",
+        "body": "受験の条件、科目A・B、合格基準"
+      },
+      {
+        "at": "5:12",
+        "title": "2026年度後期の申込と当日",
+        "body": "日程、手数料、合格発表"
+      },
+      {
+        "at": "6:39",
+        "title": "新制度",
+        "body": "公表された区分と未定の事項"
+      },
+      {
+        "at": "8:07",
+        "title": "勉強の順番",
+        "body": "選び方、科目Aから科目Bへ"
+      }
+    ],
+    "free": [
+      "制度・日程・合否の仕組み・勉強の順番"
+    ],
+    "paid": [
+      "出さない（有料教材の本文は使わない）"
+    ]
+  }
+}

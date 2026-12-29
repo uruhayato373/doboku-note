@@ -30,6 +30,7 @@ export type ExamKey =
   | 'surveyor'
   | 'pavement'
   | 'pipe-work'
+  | 'building-construction'
   | 'it-passport'
   | 'fundamental-information-engineer'
   | 'applied-information-engineer'
@@ -69,6 +70,7 @@ export const QUALIFICATION_TO_EXAM_KEY: Readonly<Record<string, ExamKey>> = {
   'pipe-work': 'pipe-work',
   'pipe-work-1': 'pipe-work',
   'pipe-work-2': 'pipe-work',
+  'building-construction-1': 'building-construction',
 };
 
 /**
@@ -166,6 +168,11 @@ export const EXAM_BRAND: Record<ExamKey, ExamBrand> = {
   'pipe-work': {
     label: qualificationShortLabel('pipe-work'),
     themeVar: '--exam-pipe-work',
+  },
+  // 建築（動画の表紙と同じ色）。商品は無い。
+  'building-construction': {
+    label: qualificationShortLabel('building-construction-1'),
+    themeVar: '--exam-building-construction',
   },
   // ITパスポート（2026-12-11 展開）。背景イラスト未整備のためテーマ色のベタ塗り。
   'it-passport': {

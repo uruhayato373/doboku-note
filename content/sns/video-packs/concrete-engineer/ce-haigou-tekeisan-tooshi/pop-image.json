@@ -6709,8 +6709,3363 @@
           }
         }
       ]
+    },
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #168080 と濃色 #0F6262、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『コンクリ技士』『配合計算を』『最後まで手で解く』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-cover.21effebe.png",
+          "sha256": "21effebe2ab92323b8d8fa9443fe88c1c6df39c979a7d3c903e77fd9acbf76f6"
+        },
+        "generatedAt": "2026-12-29T00:46:11.405Z"
+      },
+      "copy": {
+        "exam": "concrete-engineer",
+        "headline": [
+          "コンクリ技士",
+          "配合計算を",
+          "最後まで手で解く"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/cover-pop.5453305c.png",
+        "sha256": "5453305c7904c180ce170c8cdc2e023e69300095740063face813bb4c68d78fc",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "21effebe2ab92323b8d8fa9443fe88c1c6df39c979a7d3c903e77fd9acbf76f6"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T00:46:11.405Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "見出し4ブロックとヘルメットのdoboku-noteが指示と一字ずつ一致し、人物の手指・眼鏡・服装に破綻が無い",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "stuck",
+          "inputSha256": "f6bdf1eb85521753741694afec65ccbed2f82c9c52fd7d70263c9993c4107c18",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『途中で止まる理由』。 図に入れる文字: 『次の一手が決まらない』 『単位が混ざる』 『割る向きで迷う』。 この場面の説明（文字にしない）: 式は知っているのに、代入の途中で手が止まる。原因は、次に何を求めるかが決まっていないこと、単位が混ざること、割る向きがあいまいなことにあります。順番が固定されていれば、止まった場所も自分で特定できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-stuck.7b04bd6d.png",
+              "sha256": "7b04bd6de2ff2a2e3436e7aee14ac38415f96911d595e5012a970195bc644d2a"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/stuck-diagram.14fa0add.png",
+            "sha256": "14fa0add39e1bf3ebd42119feafe8db6a579318ac90a81d039f4e352a91068b5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7b04bd6de2ff2a2e3436e7aee14ac38415f96911d595e5012a970195bc644d2a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "route",
+          "inputSha256": "e0f65e92e8ceed28ed45607521332a71e7a50ed3c3f720de08cc05070bd04b86",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今日の道順』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『条件』 『水とセメント』 『骨材の容積』 『質量』 『現場へ直す』。 この場面の説明（文字にしない）: 道順は一本です。条件を拾い、水とセメントを決め、残りの容積で骨材を出し、質量に直して確かめ、最後に濡れた砂と砂利に合わせます。答えの数字だけでなく、なぜその計算をするのかも追ってください。紙と鉛筆があれば一緒に書き、章ごとに目次から戻れます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-route.2521a345.png",
+              "sha256": "2521a3451299bcd6116eb87062f9f4ad8b6609ef89b033d418b0cd597c6eb537"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/route-diagram.cfa1bff5.png",
+            "sha256": "cfa1bff5f2d37fbbd1942dc2c6c0c344fe49a2a10789135feedd0ef540400d6b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2521a3451299bcd6116eb87062f9f4ad8b6609ef89b033d418b0cd597c6eb537"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5段階の文字が指示と一字ずつ一致し、左から右の順序も正しく、余計な文字や破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-title",
+          "inputSha256": "2fec978561e34904a3c573ed19bf55ac88946ee72c2088dbf6e4ce93152f28df",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 条件と単位』。 図に入れる文字: 『問題文から拾う』 『単位をそろえる』。 この場面の説明（文字にしない）: 第1章は、問題文から拾う条件と、単位をそろえる作業です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c01-title.fb33cb68.png",
+              "sha256": "fb33cb68ebaace6ee083e3f2be1c16e83f923e959f40bafe8f75c5f6ed5e1dec"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c01-title-diagram.aa5589da.png",
+            "sha256": "aa5589dabb3dac53d3c73ba1676a90d0af7e38d82f4f215d2f97d05006046f30",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fb33cb68ebaace6ee083e3f2be1c16e83f923e959f40bafe8f75c5f6ed5e1dec"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "basis",
+          "inputSha256": "cb6a7d31d99879b2d31caef780ce6c30b975c33b657d59644bde76a7f1ab6671",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まず基準を決める』。 図に入れる文字: 『1立方メートル』 『1000リットル』 『単位量はkg』。 この場面の説明（文字にしない）: 最初に確かめるのは基準です。配合の量は、コンクリート1立方メートルあたりで表します。1立方メートルは1000リットルです。水やセメントを何キログラム使うか、という量を単位量と呼びます。この1000という数字が、あとで全体の器になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-basis.5be18e1d.png",
+              "sha256": "5be18e1d12b257e0e81fe144e92bd47212aded61e5715f44bcb8711dcbef9255"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/basis-diagram.875d61d3.png",
+            "sha256": "875d61d30b501ee19e0de4a3d3393bf76e2c1bc65b095b7d792647f07d022e98",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5be18e1d12b257e0e81fe144e92bd47212aded61e5715f44bcb8711dcbef9255"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "problem",
+          "inputSha256": "785795c07723261d965fc27b54aeef354870b128a0e92aa507aab2a4eae8113b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今日の1題』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『165kg/立方メートル』、2行目 『水セメント比』 『55%』、3行目 『空気量』 『5.0%』、4行目 『細骨材率』 『40%』。 この場面の説明（文字にしない）: 架空の問題を置きます。過去問の数値ではありません。単位水量は165キログラム、水セメント比は55パーセント、空気量は5.0パーセント、細骨材率は40パーセントです。単位水量とは、1立方メートルに入れる水の量のことです。求めるのは、単位セメント量、骨材の量、そして現場で量る値です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-problem.daf1bab5.png",
+              "sha256": "daf1bab5f0cb7007ac6b1c0b37f99633e7e6bf574aa43fa4698be5b21f194a73"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/problem-diagram.516a7af6.png",
+            "sha256": "516a7af6a270660d41cb514ad34682f5d8f62db061823a1dfc593845f8ed3200",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "daf1bab5f0cb7007ac6b1c0b37f99633e7e6bf574aa43fa4698be5b21f194a73"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "density",
+          "inputSha256": "3b7c3c3c0b3a3eea7446fada6ad4099e03db9f25caa0cd22345af9296684ed14",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『密度の条件』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『セメント』 『3.15』、2行目 『砂（表乾）』 『2.55』、3行目 『砂利（表乾）』 『2.65』。 この場面の説明（文字にしない）: 密度も与えます。密度の単位は、1リットルあたりのキログラムです。セメントは3.15、細骨材、つまり砂は2.55、粗骨材、つまり砂利や砕石は2.65です。水の密度は1.00とします。密度は、質量と容積を行き来するための橋です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-density.3b1877e3.png",
+              "sha256": "3b1877e3e6514c77f3e06142a40019a372b298aee25a315003447eafc6547407"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/density-diagram.f4652022.png",
+            "sha256": "f4652022e49ec954c0cfff1e98e3d52af6251f31420e1ae98599b9ce9036edd6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3b1877e3e6514c77f3e06142a40019a372b298aee25a315003447eafc6547407"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "water-states",
+          "inputSha256": "ba6ee8e3f7c6a4c94cce531b31185ee15ed041a3ac4b84561f1754718ce1a83b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『表乾とは』。 図に入れる文字: 『内部は水で満ちる』 『表面は乾いている』 『配合の基準』。 この場面の説明（文字にしない）: 砂と砂利の密度に付いている表乾は、表面乾燥飽水状態の略です。粒の内側は水で満ちていて、表面は乾いている状態を指します。配合の計算は、ふつうこの状態を基準にします。問題文の質量や密度が、どの状態の値かを最初に読み取ってください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-water-states.d3e2ec8b.png",
+              "sha256": "d3e2ec8bea0953f4956035b44a264a769f9c4bf433ebb63826dcc68ba4a0420e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/water-states-diagram.62c02383.png",
+            "sha256": "62c02383530f59a1268c4532c355cb76f9b5fc58bf6be32b63806dfa9ae53b2f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d3e2ec8bea0953f4956035b44a264a769f9c4bf433ebb63826dcc68ba4a0420e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "surface-given",
+          "inputSha256": "aba93db9195269c75e6ad18a6fac5c2b73a469020172dfb6509c566cf4854e71",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『現場の条件』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『砂の表面水率』 『2.0%』、2行目 『砂利の表面水率』 『0.5%』。 この場面の説明（文字にしない）: 現場の条件もあります。砂の表面水率は2.0パーセント、砂利の表面水率は0.5パーセント。表面水率は、表面に付いた水の割合で、表乾の質量に対して数えます。この二つは、最後の段まで使いません。問題文に線を引いて、出番まで置いておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-surface-given.df4ac040.png",
+              "sha256": "df4ac040a24324d0cddf358ef3fcb8251001b8e6e03e17304f860bc109407732"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/surface-given-diagram.b7911fd0.png",
+            "sha256": "b7911fd02602d3fbe944e9ea047396bb646352fa6f3c5c3d774dc837f11f71f5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "df4ac040a24324d0cddf358ef3fcb8251001b8e6e03e17304f860bc109407732"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "other-conds",
+          "inputSha256": "25333ddd6ec70e1cf5189960efca505151776548d7343003424eebd03fd572b4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『見落としやすい条件』。 図に入れる文字: 『混和材の有無』 『丸め方』 『求める量』。 この場面の説明（文字にしない）: セメントのほかに加える材料には、量の多い粉の材料である混和材と、少しだけ使う薬剤である混和剤があります。今回は、粉の混和材は使わず、薬剤の混和剤の容積は考えない条件にします。丸め方は、途中の値を整数にして次へ進む指示がある、とします。 前回の不合格の理由を直す: 本文: 「混和材の有無」の見出し1つの下に、粉の山と液体の薬びんを並べており、薬剤である混和剤まで混和材に含まれるように読める。語りは粉の混和材と薬剤の混和剤を区別している。粉だけにするか、混和剤を分けて示す必要がある。文字4か所は指示と一致し、誤字と余分な文字は無い",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-other-conds.783488b5.png",
+              "sha256": "783488b5143378eb15963b64c06ffbeb8202a763be3795cef26f07c4b5b023b2"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/other-conds-diagram.dc3bc49b.png",
+            "sha256": "dc3bc49be47c820ca286130b1356841084413c000bdf2913b2f2a15056fe09a5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "783488b5143378eb15963b64c06ffbeb8202a763be3795cef26f07c4b5b023b2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は見出し「見落としやすい条件」と「混和材の有無」「丸め方」「求める量」が一字ずつ指示と一致し、余分な文字なし。粉の山と禁止印は混和材を使わない条件、数直線と矢印は丸め、立方体と寸法線は量を示し、語りと矛盾せず端の切れや下端への食い込みもない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "percent",
+          "inputSha256": "132845dc14a60613ad321415c0d6a237abb04a1d8e487ab655fdf8218d6a9a15",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『百分率の直し方』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『55%』 左『55で割る』 右『0.55で割る』、2行目 項目『40%』 左『40を掛ける』 右『0.40を掛ける』。 この場面の説明（文字にしない）: 百分率は、計算に入れる前に小数へ直します。55パーセントは0.55、40パーセントは0.40です。55のまま割ると、答えは百分の一になってしまいます。条件を書き写すときに、パーセントの隣へ小数を並べておくと、直し忘れを減らせます。空気量の5.0パーセントも、同じように0.05と書いておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-percent.badef3e9.png",
+              "sha256": "badef3e958791fc58f46475316c2135545bead4c269e2123793aef2d53e44ab7"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/percent-diagram.f3f3b25e.png",
+            "sha256": "f3f3b25e8fa1884b72ef8fcf8b4052aa6ff815090b87a8bd99a2002fbeb5f3a4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "badef3e958791fc58f46475316c2135545bead4c269e2123793aef2d53e44ab7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mass-volume",
+          "inputSha256": "5ea1fecf25e099fdb80eeeccd316b08a3dd4a6f2ce8d49d3a70be186c81da215",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『何の比かを区別』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『水セメント比』 左『容積の比』 右『質量の比』、2行目 項目『細骨材率』 左『質量の比』 右『容積の比』。 この場面の説明（文字にしない）: 比には、何を比べたものか、という違いがあります。水セメント比は質量の比です。一方、細骨材率は、砂と砂利の絶対容積の比です。質量の比ではありません。ここを取り違えると、途中の式が正しく見えても答えがずれます。どちらの比も、分母に何があるかまで言えるようにしておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mass-volume.a6cf8e78.png",
+              "sha256": "a6cf8e78e3dfc878d55725ada8d44f0ad9dda7a8b1ff6ba0ba549e8abd5d417a"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mass-volume-diagram.9d2bb4c8.png",
+            "sha256": "9d2bb4c8dd9b8e9421dc4085cd1d180922610769bf0e5acdbae979102ef06248",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a6cf8e78e3dfc878d55725ada8d44f0ad9dda7a8b1ff6ba0ba549e8abd5d417a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap1",
+          "inputSha256": "da60fd27c0865480e101e709bacef3495478c08ac914c30b7690004a32588729",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章の要点』。 図に入れる文字: 『1000リットル』 『表乾が基準』 『百分率は小数』。 この場面の説明（文字にしない）: ここまでをまとめます。器は1000リットル、骨材は表乾を基準に、割合は小数にする。表面水率は最後に使うので、いまは脇に置きます。拾い終えた条件が手元にそろっていれば、次は水とセメントの計算へ進めます。 前回の不合格の理由を直す: 文字・本文: 3つ目の円に指示にない「%→.0」の表記があり、「.0」は百分率を小数に直した値として意味を成さず読み手を誤らせる。指示の3語の誤字は無い",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap1.6590d3c4.png",
+              "sha256": "6590d3c40ef5012e0007adb97a9c04e3a3f2c3a6fcc9c1c24428d20085a0ab92"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap1-diagram.9dd71bbe.png",
+            "sha256": "9dd71bbe2a7c028071441c11f053eba4b45942f94176798df42a46c3fb75cc7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6590d3c40ef5012e0007adb97a9c04e3a3f2c3a6fcc9c1c24428d20085a0ab92"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し『第1章の要点』と『1000リットル』『表乾が基準』『百分率は小数』が一字ずつ一致し、余分な文字なし。容器・骨材・割合の図に誤解を招く崩れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-title",
+          "inputSha256": "04414022b67a8303c17e4fba849e6366a0c0139432d6b3b8a7d1736143f30fd8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 水とセメント』。 図に入れる文字: 『水セメント比』 『単位セメント量』。 この場面の説明（文字にしない）: ここから第2章。水セメント比を使って、セメントの量を出します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c02-title.5c589271.png",
+              "sha256": "5c589271e15147fbdefe49978556ece85f58d2bd3a70184cc35ddfe377cb869d"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c02-title-diagram.3144ed44.png",
+            "sha256": "3144ed44f5d7535990e08e3554a48910940e5dde38f5f0c1d0cc81b1811f01ab",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5c589271e15147fbdefe49978556ece85f58d2bd3a70184cc35ddfe377cb869d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wc-meaning",
+          "inputSha256": "3c0709f5549b53620c4431e4765b6ae92b008c6cf4dc69ba63516e977f0b1eb4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『水セメント比』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『水の質量』 『÷』 『セメントの質量』。 この場面の説明（文字にしない）: 水セメント比は、単位水量を単位セメント量で割った質量の比です。名前の順に、水が上、セメントが下と覚えます。百分率で表すときは100を掛けます。水が少なく、セメントが多いほど、この比は小さくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wc-meaning.31242573.png",
+              "sha256": "31242573eba06d2ec7a2271700aa6a978cffd5b96052e43c4943f01ed020d5e0"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wc-meaning-diagram.562d6c31.png",
+            "sha256": "562d6c31f5c1144d4bf8fd0d1509aaeb5b72809efa7c7da8fa892f509ca07d2f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "31242573eba06d2ec7a2271700aa6a978cffd5b96052e43c4943f01ed020d5e0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "水の質量÷セメントの質量の向きが正しく、文字は指示と一致し、容器と袋に破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-wc",
+          "inputSha256": "313e96926e5c33549fdf3f3b2fc6ac394cedd07fdc067a261e33f2a28ad09be2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『比の大小と性質』。 図に入れる文字: 『比が小さい：すき間が少ない』 『強度と耐久性は高まりやすい』 『比が大きいと逆』。 この場面の説明（文字にしない）: この比を重く見るのには理由があります。一般に、水セメント比が小さいほど、固まった中の細かいすき間が減り、圧縮強度や、物質を通しにくい性質が高まります。比が大きければ逆の向きです。強さと長持ちが、同じ比に関わっています。水を通しにくくするには、締固めと初期養生も欠かせません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-why-wc.e85f47f2.png",
+              "sha256": "e85f47f2e8035f59544c96b866ea9a8ab346662e495ec7b330a72998e7399b60"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/why-wc-diagram.5d711bc8.png",
+            "sha256": "5d711bc8ab3d2e942f0c513c83f126d94d78e01684ac999e1ce79c6ccfef685c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e85f47f2e8035f59544c96b866ea9a8ab346662e495ec7b330a72998e7399b60"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wc-decide",
+          "inputSha256": "2360adfcf93e3aa6422857486cbd9603aa9d554d18c1af6f533063aad5867f43",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『比の決め方』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『強度からの上限』 『耐久性の上限』 『小さい方を採る』。 この場面の説明（文字にしない）: 実際の設計では、この比を自分で決める段階があります。強度から求まる上限と、環境に応じた耐久性の上限を比べて、厳しい方を採ります。今回は55パーセントと与えられているので、決まった値として使います。自分で決める問題では、二つの上限を両方書き出してから、小さい方に印を付けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wc-decide.70c7ac55.png",
+              "sha256": "70c7ac5592b7547c45a1b181fb3c9000d0b6edc84879799654048d5a816a8c3d"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wc-decide-diagram.d644567a.png",
+            "sha256": "d644567a229020bb89c20b92acbc15414fd6d89c86b342f745d3bd027b841150",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "70c7ac5592b7547c45a1b181fb3c9000d0b6edc84879799654048d5a816a8c3d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "二つの上限を比べて小さい方に印を付ける図が本文と合い、文字も指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wc-transform",
+          "inputSha256": "a2033ae28dedc06db154e8bdfe7db5987ab5e84a2ccaee5c8e4171d5ac5b4bef",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『式を組み替える』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『水の量』 『÷0.55』 『セメント量』。 この場面の説明（文字にしない）: 求めたいのはセメントの量です。比は、水の量をセメントの量で割ったものです。セメントの量を出すには、水の量を、小数にした水セメント比で割ります。掛けるのではありません。比の定義の式で、左右の立場を入れ替えただけだと考えると覚えやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wc-transform.4d78f7ed.png",
+              "sha256": "4d78f7ed802ec2338713b7c1ca687fdb0604b48eae60f35f1d0d5b233f41a7b8"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wc-transform-diagram.b6a528b8.png",
+            "sha256": "b6a528b84934c52c5b0fb0deae06043435746ec0183b0f5da3ad88c7b3696823",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4d78f7ed802ec2338713b7c1ca687fdb0604b48eae60f35f1d0d5b233f41a7b8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "水の量を0.55で割ってセメント量を出す向きが正しく、文字は指示と一致し破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "calc-c",
+          "inputSha256": "67d736cc2cb7da1c259e4b2dcbac5c9ae2329c4b5d87d996ab99a1f25c51dfed",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『セメント量の計算』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『165kg』、2行目 『比』 『0.55』、3行目 『セメント』 『300kg』。 この場面の説明（文字にしない）: 165を0.55で割ると、単位セメント量は300キログラムです。小数で割りにくければ、165を55で割って3、それを100倍しても同じです。出した直後に、水の165を300で割り戻すと0.55、つまり55パーセント。この一手で、間違いを次の段へ持ち越しにくくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-calc-c.24a52ea6.png",
+              "sha256": "24a52ea6885f286e1275bae1df0325be73ee4adbe96d1e77e2182a3a8bca067c"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/calc-c-diagram.2bd750b2.png",
+            "sha256": "2bd750b2429c80ef165539a49af28dd47d870cc711cd68265a659f98282793ae",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "24a52ea6885f286e1275bae1df0325be73ee4adbe96d1e77e2182a3a8bca067c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrong-mult",
+          "inputSha256": "1e0596747d2934462ddd215a2162238b9b054c4de1c7ff4a23eab42ac26d6767",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割ると掛けるの違い』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『式』 左『165×0.55』 右『165÷0.55』、2行目 項目『結果』 左『約91kg』 右『300kg』。 この場面の説明（文字にしない）: よくある間違いは、165に0.55を掛けることです。およそ91キログラムになり、水よりセメントが少なくなります。そうなると比は1を大きく超え、与えられた55パーセントと合いません。水セメント比が100パーセント未満なら、セメントは水より多くなる。この大小が目印です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrong-mult.66bea2d5.png",
+              "sha256": "66bea2d5c8c51f3f836a66b7ec695ca3d7b40dc30488b8457aea159e4a503aa7"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrong-mult-diagram.8fdac23e.png",
+            "sha256": "8fdac23e14e97f86901b4169a08537a39c7ef90781848d0e774572fc8801dbaf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "66bea2d5c8c51f3f836a66b7ec695ca3d7b40dc30488b8457aea159e4a503aa7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cw-note",
+          "inputSha256": "8cc6bba43d31583f6fcc1e4a7d916e7486c740b4207762a1f9f0a92a84d6db1d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『似た二つの名前』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『水セメント比』 左『セメント÷水』 右『水÷セメント』、2行目 項目『セメント水比』 左『水÷セメント』 右『セメント÷水』。 この場面の説明（文字にしない）: もう一つ、セメント水比という言い方もあります。こちらはセメントを水で割った値で、水セメント比の逆数です。問題文の名前を声に出して読み、先に出てくる方を分子に置きます。今回の条件は、水セメント比のほうです。迷ったら、比の名前を分数の上下に書き写してから数字を入れてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-cw-note.dbcdfcea.png",
+              "sha256": "dbcdfceaa8b03e0c47e30f3890bbe6775ce280e72bd0187eb055ace2ace9b8f7"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/cw-note-diagram.87427cb5.png",
+            "sha256": "87427cb5c9ee3c82ebd327dd6b47c554f32243826d3071364e1c648f8638f918",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dbcdfceaa8b03e0c47e30f3890bbe6775ce280e72bd0187eb055ace2ace9b8f7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "water-limit",
+          "inputSha256": "40bf62e645ed2e1ced5ed11fc3647cc71e8ec238998065981119119b88e9ff9b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『水の量の見方』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『土木の上限の目安』 『175kg程度』、2行目 『建築の上限の目安』 『185kg程度』、3行目 『今回の条件』 『165kg』。 この場面の説明（文字にしない）: 与えられた水の量も、感覚をつかんでおきます。単位水量の上限の目安は、土木の示方書で175キログラム程度、建築の仕様書で185キログラム程度です。今回の165キログラムは、土木の目安にも収まる値です。適用する基準は、問題文の指定を優先してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-water-limit.87127a95.png",
+              "sha256": "87127a9541c1c3633d6b73b58b19ae9e105c78be20cf7a9525333f543060a024"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/water-limit-diagram.011a6633.png",
+            "sha256": "011a6633bcad6a21c5238879179ad72ecb56e39a01e7fcefc8e0b51b9265533b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "87127a9541c1c3633d6b73b58b19ae9e105c78be20cf7a9525333f543060a024"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行が指示と一字ずつ一致。土木175kg程度・建築185kg程度・今回165kgの対応が説明どおりで崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap2",
+          "inputSha256": "05e2f4756deb04c2191ec9057028d5844ad222f33d54976649a8c3fc0dd2e229",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章の要点』。 図に入れる文字: 『水165kg』 『比0.55』 『セメント300kg』。 この場面の説明（文字にしない）: この段で出たのは一つ、セメント300キログラムです。手順は、水の量を小数の比で割り、逆向きに割って比が戻るかを見る。これで水とセメントが両方そろいました。次は、この二つが器の中でどれだけ場所を取るかを調べます。水の165という数字は、第6章でもう一度出てきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap2.a5786612.png",
+              "sha256": "a57866124037f255b87063b2f73f7716e51833c780107ec503c6e6a3d949249e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap2-diagram.c6e7490e.png",
+            "sha256": "c6e7490ec1369daa97c111b49dc0c9591082a4efd9140225a0ca1652ad335bf1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a57866124037f255b87063b2f73f7716e51833c780107ec503c6e6a3d949249e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-title",
+          "inputSha256": "8232cabd90cb1b742d3a89a636edaf436de58834d41db23a6469265d3495ad93",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 絶対容積』。 図に入れる文字: 『1000リットル』 『残りが骨材』。 この場面の説明（文字にしない）: 第3章の主役は容積です。骨材が入る場所の広さを求めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c03-title.865e7812.png",
+              "sha256": "865e7812a7ea3f5ba0e0b31dd3e00e1ba23dd35aef4ce39695d0ff4b77ed3a17"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c03-title-diagram.85f6e1aa.png",
+            "sha256": "85f6e1aa526fcb5999e8e44ed950ce1122bbebfe4ab5e53ced8ab80f0ddc79ce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "865e7812a7ea3f5ba0e0b31dd3e00e1ba23dd35aef4ce39695d0ff4b77ed3a17"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "absolute",
+          "inputSha256": "3a12d24774c0b7fa1c3a4eca03c259df95f5ead2ebed79e28c66fe0b08279d0f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『絶対容積とは』。 図に入れる文字: 『材料そのものの体積』 『粒の間は除く』 『合計1000L』。 この場面の説明（文字にしない）: 絶対容積とは、材料そのものが占める体積のことです。砂を山に積んだときの、粒と粒の間のすき間は数えません。配合の計算では、水、セメント、空気、砂、砂利の絶対容積を足すと、1000リットルになるように考えます。同じ砂でも、容器に詰めたときのかさとは区別して考えます。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 15.0）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-absolute.aaeab728.png",
+              "sha256": "aaeab728d3068935fe4330d9ca431eb0fea8277d63867f3f65a09f01a701e74d"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/absolute-diagram.889230ac.png",
+            "sha256": "889230acc9b13e75d4cbf3850b5566bf751c5e06a36d266108e52698054ccf11",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aaeab728d3068935fe4330d9ca431eb0fea8277d63867f3f65a09f01a701e74d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-volume",
+          "inputSha256": "7ced490e4a1b1735edf9f597c92a8d98d47458c57b9b6bf112b69cae6386185d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『そろえる単位』。 図に入れる文字: 『質量のままでは引けない』 『空気は重さがほぼ無い』 『それでも場所を取る』。 この場面の説明（文字にしない）: なぜ容積に直すのでしょう。器の大きさは体積で決まっていますが、条件はキログラムで出てきます。しかも空気は、重さはほぼ無いのに場所を取ります。だから、すべてを容積にそろえてから、器から引いていきます。単位の違う数字を、そのまま足したり引いたりはできません。 前回の不合格の理由を直す: 本文: 「それでも場所を取る」は空気の説明なのに、引き出し線が容器下部の水色の液体部分を指し、空気でない材料の説明に読める",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-why-volume.d5977f35.png",
+              "sha256": "d5977f3561d544349f41b2e5702f24a2484bb236f985ffd1205aa91d4797e8a5"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/why-volume-diagram.591e9d11.png",
+            "sha256": "591e9d119f0bbd0059d054fc357efc5ec30b502b61997c1ec25e981820475266",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d5977f3561d544349f41b2e5702f24a2484bb236f985ffd1205aa91d4797e8a5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し『そろえる単位』と図中3文は指示どおりで余分な文字なし。容器内の空気が場所を占める図と引き出し線に崩れはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "divide-density",
+          "inputSha256": "0b7da914cd6f670768e12c039a64887ea4e636e4bfdc712d08bcc3890c0a9b1f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『容積の出し方』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『質量 kg』 『÷密度』 『容積 L』。 この場面の説明（文字にしない）: 容積は、質量を密度で割って求めます。密度が1リットルあたりのキログラムなので、キログラムを割れば、答えはリットルになります。迷ったら単位を追ってください。掛けてしまうと、単位がリットルになりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-divide-density.f2ae6752.png",
+              "sha256": "f2ae6752ada16e14e3bc288d228f89882cd7e2e39b13108b13a3329de5918842"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/divide-density-diagram.579ce7d3.png",
+            "sha256": "579ce7d309b7d8b08253d156fd16dfdd9be428943646004197403104090669a8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f2ae6752ada16e14e3bc288d228f89882cd7e2e39b13108b13a3329de5918842"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "質量kgを密度で割って容積Lになる向きが正しく、文字は指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "water-volume",
+          "inputSha256": "cef4523adea95128485af479d5c599e30978af5c4b1e23a29d1a25bd67a93a06",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『水の容積』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『質量』 『165kg』、2行目 『密度』 『1.00』、3行目 『容積』 『165L』。 この場面の説明（文字にしない）: まず水です。165キログラムを、密度1.00で割ると165リットル。水は、質量の数字と容積の数字が同じになります。楽なところですが、ほかの材料まで同じ感覚で写さないように気を付けます。紙には、質量、密度、容積の順に三つ並べて書くと、後から追えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-water-volume.9a635664.png",
+              "sha256": "9a63566406a81f478310a339c8b01b761e97c151c6631187ec7fb1eb89c90bf1"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/water-volume-diagram.a929d712.png",
+            "sha256": "a929d71254c2cb1ad0cef0cccfbffbcd6a03bfa6fc6008679d1ee57418cc12f6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9a63566406a81f478310a339c8b01b761e97c151c6631187ec7fb1eb89c90bf1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cement-volume",
+          "inputSha256": "632ac477e6287f2fec50a4d6f3b1b49d6185fd7f37e81a47fd3f26572d84af53",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『セメントの容積』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『質量』 『300kg』、2行目 『密度』 『3.15』、3行目 『容積』 『約95L』。 この場面の説明（文字にしない）: 次にセメントです。300キログラムを3.15で割ります。95.2ほどになるので、指示どおり整数にして95リットル。密度が3より大きいので、容積は質量の3分の1より少し小さい、と見当を付けておくと、桁の間違いに気づけます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-cement-volume.b702c879.png",
+              "sha256": "b702c87954c451801bf07e53e66d49ea84fe33b676b7f1672c0c02bc2064d2c6"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/cement-volume-diagram.b6c6f841.png",
+            "sha256": "b6c6f8417712aa4351f418324692a4acddb960949a0af8da9492cd76fdb1d4b6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b702c87954c451801bf07e53e66d49ea84fe33b676b7f1672c0c02bc2064d2c6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "density-units",
+          "inputSha256": "9e34d1087b9c0d6694e40ac3f7bd1913c72915271d0acd89276414fa7dca7f73",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『密度の単位に注意』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『kgとLで求める』 左『3150で割る』 右『3.15で割る』、2行目 項目『kgとm3で求める』 左『3.15で割る』 右『3150で割る』。 この場面の説明（文字にしない）: 密度が、1立方センチメートルあたりのグラムで書かれることもあります。数字は1リットルあたりのキログラムと同じです。立方メートルで求めるなら、1000倍して、セメント300キログラムを3150で割ります。答えがリットルか立方メートルかを、そろえて選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-density-units.7ed78cef.png",
+              "sha256": "7ed78cefdbc65c97c5dd7f6c96774475fc89d4c6999fbf600db442f8db40c3bd"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/density-units-diagram.dbc33607.png",
+            "sha256": "dbc336073c427653fecc776ddea6d2162900412a6836132c70e7b0fa449975af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7ed78cefdbc65c97c5dd7f6c96774475fc89d4c6999fbf600db442f8db40c3bd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・列見出し・2行の項目と割る値を指示と1字ずつ照合して一致。kgとLは3.15、kgとm3は3150で割る対応が正しく、端の切れや強調の偏りはない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "air-volume",
+          "inputSha256": "ec51329664b352ebddfb2b4a6793af6764e7da8804ef5a53b6a96feeca31f36a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『空気の容積』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『1000L』 『×0.05』 『50L』。 この場面の説明（文字にしない）: 三つ目は空気です。空気量は容積の割合なので、密度は使いません。1000リットルに0.05を掛けて、50リットルです。5.0をそのまま5リットルとして引くと、45リットル分も骨材が多くなってしまいます。0.5を掛けると500リットルになり、器の半分が空気という不自然な値になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-air-volume.7cf93fce.png",
+              "sha256": "7cf93fcec63759a301b26d1949bca16a2c29a33d4eab7c886785efafbdacd6dd"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/air-volume-diagram.2eb6c777.png",
+            "sha256": "2eb6c777f4a557e978029d18b9bf900e5a4e872c679774406fc292c889c469db",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7cf93fcec63759a301b26d1949bca16a2c29a33d4eab7c886785efafbdacd6dd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "1000L×0.05=50Lの計算と文字が指示と一致し、余計な文字や破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sum-known",
+          "inputSha256": "93e96ca89d4b3847c90d8a009dd33333585ebed0b974ba4447bfee9cd6f14b8a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に埋まる容積』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『165L』、2行目 『セメント』 『95L』、3行目 『空気』 『50L』、4行目 『合計』 『310L』。 この場面の説明（文字にしない）: ここで、先に埋まった分を足します。水165、セメント95、空気50で、合計310リットルです。紙には、三つの数字を縦に並べて書きます。横に長い式にするより、入れ忘れが目に見えます。合計を丸で囲んでから、次の引き算に進みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sum-known.83ad371b.png",
+              "sha256": "83ad371b3c4f3f35ec852f1167be72b6f9da8ca89d658403448353bd7b89cfc3"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sum-known-diagram.2a59d438.png",
+            "sha256": "2a59d438c836c19b3aec5cd5ee1ddbae3d66441a453d6c954528954089c74119",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "83ad371b3c4f3f35ec852f1167be72b6f9da8ca89d658403448353bd7b89cfc3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "aggregate",
+          "inputSha256": "b53387444787e09795f6d4a21c0481f2ca9f5915be4fd9d7eef24bcd88c4a9fd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『残りが骨材』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『1000L』 『－310L』 『690L』。 この場面の説明（文字にしない）: 器の1000リットルから310リットルを引くと、690リットル。これが砂と砂利を合わせた絶対容積です。骨材の量は、直接与えられる代わりに、残りの場所として決まります。この690という数字を、次の章で二つに分けます。 前回の不合格の理由を直す: 本文・文字: 1000Lと中央の容器の間に指示にないマイナス記号があり、中央の表記も－310Lのため「1000L－(－310L)」と二重の引き算に読める。690Lになる式として誤解を招く（中央を310Lにするか、間の記号を無くす必要がある）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-aggregate.b89d4596.png",
+              "sha256": "b89d4596b3a30b45e5abc8f5d71ce28a54103e89a2b93eb861323b68700399de"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/aggregate-diagram.f3e6347d.png",
+            "sha256": "f3e6347d664103cd634ba325d54ce3e186d82d09236296481cdb6d97d8cf53aa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b89d4596b3a30b45e5abc8f5d71ce28a54103e89a2b93eb861323b68700399de"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「残りが骨材」と「1000L」「－310L」「690L」が指示どおりで余計な文字はなく、左から右へ1000Lから310Lを引いて690Lが残る段階図が説明と矛盾しない。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "flow-change",
+          "inputSha256": "5e890ae44f846f5a0e18256a8fbf40adfebae3846e4c7fe378d81fe17538500d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『条件が変わると』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『水が増える』 左『骨材も増える』 右『骨材は減る』、2行目 項目『空気が増える』 左『骨材も増える』 右『骨材は減る』。 この場面の説明（文字にしない）: 残りで決まる、という関係を押さえておくと、条件が変わったときも向きが読めます。水とセメントが同じなら、空気が増えるほど骨材の場所は減ります。水が増えた場合も同じです。比を保つためにセメントも増えれば、さらに減ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-flow-change.4e08598b.png",
+              "sha256": "4e08598bffe996c080d975a3ac5501c33c15a026d6d3179bb300a59f0370606e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/flow-change-diagram.b9e37cf8.png",
+            "sha256": "b9e37cf8c705f740380e907ecf6d743915a68ffcfd4568faef82fc6eee893fc1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4e08598bffe996c080d975a3ac5501c33c15a026d6d3179bb300a59f0370606e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap3",
+          "inputSha256": "b2881bc32059e8345aef83861edf3f24fde5cb1822e878a185bfe8f3ae7e2ada",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章の要点』。 図に入れる文字: 『割って容積に』 『空気は掛ける』 『残り690L』。 この場面の説明（文字にしない）: 流れを言い直すと、重さで分かる材料は密度で割り、割合で分かる空気は1000に掛け、まとめて器から引く、です。答えは骨材690リットル。まだ砂と砂利の区別はありません。そこを決めるのが、細骨材率です。次の章では、この690を二つに分けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap3.42ea2f41.png",
+              "sha256": "42ea2f41f29b9a296082fbe33ead3578d22d7ae05120b92035163ec893d236f9"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap3-diagram.9464f95d.png",
+            "sha256": "9464f95dfca09e1f31dc7bb9209ca29bcb7a15bf0570391b74f4ad95a2205cc9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "42ea2f41f29b9a296082fbe33ead3578d22d7ae05120b92035163ec893d236f9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-title",
+          "inputSha256": "b0eb50ea8797035b7f65d87c733b954aa6a66a770a382f28157bc9fabd439e2c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 細骨材率』。 図に入れる文字: 『砂と砂利に分ける』 『容積で分ける』。 この場面の説明（文字にしない）: 第4章では、690リットルの中身を、砂と砂利に分けます。 前回の不合格の理由を直す: 文字: 指示の『砂と砂利に分ける』が画像に無く、指示にない「砂」「砂利」の札に置き換わっている（『容積で分ける』と見出しは一致）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c04-title.1d8f9739.png",
+              "sha256": "1d8f9739eff4dadff25b1a11c9d9aaf63686a2fdf1334d753d963a4178d6478c"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c04-title-diagram.71f80925.png",
+            "sha256": "71f80925ca063dea889518ad118ec8ace5e43c089cd8da33bb9b5ac9384d695c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1d8f9739eff4dadff25b1a11c9d9aaf63686a2fdf1334d753d963a4178d6478c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『第4章 細骨材率』『砂と砂利に分ける』『容積で分ける』が指示と一致し、容器内を粗い粒と細かい粒に分けた図が場面の説明と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sa-define",
+          "inputSha256": "06ebbab15f0eb49b7474ff026e2589ed8c2e2a908414b2561c6cd108340fac9f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『細骨材率』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『砂の容積』 『÷』 『骨材全体の容積』。 この場面の説明（文字にしない）: 細骨材率は、砂と砂利を合わせた絶対容積のうち、砂が占める割合です。分母は骨材だけです。水やセメントや空気を含む1000リットルではありません。ここが、この式でいちばん間違えやすいところです。名前に細骨材とあるので、分子には砂が入る、と読みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sa-define.922310a2.png",
+              "sha256": "922310a239bd336f89561ba20fb317531a8989f9e8282ef769b3543402dfc10b"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sa-define-diagram.eada02fc.png",
+            "sha256": "eada02fc1ea352c65769aad7e99a87e5ef2fcd784133880e385809a87d1a293e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "922310a239bd336f89561ba20fb317531a8989f9e8282ef769b3543402dfc10b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "分子が砂だけ、分母が砂と砂利の骨材全体になっていて本文と合い、文字も指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sand-volume",
+          "inputSha256": "10d53af5174f016237b45b052d45591f3ded4d743dfc463904810f3cc9791470",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂の容積』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『骨材全体』 『690L』、2行目 『細骨材率』 『0.40』、3行目 『砂』 『276L』。 この場面の説明（文字にしない）: では計算します。骨材の690リットルに、細骨材率の0.40を掛けて、276リットル。これが砂の絶対容積です。10パーセントが69リットルなので、その4倍、と暗算でも確かめられます。答えの単位はリットルのままで、まだ重さではありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sand-volume.0910d43d.png",
+              "sha256": "0910d43dfa94cb5e0088e31250903e18a91b1fa5f06e2719bbda22966b5df1b8"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sand-volume-diagram.b090e303.png",
+            "sha256": "b090e3039ba3c52e359ff083b2ccd2997f4c0964fab3a79b9a8870e240bb7649",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0910d43dfa94cb5e0088e31250903e18a91b1fa5f06e2719bbda22966b5df1b8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "gravel-volume",
+          "inputSha256": "f1e9bf50b366043df1ffc6e89f8da4c39a606d19958c9680d64a2a51f2ce8f45",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂利の容積』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『骨材全体』 『690L』、2行目 『砂』 『276L』、3行目 『砂利』 『414L』。 この場面の説明（文字にしない）: 砂利は、残りです。690から276を引いて、414リットル。690に0.60を掛けても414になります。二通りで同じ値になれば、引き算の写し間違いは起きていないと分かります。ここでも、276足す414が690になることを確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-gravel-volume.44e8163f.png",
+              "sha256": "44e8163fc7ac7ef5af49cc2108671833fcc5f20142d9c8f2d73a8de4c944859e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/gravel-volume-diagram.2fc1ceb9.png",
+            "sha256": "2fc1ceb9d16db60e4150270643887b8bc70719cf105c2758273375042c2d8dfa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "44e8163fc7ac7ef5af49cc2108671833fcc5f20142d9c8f2d73a8de4c944859e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrong-base",
+          "inputSha256": "ab6460e3f2cf3721d94558df993cc7830baac65efc534e4f1948d1408d4f960e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『分母の取り違え』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『掛ける相手』 左『1000L』 右『690L』、2行目 項目『砂の容積』 左『400L』 右『276L』。 この場面の説明（文字にしない）: もし1000リットルに0.40を掛けると、砂が400リットルになります。すると砂利は290リットルしか残らず、与えられた細骨材率と合いません。割合の問題を読んだら、何を100とする割合かを、先に確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrong-base.10dc08d8.png",
+              "sha256": "10dc08d891cc3880a07f271c1630b062ef373056f831a86279bf3f295ae2ab56"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrong-base-diagram.5399e9f0.png",
+            "sha256": "5399e9f01d046b102e1d9ce7fe003b892b946a77b543ca621aac53b1bc8f24f1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "10dc08d891cc3880a07f271c1630b062ef373056f831a86279bf3f295ae2ab56"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sa-meaning",
+          "inputSha256": "a76b13b94b651a758c3ac364b8e8ada07efc41d05f297e3b6ba98d2fd2cfbbf7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『細骨材率を動かすと』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『大きくする』 左『砂利が増える』 右『砂が増える』、2行目 項目『過大のとき』 左『水が少なくて済む』 右『水やペーストが増える』。 この場面の説明（文字にしない）: 細骨材率には、性質の面の意味もあります。大きくするとモルタル分が増え、砂利の間を埋めやすくなります。ただし大きすぎると、必要な水やペーストが増え、収縮や粘りに影響します。大きいほど良い、という数字ではありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sa-meaning.b3ebc789.png",
+              "sha256": "b3ebc7893eb29eb58f9d1c3453d1acdf8a33bfc6825ad20559daac6db3f926a8"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sa-meaning-diagram.102444f2.png",
+            "sha256": "102444f2d547c97fe0b2292bb35e809a43073b2e83685110fe7775b17ab09f7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b3ebc7893eb29eb58f9d1c3453d1acdf8a33bfc6825ad20559daac6db3f926a8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sa-factors",
+          "inputSha256": "1e7748db26e177bac9687535b7822674179a67e064ceef8363dc1810307ab0e8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『何で決まるか』。 図に入れる文字: 『砂利の最大寸法』 『骨材の粒』 『軟らかさ』 『混和剤』。 この場面の説明（文字にしない）: この割合は、砂利の最大寸法、骨材の粒の形と大きさの分布、目標の軟らかさ、空気量、加える薬剤などを考えて決めます。今回の40パーセントは、問題で与えられた架空の条件です。一般の目安として覚える値ではありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sa-factors.95ce7f67.png",
+              "sha256": "95ce7f673c507cb2c0948d4f93029d35cc5dad1c28f21da81a4d55d3632053b6"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sa-factors-diagram.3d7d8c60.png",
+            "sha256": "3d7d8c60c7fccc8d2a061faaee94a19877caf20199b665bee4ede75321f35c85",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "95ce7f673c507cb2c0948d4f93029d35cc5dad1c28f21da81a4d55d3632053b6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check-ratio",
+          "inputSha256": "1b2ea505e1701c1bef574b9e54b89d6177e4d73168e6c7a6aefa57c58845591f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割合を戻して確認』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『砂276L』 『÷690L』 『0.40』。 この場面の説明（文字にしない）: ここでも戻して確かめます。砂の276を、骨材全体の690で割ると0.40。そして276と414を足すと690です。割合と合計の両方が合えば、この段は通っています。割合の式に戻す操作は、数秒で終わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-check-ratio.b0324927.png",
+              "sha256": "b0324927a98cd206994a3c7742b8e9c4b400837a9401e5e501f2f630aa16ec5c"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/check-ratio-diagram.a23f26df.png",
+            "sha256": "a23f26df8a812e7cf8ad3341fc8f2f6495e314e9d9d60ce083eb78e83a61d50a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b0324927a98cd206994a3c7742b8e9c4b400837a9401e5e501f2f630aa16ec5c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "砂276L÷690L=0.40の文字と割合の帯（約4割）が本文と合い、余計な文字はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "five-volumes",
+          "inputSha256": "419d289c29d36c0f25b8db694d6f60022cb80f609f2ef05d6abf76f12c214d59",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『容積の一覧』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『165L』、2行目 『セメント』 『95L』、3行目 『空気』 『50L』、4行目 『砂』 『276L』、5行目 『砂利』 『414L』、6行目 『合計』 『1000L』。 この場面の説明（文字にしない）: ここで五つの容積がそろいました。水165、セメント95、空気50、砂276、砂利414リットル。足すと1000リットルです。この一覧を解答用紙の端に残しておくと、後から見直す場所がはっきりします。器の中身が、水、セメント、空気、砂、砂利の順に埋まった形です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-five-volumes.31266b30.png",
+              "sha256": "31266b30d53daa1014f03684ff3f2222f746460c718f95c38e4f340535f3f6d2"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/five-volumes-diagram.49388fce.png",
+            "sha256": "49388fce61cbdb95a64ce0f6e2f2a8003ae1f1043ced135fbb84be7c49623340",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "31266b30d53daa1014f03684ff3f2222f746460c718f95c38e4f340535f3f6d2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sum-limit",
+          "inputSha256": "a9ed2ecfc50ace3b2183a666d45c6d508f0cd8caf380158b34aabfbf88781779",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合計確認の限界』。 図に入れる文字: 『残りで出すと合う』 『密度の誤りは残る』 『各行を見直す』。 この場面の説明（文字にしない）: ただし、合計が合うことに安心しすぎないでください。砂利を残りで出しているので、前の段の値が間違っていても、合計は1000になってしまいます。合計の確認に加えて、密度で割ったか、空気を直したかを、項目ごとに見直します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sum-limit.f13b22e4.png",
+              "sha256": "f13b22e4f21fc0439f72c1fca75a453463ee9894432fc4334eec5227934f4aaa"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sum-limit-diagram.c0d2fdd6.png",
+            "sha256": "c0d2fdd6612900e7a93f6e50b41706f3df614478d19d77be2310cd6725e19484",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f13b22e4f21fc0439f72c1fca75a453463ee9894432fc4334eec5227934f4aaa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap4",
+          "inputSha256": "0caa5f6cbea1f72025fcac9f02f30f9d93e02e42c1ef899b5400e7db3ee89005",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章の要点』。 図に入れる文字: 『骨材690L』 『砂276L』 『砂利414L』。 この場面の説明（文字にしない）: 分け方は、骨材全体に細骨材率を掛けて砂を出し、残りを砂利にする、でした。容積の段はここで終わりです。材料を量るには重さが要るので、次は砂と砂利をキログラムに戻します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap4.303e22d4.png",
+              "sha256": "303e22d4e1bfa022cb8aa900e8a9b150a8619bebae250f5071f874be0e6cf1cb"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap4-diagram.e09ea3ed.png",
+            "sha256": "e09ea3ed724de2c8d703aa61f6d566b422cf9f5df92499ce87b4b2e615b54f29",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "303e22d4e1bfa022cb8aa900e8a9b150a8619bebae250f5071f874be0e6cf1cb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-title",
+          "inputSha256": "a1c642a085ba80d737f2bf229e68ff83767b5623cf0c8bbd4d425600f9b60993",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 単位量』。 図に入れる文字: 『容積から質量へ』 『合計を確かめる』。 この場面の説明（文字にしない）: 第5章は、容積を単位量、つまりキログラムに直す段です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c05-title.6dc8883a.png",
+              "sha256": "6dc8883ad667ef895d561735887c183ddea83a86a11e85619a5c5661180692d8"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c05-title-diagram.0bbfde7c.png",
+            "sha256": "0bbfde7cfa324a20f8d4fa01d79dd0015c7dfe5c7ea34d596d2966522ca46fff",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6dc8883ad667ef895d561735887c183ddea83a86a11e85619a5c5661180692d8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "multiply",
+          "inputSha256": "9d1f053f0671b2d1ef9da7f68cbef1d45cb51fff0d1110a3b0f17cf93afdb569",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向きが逆になる』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『容積 L』 『×密度』 『質量 kg』。 この場面の説明（文字にしない）: さきほどは質量を密度で割って容積にしました。今度は戻る向きなので、容積に密度を掛けます。砂と砂利には、表乾密度を使います。割るか掛けるかは、求めたい単位がどちらかで判断してください。単位を書いておけば、リットルが消えてキログラムが残ることを追えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-multiply.c0b35cd9.png",
+              "sha256": "c0b35cd92095b151e74e1ef6c6116717db864d278b6bc948255667afa6c7ad68"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/multiply-diagram.5021370c.png",
+            "sha256": "5021370c8345b91f9702f087f4b759ad154549cb95e379d34506764750f14062",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c0b35cd92095b151e74e1ef6c6116717db864d278b6bc948255667afa6c7ad68"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "容積Lに密度を掛けて質量kgになる向きが正しく、文字は指示と一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sand-mass",
+          "inputSha256": "4bfe5c1696f6b8f98f95d6500e64003c1c9b0c57244eae08eeb7401b9e5ed5c4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂の質量』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『容積』 『276L』、2行目 『密度』 『2.55』、3行目 『質量』 『約704kg』。 この場面の説明（文字にしない）: 砂は、276に2.55を掛けます。703.8になるので、整数にして704キログラムです。手で掛けるなら、276の2倍の552に、276の0.55倍の151.8を足すと、同じ値になります。容積の276と、質量の704を、別の列に書き分けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sand-mass.07bb2a78.png",
+              "sha256": "07bb2a78c18f45c7a254dc365593cef694b14b635149ce990d0ab8e9c0a4c6e0"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sand-mass-diagram.74646552.png",
+            "sha256": "74646552b5a8df655738ec16d8c450da86e23805d3244faea490bc7bd099699e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "07bb2a78c18f45c7a254dc365593cef694b14b635149ce990d0ab8e9c0a4c6e0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "gravel-mass",
+          "inputSha256": "5ea2d78c56d3cf5e262d0cc718ee408afb522db91d12bf71f80de0d72f3b8a95",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂利の質量』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『容積』 『414L』、2行目 『密度』 『2.65』、3行目 『質量』 『約1097kg』。 この場面の説明（文字にしない）: 砂利は、414に2.65を掛けます。1097.1なので、1097キログラム。砂と密度を入れ替えないように、掛ける前に、どちらの材料の計算かを指で押さえるようにします。手計算なら、414の2倍に、414の0.65倍を足す方法もあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-gravel-mass.8ff768a3.png",
+              "sha256": "8ff768a3e716bbe7f745cefee629057b716cf924433f2777b0be8baa6a1b3617"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/gravel-mass-diagram.923624bc.png",
+            "sha256": "923624bcc12aac6174e933addc5cd656bbec389e0f033c2c8d49129ba586f7cf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8ff768a3e716bbe7f745cefee629057b716cf924433f2777b0be8baa6a1b3617"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list",
+          "inputSha256": "adbefb5f7e361e96a95d8618102a2e6686e840e1300b2a09630fd56b0098b671",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『示方配合』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『165kg』、2行目 『セメント』 『300kg』、3行目 『砂』 『704kg』、4行目 『砂利』 『1097kg』。 この場面の説明（文字にしない）: 単位量が出そろいました。水165、セメント300、砂704、砂利1097、いずれもキログラムです。このように、骨材を表乾状態として示した基本の配合を、示方配合と呼びます。空気は質量の行に入りません。材料名の順番を決めて書くと、現場配合と横に並べて比べられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-list.c907ea8e.png",
+              "sha256": "c907ea8e097b198e09fc57238d50fc4e5f89e4b3e4038d2f8e28af2d30ab91b4"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/list-diagram.ad5c5c10.png",
+            "sha256": "ad5c5c10474790862ffdbebd795fc1bd5b603d6ab1b57a8e2f773578422a48f4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c907ea8e097b198e09fc57238d50fc4e5f89e4b3e4038d2f8e28af2d30ab91b4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "total",
+          "inputSha256": "adfaa8c4a24bd48602f4580d2fcc9ff68c7889aa17187af7ac73a068e1d0cb47",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『質量の合計』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水とセメント』 『465kg』、2行目 『砂と砂利』 『1801kg』、3行目 『合計』 『2266kg』。 この場面の説明（文字にしない）: 四つを足します。水とセメントで465、砂と砂利で1801、合計は2266キログラム。今回の条件で作る1立方メートル分の材料の重さで、暗記する数字ではありません。この合計を控えて、量る値を直したあとに、もう一度照らし合わせます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-total.57a07ee5.png",
+              "sha256": "57a07ee55466130438b45b276081a357d22f1b6032cd4a6758502223b84c1be2"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/total-diagram.62eadca9.png",
+            "sha256": "62eadca956005cf4c0c3f2a28a8bb8dc719b73bcea46b37e52a0a3f4c1101f3c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "57a07ee55466130438b45b276081a357d22f1b6032cd4a6758502223b84c1be2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "recheck-volume",
+          "inputSha256": "bee134cc9ce8869310cee5c54e1a24b91fae6f47a0a9b1b1b871872ea4f72233",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『戻して確認』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『砂704kg』 『÷2.55』 『約276L』。 この場面の説明（文字にしない）: 質量も、戻して確かめられます。砂の704を2.55で割ると、およそ276リットル。砂利の1097を2.65で割ると、およそ414リットルです。大きく違えば、掛ける密度を取り違えた可能性があります。丸めているので、割り戻した値はぴったりの整数にならなくても、近ければ構いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-recheck-volume.fd4c7a20.png",
+              "sha256": "fd4c7a20cb776faf57a62a57a265669efed2ded91ef8a969e5c67850b10291d8"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/recheck-volume-diagram.49469158.png",
+            "sha256": "494691586a8e627fdb2e72d8c0c30ebbe6c71d18681d42902598daaf30994e3f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fd4c7a20cb776faf57a62a57a265669efed2ded91ef8a969e5c67850b10291d8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "砂704kg÷2.55=約276Lの計算と文字が指示と一致し、破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap5",
+          "inputSha256": "76b3903ce462e5534560dc50afeb639840607d489728899fe73d611e49af5e9a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章の要点』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水とセメント』 『165kg・300kg』、2行目 『砂と砂利』 『704kg・1097kg』、3行目 『四つの合計』 『2266kg』。 この場面の説明（文字にしない）: ここまでが、机の上の配合です。砂と砂利は容積に密度を掛け、四つの質量の合計を書き添える。けれど現場の砂や砂利は、表乾の状態とは限りません。濡れている場合に、何をどう変えるかを次に扱います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap5.9ed24668.png",
+              "sha256": "9ed246686bd9bf4785575f4e44ee6ba427c21de09cd38fda6f430681615fd368"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap5-diagram.57992f20.png",
+            "sha256": "57992f20f9aebae112567143cdb9f9839a2df0ef9f3ac515baf1ba05128ffe47",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9ed246686bd9bf4785575f4e44ee6ba427c21de09cd38fda6f430681615fd368"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目・数値が指示と一字ずつ一致し、合計2266kgも四つの質量の和と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-title",
+          "inputSha256": "7139432cfc5c61566be349089dea3d4e94150a3fc96bceb455770db302709100",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 現場配合』。 図に入れる文字: 『濡れた骨材』 『水を減らす』。 この場面の説明（文字にしない）: 第6章は、表面水の補正です。濡れた砂と砂利に合わせて直します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c06-title.32fa8e44.png",
+              "sha256": "32fa8e44a14fcf5aa01340c49dd18cc5cd41d4633f39819bbabacd6b635efd2f"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c06-title-diagram.8cdce654.png",
+            "sha256": "8cdce654331f823dcc41221484058c968ca40a42d6268cdb0d3acbb0b3904ee9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "32fa8e44a14fcf5aa01340c49dd18cc5cd41d4633f39819bbabacd6b635efd2f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-correct",
+          "inputSha256": "e863fecfd43598b2c536c175325da4c0895270428ca5348e62c9cba0c6f7c66c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『なぜ直すのか』。 図に入れる文字: 『はかりには水の重さも入る』 『表面水は練混ぜ水になる』 『砂は不足し水は多くなる』。 この場面の説明（文字にしない）: 濡れた砂を量ると、はかりの表示には、付いている水の重さも含まれます。その水は、練り混ぜれば水として働きます。何もしなければ、砂は足りず、水は多くなります。この二つを同時に直すのが、現場配合への補正です。だから、はかりの数字をそのまま表乾の量と読まないようにします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-why-correct.50866159.png",
+              "sha256": "50866159ab7ffbc1bb9f807ca7a85fd3e5856c6f2e9b59a1f7a0640069e9111f"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/why-correct-diagram.d372b16c.png",
+            "sha256": "d372b16c15861d16f1415e124a091a376f31fbf22108a3ec22a6b147fb627503",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "50866159ab7ffbc1bb9f807ca7a85fd3e5856c6f2e9b59a1f7a0640069e9111f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "two-actions",
+          "inputSha256": "2ae617aec4101c5988d956b2df2262afda9e54ac3df6db5948ec2f268cee8bb1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『直す向き』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『砂と砂利』 左『そのまま量る』 右『増やして量る』、2行目 項目『水』 左『そのまま入れる』 右『減らして入れる』。 この場面の説明（文字にしない）: 直し方は二つで一組です。砂と砂利は、表面水の分だけ多く量ります。水は、その同じ分だけ少なく量ります。骨材を多く入れたいのではありません。表乾の骨材の量と、全体の水の量を、設計どおりに保つためです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-two-actions.fea99a2a.png",
+              "sha256": "fea99a2addf8d1c04226d4f3c48cdd68c5d91e49d1001b4add0514725177e363"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/two-actions-diagram.add301ed.png",
+            "sha256": "add301ed3364993b0985cb0803a9fd6b7f2cfe8d15254634839ab60e9ce2ff8c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fea99a2addf8d1c04226d4f3c48cdd68c5d91e49d1001b4add0514725177e363"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "absorb-vs-surface",
+          "inputSha256": "eb53309a4235bd08cc4658693aac0cf536dc038b0cd5f6d21106acf1ef383705",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの水の違い』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『吸水率』 『粒の内部の水・絶乾質量が基準』、2行目 『表面水率』 『表面の水・表乾質量が基準』。 この場面の説明（文字にしない）: 混同しやすいのが、吸水率と表面水率です。吸水率は、粒の内部に吸われる水の割合で、絶乾、つまり完全に乾いた質量を基準にします。表面水率は、表面の水の割合で、表乾の質量が基準です。今回は表面水率だけを使います。名前が似ていても、基準にする質量が違う点を、セットで覚えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-absorb-vs-surface.b9b9ba2d.png",
+              "sha256": "b9b9ba2db08b200d46ca739ece6e0ecfc09a4a70e08be250cc1f19a2edf2f35f"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/absorb-vs-surface-diagram.561664ac.png",
+            "sha256": "561664acd162611fd8729383ad5aa1922c3b4f581196b7218ca46c93c3993ec8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b9b9ba2db08b200d46ca739ece6e0ecfc09a4a70e08be250cc1f19a2edf2f35f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sand-water",
+          "inputSha256": "8570e67dba9477efc560f98034fba86d87c4da4790b9f6841eb2a3156ecfb229",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂の表面水』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『表乾の砂』 『704kg』、2行目 『表面水率』 『0.02』、3行目 『表面水』 『約14kg』、4行目 『現場の砂』 『718kg』。 この場面の説明（文字にしない）: 砂の表面水は、表乾の704キログラムに0.02を掛けて14.08、整数にして14キログラムです。現場で量る砂は、704に14を足して718キログラム。足し算の形で書いておくと、増やした14キログラムを、あとで水から引く分としてそのまま使えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-sand-water.371664be.png",
+              "sha256": "371664be33f57dcc0947fa85f5edb5f9678adfdef79a527648d70af55a275bb9"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/sand-water-diagram.0a9df9e8.png",
+            "sha256": "0a9df9e8952ed14cad371fee77096ff487d92e35446de995dc83d8ff0c213bdd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "371664be33f57dcc0947fa85f5edb5f9678adfdef79a527648d70af55a275bb9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "gravel-water",
+          "inputSha256": "1f9acfa2a3e6fd44f583ee21e2784c61c3d6694e254a61d0586c78204e27c43a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『砂利の表面水』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『表乾の砂利』 『1097kg』、2行目 『表面水率』 『0.005』、3行目 『表面水』 『約5kg』、4行目 『現場の砂利』 『1102kg』。 この場面の説明（文字にしない）: 砂利の表面水率は0.5パーセントです。小数にすると0.005。1097に掛けると、5.485なので、5キログラム。現場で量る砂利は、1097に5を足して1102キログラムになります。0.05と書き間違えると、10倍の水になります。砂と砂利で表面水率が違うので、必ず別の行で計算します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-gravel-water.1beda38f.png",
+              "sha256": "1beda38f5a579313035a4f8e7741543893958c36fbb4e27d8a1bc361e5b77aeb"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/gravel-water-diagram.9c6dfa75.png",
+            "sha256": "9c6dfa7594d7d89c0e181e192eb1e5cc189ac645782fe43828788b0cbffc2de6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1beda38f5a579313035a4f8e7741543893958c36fbb4e27d8a1bc361e5b77aeb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "water-reduce",
+          "inputSha256": "382d452d3d84aa20b016f8ba09a31304976ea206dbef036fb7d8e752b43b8a3b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『計量する水』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『示方の水』 『165kg』、2行目 『表面水』 『19kg』、3行目 『計量する水』 『146kg』。 この場面の説明（文字にしない）: 水の番です。表面水は、砂の14と砂利の5で、合わせて19キログラム。示方配合の165から19を引いて、146キログラムです。練り混ぜに使う水の全体は、骨材に付いた19と、量った146で、165のまま保たれます。単位水量そのものを小さくしたわけではなく、計量する水の量を直しただけです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-water-reduce.e67e432d.png",
+              "sha256": "e67e432dfaf9fca84e258cda37e3c95d2e177ef9e15c48136022365736eedc35"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/water-reduce-diagram.73523b93.png",
+            "sha256": "73523b939dc59b79038e6cbb1bc63c994aac82f8b6c916af8a8853f71644027c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e67e432dfaf9fca84e258cda37e3c95d2e177ef9e15c48136022365736eedc35"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "field-mix",
+          "inputSha256": "4749f4a720feda343b4ffcf5aa78961b80203494ec4354c3818b05c801dc5d2c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『現場配合』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『146kg』、2行目 『セメント』 『300kg』、3行目 『砂』 『718kg』、4行目 『砂利』 『1102kg』。 この場面の説明（文字にしない）: 現場配合をまとめます。水146、セメント300、砂718、砂利1102キログラム。セメントは変わりません。濡れた骨材に合わせて動くのは、水と砂と砂利の三つです。示方配合の表の横に、増減を書き添えて並べると、直した理由も残せます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-field-mix.bf94dddd.png",
+              "sha256": "bf94dddd024035909b7f88a81a7e89e9bf809d417353eccadda1d0f2261d7389"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/field-mix-diagram.2f8e1186.png",
+            "sha256": "2f8e1186650cd7608a0a57c13c47c67e938284e2ea4f5ca29e947992666b9b4c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bf94dddd024035909b7f88a81a7e89e9bf809d417353eccadda1d0f2261d7389"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "total-check",
+          "inputSha256": "6ff78146fa210c6a4d3e71207f243dee54e3c3367584fa7525c711a9e10f60f0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『前後の合計』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『示方配合の合計』 『2266kg』、2行目 『現場配合の合計』 『2266kg』、3行目 『合わないとき』 『引き忘れか足し忘れ』。 この場面の説明（文字にしない）: ここで、控えておいた合計を使います。146足す300足す718足す1102は、2266キログラム。示方配合の合計と同じです。水から引いた分が骨材に移っただけなので、同じになるはずです。合わなければ、引き忘れか足し忘れを疑います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-total-check.6d988732.png",
+              "sha256": "6d988732522ad19873594b3cda95f4dec95ca7c08f6eaaafb834d3ebd7ac6499"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/total-check-diagram.053deb10.png",
+            "sha256": "053deb1076cc051ebde7460f0b0c782d49c107147a1c788f172dcdc86b042785",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6d988732522ad19873594b3cda95f4dec95ca7c08f6eaaafb834d3ebd7ac6499"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行が指示と一字ずつ一致。前後とも2266kg(146+300+718+1102と一致)で崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "dry-case",
+          "inputSha256": "af8933dcbdd261ecb3c1bde5111cecb07097ab45847c7d56c161a1d721740083",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『乾いている場合』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『濡れた骨材』 左『水を足す』 右『水を減らす』、2行目 項目『乾いた骨材』 左『水を減らす』 右『水を足す』。 この場面の説明（文字にしない）: 反対に、骨材が表乾より乾いていると、練り混ぜ水の一部を吸います。その場合は、吸われる分の水を足し、骨材の質量は少なく量ります。問題文が絶乾か、気乾か、湿潤かを読んでから、足すか引くかを決めてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-dry-case.9a7333b5.png",
+              "sha256": "9a7333b5b2967756bceef5131c1abcc43dfc01a863a2faaebaba78d9dce842d3"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/dry-case-diagram.db4096ff.png",
+            "sha256": "db4096ff0dc0dfde2d57a56064ccd8a0fb9ad52901f65064c0581c673d2316fe",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9a7333b5b2967756bceef5131c1abcc43dfc01a863a2faaebaba78d9dce842d3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap6",
+          "inputSha256": "5e841583f2d0656284ca4a18671c16190d51d355cbb39200e2e3e86944470c4c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章の要点』。 図に入れる文字: 『砂＋14kg』 『砂利＋5kg』 『水－19kg』。 この場面の説明（文字にしない）: 補正の要は、骨材に足した量の合計と、水から引く量が一致することです。今回は14と5を足して、19を引きました。これで1題が、条件から現場の計量値までつながりました。次は、途中で起こりやすい間違いを点検します。 前回の不合格の理由を直す: 本文: 天秤の図が「砂+14kg と 砂利+5kg = 水-19kg」という等式になっており、符号が合わず正の19kgと負の19kgが等しいと読める",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap6.4fa1c3e8.png",
+              "sha256": "4fa1c3e8dda61c3fd506d74e6b409d61d2d1a561c00eb02a21edf8d07fc15f55"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap6-diagram.b625eff2.png",
+            "sha256": "b625eff2a5d06e441090eefb811d6f6654b848bd6253f1a9d989c86f9feb02c9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4fa1c3e8dda61c3fd506d74e6b409d61d2d1a561c00eb02a21edf8d07fc15f55"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『第6章の要点』『砂＋14kg』『砂利＋5kg』『水－19kg』の符号と数値が指示と一致し、骨材は増・水は減の矢印と合流線が説明と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-title",
+          "inputSha256": "988d62909f81a9a48367a03211112de56f7e793165efa4c46473cce45510e75e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 点検』。 図に入れる文字: 『単位』 『割る向き』 『空気量』。 この場面の説明（文字にしない）: 第7章は点検です。同じ1題を使って、ずれが出る場所を確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c07-title.f6630b99.png",
+              "sha256": "f6630b99af4a1c46703f7d9c8ca7a9ef1703c51710dffa438f701c01e7710fac"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c07-title-diagram.5ea81d21.png",
+            "sha256": "5ea81d211011680b50e6576854f87d86794afbb358f32ad3fed355d42707a747",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f6630b99af4a1c46703f7d9c8ca7a9ef1703c51710dffa438f701c01e7710fac"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-percent",
+          "inputSha256": "7c16774a1b082abe4b3ccd51da7747d0504d8636b1fcb0fc28f98e4c987dff2a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『百分率の点検』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『セメント量』 左『165÷55で3kg』 右『165÷0.55で300kg』、2行目 項目『砂の表面水』 左『704×2.0』 右『704×0.02』。 この場面の説明（文字にしない）: 一つ目は百分率です。165を55で割ると、セメントが3キログラムになります。砂の704に2.0をそのまま掛ければ、表面水が1400キログラムを超えます。どちらも桁が明らかにおかしい値です。出た数字を材料の量として想像すると気づけます。式に入れる前に、小数へ直した値を丸で囲む習慣も役立ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-percent.06640a41.png",
+              "sha256": "06640a418845478b29392c0ab44a208525237e0a5fc50abd4b16b174c80d0d1d"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-percent-diagram.a4466083.png",
+            "sha256": "a44660839866de1f48a4740712be26c9e4562adb94c6dbf90c7faa56bb14d1bc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "06640a418845478b29392c0ab44a208525237e0a5fc50abd4b16b174c80d0d1d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-direction",
+          "inputSha256": "de15cfa3f11bad0a3e9717df1e22c45b053f0fde6528f3f6261fff5f6b11e299",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割るか掛けるか』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『容積を出す』 左『質量×密度』 右『質量÷密度』、2行目 項目『質量を出す』 左『容積÷密度』 右『容積×密度』。 この場面の説明（文字にしない）: 二つ目は向きです。容積を出すときは質量を密度で割り、質量を出すときは容積に密度を掛けます。式を丸暗記せず、密度の単位がキログラム割るリットルであることから、残る単位を確かめてください。計算のたびに、欲しい単位を先に書いてから式を立てる方法もあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-direction.51145b9c.png",
+              "sha256": "51145b9c97b0ba910203c579b870aa2b59a3f2eee085efc7fa482eae01d3c3bd"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-direction-diagram.ae64f340.png",
+            "sha256": "ae64f3403d612cbe67638cb602333633d5744e55bed8586a40214d89fb94c69b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "51145b9c97b0ba910203c579b870aa2b59a3f2eee085efc7fa482eae01d3c3bd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-cement",
+          "inputSha256": "c591a72d7798a99878379a32564d997eb2f736299af910997b656e7020f4c52d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『掛けてしまった例』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『セメント』 『300kg』、2行目 『誤り』 『945L』、3行目 『正しい値』 『95L』。 この場面の説明（文字にしない）: たとえば、セメントの300に3.15を掛けてしまうと、945になります。これをリットルとすると、器の1000をほとんど使い切り、水も入りません。あり得ない値が出たら、式の向きに戻ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-cement.05ec1042.png",
+              "sha256": "05ec104210fd767f8bb42b9187f8a2735cd55a82a0ee5b51c08d1f058a1ac44a"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-cement-diagram.8a7c53d7.png",
+            "sha256": "8a7c53d717b0e0e94e38c89cc431127f90a82c245aa348862e57f9b5a60bd15f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05ec104210fd767f8bb42b9187f8a2735cd55a82a0ee5b51c08d1f058a1ac44a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-air",
+          "inputSha256": "bb8063297598ccf9152cbc374d0995c0ff23301c752d3d7b45b4eb37773206c5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『空気の入れ忘れ』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『骨材の容積』 左『740L』 右『690L』、2行目 項目『砂の容積』 左『296L』 右『276L』。 この場面の説明（文字にしない）: 三つ目は空気の入れ忘れです。空気の50を引かないと、骨材が740リットルになります。そこに40パーセントを掛けると、砂は296リットル。以降の質量が、すべて大きめになります。条件に空気量があれば、最初の引き算に含めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-air.186e945a.png",
+              "sha256": "186e945afb33e2223268986373abe3b49c4f0cad522ca0c30449f2da876ed89f"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-air-diagram.deb1635a.png",
+            "sha256": "deb1635a54639e5f69b8defac1ddeab9e7d4beeeb18072072663b1011904d95f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "186e945afb33e2223268986373abe3b49c4f0cad522ca0c30449f2da876ed89f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-mass-ratio",
+          "inputSha256": "07c3131ba3717466849121ff2e8776581d6d6fb290222575ffdc54bea9101040",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『比の種類の点検』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『分ける相手』 左『質量の合計』 右『容積690L』、2行目 項目『順番』 左『先に質量へ』 右『先に容積で分ける』。 この場面の説明（文字にしない）: 四つ目は、細骨材率を質量の比だと思うことです。砂と砂利の質量の合計1801キログラムに40パーセントを掛けると、約720キログラムになり、正しい704とずれます。密度が違うので、容積で分けてから質量に直します。比の名前を見たら、質量か容積かを思い出してから掛けてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-mass-ratio.86a4d921.png",
+              "sha256": "86a4d921a0d218fc7bc3353ca8b814b05a55e5aa72a798f1e3832cccd2482b06"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-mass-ratio-diagram.a2d5c3a6.png",
+            "sha256": "a2d5c3a68556cce7e0c9e690cf55066a6213464c8353c87318712b029a6c4747",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "86a4d921a0d218fc7bc3353ca8b814b05a55e5aa72a798f1e3832cccd2482b06"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-water",
+          "inputSha256": "b87d2c35cdd9bec96b09f6134219ef632d3baa1edd88f37106dbebdbb8b80124",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『引き忘れの影響』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『計量する水』 左『165kg』 右『146kg』、2行目 項目『水の全体』 左『184kg』 右『165kg』。 この場面の説明（文字にしない）: 五つ目は、水の引き忘れです。砂と砂利を増やして水を165のまま入れると、水の全体は184キログラム、水セメント比は約61パーセントになります。水が増えて比が大きくなると、強度や耐久性が低下しやすくなります。条件の55パーセントに戻るかを確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-water.c68f7bed.png",
+              "sha256": "c68f7bed0f6df2e26f32376b4c82e2e9c9ad6f74bebb758050156046e4d35f38"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-water-diagram.771798b6.png",
+            "sha256": "771798b60734f09db27fd3cb1badf16df286db4ad9f676a9bbd805d18ac86d73",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c68f7bed0f6df2e26f32376b4c82e2e9c9ad6f74bebb758050156046e4d35f38"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-round",
+          "inputSha256": "5e7e3a707f2ae0443fbfa2cdd9e3596dbd36964cf919c94197737e1c1cb07087",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『丸めの違い』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『今回の指示（途中を整数）』 『1102kg』、2行目 『途中を丸めない場合』 『1103kg』、3行目 『本番』 『問題文の指示に従う』。 この場面の説明（文字にしない）: 六つ目は丸め方です。砂利を1097.1のまま1.005倍すると、約1102.6で、整数では1103キログラム。先に1097へ丸めて水の5を足すと1102です。どの段で丸めるかは、問題文の指示に従ってください。選択肢と1キログラムほど違うときは、まず丸めた段を確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-round.8632088b.png",
+              "sha256": "8632088bf98c0b19339a2619d14aaebda8ab8f4e804873657526670cd92e70b7"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-round-diagram.af4b2d2f.png",
+            "sha256": "af4b2d2fef1f95e2139b38f0b2a1c503811f34b56fac0b2c18b876b0a7716315",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8632088bf98c0b19339a2619d14aaebda8ab8f4e804873657526670cd92e70b7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "mist-unit",
+          "inputSha256": "3478086ce9321f5906956e1b2d8fde6ab755d548d30fe084001269ee0a64a7bb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『単位の混在』。 左の列の見出し『誤り』、右の列の見出し『正しい』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『器の大きさ』 左『1と310を引き算』 右『1000と310で引く』、2行目 項目『空気量』 左『0.05Lとする』 右『50L』。 この場面の説明（文字にしない）: 七つ目は、単位の混在です。立方メートルで解くなら、器は1、水は0.165、セメントは0.095です。リットルで解くなら、器は1000。どちらでも解けますが、一つの式の中で混ぜないことが条件です。式の横に、リットルか立方メートルかを書いてから始めると安全です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-mist-unit.05f79a8a.png",
+              "sha256": "05f79a8a98640ec5b97717dcc3f17508f3cfb76aee023e6e1344095a6c806a02"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/mist-unit-diagram.aa86f769.png",
+            "sha256": "aa86f76935b20c4e6f947239d2a792e67461d64f43c3d162454e16951d20458d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05f79a8a98640ec5b97717dcc3f17508f3cfb76aee023e6e1344095a6c806a02"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-check",
+          "inputSha256": "2cdb1da76b672ac21c89af4c2926316d1fb9e7c4da48b4bccc8170ccf3302a1f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『見直しの順番』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『条件と状態』 『小数と単位』 『向きと空気』 『水の補正』。 この場面の説明（文字にしない）: 見直すときは、答えから眺めるのではなく、条件から順にたどります。骨材の状態、百分率の小数、割ると掛けるの向き、空気の換算、表面水の増減。そして容積の合計と、補正前後の質量の合計を確かめます。紙の最初から指でなぞる形で、一段ずつ確認します。 前回の不合格の理由を直す: 文字: 指示にない「mL」が「小数と単位」の円の容器の横に描かれている。本文の容積の単位はLであり、単位の見直しの場面で誤解を招く。左端の円は画面の縁に掛かって欠けている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-order-check.8aa39a17.png",
+              "sha256": "8aa39a1734e0de41a582333d0ddc9b561cc8676c96c8a8ab486eb318c00180f5"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/order-check-diagram.7a00eb19.png",
+            "sha256": "7a00eb198f650834e98c3d284ee33e15ea8c9edad16db7a25a221add878aa22f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8aa39a1734e0de41a582333d0ddc9b561cc8676c96c8a8ab486eb318c00180f5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「見直しの順番」と「条件と状態」「小数と単位」「向きと空気」「水の補正」を1字ずつ照合して誤字・余分な文字がなく、4段階の順と矢印の向きが説明と一致する。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "wrap7",
+          "inputSha256": "63950a8a81d27ed5b4510662312b0cdce085a955d8d2335d4f4e9e95acaef5e7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章の要点』。 図に入れる文字: 『桁を想像する』 『単位を追う』 『合計を照合』。 この場面の説明（文字にしない）: 点検のこつは、出た数字を材料の量として眺めることです。桁が不自然なら小数、単位がおかしければ向き、合計が違えば足し引き、というように原因を絞れます。では最後に、別の数値で手を動かしてみます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-wrap7.9f2066b5.png",
+              "sha256": "9f2066b55e9a688078a5334533225c09d49ba8c9c2f2df83c84553525064d39d"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/wrap7-diagram.10b2ad1d.png",
+            "sha256": "10b2ad1deeabe4bed20c0f03afb999ee70d612982830c12afa0e1cdcbc4e6b54",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9f2066b55e9a688078a5334533225c09d49ba8c9c2f2df83c84553525064d39d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-title",
+          "inputSha256": "66116222e56b2945b8ad1277a25c639f613cb1ff90ded82eb856ee5d452151f5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 通しの確認』。 図に入れる文字: 『3つの問い』 『自分で解く』。 この場面の説明（文字にしない）: 第8章は、数値を変えた三つの問いです。音声を止めて解いても構いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-c08-title.9f6d1d24.png",
+              "sha256": "9f6d1d24f03b85c2746310f44011085163fc324f5d22f2030a7fbf923812c19a"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/c08-title-diagram.7bf6792d.png",
+            "sha256": "7bf6792d2389ec6f21b50ae4873f612952e0c98f2be7ad69751cbff02360d022",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9f6d1d24f03b85c2746310f44011085163fc324f5d22f2030a7fbf923812c19a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q1",
+          "inputSha256": "bc3fb77ab219a9b62823edbade2ab20a93866c8165d66ea47d884f1181dfcdc9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い1』。 図に入れる文字: 『水 162kg』 『水セメント比45%』 『セメント量は』。 この場面の説明（文字にしない）: 問い1。架空の条件です。単位水量が162キログラム、水セメント比が45パーセントのとき、単位セメント量は何キログラムでしょうか。割るか掛けるかを決めてから計算してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q1.93554d46.png",
+              "sha256": "93554d462773982c545e8ffcb76b1fff889c9c836764a63e1c3ed3f36d1029e0"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q1-diagram.3e1b9b71.png",
+            "sha256": "3e1b9b713d7dba7ac7016f5f6b3f9ee4038f8be77bffa61967392ec61b7668c8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "93554d462773982c545e8ffcb76b1fff889c9c836764a63e1c3ed3f36d1029e0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q1-wait",
+          "inputSha256": "d5ba3a279fd95cdf44bd9ad3ac6da90ac20d5d6797eb6be0d482052897c68ef4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『考える時間』。 図に入れる文字: 『小数へ直す』 『割るか掛けるか』。 この場面の説明（文字にしない）: 考える間を置きます。45パーセントは小数でいくつか。水の量と比を、どう組み合わせるか。答えが水より多くなるかどうかも、先に予想しておきましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q1-wait.4c8b7107.png",
+              "sha256": "4c8b71076f5f2fcb2f6d9204e70a6ab741d37b15d4187325da96a4db73db3d8e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q1-wait-diagram.2f12d023.png",
+            "sha256": "2f12d0236b289dec166712a496b68c0c53739314d61278f889e1c857d5048ae6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4c8b71076f5f2fcb2f6d9204e70a6ab741d37b15d4187325da96a4db73db3d8e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・小数へ直す・割るか掛けるかが指示と一致し余計な文字は無い。左の帯は変換前後とも半分で同量、右は2通りの分岐で答えを示しておらず、誤解を招く崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a1",
+          "inputSha256": "300812b8a4bf2d087e67bdec3524dafb3caf518ea8dbf24456557fc4afad1157",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『水』 『162kg』、2行目 『比』 『0.45』、3行目 『セメント』 『360kg』。 この場面の説明（文字にしない）: 答えは360キログラムです。162を0.45で割ります。戻して162を360で割れば0.45です。比が100パーセントより小さいので、セメントが水より多くなる、という予想とも合います。言葉で言えば、水の量を比の小数で割った、となります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-a1.7343f1a7.png",
+              "sha256": "7343f1a7295fdd572bfa5c237ad6a98eca4145296688b84f49bff5ca1f1256b0"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/a1-diagram.7a709cf7.png",
+            "sha256": "7a709cf78b5be8952b4601dbfbb23afc4274d3dfa74c6c962db6f62be89cdb27",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7343f1a7295fdd572bfa5c237ad6a98eca4145296688b84f49bff5ca1f1256b0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q2",
+          "inputSha256": "2cd7c0318988f95b9cc2b09ccd983a0cc991bd340ba572c5c6dcd5eb89646514",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い2』。 図に入れる文字: 『骨材全体680L』 『細骨材率45%』 『砂と砂利は』。 この場面の説明（文字にしない）: 問い2です。水、セメント、空気を引いた残りが680リットル、細骨材率が45パーセント。砂と砂利の絶対容積は、それぞれ何リットルでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q2.18f5c6d3.png",
+              "sha256": "18f5c6d346cb69d570d2c1ba0d7e079fb0115f07237fbbdffb647a8931c52865"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q2-diagram.f49d7abe.png",
+            "sha256": "f49d7abe693fc3acb0d388ba7ff9eb4959e0fe43345c5704f468dbfbfc7420de",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "18f5c6d346cb69d570d2c1ba0d7e079fb0115f07237fbbdffb647a8931c52865"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q2-wait",
+          "inputSha256": "514d5f5b3f651d4d18793e1a82d71d53c73d0c658ca3037ff1fa90e6a75830ff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『考える時間』。 図に入れる文字: 『分母は何か』 『残りはどう出すか』。 この場面の説明（文字にしない）: 少し考えてください。45パーセントは、1000リットルに対する割合か、それとも骨材全体に対する割合か。砂を出したあと、砂利はどうやって求めるかも言えるようにします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q2-wait.c6666c5d.png",
+              "sha256": "c6666c5d876edbfb054881a7d1be15a6a9ffe8fd53e75c7c0cac5ee4a51fa3f3"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q2-wait-diagram.e55ba861.png",
+            "sha256": "e55ba861a86e577228da7ffe0e698dba255ce09e7a88f8bb03eca8e3b5712f18",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c6666c5d876edbfb054881a7d1be15a6a9ffe8fd53e75c7c0cac5ee4a51fa3f3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a2",
+          "inputSha256": "900529153e8fa1de8ba2d8220ad3255665b3fea8a742e1871412f4dc5bbf19ad",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『骨材全体』 『680L』、2行目 『砂』 『306L』、3行目 『砂利』 『374L』。 この場面の説明（文字にしない）: 答えは、砂が306リットル、砂利が374リットルです。680に0.45を掛けて306、680から306を引いて374。足して680に戻ることと、306を680で割ると0.45になることを確かめます。砂利を先に求めたい場合は、680に0.55を掛けても374です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-a2.648907c7.png",
+              "sha256": "648907c7bc0d8c30c4204a1f82861c31ee14533bf39c1ed08d400f5b1cbb32e9"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/a2-diagram.2e36177c.png",
+            "sha256": "2e36177c9f4364ee3e5acb7fb0f78e1027efffb913ff79762a24ae17c1900b6b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "648907c7bc0d8c30c4204a1f82861c31ee14533bf39c1ed08d400f5b1cbb32e9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q3",
+          "inputSha256": "230b3ae70e8c4d6b86c837e4d1f6737b1c56bc9b0af2c555906ddf01beb861ae",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い3』。 図に入れる文字: 『砂 750kg』 『表面水率4.0%』 『水は162kg』。 この場面の説明（文字にしない）: 問い3。表乾の砂が750キログラム、表面水率が4.0パーセント、示方配合の水が162キログラムです。砂利には表面水がないとします。現場で量る砂と水は、何キログラムでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q3.65332ea4.png",
+              "sha256": "65332ea46e4494861ab961b616151a8cfbf09f07938b5bf2d42199e536eb5b58"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q3-diagram.c253ea76.png",
+            "sha256": "c253ea769385e2ea99fbb607f0304477c302cad1eb36d2bffc12ece9028e5525",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "65332ea46e4494861ab961b616151a8cfbf09f07938b5bf2d42199e536eb5b58"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q3-wait",
+          "inputSha256": "e2bb5ecee573d53d58c68a99ae1fbecd8d9084de02f93b467a7854985b977656",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『考える時間』。 図に入れる文字: 『砂は増やすか』 『水は減らすか』。 この場面の説明（文字にしない）: ここも間を置きます。表面水は何キログラムか。それを砂と水の、どちらに足して、どちらから引くか。二つの値の合計が、直す前と変わらないことも目印にします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-q3-wait.c36d74d4.png",
+              "sha256": "c36d74d4c4b263bb7873216ba8485793dde8a9fbe48cd191c99d01d95051d43b"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/q3-wait-diagram.6f174801.png",
+            "sha256": "6f174801d5f70ce9dac961ad73316efcf8013160468ed265f168c7548c9e757c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c36d74d4c4b263bb7873216ba8485793dde8a9fbe48cd191c99d01d95051d43b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a3",
+          "inputSha256": "1fa59daf7f074c523d352d75aa5d3a6e518f27017949117dadca93ce50cd978f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『表面水』 『30kg』、2行目 『砂』 『780kg』、3行目 『水』 『132kg』。 この場面の説明（文字にしない）: 答えは、砂が780キログラム、水が132キログラムです。750に0.04を掛けて表面水30。砂は750足す30、水は162引く30。直す前の合計912と、直した後の合計912が一致します。セメントの量は、この表面水の補正では変わりません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-a3.5a3be978.png",
+              "sha256": "5a3be9780cfa9dd25ea8d3b08b97df4fe44372897d5efa0b3082896f46a6f371"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/a3-diagram.854c8632.png",
+            "sha256": "854c8632a4eb6f95f7efca6feaf1f9e3aa7f560b0ee368707e4d9c434003a7ab",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5a3be9780cfa9dd25ea8d3b08b97df4fe44372897d5efa0b3082896f46a6f371"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "stuck-where",
+          "inputSha256": "c012e40f0f21843a843a819e7bdd44b24b64d94021de155699b2c30e5c6f8939",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『戻る章の目安』。 図に入れる文字: 『問1は第2章』 『問2は第4章』 『問3は第6章』。 この場面の説明（文字にしない）: 問1で迷ったら第2章、問2なら第4章、問3なら第6章に戻ってください。合っていても、途中の理由を言葉にできなかった問いは、同じ章を聞き直すと手順が定着しやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-stuck-where.25d5ff01.png",
+              "sha256": "25d5ff015785d87231a2041f0774a04eda28366854705a3610761bde44af086f"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/stuck-where-diagram.5456b840.png",
+            "sha256": "5456b8403232f0677122d7fd4c09c583e48695c5ea832911c756f408b534cb91",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "25d5ff015785d87231a2041f0774a04eda28366854705a3610761bde44af086f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "recap",
+          "inputSha256": "910d415db8eddef0f382099299263748f36397e25f9cbccccd7dade5eddfcd83",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『通しの順番』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『条件とセメント』 『容積と分割』 『質量と補正』。 この場面の説明（文字にしない）: 通しの順番を言います。条件と単位、水からセメント、密度で容積、残りが骨材、細骨材率で二つに分け、密度を掛けて質量、最後に表面水で補正。各段で、戻して確かめる一手を添えます。数値が変わっても、この順番を手がかりにできます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-recap.455ecc7b.png",
+              "sha256": "455ecc7ba9f4260d62b5e12ebe734048374cfa9a4e9a48033533741249f34cc9"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/recap-diagram.f84b5ff8.png",
+            "sha256": "f84b5ff80dbd052d9923f62a5892bef86a9e3d6a5b434dca89cc00cb2a10a7c0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "455ecc7ba9f4260d62b5e12ebe734048374cfa9a4e9a48033533741249f34cc9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3段階の文字が指示と一致し、順序と図柄が本文の流れと矛盾せず破綻はない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next-action",
+          "inputSha256": "37a4b9d3659d47b29a8a07011c3ac14bd079ad5e94f991260aa1cdd6a7fb9581",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の一歩は一つ』。 図に入れる文字: 『白紙に条件を書く』 『1題を通す』 『合計を照合』。 この場面の説明（文字にしない）: 次の行動は一つです。白紙を用意して、今日の1題を、条件を書くところから何も見ずに解き直してください。砂718キログラム、水146キログラム、合計2266キログラムにたどり着ければ、通せています。途中で止まったら、そこに印を付けて、該当する章へ戻ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-next-action.f938ced1.png",
+              "sha256": "f938ced11ce72b2558323bb0f2bdf62a9568796d0c99310d8492e11a305c093e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/next-action-diagram.508516d4.png",
+            "sha256": "508516d4c1c1e29f0ff5630533935c38241c9573bfcdbf316da18d3df599fe7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f938ced11ce72b2558323bb0f2bdf62a9568796d0c99310d8492e11a305c093e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "2effc6e7dbfdec11bfa92693f1548ee1c34c57d6716b504526e7d94bdfac8ce7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『演習で手を動かす』。 図に入れる文字: 『配合計算』 『JIS判断』 『途中式の解説』。 この場面の説明（文字にしない）: 同じ型を別の問題でも練習したい方は、配合計算とJIS判断の実戦演習12問を、概要欄から確認できます。途中式と全選択肢の解説が付いています。まずは今日の1題を、自分の手で解き直すところから始めてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/factory/raw-cta.ec261955.png",
+              "sha256": "ec261955be889094399696cec293e1e2cbacca01a46edb931fe3c3418c8ca98e"
+            },
+            "generatedAt": "2026-12-29T00:46:11.405Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-haigou-tekeisan-tooshi/work/cta-diagram.46068add.png",
+            "sha256": "46068addc719609cd375d934b516e1971b57a0b6d3fc49bf201c8bbf53bf00ef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ec261955be889094399696cec293e1e2cbacca01a46edb931fe3c3418c8ca98e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:46:11.405Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと図中の文字・数値が指示と一致し、図の内容も場面の説明と矛盾せず、崩れた字や破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
     }
   },
-  "activeCoverRevision": "cover-pop-20261228",
-  "activeBodyRevision": "body-diagram-20261228"
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
 }

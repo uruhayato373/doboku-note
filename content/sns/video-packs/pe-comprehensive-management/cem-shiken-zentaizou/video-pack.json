@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "packId": "cem-shiken-zentaizou",
+  "exam": "pe-comprehensive-management",
+  "title": "試験の全体像｜受験資格・択一と記述と口頭・勉強の順番",
+  "audience": "総監を受けるか考えている人",
+  "pain": "択一・記述・口頭の役割と、ほかの部門との違いが分からない",
+  "promise": "受験資格から試験の中身、合否、申込から合格までの流れ、勉強の順番までが1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/general-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/exam-application-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/general-vs-comprehensive/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm",
+      "title": "文部科学省 令和9年度技術士第二次試験の実施について（受験資格・日程・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1412635_00010.htm",
+      "title": "文部科学省 令和9年度技術士試験合否決定基準"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf",
+      "title": "日本技術士会 令和8年度技術士第二次試験 受験申込み案内（試験科目・配点・提出書類・口頭試験）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-comprehensive-management/general-overview/article.mdx",
+    "campaign": "cem-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "技術士 総監 試験の全体像｜受験資格・択一と記述と口頭・勉強の順番",
+      "技術士 総監を受ける前に｜一般部門との違いと合否の決まり方"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと違い",
+        "body": "5管理を調整する試験"
+      },
+      {
+        "at": "2:00",
+        "title": "受験資格",
+        "body": "年数と免除"
+      },
+      {
+        "at": "3:20",
+        "title": "筆記・口頭と合否",
+        "body": "配点と基準"
+      },
+      {
+        "at": "6:30",
+        "title": "申込と日程",
+        "body": "令和9年度"
+      },
+      {
+        "at": "8:00",
+        "title": "勉強の順番",
+        "body": "出題・経歴・答案"
+      }
+    ],
+    "free": [
+      "制度と日程、勉強の順番"
+    ],
+    "paid": [
+      "模範論文、口頭の想定問答"
+    ]
+  }
+}

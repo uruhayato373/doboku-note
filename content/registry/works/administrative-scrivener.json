@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "administrative-scrivener",
+  "works": [
+    {
+      "id": "gs-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/administrative-scrivener/gs-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "55d32a1cfeeb8159afee3b14c832c7d2960662da0adc93d173cb3e402547ea77"
+      }
+    }
+  ]
+}

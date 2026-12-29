@@ -84,7 +84,7 @@
       "work": "as-keisan-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-001",
@@ -212,7 +212,59 @@
         "video": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/video",
         "subtitles": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform",
+      "publishAt": "2027-01-01T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:52.612Z",
+          "digest": "e0abb799406e658db99fd95c1b8c9353832626c511ee057f47e6d772c19a4fb9"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:52.612Z",
+        "contentSha256": "64a2089c9f93872f60fd4d8805096a1905a3cd2dce695f0bed1545cd255f9ff3"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:41:56.127Z",
+        "uploaded": "2026-12-29T02:56:58.354Z",
+        "scheduled": "2026-12-29T02:57:11.296Z"
+      },
+      "delivery": {
+        "inputSha256": "8ae8c6391c0f849dec54e99b864ac61794b027b55754fd1f1df2b51c0c226f0d",
+        "marker": "dn-single-620420bc75e174442e3618b022ac2360d4544f2e",
+        "uploadRequestedAt": "2026-12-29T02:55:11.935Z",
+        "videoId": "RZLfR6S3bLE",
+        "processedAt": "2026-12-29T02:56:57.597Z",
+        "thumbnailRequestedAt": "2026-12-29T02:56:58.675Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/default.jpg?sqp=CITCzNkG&rs=AOn4CLC5K2IauaPa7ai7EOrE9pA5xS8Nhg",
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/mqdefault.jpg?sqp=CITCzNkG&rs=AOn4CLACNTR_CiZMoO9RwWXu7ePJur7J7A",
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/hqdefault.jpg?sqp=CITCzNkG&rs=AOn4CLCPnsQpEUSKsNmYjGcAYDwGPVSbBQ",
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/sddefault.jpg?sqp=CITCzNkG&rs=AOn4CLDNtlRD7GUNnYF7QDCN56zt8RgjMw",
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/maxresdefault.jpg?sqp=CITCzNkG&rs=AOn4CLBrecBQ7Z9E3cqXK4eg55Z1IiEy0g",
+          "https://i9.ytimg.com/vi/RZLfR6S3bLE/fhddefault.jpg?sqp=CITCzNkG&rs=AOn4CLBFZQUDrr5tluoo7YUFCooueXpsGQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:57:04.695Z",
+        "scheduleRequestedAt": "2026-12-29T02:57:06.906Z",
+        "scheduleAt": "2027-01-01T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:57:11.296Z"
+      },
+      "platform": {
+        "id": "RZLfR6S3bLE",
+        "url": "https://www.youtube.com/watch?v=RZLfR6S3bLE",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:57:04.695Z"
+      }
     }
   ]
 }

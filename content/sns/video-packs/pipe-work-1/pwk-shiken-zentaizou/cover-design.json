@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pipe-work",
+      "headline": [
+        "管工事施工管理",
+        "受検の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "1級と2級の違いから勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pipe-work-1/pwk-shiken-zentaizou/work/cover-pop.15391040.png",
+        "sha256": "153910406eeb91462f4380d31207e5b5a59773884ade0316bbe78808c25bb951",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "9a7044d7fc6387d68ffe83b4a506966d311aceda85df5598e70ab9ae5ab203f6"
+      }
+    }
+  }
+}

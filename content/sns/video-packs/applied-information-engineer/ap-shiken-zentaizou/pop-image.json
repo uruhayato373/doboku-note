@@ -1,0 +1,993 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #5B4B9A と濃色 #41357A、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『応用情報』『試験の』『全体像』を大きく配置。上部の黄色帯に小さく『試験合格者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-cover.3b10f05a.png",
+          "sha256": "3b10f05a40b765854f5c3aa17f08eab63edfacf1c79871969cb24ecc5ff3916b"
+        },
+        "generatedAt": "2026-12-29T01:37:00.595Z"
+      },
+      "copy": {
+        "exam": "applied-information-engineer",
+        "headline": [
+          "応用情報",
+          "試験の",
+          "全体像"
+        ],
+        "authority": "試験合格者"
+      },
+      "output": {
+        "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/cover-pop.6774b8c1.png",
+        "sha256": "6774b8c1c90688b954d8a12980ff15cf879f2e5cce0fd387a81f3cb04f98817a",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "3b10f05a40b765854f5c3aa17f08eab63edfacf1c79871969cb24ecc5ff3916b"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T01:37:00.595Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "試験合格者・応用情報・試験の・全体像とヘルメットのdoboku-noteが指示どおりで、顔・服装・手指に破綻はなく、文字は切れていない（左端の余白は約6%）",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "e3211454cbdf68631a595bfe45249d9811cc5a5db6bb37c26f3e4e3e7e264f13",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に答え』。 図に入れる文字: 『今の応用情報は2026年度で終了』 『後期の申込は1月27日〜2月16日』 『受けるなら科目Aから準備』 『間に合わなければ新試験へ』。 この場面の説明（文字にしない）: 答えを先に言います。応用情報という今の形の試験は、2026年度で終わります。最後の後期の申込は、2027年1月27日から2月16日までです。受けるなら、まず科目Aの準備から始めます。科目Aが基準点に届かないと、科目Bは採点されないからです。間に合わない人は、2027年秋以降とされる新しい試験が行き先になります。どちらを選ぶかで、今日やることが変わります。 前回の不合格の理由を直す: 本文: 『2026年度で終了』の枠から『後期の申込』の枠へ矢印があり、終了の後に申込があるという語りに無い順序を作る。下の分岐の線も上の枠につながらず宙に浮いている。文字は指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-answer.fb78e1ed.png",
+              "sha256": "fb78e1ed3e7f7837850ca0b36d63f60407f303e4c7a0734aa050445b29a82fb4"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/answer-diagram.7b490e8c.png",
+            "sha256": "7b490e8c543837f56d658364651220905c9c0776b253b9065f5fe6760fdfe8e1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fb78e1ed3e7f7837850ca0b36d63f60407f303e4c7a0734aa050445b29a82fb4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4枠の文字は指示と一字ずつ一致。申込の枠から受ける・間に合わないの2択への分岐は語りと合い、切れ・余分な文字は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "scope",
+          "inputSha256": "ed5068db1afb887341ca3e2bbaee832d594f2dbcce5601f1f29eb39c0e6e51e8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この1本で分かること』。 図に入れる文字: 『受験の条件と試験の中身』 『合否の決まり方』 『申込から合格まで』 『新制度の公表内容』 『勉強の順番と次に見るもの』。 この場面の説明（文字にしない）: この動画では、受験の条件、試験の中身、合否の決まり方、申込から合格までの流れ、新制度、勉強の順番、次に見るものを話します。問題の解き方そのものには入りません。日程や手数料は、2026年12月29日に確認した内容です。申し込む前に、IPAの最新の案内をもう一度見てください。 前回の不合格の理由を直す: 構造・本文: つなぎ線が右側から下段へ折り返すため、線をたどると『勉強の順番』が『新制度』より先になり語りの順と逆になる。左端には項目の無い丸と線の切れ端が残る。文字は指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-scope.defb7e50.png",
+              "sha256": "defb7e5090bc91b5d55d97eadf936a2c29bf5f90493fecf1a9ecc461b0e888d6"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/scope-diagram.73ee995a.png",
+            "sha256": "73ee995ad15be1b6f45a21e0da3be7cb33fc2c0fd37bfc08807998accf78dbe3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "defb7e5090bc91b5d55d97eadf936a2c29bf5f90493fecf1a9ecc461b0e888d6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5項目の文字は指示と一致。矢印は語りと動画の章の順(条件、合否、申込から合格、新制度、勉強の順番)どおりで、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "what",
+          "inputSha256": "377a819ee0dd4d23d5e8cc3b4753ee25f19a3883c573488028a1c18e2b4decb9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『応用情報技術者試験』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『実施』 『IPA（情報処理推進機構）』、2行目 『対象』 『システムを作り運用する技術者』、3行目 『位置づけ』 『基本情報の次の区分』、4行目 『出題』 『戦略・管理・技術の広い範囲』。 この場面の説明（文字にしない）: 応用情報技術者試験は、独立行政法人の情報処理推進機構、IPAが実施する国家試験です。システムやサービスを設計して開発し、運用する技術者に向けた区分で、基本情報技術者の一つ上に位置づけられます。出題は、経営の戦略、開発やプロジェクトの管理、コンピュータやネットワークの技術まで広く及びます。範囲が広いので、順番を決めずに始めると散らかります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-what.ed0dcb6e.png",
+              "sha256": "ed0dcb6e776911b97fb3b62d4f1ec40cb02b471f560750eb6be62456269d9039"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/what-diagram.4e3b3f1d.png",
+            "sha256": "4e3b3f1d37970ef25496089c1b5a5737dd0ee0aa70fa6bac1f248622d04fc8d4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ed0dcb6e776911b97fb3b62d4f1ec40cb02b471f560750eb6be62456269d9039"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の4行の項目と値、見出しが指示の文字と一致し、矢印や強調、文字の崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "f6583f15713bee5876fd3ab142782a875c7979a0d8d889c79005039c40eabbe7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験の条件』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『年齢・学歴』 『定めは見当たらない』、2行目 『基本情報の合格』 『条件にされていない』、3行目 『科目の免除』 『応用情報にはない』。 この場面の説明（文字にしない）: 受験の条件です。IPAの試験要綱を確かめた範囲では、年齢や学歴、基本情報の合格といった、受験の条件は定められていません。基本情報を飛ばして、応用情報から受けることもできます。また、応用情報には、試験の一部を免除する制度がありません。過去に何かに合格していても、科目Aと科目Bの両方を受けます。条件がない分、自分の力がいまどこにあるかは、過去問で確かめる必要があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-eligibility.8d43c087.png",
+              "sha256": "8d43c087990e5b1eae6137d5ef5410d616ce0629aa1658917e6fa9f04c738dfd"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/eligibility-diagram.34e1ae6c.png",
+            "sha256": "34e1ae6cacecf9fc45bd57d828ad270ec8635a73da22044e4e061c5fe16d7bf1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8d43c087990e5b1eae6137d5ef5410d616ce0629aa1658917e6fa9f04c738dfd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "表の3行の項目と値、見出しが指示の文字と一致し、文字の崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "format",
+          "inputSha256": "ab797644234025a29669510795de196c6eae665dfe8d3799ab13b1042e867941",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2026年度の試験の形』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『科目A（旧 午前）』 『四肢択一 80問・全問』、2行目 『科目B（旧 午後）』 『記述式 11問から5問』、3行目 『時間』 『それぞれ150分』、4行目 『実施』 『別の日・CBT方式』。 この場面の説明（文字にしない）: 試験は、科目Aと科目Bの2つです。2026年度からコンピュータで受けるCBT方式になり、午前と午後という呼び方が、科目Aと科目Bに変わりました。科目Aは四肢択一で80問を全部解きます。科目Bは記述式で、11問のうち5問を選びます。どちらも150分で、別の日に受けます。名前と方式は変わっても、問う範囲と出題の形は変わらないと、IPAは案内しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-format.9e99a6e5.png",
+              "sha256": "9e99a6e5ed7da3dda3d8433c735b9572a42979aed7a0754c368fe43c8c596f10"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/format-diagram.8225e565.png",
+            "sha256": "8225e565cfa4e842fe40ec7aa217e6f0350acb8aeb78d854af8eba15b5cd6561",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9e99a6e5ed7da3dda3d8433c735b9572a42979aed7a0754c368fe43c8c596f10"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "科目A・Bの形式、問数、時間、実施方式の4行が指示の文字と一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a-scope",
+          "inputSha256": "dc297c85c2ca2cdb169dfc002e02fd7880b2297601bf7c94c3178dfbeb6bebbe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『科目Aで問われる3分野』。 図に入れる文字: 『ストラテジ（経営・戦略）』 『マネジメント（開発・運用の管理）』 『テクノロジ（コンピュータ・ネットワーク）』。 この場面の説明（文字にしない）: 科目Aは、戦略、管理、技術の3つの分野から、短い知識問題が出ます。問われるのは、用語を見て意味が言えるか、仕組みを理解しているかです。1問ずつは短くても、80問あります。得意な分野だけでは、点がそろいにくくなります。普段の仕事で触れない分野ほど、早めに一度解いて、穴を見つけておくことが大切です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-a-scope.36fd4f2c.png",
+              "sha256": "36fd4f2c87a4b00e7250ff36315edbadfeb3f436e1d08be2c4a04a537e89bb33"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/a-scope-diagram.f294868e.png",
+            "sha256": "f294868e15b5437311d999a62e67a2bc62d74ed8ae4ebce3e98fa3030b3f2c77",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "36fd4f2c87a4b00e7250ff36315edbadfeb3f436e1d08be2c4a04a537e89bb33"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3分野の名称・括弧内の説明が指示と一致し、3分野は矢印でつながれていない（右端の括弧は端に近いが切れていない）",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "b-scope",
+          "inputSha256": "8552e997c4a6f6a65294d159827056e7f7cc2f1c27b343dc92b7e74a82058313",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『科目Bの構成』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『問1』 『情報セキュリティ（必須）』、2行目 『問2〜問11』 『10問から4問を選ぶ』、3行目 『答え方』 『記述・選択（論文なし）』、4行目 『時間』 『150分で5問』。 この場面の説明（文字にしない）: 科目Bは、長い文章や図表を読んで、記述や選択で答えます。論文はありません。問1は情報セキュリティで、必ず解きます。残りの問2から問11の10問から、4問を選びます。分野は、経営戦略、プログラミング、ネットワーク、データベース、プロジェクトマネジメント、システム監査などです。問1は選べないので、ここの準備は避けられません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-b-scope.de14639d.png",
+              "sha256": "de14639d1fe9eec2a3e1d5d657b878c6081b5dc83200151c2b61195d5e8f6fe1"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/b-scope-diagram.ef809416.png",
+            "sha256": "ef809416a0f4bdc6c8ca0f3e26b24eaf804df355a083f412b4aac5b3417f8e8d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "de14639d1fe9eec2a3e1d5d657b878c6081b5dc83200151c2b61195d5e8f6fe1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "問1・問2〜問11・答え方・時間の4行が指示の文字と一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "b-choose",
+          "inputSha256": "fd8a5ff2d41bc3da06dda1797df38b1105d819cbcee196c7ed0dbaeca0918f10",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『4問の選び方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『事前に』 『候補を5〜6分野に絞る』、2行目 『経験がある分野』 『状況を想像しやすい』、3行目 『管理・監査系』 『文章から根拠を探す形』、4行目 『決め手』 『過去問を解いて確かめる』。 この場面の説明（文字にしない）: 選択の4問は、本番で11問を見比べて決めると、それだけで時間を使います。事前に、候補の分野を5つか6つに絞っておきます。開発の経験がない人は、文章を読んで根拠を探す、管理系の問題が取り組みやすいこともあります。ただし個人差が大きいので、どの分野が楽だとは言い切れません。過去問を数問解いて、読み切れる分野を選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-b-choose.f4ebdbe5.png",
+              "sha256": "f4ebdbe5b00be7b88656690a94f37551eee420f405037be9efb3fe36bfd5e5d2"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/b-choose-diagram.0f6c180d.png",
+            "sha256": "0f6c180d821367050919ff523ce1538dd67577523b92bd3a0f7ad0a958593842",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f4ebdbe5b00be7b88656690a94f37551eee420f405037be9efb3fe36bfd5e5d2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "選び方の表の4行が指示の文字と一致し、矢印や偏った強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass",
+          "inputSha256": "70495b049616c59dd94ee83acba2d009b9208d1d352eb76b0bab0c38bbdec7e6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格の基準』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『科目A』 『100点満点・60点以上』、2行目 『科目B』 『100点満点・60点以上』、3行目 『片方だけ高い』 『合格にならない』、4行目 『基準点』 『難易差で変更の可能性』。 この場面の説明（文字にしない）: 合否です。科目Aと科目Bは、それぞれ100点満点で、どちらも60点以上なら合格です。片方が高くても、もう片方が60点未満なら不合格です。問題の難しさに差があったときは、基準点を変えることがあると、試験要綱に書かれています。満点を狙う必要はありません。両方で6割を確実に取る配分を考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-pass.0b45346e.png",
+              "sha256": "0b45346e05f578f6e02eda946af92f884eb5135f83e18b5497791372c382762e"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/pass-diagram.cf7113e9.png",
+            "sha256": "cf7113e9cf62aeabbad9e57051dcfe94411d25baf6c08646f3053044d1c98de4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0b45346e05f578f6e02eda946af92f884eb5135f83e18b5497791372c382762e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "合格基準の表の4行と数値が指示の文字と一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "multi",
+          "inputSha256": "a24c802dc76f478a1e97031c9eda79fe23b6ec6fc91406370dbb7077e4225aca",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『多段階選抜の流れ』。 図に入れる文字: 『科目Aを採点』 『60点に届かなければ不合格』 『届けば科目Bを採点』 『両方60点以上で合格』。 この場面の説明（文字にしない）: もう一つ、大事な仕組みがあります。多段階選抜方式です。科目Aの得点が基準点に届かないと、科目Bの採点は行われず、不合格になります。科目Bの対策にどれだけ時間をかけても、科目Aで届かなければ見てもらえません。だから勉強は、科目Aの土台を先に固めます。これが、この後の順番の理由です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-multi.45899dbb.png",
+              "sha256": "45899dbbfa90e8efc662f7e55b7aa788cb0dd55b8f2ea85fcbd8fbd81f0e1cf3"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/multi-diagram.659dff6e.png",
+            "sha256": "659dff6ed14c32acbfcf3a2af96392a0e99ce507b7944ac6c90275feb77c6f7f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "45899dbbfa90e8efc662f7e55b7aa788cb0dd55b8f2ea85fcbd8fbd81f0e1cf3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "科目Aの採点から不合格と科目B採点に分かれ合格に至る流れが語りと一致し、4つの文字も指示どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "7a9ee7e7f4c6625f86106edc1d88ebfa5e03e1d4eb7d3ceeeda67042bc073738",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度の合格率』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『春期』 『22.1%』、2行目 『秋期』 『24.5%』、3行目 『年度合計』 『23.4%』、4行目 『2026年度（CBT）』 『統計は未公表』。 この場面の説明（文字にしない）: 合格率は、令和7年度の春が22.1パーセント、秋が24.5パーセントで、年度の合計では23.4パーセントでした。受けた人の、およそ4人に1人の水準です。当時は年2回の春と秋の試験でした。2026年度のCBTの統計は、確認した時点でまだ公表されていません。率は受けた人が分母です。自分の合否は、率より60点に届くかで考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-rate.59fdd3ab.png",
+              "sha256": "59fdd3ab9b1de0a8aba9dad630f47dd81c7fb57c8f57a46c353e5d9189ceb07d"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/rate-diagram.ebf0fac7.png",
+            "sha256": "ebf0fac7df7c1f3c636166e7ccf02be40e30da6bae82fd7c1fa15a41a5a79671",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "59fdd3ab9b1de0a8aba9dad630f47dd81c7fb57c8f57a46c353e5d9189ceb07d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "22.1%・24.5%・23.4%と2026年度の未公表を含む表が指示の文字と一致している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "dates",
+          "inputSha256": "374d5168c2107fbc6136bde7bb5f12254f5a1465edfecccd05154349284b9ad8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2026年度後期の日程』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込』 『1月27日10時〜2月16日17時』、2行目 『科目A』 『2月6日〜2月19日』、3行目 『科目B』 『3月3日〜3月15日』、4行目 『合格発表』 『2027年6月ごろ』、5行目 『対象年』 『日付はすべて2027年』。 この場面の説明（文字にしない）: ここからは、2026年度の日程です。前期は、すでに実施期間が終わっています。これから受けられるのは後期です。申込は2027年1月27日の10時から、2月16日の17時まで。科目Aは2月6日から19日、科目Bは3月3日から15日の間に受けます。合格発表は2027年6月ごろの予定です。現行の制度で受けられる、最後の回です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-dates.f093a9d0.png",
+              "sha256": "f093a9d011bb847d2163de8196af1c19fc51e22c5e5e631ee1f794664137d7c8"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/dates-diagram.b71b41fd.png",
+            "sha256": "b71b41fd4eaeaf3c89744104075d6c373038944ba149de87e2ea7bbcd75c96c8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f093a9d011bb847d2163de8196af1c19fc51e22c5e5e631ee1f794664137d7c8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "申込・科目A・科目B・合格発表・対象年の5行の日付と時刻が指示の文字と一致している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "apply",
+          "inputSha256": "65bbc5d89123de47abc439071eade2df511b85a7ee50055dff43a6137749e368",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2026年度後期の申込』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『方法』 『インターネット申込』、2行目 『受験手数料』 『7,500円』、3行目 『予約』 『科目AとBの日と会場を同時に』、4行目 『回数』 『1回だけ・併願はできない』。 この場面の説明（文字にしない）: 申込はインターネットだけです。受験手数料は7,500円で、支払いはクレジットカード、コンビニや銀行のATM、バウチャーチケットから選びます。申込のときに、科目Aと科目Bの受験日と会場を、空いている枠から一緒に予約します。1回の期で申し込めるのは1回だけで、ほかの区分との併願はできません。希望の日に空きがあるうちに、早めに動くと安心です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-apply.8c1c9cfa.png",
+              "sha256": "8c1c9cfaacb1119c2f159d39880c07bbf5192d5ef5baa0cccb9d1d2147acc649"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/apply-diagram.6ccabf40.png",
+            "sha256": "6ccabf4080d2dd35f802bda0533c52c90b8ccd055546a32f6263a0f659b96c16",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8c1c9cfaacb1119c2f159d39880c07bbf5192d5ef5baa0cccb9d1d2147acc649"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "方法・手数料7,500円・予約・回数の4行が指示の文字と一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "flow",
+          "inputSha256": "8bb4f4d58a425f48c8b62df689328fb22210f54b88b52b97206f58b7065554eb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込から合格まで』。 図に入れる文字: 『申込と日程の予約』 『本人確認書類を持って受験』 『科目Aの得点は終了後に表示』 『科目Bの得点は5月ごろ』 『6月ごろに合格発表』。 この場面の説明（文字にしない）: 当日は、受験票が送られてこないので、有効な本人確認書類を忘れないでください。書類がないと受験できません。科目Aの得点は、試験の後に画面で表示されます。科目Bの得点は画面には出ず、後期は2027年5月ごろからマイページで確認できる予定です。そして6月ごろに合格発表です。試験の問題は非公開なので、持ち帰って人に伝えることはできません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-flow.cf5f943b.png",
+              "sha256": "cf5f943b1d3af13091d39ba61fb663d491274a99bcab60bc6290267e31e9bcc1"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/flow-diagram.172e4910.png",
+            "sha256": "172e4910596b43f40b14cf0e0c73fa11eb204911b3f0177502059b3e86cfa614",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cf5f943b1d3af13091d39ba61fb663d491274a99bcab60bc6290267e31e9bcc1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "申込から合格発表までの5段階の順が語りと一致し、文字も指示どおりでアイコンに破綻は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "new-kinds",
+          "inputSha256": "36fe5793eeebdc4a0b3b38a013c9386cde93f85c387f034eb3b1dc0247206580",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2027年度からの後継』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『公表』 『2026年12月22日（正式）』、2行目 『高度情報技術』 『マネジメント試験（MG）』、3行目 『高度情報技術』 『データ・AI試験（DA）』、4行目 『高度情報技術』 『システム試験（SY）』、5行目 『IPAのすすめ』 『3つすべての合格』。 この場面の説明（文字にしない）: 次に新制度です。2026年12月22日に、国の省令が公布され、IPAが内容を公表しました。案ではなく、正式に決まった区分です。応用情報と高度試験は再編され、高度情報技術試験になります。中身は、マネジメント、データ・AI、システムの3つの試験です。IPAは、3つすべてに合格することをすすめています。応用情報という名前の試験は、この先は実施されません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-new-kinds.3e9874d8.png",
+              "sha256": "3e9874d80ba397e2e37cc4359400b4111cabfde562c32a4f152058a6cdbf535b"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/new-kinds-diagram.a8854399.png",
+            "sha256": "a8854399d19a255ed327fd82d24966bbb9b8a6200028506807fded4bee266a46",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3e9874d80ba397e2e37cc4359400b4111cabfde562c32a4f152058a6cdbf535b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "公表日、3試験の名称と略号、IPAのすすめの5行が指示の文字と一致している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "new-format",
+          "inputSha256": "74c188d0b15105425de5a69c0ecaabcedecd8477c83de1961d28e7fc02247a95",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今の応用情報と新試験』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『今の科目B』 『記述式・11問から5問』、2行目 『新A-1』 『90分・60問・四肢択一』、3行目 『新A-2・B』 『120分・35問（全問必須）』、4行目 『新Bの形』 『選んで答える形式』、5行目 『受ける日』 『1日で続けて受ける』。 この場面の説明（文字にしない）: 形も大きく変わります。新しい3つの試験は、それぞれ科目A-1と、科目A-2・Bです。A-1は90分で60問の四肢択一、共通の知識を問います。A-2とBは合わせて120分で35問です。内訳はA-2が23問、Bが12問で、どれも選んで答える形式です。記述式で5問を選ぶ今の科目Bとは、準備の仕方が変わります。同じ日に続けて受けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-new-format.71dba14a.png",
+              "sha256": "71dba14a6d26e62a25ce5789e0ca97a3adab36b6b4e271358d64a141cb53e4e7"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/new-format-diagram.3a3b8060.png",
+            "sha256": "3a3b8060efd3ef61b9bf364a5ea021e31755326223e803ea58fca0bc462bf661",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "71dba14a6d26e62a25ce5789e0ca97a3adab36b6b4e271358d64a141cb53e4e7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "今の科目Bと新試験の形式を示す5行の文字と数値が指示と一致している",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "new-undecided",
+          "inputSha256": "030842b8f7348d860fbdff2e4c1929b423430603d758f27992a6c73416670fa2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まだ決まっていないこと』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『開始時期』 『2027年秋以降の見込み』、2行目 『日程・申込』 『未公表』、3行目 『配点・基準点』 『検討中』、4行目 『シラバス』 『案の段階のものがある』。 この場面の説明（文字にしない）: 一方で、まだ決まっていないことがあります。新しい試験の実施時期は、2027年秋以降の見込みとされるだけで、具体的な日程や申込の時期は公表されていません。配点と基準点も検討中です。出題の細目をまとめたシラバスには、案の段階のものがあります。これから受ける人は、決まった事と未定の事を分けて、IPAの公表を追ってください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-new-undecided.556bc796.png",
+              "sha256": "556bc7969eb578c73693801b1db7b783ee716e1f6ef18b9c9d427a605cfbe4ce"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/new-undecided-diagram.75ed6981.png",
+            "sha256": "75ed6981426d908129d237281a068fcefc3726f10e7a77eb9350dd3b0be09738",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "556bc7969eb578c73693801b1db7b783ee716e1f6ef18b9c9d427a605cfbe4ce"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "未決定事項の4行が指示の文字と一致し、崩れや偏った強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "choose",
+          "inputSha256": "388fe2c687f4312a9c3ce17e4457705517af2bfbe7285b27d3fa799992c0a457",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『どちらに向かうか』。 左の列の見出し『後期を受ける』、右の列の見出し『新試験を待つ』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『時期』 左『2027年2〜3月』 右『2027年秋以降の見込み』、2行目 項目『科目Bの形』 左『記述式』 右『選んで答える形式』、3行目 項目『使える過去問』 左『公開された分がある』 右『サンプル問題』。 この場面の説明（文字にしない）: では、どちらを選ぶか。2月の科目Aまでに準備できそうなら、後期に申し込む道があります。今の形式の過去問と解説が使え、応用情報という名前の資格として取れるのは、この回までです。準備の時間がとれない人や、データやAIの分野を広く学びたい人は、新試験を待つ考え方もあります。ただし日程が未定なので、待つ間も基礎は積んでおきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-choose.4d244467.png",
+              "sha256": "4d244467f0c2f8ffaa16168488a30e280d9f0d8fc62a6b53a9778bd96472b9c8"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/choose-diagram.74f11542.png",
+            "sha256": "74f11542eabc1cd04298e94cd3024b26cf235c4523796f8042c858e1d70ddc9e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4d244467f0c2f8ffaa16168488a30e280d9f0d8fc62a6b53a9778bd96472b9c8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2列の見出しと3項目の左右の内容が指示と一致し、片方を目立たせる強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order",
+          "inputSha256": "168f00527f8e19b9c578f1c3717928e7779e5ff7223cbdcd5ba8e8a584026d19",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勉強の順番』。 図に入れる文字: 『1 受ける回と申込期間』 『2 科目Aの過去問を1周』 『3 科目Bの問1に触れる』 『4 選択の4問を絞って練習』。 この場面の説明（文字にしない）: 勉強の順番です。一番目は、受ける回と申込の期間を決めること。二番目は、科目Aの過去問を一周すること。三番目は、科目Bの問1、情報セキュリティに触れること。四番目は、選ぶ4問の候補を絞って練習することです。順番の理由は、科目Aで届かないと先がなく、問1は避けられないからです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-order.8cf7a270.png",
+              "sha256": "8cf7a270fb2dd4bb047b7a638c9ac505c6b561c75a38c224e299e4cb4a00d133"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/order-diagram.a0744e21.png",
+            "sha256": "a0744e21499bf0785aa8f2df40532679e13870d2d18c18159e5d7d6ffea88351",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8cf7a270fb2dd4bb047b7a638c9ac505c6b561c75a38c224e299e4cb4a00d133"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "1から4の順と矢印が語りの順番と一致し、文字も指示どおりでアイコンに読み違える崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a-practice",
+          "inputSha256": "4da48b3696f9d2b111be31d7296e63cdccf14f67e6a9039a1864801e093dd6b9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『午前480問の回し方』。 図に入れる文字: 『1周目：印を付けながら解く』 『2周目：印の問題だけ解き直す』 『3周目：直近を150分で通す』。 この場面の説明（文字にしない）: 科目Aは過去問から始めます。IPAは、令和7年度秋期までの問題と解答例を公開しています。このサイトでは、令和5年度から7年度の午前6回、480問を解説しています。答えの記号は覚えません。ほかの選択肢が何の説明かまで言えるようにします。1周目は時間を測らず、間違えた問題と迷った問題に印を付けます。2周目はその印だけを解き直します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-a-practice.c482b102.png",
+              "sha256": "c482b102ea169bad66aa12b6fa4b293d33736d7929e779cd5fa6b94f7bc5fd85"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/a-practice-diagram.7c31c067.png",
+            "sha256": "7c31c06720c9895dcbfd1c9817677fedc97913a22a84936040360f4ddb39251a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c482b102ea169bad66aa12b6fa4b293d33736d7929e779cd5fa6b94f7bc5fd85"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "1周目から3周目の順と見出しの午前480問を含む文字が指示と一致し、破綻は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a-check",
+          "inputSha256": "c79fb60e5dbe55a770fe1c4f58de24e2b7e5f7693f76ba69a42bb552288e41cf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『直前の確認』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『解く量』 『直近2回分』、2行目 『時間』 『1回150分』、3行目 『目安』 『60点に届くか』、4行目 『届かないとき』 『低い分野に戻る』。 この場面の説明（文字にしない）: 科目Aの受験が近づいたら、直近の2回分を150分で通して解き、60点に届くかを確かめます。古い年度で練習して、新しい回を本番の形の確認に残しておくと、仕上がりが分かりやすくなります。届かないときは、点の低い分野に戻ります。新しい範囲に手を広げるより、間違えた所の意味を確かめ直すほうが効きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-a-check.4f782efa.png",
+              "sha256": "4f782efa1f937a777a928029c39088abb11ce58a0ea127adf887967eb2f4b3a6"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/a-check-diagram.8d73d9ea.png",
+            "sha256": "8d73d9ea8a7c98cd50a27346e1570c20cdbc04c1a881badb370f7618b968b034",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4f782efa1f937a777a928029c39088abb11ce58a0ea127adf887967eb2f4b3a6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "直前の確認の表の4行が指示の文字と一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "b-practice",
+          "inputSha256": "caa07a54d3549d3973e8b2f9cfc98702b1a10821e9d0387446ab790c6cacc95b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『科目Bの練習』。 図に入れる文字: 『早いうちに1問だけ解く』 『まず問1の情報セキュリティ』 『候補分野の過去問を解く』 『採点講評で誤りを確かめる』。 この場面の説明（文字にしない）: 科目Aの見通しが立ったら、科目Bを週に数問のペースで加えます。ただし、科目Aが仕上がるまで一切触らないのも避けます。記述の形式に慣れるには時間がかかるので、早いうちに1問だけ解いてみます。IPAの採点講評は、間違えやすい所を知る手がかりです。答えは自分の経験ではなく、問題文の条件に沿って書きます。 前回の不合格の理由を直す: 本文: 順序の無い4項目を矢印で一列につないでおり、語りに無い手順を作る。『早いうちに1問だけ解く』の次に『まず問1』が来て順が食い違う。文字は指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-b-practice.8ebb5647.png",
+              "sha256": "8ebb5647b47338c25828b42bf729bc54a923730786ed794f161202ab8745b62d"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/b-practice-diagram.37d3d3b3.png",
+            "sha256": "37d3d3b3336ae3f85a30e21939edda4fa9d0e2f25f18912967c80b6b5010405c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8ebb5647b47338c25828b42bf729bc54a923730786ed794f161202ab8745b62d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4項目の文字は指示と一致。書類・鍵の盾・虫眼鏡などの絵は各項目と合い、見出しは上端に近いが切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "d485014d4bbeaa68b61a95a85b23a4673a38884413374a079609c852ef5b3deb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 図に入れる文字: 『科目A・Bとも60点以上』 『科目Aが届かないとBは採点なし』 『後期の申込は1月27日から』 『新試験は2027年秋以降の見込み』。 この場面の説明（文字にしない）: まとめます。受験の条件はなく、科目Aと科目Bの両方で60点以上が合格です。科目Aが届かないと、科目Bは採点されません。今の形の最後の後期は、2027年1月27日から申込です。新しい試験は、高度情報技術試験として2027年秋以降の見込みで、日程は未定です。まず、どちらの回に向かうかを決めてください。 前回の不合格の理由を直す: 本文: 『科目A・Bとも60点以上』から『科目Aが届かないとBは採点なし』へ矢印があり、並列のまとめ項目に語りに無い順序・因果を作る。文字は指示どおり",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-summary.bc6752d4.png",
+              "sha256": "bc6752d4c48175d4f145e6156274fe8e0dd8f830c8682c0e2bc48692dc8b6fe0"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/summary-diagram.a32dd8e7.png",
+            "sha256": "a32dd8e754be2ead0f209c2392bab7ece5019f456fab86fb7ef8efc9dd306954",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bc6752d4c48175d4f145e6156274fe8e0dd8f830c8682c0e2bc48692dc8b6fe0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4項目の文字は指示と一致。チェックと空欄の書類、暦と紅葉の絵は内容と矛盾せず、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next",
+          "inputSha256": "561957afd47f47f6f0b5992208a4f1a2a364837b45041385d5c7b9bb158c925e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次に見るもの』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『後期を受ける』 『午前の過去問を1回分』、2行目 『科目Bの選び方』 『午後の選び方の記事』、3行目 『段取り』 『学習計画の記事』、4行目 『新試験を待つ』 『IPAの新制度のページ』。 この場面の説明（文字にしない）: 次に見るものです。後期を受ける人は、サイトの午前の過去問を1回分開いて、時間を測らずに解いてみてください。科目Bの選び方が気になる人は、午後の問題の選び方の記事へ。勉強の段取りを組みたい人は、学習計画の記事があります。新試験を待つ人は、IPAの新制度のページで、サンプル問題と公表の更新を確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-next.59a141c4.png",
+              "sha256": "59a141c43d7b6b3ef6271227086eff360deb252f18d44de4920ac1060e9cfdde"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/next-diagram.e0b5b8d0.png",
+            "sha256": "e0b5b8d07d1551e5b4c59faf0b914ed133326fde2338e1a500e6c8bf2b83c6d1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "59a141c43d7b6b3ef6271227086eff360deb252f18d44de4920ac1060e9cfdde"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "目的別の行き先を示す4行が指示の文字と一致し、矢印や偏った強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "4fb8c6756a0a5d4c2cb5df7791ee7bb2a94ef58b37fdfe552d3f9f1fae5c1190",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #5B4B9A と濃色 #41357Aの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄の試験概要の記事を読む』 『IPAの最新の案内を確かめる』。 この場面の説明（文字にしない）: 試験の形式、合格基準、合格率の表は、概要欄の応用情報の試験概要の記事にまとめています。新制度の最新の内容と日程は、申し込む前にIPAの公表で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/factory/raw-cta.1bea9d8f.png",
+              "sha256": "1bea9d8f02417e3cefb85b1da96b14c7b4769abd54b9e2b92a86eb51e635c98c"
+            },
+            "generatedAt": "2026-12-29T01:37:00.595Z"
+          },
+          "output": {
+            "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/cta-diagram.d66e4e0d.png",
+            "sha256": "d66e4e0dc385e72295ad0fb0032f24647612f18987490f4516cc999138337761",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1bea9d8f02417e3cefb85b1da96b14c7b4769abd54b9e2b92a86eb51e635c98c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:37:00.595Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2つの行動の文字が指示と一致し、アイコンに読み違える崩れや端の切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

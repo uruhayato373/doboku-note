@@ -6709,8 +6709,3363 @@
           }
         }
       ]
+    },
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #6E3A8C と濃色 #522A69、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『ひび割れの原因』『見た目から』『絞る』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-cover.333bb490.png",
+          "sha256": "333bb4901b3b87f320f671dbee4c8437014964e3f7ef0bc7957c517dfbd59ccf"
+        },
+        "generatedAt": "2026-12-29T00:12:00.885Z"
+      },
+      "copy": {
+        "exam": "concrete-diagnostician",
+        "headline": [
+          "ひび割れの原因",
+          "見た目から",
+          "絞る"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/cover-pop.58b7d8ab.png",
+        "sha256": "58b7d8aba6ec020a1271a43b613ad78b2fc2d367a6f81a8aa01e60ea4550071e",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "333bb4901b3b87f320f671dbee4c8437014964e3f7ef0bc7957c517dfbd59ccf"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T00:12:00.885Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指示の文字（総監が制作・ひび割れの原因・見た目から・絞る・ヘルメットのdoboku-note）を照合して一致し、人物の顔・手指にも破綻なし",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "intro-who",
+          "inputSha256": "1a5b131f2007102a0416ae0d00e02ecba7bd0d83a15d50c98d2559a47c17ccde",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の対象』。 図に入れる文字: 『診断士を受ける人』 『点検でひびを見る人』 『扱うのはひび割れ』。 この場面の説明（文字にしない）: コンクリート診断士を受ける人にも、点検でひびを見つけて見当がつかず手が止まる人にも使える内容です。扱うのはひび割れだけで、はがれや白い析出物は、手がかりとして触れるだけにします。見ただけで答えを一つに決める方法ではなく、候補を減らしていく手順として聞いてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-intro-who.557c1c29.png",
+              "sha256": "557c1c297e554c3ae06bb1e2a8c1ac80266b0b1a48114021834f545ae4f8a3d5"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/intro-who-diagram.bb18294b.png",
+            "sha256": "bb18294b9ac73d8d64c6e8bdae784cc5c2fd07a7e2538e589d9b7423de674746",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "557c1c297e554c3ae06bb1e2a8c1ac80266b0b1a48114021834f545ae4f8a3d5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-how",
+          "inputSha256": "b98352850e5e271b378286bbf7b37954824255cd3cb44af6f315afcde3126db2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『九章の流れ』。 図に入れる文字: 『観察の軸』 『原因ごとの特徴』 『絞る順番と確認』。 この場面の説明（文字にしない）: 話は九つの章に分けました。最初に観察の軸をそろえ、次に原因を一つずつたどり、最後に問いで確かめます。章は概要欄の目次から戻れます。根拠は、当サイトの診断士向けの解説記事です。長い動画なので、知りたい原因の章だけ聞き直す使い方でもかまいません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-intro-how.faf82488.png",
+              "sha256": "faf8248833a9da375650f76b08034f81deee9bd4bb398f3f0d93f6a9d35d5850"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/intro-how-diagram.7365df9e.png",
+            "sha256": "7365df9e541dbdbd7769228bde69a89137fca9d4fe23609334b1f5caffc8c28b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "faf8248833a9da375650f76b08034f81deee9bd4bb398f3f0d93f6a9d35d5850"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-title",
+          "inputSha256": "6b2bd3f6373466ff7c6c6b7bbe93dfee9aa73ec7f215af84dd76d5a26a753dfd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章 最初に見る4つ』。 図に入れる文字: 『向き・位置』 『時期・伴う変状』。 この場面の説明（文字にしない）: 第1章は、最初に見る四つです。向き、位置、出た時期、そして一緒に現れている変状です。この四つがそろうと、後の章の話を同じ物差しで比べられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-title.03b99ee7.png",
+              "sha256": "03b99ee7c404bdf3eb9c2c3722a449dd148375fe4e6374c594c2311a0ea4e3c7"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-title-diagram.edddd27c.png",
+            "sha256": "edddd27c6ca45de34c4c47c8dbeae177302d2fe1442befb8cb66fabd09380d50",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "03b99ee7c404bdf3eb9c2c3722a449dd148375fe4e6374c594c2311a0ea4e3c7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-three",
+          "inputSha256": "70969d47095fbf3b69e210bb90e2eae4b208006e63e77a58bdb3090c5518deff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まず三つの系統』。 図に入れる文字: 『初期欠陥』 『劣化』 『構造の変状』。 この場面の説明（文字にしない）: 細かく見る前に、三つの系統に仕分けます。施工のときにできた初期欠陥、時間とともに進む劣化、そして荷重や地盤の動きによる構造の変状です。同じひびという言葉でも、どれにもなり得ます。名前だけで系統を決めず、いつ生じて、その後どう動くかを見ていきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-three.eb66fdce.png",
+              "sha256": "eb66fdce0d9397d08fa7f91d6959746c2c06bab1e91f18f124f4cde5d9229722"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-three-diagram.1a8f1d7c.png",
+            "sha256": "1a8f1d7cbcb65023ae532a16e3e82ce04836f40b5733f3e013dbac90c6e5fb55",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "eb66fdce0d9397d08fa7f91d6959746c2c06bab1e91f18f124f4cde5d9229722"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-question",
+          "inputSha256": "8a8a10e83339be8b462824c1b7b9b498ae64188bf8ffbec7d57056ce055cff3b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問いと疑う系統』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『当初から記録がある』 『初期欠陥』、2行目 『前回より増えた』 『劣化』、3行目 『力の向きと合う』 『構造の変状』。 この場面の説明（文字にしない）: 仕分けの問いは三つです。完成検査や初回の点検にも記録があるか。前回より増えたり広がったりしているか。向きや位置が、力のかかり方と合うか。順に、初期欠陥、劣化、構造の変状を疑います。ひとつに当てはまらないこともあるので、答えは仮の仕分けとして扱います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-question.5456d174.png",
+              "sha256": "5456d1740910523663cf38956cbba0289f625804db3a4d7dcaa4d98e93133d50"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-question-diagram.e22428ee.png",
+            "sha256": "e22428eefacbece5c37dec27be0afcf03517bed1b306b1fa2e457348749a7e6a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5456d1740910523663cf38956cbba0289f625804db3a4d7dcaa4d98e93133d50"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-direction",
+          "inputSha256": "d9703d733026952698dbf61782cb6cd08a7a5d8c5410b3fc2ca57db4d335876d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『向きの4タイプ』。 図に入れる文字: 『一方向』 『網目状』 『斜め』 『放射状』。 この場面の説明（文字にしない）: 向きは、ひびの走り方です。一方向にそろう、網の目のように広がる、斜めに入る、一点から放射状に伸びる。この違いは、何がどちら向きに引っ張り、あるいは膨らんだかを映しています。まず全体を離れて眺め、模様の傾向をつかんでから、一本ずつ追うと整理できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-direction.2d524de8.png",
+              "sha256": "2d524de85108c84521ec286a6273b7b8ffd58b501afd9449285139c8c2641611"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-direction-diagram.084393d6.png",
+            "sha256": "084393d65925ea00a27e57df254adc87d43d25bc2fd100680d112f33df7719ec",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2d524de85108c84521ec286a6273b7b8ffd58b501afd9449285139c8c2641611"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-position",
+          "inputSha256": "70e19a570868225e33824343b3b0be634e67aba96a7ab88283f3efbb9e566d59",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『位置で見る所』。 図に入れる文字: 『鉄筋の真上』 『基礎や梁の近く』 『開口部の角』 『床版の上下』。 この場面の説明（文字にしない）: 位置は、部材のどこに出たかです。鉄筋の真上、基礎や梁の近く、開口部の角、床版なら下の面か上の面か。配筋図や施工図と重ねると、ひびの理由になりそうな相手が見えてきます。同じ向きのひびでも、出た場所が違えば、疑う相手が変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-position.1d5e864d.png",
+              "sha256": "1d5e864db826cb96b7f958c0c0e2962ea727eb2688989e5c2f975ca6b748ee2a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-position-diagram.9b282f4e.png",
+            "sha256": "9b282f4e21778943cdda755b9e480368c898feee5126c4e5073ab615d6dd2543",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1d5e864db826cb96b7f958c0c0e2962ea727eb2688989e5c2f975ca6b748ee2a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-time",
+          "inputSha256": "6e111f94cd70e521295c61237290b66143451abadca315365c0fef787b158c0a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時期の取り違え』。 左の列の見出し『取り違え』、右の列の見出し『確かめ方』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『時期』 左『発見日＝発生日』 右『施工記録と点検の履歴で確認』。 この場面の説明（文字にしない）: 時期は、固まる前か、固まって間もない頃か、使い始めて年数がたってからかで分けます。注意したいのは、点検で見つけた日が、ひびが生じた日ではないことです。以前からあったのに気づかれなかった、ということも珍しくないと考えて、記録を当たります。発見の時期と発生の時期は、分けて書いてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-time.2c869e86.png",
+              "sha256": "2c869e86505f3411c7763247396349a03a18704f08785cb0a1ee0709b82aa9ae"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-time-diagram.52ed22f3.png",
+            "sha256": "52ed22f3ab3e87e31b6591d728c187ca46678a78ef57cd90162cbfec8d2ee38b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2c869e86505f3411c7763247396349a03a18704f08785cb0a1ee0709b82aa9ae"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-record",
+          "inputSha256": "442a85cc1e44099551fcff24275b6e0e015f8f5a251a9268e251db649c5b4350",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時期の根拠』。 図に入れる文字: 『施工記録』 『過去の点検記録』 『補修の履歴』 『なければ不明』。 この場面の説明（文字にしない）: 根拠にするのは、打込みの日や天候の記録、過去の点検記録、補修の履歴です。記録がなければ時期は不明とし、ひびの形と、部材を押さえている相手から推定した、と調書に書き分けます。推定と事実を分けて書いておくと、後で情報が増えたときに直せます。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 41.3）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-record.df59aad3.png",
+              "sha256": "df59aad3865c2958034a5556364c52847f118c35dd56c4baa8e8d12d37d0dac1"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-record-diagram.80d7ca11.png",
+            "sha256": "80d7ca118dd8a0431cfae755d2d35de2fe9cc6694993f7ba1b8ac965a53afe4f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "df59aad3865c2958034a5556364c52847f118c35dd56c4baa8e8d12d37d0dac1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-signs",
+          "inputSha256": "57a29a48cd3d8bd17a5cb6d584433d7f19f4312bd6ea3e6bc861c1b59a7ee48b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『変状と疑う候補』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『さび汁』 『鉄筋の腐食』、2行目 『ゲル状のにじみ』 『骨材の反応』、3行目 『薄いはがれ』 『凍害』。 この場面の説明（文字にしない）: 伴う変状も一緒に拾います。さび汁があれば鉄筋の腐食、白いゲルのようなにじみがあれば骨材の反応、表面が薄くはがれていれば凍害。いずれも手がかりで、決め手とは限りません。変状が二つ三つ重なるときは、原因も一つではないかもしれません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-signs.3c867d63.png",
+              "sha256": "3c867d63aecca0097b836e682705e0a4691056dfc37a4e7f4a43cf99986d65c5"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-signs-diagram.187a581c.png",
+            "sha256": "187a581c231ed4d8e9f33b37e22ec84b75611ec1d428ba4069e4ea67d928a097",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3c867d63aecca0097b836e682705e0a4691056dfc37a4e7f4a43cf99986d65c5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-width",
+          "inputSha256": "ad67a2c2dada88e69cc27e1b89df882f25f422afc33bff30a198c4a149310e28",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『有害かを見る3つ』。 図に入れる文字: 『幅』 『深さ・貫通』 『今も動くか』。 この場面の説明（文字にしない）: 幅、深さ、今も動いているかも記録します。原因の手がかりというより、放っておけるかの判断に効きます。貫通していたり開閉を繰り返したりするひびは、細くても有害と見ることがあります。測った日と場所を残しておけば、次の点検で、進んだかどうかを比べられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-width.501a980f.png",
+              "sha256": "501a980f63b2d0ab297e5ad8ae5e28822fc1c9e6e993d7d656aaa060d1a48d66"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-width-diagram.ada3c510.png",
+            "sha256": "ada3c510361fa7c1600c0da8498c290a13765aaf4c7b5a2210aaafeafe68530e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "501a980f63b2d0ab297e5ad8ae5e28822fc1c9e6e993d7d656aaa060d1a48d66"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c01-wrap",
+          "inputSha256": "88608e84d6e7613b57c919526d2b082775e25279ad38e2dc6e9416f0ffd65cab",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1章の要点』。 図に入れる文字: 『向き・位置』 『時期・伴う変状』。 この場面の説明（文字にしない）: 第1章の要点です。向きと位置と時期と伴う変状を、一組で書き留めます。次の章からは、打込みの直後に出るものを皮切りに、原因ごとに見ていきます。同じ書き方で残しておくと、次に見る人も比べやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c01-wrap.3aa64dec.png",
+              "sha256": "3aa64decf19d859d391c6a44c4b6b04566926fe89d6f776f8bdfb926d92e7bf9"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c01-wrap-diagram.03a785dc.png",
+            "sha256": "03a785dccafdf5b7b4b84756828514b92371432d8a6001b8337d169b4ea927b8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3aa64decf19d859d391c6a44c4b6b04566926fe89d6f776f8bdfb926d92e7bf9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-title",
+          "inputSha256": "428f1b15133efc02be8f94a813d1cb79fa30d7d7d78226dab0d7e451058b2623",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章 打込みの直後』。 図に入れる文字: 『沈み』 『急な乾き』。 この場面の説明（文字にしない）: 第2章は、打込みの直後に出るひび割れです。コンクリートの沈みによるものと、表面の急な乾きによるものを分けます。どちらも、まだ固まりきらない時間に起こるので、当日の記録が手がかりになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-title.91c46d6c.png",
+              "sha256": "91c46d6c20258e0da221a4fa6d0296b98128e022392e48bd36186201bf838ba3"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-title-diagram.686a11a0.png",
+            "sha256": "686a11a01518eea6661b6bbbeb22e608ff33e31d91b7e951d579f2061136bcd2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "91c46d6c20258e0da221a4fa6d0296b98128e022392e48bd36186201bf838ba3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-bleeding",
+          "inputSha256": "1dc489e6eb72dc023852b0ef30a35c767bef90efce3e8791dd83378a96007a77",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『固まる前の動き』。 図に入れる文字: 『粒が沈む』 『水が上へ浮く』 『固まるまで続く』。 この場面の説明（文字にしない）: 打ち込んだコンクリートは、固まる前に重い粒が沈み、水が表面へ浮いてきます。この水の浮き上がりをブリーディングと呼びます。沈みは固まり切るまで続きます。この動きが妨げられるかどうかが、次の話の分かれ目です。打ち込んでから固まるまでの、ほんの限られた時間の出来事です。 前回の不合格の理由を直す: 本文・構造: 2コマ目は骨材が全部底に沈み大半が水という著しい分離で、ブリーディングの姿（表面に薄く水が浮く）と違う。3コマ目は骨材が再び全体に散っていて前のコマと矛盾する",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-bleeding.85809bcf.png",
+              "sha256": "85809bcf645507a454d4e70593a76e245bc79813941d35b0fec2e819373c0367"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-bleeding-diagram.08cbd09d.png",
+            "sha256": "08cbd09d04258420f131c6481c590f29b47b4530d604377c58aebd79da5705b7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "85809bcf645507a454d4e70593a76e245bc79813941d35b0fec2e819373c0367"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字は指示と一字ずつ一致。粒の沈下と表面への水の浮き上がりの図解に誤解を招く崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-settle",
+          "inputSha256": "e3472b0f3f177ac37a095046536921af1a09472caa23476803e1f44c8ab7bbd1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『沈下ひび割れの流れ』。 図に入れる文字: 『全体が沈む』 『鉄筋が止める』 『真上が裂ける』。 この場面の説明（文字にしない）: 沈もうとする途中で、鉄筋などに引っかかると、そこだけ沈めません。周りとの差で表面が裂けます。これが沈みひび割れ、沈下ひび割れです。沈むこと自体は自然な動きで、問題になるのは、止められる所とそうでない所の差です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-settle.52096a9a.png",
+              "sha256": "52096a9a6b76282775da7ccec872e35dea3e0b8a43ee9c6323d507c4cd6a9b62"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-settle-diagram.6319aa7c.png",
+            "sha256": "6319aa7c5cf3bb61a80f368578235330f385461bfe6d60bab38a46dc37fa81fd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "52096a9a6b76282775da7ccec872e35dea3e0b8a43ee9c6323d507c4cd6a9b62"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-where",
+          "inputSha256": "a94b8cc871974245be17c9e23a7cd8010cc9581a47033778795e60ee765c44fd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『沈みひびが出る所』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『鉄筋』 『真上に沿う』、2行目 『断面の急変部』 『上の面』、3行目 『締付け金物』 『その上』。 この場面の説明（文字にしない）: 出る場所は、上面に近い水平の鉄筋の真上、壁と床の取合いのように断面が急に変わる所の上の面、型枠を締め付ける金物の並びの上です。部材の下の面の型枠に接する側には出ません。図面の鉄筋や金物の位置と重なるかを見れば、この候補を確かめやすくなります。 前回の不合格の理由を直す: 本文・構造: 鉄筋の行のひびが断面の中を表面と平行に走る水平の線で、はく離に見える。沈みひびは鉄筋の真上で表面から下へ入る。断面の急変部の行も段差の位置でなく薄い側の上面全体をなぞっている",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-where.98bf8e14.png",
+              "sha256": "98bf8e149ebd6c479c73c151995ce6a77f9ec629e45596eb77f50c1bb13a6e13"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-where-diagram.b643f57c.png",
+            "sha256": "b643f57cb39a32577edd5ca5fef5fb80a9e04ee06953cc745070ccedf434430b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "98bf8e149ebd6c479c73c151995ce6a77f9ec629e45596eb77f50c1bb13a6e13"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと6つの文字は指示と一致。鉄筋の真上・断面急変部の上面・締付け金物の上にひびが描かれ、本文と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-timing",
+          "inputSha256": "b90e801728c656552172542655bacf2b40cf76a4f95e499ccff6e6f7a81acb8e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時期と起こりやすさ』。 図に入れる文字: 『打込み後数時間以内』 『幅は広めが多い』 『水が多い配合』。 この場面の説明（文字にしない）: 時期は早く、打込みからおよそ数時間以内とされ、幅は比較的広いことが多いです。ブリーディングが多い配合ほど起こりやすく、水セメント比や単位水量が大きいと、浮く水が増えます。打ち込んだ日の配合と、仕上げの時刻が残っていれば、照らし合わせます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-timing.fdbcc7d2.png",
+              "sha256": "fdbcc7d257b4c88cfffaa7075f3fe7b23766af730a5ea7903ac6e0a385a9a96d"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-timing-diagram.e0bacfeb.png",
+            "sha256": "e0bacfebcaf3af34db7ff6b7f133e63ce147d190c21d4ade68879f41a349c182",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fdbcc7d257b4c88cfffaa7075f3fe7b23766af730a5ea7903ac6e0a385a9a96d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-plastic",
+          "inputSha256": "322a640d0283cb6436db389a08ab59d3498673c90e0b2925f6b2cf05e69cfc56",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『表面の水の出入り』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『浮く水が多い』 『表面に水が補われる』、2行目 『蒸発が上回る』 『表面が割れる』。 この場面の説明（文字にしない）: もう一つは、プラスチック収縮ひび割れです。固まる前の軟らかい段階で、表面から逃げる水が、下から浮いてくる水より多くなると生じます。表面の浅いひび割れです。ブリーディングが少ないコンクリートでは、表面に補う水が足りず、起こりやすい方向になります。打込みの日の天候も、記録で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-plastic.1d6a05c0.png",
+              "sha256": "1d6a05c0dd09f1d627ed97c6755fcbdf21904147e1eed86f9571f1b8f3fefee6"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-plastic-diagram.d0d943b4.png",
+            "sha256": "d0d943b48dbea085d9ac386e7963bc113cff662acc0fd1d784e49232711bd198",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1d6a05c0dd09f1d627ed97c6755fcbdf21904147e1eed86f9571f1b8f3fefee6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-compare",
+          "inputSha256": "6466be2f5cd06776f7450ed9a8d0f22a41e48039b3d773191b766d7d3b8b36a4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『配合と出やすさ』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『沈み』 『浮く水が多いと出やすい・鉄筋の上に沿う』、2行目 『急な乾き』 『浮く水が少ないと出やすい・表面の浅いひび』。 この場面の説明（文字にしない）: 二つは時期が近くても、仕組みが違います。沈みは水が多い配合で起きやすく、急な乾きによるひびは、浮き上がる水が少ないコンクリートで起きやすい方向です。配合を読むと向きが反対になります。現場で区別に迷ったら、配合と天候の記録を一緒に確かめます。 前回の不合格の理由を直す: 構造・本文: 沈みの図で浮き水の層が水平鉄筋の上側にたまっている。ブリーディング水は表面へ上がるか鉄筋の下側にたまる。沈みのひびも描かれておらず、鉄筋の上に沿うという説明が見えない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-compare.bd16dc66.png",
+              "sha256": "bd16dc6614d1a6da7cd4609164e86b29405ebf33f2bb9c6870401569a09e873e"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-compare-diagram.90aadb1b.png",
+            "sha256": "90aadb1bf258f9294d4d5773a6db07a6b24df347a3a83d094f169475099ebd10",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bd16dc6614d1a6da7cd4609164e86b29405ebf33f2bb9c6870401569a09e873e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと項目・値の文字は指示と一致。鉄筋の上に沿う沈みひびと表面の浅いひびが描き分けられている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-cold",
+          "inputSha256": "4761ed935753dcded3d011a30872a75b5895f2df8491bb94aafbd15c52d8a223",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『似た線の区別』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『沈みひび』 『鉄筋や段差の上』、2行目 『打重ねの境目』 『打重ねの層に沿う』。 この場面の説明（文字にしない）: 紛らわしいのがコールドジョイントです。下の層が固まり始めてから次を重ねた境目で、水平や斜めの線に見えます。沈みひびのように鉄筋の上に沿うのではなく、打重ねの高さに沿います。こちらは割れたというより、層が一体になれなかった不連続の面です。水の通り道になり得ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-cold.462522d8.png",
+              "sha256": "462522d85e03e8c8a5ff70c0ac275612f304443b2cc43ad9944c7f7d5c005383"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-cold-diagram.21ed8eee.png",
+            "sha256": "21ed8eeea7d08595eac2e4419aa25244c2b0809af39493b5c54c67ee3d9379cf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "462522d85e03e8c8a5ff70c0ac275612f304443b2cc43ad9944c7f7d5c005383"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c02-wrap",
+          "inputSha256": "2d024e03f00592b281c291701e0236e6fb623aa8eb6ece693e8cde98cd3b4684",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2章の要点』。 図に入れる文字: 『施工の記録』 『配筋の位置』 『出た時刻の早さ』。 この場面の説明（文字にしない）: 打込み直後のひびは、施工記録と配筋図が味方です。何を打ち、いつ固まり始め、鉄筋がどこにあったかを照らせば、候補を確かめやすくなります。数年たってから気づいた場合も、当時の打込みの記録までさかのぼって考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c02-wrap.2470ab65.png",
+              "sha256": "2470ab657b1c4b70c68fad5b1e57a57d4c8bf7332948d80d744f41b286de9854"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c02-wrap-diagram.d70def12.png",
+            "sha256": "d70def12abada79d58003dbda678466ca89b39233dbdc7b32305da8f80868874",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2470ab657b1c4b70c68fad5b1e57a57d4c8bf7332948d80d744f41b286de9854"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-title",
+          "inputSha256": "b0028b5f344335bfdf4684edd37080b8bbc1b9b1a7c8c3989b387ece964cc351",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章 乾燥収縮』。 図に入れる文字: 『縮み』 『押さえる相手』。 この場面の説明（文字にしない）: 第3章は、乾燥収縮によるひび割れです。固まった後に水分が抜けて縮み、その縮みを周りが押さえることで起こります。沈みや表面の乾きよりも、後の時期に目立ってくるひびです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-title.a985eb64.png",
+              "sha256": "a985eb646a040519c304f133f53125866612194ad9e86c8b04dcc7ee1b302b37"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-title-diagram.e7606f05.png",
+            "sha256": "e7606f05ff7cfc09c92bd327461b980ce55ff38a93369a64b700196902e5d8d1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a985eb646a040519c304f133f53125866612194ad9e86c8b04dcc7ee1b302b37"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-mechanism",
+          "inputSha256": "1d54da163efe854fae85b50769ca11d4e6fac6845d9622b446eb06d13dae70b1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割れる流れ』。 図に入れる文字: 『水が抜けて縮む』 『周りが押さえる』 『引張で裂ける』。 この場面の説明（文字にしない）: 縮むだけなら、割れるとは限りません。基礎や梁や鉄筋が動きを押さえると、部材の中に引っ張る力がたまり、コンクリートの引張の強さを超えた所が裂けます。この押さえを拘束と呼びます。自由に縮める部材と、両側を固められた部材とでは、結果が変わります。ですから、ひびを読むときは、縮みと押さえの両方を探します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-mechanism.a945a377.png",
+              "sha256": "a945a37716b4e8788307d920bef1e1e26c645a02bb8def402be40bfcd9db7fb2"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-mechanism-diagram.42ee31ac.png",
+            "sha256": "42ee31ac77e2982e5e3601ed29b0e87e37fccea93c0e06542e8480acd90a9af8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a945a37716b4e8788307d920bef1e1e26c645a02bb8def402be40bfcd9db7fb2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-pattern",
+          "inputSha256": "b51d7ebaad075a55d3b3d3ecb9295d801032fe9fe06c9096b5b33851ac89b816",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『壁の乾燥収縮』。 図に入れる文字: 『壁や床に多い』 『拘束と直角』 『ほぼ等間隔の縦』。 この場面の説明（文字にしない）: よく出るのは壁と床の版です。ひびは、押さえる向きと直角に交わるように並びます。梁や基礎に下を押さえられた壁なら、縦のひびが、ほぼ同じ間隔で並びます。床の版でも、押さえの向きを図面で確かめると、並び方の理由が説明できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-pattern.de42a013.png",
+              "sha256": "de42a01330e7af4c4afdb8bd90c8466525c3817a258e213314553b3eed95de8a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-pattern-diagram.573b223e.png",
+            "sha256": "573b223e3a8459dedb7c01570cdd6d2d822eef2d59daa38caeb44e468125e3eb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "de42a01330e7af4c4afdb8bd90c8466525c3817a258e213314553b3eed95de8a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-corner",
+          "inputSha256": "0eed7891bc0b73638bacf1b733918c250be8271c2c311d0a7ad1ad905dbdabe3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出やすい場所と形』。 図に入れる文字: 『隅角部』 『断面の変化部』 『表面の網目もある』。 この場面の説明（文字にしない）: 開口の角や断面の変わる所のように、力が集まる場所にも出やすいとされます。また亀甲のような網目は、骨材の反応だけでなく、表面の乾燥収縮でも現れることがあります。形だけで乾燥か反応かを決めず、白いにじみや環境もあわせて見ます。場所の偏りは、原因を考える大事な手がかりです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-corner.7f8c9834.png",
+              "sha256": "7f8c9834dee5403d3fc449c1d8bdba62abdb2d9d2de5e67a657f75b0be730c51"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-corner-diagram.8f50fb99.png",
+            "sha256": "8f50fb99a7fa7703bd4ee7c8fcacabdc11d6b5cdbdbc759d4744801af03cdfc1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7f8c9834dee5403d3fc449c1d8bdba62abdb2d9d2de5e67a657f75b0be730c51"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-autogenous",
+          "inputSha256": "08b6b3303c934ac045dc23b0698dd412277d71b7997b20ba072b07aaf30c3327",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの収縮』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『乾燥収縮』 『水が外へ逃げる』、2行目 『自己収縮』 『内部の水が反応に使われる』。 この場面の説明（文字にしない）: 似た仲間に自己収縮があります。水セメント比の小さい高強度のコンクリートでは、水和反応で内部の水が使われ、外へ乾かなくても縮みます。早い段階から進むのが特徴です。水の出入りがないように見える部材でも、収縮が進むことがある、と覚えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-autogenous.dcdd166f.png",
+              "sha256": "dcdd166faef34e9923d03947db993fd3e3b38737edac0136d7b6118495df4e3a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-autogenous-diagram.bd760edb.png",
+            "sha256": "bd760edb9afb6f66d2042f21139342595120d4ecd5f405b3238268b8b0c1747d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "dcdd166faef34e9923d03947db993fd3e3b38737edac0136d7b6118495df4e3a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-combined",
+          "inputSha256": "9bcc3272d30e16da11c98b43dcaac7ac8beae7027739f245457112ecfd4b9682",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『高強度で確かめる』。 図に入れる文字: 『配合の水セメント比』 『両方の収縮』 『養生の記録』。 この場面の説明（文字にしない）: 二つは重なって進むことも多く、高強度の部材のひびを乾燥だけのせいにすると、判断を誤ります。配合報告書で水セメント比を確かめてから考えます。厚い部材では、次の章の熱の影響も重なっていないかを考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-combined.8d9cee07.png",
+              "sha256": "8d9cee078e1bb9772e0ca2cc689f12f8863d17022f3cd83238d3b46053007111"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-combined-diagram.eb4ec091.png",
+            "sha256": "eb4ec091adcf0f1b8824c0411f073a69c4f38bca76db09e7ad0fda0be763997b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8d9cee078e1bb9772e0ca2cc689f12f8863d17022f3cd83238d3b46053007111"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-time",
+          "inputSha256": "4bce01434f6384c547491da01aefb6573bf2431765489c58960156f7ef45e4b0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時期の見方』。 図に入れる文字: 『沈みより後』 『乾きが進む段階』 『記録で確かめる』。 この場面の説明（文字にしない）: 時期の目安は、資料で書き方に幅があります。この動画では、打込み直後の沈みより後、固まって乾きが進んでから、と考えます。点検で見つけた日だけでは決めないでください。同じ壁でも、季節や環境で乾き方が違うので、期間を一律には決められません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-time.9807b5a7.png",
+              "sha256": "9807b5a7f4e0bef3098bc51ce2ef758099126c1f87ac4324a238e44be6886903"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-time-diagram.1217a117.png",
+            "sha256": "1217a11775ffda3faae7339285991e90c9432090de4e465a55b1d6066bb698dd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9807b5a7f4e0bef3098bc51ce2ef758099126c1f87ac4324a238e44be6886903"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c03-wrap",
+          "inputSha256": "0cc506b0eaaf20191f4eab5dc22fa23c65af65ecb592cf252856c34a2b1f47d5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3章の要点』。 図に入れる文字: 『拘束体を特定』 『目地の間隔と対比』 『向きと間隔』。 この場面の説明（文字にしない）: 乾燥収縮を疑うときは、押さえている相手を図面で探してください。梁、基礎、目地の間隔。ひびの間隔が目地の配置と対応するかも、手がかりになります。打継ぎの位置や、壁の端がどう固定されているかも、あわせて確かめます。 前回の不合格の理由を直す: 構造・破綻: 中央の図の下側の黄色い寸法線3本は、両端がひびにも目地にも合っていない。ひびの間隔を示すように見えるが何も測っておらず、目地の間隔との対比を誤って読ませる（文字は指示と一致）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c03-wrap.10ed582e.png",
+              "sha256": "10ed582e935950170ea9cf8305b20a672f393343ce667c56a67eb00dc20bbd95"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c03-wrap-diagram.16ae157f.png",
+            "sha256": "16ae157f8f5bd759c497adef412906b0a58e4da4e78a4bfe75f83726e98dc047",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "10ed582e935950170ea9cf8305b20a672f393343ce667c56a67eb00dc20bbd95"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字は指示と一字ずつ一致し、梁・基礎・端部が拘束体として指され、目地とひび間隔の対比、端部の斜めひびの向きにも誤りや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-title",
+          "inputSha256": "47c6ade97453779d602b7b39a738b79e64e9abff6502ee12c3ad5c10706d2004",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章 温度』。 図に入れる文字: 『水和熱』 『冷えて縮む』。 この場面の説明（文字にしない）: 第4章は、温度によるひび割れです。大きな断面や厚い壁では、セメントが水と反応して出す熱、水和熱が効いてきます。固まり始めた頃からの温度の上がり下がりが、主役になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-title.19754db9.png",
+              "sha256": "19754db92e9affde479864dd7acb51bd2cbf18558f44b7ed4957192bc6858928"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-title-diagram.1524de5d.png",
+            "sha256": "1524de5d72e21c633e8187939e6f1b7f097b210651b7b32f47daeee415caa6a3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "19754db92e9affde479864dd7acb51bd2cbf18558f44b7ed4957192bc6858928"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-flow",
+          "inputSha256": "64c9192fe7b8cdbcaaab9e1b1b5c8a77e714f7c7ad80c454bcf1aced93ff9ae3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『温度の流れ』。 図に入れる文字: 『水和熱で上がる』 『冷えて縮む』 『押さえで引張』。 この場面の説明（文字にしない）: 打ち込むと内部の温度が上がり、その後は冷えながら縮みます。部材の大きい基礎や厚い壁のような、いわゆるマスコンクリートほど熱がこもり、温度の差が大きくなります。温度で伸び縮みしようとする動きが押さえられると、引張の力が生まれます。冷えて縮む場面が代表ですが、内側が膨らんで表面が引っ張られる場合もあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-flow.9a308c5b.png",
+              "sha256": "9a308c5bef00aaf521e5b0cf179f4f6b6c5dd927728ef0f89a5308896297f83a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-flow-diagram.a01631a2.png",
+            "sha256": "a01631a217c5b6ffdac5fcb7c12dacbc9b839a43adbab11ff75ce0c2d87b3e74",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9a308c5bef00aaf521e5b0cf179f4f6b6c5dd927728ef0f89a5308896297f83a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字4件（温度の流れ・水和熱で上がる・冷えて縮む・押さえで引張）は指示と一字ずつ一致し余計な文字なし。内部発熱、収縮、拘束による引張の順と矢印の向きは語りと一致。端の切れはなし（上端の余白は約13pxで指示の5%より狭い）",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-two",
+          "inputSha256": "775e5ace2f8fa9f976625fa71ceb7c55bb283f9bc9533255c103ca30e4e0d0a0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの拘束』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『内部拘束』 『内外の温度差』、2行目 『外部拘束』 『地盤や既設部が押さえる』。 この場面の説明（文字にしない）: 押さえ方は二種類あります。部材の内側と外側の温度の差で生じる内部拘束と、地盤や先に打ったコンクリートが押さえる外部拘束です。二つは重なって働くこともあります。どちらの型かで、ひびの深さと並び方が変わるので、分けて考えます。名前は、どこに押さえがあるかで覚えると混同しにくくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-two.93a97fb5.png",
+              "sha256": "93a97fb5ab685359edf1a35ea03dac51e727bb3453795eeca19d670bf08cafdb"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-two-diagram.fcf0095b.png",
+            "sha256": "fcf0095b97468f311d960e9b650c378e1da93dba7b8e9c9659f7286bdd89823a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "93a97fb5ab685359edf1a35ea03dac51e727bb3453795eeca19d670bf08cafdb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-inner",
+          "inputSha256": "804a0346b5902638fd3994b751ee75fb25a4f90c1f90240f96aed58344a5cb8a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『内部拘束型』。 図に入れる文字: 『表面が先に冷える』 『若い材齢』 『貫通しない』。 この場面の説明（文字にしない）: 内部拘束の型は、表面が先に冷えて縮もうとし、中が追いつかないために起こります。若い材齢のうちに、表面に浅く入り、断面を貫かないのが特徴です。中と表面の温度の差が大きい条件ほど、起こりやすくなると考えられます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-inner.27974e87.png",
+              "sha256": "27974e87e2765f0e84695d625011d6ceec369fa7fcf0a9542f93d9cb7f47cf7e"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-inner-diagram.3949dcf8.png",
+            "sha256": "3949dcf807f24faecd00909fc9b860ed16513fcefd8ff563e4664db912a8c0d3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "27974e87e2765f0e84695d625011d6ceec369fa7fcf0a9542f93d9cb7f47cf7e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-outer",
+          "inputSha256": "6e79cac5f08679a88114462328fe2c26078347aa3fdcbe51e7d045580f01bc49",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『外部拘束型』。 図に入れる文字: 『温度が下がる頃』 『貫通する』 『壁は縦に等間隔』。 この場面の説明（文字にしない）: 外部拘束の型は、全体の温度が下がる段階で現れます。下の拘束体から立ち上がるように、断面を貫くひびが入り、壁では縦に、ほぼ一定の間隔で並びます。押さえる相手がどの面に接しているかを見れば、立ち上がる向きが読めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-outer.e01a25fc.png",
+              "sha256": "e01a25fc5900122d5b2bd37aaab2d0fbec8c4f526afa02610b052c7600407d7a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-outer-diagram.6ab68bb6.png",
+            "sha256": "6ab68bb61662b0804e7f7cd246a76fa4c739f0a526975cce37dddfa21582de95",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e01a25fc5900122d5b2bd37aaab2d0fbec8c4f526afa02610b052c7600407d7a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-case",
+          "inputSha256": "b539c58f7ac45827a7880bdf80e9de82a7efbf593ba863a0d8d4c2f5026d8428",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例』。 図に入れる文字: 『打ち継いだ壁』 『脱型直後』 『縦に等間隔』。 この場面の説明（文字にしない）: 例えば、先に打ったコンクリートの上に新しい壁を打ち継ぎ、型枠を外した直後に縦のひびがほぼ等間隔で出た、という架空の例なら、水和熱による温度の応力を第一に考えます。ここで見るのは、形と時期と、打継ぎという条件の三つがそろっていることです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-case.5f21e844.png",
+              "sha256": "5f21e84484569e8aacb6f1a23e427ea63a5d657a1ce741313ac4d1c897c0cb4f"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-case-diagram.d77f08b9.png",
+            "sha256": "d77f08b95b22709d73be3b488a57fd3b664a53aaef864512c089a43641bf7d2a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5f21e84484569e8aacb6f1a23e427ea63a5d657a1ce741313ac4d1c897c0cb4f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-vs-dry",
+          "inputSha256": "34822821e9e044bed024603285d639bbadc8f8539dae38f53ddd83d9c775b7a0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『縦ひびの分け方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『温度』 『早い時期に縦』、2行目 『乾燥収縮』 『乾きが進んで縦』。 この場面の説明（文字にしない）: 向きだけ見ると、乾燥収縮と同じ縦の並びです。下を押さえられて、押さえと直角に割れる理屈が同じだからです。分けるのは時期で、水和熱は早く現れ、乾燥は乾きが進んでからです。型枠を外した日の写真や記録があると、この二つは分けやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-vs-dry.b952f3f2.png",
+              "sha256": "b952f3f279f2ae41c7b784b4c2354d9e44ea167525464d35dcece65808466147"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-vs-dry-diagram.72929bc1.png",
+            "sha256": "72929bc10c3a0f60a3e6c8ed0859a03b2c0f58a49516724a1bd2cafbb64a7f41",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b952f3f279f2ae41c7b784b4c2354d9e44ea167525464d35dcece65808466147"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-weather",
+          "inputSha256": "dd618915ecad2ba8226e340ee10e451aa6c35f72cb83ab2a8464b5712d6178fe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『温度の二場面』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『初期』 『水和熱』、2行目 『供用中』 『日射や気温』。 この場面の説明（文字にしない）: 日射や寒暖の差による伸び縮みも、ひびの一因になり得ます。古い部材の調査では、初期の水和熱と、供用中の気温の変化を、時期で分けて考えます。繰り返す伸び縮みは、すでにあるひびを開いたり閉じたりさせることもあります。 前回の不合格の理由を直す: 画面確認で不合格。下段（供用中）が太陽と内向きの矢印だけで、日射で部材が縮むと読める。下段は部材の左右の端に、外向きと内向きの両方を示す両矢印を描き、伸びと縮みの両方が起きることを示す。上段（初期・水和熱）は外向きの矢印のまま。文字は増やさない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-weather.f0882ca9.png",
+              "sha256": "f0882ca936748fa10da079a315aa9214d9fc6557afac9aa896a17b6b3eb8a69c"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-weather-diagram.3f7fe070.png",
+            "sha256": "3f7fe0705fc3ba075714fec0e1894608fdd6dc9deb89654ba880def70be1b97b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f0882ca936748fa10da079a315aa9214d9fc6557afac9aa896a17b6b3eb8a69c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は指示と一致。下段は両側の両矢印で伸びと縮みの両方が読め、日射の絵と説明が合う。崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c04-wrap",
+          "inputSha256": "ac3d729afaef74c0b1ada1427351bbfc27d90d17249b09aaaf3c03a3afda7cf3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『4章の要点』。 図に入れる文字: 『部材の大きさ』 『打継ぎの相手』 『深さの確認』。 この場面の説明（文字にしない）: 温度のひびを疑うなら、部材の厚さと打継ぎの相手、打込み時期の記録をそろえます。表面だけか貫いているかは、深さの調査で確かめます。打込みの日の気温や、養生の方法が残っていれば、判断の材料になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c04-wrap.aa250f65.png",
+              "sha256": "aa250f657611d4674a46bbf2439fdd0c47b879a64a868823c34099c513789460"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c04-wrap-diagram.3d0688da.png",
+            "sha256": "3d0688dab737db1f5aa12df4c58924ef219a3e6bd7c02dca3268ae38757aca07",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aa250f657611d4674a46bbf2439fdd0c47b879a64a868823c34099c513789460"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-title",
+          "inputSha256": "f690433d7577949d61f577d3c63a7fca06cd1ecbe377403f6befefb55534b5a8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章 鉄筋の腐食』。 図に入れる文字: 『中性化』 『塩害』。 この場面の説明（文字にしない）: 第5章は、鉄筋の腐食によるひび割れです。原因の代表は、中性化と塩害の二つです。どちらも、鉄筋を守る膜が壊れることから始まります。打込み直後や収縮のひびと違って、使い始めて年数がたってから目立ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-title.a9ed461c.png",
+              "sha256": "a9ed461c9cd3946a58cad4b9c01069182780970b05ceab41e34fa762ea2305a2"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-title-diagram.817ba630.png",
+            "sha256": "817ba630664fa91611e15b6c930208a880e696329d694147b7ae451c3a60e21d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a9ed461c9cd3946a58cad4b9c01069182780970b05ceab41e34fa762ea2305a2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-shield",
+          "inputSha256": "8f79e816e84c77028ecc053e505a1bd84f55f78cdf813ca1261e0ab6580e07a6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『鉄筋の守り』。 図に入れる文字: 『強いアルカリ性』 『表面の保護膜』 『失うと腐食へ』。 この場面の説明（文字にしない）: コンクリートの中はアルカリ性が強く、鉄筋の表面に薄い保護膜ができています。この膜があるうちは、さびが進みにくい状態です。中性化と塩害は、この守りを失わせます。ひびがその膜まで水や空気を届ける近道になれば、局所的にさびが進むこともあります。守りが残っているかどうかを、調査で確かめることになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-shield.445bf793.png",
+              "sha256": "445bf79378360752207f488ab47dd42e4c1d4a5ec9bddb8a4d7d0297ef4c040a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-shield-diagram.dfe823d0.png",
+            "sha256": "dfe823d078760b741a0f54edf4fa20a4fb8b60abf92cefd30a01a1d095a3bd5e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "445bf79378360752207f488ab47dd42e4c1d4a5ec9bddb8a4d7d0297ef4c040a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-carbonation",
+          "inputSha256": "258d9ff5495182e3b428a15ed845a1b2c327ea72362fcec7c7076e22a07e5729",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『中性化の流れ』。 図に入れる文字: 『二酸化炭素が入る』 『アルカリが下がる』 『鉄筋に届く』。 この場面の説明（文字にしない）: 中性化は、空気中の二酸化炭素が入り込み、アルカリ性が下がる現象です。下がった範囲が鉄筋の位置まで届くと、保護膜が崩れます。外側を覆う厚さ、かぶりが薄いほど早く届きます。屋内の半ば乾いた環境は、意外にも中性化が進みやすいとされます。 前回の不合格の理由を直す: 構造: 3コマ目だけ鉄筋が外側の表面まで突き出て途中に切れ目があり、かぶりが無い。1・2コマ目の鉄筋の位置と矛盾し、中性化が鉄筋の位置まで届くという関係が正しく読めない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-carbonation.e3d51b5b.png",
+              "sha256": "e3d51b5b5fbd6f28f4bd446676e875be5efef97c06a5a497eb435b7621b71801"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-carbonation-diagram.95912342.png",
+            "sha256": "95912342c2068dd0c02dba371a8a68e2e45b5cb1728935e2639401dca859f73e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3d51b5b5fbd6f28f4bd446676e875be5efef97c06a5a497eb435b7621b71801"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字は指示と一致。表面から二酸化炭素が入り、低下範囲が鉄筋位置へ進む3段階が本文と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-salt",
+          "inputSha256": "e170b44fb6662d655a72a2a9173c54dc49299d3a193e9269eb9bb7d2886060aa",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの腐食』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『中性化』 『二酸化炭素でアルカリが下がる』、2行目 『塩害』 『塩化物イオン。アルカリが保たれても起こる』。 この場面の説明（文字にしない）: 塩害は、塩化物イオンが鉄筋の位置でたまり、膜を部分的に壊す現象です。アルカリ性が保たれたままでも腐食します。海の塩や凍結防止剤が外から入るほか、練り混ぜ時に混じる塩もあります。海の近くでは、波しぶきがかかって乾いたり濡れたりする部分が、特に厳しい条件です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-salt.aa30ce38.png",
+              "sha256": "aa30ce380487c0b3152fe12542c1db8035eebb9e21dba1db71fba3d1cb13ad94"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-salt-diagram.d21ce5b9.png",
+            "sha256": "d21ce5b924c832d66f2433a7df5cbb7a4d9eb95f10cc2af32db0c51c01bafc5f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aa30ce380487c0b3152fe12542c1db8035eebb9e21dba1db71fba3d1cb13ad94"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-expand",
+          "inputSha256": "e383ad972e1f97eec792a3f9c6a50726724207f78fdef1040de4f70f13565ca9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『割れるまで』。 図に入れる文字: 『鉄がさびる』 『かさが増える』 『鉄筋に沿い裂ける』。 この場面の説明（文字にしない）: さびは、元の鉄よりおおむね二倍から四倍にかさが増えるとされます。内側から押されたかぶりは裂け、鉄筋の走る向きに沿った、直線のひびが現れます。はじめは細い線でも、さびが増えるほど押す力が増し、かぶりが浮いてきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-expand.510c89ca.png",
+              "sha256": "510c89ca809c486291f3bc4733d011c4cc5e0cb98d2690189fd99e495a0d83cb"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-expand-diagram.198b8f1e.png",
+            "sha256": "198b8f1eb170291476d51e2138f1ff04a0a4f0bca198df66360e7f5e4e052efd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "510c89ca809c486291f3bc4733d011c4cc5e0cb98d2690189fd99e495a0d83cb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-signs",
+          "inputSha256": "fa9b9ecc6a235e8db97a8dc23dddd205fd7db44ede15d95a675bdcd67e6c82de",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『急ぐ合図』。 図に入れる文字: 『さび汁』 『浮き・はく離』 『塩化物の環境』。 この場面の説明（文字にしない）: さび汁がにじむ、浮きやはがれが進む、といった変状が続けば、かなり進んでいる恐れがあります。特に塩化物がある環境で、ひびとさび汁が同時に見えたら、急いで詳しく調べます。はがれ落ちた破片が人や車に当たる恐れがあれば、調査より先に安全の措置を考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-signs.89836a60.png",
+              "sha256": "89836a60b10f18133b35d46a0fe85250c493885469d78538a4fff41012f11e70"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-signs-diagram.b0dc7e81.png",
+            "sha256": "b0dc7e81eb85ec2a4c605d809295236d3a5b08728d2af5c09cd263ed7f3be1f8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "89836a60b10f18133b35d46a0fe85250c493885469d78538a4fff41012f11e70"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-same",
+          "inputSha256": "7a5a1a4bc0da9993aef2dae16255a96132ba05ba6bb15819ea054016d1ddfe5c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『分けるための測定』。 図に入れる文字: 『中性化の深さ』 『かぶりの厚さ』 『塩化物の量』。 この場面の説明（文字にしない）: ただし、鉄筋に沿うひびは中性化でも塩害でも生じ、外観では分けられません。中性化の深さと、かぶりと、塩化物の量を測って初めて、どちらが主かを検討できます。海の近くか、凍結防止剤をまく区間かという環境の情報も、仮説を立てる材料です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-same.ef058f96.png",
+              "sha256": "ef058f96b55ba24742ba2621f2320df9848aac89eaf320420ff883e46c0842eb"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-same-diagram.d9f25d81.png",
+            "sha256": "d9f25d81df36246233b458845533a64cb493c6086f660d9761907df3545db649",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ef058f96b55ba24742ba2621f2320df9848aac89eaf320420ff883e46c0842eb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-two-routes",
+          "inputSha256": "d06e9e0c9faab1149a18eaac5719a38443e3c8ba3ea4c89f92584ea0067ad5bb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『順番の二系統』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『ひびが先』 『入口を塞ぐ検討』、2行目 『さびが先』 『腐食量の確認』。 この場面の説明（文字にしない）: もう一つの分かれ目は順番です。先にひびが入り、そこから水や塩分が入ってさびる型と、ひびがないうちにさびが進み、押し出されて割れる型があります。この順番が分かると、調べる項目と対策の考え方が変わってきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-two-routes.4d617699.png",
+              "sha256": "4d617699df6203d49bbf57b647ae9eda3eb97ad2d50809e3e0d0336467871923"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-two-routes-diagram.0cfe7a84.png",
+            "sha256": "0cfe7a84049967b3cddcfcad7e634f22dfc4142b9d047271cd4d8d15fb012269",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4d617699df6203d49bbf57b647ae9eda3eb97ad2d50809e3e0d0336467871923"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-pitfall",
+          "inputSha256": "ef060890cc440f2e012c16e3c5ab292ce90efc6c570954a825562efd252c1885",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『取り違え』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『誤った見方』 『ひびが原因』、2行目 『調べ直し』 『内部の腐食を調べる』。 この場面の説明（文字にしない）: 落とし穴は、鉄筋に沿うひびとさび汁を見て、ひびが原因だと取り違えることです。さびが先の型なら、ひびを塞いでも内部の塩分や腐食は残ります。かぶりと腐食の調査が必要です。ひび幅の限界値も、この型では判断の物差しになりにくいとされています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-pitfall.01c99159.png",
+              "sha256": "01c99159f78d2a78cba68f649e8985490954325fe40213abc4015fa24f0ff1d4"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-pitfall-diagram.74077259.png",
+            "sha256": "74077259a70020765363f8ebbbf5e08836b5a63226fee20ee84ffe4601e2c631",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "01c99159f78d2a78cba68f649e8985490954325fe40213abc4015fa24f0ff1d4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2行の項目・値が指示と一字ずつ一致し、余計な文字や崩れは無い。誤った見方と調べ直しの対応も説明どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c05-wrap",
+          "inputSha256": "cdf6f4c5c2b8cccde8f461e6814bf1730ed3f71b1a987b8a6b79421a2b46776f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『5章の要点』。 図に入れる文字: 『鉄筋に沿う直線』 『さび汁』 『測って判断』。 この場面の説明（文字にしない）: 鉄筋に沿う直線と、さび汁の組合せなら、腐食系を有力な候補にします。原因が中性化か塩分か、どちらが先かは、測って決めます。かぶりが小さい角や端に偏っていれば、施工の条件も疑います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c05-wrap.1cc92bc5.png",
+              "sha256": "1cc92bc518a17d398338bbd675aa0f74c2ca0281a931e6badb3def6b91b1d945"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c05-wrap-diagram.825bfc69.png",
+            "sha256": "825bfc69ec4f492fc0d7133021531531a574b4941611abe0ff25bf1baa24d947",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1cc92bc518a17d398338bbd675aa0f74c2ca0281a931e6badb3def6b91b1d945"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-title",
+          "inputSha256": "fcb1bf548c038dc89375adb9e7d8091f9d2c03150fe377a628841e62f2d28eac",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第6章 中から傷む』。 図に入れる文字: 『骨材の反応』 『水の凍結』。 この場面の説明（文字にしない）: 第6章は、アルカリシリカ反応と凍害です。どちらも、鉄筋より先にコンクリート自体が傷みます。反応による膨張と、水の凍結が相手です。表面に網目のような模様や、はがれが出たときに思い出してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-title.f5d13c76.png",
+              "sha256": "f5d13c76c3a6f87249045eb3d151bbc9b14cbfd1f0c0428c2491b58bb593c431"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-title-diagram.8486b573.png",
+            "sha256": "8486b57346404a58259f005bff39f167e39bf09a75a1e3833689181bee378fa6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f5d13c76c3a6f87249045eb3d151bbc9b14cbfd1f0c0428c2491b58bb593c431"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-asr-mech",
+          "inputSha256": "89b10670297d5c4fd13360c539645581dff21feacee1e2e678837a542482ea70",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『反応の流れ』。 図に入れる文字: 『シリカとアルカリ』 『ゲルができる』 『吸水して膨張』。 この場面の説明（文字にしない）: アルカリシリカ反応は、骨材に含まれる反応しやすいシリカが、コンクリート中のアルカリと反応してゲルを作る現象です。ゲルは水を吸って膨らみ、内側から割ります。骨材の種類によって、膨らみ方が早いものと、ゆっくりなものがあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-asr-mech.d3930b22.png",
+              "sha256": "d3930b2253b891e9d818b123bd869556067b3a76635bfd9373d86bcce4b613a3"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-asr-mech-diagram.8039c49a.png",
+            "sha256": "8039c49aa1b2d8b6ebe7dd031a6e82b709ac2d1b6b1863796793f071e0048677",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d3930b2253b891e9d818b123bd869556067b3a76635bfd9373d86bcce4b613a3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-asr-cond",
+          "inputSha256": "2bbd694688d634188d887130b96d8078a3a1b3b3d811cf6bbd6cc7aa35ac02e9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『そろう三条件』。 図に入れる文字: 『反応する骨材』 『アルカリ』 『水の供給』。 この場面の説明（文字にしない）: 進むには、反応する骨材、十分なアルカリ、そして水の三つがそろう必要があるとされます。施工から数年たって見えてくることもあり、完成直後にひびがなくても反応なしとは言えません。水がかかり続ける面と乾いた面で、傷み方に差が出ていないかも見ます。逆に言えば、水の供給を断つことが、対策を考える軸になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-asr-cond.e449cd2d.png",
+              "sha256": "e449cd2d090d6b17f7f7a2418a5d222ba007a6f5e7cdefd41a04e58daeea8837"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-asr-cond-diagram.c108f578.png",
+            "sha256": "c108f5782e5df61d9e821831350cb620a791646b333ea71e53df3b9032638c84",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e449cd2d090d6b17f7f7a2418a5d222ba007a6f5e7cdefd41a04e58daeea8837"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-asr-shape",
+          "inputSha256": "556c70b81ce3ddbf22d7edcb17c64e733b35cfeb99e9ccf80aeb7f2a251792e0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『外観の特徴』。 図に入れる文字: 『亀甲状の網目』 『白いゲル』 『ポップアウト』。 この場面の説明（文字にしない）: 外観は、方向のそろわない亀甲状、地図のような網目のひびが基本です。白いゲルのにじみや、表面の一部が円く飛び出したような欠け、ポップアウトを伴うことがあります。ゲルは、ひびの縁に沿ってにじむことがあります。位置も一緒に記録します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-asr-shape.14ed2eab.png",
+              "sha256": "14ed2eab1956d5aa80b1492fbb051d22d51cf3b5ca8e8504aa47fb09a0396d67"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-asr-shape-diagram.8770dff5.png",
+            "sha256": "8770dff58a017715048f56bec13783afb171f619a4d75c83cc27c10e4045f60e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "14ed2eab1956d5aa80b1492fbb051d22d51cf3b5ca8e8504aa47fb09a0396d67"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-asr-restraint",
+          "inputSha256": "a0dea2c515edd73494d35181b264f9e5efc3edd57430228cec0728a3c1a42872",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『部材と形』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『拘束が小さい』 『方向のない網目』、2行目 『拘束が強い』 『特定の向きに沿う』。 この場面の説明（文字にしない）: ただし、網目にならない場合があります。鉄筋の多い部材では鉄筋の向きに伸びた形になり、緊張材で圧縮をかけたプレストレストコンクリートでは、緊張の向きに沿うひびが目立ちます。部材が鉄筋コンクリートか、緊張材のある構造かを、先に確認してから形を読みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-asr-restraint.b41feb63.png",
+              "sha256": "b41feb630fb89b1fe17722acd5afafc7911abc2b70b8fad1f46b4bca31b7c00d"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-asr-restraint-diagram.a0b88a1e.png",
+            "sha256": "a0b88a1e713a34e9eab81ce42c5840cdcca1d8fbfcee7dbb47fa278d8933e4bb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b41feb630fb89b1fe17722acd5afafc7911abc2b70b8fad1f46b4bca31b7c00d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-asr-check",
+          "inputSha256": "ac30e63ced0391020f4b7a311e9609599a01c36bde02754d70ec223b1f275404",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確かめる調査』。 図に入れる文字: 『コアの観察』 『膨張の試験』 『弾性係数の低下』。 この場面の説明（文字にしない）: 確かめるには、コアの観察や骨材の試験、今後どれだけ膨らむかの試験を使います。圧縮の強さより先に、変形しにくさを示す弾性係数が下がりやすいことも手がかりです。一つの試験結果だけで、今後は膨らまないと決めつけないようにします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-asr-check.8c225554.png",
+              "sha256": "8c2255544f406764596f1041829fe354f22ec1b44ce5884dc59711c54005542f"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-asr-check-diagram.1570807e.png",
+            "sha256": "1570807ed0f7920ae3854d5b1b7400e196e35a9a90f89737b5937a23b583adb0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8c2255544f406764596f1041829fe354f22ec1b44ce5884dc59711c54005542f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-frost-mech",
+          "inputSha256": "0535027b9d1739520d6d86e35b467ac5b8b783e85a413af27a9a6a212889ec34",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『凍害の流れ』。 図に入れる文字: 『水が凍る』 『約9%膨張』 『繰返しで蓄積』。 この場面の説明（文字にしない）: 次は凍害です。内部の水は凍ると体積がおよそ九パーセント増え、周りを押し広げます。凍って融けてを繰り返すと傷みがたまり、表面から弱っていきます。細かな気泡が適切に入っていると、凍るときの圧力の逃げ場になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-frost-mech.540651ff.png",
+              "sha256": "540651fffacdecf7e875c744f3c8d5f071fdee665b682e5308f3b3cbcfff3938"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-frost-mech-diagram.2d32eaf5.png",
+            "sha256": "2d32eaf5ffd80024ba626793881e6444585ff7738a7344bb6f2b51dd753f0c1d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "540651fffacdecf7e875c744f3c8d5f071fdee665b682e5308f3b3cbcfff3938"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-frost-shape",
+          "inputSha256": "243c781730c50285bbc104930aabb372d0a0338ad0f3996d912d93b3faca125b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『凍害の外観』。 図に入れる文字: 『薄いはがれ』 『骨材の飛び出し』 『面の傷み』。 この場面の説明（文字にしない）: 外観の代表は、表面が薄くはがれるスケーリングと、粗い骨材が飛び出すポップアウトです。線のひびより、面の傷みとして現れることが多く、網目のように見えるひびでは、凍害も候補に入れる考え方があります。凍結防止剤をまく環境では、表面がはがれる傷みが進みやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-frost-shape.91cb31b2.png",
+              "sha256": "91cb31b2e9ea91ecace12ace541727d25d17788e35add40d807ed42973453301"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-frost-shape-diagram.9dbf195e.png",
+            "sha256": "9dbf195eaeadd6edf6f740ad68b26ebded811eabd0d9f52615b3ae9d426e18ef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "91cb31b2e9ea91ecace12ace541727d25d17788e35add40d807ed42973453301"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-frost-where",
+          "inputSha256": "cacebe28fbafe39faf565dab61f22bad9aeb9e4064543597e90579fbb298ed29",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出やすい場所』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『南向きの面』 『融解と凍結が増える』、2行目 『上の面』 『水がたまる』、3行目 『突出部や角』 『両面から冷える』。 この場面の説明（文字にしない）: 起こる場所にも偏りがあります。日中に融けて夜に凍る南向きの面、水がたまる上の面、両側から冷える突出部や角。凍結防止剤をまく区間も要注意です。反対に、気温が同じでも日が当たりにくい面とは、傷み方が違うことがあります。比べて見てください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-frost-where.e3862f9d.png",
+              "sha256": "e3862f9d074d0e4a9f115df894c5385385095b80ef9135119fccd71a5299564d"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-frost-where-diagram.16bf4e6f.png",
+            "sha256": "16bf4e6fc1f3c9720aa7d7f2a24da05555c92597bf977c3cea58603d04251703",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3862f9d074d0e4a9f115df894c5385385095b80ef9135119fccd71a5299564d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-distinguish",
+          "inputSha256": "1e0b9f2a85060069533f12d3b0ffee99b4a2e1c666248b422ee1f486e1470702",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの見分け』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『反応』 『ゲルのにじみ・反応する骨材と水』、2行目 『凍害』 『表面のはがれ・寒さと水』。 この場面の説明（文字にしない）: 二つを混同しないためには、にじむゲルと反応の跡があるか、寒さと水の条件があり表面からはがれているか、を見比べます。ただ似た形はほかにもあり、試験で裏づけます。水が集まる場所に出るという点は共通するので、水の経路は両方で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-distinguish.14c0fd8d.png",
+              "sha256": "14c0fd8dcdcde0673edfa62655f0878c51f536fd8a5dc517c3c0cfae646aa5f5"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-distinguish-diagram.92c80457.png",
+            "sha256": "92c80457e833897476ae5bd3701c79a56d509ec6c91159b3f839675f2277bd7a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "14c0fd8dcdcde0673edfa62655f0878c51f536fd8a5dc517c3c0cfae646aa5f5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c06-wrap",
+          "inputSha256": "2c2cdd54874eed7220bcfb710e5a3b2823d32a632c8b49922af64fbaec2e5b6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『6章の要点』。 図に入れる文字: 『水と気候』 『拘束の有無』 『コアで確認』。 この場面の説明（文字にしない）: 網目を見たら即決せず、水の供給、気候、凍結防止剤の履歴、部材の拘束を順に重ねます。最後に、コアの調査で反応か凍結かを確かめます。複数の原因が同時に進んでいないかも、忘れずに考えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c06-wrap.9fa35db5.png",
+              "sha256": "9fa35db548cb6d30a310d3b33b3345fb7c6f723ec291450f6b5cb5191c409aeb"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c06-wrap-diagram.a7c14fba.png",
+            "sha256": "a7c14fbaa51f93dbe2eb8357d67c214f2663b174d9f8ea5ef987bfc792cd6ed0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9fa35db548cb6d30a310d3b33b3345fb7c6f723ec291450f6b5cb5191c409aeb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-title",
+          "inputSha256": "4ed3dc1a6ea783cc58c1c9ea740bb90c77d76b1293d58289aa7a0d6fbf823bce",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第7章 構造の力』。 図に入れる文字: 『荷重』 『地盤の沈下』。 この場面の説明（文字にしない）: 第7章は、荷重や地盤の沈下などによる、構造のひび割れです。材料の傷みと違い、かかった力の向きを映すのが特徴です。地震や過大な荷重、支点の動きも、この仲間に入ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-title.0aa67229.png",
+              "sha256": "0aa67229e070e68f66a830ea8f1da92ce8ee65faf5d071f42ef0fe28c34abd9a"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-title-diagram.f8f8f166.png",
+            "sha256": "f8f8f166e407821ff854827df5a7d6046debbb83beb2e3e365c313ab0a700f22",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0aa67229e070e68f66a830ea8f1da92ce8ee65faf5d071f42ef0fe28c34abd9a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-bend-shear",
+          "inputSha256": "28b1bf9b2e21b76fffd55d55544d33a26c30b339b5a791d1ffdd49aae64c45e9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『力と向き』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『曲げ』 『引張側の縁から横切る』、2行目 『せん断』 『斜めに走る』。 この場面の説明（文字にしない）: 梁や柱で基本になるのは二つです。曲げでは、引っ張られる側の縁から、部材を横切るひびが入ります。せん断では、斜めのひびになります。向きから、働いた力の種類を推し量れます。どこに引張が生じる部材なのかを、構造の形から先に考えておくと読みやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-bend-shear.bfd96793.png",
+              "sha256": "bfd96793486cc202fe529c53e2904fce3e82648d49d5b0736338eb5706c843bb"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-bend-shear-diagram.19377440.png",
+            "sha256": "193774409d8125aa371aafff75d2a8eeb8a573f6730a09013369adcbdcb6e6d6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bfd96793486cc202fe529c53e2904fce3e82648d49d5b0736338eb5706c843bb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-slab-fixed",
+          "inputSha256": "9a92daad373ce6ddfba9b82513001d8667a2cdfb106f657e2fecb56573b8b5f3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『固定された床版』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『下の面』 『中央から隅へ』、2行目 『上の面』 『支えに沿う』。 この場面の説明（文字にしない）: 床版は、ひびの出る面が要です。曲げで引っ張られる面に入るからです。四辺を梁や壁に固定した版に荷重が均等に乗ると、下の面では中央から隅へ、上の面では支えの部分に沿ってひびが出ます。下から見えるひびだけで終わらせず、上の面も確かめることが大切です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-slab-fixed.157ca78f.png",
+              "sha256": "157ca78f114e5aa59f26d6359e586ac992025c84fc70f04278c43d61fb144cf3"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-slab-fixed-diagram.196b74d7.png",
+            "sha256": "196b74d7c74934e2e548fb465f676a063adc2f605749d485f455ed6c2e062a3e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "157ca78f114e5aa59f26d6359e586ac992025c84fc70f04278c43d61fb144cf3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-slab-cantilever",
+          "inputSha256": "a9e87cecd295b0132be836f849411e6d34eb1f12e21f096d23e683c2973a7af2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『片持ちの版』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 図に入れる文字: 『付け根の上面』 『先端が下がる』 『仕上げに隠れる』。 この場面の説明（文字にしない）: 片側だけで支える片持ちの版は、付け根の上の面に大きな引張が働きます。上の面のひびは仕上げに隠れて見落としやすいので、先端の下がり方と合わせて調べます。上側の鉄筋が施工中に下がっていると、この部分の耐える力が落ちることがあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-slab-cantilever.b5bc2fcc.png",
+              "sha256": "b5bc2fcc542bbddd9d306fadf4f895c4638951089bffe6a41b4435dc1255407c"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-slab-cantilever-diagram.2154aada.png",
+            "sha256": "2154aada23863ab6804e157a61664dba846b1d920c4d96c530b3e15db55b4429",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b5bc2fcc542bbddd9d306fadf4f895c4638951089bffe6a41b4435dc1255407c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の文字は指示どおりで誤字や余分な文字が無く、付け根の上面の印、先端の下がり、仕上げで印が隠れる図も説明と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-wall",
+          "inputSha256": "8507c5e8437037d78deb5d3792203205665a8b96ae6a4c6bf7d65aa54f0ebde2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『壁と柱の読み方』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『脚元の水平』 『曲げ』、2行目 『斜めの交差』 『せん断』、3行目 『腰壁付きの柱』 『斜めに注意』。 この場面の説明（文字にしない）: 壁では、受ける力の向きで形が変わります。脚元を水平に横切るひびは面内の曲げ、斜めに交わるひびはせん断と見立てます。腰壁や垂れ壁が付く柱は、短い柱のように振る舞い、斜めに割れます。腰壁や垂れ壁で柱の動ける長さが短くなっていないかも、図面で確かめます。地震を受けた後の点検では、この読み方が特に役立ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-wall.67975b19.png",
+              "sha256": "67975b19e7002348b7c6abdd7344c9a5840cf866d5c22ed22232b9722115e4c7"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-wall-diagram.66a8d638.png",
+            "sha256": "66a8d638d119f31e11a50a321a8d949eeced396795ef25b02f72a44bc79f86f7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "67975b19e7002348b7c6abdd7344c9a5840cf866d5c22ed22232b9722115e4c7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-settlement",
+          "inputSha256": "e9aee074455bc694cd1c7160a7cf2582cff49bce4099f7dc032bfa2bed21db0f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『不同沈下の手がかり』。 図に入れる文字: 『沈下側へ上がる斜め』 『開口部の角』 『沈む側を意識』。 この場面の説明（文字にしない）: 地盤や杭が一部だけ沈むと、建物に無理な変形が加わります。斜めのひびは、沈みの大きい側へ向かって高くなる向きに入りやすく、開口部の角は力が集まって、斜めのひびの起点になりがちです。杭や基礎の形、地盤の情報を合わせて、どこが沈んだのかを考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-settlement.555297f0.png",
+              "sha256": "555297f02d47096d8cd5f66d7e151165981a4c219587e027429f4222fc2e8f20"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-settlement-diagram.6715160c.png",
+            "sha256": "6715160c84b48a840ee95e30567c1a688770f13937a44d89a492dbe03f3803c9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "555297f02d47096d8cd5f66d7e151165981a4c219587e027429f4222fc2e8f20"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-settlement-width",
+          "inputSha256": "e029eec03d8372d02e86dde8675b1e134594144c1990a40024e03b9331eb6f05",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『沈下を確かめる』。 図に入れる文字: 『一様な沈下は割れにくい』 『幅の偏り』 『水準測量』。 この場面の説明（文字にしない）: 全体が同じだけ沈むと、ひびは生じにくいものです。幅が片方に偏って、沈んだ側で広く反対側で狭いなら、不同沈下の手がかりです。水準の測量で高さの差を確かめます。幅の違いは、ひびの両端で測って記録しておくと説明しやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-settlement-width.02250a99.png",
+              "sha256": "02250a99c374b1c57b4505d1950622eda65ea11611af7314b381819c45fbccab"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-settlement-width-diagram.f2c08dfe.png",
+            "sha256": "f2c08dfe28263f4d33a72444d97a974edba7dc92192028de3f16eba5fd406da6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "02250a99c374b1c57b4505d1950622eda65ea11611af7314b381819c45fbccab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-fatigue",
+          "inputSha256": "3732d7372204900074b32b1c536cb3ef46efbeea51a4e18db684823c82f8086e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『床版の疲労』。 図に入れる文字: 『直角のひび』 『格子状』 『亀甲状』 『角落ち』。 この場面の説明（文字にしない）: 道路の床版には、繰返し走る車による疲労があります。まず橋の進む向きに直角のひび、次に格子状、そして亀甲状へと進み、角が欠け落ちる流れで整理されます。点検では、ひびの密度と方向の変化を、前回の記録と比べます。水が入ると角がこすれて、傷みはさらに早く進むとされています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-fatigue.1c13dbe1.png",
+              "sha256": "1c13dbe1208d5e32e5d1f06ba2b17fc08eae93794b2dbabdcebb9e7aced92579"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-fatigue-diagram.0e77968e.png",
+            "sha256": "0e77968e70da31351196066d57e826de9cc0954dbaeee976ba2b2e5cf008a84d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1c13dbe1208d5e32e5d1f06ba2b17fc08eae93794b2dbabdcebb9e7aced92579"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-check",
+          "inputSha256": "3090403cf80568e83ecc11e6656902d4b6549f027d1cc87c4c925d0c060f14e6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『調べる情報』。 図に入れる文字: 『荷重の履歴』 『支持の状態』 『たわみの変化』 『水の浸入』。 この場面の説明（文字にしない）: 構造のひびを疑うときは、荷重の履歴、支え方、たわみの変化を確かめます。大型車の通行や防水の傷みがある床版は、水が入ると進み方が早くなります。設計で見込んでいた使い方と、今の使われ方がずれていないかも手がかりです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-check.040809c3.png",
+              "sha256": "040809c3ef84d85ac893bc3d41b6cfb547abd408a19f4aca340a66a396a349a4"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-check-diagram.b72e2ea7.png",
+            "sha256": "b72e2ea7e8d3bd2292215b2d6a485ceadb0b9b45b53ee005254723edd1685203",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "040809c3ef84d85ac893bc3d41b6cfb547abd408a19f4aca340a66a396a349a4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c07-wrap",
+          "inputSha256": "521bf8231ee590286ff54bc10e0e2d57780a5fda5a396dd48389fc32eee4ff31",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『7章の要点』。 図に入れる文字: 『力の向き』 『支持の位置』 『合わなければ戻る』。 この場面の説明（文字にしない）: 力によるひびは、向きと位置が、荷重や沈下の方向と合うかで考えます。合わないときは、温度や収縮、鉄筋の腐食に戻って考え直します。原因が力だと考えたら、安全性の確認も早めに検討します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c07-wrap.2ad31633.png",
+              "sha256": "2ad31633df6ce20499e0be322fe667f022941cb2cea2eada24e1fcc790aff1ab"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c07-wrap-diagram.7f7e852a.png",
+            "sha256": "7f7e852aabcc3734185d168345998ecfbb0f999433f076f3e5db369aca358a5c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2ad31633df6ce20499e0be322fe667f022941cb2cea2eada24e1fcc790aff1ab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-title",
+          "inputSha256": "756e1f2e923958bc1ba46dcc76938d83aa034d17d957bc84c1eebaa4e63e4b4d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第8章 絞る順番』。 図に入れる文字: 『順番』 『裏づけ』。 この場面の説明（文字にしない）: 第8章は、ここまでの手がかりを順番に並べます。見た目で絞った後に、調査で裏づける流れです。ここからは、個別の知識を一本の道筋につなぎ直します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-title.33d102ca.png",
+              "sha256": "33d102ca46952a5f1311adb6956bf7ebf7f240d5cd67420c82cdd974a55731af"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-title-diagram.da67043e.png",
+            "sha256": "da67043e4b83f28988ad04898bf392c58821b318036979352eae54dae17247bc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "33d102ca46952a5f1311adb6956bf7ebf7f240d5cd67420c82cdd974a55731af"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-order",
+          "inputSha256": "ed3f72567a4c90ddfda14bb3e4eb95f177187e6cc1cdb8572004e2a305b60471",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『絞り込みの順番』。 図に入れる文字: 『時期』 『形』 『拘束』 『確認』。 この場面の説明（文字にしない）: 順番は四つです。まず時期。次に形。三つ目に、動きを押さえている相手、つまり拘束。四つ目に、調査で仮説を確かめます。この順に進めると、根拠が筋道立てて残ります。途中で矛盾が出たら、前の段に戻って、記録を読み直してください。どの段で迷ったのかも書いておくと、調査の狙いがはっきりします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-order.2c6c1c48.png",
+              "sha256": "2c6c1c480c4296b364e1bdc47f31c7689bef2e2c76d331c8c5a1a9936d9da6fd"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-order-diagram.37cfbe71.png",
+            "sha256": "37cfbe71d08ffd56600812cddb4913a5979e8e7028e577e9f0ff7872ed423699",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2c6c1c480c4296b364e1bdc47f31c7689bef2e2c76d331c8c5a1a9936d9da6fd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-map",
+          "inputSha256": "97431dfbc745172ba23d44c39d63fac2de61cce73697920fe01891a52088e81a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時期と候補』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『固まる前後』 『沈み・急な乾き』、2行目 『固まった直後』 『温度・自己収縮』、3行目 『乾きが進んで』 『乾燥収縮』、4行目 『使用後』 『荷重・劣化』。 この場面の説明（文字にしない）: 時期ごとの代表を言い直します。固まる前後は沈みと表面の乾き、固まって間もない頃は温度と自己収縮、乾きが進んでからは乾燥収縮、使い続けてからは荷重や劣化です。これは代表の目安であり、時期がずれて現れることや、重なることもあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-map.931a9e64.png",
+              "sha256": "931a9e64b8be4fd0c592788c417d45fbd9ccb205fb39778dd97abc08f6cf8dd3"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-map-diagram.e7d5c9e2.png",
+            "sha256": "e7d5c9e2dc5d3e60f7125eb43c780cb3a2636bf610ed710718bc1229d805128b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "931a9e64b8be4fd0c592788c417d45fbd9ccb205fb39778dd97abc08f6cf8dd3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-shape",
+          "inputSha256": "7c03cd7aeaa96dbd8c99ae2f2ff9f1fc835286c8f0d13fba8577e86ead0458c8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『形と候補』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『直角に等間隔』 『収縮系』、2行目 『方向のない網目』 『膨張・表面』、3行目 『放射状』 『局所の荷重』、4行目 『斜め』 『せん断・沈下』。 この場面の説明（文字にしない）: 形で言えば、等間隔で拘束と直角なら収縮系、方向のない網目なら膨張や表面の傷み、一点から放射状なら局所の荷重、斜めならせん断か沈下か開口の角が候補です。形は候補を挙げる入口で、同じ形が別の原因で出ることを忘れないでください。 前回の不合格の理由を直す: 本文: 方向のない網目の図記号が縦横そろった正方格子で、向きのある格子状を示し、亀甲状の不規則な網目と逆の意味になる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-shape.0b1f54cb.png",
+              "sha256": "0b1f54cb2ad4adc73a6108e946cf17a23c10a4b2d3f200a6a6447a3d1677e841"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-shape-diagram.5fc18138.png",
+            "sha256": "5fc1813843209b36de5c493550baad46cc540cd1c7971931a472bc383420f276",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0b1f54cb2ad4adc73a6108e946cf17a23c10a4b2d3f200a6a6447a3d1677e841"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の項目・値は指示と一致。等間隔・網目・放射状・斜めのひびの形が各項目と対応する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-compound",
+          "inputSha256": "bea0d515b8c7a4ca4d49609a3c062dc9a78288d80f9127fa1f067eea89a8ecee",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『重なりの例』。 図に入れる文字: 『先のひび』 『塩分の浸入』 『腐食が追加』。 この場面の説明（文字にしない）: 一つの部材に複数の原因が重なることもあります。収縮のひびから塩分が入り、腐食が加わるような形です。主な原因と、それを速めた原因を分けて記録します。対策を考えるときも、速めた要因を残したままでは、効果が続かない恐れがあります。重なりを疑う場合は、調査の項目も複数にします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-compound.0d72875a.png",
+              "sha256": "0d72875a103becfa8b43807746a75f1593b8448be4bcc97f8325b2d7a7a3c496"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-compound-diagram.c26f34af.png",
+            "sha256": "c26f34af1f1d1ab00f1193c68fcf8ccc1baf753a3bfd7c1c62cdbe881fed04ba",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0d72875a103becfa8b43807746a75f1593b8448be4bcc97f8325b2d7a7a3c496"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-survey",
+          "inputSha256": "e15fe68c34ff441650451331cb34f2b889b6da0ec4eeb83a54a8fcafe346b16b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『原因と調査』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『腐食』 『中性化・塩分・電位』、2行目 『骨材の反応』 『コアと膨張』、3行目 『凍害』 『気泡の状態』、4行目 『沈下』 『水準測量』。 この場面の説明（文字にしない）: 裏づけの調査は、疑う原因で選びます。腐食なら中性化の深さと塩化物の量と自然電位、反応ならコアの観察と膨張の試験、凍害なら気泡の状態、沈下なら水準の測量です。何でも測るのではなく、立てた仮説を確かめられる項目に絞ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-survey.504a7532.png",
+              "sha256": "504a753231c59734d822a17faebb24496aea9b461ac41c854e645256512a523b"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-survey-diagram.dfa095ba.png",
+            "sha256": "dfa095ba363788914a5aea2c14e3bba646607e1e08a01eeca9f10c8818401044",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "504a753231c59734d822a17faebb24496aea9b461ac41c854e645256512a523b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-potential",
+          "inputSha256": "5991cc6a60dc3a64e54be7b3434e78d9a5117f0c29da6046c8489d2f15025ff8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『二つの測定』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『自然電位』 『腐食の可能性』、2行目 『分極抵抗』 『腐食の速さ』。 この場面の説明（文字にしない）: 自然電位は、表面に電極を当てて鉄筋の腐食の起こりやすさを面で見る方法です。腐食の速さまでは分からないので、速さを知りたいときは、分極抵抗を測る方法と組み合わせます。測った値は水分や温度の影響も受けるので、ほかの結果と合わせて読みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-potential.4239f90e.png",
+              "sha256": "4239f90e4d95b556af3a7dbac82c2806e75ccdcb09941ad150b9f45829d2f02b"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-potential-diagram.eed9a477.png",
+            "sha256": "eed9a477dbb0c9f02e6528d7650410232093e863df92a466839b6d20963823a1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4239f90e4d95b556af3a7dbac82c2806e75ccdcb09941ad150b9f45829d2f02b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと自然電位・腐食の可能性、分極抵抗・腐食の速さの文字と対応は指示と一致し、余分な文字や崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-width-limit",
+          "inputSha256": "96d0972770a931b5db00702318fba117e0a3b08e20d7e6696734082a7a23a047",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『幅の限界の考え方』。 図に入れる文字: 『かぶり×0.005』 『上限0.5mm』 『40mmで0.2mm』。 この場面の説明（文字にしない）: 幅の評価にも条件があります。土木学会の示方書では、鋼材の腐食に対する限界値を、かぶりの千分の五、上限〇・五ミリとする考え方です。かぶり四十ミリなら〇・二ミリ。適用する版と環境で確かめてください。ひびが先に入った型と、鉄筋のさびが先の型を分けてから、この物差しを使います。 前回の不合格の理由を直す: 構造・本文: かぶりを示す矢印がコンクリート表面からでなくひびの先端から鉄筋までを指し、かぶりの定義を誤らせる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-width-limit.e12bc92f.png",
+              "sha256": "e12bc92ff1c1615ecea666880982e612fca91f2d5dca18b67204d4ba5b9f2a00"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-width-limit-diagram.6cb8ed68.png",
+            "sha256": "6cb8ed686659e41e516817b2930d734b42fa2a606c4ab0a2382f66bc59e37a3d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e12bc92ff1c1615ecea666880982e612fca91f2d5dca18b67204d4ba5b9f2a00"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと『かぶり×0.005』『上限0.5mm』『40mmで0.2mm』は指示と一致。かぶりの寸法は表面から鉄筋表面まで正しく示される",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c08-wrap",
+          "inputSha256": "0bfb234246d6e541bacab3d8865f025ea67ec92df348dd983106708c844b1ed6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『8章の要点』。 図に入れる文字: 『候補を書く』 『根拠を書く』 『次に測る項目』。 この場面の説明（文字にしない）: 裏づけまで取れて初めて、原因と呼べます。見た目の段階では「候補はこれで、次にこれを測る」と書けば、後の人が検証できます。分からない所は、分からないと書くほうが、次の調査につながります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c08-wrap.33b9c870.png",
+              "sha256": "33b9c8707c6f7df1ef73e8f19e0c091b7d1f2c3db1ab6e028ba3a13b3915a98c"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c08-wrap-diagram.b124d788.png",
+            "sha256": "b124d7880f3f57140c8bdca41334ae49ea58d6f3ff0952730e7baae08f1b6a72",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "33b9c8707c6f7df1ef73e8f19e0c091b7d1f2c3db1ab6e028ba3a13b3915a98c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-title",
+          "inputSha256": "6fcad5ee8f92458f5349a02dcdd0e77ab9e14eeccbb3dc751e029bc1cce6a9e4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第9章 問いで確認』。 図に入れる文字: 『四つの架空の場面』 『考えてから答え』。 この場面の説明（文字にしない）: 第9章は、通しの確認です。架空の場面を四つ出します。問いのあと少し考えてから、答えを聞いてください。答えだけでなく、どの手がかりで決めたかも口に出してみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-title.41108e82.png",
+              "sha256": "41108e82216b21c18cbfe89449648341e8fe66b57847a2a4f2aa67d7e8e00a7c"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-title-diagram.8eb44bec.png",
+            "sha256": "8eb44becb135a8180f97cfe3bf834ea65b132c28aa8338123efd397eb1fa6b5b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "41108e82216b21c18cbfe89449648341e8fe66b57847a2a4f2aa67d7e8e00a7c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q1",
+          "inputSha256": "78cf3b252d23b66a5480fc4bd7b426763929ef1ae5b792d238fe7f56ff81ab6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問1』。 図に入れる文字: 『打込み数時間後』 『上の面』 『鉄筋に沿う』。 この場面の説明（文字にしない）: 一問目。打込みから数時間後、床の上の面に、鉄筋の並びに沿うひびが出ました。原因の第一候補は何でしょうか。少し考えてください。時期と位置と向きの三つを、組にして考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-q1.28897c06.png",
+              "sha256": "28897c06fcde4362514a76676cf627cfc8a0c3ad3de2c4d2a97fe6820c6b4ad5"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-q1-diagram.d6e2ee4e.png",
+            "sha256": "d6e2ee4e7bc04cb56157873b60b0727dc9dc6fd5c1444d419ace0bebc83f29c1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "28897c06fcde4362514a76676cf627cfc8a0c3ad3de2c4d2a97fe6820c6b4ad5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a1",
+          "inputSha256": "fe64c3529a29a008dfd97951c62debbcfbd9815a819e5593a0daf151c3b95eb0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1』。 図に入れる文字: 『沈下ひび割れ』 『配筋と記録で確認』。 この場面の説明（文字にしない）: 答えは、沈下ひび割れです。固まる前の沈みが、鉄筋に止められて裂けます。施工記録と配筋の位置で確かめてください。部材の下の面ではなく、上の面に出ている点も、この答えと合います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-a1.96a1831b.png",
+              "sha256": "96a1831b593f7279eb9eca3df4fa02afca204e5bf440961339ca11e1e69a3723"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-a1-diagram.ddccc4e4.png",
+            "sha256": "ddccc4e48bc2652bdb3ac231346b32e186aa5051c1f7d001eba666a7eb89f20f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "96a1831b593f7279eb9eca3df4fa02afca204e5bf440961339ca11e1e69a3723"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q2",
+          "inputSha256": "63070e05388869405738d98811ca3e64391a1cb7ad04761d3ef40ea77529d184",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問2』。 構図: 整理メモの用紙を描き、行ごとに欄を分ける構図。 図に入れる文字: 『打ち継いだ壁』 『脱型直後』 『縦に等間隔』。 この場面の説明（文字にしない）: 二問目。壁を打ち継いで型枠を外した直後、縦のひびがほぼ等間隔で並びました。まず何を疑いますか。考えてみてください。形だけでなく、いつ現れたかに注目してください。 前回の不合格の理由を直す: 文字: 指示に無い『整理メモ』が見出しに描かれている（指定の見出しは『問2』のみ）。本文: 打継ぎ後の縦ひびが下側の先行打設部まで貫いて描かれ、拘束される上側の新しい打設部に出る形と読めない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-q2.c5c74dc9.png",
+              "sha256": "c5c74dc9d1e86fdfcc3346fe193efc40c4873ed4bd48bd1326cf7f53bb99c29c"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-q2-diagram.11a02bb6.png",
+            "sha256": "11a02bb6bd45203ea2c2aebf46e2d6a5afefa64931050ef698c3a38d45de4c3b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c5c74dc9d1e86fdfcc3346fe193efc40c4873ed4bd48bd1326cf7f53bb99c29c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字「問2」「打ち継いだ壁」「脱型直後」「縦に等間隔」は指示と1字ずつ一致し余計な文字は無い。打継ぎ下部の上の壁に縦ひびがほぼ等間隔で並ぶ図で、本文と矛盾せず崩れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a2",
+          "inputSha256": "10c56d433c7ff99637facc0cdbfa4e19275cfa8ec6e792d6c550f50fa9b1030d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2』。 図に入れる文字: 『水和熱と冷却』 『既設部の拘束』。 この場面の説明（文字にしない）: 答えは、水和熱による温度のひび割れです。下の既存部に押さえられ、冷えて縮むときに直角に割れます。部材の厚さと打継ぎの条件を確かめます。乾燥収縮も同じ向きになりますが、型枠を外した直後という早さが決め手の候補です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-a2.53cce769.png",
+              "sha256": "53cce769fbfe8c9a7f7a48f59708b07f3b184e1b1718fc79b86f8a2128754f01"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-a2-diagram.b3a89928.png",
+            "sha256": "b3a89928234d82388c15a7fee876da883c0d15d82068d94483a0bb7d598f3155",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "53cce769fbfe8c9a7f7a48f59708b07f3b184e1b1718fc79b86f8a2128754f01"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q3",
+          "inputSha256": "bd4d8b8d125fbcf5043ed7f47f965fa82ec701ecf1111a81ded6b9ee18406911",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問3』。 図に入れる文字: 『鉄筋に沿う直線』 『さび汁』 『年数の経過』。 この場面の説明（文字にしない）: 三問目。供用して年数がたった部材に、鉄筋に沿う直線のひびと、さび汁が見えます。中性化と塩害のどちらかを、外観だけで決められるでしょうか。見える情報と、測らないと分からない情報を分けて考えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-q3.1b51b82f.png",
+              "sha256": "1b51b82f9bbf5e2f86c2599df6723d4148e28983f87de666f9829d7a8e6ce31e"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-q3-diagram.85c0a632.png",
+            "sha256": "85c0a63202801db00ad1dde72d4bd68c1449b82925c6aa7fed6ea062f37bb518",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1b51b82f9bbf5e2f86c2599df6723d4148e28983f87de666f9829d7a8e6ce31e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a3",
+          "inputSha256": "04c0120366a5866b5067e3e7c0d72450381b25470bac7253ff8ad17a1de14a09",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3』。 図に入れる文字: 『腐食系が候補』 『深さ・かぶり・塩分』。 この場面の説明（文字にしない）: 答えは、決められません。腐食系が有力とまでは言えますが、中性化の深さ、かぶり、塩化物の量を測って、どちらが主かを検討します。調書には、外観から言えることと、まだ確かめていないことを分けて残します。 前回の不合格の理由を直す: 本文: 深さの図が表面に開いたさびで埋まる穴を測っていて中性化の深さと読めない。虫眼鏡内はさびた鉄筋の上の表面がへこんでおり、さびの膨張で押し出される向きと逆",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-a3.a2b3e5f1.png",
+              "sha256": "a2b3e5f1c29fe6ada031ffb6f1b31716bc7e417c78a7e08f2a3f709ae8efa2e1"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-a3-diagram.96c4bb85.png",
+            "sha256": "96c4bb85a58e23b6e35af9f2b157e91987101a037d513d90b0b9b1b9b734cd1c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a2b3e5f1c29fe6ada031ffb6f1b31716bc7e417c78a7e08f2a3f709ae8efa2e1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2つの文字は指示と一致。中性化深さとかぶりの寸法、塩分の分析を示す図解に誤解を招く崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-q4",
+          "inputSha256": "460e53cc71b37372130e0434c02bd371edcd8653767b163371789119588933db",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問4』。 図に入れる文字: 『圧縮を受ける部材』 『そろった縦向き』 『網目ではない』。 この場面の説明（文字にしない）: 四問目。橋脚のような圧縮を受ける部材に、縦の向きのひびがそろって出ています。網目でないから、骨材の反応は外してよいでしょうか。部材にかかる力が、形にどう影響するかを思い出してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-q4.a8bef573.png",
+              "sha256": "a8bef5735ef77b3ae89e8a5aeb4f8bc8d1491123df78f3ae44334e1b2fecbc45"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-q4-diagram.72f3d360.png",
+            "sha256": "72f3d360aa61470d43be0c19d9c2551c01a169615c74d9528ef9a512f83057e6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a8bef5735ef77b3ae89e8a5aeb4f8bc8d1491123df78f3ae44334e1b2fecbc45"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-a4",
+          "inputSha256": "2640198d583808bf3673698ea8dc0e4ac670db4a1159c287010fa38b3bfb04dc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え4』。 図に入れる文字: 『拘束で向きがそろう』 『ゲルとコアで確認』。 この場面の説明（文字にしない）: 答えは、外せません。圧縮や緊張の力で拘束されると、反応の膨張でも向きがそろうことがあります。ゲルの有無や、コアの調査で確かめます。形が典型から外れるときほど、部材の拘束条件を読むことが役に立ちます。 前回の不合格の理由を直す: 本文・構造: 左右の水平方向の拘束に対して部材内の矢印が縦向きで、拘束（圧縮）の向きに沿ってひびがそろうという説明と読み合わない。問4の上下圧縮と縦ひびの関係とも矛盾し、ゲルも板状の塊で分からない",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-a4.3b78f597.png",
+              "sha256": "3b78f5971ef18c7374ff1a1db1b84d7d61e678dc3fce7b0ad441ef677441e79f"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-a4-diagram.d5464e65.png",
+            "sha256": "d5464e65e96505f915f83fd8fe7899942a195ead050b388c6685249267a09c20",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3b78f5971ef18c7374ff1a1db1b84d7d61e678dc3fce7b0ad441ef677441e79f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2つの文字は指示と一致。圧縮方向に平行にそろうひび、ゲル、コアの描写が本文と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c09-action",
+          "inputSha256": "2e40b5e990c35180f2b8a7942edd2f28f1833ea931356b9f77b59d41382e28c8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の一歩』。 図に入れる文字: 『4つを書き出す』 『候補を挙げる』 『測る項目を添える』。 この場面の説明（文字にしない）: 次の行動は一つです。身近なひび割れの写真か、演習の設問を一つ選び、向き、位置、時期、伴う変状の四つを書き出してみてください。候補と、次に測る項目も一行添えます。書き出したら、どの章の説明と合うかを照らし合わせると、理解が確かになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-c09-action.eb7efbbf.png",
+              "sha256": "eb7efbbf2cb2c4c0b204b72af038c3cc0cd43b61816e344e348aa6eded54b605"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/c09-action-diagram.4dab7757.png",
+            "sha256": "4dab7757de3a52cb7244bfc1c31129ceb8beb41c3d2795c9420454d1dd120aeb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "eb7efbbf2cb2c4c0b204b72af038c3cc0cd43b61816e344e348aa6eded54b605"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "dfb262aaed4ed1ff6230732d5304f95a81d835b5dd5987b4cc85eec5f1316b6c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #6E3A8C と濃色 #522A69の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の教材』。 図に入れる文字: 『診断士 択一・記述式 まるごとパック』 『収録内容は概要欄から』。 この場面の説明（文字にしない）: 択一の演習と記述式の教材をまとめた有料のパックは、noteにあります。この動画は無料の解説で、答案の全文は扱っていません。収録内容は、概要欄のリンクから確認してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/factory/raw-cta.f261d2bb.png",
+              "sha256": "f261d2bb3d77ead5dd9dfea7ab55276174ddf6b6fd840b419fa4d5930835fc52"
+            },
+            "generatedAt": "2026-12-29T00:12:00.885Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-diagnostician/cd-hibiware-mitame/work/cta-diagram.b3a1076e.png",
+            "sha256": "b3a1076e3e57bff2716424e3afa6d1146b398eebe21ed18e199de5f22bb1cf2a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f261d2bb3d77ead5dd9dfea7ab55276174ddf6b6fd840b419fa4d5930835fc52"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T00:12:00.885Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の見出しと図中の文字を一字ずつ照合して一致し、図の配置は場面の説明と矛盾せず、読み手を誤らせる崩れなし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
     }
   },
-  "activeCoverRevision": "cover-pop-20261228",
-  "activeBodyRevision": "body-diagram-20261228"
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
 }

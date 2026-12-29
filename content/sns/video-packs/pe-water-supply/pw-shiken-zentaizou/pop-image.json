@@ -1,0 +1,771 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #0E6E8C と濃色 #0A5068、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『技術士上下水道』『試験の全体像』『受ける前に』を大きく配置。上部の黄色帯に小さく『総監・元発注者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-cover.1f06f04b.png",
+          "sha256": "1f06f04bca98c3df72f232b59213caa5af2ef7f0a19bc473cf5ced8e89c8368b"
+        },
+        "generatedAt": "2026-12-29T02:02:59.605Z"
+      },
+      "copy": {
+        "exam": "pe-water-supply",
+        "headline": [
+          "技術士上下水道",
+          "試験の全体像",
+          "受ける前に"
+        ],
+        "authority": "総監・元発注者"
+      },
+      "output": {
+        "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/cover-pop.00233097.png",
+        "sha256": "00233097b0101a8efe82d26dc7a610a4980f07f666c02fd84050b237e51dc708",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "1f06f04bca98c3df72f232b59213caa5af2ef7f0a19bc473cf5ced8e89c8368b"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T02:02:59.605Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指定の4つの文字列とヘルメットの「doboku-note」が一字ずつ一致し、人物の顔・手指と端の切れに問題は無い",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "map",
+          "inputSha256": "fd47983d11e3559342496666b51deb4a53517cd08f33d0c419c4353b04b4fdc1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この1本の地図』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『受験資格』 『試験の中身』 『合否の決まり方』 『申込みから合格まで』 『勉強の順番』 『次に読むもの』。 この場面の説明（文字にしない）: この動画で分かるのは、受験資格、試験の中身、合否の決まり方、申込みから合格までの流れ、勉強の順番、次に読むもの、の6つです。並びには理由があります。受けられるかが分からなければ計画が立たず、配点を知らなければ時間の配り方が決まらないからです。途中で苦手な所に戻れるように、場面を分けて進めます。数字が出るときは、どの年度の値かを言います。年度で変わる値と、変わりにくい考え方を分けて聞いてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-map.2ed6a858.png",
+              "sha256": "2ed6a858096f22ea53097f286d83239bee99d874855a5963ffb03dc11742dd3c"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/map-diagram.89969d3e.png",
+            "sha256": "89969d3eb86dfe63f2a9bf80fc7b508d421739c18483a1c7ae1a56d68f92a300",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2ed6a858096f22ea53097f286d83239bee99d874855a5963ffb03dc11742dd3c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと6枠の文字が指示どおりで、矢印や線で結ばず、端の切れも崩れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "premise",
+          "inputSha256": "09dcb2b76797c1794cbacf3974ed59ad9e2eded1c5bf101dd5b078795cadf2e4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2つの思い込み』。 構図: 左右2つの枠を比べ、右を強調する構図。 左の列の見出し『思い込み』、右の列の見出し『実際』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『部門』 左『一次と同じだけ』 右『別の部門も可』、2行目 項目『準備』 左『覚えれば通る』 右『書く力が要る』。 この場面の説明（文字にしない）: 始める前に、思い込みを2つ外しておきます。1つは、一次試験で合格した部門しか受けられない、というもの。実際は、ほかの部門で一次に合格した人も、二次で上下水道部門を受けられます。もう1つは、知識を覚えれば通る、というもの。筆記はすべて記述式で、書けるかどうかが問われます。部門は申込みのときに選びます。とはいえ、自分の業務に近い部門を選ぶのが現実的です。書く内容が経験に根ざしているほど、答案は具体的になるからです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-premise.69dfc663.png",
+              "sha256": "69dfc663cd36613ad6702ba10cc7d7c32e1ed4546d30c98f325110b5d5fb7bb2"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/premise-diagram.22557ffa.png",
+            "sha256": "22557ffac400ff4c6b93323d3170280fc86dffb3f26e9d86b12db12ad556fe31",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "69dfc663cd36613ad6702ba10cc7d7c32e1ed4546d30c98f325110b5d5fb7bb2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、左右の列名と2行の文字が指示どおりで、強調は正しい側の「実際」にある",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "c51e307fe01a4a268f88775e76e6e1de1cac2b9033213377980d918f27e50d8b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『資格』 『一次合格か指定課程』、2行目 『経路1』 『登録後の指導技術士補助 4年超』、3行目 『経路2』 『資格取得後・監督者の下 4年超』、4行目 『経路3』 『業務全体 7年超』。 この場面の説明（文字にしない）: 受験資格は、申込みの時点で2つを両方満たすことです。1つ目は、技術士補となる資格。第一次試験の合格か、指定された教育課程の修了です。2つ目は業務経歴で、次の3つの経路のどれか1つを満たします。技術士補に登録し、指導技術士を補助した期間が4年超、技術士補となる資格を得た後の、監督者の下の業務が4年超、または業務全体で7年超です。どれか1つを満たせばよいので、まず自分の経歴を年月で書き出して、どの経路が使えそうかを確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-eligibility.94575120.png",
+              "sha256": "945751203968002db16904e1676a29ea4d6658e256d9074f942d56981a5ff28b"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/eligibility-diagram.64126653.png",
+            "sha256": "64126653580df8027489a313b0ad50400df51b54764b6ca49f00603b26152cd3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "945751203968002db16904e1676a29ea4d6658e256d9074f942d56981a5ff28b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "資格と3経路の文字と年数が指示と一字ずつ一致し、表の構造に崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility-count",
+          "inputSha256": "3df1709d2ae469cc93dbd746e81c5714653acb74074a55ca6c5ce243164d7d7d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『年数の数え方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『経路3』 『一次の前の期間も可』、2行目 『経路1と2』 『期間を合算できる』、3行目 『大学院』 『理系院の研究は2年まで差引』、4行目 『確認先』 『受ける年の申込み案内』。 この場面の説明（文字にしない）: 経路3の7年超には、技術士補となる資格を得る前の期間も入れられ、監督者も要りません。経路1と経路2の期間は合算できます。理科系の大学院の研究経歴は、2年を限度に、必要な期間から減らせます。自分がどの経路で何年になるかは、受ける年度の受験申込み案内で確かめてください。経路によって申込みに添える書類も変わります。監督者の下の経路を使う場合は、監督の内容の証明が要るので、早めに相談しておきましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-eligibility-count.55860381.png",
+              "sha256": "55860381196e4fb1e11b3485293ec7dc34f41cc7cca59ff2627646ef371b46ea"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/eligibility-count-diagram.69c0ffd7.png",
+            "sha256": "69c0ffd72fc87caedaf5a54ac020523591264bbff5730e45f4985ab87e610f9e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "55860381196e4fb1e11b3485293ec7dc34f41cc7cca59ff2627646ef371b46ea"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4行の項目と値が指示どおりで語りと矛盾せず、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "format",
+          "inputSha256": "52dac0a75d5a99f57ac45b4479c2a21bed4955c687e1786de8cba63fe3d19248",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『筆記の中身（令和8年度）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須Ⅰ』 『600字×3枚 40点』、2行目 『Ⅱ-1』 『600字×1枚 10点』、3行目 『Ⅱ-2』 『600字×2枚 20点』、4行目 『Ⅲ』 『600字×3枚 30点』。 この場面の説明（文字にしない）: 次に試験の中身です。ここは令和8年度の受験申込み案内の内容です。午前の必須科目Ⅰは600字を3枚で40点。午後の選択科目は、知識を書くⅡ-1が1枚で10点、応用力のⅡ-2が2枚で20点、課題解決のⅢが3枚で30点。合わせて100点で、すべて手書きの記述式です。午前の必須は2時間、午後の選択はまとめて3時間30分で、午後の配分は自分で決めます。1,800字を書く必須ⅠとⅢで70点を占めるので、ここが準備の中心です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-format.be389f8d.png",
+              "sha256": "be389f8d2489fa41f423348a76e8a933396e331e099e2776a643bfa75eee835a"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/format-diagram.95850b6e.png",
+            "sha256": "95850b6e2a2d01169fd202014747d576ffc9d6b5f8731a785f67545de02ee9fc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "be389f8d2489fa41f423348a76e8a933396e331e099e2776a643bfa75eee835a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4区分の字数・枚数・配点が指示と語りに一致し、ローマ数字の崩れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "ask",
+          "inputSha256": "15e43a38dcdf6ebd45878b729daa8d8709c77fcbfce50d4b277560f94ffd798d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『区分ごとの問われ方（令和7年度）』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『Ⅱ-1 知識を短く』 『Ⅱ-2 手順と調整』 『Ⅲ 課題から解決へ』。 この場面の説明（文字にしない）: 区分ごとに、問われ方が違います。Ⅱ-1は、選んだ科目の重要な言葉を短く説明する問題。令和7年度の上水道の問題では、Ⅱ-2は、担当責任者の立場で、調査、手順、関係者との調整を書く問題。Ⅲは、社会の状況から技術課題を出し、解決策とリスクまで述べる問題です。どれも問題を読んで、何を問われているかを取り違えないことが出発点です。Ⅱ-2では担当責任者という立場が指定されていたので、自分の仕事の進め方を手順の言葉にしておくと準備になります。Ⅲは必須Ⅰとよく似た構成で、先に必須Ⅰを身につけると入りやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-ask.22f5980b.png",
+              "sha256": "22f5980bda9e9661a940a2a9d89bb1d7116c9d8fcfd3d4542f7198536cda5709"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/ask-diagram.054c0692.png",
+            "sha256": "054c0692164d73eddfb043a6bc8d312b569d32294c88da1c4b5a3f7a00b42223",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "22f5980bda9e9661a940a2a9d89bb1d7116c9d8fcfd3d4542f7198536cda5709"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3枠の文字が指示どおりで、枠どうしを矢印で結んでいない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "required",
+          "inputSha256": "a452783819c53dec8e271a685a80d895f10e4fa6a037a8d12e7911264eeef8a0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『必須Ⅰの流れ（令和7年度）』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『課題を3つ』 『解決策』 『新たな懸念と対策』 『倫理と持続可能性』。 この場面の説明（文字にしない）: 必須科目Ⅰは、部門全体が範囲です。令和7年度の問題では、多面的な観点から課題を3つ出し、最も重要な課題の解決策を示し、新たな懸念と対策を述べ、最後に技術者倫理と持続可能性を書く、という4つの流れでした。年度で文言は変わるので、型の丸暗記ではなく、各設問が何を問うかを読み取ってください。2問から1問を選びます。選ぶ目安は、背景の話題に詳しいかより、課題を3つ、解決策を複数、その先の懸念まで書けるかです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-required.e191dedf.png",
+              "sha256": "e191dedfb0b92dc04e59b50e929f0932bd18b6d7f6c53dcdf00e700e1d86b5f0"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/required-diagram.ad61381c.png",
+            "sha256": "ad61381ca26de1da3f9ffd30d87a55d4803f1c26d27d245953660020cbe01005",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e191dedfb0b92dc04e59b50e929f0932bd18b6d7f6c53dcdf00e700e1d86b5f0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4段階の文字と並びが語りの流れと一致し、矢印の向きも正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "subjects",
+          "inputSha256": "4ceaae54763dcec15b91b4e7bfefdbe581fd5487c49ddcd9d78bbb50c1d346be",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『選択科目』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『上水道・工業用水道』 『取水・浄水・送配水』、2行目 『下水道』 『収集・処理・雨水』、3行目 『共通』 『計画とアセット管理』。 この場面の説明（文字にしない）: 選択科目は2つです。上水道及び工業用水道は、水源環境、取水と導水、浄水、送配水、給水、水質管理などを扱います。下水道は、流域管理、下水の収集と排除、下水処理、雨水管理、資源やエネルギーの利用などを扱います。どちらにも、計画とアセットマネジメントが含まれます。水道は水を取って届ける側、下水道は使った水を集めて処理し、戻す側です。必要な知識がかなり違います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-subjects.edd4cf93.png",
+              "sha256": "edd4cf93555ca2ae29457e9beddcda2b85e0b221a6f6b6cbd445a4f76e5eb1a1"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/subjects-diagram.bd4c811e.png",
+            "sha256": "bd4c811e417c9ce7450146b7f13ee3a56bd37ff054f0edc884afc00c964a3963",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "edd4cf93555ca2ae29457e9beddcda2b85e0b221a6f6b6cbd445a4f76e5eb1a1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2科目と共通の文字が指示どおりで、表の区切りに崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "choose",
+          "inputSha256": "c40b8c7abff0b1d3811ffcc2facdc3a7290eb2b91b5ac832950bae5a584fb298",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『科目を選ぶ4つの軸』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『業務経験』 『書ける題材の量』 『学習の負担』 『相談できる人』。 この場面の説明（文字にしない）: 科目を選ぶ軸は、業務経験、書ける題材の量、学習の負担、相談できる人の4つです。特に効くのは書ける題材の量です。公開されている過去の問題で、Ⅱ-2とⅢの設問を両方の科目で読み、調査する事項や課題の観点が自分の言葉で早く並ぶほうを候補にしてください。後から変えると、準備の多くをやり直すことになります。相談できる人は、同じ科目を受けた人や、答案を見てくれる人のことです。身近にいるだけで、直せる点が早く見つかります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-choose.e6a56462.png",
+              "sha256": "e6a5646273f31e7d4eb7c8a453216875ed92cbf559c764c3188473bd8345bbcd"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/choose-diagram.eda72d5c.png",
+            "sha256": "eda72d5c4c8ecaecf43b0006be6c252a0d7f7c3c132ae4ccc8a8f68021e8d980",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e6a5646273f31e7d4eb7c8a453216875ed92cbf559c764c3188473bd8345bbcd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4軸の文字が指示どおりで、絵に破綻が無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "criteria",
+          "inputSha256": "fbc8c706257917d52d29d7d3aefa17c051d4a6a92027cc54f58fa74e5b5117c2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合否基準（令和9年度）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『必須Ⅰ』 『60%以上』、2行目 『選択Ⅱ・Ⅲ合計』 『60%以上』、3行目 『判定』 『両方を満たすと合格』。 この場面の説明（文字にしない）: 合否の決まり方です。令和9年度の基準では、筆記は必須科目と選択科目で、それぞれ60%以上が必要です。合計点ではありません。必須でどれだけ取っても、選択が60%に届かなければ不合格です。だから、得意な側だけに時間を寄せる計画は立てられません。これは公表済みの令和9年度の基準で、令和8年度と同じです。受ける年の基準は、必ず確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-criteria.ca634f04.png",
+              "sha256": "ca634f04c1dee05f958ee4220842dda21fb635ce7af826b72af6e50a420f6af2"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/criteria-diagram.0b5bb98d.png",
+            "sha256": "0b5bb98db6bafa702ccda3d220bdf98f9345fa8432cc40cb84b9bdfdf4536542",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ca634f04c1dee05f958ee4220842dda21fb635ce7af826b72af6e50a420f6af2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "必須と選択の60%以上と判定の行の文字が指示と語りに一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "oral",
+          "inputSha256": "2ff4fa6efc4198c580cc65426d995d32589c54517bcc83dd54816cc3d3607949",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『口頭試験（令和8年度）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『マネジメント・評価』 『30点』、2行目 『コミュニケーションとリーダーシップ』 『30点』、3行目 『技術者倫理』 『20点』、4行目 『継続研さん』 『20点』。 この場面の説明（文字にしない）: 筆記に通ると口頭試験です。令和8年度の受験申込み案内では、答案と業務経歴をふまえ、試問は20分、10分ほど延びる場合があります。マネジメントと評価が30点、コミュニケーションとリーダーシップが30点、技術者倫理と継続研さんが各20点。ここも項目ごとに60%以上が必要です。試験地は東京で、日時は筆記の合格通知と一緒に知らされます。指定や変更はできないので、年末年始の予定には余裕を持たせておくと安心です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-oral.b6f56d0c.png",
+              "sha256": "b6f56d0c7681c7b21108620b1f5854f1f918b82b6d62e1da0577d6ed9eeff67d"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/oral-diagram.078673eb.png",
+            "sha256": "078673eb4f9cd4760d3ad579a41197ceeded51983c1df38f604077409b293773",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b6f56d0c7681c7b21108620b1f5854f1f918b82b6d62e1da0577d6ed9eeff67d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4項目の名称と配点30・30・20・20点が指示と語りに一致し、誤字は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "stats",
+          "inputSha256": "2a91e49ce2f8e4446367b238fb6229e0e2b97453e0589ea30c51dc23926fcd0b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度の結果』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『部門全体』 『受験1,605人』、2行目 『合格』 『174人 10.8%』、3行目 『上水道・工水』 『10.9%』、4行目 『下水道』 『10.8%』。 この場面の説明（文字にしない）: 難しさの目安です。令和7年度の統計では、上下水道部門の受験者は1,605人、最終合格者は174人で、合格率は10.8%でした。上水道及び工業用水道が10.9%、下水道が10.8%と、ほぼ同じです。二次試験全体は11.4%。どちらの科目が受かりやすいかで選ぶ根拠にはなりません。1年分の数字なので、傾向として読むのは控えてください。部門全体の申込者は2,067人で、実際に受けた人はそれより少ない数でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-stats.d278e8b9.png",
+              "sha256": "d278e8b9af7868f2cc5b36a60aef7fa3fc030ee2dcef2e51b4ece897b539bf39"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/stats-diagram.7624cf25.png",
+            "sha256": "7624cf250930fb93aa22b5f3aae2ab2ff2418f9720ad3010aaceb6fb4c689143",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d278e8b9af7868f2cc5b36a60aef7fa3fc030ee2dcef2e51b4ece897b539bf39"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "受験者数・合格者数・3つの合格率が指示と語りに一致し、崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule",
+          "inputSha256": "aede31cb8d472e5761c419b8e06cac69234e4cbd1960e17618a43346acf1050c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度の日程』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込み』 『4/1〜4/15（WEB 4/14）』、2行目 『手数料』 『20,500円』、3行目 『筆記』 『7/19』、4行目 『筆記合否』 『11月』、5行目 『口頭』 『12月〜翌1月』、6行目 『合格公告』 『翌年3月』。 この場面の説明（文字にしない）: 令和9年度の日程は、文部科学省の実施通知で公表されています。申込みは4月1日から4月15日、WEBは4月14日17時まで。筆記は7月19日。受験手数料は20,500円です。筆記の合否は11月、口頭は12月から翌年1月、合格の公告は翌年3月の予定です。様式は受験申込み案内で確認してください。令和10年度以降の日程や手数料は変わることがあります。受ける年の通知を確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-schedule.1807f083.png",
+              "sha256": "1807f0838d4a4ca505da9a06b5fbb17f7eef5e8fd5d2e4bcf53831a72326ce39"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/schedule-diagram.dbf02077.png",
+            "sha256": "dbf02077bb89e0e300e51dde41ccc2f7e52f6c33c96c7fae0ba1f1eda108d797",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1807f0838d4a4ca505da9a06b5fbb17f7eef5e8fd5d2e4bcf53831a72326ce39"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "6行の日付・手数料・時期が指示と一字ずつ一致し、表に崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "history",
+          "inputSha256": "687c3fcc463db160a6fa0ee1248d91420e5af507d2ecbfdb5c4ce37919a7c235",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『業務経歴の書き方』。 構図: 左右2つの枠を比べ、右を強調する構図。 左の列の見出し『伝わりにくい』、右の列の見出し『伝わる』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『中身』 左『担当した件名』 右『制約と比べた案』、2行目 項目『自分』 左『関わった』 右『自分の判断』。 この場面の説明（文字にしない）: 申込みの締切から筆記まで、約3か月しかありません。業務経歴の整理は申込みの前に始めてください。口頭試験でも使われます。私は元自治体の土木職で、発注する側にいました。その立場から言うと、担当した工事の名前の一覧より、制約、比べた案、自分の判断が分かる文のほうが、中身が伝わります。たとえば架空の下水道の例なら、工法を選んだ、で終わらせず、通行規制を考えて管更生を提案した、まで書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-history.a0882c35.png",
+              "sha256": "a0882c3571425988db4d17bf7d70771348658fe5e62757f7ff10416b835c85c4"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/history-diagram.cfd1cff3.png",
+            "sha256": "cfd1cff3002492b08bc3e53a312568a84ca764f25d000c36dad146630cb5645e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a0882c3571425988db4d17bf7d70771348658fe5e62757f7ff10416b835c85c4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、列名と2行の文字が指示どおりで、強調は伝わる側にある",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order",
+          "inputSha256": "ca7fb82a48af9a5e8e0f4a9edbb29171dd0c9be8dfa508f9b1ea1260a2f6fdbc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勉強の順番』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『要件と経歴』 『配点と科目』 『過去問を読む』 『書く練習』 『口頭の材料』。 この場面の説明（文字にしない）: この動画のおすすめは、5つの順で進める勉強です。1、受験資格と経歴を確かめる。2、配点を見て、選択科目を決める。3、過去の問題を読み、問われ方を掴む。4、書く練習に入る。5、筆記と並行して、口頭の材料を整える。先に科目を決めるのは、60点分の勉強の範囲がそこで決まるからです。読むだけの期間を長くしないことも大切です。令和元年度以降の問題は公開されているので、早いうちに目を通します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-order.94a5203a.png",
+              "sha256": "94a5203ac7c77ca4aa891f6bf7bd1aeb7973ea55fa03927b43975126dd072227"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/order-diagram.92925a47.png",
+            "sha256": "92925a47756519d37cec1603ad5ed9260e15cea2cefcabae01ceb2d7040a8523",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "94a5203ac7c77ca4aa891f6bf7bd1aeb7973ea55fa03927b43975126dd072227"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "5段階の文字と並びが語りの順と一致し、絵に破綻は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-first",
+          "inputSha256": "2e21e91ffd7326889d990ec40dffa6fc6d4f1d7c578965084eecbaeac47fbf79",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『練習を始める順』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『必須Ⅰ 40点』 『Ⅲ 30点』 『Ⅱ-2 20点』 『Ⅱ-1 10点』。 この場面の説明（文字にしない）: 書く練習は、必須科目ⅠとⅢから始めるのが効率的です。どちらも課題、解決策、その先の懸念という流れが似ていて、片方の練習がもう片方に生きます。合わせて70点分です。次に、Ⅱ-2は調査、手順、調整の型で構成を作り、Ⅱ-1は書けそうな言葉を増やしていきます。残りの期間が短い人は、必須科目ⅠとⅢを毎週1本ずつ、時間を計って書くところから始めても構いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-why-first.d5719ea0.png",
+              "sha256": "d5719ea0d864fd161474bd1330370970386e76a75dd87bfdc05984242e90b594"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/why-first-diagram.76d63214.png",
+            "sha256": "76d63214154f06aadc7983801e9e4f34b870d0fe26b2e162eca385c42b15c30a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d5719ea0d864fd161474bd1330370970386e76a75dd87bfdc05984242e90b594"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4区分と配点の文字が一致し、並びは語りの練習順と合い、強調は先に書く側にある",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "practice",
+          "inputSha256": "3bfd17bff3bb2d5f1d1083eaef8485ec134c3a0f9feecad6e56c5effcf521305",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『書く練習の回し方』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『15分で構成メモ』 『手書きで書き切る』 『配分と具体性を確認』 『弱い設問を書き直す』。 この場面の説明（文字にしない）: 練習の回し方です。問題を選んで15分ほどで構成のメモを作り、制限時間の中で手書きで書き切ります。次に、字数の配分、課題の観点の分かれ方、解決策の具体性を見直します。数日おいて、弱かった設問だけを書き直します。読むだけでは、本番で手が動きません。技術士の資格を持つ先輩や仲間に読んでもらえると、自分では気づけない論理の飛躍が分かります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-practice.10f01a6e.png",
+              "sha256": "10f01a6e81aea9f4fbeab657ed3499d3c11612bb928e73d0fdff6b8e16aa0b13"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/practice-diagram.7a56a4cd.png",
+            "sha256": "7a56a4cda4196d1bd28b91c7bbbd38615ab65a9e6e05e502753fde0e817abdca",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "10f01a6e81aea9f4fbeab657ed3499d3c11612bb928e73d0fdff6b8e16aa0b13"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4段階の文字と並びが語りの手順と一致し、絵に破綻は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "recap",
+          "inputSha256": "3217e8d4cbe623dd0e82eee61b32192fa2d5740612337955117771a4a3c5834f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今日のまとめ』。 構図: 番号付きの大きな枠を横に並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『資格と経歴の両方』 『筆記も口頭も6割以上』 『科目は題材で選ぶ』 『必須ⅠとⅢから書く』。 この場面の説明（文字にしない）: まとめます。受験資格は資格と経歴の両方が必要。筆記は必須と選択でそれぞれ60%以上、口頭は項目ごとに60%以上。科目は書ける題材の量で選び、必須ⅠとⅢから書き始めます。日程と様式は年度で変わるので、申込みの前に必ず公式の案内を読んでください。最初の一歩は、自分の経歴がどの経路に当たるかを確かめることです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-recap.e50d669a.png",
+              "sha256": "e50d669a095da92f1170db80f37610b5d10a289aabbb806dfee67c17b1fc36a4"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/recap-diagram.d8bb1359.png",
+            "sha256": "d8bb13598acf71ee2124ced85998951b08c06c35a6fd184a73e6248e11277b79",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e50d669a095da92f1170db80f37610b5d10a289aabbb806dfee67c17b1fc36a4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、番号1から4と各枠の文字が指示どおりで、枠どうしを結んでいない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "865a965c9f35e48644699e52efb0d0844bdad3b085d41b2c528bf02c5134ddfe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #0E6E8C と濃色 #0A5068の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次に読むもの』。 構図: 教材のノートを中央に置く構図。価格とURLは描かない。 図に入れる文字: 『試験概要の記事』 『選択科目の記事』 『学習計画の記事』。 この場面の説明（文字にしない）: 受験資格の経路、配点、日程の詳しい一覧は、概要欄のサイト記事にまとめています。次は、その記事の下のリンクから選択科目と学習計画の記事を開き、自分がどちらで書けるかを、過去の問題で試してみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/factory/raw-cta.ede58b24.png",
+              "sha256": "ede58b2474b7c3fdadd51a896aaa9a885156691a981f2cea760032bd91ff3756"
+            },
+            "generatedAt": "2026-12-29T02:02:59.605Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/cta-diagram.536b5ab0.png",
+            "sha256": "536b5ab05dfc56f68aa6e4045aea0596e6b5daf3fe2dbb54e0ddaf9b6bb44154",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ede58b2474b7c3fdadd51a896aaa9a885156691a981f2cea760032bd91ff3756"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:02:59.605Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3つの記事名が指示どおりで、概要記事から2記事への矢印は語りと合い、価格やURLは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

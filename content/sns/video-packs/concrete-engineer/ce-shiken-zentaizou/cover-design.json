@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-engineer",
+      "headline": [
+        "コンクリ技士",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "元発注者が解説"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/cover-pop.6b13ca19.png",
+        "sha256": "6b13ca19ebc397a83903bb4bfc78751aab2ae4433153f3a634350d54ff773189",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "e36a34905e3b89fbdcdb124e84ff657271246eacd4ae2bd2b9ef4fe60a39eb24"
+      }
+    }
+  }
+}

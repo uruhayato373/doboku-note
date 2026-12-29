@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-comprehensive",
+      "headline": [
+        "技術士 総監",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-shiken-zentaizou/work/cover-pop.c00ca338.png",
+        "sha256": "c00ca3383a7626a4c0ae2104808053e7256201d55683721e3a9f98eedfc1d29f",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "1e1d6a94159ad3ffc5a48c566936c6b7cd41558401c111ef098cf5bf53acdc70"
+      }
+    }
+  }
+}

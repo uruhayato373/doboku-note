@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "packId": "c2-shiken-zentaizou",
+  "exam": "civil-construction-2",
+  "title": "2級土木 試験の全体像｜受検資格・一次と二次・勉強を始める順番",
+  "audience": "2級土木を受けようと決めたが、受検資格や試験の中身が分からない人",
+  "pain": "受検資格、第一次と第二次の関係、何から始めるかが分からない",
+  "promise": "受検資格から勉強の順番まで、全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-experience-writing-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/secondary-grading-and-partial-credit/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "config/exam-calendar.json"
+    },
+    {
+      "type": "site",
+      "path": "config/exam-stats.json"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/exam/doboku-2/",
+      "title": "全国建設研修センター 2級土木施工管理技術検定（令和9年度の日程・受検資格・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/themes/tebiki_2d01_08.pdf",
+      "title": "令和8年度 2級第一次検定（前期）受検の手引（合格基準）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/themes/tebiki_2d04_08_new.pdf",
+      "title": "令和8年度 2級第二次検定 新受検資格 受検の手引（合格基準・成績の通知）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-construction-2/guide-exam-overview/article.mdx",
+    "campaign": "c2-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "2級土木 試験の全体像｜受検資格・一次と二次・勉強を始める順番",
+      "2級土木を受ける前に｜受検資格と申込から合格まで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと範囲",
+        "body": "2段階の試験と受ける順番"
+      },
+      {
+        "at": "0:59",
+        "title": "しくみと受検資格",
+        "body": "技士補・技士、第一次と第二次の条件"
+      },
+      {
+        "at": "3:30",
+        "title": "中身と合否",
+        "body": "出題の範囲、合格基準、合格率"
+      },
+      {
+        "at": "6:12",
+        "title": "日程と申込",
+        "body": "令和9年度の日程と手数料"
+      },
+      {
+        "at": "8:21",
+        "title": "勉強の順番",
+        "body": "過去問、工事の記録、経験記述"
+      }
+    ],
+    "free": [
+      "制度と日程、勉強の順番"
+    ],
+    "paid": [
+      "経験記述の解答例、出る順の一覧"
+    ]
+  }
+}

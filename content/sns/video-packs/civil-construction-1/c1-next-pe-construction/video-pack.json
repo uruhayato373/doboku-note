@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packId": "c1-next-pe-construction",
   "exam": "civil-construction-1",
-  "title": "1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験",
+  "title": "合格後に技術士を受ける前に知ること｜同じ「記述」でも別の試験",
   "audience": "1級土木の二次に合格した人、合格発表を待つ人",
   "pain": "1級の次に技術士（建設部門）を考えているが、経験記述の延長で書けるのか、何が違うのか分からない",
   "promise": "1級の経験記述と技術士の記述式の違いと、受ける前に確かめることが分かる",
@@ -23,6 +23,19 @@
     {
       "type": "site",
       "path": "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/public-servant-merit/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/011422.html",
+      "title": "令和8年度 技術士第二次試験の実施について（日本技術士会）"
     }
   ],
   "primaryCta": {
@@ -42,7 +55,7 @@
     "format": "mindset",
     "minutes": 11,
     "titleCandidates": [
-      "1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験"
+      "合格後に技術士を受ける前に知ること｜同じ「記述」でも別の試験"
     ],
     "chapters": [
       {

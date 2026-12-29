@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "fundamental-information-engineer",
+      "headline": [
+        "基本情報技術者",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "科目AとBの違いと勉強の順番",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "試験合格者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/fundamental-information-engineer/fe-shiken-zentaizou/work/cover-pop.3f2fd06b.png",
+        "sha256": "3f2fd06bef56d361a890fdae9b969d36c7cb21b159553af506fb6049bc8d97d3",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "e0603edc4fc1c0ad1849c51b9a9c2744c538b78c6725983aa71224b074f59651"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-fisheries",
+      "headline": [
+        "技術士水産部門",
+        "試験の全体像",
+        "受ける前に"
+      ],
+      "accentLine": 1,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-fisheries/pf-shiken-zentaizou/work/cover-pop.cf8a72f9.png",
+        "sha256": "cf8a72f9d9c585c9bc523afe409e8074803b0d09ae0138102ad589d01e90e216",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "fc3b33655ee55969f1af7a053ca78f0ee9b217ebfe0e2794e30cec1a1b31049a"
+      }
+    }
+  }
+}

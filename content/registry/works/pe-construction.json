@@ -83,11 +83,11 @@
       "definition": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen",
       "format": "compilation",
       "qa": {
-        "avg": 2.5,
+        "avg": 2.33,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "a633a6a9e395ab0264b13cd52cc97c1dd36758537f521c53f2cc40e0a95105ce"
+        "inputSha256": "f5a75d78d0ba503dad0ffe7912c0c78b4ebe5e266ade0d63548f9b60166bc8db"
       }
     },
     {
@@ -324,6 +324,18 @@
         "at": "2026-12-27",
         "by": "Claude Code video-content-qa",
         "inputSha256": "1ae16242ca7a5adab49729a06093a199d3f5496f0417153992c37faccebacde4"
+      }
+    },
+    {
+      "id": "pe-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "d7f8e28c3f15110faf47d3e1cc3e6cbe1750a10e4eb5795118e84ac69e350139"
       }
     },
     {

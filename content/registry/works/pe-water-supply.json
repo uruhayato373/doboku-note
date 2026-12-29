@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "pe-water-supply",
+  "works": [
+    {
+      "id": "pw-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-water-supply/pw-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "2ca90b9f48db990b042505e92da51aed80a5052aaef9e757dccebbd8bbc7c262"
+      }
+    }
+  ]
+}

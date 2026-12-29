@@ -113,7 +113,7 @@
       "work": "cd-hibiware-mitame",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/scene-001",
@@ -209,7 +209,59 @@
         "video": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform",
+      "publishAt": "2026-12-31T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:50.492Z",
+          "digest": "c4fbec4465d0f96bbfcf4033cdc6ca2ed63066b7fb60c3913eba94dea6689f3f"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:50.492Z",
+        "contentSha256": "e13b43daf021b87a9269012d095b322afc0ae98d44b818e4e1204354e081e1d4"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:41:18.970Z",
+        "uploaded": "2026-12-29T02:50:05.977Z",
+        "scheduled": "2026-12-29T02:50:17.094Z"
+      },
+      "delivery": {
+        "inputSha256": "a53863916927cac514adfed6a1cbf8f46b7eb625f581ad072fbe39dee869fb04",
+        "marker": "dn-single-e676ff1132db814bcc34ebadf3970782359521f9",
+        "uploadRequestedAt": "2026-12-29T02:48:46.724Z",
+        "videoId": "P1Sb4cxJd8Y",
+        "processedAt": "2026-12-29T02:50:05.388Z",
+        "thumbnailRequestedAt": "2026-12-29T02:50:06.265Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/default.jpg?sqp=CNi_zNkG&rs=AOn4CLCSILUdOQIUyAQQx6FiEfLSYZRRmw",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/mqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBpJzfM8Funuh1lKXPF_OfB-98AKA",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/hqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBuR7gJTUaOfcYK20-5uPAJ29DJXA",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/sddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBqenYthh8ovnHj14C80CZT_9dqSw",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/maxresdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLCpqYWaF6P2nkb2XxOzbwn7njC30w",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/fhddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLAwhWrdloYeoyE2KbfPx-NmG6RQfA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:50:11.475Z",
+        "scheduleRequestedAt": "2026-12-29T02:50:13.165Z",
+        "scheduleAt": "2026-12-31T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:50:17.094Z"
+      },
+      "platform": {
+        "id": "P1Sb4cxJd8Y",
+        "url": "https://www.youtube.com/watch?v=P1Sb4cxJd8Y",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:50:11.475Z"
+      }
     },
     {
       "id": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
@@ -289,11 +341,61 @@
       }
     },
     {
+      "id": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform",
+      "work": "cd-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "rendered",
+      "media": {
+        "cover": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-06T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:08.813Z",
+          "digest": "ab9532e7ced72f852e0a84972011e4cd23525d872cd61a68b3d5297901517110"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:08.813Z",
+        "contentSha256": "437988cdddd47ea4cd1be37fa7017ed2aa4a081ad9002f3836e19c0c78bbef7f"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:00.657Z"
+      }
+    },
+    {
       "id": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform",
       "work": "cd-shoujou-rekka-miwake",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/scene-001",
@@ -400,7 +502,59 @@
         "video": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform",
+      "publishAt": "2027-01-03T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:56.302Z",
+          "digest": "0743d8c98057d987b4c69b8d347a0e34fb16411b99b1ec65f9038b1b69ae0fcb"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:56.302Z",
+        "contentSha256": "cc887e9471618fcd648363bd91e1325fca4bb693f7e002be4afc9559fd55fa83"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:57.496Z",
+        "uploaded": "2026-12-29T03:12:03.630Z",
+        "scheduled": "2026-12-29T03:12:13.438Z"
+      },
+      "delivery": {
+        "inputSha256": "86239bbfaca7dff72ae82fbf104eda746db9e3faf28a58fd6c9370b7f79cf540",
+        "marker": "dn-single-5e5f2ddc03db02f5916cd1ccb3ed956ab91a8386",
+        "uploadRequestedAt": "2026-12-29T03:09:59.365Z",
+        "videoId": "CoR3bQFV4XM",
+        "processedAt": "2026-12-29T03:12:02.986Z",
+        "thumbnailRequestedAt": "2026-12-29T03:12:04.036Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/default.jpg?sqp=CIjJzNkG&rs=AOn4CLDTDJkVdIR4SmawPzT1Ae0rLI-bTg",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/mqdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLCQFCkyKhjiOepsrgaxk-nSc_nVAQ",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/hqdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLDeqDp2oe9qGiFpx5cG9N2yARYYRA",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/sddefault.jpg?sqp=CIjJzNkG&rs=AOn4CLBbhhb4kR6WEIYEtS9Z9obFYB2A1A",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/maxresdefault.jpg?sqp=CIjJzNkG&rs=AOn4CLA3mY5Xx1_1-6lyjd9x55Fk3rAM-Q",
+          "https://i9.ytimg.com/vi/CoR3bQFV4XM/fhddefault.jpg?sqp=CIjJzNkG&rs=AOn4CLD3-RwGEM8v9cjPIGgazVHFlXGz1Q"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:12:07.611Z",
+        "scheduleRequestedAt": "2026-12-29T03:12:09.580Z",
+        "scheduleAt": "2027-01-03T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:12:13.438Z"
+      },
+      "platform": {
+        "id": "CoR3bQFV4XM",
+        "url": "https://www.youtube.com/watch?v=CoR3bQFV4XM",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:12:07.611Z"
+      }
     }
   ]
 }

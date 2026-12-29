@@ -22,9 +22,9 @@
       "qa": {
         "avg": 2.33,
         "blocks": 0,
-        "at": "2026-12-28",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "e21f6f5cdb07fa057e580dd1ab93cd08559c1477d1af48f5bbcbf4ea8c815a1c"
+        "inputSha256": "aa5fbad3982a94b48ce6dd3a2d77a4b999d71d9c93aa90c0a9a5db811ad8687c"
       }
     },
     {
@@ -40,6 +40,18 @@
       }
     },
     {
+      "id": "cd-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-diagnostician/cd-shiken-zentaizou",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "3f622fbd76ca3ce26f573bfc4b4430ef635ddb739ab1a42518a04566cacee241"
+      }
+    },
+    {
       "id": "cd-shoujou-rekka-miwake",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake",
@@ -47,9 +59,9 @@
       "qa": {
         "avg": 2.5,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "96fb54cf56d50529e346039658678537416c643bb9c4146c5beaa2cce65a58a2"
+        "inputSha256": "08a9d980de516654fb7ae0c28ba94edc35c9e6ec2430b2a09790f72e721f7530"
       }
     }
   ]

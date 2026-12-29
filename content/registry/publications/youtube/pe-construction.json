@@ -820,7 +820,7 @@
       "work": "pe-fugoukaku-ichinen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/cover",
         "scene-001": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/scene-001",
@@ -902,7 +902,59 @@
         "video": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/video",
         "subtitles": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform",
+      "publishAt": "2027-01-02T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:53.447Z",
+          "digest": "685748e2d0abe2c1d66365ebd6c6aa783eef037f0f1de4a95086bff7740862d6"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:53.447Z",
+        "contentSha256": "b10e75cd12f23f96be87a0f628bedec549ef76849bd5e6c2695f635a73719ab8"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:13.334Z",
+        "uploaded": "2026-12-29T03:01:39.047Z",
+        "scheduled": "2026-12-29T03:01:49.502Z"
+      },
+      "delivery": {
+        "inputSha256": "b81aa5d5b768d45812959f3c380e0108407a1633e9e544033b9bae1299dca6bb",
+        "marker": "dn-single-672a984a865aaad95badbe81d6902ac09571f3e3",
+        "uploadRequestedAt": "2026-12-29T02:58:16.628Z",
+        "videoId": "hO84fpiE3mY",
+        "processedAt": "2026-12-29T03:01:38.236Z",
+        "thumbnailRequestedAt": "2026-12-29T03:01:39.368Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/default.jpg?sqp=CLDEzNkG&rs=AOn4CLCkA29BpioTI8q6v8jve_23WpnegQ",
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/mqdefault.jpg?sqp=CLDEzNkG&rs=AOn4CLCBAstpGPNggJpg2Pd06ovlovMzlQ",
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/hqdefault.jpg?sqp=CLDEzNkG&rs=AOn4CLACnRYoLAfiq89JMU1nRP_CIG0_TA",
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/sddefault.jpg?sqp=CLDEzNkG&rs=AOn4CLDLKovyCY0x3duFPEIDSG7XcIwfbQ",
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/maxresdefault.jpg?sqp=CLDEzNkG&rs=AOn4CLC7LmD16UtZ6IhwgH9mHmTLpARezg",
+          "https://i9.ytimg.com/vi/hO84fpiE3mY/fhddefault.jpg?sqp=CLDEzNkG&rs=AOn4CLCzFBC0PgHfuyx1TMlcm22M_J_-1w"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:01:43.333Z",
+        "scheduleRequestedAt": "2026-12-29T03:01:45.210Z",
+        "scheduleAt": "2027-01-02T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:01:49.502Z"
+      },
+      "platform": {
+        "id": "hO84fpiE3mY",
+        "url": "https://www.youtube.com/watch?v=hO84fpiE3mY",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:01:43.333Z"
+      }
     },
     {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.longform",
@@ -3146,6 +3198,56 @@
       "thumbnail": {
         "status": "set",
         "setAt": "2026-12-28T23:32:27.660Z"
+      }
+    },
+    {
+      "id": "pe-construction/pe-shiken-zentaizou/youtube.longform",
+      "work": "pe-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "rendered",
+      "media": {
+        "cover": "pe-construction/pe-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "pe-construction/pe-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "pe-construction/pe-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/pe-construction/pe-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-06T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:09.341Z",
+          "digest": "66e4e4d9ed71efe698b24803fcb16f8b626b5cbb18b41c2d54b4dea18446b9e2"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:09.341Z",
+        "contentSha256": "659043e0cfdf79b749432db727cb179d6e05583baa23f3504f16f960ca6dca49"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:05.740Z"
       }
     },
     {

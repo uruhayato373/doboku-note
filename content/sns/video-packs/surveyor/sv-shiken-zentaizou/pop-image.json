@@ -1,0 +1,771 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #1F5F8B と濃色 #164566、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『測量士・士補』『試験の』『全体像』を大きく配置。上部の黄色帯に小さく『測量士・元発注者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-cover.dfbafe4a.png",
+          "sha256": "dfbafe4ad79aad2eb095bfb0b870354d3f08658eb205e3ac0043a6f7709e5118"
+        },
+        "generatedAt": "2026-12-29T02:13:04.422Z"
+      },
+      "copy": {
+        "exam": "surveyor",
+        "headline": [
+          "測量士・士補",
+          "試験の",
+          "全体像"
+        ],
+        "authority": "測量士・元発注者"
+      },
+      "output": {
+        "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/cover-pop.2636ab1a.png",
+        "sha256": "2636ab1adfaecc2dd859bd8ffa2d4e24f3ee5dd44abf1e7907ab62cbbfc7c3f4",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "dfbafe4ad79aad2eb095bfb0b870354d3f08658eb205e3ac0043a6f7709e5118"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T02:13:04.422Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "文字は測量士・元発注者、測量士・士補、試験の、全体像、ヘルメットのdoboku-noteが指示と1字ずつ一致。先生の顔・眼鏡・作業服・反射帯と手指に崩れは無く、文字と顔は切れていない（全体像の左余白は指示の8%よりやや狭い）",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "24019c298b6a96054dd38cf47ad151391121a2ccbbd72cb1944fafb261316c0c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に答え』。 図に入れる文字: 『どちらも受験資格の制限なし』 『士補は択一、士は択一と記述』 『最初の一歩は士補、計画側は士』 『区分を決めてから勉強する』。 この場面の説明（文字にしない）: 答えを先に言います。受験資格の制限は、どちらにもありません。測量士補は択一式だけ、測量士は午前の択一式と午後の記述式です。同じ日に時間が重なるので、どちらか一方を決めて出願します。選び方は、最初の一歩なら測量士補、計画を立てる側を目指すなら測量士です。勉強は、区分と締切を確かめ、過去問で択一の土台を作り、測量士ならその後で午後の記述に進みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-answer.d0297c7c.png",
+              "sha256": "d0297c7c945809129fc9b8bad12ed9bcdfaa0dd6ec977f84e6590e46e6993ea4"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/answer-diagram.4d9aca10.png",
+            "sha256": "4d9aca109eb3179dc6dcf7a108581069f513fecadaf6930cbb6b97260826dc29",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d0297c7c945809129fc9b8bad12ed9bcdfaa0dd6ec977f84e6590e46e6993ea4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4文は指示と一致し、誤字や余計な文字は無い。下向き矢印は答えから勉強の区分決定への流れで語りと合い、文字の切れや字幕との重なりは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "diff",
+          "inputSha256": "5dde4228f81b5bc85176b24622c85b3d23ac2bff9ca47a991596ce3596df12ca",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『役割の違い』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『士補の役割』 『計画に従い測量』、2行目 『士の役割』 『計画の作成・実施』、3行目 『士補の試験』 『午後の択一式』、4行目 『士の試験』 『午前択一と午後記述』、5行目 『合格後』 『どちらも登録して名乗る』。 この場面の説明（文字にしない）: まず2つの違いです。測量士は、測量の計画を作り、また実施する立場の資格です。測量士補は、その計画に従って測量に従事する立場の資格です。合格すれば、それぞれの資格を取得する要件を満たし、登録の手続きを経て名乗ります。補が付くのは練習用という意味ではなく、仕事の中で担う役割の違いです。基本測量や公共測量に技術者として従事するには、登録された測量士か測量士補でなければなりません。測量士補だけでは、計画を立てる立場にはなれません。 前回の不合格の理由を直す: 端の切れ: 見出し「役割の違い」の上端が画面上端から約9px（941px中・上5%の指示外）しか離れていない。表の5行の文字は指示と一致し誤字は無い。作り直しは見出しと表を少し下げる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-diff.1be2b76b.png",
+              "sha256": "1be2b76bef99f1d5a55b55dae509256d944e4507bcc83f7740fb8692fa71c8c3"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/diff-diagram.73ea8ed7.png",
+            "sha256": "73ea8ed75ff39e5939f6cdb9171e3ffd92ef7f6e4a578fcc2291cda055e8cd7a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1be2b76bef99f1d5a55b55dae509256d944e4507bcc83f7740fb8692fa71c8c3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し「役割の違い」と表5行の項目・値が指示と1字ずつ一致し、誤字や余計な文字は無い。見出しと表は画面端から離れ、下端の字幕の帯も空いている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "choose",
+          "inputSha256": "bb3d9c3240826d8de6f7531955e9ebab9f3b5df2e94e938249c2fea64d8a59a5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『どちらから受けるか』。 図に入れる文字: 『知識を示したい・最初の一歩：士補』 『計画を立てる側を目指す：測量士』 『成果は設計や工事の出発点』。 この場面の説明（文字にしない）: どちらから受けるかは、自分の使い道で決めます。施工の現場で測量の知識を示したい人や、最初の一歩にしたい人は、測量士補から。測量の仕事を長く続け、計画を立てる側を目指す人は、測量士が目標になります。私は元、自治体の土木職で、発注する側にいました。発注者にとって測量の成果は、設計や工事の出発点です。その成果の作り方を組み立てるのが測量士の役割、と考えると選びやすくなります。途中で目標が変わっても、士補の勉強で身につく計算や法規は、士の午前の準備にもつながります。 前回の不合格の理由を直す: 端の切れ: 下段の2つの角丸枠（知識を示したい…／計画を立てる側を…）の外枠線が画面の左端と右端に接していて、余白が0px。文字は指示と一致し、分岐の矢印と絵は語りと合う。作り直しは左右5%の内側に収める",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-choose.5227aeea.png",
+              "sha256": "5227aeea77b520293e1b3c753265e85a6df080b0cf2095fcd2ce52d30fd3abbd"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/choose-diagram.572ff6d2.png",
+            "sha256": "572ff6d2e1c6d28ce0a5c9ca0ec2862ca48c252e5edd9b88435e08ec67ff551f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5227aeea77b520293e1b3c753265e85a6df080b0cf2095fcd2ce52d30fd3abbd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2つの枠、下段の文が指示と1字ずつ一致する。三脚上の器械と分岐の矢印は語りと合う。左右の枠は約93px内側で、見出し上端は約23pxで指示の5%より狭いが切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "d084a2e7f87802b562026dc183b096736a7900cee1f9df8dad1f54e2e3fe41b0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『受験資格』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『年齢・性別』 『問わない』、2行目 『学歴』 『問わない』、3行目 『実務経験』 『問わない』、4行目 『国籍』 『問わない』。 この場面の説明（文字にしない）: 受験資格です。年齢、性別、学歴、実務経験、国籍に関係なく受けられます。学生でも、実務がまったく初めての社会人でも申し込めます。測量士補に合格していなくても、測量士を受けられます。ただし、受験案内に、測量士補の合格者への科目免除の記載は見当たりません。なお、認定を受けた大学で測量の科目を修めて卒業し、測量の実務を1年以上経験するなど、試験によらず測量士になる道も測量法にあります。自分が当てはまるかは、国土地理院の登録案内で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-eligibility.fd94c52f.png",
+              "sha256": "fd94c52fb4077e1a1661fb3bcfd2a57c378190b6cd77f688430ee2f334f3524d"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/eligibility-diagram.69f03cc7.png",
+            "sha256": "69f03cc7a4c39cf310d8871964dd39d73740d42916d7e1ff9fa95a5f10e2cee2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fd94c52fb4077e1a1661fb3bcfd2a57c378190b6cd77f688430ee2f334f3524d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し受験資格と4行（年齢・性別、学歴、実務経験、国籍がすべて問わない）が指示と一致し、切れや余計な文字は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "assistant",
+          "inputSha256": "4554950d05e4a06d7276ea7024c907521f52d4af3b7cfa3cb58a90efa1c7aef3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測量士補の試験』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『形式』 『5肢択一 28問』、2行目 『時間』 『13:30〜16:30』、3行目 『電卓』 『使えない』、4行目 『科目』 『法規・測地・測図・応用』。 この場面の説明（文字にしない）: 試験の中身です。測量士補は、午後の択一式だけです。28問を5つの選択肢から選び、午後1時30分から4時30分までの3時間で解きます。電卓は使えません。科目は、測量に関する法規、測地測量、測図測量、応用測量の4つです。ほかに三次元点群測量や基礎的な数学なども出題の範囲に含まれます。手で計算する練習が、早いうちから必要になる試験です。時間内に手で解ききる力も、合否に関わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-assistant.03f77d7d.png",
+              "sha256": "03f77d7d980bedb5f335c993a7f470d31614d1e459b61efd70cb8beb96d20bd6"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/assistant-diagram.38e720c6.png",
+            "sha256": "38e720c614bf648af90c1d96cfa8889c47d3b49e845e7f946b0bc71d6bbcd7af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "03f77d7d980bedb5f335c993a7f470d31614d1e459b61efd70cb8beb96d20bd6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行（5肢択一28問、13:30〜16:30、電卓は使えない、法規・測地・測図・応用）が指示と一致し、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "surveyor-am",
+          "inputSha256": "fc8baa70741804de0319eecb5afd5b9bd6664fba329be8e5565530290ce7e00e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測量士の午前』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『形式』 『5肢択一 28問』、2行目 『時間』 『10:00〜12:30』、3行目 『電卓』 『国土地理院の用意品』、4行目 『問題』 『士補とは別』。 この場面の説明（文字にしない）: 測量士は、午前と午後に分かれます。午前は10時から12時30分までの択一式で、28問です。測量士補と同じ28問でも、問題は別のものです。電卓は、国土地理院が用意したものを使えます。科目は、法規と国際条約、測地測量、測図測量と地理情報システム、三次元点群測量、応用測量の5つです。過去問を印刷するときは、表紙の資格名を確かめてください。昼には1時間の休憩があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-surveyor-am.b380edf4.png",
+              "sha256": "b380edf40db3660feb73b714904c9ceea409ed36bc3dde4d4f147ec16ca92c3e"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/surveyor-am-diagram.a03f6e26.png",
+            "sha256": "a03f6e26781abc4c822ed6b55c085a156bda8782c7a75bc9604d8e071a3bab3b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b380edf40db3660feb73b714904c9ceea409ed36bc3dde4d4f147ec16ca92c3e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行（5肢択一28問、10:00〜12:30、国土地理院の用意品、士補とは別）が指示と一致。矢印は項目と値の対応で、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "surveyor-pm",
+          "inputSha256": "2eae2ab3997a89e58851a884d83686aacf5ae7c5a02ba1693f2a22c2bbaa29d6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測量士の午後』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『時間』 『13:30〜16:00』、2行目 『必須』 『1題（設問4問）』、3行目 『選択』 『4題から2題』、4行目 『答え方』 『自分で書き出す』。 この場面の説明（文字にしない）: 午後は1時30分から4時までの記述式です。必須問題が1題で設問は4問。選択問題は、基準点測量、地形と写真測量、地図編集、応用測量の4題から2題を選びます。語句や数値、理由の文章を自分で書き出すので、選択肢から選ぶ午前とは勉強の仕方が変わります。だから、午後は早めに手を動かすことが大切です。選ぶ2題は、学習の途中で絞っていきます。どの2題を選ぶかは、過去問の問われ方を見比べて決めます。得意な用語があるかだけで決めず、設問の最初と最後まで読んで判断してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-surveyor-pm.76aa860b.png",
+              "sha256": "76aa860b66fe5e55b36baf525ea075ea98106aa859b5a74e40ce3e008c7fa79f"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/surveyor-pm-diagram.41a5207b.png",
+            "sha256": "41a5207b05792ac87b762c749ac7e02e2534c59714b9f52f578fbd3a38cffb8e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "76aa860b66fe5e55b36baf525ea075ea98106aa859b5a74e40ce3e008c7fa79f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行（13:30〜16:00、1題（設問4問）、4題から2題、自分で書き出す）が指示と一致し、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass-assistant",
+          "inputSha256": "5f3919176975069178bd463cbb7658bb3ccfc50fb86b0fb0d3c882b7ba1e484a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測量士補の合格基準』。 図に入れる文字: 『700点満点で450点以上』 『28問中18問以上の正解』 『取れる問題を確実に取る』。 この場面の説明（文字にしない）: 合否の決まり方です。測量士補は1問25点の700点満点で、450点以上が合格です。正解数に直すと、28問中18問以上になります。10問までは間違えても届く計算です。だから、苦手な問題をすべてなくすより、取れる問題を確実に取ることが大事です。合格者には合格証書が送られ、成績は通知されません。不合格の場合は成績が通知されます。正解数は、解いた直後に自分で数えられるので、今の位置が分かりやすい試験です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-pass-assistant.5b8d64d5.png",
+              "sha256": "5b8d64d5c9ae1aead20725074bdaf07d255e23302649299a5dadfc1e7980b3bd"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/pass-assistant-diagram.30e1c540.png",
+            "sha256": "30e1c540ca918ebd99d5b774dfa36b5893131ae6e81c559bfc78d4f731fea402",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5b8d64d5c9ae1aead20725074bdaf07d255e23302649299a5dadfc1e7980b3bd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は指示と一致。丸は28個中18個が塗られ、点数バーの区切りは450/700の位置に近く、矢印は点数から問数への換算で語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass-surveyor",
+          "inputSha256": "e140cf906cae5ef8dbbc50a7cbccef0bb17c7a5c30ac67a1677f6d76c34c2086",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『測量士の逆算』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『午前18問・450点』 『午後は460点以上』、2行目 『午前21問・525点』 『午後は385点以上』、3行目 『午前24問・600点』 『午後は310点以上』、4行目 『午前450点未満』 『不合格』。 この場面の説明（文字にしない）: 測量士は条件が2つあります。午前の点が450点以上で、かつ午前と午後の合計が1400点満点中910点以上です。午前が450点ちょうどなら、午後は460点以上が必要です。午前が600点なら、午後は310点以上で足ります。午前が450点を下回ると、午後がどれだけ良くても不合格です。だから、午前を先に固めます。午前が700点に近いほど、午後で必要な点は下がります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-pass-surveyor.354b86ff.png",
+              "sha256": "354b86ff4c693e0cc587448861c0fdf3353820f8b8776de4ad202f0ce70934f3"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/pass-surveyor-diagram.46ee78dd.png",
+            "sha256": "46ee78ddffbbdef28428179a88bed5800ff28d35762567c0dca5b9334e1176d7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "354b86ff4c693e0cc587448861c0fdf3353820f8b8776de4ad202f0ce70934f3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4行の文字は指示と一致し、18問450点と460点、21問525点と385点、24問600点と310点の対応は合計910点と合う。切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "5864c355e54363f1ecdee1870ad4960ebabd0fbc86d92524dd60b96df24f14f1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格率と合格者数』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『士 令和8年』 『24.2%』、2行目 『士補 令和8年』 『44.4%』、3行目 『士の合格者 R6』 『485人』、4行目 『士の合格者 R7』 『1,487人』、5行目 『士の合格者 R8』 『961人』。 この場面の説明（文字にしない）: 合格率も見ておきます。令和8年は、測量士が24.2パーセント、測量士補が44.4パーセントでした。測量士の合格者数は、令和6年の485人から令和7年は1487人に増え、令和8年は961人でした。年による振れが大きいので、前の年の数字から今年の難しさは読めません。合格基準まで何問足りないかを、過去問で測るほうが確実です。合格率の数字だけで区分を選ばないようにしてください。2つの区分は、合格の条件も問われ方も違います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-rate.92ccfa82.png",
+              "sha256": "92ccfa82e9666c4ffc8c61a2944aa3ea814a55a2d02b758aa135efb1c0dce723"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/rate-diagram.9731cb5d.png",
+            "sha256": "9731cb5d017b31885910f6224ac080df9b646be35b822c389f5c44e979efcf44",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "92ccfa82e9666c4ffc8c61a2944aa3ea814a55a2d02b758aa135efb1c0dce723"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5行の年度・率・人数（24.2%、44.4%、485人、1,487人、961人）が指示と1字ずつ一致し、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "date",
+          "inputSha256": "154953556b3723c30affd057a5470484f0f53d4d5495b73407991a2713606bd5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年の日程』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『願書の受付』 『12月14日〜1月14日』、2行目 『試験日』 『5月16日（日）』、3行目 『士補の発表』 『6月24日』、4行目 『士の発表』 『7月8日』。 この場面の説明（文字にしない）: ここから令和9年の日程です。試験日は5月16日の日曜日です。願書の受付は、令和8年12月14日から令和9年1月14日までです。合格発表は、測量士補が6月24日、測量士が7月8日です。この動画を見た時点で締切を過ぎていた人は、次の年度の受験案内を待つことになります。次の年度の日程は、この動画の制作時点では公表されていません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-date.794bc4ab.png",
+              "sha256": "794bc4abe51a7944ffabcb1608f18c414c603a888997cfdb9762d2d0d52a0938"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/date-diagram.748ec791.png",
+            "sha256": "748ec791c87c299b1215939eb2c99c87ab00ad3a14fb167eee3cbcbf278fd3f7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "794bc4abe51a7944ffabcb1608f18c414c603a888997cfdb9762d2d0d52a0938"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "受付12月14日〜1月14日、試験5月16日（日）、士補6月24日、士7月8日が指示と一致し、時系列の線の順も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "apply",
+          "inputSha256": "69746ed5d525c43481684362fada6e9a761e7e509a75c787ef0d9ef570e9268b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申し込み方法（令和9年）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『士（書面）』 『4,250円』、2行目 『士（電子）』 『4,200円』、3行目 『士補（書面）』 『2,850円』、4行目 『士補（電子）』 『2,800円』、5行目 『書面の締切』 『1月14日の消印まで有効』、6行目 『電子の締切』 『納付まで締切日23:59』。 この場面の説明（文字にしない）: 申し込みは、書面と電子申請の2つです。書面は簡易書留で送り、締切日の消印まで有効です。手数料は収入印紙で、測量士が4250円、測量士補が2850円です。電子申請はe-Govで、それぞれ4200円と2800円です。電子申請は、締切日の23時59分までに、手数料の納付まで終える必要があります。送信だけで終わりにしないでください。願書に不備があると、受付期間内でも受け付けてもらえません。締切の直前ではなく、早めに出してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-apply.e3c3eae5.png",
+              "sha256": "e3c3eae5e346e7ca65a2e7ca3665c74c65f394042bd7e3ffa1a534187576a7c9"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/apply-diagram.d7d22cf4.png",
+            "sha256": "d7d22cf416b2d4bdfab62067a48534590975c1712d3d3d4580dcc937ce2e726f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3c3eae5e346e7ca65a2e7ca3665c74c65f394042bd7e3ffa1a534187576a7c9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと6行の手数料4,250円・4,200円・2,850円・2,800円と締切の文言が指示と一致し、切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "flow",
+          "inputSha256": "afd58b936b84eb4e851af72dd2723619b371c34d219fa919c1ac6a5361d7079f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込後の流れ』。 図に入れる文字: 『4月下旬以降に受験票が届く』 『5月16日に受験する』 『6月・7月に合格発表』 『合格後に登録して名乗る』。 この場面の説明（文字にしない）: 申し込んだ後の流れです。4月下旬以降に受験票が送られ、そこで会場が分かります。試験地は北海道から沖縄県まで14の都道府県に置かれます。会場の都合で、近くの府県に変わる場合もあります。5月に受験し、6月か7月の発表を待ちます。合格したら、登録の手続きをして、初めて測量士や測量士補を名乗れます。合格発表は、国土地理院のウェブサイトにも受験番号が掲載されます。掲載は発表日から1か月間です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-flow.ae502c5b.png",
+              "sha256": "ae502c5b79530d42b12470bdd9f958c679e1acb9e04fd602071e85d035d56b25"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/flow-diagram.ade1f24a.png",
+            "sha256": "ade1f24a1bf73dbfc6065976090b20400e7aada03d18f169eecc313f6532be33",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ae502c5b79530d42b12470bdd9f958c679e1acb9e04fd602071e85d035d56b25"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4段の文字は指示と一致し、受験票、受験、発表、登録の矢印の順は語りどおり。絵に崩れや切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order",
+          "inputSha256": "4c11cda0ccd499b2f3a24f686c4714c1edccfadc73fb6ecf5d466f06ce56274b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勉強の順番』。 図に入れる文字: 『受ける区分と締切を確かめる』 『過去問を1年分解く』 『苦手な分野に時間を配る』 『測量士は午後の記述を練習』。 この場面の説明（文字にしない）: では、勉強の順番です。一番目は、受ける区分と締切の確認。二番目は、過去問を1年分解くこと。三番目は、間違えた分野に学習量を割り当てること。四番目は、測量士なら午後の記述の練習です。区分を先に決めるのは、士補と士で解く問題が違うからです。決めないまま始めると、練習した問題が本番と合わなくなることがあります。また、出願の締切を逃すと、勉強しても受けられません。だから一番目は確認です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-order.d9f2d0ca.png",
+              "sha256": "d9f2d0ca0d6f7c56058850df60cf9d0ba6da66879c1aff00650dcf693800a5ca"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/order-diagram.f11ff41d.png",
+            "sha256": "f11ff41da79e01c76cecb922dc21f1fb4f1a9ec692118879e4cd9bcbccd4ee53",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d9f2d0ca0d6f7c56058850df60cf9d0ba6da66879c1aff00650dcf693800a5ca"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4段の文字は指示と一致し、矢印の順は語りの一番目から四番目と合う。絵に崩れや切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-past",
+          "inputSha256": "a994ad2134fbbbe945a1c5f5cfc4ac610a6e52b80cfcb5fd9213d6ed62503b42",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『過去問から始める理由』。 図に入れる文字: 『問われ方が分かる』 『自分の現在地が分かる』 『取り逃がしの多い分野から学ぶ』。 この場面の説明（文字にしない）: なぜ過去問を先にするのでしょうか。何がどの深さで問われるかと、自分の現在地が同時に分かるからです。国土地理院は、過去5か年分の問題と解答例を公開しています。分野ごとに、出題数に不正解の割合をかけると、取り逃がしている問題数が見えます。多い所から時間を配ります。解いた年の問題は、後で時間を計る練習にも使えます。公開される年度は古いものから外れるので、早めに手元に用意しておくと安心です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-why-past.93fe36ed.png",
+              "sha256": "93fe36eda69fb81f8ae67653eeb547d19abea2f0d68907273cca2b92fd295ad5"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/why-past-diagram.31a8aa76.png",
+            "sha256": "31a8aa76c2b1c5c7a6270b40425b0ec693e4d4081329781e36e1ab4bdcc647aa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "93fe36eda69fb81f8ae67653eeb547d19abea2f0d68907273cca2b92fd295ad5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文は指示と一致。2つの分かることから分野の配分へまとめる矢印と棒の図は語りと合い、余計な数字や切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "calc",
+          "inputSha256": "750e539116b4c0c1064dd36ef20880b6ee3e9c40f1ae0937f8ef4236fa9d2145",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『縮尺の計算（例）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『縮尺』 『1/2,500』、2行目 『図上の長さ』 『32mm』、3行目 『かけ算』 『32mm×2,500＝80,000mm』、4行目 『単位を直す』 『80m』、5行目 『解き直し』 『翌日と1週間後』。 この場面の説明（文字にしない）: 測量の勉強で見落としやすいのは、単位です。たとえば縮尺2500分の1の図で32ミリメートルなら、実際は80000ミリメートル、つまり80メートルです。この単位の直しを忘れると、答えが大きくずれます。測量士補は電卓が使えないので、紙の上で式と単位を書く習慣を早めにつけます。間違えた問題は、翌日と1週間後に解き直し、理由を一行で残します。同じ間違いが続くなら、その分野に時間を戻します。水準測量なら、点の並びを図にしてから式を立てると、符号の取り違えに気づきやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-calc.cd7f043b.png",
+              "sha256": "cd7f043b66aa2d2b23a5dadaa5c88b0379ab86e9d6ec1f791586dfb28862ce23"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/calc-diagram.02a5ba84.png",
+            "sha256": "02a5ba84f3d57c4268bf64f2a81dc32bb4bdf5b741c3b918c282a4f50d1baa1b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cd7f043b66aa2d2b23a5dadaa5c88b0379ab86e9d6ec1f791586dfb28862ce23"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "5行の文字は指示と一致し、32mm×2,500＝80,000mm＝80mの計算も正しい。切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "afternoon",
+          "inputSha256": "8900f80e149966dce2a84277a24a37bce3418753452c068eee77e9fd5acc089a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『午後記述の準備』。 図に入れる文字: 『午前18問以上を先に固める』 『必須の短い記述を書いてみる』 『選ぶ2題の途中式を残す』。 この場面の説明（文字にしない）: 測量士を受ける人は、午後の準備を午前の後に置きます。午前で18問以上を安定して取ることが先だからです。取れるようになったら、必須問題の短い記述と、選ぶ2題の途中式を練習します。公開されるのは解答例で、途中の式や採点の基準は公開されません。原因と対策を問われたら、解答欄を分けて両方を書くなど、自分で点検する練習が役立ちます。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 18.0）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-afternoon.be565509.png",
+              "sha256": "be5655094a007b777bf9e8764bc89cb0d1537c983de7b8b8e696e886f5792e2d"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/afternoon-diagram.b1da51be.png",
+            "sha256": "b1da51beca498bf9255943518240e3dae1686e9507dd04b2a556c5670ade2dd6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "be5655094a007b777bf9e8764bc89cb0d1537c983de7b8b8e696e886f5792e2d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文は指示と一致し、午前を固めてから記述2種の練習へ進む矢印は語りと合う。切れや崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "ac8ddcf8bfd39be34f9d877d21ae21af8e291b24b18c8406855c6d773366d8e9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 図に入れる文字: 『受験資格の制限なし』 『士補18問以上・士は2つの条件』 『試験は5月16日』 『区分を決めて過去問から』。 この場面の説明（文字にしない）: まとめます。受験資格の制限はありません。測量士補は択一28問で18問以上、測量士は午前450点以上かつ合計910点以上です。令和9年は5月16日が試験で、願書の締切は1月14日です。勉強は、区分の確認、過去問、苦手の配分、そして午後の順です。迷ったら、受けたい区分の過去問を1問解いてみてください。解いた結果から、次の1週間で取り組む分野を1つ決めれば、勉強は始まります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-summary.c8ddaffc.png",
+              "sha256": "c8ddaffcf42ae06316ffe9b4b69eb921bef3a3df69941f8d23fdac83825e55f9"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/summary-diagram.2ec524b9.png",
+            "sha256": "2ec524b9d8584ac9b165d12bb3f64519d64ab8f9f29a33e02dc8fac4cfc67eb0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c8ddaffcf42ae06316ffe9b4b69eb921bef3a3df69941f8d23fdac83825e55f9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4つの文は指示と一致し、門・2条件・暦・本の絵は各項目と合う。見出しは上端に近い（約12px）が切れていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "f143acadb805c66774bd2f9c749deb0daece31919016297585196c7e758197bb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #1F5F8B と濃色 #164566の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄の試験概要の記事を読む』 『国土地理院の受験案内を確かめる』。 この場面の説明（文字にしない）: 次に見るものです。2つの資格の違い、日程、手数料、合格基準、年度別の過去問への入口は、概要欄の測量士と測量士補の試験概要の記事にまとめています。申し込む前に、国土地理院の受験案内も確かめてください。あわせて、今日のうちに過去問の1年分を開いて、最初の1問を解いてみてください。解けなくても、何を知らないかが分かれば十分な一歩です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/factory/raw-cta.231893e1.png",
+              "sha256": "231893e1f3390e2033bac33a2d6f2dac79d9cb81197c2e99bff64afc70eb2213"
+            },
+            "generatedAt": "2026-12-29T02:13:04.422Z"
+          },
+          "output": {
+            "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/cta-diagram.e668c977.png",
+            "sha256": "e668c977df48bb78ce82435e167bff11443f9e6ea9b7228e3d9cb6cb1f23e5ad",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "231893e1f3390e2033bac33a2d6f2dac79d9cb81197c2e99bff64afc70eb2213"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:13:04.422Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し次の行動と2つの文は指示と一致し、本と受験案内の確認の絵に矢印や余計な文字は無く、切れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

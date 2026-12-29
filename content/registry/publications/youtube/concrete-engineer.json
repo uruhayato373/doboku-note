@@ -233,7 +233,7 @@
       "work": "ce-haigou-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/scene-001",
@@ -329,7 +329,59 @@
         "video": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform",
+      "publishAt": "2027-01-02T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:54.357Z",
+          "digest": "7f90fcff025b68c3fa8ef2d89d113de6d521320c8cb24bc32079a7c2d74a2e7f"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:54.357Z",
+        "contentSha256": "192e11a3420e3f0994d7762ed826793b53f5b524a5476f055b3e57eec783c2fd"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:42:24.830Z",
+        "uploaded": "2026-12-29T03:05:26.841Z",
+        "scheduled": "2026-12-29T03:05:36.897Z"
+      },
+      "delivery": {
+        "inputSha256": "056876415acd21fc0892d3072de61380537a382b1b3389dccd86ceb8f4b2e8a4",
+        "marker": "dn-single-55758ee70e4fd98f71205df7c0f0730ed040f02f",
+        "uploadRequestedAt": "2026-12-29T03:03:28.721Z",
+        "videoId": "xRDo7YtbZ5w",
+        "processedAt": "2026-12-29T03:05:26.183Z",
+        "thumbnailRequestedAt": "2026-12-29T03:05:27.101Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/default.jpg?sqp=CNzGzNkG&rs=AOn4CLAgKdWaGB7HPMdIQyuNgd6Q6NFXYA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/mqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLB_1Lxff6vNhnntnkjMm5Peen16AA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/hqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLCoRESkXyqjJzOiuK__7uskMMOKAA",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/sddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLAcV5tRN9dOgNdVv61qOtvnnUQS1g",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/maxresdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLBMslyZfsO5Ku-PJJsI1wAUyxKjwg",
+          "https://i9.ytimg.com/vi/xRDo7YtbZ5w/fhddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLBa8uLMQ97ERlFCQrct74eIpZTtgA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:05:30.780Z",
+        "scheduleRequestedAt": "2026-12-29T03:05:32.799Z",
+        "scheduleAt": "2027-01-02T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:05:36.897Z"
+      },
+      "platform": {
+        "id": "xRDo7YtbZ5w",
+        "url": "https://www.youtube.com/watch?v=xRDo7YtbZ5w",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:05:30.780Z"
+      }
     },
     {
       "id": "concrete-engineer/ce-kiso-ippon/youtube.longform",
@@ -546,11 +598,61 @@
       }
     },
     {
+      "id": "concrete-engineer/ce-shiken-zentaizou/youtube.longform",
+      "work": "ce-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "rendered",
+      "media": {
+        "cover": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-08T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:46:45.628Z",
+          "digest": "9f7cb24e72c931005d3a36827d56fa76db59f8ebc4bce33ce38eeb8a40d59b99"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:46:45.628Z",
+        "contentSha256": "12cf2fcb6c6b3978fbe474c525283c7e1584f61607aa0b24eb877f42229422e0"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:13:40.065Z"
+      }
+    },
+    {
       "id": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform",
       "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/scene-001",
@@ -646,7 +748,59 @@
         "video": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform",
+      "publishAt": "2026-12-31T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:49.630Z",
+          "digest": "e5b7ef81d5e4844a2e3bd64f09d0ff5d2e99db36fa854bc21ecea4e9d42683e7"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:49.630Z",
+        "contentSha256": "633ececc846c5ac4d0bd7d010fa092deeffb67a7af1c38841b5a26d72da6eaef"
+      },
+      "times": {
+        "rendered": "2026-12-29T02:41:03.535Z",
+        "uploaded": "2026-12-29T02:47:16.415Z",
+        "scheduled": "2026-12-29T02:47:27.930Z"
+      },
+      "delivery": {
+        "inputSha256": "eb386d0615eb1370d2fbff6a8daa0cb6a9f9c6f21b49152a3fff536f7fe4d33c",
+        "marker": "dn-single-b0c862535c4673a2e91b758f451d09214ba244ff",
+        "uploadRequestedAt": "2026-12-29T02:45:37.037Z",
+        "videoId": "eOPntRPU088",
+        "processedAt": "2026-12-29T02:47:15.546Z",
+        "thumbnailRequestedAt": "2026-12-29T02:47:16.777Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/eOPntRPU088/default.jpg?sqp=CKy9zNkG&rs=AOn4CLAflMKf5kxhlF28tKw74d1_qfwFDQ",
+          "https://i9.ytimg.com/vi/eOPntRPU088/mqdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDuEMulI_lJEOOshEBNSzg6_qNRUw",
+          "https://i9.ytimg.com/vi/eOPntRPU088/hqdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLAab2MsD4mHB6A6Jd9CDaig9I7UJQ",
+          "https://i9.ytimg.com/vi/eOPntRPU088/sddefault.jpg?sqp=CKy9zNkG&rs=AOn4CLARoPUSHN-Hhs8KvYoz74R0TOj0Cg",
+          "https://i9.ytimg.com/vi/eOPntRPU088/maxresdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDImVu3RmgH1lcPGe-aRaU2mMPqbg",
+          "https://i9.ytimg.com/vi/eOPntRPU088/fhddefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDe5PoRFCmUwUR4Q-afqQ7FFeu2Iw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:47:21.729Z",
+        "scheduleRequestedAt": "2026-12-29T02:47:23.897Z",
+        "scheduleAt": "2026-12-31T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:47:27.930Z"
+      },
+      "platform": {
+        "id": "eOPntRPU088",
+        "url": "https://www.youtube.com/watch?v=eOPntRPU088",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:47:21.729Z"
+      }
     }
   ]
 }

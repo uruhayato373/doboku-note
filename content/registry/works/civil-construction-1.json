@@ -196,11 +196,11 @@
       "definition": "content/sns/video-packs/civil-construction-1/c1-kouzou-suiri-kiso",
       "format": "compilation",
       "qa": {
-        "avg": 2.33,
+        "avg": 2.5,
         "blocks": 0,
-        "at": "2026-12-28",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "a73ac2f3228250723d8e8b5807e0bb1bd6252f6158e15d8b8f17f43a59e0635b"
+        "inputSha256": "ace88d601d47a45e9be1ab5342b25d9be0c989eda00f77fef27bff1edd31ea3e"
       }
     },
     {
@@ -250,11 +250,11 @@
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-next-pe-construction",
       "qa": {
-        "avg": 2.67,
+        "avg": 2.33,
         "blocks": 0,
-        "at": "2026-11-23",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "10c2275234527dd4d72a4e32e928dd20fdf146c3d2f5723f256c170bab5d6a36"
+        "inputSha256": "c2f377935f47e723598e3551729f3d70898f755d9e94ca09f08d0e4b508a0d51"
       }
     },
     {
@@ -279,6 +279,18 @@
         "at": "2026-12-26",
         "by": "Claude Code video-content-qa",
         "inputSha256": "342130b82434f6c31ce053fe7bf41dfb63a3f0aa2d0f9be8575a0ce6e63bd765"
+      }
+    },
+    {
+      "id": "c1-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "5bf47091454b0dfc897b9d9ce94cf4438261bfc7a7683d3dad14421312e4b4d9"
       }
     },
     {

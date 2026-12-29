@@ -27,6 +27,18 @@
       }
     },
     {
+      "id": "rccm-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/rccm/rccm-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "4c7d5092f65bcf609557ead3fbac77290fd96df3faf923b5b27826d97840022d"
+      }
+    },
+    {
       "id": "rccm10",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/104-rccm-2026-10",

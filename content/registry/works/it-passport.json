@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "it-passport",
+  "works": [
+    {
+      "id": "ip-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/it-passport/ip-shiken-zentaizou",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "9d455064a74d19a1c8dea4ceee43d024323b24c2387ef5be038e79c38daca4bc"
+      }
+    }
+  ]
+}

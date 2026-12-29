@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "packId": "fe-shiken-zentaizou",
+  "exam": "fundamental-information-engineer",
+  "title": "試験の全体像｜受験資格から勉強の順番まで",
+  "audience": "基本情報技術者を受けようと考え始め、科目Aと科目Bの違いと勉強の始め方が分からない人",
+  "pain": "科目Aと科目Bの違いと、何から勉強するかが分からない",
+  "promise": "受ける時期、受験の条件、科目Aと科目B、合否の決まり方、申込の流れ、勉強の順番と次に見るものが分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/fundamental-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/fundamental-information-engineer/guide-kamoku-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/fundamental-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/dbu78f00000061ay-att/shiken_youkou_ver2_1_0.pdf",
+      "title": "情報処理技術者試験・情報処理安全確保支援士試験 試験要綱 Ver.2.1.0（2027年度の試験制度から適用・IPA）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
+      "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について（IPA 2026-12-22）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/syllabus/dbu78f0000005u03-att/youkou_ver1_5_7.pdf",
+      "title": "試験要綱 Ver.1.5.7（2026年度までの試験制度・IPA）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html",
+      "title": "CBT方式で実施する3試験の2027年1月以降の実施予定について（IPA・2026-12-23更新）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/news/2026/shiken_20261224-2.html",
+      "title": "ITパスポート試験ほか3試験の申込受付サイトの開設について（IPA 2026-12-24）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/mousikomi/schedule.html",
+      "title": "スケジュール、手数料など（IPA）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/mousikomi/cbt_sg_fe.html",
+      "title": "情報セキュリティマネジメント試験・基本情報技術者試験の受験申込み（IPA）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/reports/toukei_fe.html",
+      "title": "基本情報技術者試験 統計情報（IPA。数値は config/exam-stats.json で 2026-12-11 に照合済み）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/about/menjo-fe.html",
+      "title": "科目A試験免除制度 基本情報技術者試験（IPA）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.ipa.go.jp/shiken/about/gmcbt800000077l9-att/summary_fe_menjo.pdf",
+      "title": "基本情報技術者試験の科目A試験免除制度のご案内（IPA）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/fundamental-information-engineer/guide-overview/article.mdx",
+    "campaign": "fe-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

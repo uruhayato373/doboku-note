@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "packId": "pwk-shiken-zentaizou",
+  "exam": "pipe-work-1",
+  "title": "管工事施工管理技士 試験の全体像｜1級・2級の受検資格と勉強の順番",
+  "audience": "1級か2級の管工事施工管理を受けようと考え始めた人",
+  "pain": "1級と2級のどちらから受けるか、第一次と第二次の中身が分からない",
+  "promise": "受検資格、試験の中身、合否、日程、勉強の順番が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pipe-work/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pipe-work/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pipe-work/guide-sekou-kijutsu/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/exam/kankouji-1/",
+      "title": "全国建設研修センター 1級管工事施工管理技術検定（令和9年度の日程・受検資格・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/exam/kankouji-2/",
+      "title": "全国建設研修センター 2級管工事施工管理技術検定（令和9年度の日程・受検資格・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mlit.go.jp/tochi_fudousan_kensetsugyo/const/content/001984499.pdf",
+      "title": "国土交通省 令和8年度技術検定の合格基準について"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/info/datasheets20260304_1.pdf",
+      "title": "令和7年度 1級管工事 第二次検定の合格発表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/info/datasheets20260304_2.pdf",
+      "title": "令和7年度 2級管工事 第二次検定の合格発表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/info/datasheets20260105.pdf",
+      "title": "令和7年度 2級管工事 第一次検定の合格発表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/themes/tebiki_1k01_08_new.pdf",
+      "title": "令和8年度 1級管工事 新受検資格の受検の手引（試験の内容・合格基準）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mlit.go.jp/totikensangyo/const/content/001499463.pdf",
+      "title": "公共工事標準請負契約約款（第10条 現場代理人及び主任技術者等）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jctc.jp/kentei/themes/tebiki_2k04_08_new.pdf",
+      "title": "令和8年度 2級管工事 第二次検定 新受検資格の受検の手引（検定基準）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pipe-work/guide-overview/article.mdx",
+    "campaign": "pwk-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 10,
+    "titleCandidates": [
+      "管工事施工管理技士 試験の全体像｜1級・2級の受検資格と勉強の順番",
+      "1級と2級どちらから？管工事施工管理の受検資格と第一次・第二次の違い"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと範囲",
+        "body": "2段階の検定と級の選び方"
+      },
+      {
+        "at": "2:03",
+        "title": "受検資格",
+        "body": "第一次の年齢、第二次の実務経験、旧受検資格"
+      },
+      {
+        "at": "4:01",
+        "title": "中身と合否",
+        "body": "検定科目、第二次の構成、合格基準、合格率"
+      },
+      {
+        "at": "6:14",
+        "title": "日程と申込",
+        "body": "令和9年度の日程と手数料、流れ"
+      },
+      {
+        "at": "8:07",
+        "title": "勉強の順番",
+        "body": "確認、過去問、工程と法規、施工記述"
+      }
+    ],
+    "free": [
+      "制度・日程・勉強の順番"
+    ],
+    "paid": [
+      "施工記述の模範解答",
+      "演習セット"
+    ]
+  }
+}

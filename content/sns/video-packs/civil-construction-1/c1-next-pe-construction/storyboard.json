@@ -38,7 +38,7 @@
       "sceneId": "stance",
       "start": 28,
       "end": 42,
-      "narration": "見方を先に言います。語るのは、サイトの記事の整理を動画向けに組み直した内容です。受験や合格の実績は語りません。合格も保証せず、数字は記事にある値だけを使います。",
+      "narration": "見方を先に言います。語るのは、サイトの記事の整理を動画向けに組み直した内容です。受験や合格の実績は語りません。合格も保証せず、数字は記事と公式の公表値だけを使います。",
       "caption": "この動画の見方",
       "visual": {
         "kind": "compare",
@@ -54,7 +54,7 @@
           {
             "label": "数字",
             "ng": "推測で出す",
-            "ok": "記事の値だけ"
+            "ok": "記事と公式の値"
           },
           {
             "label": "合格",
@@ -625,13 +625,13 @@
       "sceneId": "time-title",
       "start": 383,
       "end": 396,
-      "narration": "ここからは、受ける前に確かめたい、点と時間の数字です。数字は、サイトの記事にある値だけを使います。受験する年度の公式資料で、必ず確かめてください。",
+      "narration": "ここからは、受ける前に確かめたい、点と時間の数字です。数字は、サイトの記事と公式の公表値を使います。受験する年度の公式資料で、必ず確かめてください。",
       "caption": "点の取り方と時間",
       "visual": {
         "kind": "points",
         "heading": "数字の見方",
         "items": [
-          "サイトの記事にある値",
+          "記事と公式の公表値",
           "年度は公式資料で確認",
           "推測の数字は使わない"
         ]
@@ -733,12 +733,12 @@
       "sceneId": "rate",
       "start": 438,
       "end": 455,
-      "narration": "合格率も見ます。1級の第二次検定は、令和3年度から7年度で、28.7%から41.2%の間です。技術士の建設部門は、記事によると10%台が多く、年度の正確な数字は日本技術士会の統計で確かめます。",
+      "narration": "合格率も見ます。1級の第二次検定は、令和3年度から7年度で、28.7%から41.2%の間です。技術士の建設部門は、日本技術士会の統計で、令和7年度の最終合格率が9.3%でした。受験者のうち、口頭試験まで通った人の割合です。",
       "caption": "合格率は別の試験の数字",
       "visual": {
         "kind": "sheet",
         "heading": "合格率の目安",
-        "sheetTitle": "記事の値",
+        "sheetTitle": "公表値",
         "rows": [
           {
             "label": "1級 第二次",
@@ -747,17 +747,17 @@
           },
           {
             "label": "技術士 建設部門",
-            "value": "10%台が多い",
+            "value": "9.3%（R7・最終）",
             "state": "focus"
           },
           {
-            "label": "年度の数字",
-            "value": "日本技術士会で確認",
+            "label": "出どころ",
+            "value": "技術士は日本技術士会",
             "state": "todo"
           }
         ]
       },
-      "sourceRef": "content/site/civil-construction-1/guide-vs-pe/article.mdx"
+      "sourceRef": "content/site/pe-construction/nanido-goukakuritsu/article.mdx"
     },
     {
       "sceneId": "not-ranking",
@@ -810,18 +810,18 @@
       "sceneId": "eligible",
       "start": 487,
       "end": 505,
-      "narration": "受験資格も確かめます。技術士の第二次試験は、第一次試験の合格などに加えて、所定の実務経験が必要です。目安は一般に、第一次合格後の4年から7年程度。要件は変わるので、日本技術士会の最新情報を見てください。",
+      "narration": "受験資格も確かめます。建設部門の第二次試験は、第一次試験の合格などが前提です。実務経験は、技術士補の補助や監督者の指導の下なら4年を超える期間、そうでなければ通算7年を超える期間が基本です。大学院の期間で変わる場合もあります。日本技術士会の最新情報を見てください。",
       "caption": "受験資格は年度と経歴で変わる",
       "visual": {
         "kind": "points",
         "heading": "受験資格の確認",
         "items": [
           "第一次合格などが前提",
-          "所定の実務経験が必要",
-          "要件は公式で確認"
+          "指導の下なら4年超",
+          "それ以外は通算7年超"
         ]
       },
-      "sourceRef": "content/site/civil-construction-1/guide-vs-pe/article.mdx"
+      "sourceRef": "content/site/pe-construction/public-servant-merit/article.mdx"
     },
     {
       "sceneId": "sum",
@@ -876,7 +876,7 @@
       "sceneId": "check1",
       "start": 531,
       "end": 544,
-      "narration": "一つ目。過去問の設問を一つ選び、小問に分けて、見出しを立ててみます。サイトでは、建設部門の過去問を、令和元年度から令和7年度まで無料で公開しています。",
+      "narration": "一つ目。過去問の設問を一つ選び、小問に分けて、見出しを立ててみます。サイトでは、建設部門の過去問を、令和元年度から令和8年度まで無料で公開しています。",
       "caption": "確認1　設問を問いに分ける",
       "visual": {
         "kind": "points",
@@ -917,13 +917,22 @@
       "narration": "三つ目。1枚を約20分で書いてみて、時間と字数を計ります。字数は上限の9割前後を目安にします。書き切れるかどうかは、書いてみないと分かりません。",
       "caption": "確認3　一枚を計って書く",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "確認3",
-        "items": [
-          "1枚を約20分で書く",
-          "字数は上限の9割前後",
-          "時間と字数を計る"
-        ]
+        "sheetTitle": "1枚を計って書く",
+        "rows": [
+          {
+            "label": "時間",
+            "value": "約20分"
+          },
+          {
+            "label": "字数",
+            "value": "上限の9割前後"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
     },
@@ -931,7 +940,7 @@
       "sceneId": "official",
       "start": 570,
       "end": 583,
-      "narration": "試験の日程、受験資格の要件、配点は、年度で変わることがあります。この動画の数字は記事の値で、受験する年度の公式の案内で、必ず確かめてください。",
+      "narration": "試験の日程、受験資格の要件、配点は、年度で変わることがあります。この動画の数字は記事と公式の公表値で、受験する年度の公式の案内で、必ず確かめてください。",
       "caption": "年度の条件は公式で確認",
       "visual": {
         "kind": "points",
@@ -1027,5 +1036,12 @@
       },
       "sourceRef": "content/site/civil-construction-1/guide-vs-pe/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
+    "layout": "diagram-led"
+  }
 }

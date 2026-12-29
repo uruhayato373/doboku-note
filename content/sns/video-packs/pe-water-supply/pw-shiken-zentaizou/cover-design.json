@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-water-supply",
+      "headline": [
+        "技術士上下水道",
+        "試験の全体像",
+        "受ける前に"
+      ],
+      "accentLine": 1,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-water-supply/pw-shiken-zentaizou/work/cover-pop.00233097.png",
+        "sha256": "00233097b0101a8efe82d26dc7a610a4980f07f666c02fd84050b237e51dc708",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "197f665de58b5646db7841135f6e26e9c5f9abc8f7f2dad969c5f56edd566972"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "administrative-scrivener",
+      "headline": [
+        "行政書士",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "配点と足切りと勉強の順番",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "試験合格者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/administrative-scrivener/gs-shiken-zentaizou/work/cover-pop.c1706853.png",
+        "sha256": "c17068533f0a9248cb0011752594496353934a209d3cd29fce5b828f5bf681d6",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "434de4d661b7d30f067e4af5d7faa055e17e156d00cfab5c509ebd61d7e0193d"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "pipe-work-1",
+  "works": [
+    {
+      "id": "pwk-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pipe-work-1/pwk-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "fecc2c0441b425bf813fd6d284cc05de3b1df865e30568a1ebb10ecc9b6a5140"
+      }
+    }
+  ]
+}

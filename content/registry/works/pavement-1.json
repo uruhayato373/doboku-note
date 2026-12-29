@@ -7,6 +7,18 @@
       "kind": "x-thread",
       "definition": "content/sns/x/draft/130-pavement-1-applied-2027",
       "legacyKey": "130-pavement-1-applied-2027"
+    },
+    {
+      "id": "pv-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pavement-1/pv-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "b2745fe36711eee8c0f83dfa6fca07571ecc71a56d478b279b91e7d5934a851c"
+      }
     }
   ]
 }

@@ -22,9 +22,9 @@
       "qa": {
         "avg": 2.67,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "9c8c638e219e12f2d786df82229fbbb75fc953eda5a22845b893ab12106f3ec0"
+        "inputSha256": "88cb551eaccf2453272fccf2bf9aabb50cbcfb4596fc09b29d3b0b02ede56513"
       }
     },
     {
@@ -41,6 +41,18 @@
       }
     },
     {
+      "id": "ce-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "4f9c4f2ba60880514e14be8840109e8053b9462fb6ce80ac4eda159e8510ee86"
+      }
+    },
+    {
       "id": "ce-uchikomi-zenjitsu-dakkei",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei",
@@ -48,9 +60,9 @@
       "qa": {
         "avg": 2.17,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "8e03a21ddda24ee883841b1e11007522b0ad4f77a7e0bf00a8d4dd53a8862d01"
+        "inputSha256": "625060cb0d5d91edc0e7b682285dd6ac1534fd79ce2a3e87e26b6d176886d2c0"
       }
     },
     {

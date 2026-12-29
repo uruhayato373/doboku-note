@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "rccm",
+      "headline": [
+        "RCCM",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/rccm/rccm-shiken-zentaizou/work/cover-pop.0045b4ed.png",
+        "sha256": "0045b4edb957be4d650ca1152daf2e67f33f0ac1aa1bfb8f8beee44f9b7f1498",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "9151c3c4d749ade316a8bd161d8b0fa29fc3aead6d420f77a8dffe751a210b5b"
+      }
+    }
+  }
+}

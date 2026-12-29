@@ -28,6 +28,18 @@
       "legacyKey": "132-cem-restart-2027"
     },
     {
+      "id": "cem-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cem-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "b17dab740cdf322ea9e6f59aa0536ebf21d2ef9b3db6a04f92eb17dc1bdd5c7d"
+      }
+    },
+    {
       "id": "cem-takuitsu-18nen",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-comprehensive-management/cem-takuitsu-18nen",
@@ -35,9 +47,9 @@
       "qa": {
         "avg": 2.5,
         "blocks": 0,
-        "at": "2026-12-27",
+        "at": "2026-12-29",
         "by": "Claude Code video-content-qa",
-        "inputSha256": "4badad6eefa45e1e2f0ee5cb13f00d942c88853bcf686fd54fc81aedc929e745"
+        "inputSha256": "159dde2c348fff1dced29242a2db262ef0e46c741e43d370858bdfd770589a41"
       }
     },
     {

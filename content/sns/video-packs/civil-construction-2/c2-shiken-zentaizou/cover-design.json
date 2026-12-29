@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-2",
+      "headline": [
+        "2級土木",
+        "受検の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受検資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/cover-pop.b3cd6ec9.png",
+        "sha256": "b3cd6ec9f5aee5de65cb6d4507139920fee4f3942a36a1e23ebfc079e06604d6",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "1902c669797b01b6c1a2805fe3226a228e14f22a6b2251dfd61dce4302ade233"
+      }
+    }
+  }
+}

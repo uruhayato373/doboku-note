@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "exam": "pe-fisheries",
+  "works": [
+    {
+      "id": "pf-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-fisheries/pf-shiken-zentaizou",
+      "qa": {
+        "avg": 2.33,
+        "blocks": 0,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "25addd89bfddba4a7e5e387bf28689dd48722174946632bed1a03ca468edfee7"
+      }
+    }
+  ]
+}

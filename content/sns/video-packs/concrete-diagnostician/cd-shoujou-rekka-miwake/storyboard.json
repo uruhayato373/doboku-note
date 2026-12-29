@@ -99,7 +99,7 @@
           },
           {
             "label": "コンクリート自体",
-            "value": "反応・凍結・侵食"
+            "value": "反応・凍害・侵食"
           },
           {
             "label": "繰返し荷重",
@@ -1988,8 +1988,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261227",
-    "coverRevision": "cover-pop-20261227",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
     "layout": "diagram-led"
   }
 }

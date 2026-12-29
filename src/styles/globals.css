@@ -1003,6 +1003,7 @@
     --exam-pe-water-supply: #0e6e8c; /* 上下水道部門＝シアン（note-cover-tokens.json exams.pe-water-supply.base と同一） */
     --exam-pe-fisheries: #0f6e5f;    /* 水産部門＝海の緑（note-cover-tokens.json exams.pe-fisheries.base と同一） */
     --exam-pipe-work: #1d6a7a;       /* 管工事＝配管の青緑（note カバーの管工事色と同一） */
+    --exam-building-construction: #9a6b1e; /* 建築＝ブロンズ（note-cover-tokens.json exams.building-construction.base と同一） */
     --exam-it-passport: #9a6b1e;     /* ITパスポート＝ブロンズ（note 商品が無いので note-cover-tokens.json exams.common.base を共有） */
     --exam-fundamental-information-engineer: #2f6f8f; /* 基本情報技術者＝スチールブルー */
     --exam-applied-information-engineer: #5b4b9a;     /* 応用情報技術者＝インディゴ */
@@ -1156,6 +1157,7 @@
     --exam-pe-water-supply: #5bb5d1;
     --exam-pe-fisheries: #5cbfae;
     --exam-pipe-work: #5fb3c4;
+    --exam-building-construction: #c99a4e;
     --exam-it-passport: #c99a4e;
     --exam-fundamental-information-engineer: #6fb3d1;
     --exam-applied-information-engineer: #9d8fdc;

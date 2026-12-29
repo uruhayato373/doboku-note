@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "fundamental-information-engineer",
+  "publications": [
+    {
+      "id": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform",
+      "work": "fe-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "rendered",
+      "media": {
+        "cover": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-019",
+        "video": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/fundamental-information-engineer/fe-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-13T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T02:35:26.883Z",
+          "digest": "bbd4aff8b3e1233cedf992021f0dd3a791f7a0a0ce8649fc95fcb792d2451d66"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T02:35:26.883Z",
+        "contentSha256": "e2f9ce8fdd427aaa27c9b6694d444b608eaba0a7b4cbad5d436ad9d343eb6797"
+      },
+      "times": {
+        "rendered": "2026-12-29T03:14:50.924Z"
+      }
+    }
+  ]
+}
