@@ -420,7 +420,7 @@
       "work": "pe1-kiso-keisan-matome",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/cover",
         "scene-001": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/scene-001",
@@ -561,7 +561,42 @@
         "contentSha256": "76e2ee3bb378f89d0b866bf9d0635ff08b89207e0b77619506b9efc9e26b531e"
       },
       "times": {
-        "rendered": "2026-12-29T03:13:17.772Z"
+        "rendered": "2026-12-29T03:13:17.772Z",
+        "uploaded": "2026-12-29T03:28:55.490Z",
+        "scheduled": "2026-12-29T03:29:04.584Z"
+      },
+      "delivery": {
+        "inputSha256": "db2367f13134bbc0bc12e6f767fdf635b11625c857c4fd77969267a93817dd2b",
+        "marker": "dn-single-78adc91f4fb38d4784bd92c2ff68557ec7e02abb",
+        "uploadRequestedAt": "2026-12-29T03:26:57.658Z",
+        "videoId": "GSJmAf3sTAs",
+        "processedAt": "2026-12-29T03:28:54.678Z",
+        "thumbnailRequestedAt": "2026-12-29T03:28:55.761Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/default.jpg?sqp=CIzQzNkG&rs=AOn4CLA0m8ZaHtVWyhg54XcxeQQ1rLbbBQ",
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/mqdefault.jpg?sqp=CIzQzNkG&rs=AOn4CLDd8pYeDo9qKY-BFw34WJhlTjBP6g",
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/hqdefault.jpg?sqp=CIzQzNkG&rs=AOn4CLBPP9QwgYfhx6d48RLlRWtIQJWXoQ",
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/sddefault.jpg?sqp=CIzQzNkG&rs=AOn4CLA-tJ4Vkll7UCzq-Uzu_9zd6p1LuQ",
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/maxresdefault.jpg?sqp=CIzQzNkG&rs=AOn4CLBVQPC7MGB4MMwRa4bT6O0OcGzT6w",
+          "https://i9.ytimg.com/vi/GSJmAf3sTAs/fhddefault.jpg?sqp=CIzQzNkG&rs=AOn4CLChmtcCGzeq73wlTYDSSj0b-cWOZQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:28:59.195Z",
+        "scheduleRequestedAt": "2026-12-29T03:29:00.916Z",
+        "scheduleAt": "2027-01-07T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:29:04.584Z"
+      },
+      "platform": {
+        "id": "GSJmAf3sTAs",
+        "url": "https://www.youtube.com/watch?v=GSJmAf3sTAs",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-first-stage/pe1-kiso-keisan-matome/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:28:59.195Z"
       }
     },
     {
