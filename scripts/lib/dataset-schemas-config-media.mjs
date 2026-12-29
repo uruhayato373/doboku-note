@@ -435,6 +435,7 @@ export const ConfigStandardsStructure = z
                     item: z.number().int().positive().optional().describe('冊子の項目番号（編の項目に付ける・editionCanonical の item と結ぶ）'),
                     plainArticles: z.literal(true).optional().describe('その章では要綱の第N を条の見出しにしない'),
                     keepLine: z.literal(true).optional().describe('章を始めた行を除かず本文の 1 行目に残す（図の題名が章の境目にあるとき）'),
+                    keepTitleRows: z.literal(true).optional().describe('折り返した題名の続きの行を除かない（組み直した表がその行を含むとき）'),
                     front: z.literal(true).optional().describe('次の項目までを中扉・目次として章に入れない'),
                     title: z.string().min(1).optional().describe('表示する題名（原本の誤読・折り返しを正す）'),
                     bookTitle: z.string().min(1).optional().describe('編兼章の項目の編の名前'),

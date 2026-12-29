@@ -857,6 +857,7 @@ const toHalfWidth = (text) => text.replace(/[０-９]/g, (c) => String.fromCharC
  *   { "page": 66, "match": "…について", "book": true, "chapter": true } … 編と、その題名の章を同時に始める
  *   { …, "plainArticles": true }                       … その章では要綱の `第N` を条の見出しにしない（見直し内容の抜き書きなど）
  *   { …, "keepLine": true }                             … 章を始めた行を除かず本文の 1 行目に残す（章の題名は title で別に持つ。図の題名が章の境目にあるとき）
+ *   { …, "keepTitleRows": true }                      … 折り返した題名の続きの行（wrappedTitleRows）を除かない（原本照合で組み直した表がその行を含むとき）
  *   { …, "book": true, "item": 14 }                      … 冊子の項目番号（近畿の必携の総目次の番号）。章に item を持たせ、設定 editionCanonical の項目と結ぶ
  *   { "page": 81, "match": "…の解説", "front": true }    … ここから次の項目までを中扉・目次として章に入れない
  *                                                          （removed.outlineFront に積み、ページは前付けと同じく章の外に数える）
@@ -914,8 +915,13 @@ function chaptersFromOutline(bodyPages, override, removed, document) {
       if (current) current.pages.push(piece);
       else preface.push(piece);
     };
+    const titleRows = new Set();
     page.lines.forEach((line, i) => {
       const anchor = lineToAnchor.get(i);
+      if (titleRows.has(i)) {
+        removed.chapterFront.push({ page: page.page, text: trimBoth(line) });
+        return;
+      }
       if (!anchor) {
         if (!inFront) { piece.page.lines.push(line); return; }
         if (line.trim()) {
@@ -961,6 +967,7 @@ function chaptersFromOutline(bodyPages, override, removed, document) {
       chapters.push(current);
       for (const early of preface.splice(0)) current.pages.push(early);
       if (anchor.keepLine) piece.page.lines.push(line);
+      else if (!anchor.keepTitleRows) for (const row of wrappedTitleRows(page.lines, i, current.chapterTitle, (n) => lineToAnchor.has(n))) titleRows.add(row);
     });
     flush(false);
   }
@@ -970,6 +977,24 @@ function chaptersFromOutline(bodyPages, override, removed, document) {
   }
   if (!chapters.length) throw new Error('outline に章が 1 つも無い（編の見出しだけ）');
   return chapters;
+}
+
+/**
+ * 折り返した章の題名の続きの行（`15．…安全・訓練等の` ⏎ `実施について`）の行番号。始まりの行と続きをつなぐと
+ * ちょうど題名で終わるときだけ返し、題名にならなければ本文として残す（DN-1564）。空行・次の章の始まりは越えない
+ */
+export function wrappedTitleRows(lines, start, title, isAnchor = () => false) {
+  const key = (text) => compact(toHalfWidth(text));
+  const goal = key(title);
+  let joined = key(lines[start]);
+  if (joined.endsWith(goal)) return [];
+  const rows = [];
+  for (let i = start + 1; i <= start + 3 && lines[i]?.trim() && !isAnchor(i); i += 1) {
+    joined += key(lines[i]);
+    rows.push(i);
+    if (joined.endsWith(goal)) return rows;
+  }
+  return [];
 }
 
 let libraryRepair = null;
