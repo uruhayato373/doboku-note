@@ -8,7 +8,7 @@
       "work": "pw-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-001",
@@ -50,7 +50,42 @@
         "contentSha256": "bb3aa3dd9659160a8c0028949083ae59bedf426af9ad430b26b960a51d4c9eeb"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:17.094Z"
+        "rendered": "2026-12-29T03:14:17.094Z",
+        "uploaded": "2026-12-29T03:42:15.503Z",
+        "scheduled": "2026-12-29T03:42:25.278Z"
+      },
+      "delivery": {
+        "inputSha256": "da560978c61b3e246f3cd73db1d4b748cdf8438c00325b37629df25a1715b0ac",
+        "marker": "dn-single-3f509011f57d6e31424b0b744a963db1979ba746",
+        "uploadRequestedAt": "2026-12-29T03:40:57.882Z",
+        "videoId": "MYiyOH_rG2M",
+        "processedAt": "2026-12-29T03:42:14.695Z",
+        "thumbnailRequestedAt": "2026-12-29T03:42:15.645Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/default.jpg?sqp=CJDXzNkG&rs=AOn4CLCzEeKIupGVHEvMMDlAwd9KARIbxA",
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/mqdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLBCSPBTk8hVqnE4kN51kIhvZNqhYw",
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/hqdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLBXT1IJvBrBJN2mGCyhaIfaOKIX0A",
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/sddefault.jpg?sqp=CJDXzNkG&rs=AOn4CLArvKGr_nkirkK1tkOpb8EBgukF3Q",
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/maxresdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLC57Dc0WyP73t_88QTmzGLJvT80_w",
+          "https://i9.ytimg.com/vi/MYiyOH_rG2M/fhddefault.jpg?sqp=CJDXzNkG&rs=AOn4CLCWMgoT1DUTJpO8nOtRwF2xxiQWAw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:42:18.961Z",
+        "scheduleRequestedAt": "2026-12-29T03:42:20.381Z",
+        "scheduleAt": "2027-01-10T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:42:25.278Z"
+      },
+      "platform": {
+        "id": "MYiyOH_rG2M",
+        "url": "https://www.youtube.com/watch?v=MYiyOH_rG2M",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-water-supply/pw-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:42:18.961Z"
       }
     }
   ]
