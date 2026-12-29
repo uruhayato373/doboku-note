@@ -8,7 +8,7 @@
       "work": "cem-5kanri-ichikouji",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/scene-001",
@@ -148,7 +148,42 @@
         "contentSha256": "794f64adcae60800e7118c28e0193e4fe136c0ab003598c63bd748d8be8e10f9"
       },
       "times": {
-        "rendered": "2026-12-29T02:41:37.807Z"
+        "rendered": "2026-12-29T02:41:37.807Z",
+        "uploaded": "2026-12-29T02:53:48.487Z",
+        "scheduled": "2026-12-29T02:53:59.013Z"
+      },
+      "delivery": {
+        "inputSha256": "9de53bc52b3b02cffa828c7bfcd695edc249ce0872dbec62702f87f261b6b0e6",
+        "marker": "dn-single-b7e310e0b4fdd1843e7e39f022d2dae8d7462489",
+        "uploadRequestedAt": "2026-12-29T02:51:43.150Z",
+        "videoId": "yhu4ejk2Xu8",
+        "processedAt": "2026-12-29T02:53:47.905Z",
+        "thumbnailRequestedAt": "2026-12-29T02:53:48.808Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/default.jpg?sqp=CNi_zNkG&rs=AOn4CLC79CZM0YEVKPtsOyq6gdkr_vFFpg",
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/mqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBtxrnz1Z63fCqzBiUbt4_INivsYQ",
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/hqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLDZ6VCltRYR1YL7t8FCeHntXkNrdw",
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/sddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBGOyLXX4kEhCrU0ypvmSqfYZd3Ww",
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/maxresdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLB_Gb8EsUjus4ZrxYdhR5C21Y8IYw",
+          "https://i9.ytimg.com/vi/yhu4ejk2Xu8/fhddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLAwihSbrN24DWnItZ5c3xQtv1oXXw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:53:52.807Z",
+        "scheduleRequestedAt": "2026-12-29T02:53:54.848Z",
+        "scheduleAt": "2027-01-01T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:53:59.013Z"
+      },
+      "platform": {
+        "id": "yhu4ejk2Xu8",
+        "url": "https://www.youtube.com/watch?v=yhu4ejk2Xu8",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-comprehensive-management/cem-5kanri-ichikouji/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:53:52.807Z"
       }
     },
     {
