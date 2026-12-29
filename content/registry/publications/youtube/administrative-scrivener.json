@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "administrative-scrivener",
+  "publications": [
+    {
+      "id": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform",
+      "work": "gs-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_blocked"
+    }
+  ]
+}
