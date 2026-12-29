@@ -5527,6 +5527,47 @@
         "expected": 4057,
         "heard": 4006
       }
+    },
+    "civil-construction-1/c1-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "2daa3c42814be55fcf95c1d6a985a2d7b44cbb688a52c2fc4ecc0be87c593021",
+      "at": "2026-12-29T03:43:59.180Z",
+      "similarity": 0.975,
+      "sceneSimilarityMin": 0.952,
+      "sceneSimilarityMinScene": 12,
+      "sceneCount": 24,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "3年",
+          "expected": "サンネン"
+        },
+        {
+          "scene": 7,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3870,
+        "heard": 3768
+      }
     }
   }
 }
