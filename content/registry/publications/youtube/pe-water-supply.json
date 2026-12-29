@@ -8,7 +8,33 @@
       "work": "pw-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_blocked"
+      "status": "qa_passed",
+      "media": {
+        "cover": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "pe-water-supply/pw-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/pe-water-supply/pw-shiken-zentaizou/youtube.json#longform"
     }
   ]
 }

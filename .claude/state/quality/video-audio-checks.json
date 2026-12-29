@@ -4809,6 +4809,172 @@
         "expected": 3672,
         "heard": 3586
       }
+    },
+    "pe-water-supply/pw-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "254f59752e2144aa07a0cb962e44392ab9ab2a262516a53996c2614f63e24212",
+      "at": "2026-12-29T02:07:09.680Z",
+      "similarity": 0.963,
+      "sceneSimilarityMin": 0.789,
+      "sceneSimilarityMinScene": 8,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 2,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 3,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 3,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 3,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 3,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 3,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 5,
+          "token": "3枚",
+          "expected": "サンマイ"
+        },
+        {
+          "scene": 5,
+          "token": "30点",
+          "expected": "サンジュッテン"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 6,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 6,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 7,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 8,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 9,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 10,
+          "token": "9年",
+          "expected": "キュウネン"
+        },
+        {
+          "scene": 10,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 10,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 11,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 13,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 15,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 16,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 16,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 18,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 18,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 18,
+          "token": "I",
+          "expected": "アイ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3707,
+        "heard": 3560
+      }
     }
   }
 }
