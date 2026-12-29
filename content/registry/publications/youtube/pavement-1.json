@@ -8,7 +8,7 @@
       "work": "pv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pavement-1/pv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-001",
@@ -50,7 +50,42 @@
         "contentSha256": "ea465117f2284f4375eedd13d568e1361233d1cb4e400e73b02db3ce194a48bd"
       },
       "times": {
-        "rendered": "2026-12-29T08:05:25.510Z"
+        "rendered": "2026-12-29T08:05:25.510Z",
+        "uploaded": "2026-12-29T08:10:05.486Z",
+        "scheduled": "2026-12-29T08:10:14.077Z"
+      },
+      "delivery": {
+        "inputSha256": "c18aa934d67d680fe00de5ce7197769e92175924f229d58c909c9db5b997747b",
+        "marker": "dn-single-8810995de88282df57ea01c383d8ef9c668cdfad",
+        "uploadRequestedAt": "2026-12-29T08:09:11.294Z",
+        "videoId": "ryLJeq9qe9U",
+        "processedAt": "2026-12-29T08:10:04.685Z",
+        "thumbnailRequestedAt": "2026-12-29T08:10:05.631Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/default.jpg?sqp=CNjVzdkG&rs=AOn4CLB2wPlvce-4ezre2uxNuTasC6Z6wg",
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/mqdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLBXtEdQ_rX5lrMcqUYFcV8xN2s1qw",
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/hqdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLAu7QbQEJPcLjd29VlRemSWh295DA",
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/sddefault.jpg?sqp=CNjVzdkG&rs=AOn4CLBQxut8xXF7yKFoehBMBatBkOmtdQ",
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/maxresdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLAgENzonBpqeNkk24RmIaD_YbgjlA",
+          "https://i9.ytimg.com/vi/ryLJeq9qe9U/fhddefault.jpg?sqp=CNjVzdkG&rs=AOn4CLDfH2DitvYrKM4wAm6Fl7ziE_Wcbg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T08:10:09.026Z",
+        "scheduleRequestedAt": "2026-12-29T08:10:10.444Z",
+        "scheduleAt": "2027-01-14T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T08:10:14.077Z"
+      },
+      "platform": {
+        "id": "ryLJeq9qe9U",
+        "url": "https://www.youtube.com/watch?v=ryLJeq9qe9U",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pavement-1/pv-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T08:10:09.026Z"
       }
     }
   ]
