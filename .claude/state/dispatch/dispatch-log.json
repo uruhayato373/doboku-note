@@ -25259,6 +25259,143 @@
         "ref": "feedback_factcheck_guide_facts"
       },
       "plan": null
+    },
+    {
+      "id": "DN-0952",
+      "at": "2026-12-29",
+      "task": "EXP-055 の8週・40クリックを待ち、技術士（建設部門）の転職案件を決める",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "reviewed",
+      "note": "両案の合計クリックが基準の40に届かず優劣は未判定。運営者の指示で12/26に実験を終え、既定のビルドジョブを全員に出す。技術士（建設部門）の案件は変えない",
+      "verification": "data/business/experiments.json の EXP-055 が status done・closed_at 2026-12-26",
+      "commit": "cb16435c41ff",
+      "effectDue": "2026-12-29"
+    },
+    {
+      "id": "DN-1148",
+      "at": "2026-12-29",
+      "task": "副業・独立ガイド（fukugyou-dokuritsu）の副業・独立の検索語の表示有無を 12 月末に GSC・Bing で確かめる",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "reviewed",
+      "note": "表示はあるが小さいので副業・独立の記事は広げない。技術士の副業・独立の検索語は28日で表示計10回・クリック0、Bing は0件",
+      "verification": "data/gsc/reports/2026-12-25.json（ページ全体は表示109・クリック7）と data/bing/snapshots/2026-12-25.json",
+      "commit": "cb16435c41ff",
+      "effectDue": "2026-12-28"
+    },
+    {
+      "id": "DN-1474",
+      "at": "2026-12-29",
+      "task": "手元で配信した画面（localhost）の閲覧が GA4 に入っている",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "reviewed",
+      "note": "修正後は手元の配信画面の閲覧が GA4 に入っていない。E2E を33回以上回した12/27〜28も localhost は0回",
+      "verification": "GA4 を host×日で取得（12/1〜12/28）。localhost は12/4の592回だけで、修正を入れた12/18以降は0",
+      "commit": "cb16435c41ff",
+      "effectDue": "2026-12-28"
+    },
+    {
+      "id": "DN-1507",
+      "at": "2026-12-29",
+      "task": "土曜の収集の記録の commit が、記事一覧の索引が古いと pre-commit で落ちる",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "reviewed",
+      "note": "索引の古さによる commit の失敗は再発していない。12/26 の収集に残った失敗3段は別の原因（題名の台帳・受注の記録もれ・X の画面変更）で DN-1555・DN-1557 が扱う",
+      "verification": "weekly-collect --verify-last と 12/26 の退避記録 reason.txt（落ちた検査は check-coconala-orders）",
+      "commit": "cb16435c41ff",
+      "effectDue": "2026-12-27"
+    },
+    {
+      "id": "DN-1379",
+      "at": "2026-12-29",
+      "task": "28 日分の収益がそろったら、ページ別の収益と訪問数で UI を手入れするページを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-03",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "resumed",
+      "note": "11/30〜12/27 の28日分をページ別に取り直した",
+      "verification": null,
+      "commit": "cb16435c41ff",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1379",
+      "at": "2026-12-29",
+      "task": "28 日分の収益がそろったら、ページ別の収益と訪問数で UI を手入れするページを決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-03",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "done",
+      "note": "",
+      "verification": "GA4 の28日分（11/30〜12/27・欠けなし）で常設の上位は主任技士トップ・型枠の取外し・2級土木二次R8。3ページとも12/25に冒頭などを手入れ済みで、12/26に広告の位置も4つ変えた。変更が重なり効果を分けられなくなるので新しい改修は足さない。変更後28日（1/24）に同じ窓で読む",
+      "commit": "cb16435c41ff",
+      "delivery": "implemented",
+      "effectDue": "2027-01-24",
+      "plan": null
+    },
+    {
+      "id": "DN-1495",
+      "at": "2026-12-29",
+      "task": "転職広告の実リンク別計測を本番のGA4とASPで照合し、未帰属を減らす",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "blocked",
+      "note": "本番反映が12/29になったため",
+      "verification": null,
+      "commit": "cb16435c41ff",
+      "changes": {
+        "待ち": "観測",
+        "再開": "広告計測変更（12/29 本番反映）のあとの週次の GA4 取得が2回そろったとき（確認 2027-01-09）"
+      }
+    },
+    {
+      "id": "DN-0819",
+      "at": "2026-12-29",
+      "task": "（DN-0817 段1）土曜の収集チェーンが 2 週続けて全段 rc=0 で終わることを確かめる",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-10-24",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "blocked",
+      "note": "12/26 は note-sales・coconala・x-bookmarks の3段が失敗し連続は0回に戻った。3つとも修正済み",
+      "verification": null,
+      "commit": "cb16435c41ff",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1月2日と1月9日の土曜収集の結果を読む（確認 2027-01-09）"
+      }
+    },
+    {
+      "id": "DN-0958",
+      "at": "2026-12-29",
+      "task": "note の no referrer が月 1 万に増えた原因を数え、note の閲覧の指標を決める",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-04",
+      "executor": "claude",
+      "session": "6d9a04c7eed7f5315fd2ab65",
+      "outcome": "blocked",
+      "note": "12/29 時点で12月分の記録がまだ無い",
+      "verification": null,
+      "commit": "cb16435c41ff",
+      "changes": {
+        "待ち": "観測",
+        "再開": "12月分の記事別の閲覧（data/note/articles-pv/2026-12.json）で n2abab9b8d0bd と ncc5f3f67f326 の増えた数を読む（確認 2027-01-03）"
+      }
     }
   ]
 }
