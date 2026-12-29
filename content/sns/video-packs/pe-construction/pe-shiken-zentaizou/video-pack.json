@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-shiken-zentaizou",
+  "exam": "pe-construction",
+  "title": "試験の全体像｜受験資格・筆記と口頭・勉強の順番",
+  "audience": "建設部門を受けようと決めたが、申込の書類から筆記・口頭までの流れが分からない人",
+  "pain": "申込の書類、必須Ⅰ・選択Ⅱ・Ⅲ、口頭試験の役割と準備の順番が分からない",
+  "promise": "受験資格から申込、筆記と口頭の中身と合否、勉強を始める順番までが1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/guide-after-pass/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/gyoumu-keireki-hyou/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm",
+      "title": "文部科学省 令和9年度技術士第二次試験の実施について（受験資格・日程・手数料）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1412635_00010.htm",
+      "title": "文部科学省 令和9年度技術士試験合否決定基準"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf",
+      "title": "日本技術士会 令和8年度技術士第二次試験 受験申込み案内（試験科目・配点・提出書類・口頭試験）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx",
+    "campaign": "pe-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "技術士 建設部門 試験の全体像｜受験資格・筆記と口頭・勉強の順番",
+      "技術士 建設部門を受ける前に｜申込から合格までの流れ"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと思い込み",
+        "body": "申込の締切は、筆記の勉強の途中に来る"
+      },
+      {
+        "at": "1:40",
+        "title": "受験資格",
+        "body": "2条件と3経路"
+      },
+      {
+        "at": "2:50",
+        "title": "筆記・口頭と合否",
+        "body": "配点と合格基準"
+      },
+      {
+        "at": "6:00",
+        "title": "申込と日程",
+        "body": "令和9年度"
+      },
+      {
+        "at": "8:00",
+        "title": "勉強の順番",
+        "body": "資格から口頭まで"
+      }
+    ],
+    "free": [
+      "制度と日程、勉強の順番"
+    ],
+    "paid": [
+      "模範答案、口頭の想定問答"
+    ]
+  }
+}

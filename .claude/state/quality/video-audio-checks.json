@@ -4324,6 +4324,92 @@
         "expected": 3652,
         "heard": 3545
       }
+    },
+    "pe-construction/pe-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "9092f35ae9560d5a907373ba24745adc5380047b4362abd5fac88ab228355fc5",
+      "at": "2026-12-29T01:24:30.571Z",
+      "similarity": 0.962,
+      "sceneSimilarityMin": 0.855,
+      "sceneSimilarityMinScene": 19,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 3,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 3,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 4,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 6,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 11,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 11,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 11,
+          "token": "24日",
+          "expected": "ニジュウヨッカ"
+        },
+        {
+          "scene": 11,
+          "token": "1技",
+          "expected": "イチワザ"
+        },
+        {
+          "scene": 14,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 15,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 16,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 18,
+          "token": "I",
+          "expected": "アイ"
+        }
+      ],
+      "maxVolumeDb": -1.2,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3842,
+        "heard": 3740
+      }
     }
   }
 }

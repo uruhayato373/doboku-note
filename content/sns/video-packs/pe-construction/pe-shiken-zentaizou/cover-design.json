@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-construction",
+      "headline": [
+        "建設部門",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-shiken-zentaizou/work/cover-pop.41e15782.png",
+        "sha256": "41e15782427cd3ff815b6f5e97b4128557851c707144d51f7ede74e3ec28954c",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "ebe0b46be1b43a3bf0aa3995cc7634e9094ae28039befd32c63ce2ef2d6b255c"
+      }
+    }
+  }
+}
