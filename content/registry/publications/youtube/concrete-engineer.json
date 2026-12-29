@@ -614,7 +614,7 @@
       "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/scene-001",
@@ -726,7 +726,42 @@
         "contentSha256": "633ececc846c5ac4d0bd7d010fa092deeffb67a7af1c38841b5a26d72da6eaef"
       },
       "times": {
-        "rendered": "2026-12-29T02:41:03.535Z"
+        "rendered": "2026-12-29T02:41:03.535Z",
+        "uploaded": "2026-12-29T02:47:16.415Z",
+        "scheduled": "2026-12-29T02:47:27.930Z"
+      },
+      "delivery": {
+        "inputSha256": "eb386d0615eb1370d2fbff6a8daa0cb6a9f9c6f21b49152a3fff536f7fe4d33c",
+        "marker": "dn-single-b0c862535c4673a2e91b758f451d09214ba244ff",
+        "uploadRequestedAt": "2026-12-29T02:45:37.037Z",
+        "videoId": "eOPntRPU088",
+        "processedAt": "2026-12-29T02:47:15.546Z",
+        "thumbnailRequestedAt": "2026-12-29T02:47:16.777Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/eOPntRPU088/default.jpg?sqp=CKy9zNkG&rs=AOn4CLAflMKf5kxhlF28tKw74d1_qfwFDQ",
+          "https://i9.ytimg.com/vi/eOPntRPU088/mqdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDuEMulI_lJEOOshEBNSzg6_qNRUw",
+          "https://i9.ytimg.com/vi/eOPntRPU088/hqdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLAab2MsD4mHB6A6Jd9CDaig9I7UJQ",
+          "https://i9.ytimg.com/vi/eOPntRPU088/sddefault.jpg?sqp=CKy9zNkG&rs=AOn4CLARoPUSHN-Hhs8KvYoz74R0TOj0Cg",
+          "https://i9.ytimg.com/vi/eOPntRPU088/maxresdefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDImVu3RmgH1lcPGe-aRaU2mMPqbg",
+          "https://i9.ytimg.com/vi/eOPntRPU088/fhddefault.jpg?sqp=CKy9zNkG&rs=AOn4CLDe5PoRFCmUwUR4Q-afqQ7FFeu2Iw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:47:21.729Z",
+        "scheduleRequestedAt": "2026-12-29T02:47:23.897Z",
+        "scheduleAt": "2026-12-31T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:47:27.930Z"
+      },
+      "platform": {
+        "id": "eOPntRPU088",
+        "url": "https://www.youtube.com/watch?v=eOPntRPU088",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:47:21.729Z"
       }
     }
   ]
