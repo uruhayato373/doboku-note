@@ -113,7 +113,7 @@
       "work": "cd-hibiware-mitame",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/scene-001",
@@ -225,7 +225,42 @@
         "contentSha256": "e13b43daf021b87a9269012d095b322afc0ae98d44b818e4e1204354e081e1d4"
       },
       "times": {
-        "rendered": "2026-12-29T02:41:18.970Z"
+        "rendered": "2026-12-29T02:41:18.970Z",
+        "uploaded": "2026-12-29T02:50:05.977Z",
+        "scheduled": "2026-12-29T02:50:17.094Z"
+      },
+      "delivery": {
+        "inputSha256": "a53863916927cac514adfed6a1cbf8f46b7eb625f581ad072fbe39dee869fb04",
+        "marker": "dn-single-e676ff1132db814bcc34ebadf3970782359521f9",
+        "uploadRequestedAt": "2026-12-29T02:48:46.724Z",
+        "videoId": "P1Sb4cxJd8Y",
+        "processedAt": "2026-12-29T02:50:05.388Z",
+        "thumbnailRequestedAt": "2026-12-29T02:50:06.265Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/default.jpg?sqp=CNi_zNkG&rs=AOn4CLCSILUdOQIUyAQQx6FiEfLSYZRRmw",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/mqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBpJzfM8Funuh1lKXPF_OfB-98AKA",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/hqdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBuR7gJTUaOfcYK20-5uPAJ29DJXA",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/sddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLBqenYthh8ovnHj14C80CZT_9dqSw",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/maxresdefault.jpg?sqp=CNi_zNkG&rs=AOn4CLCpqYWaF6P2nkb2XxOzbwn7njC30w",
+          "https://i9.ytimg.com/vi/P1Sb4cxJd8Y/fhddefault.jpg?sqp=CNi_zNkG&rs=AOn4CLAwhWrdloYeoyE2KbfPx-NmG6RQfA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T02:50:11.475Z",
+        "scheduleRequestedAt": "2026-12-29T02:50:13.165Z",
+        "scheduleAt": "2026-12-31T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T02:50:17.094Z"
+      },
+      "platform": {
+        "id": "P1Sb4cxJd8Y",
+        "url": "https://www.youtube.com/watch?v=P1Sb4cxJd8Y",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T02:50:11.475Z"
       }
     },
     {
