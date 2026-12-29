@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "it-passport",
+      "headline": [
+        "ITパスポート",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "受験資格から勉強の順番まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "基本情報の合格者"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}
