@@ -165,7 +165,7 @@
       "work": "rccm-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "rccm/rccm-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-001",
@@ -207,7 +207,42 @@
         "contentSha256": "199d290b8825d5d25d8c53362fd6491109acd680982b0848dbc50c80443666a6"
       },
       "times": {
-        "rendered": "2026-12-29T03:12:48.238Z"
+        "rendered": "2026-12-29T03:12:48.238Z",
+        "uploaded": "2026-12-29T03:16:54.004Z",
+        "scheduled": "2026-12-29T03:17:02.392Z"
+      },
+      "delivery": {
+        "inputSha256": "746fd5a8cce328617e3c00df60be76b0fc1be32a46176473b91cdd13a7e26f7a",
+        "marker": "dn-single-fdd60d3fbff5afb0ff50e4882ab9cca7c4ec9378",
+        "uploadRequestedAt": "2026-12-29T03:16:10.330Z",
+        "videoId": "X0PYGtMFZN0",
+        "processedAt": "2026-12-29T03:16:53.429Z",
+        "thumbnailRequestedAt": "2026-12-29T03:16:54.111Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/default.jpg?sqp=CLTLzNkG&rs=AOn4CLDGewFFv5Yh0EBZTp7ly_cqOMuiAA",
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/mqdefault.jpg?sqp=CLTLzNkG&rs=AOn4CLB7egJwiBchAQhusm03hWLI1e6Pww",
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/hqdefault.jpg?sqp=CLTLzNkG&rs=AOn4CLBgxY6QlAuFDxZTnbzyu_lpTJ1FKw",
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/sddefault.jpg?sqp=CLTLzNkG&rs=AOn4CLAfHCuGwl1-1mlLNz5ln3IJeDl-Kw",
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/maxresdefault.jpg?sqp=CLTLzNkG&rs=AOn4CLBcCuj9wCQZF-7NCVLHc_mhhh_xig",
+          "https://i9.ytimg.com/vi/X0PYGtMFZN0/fhddefault.jpg?sqp=CLTLzNkG&rs=AOn4CLA5vugwFzhwrTl5MTPs9hBCYDwH2A"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:16:57.597Z",
+        "scheduleRequestedAt": "2026-12-29T03:16:58.648Z",
+        "scheduleAt": "2027-01-05T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:17:02.392Z"
+      },
+      "platform": {
+        "id": "X0PYGtMFZN0",
+        "url": "https://www.youtube.com/watch?v=X0PYGtMFZN0",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/rccm/rccm-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:16:57.597Z"
       }
     }
   ]
