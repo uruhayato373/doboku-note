@@ -8,7 +8,7 @@
       "work": "pv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "pavement-1/pv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-001",
@@ -48,6 +48,9 @@
         "by": "policy",
         "at": "2026-12-29T03:47:02.870Z",
         "contentSha256": "ea465117f2284f4375eedd13d568e1361233d1cb4e400e73b02db3ce194a48bd"
+      },
+      "times": {
+        "rendered": "2026-12-29T08:05:25.510Z"
       }
     }
   ]

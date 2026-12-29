@@ -8,7 +8,7 @@
       "work": "bc-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "approved",
+      "status": "rendered",
       "media": {
         "cover": "building-construction-1/bc-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "building-construction-1/bc-shiken-zentaizou/youtube.longform/scene-001",
@@ -55,6 +55,9 @@
         "by": "policy",
         "at": "2026-12-29T03:53:52.751Z",
         "contentSha256": "5fb43978d678df6a289edb693553fdcb739cc58779c50baa05f0cc64a89dbc76"
+      },
+      "times": {
+        "rendered": "2026-12-29T08:05:50.494Z"
       }
     }
   ]
