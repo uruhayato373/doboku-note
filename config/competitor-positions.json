@@ -1537,7 +1537,7 @@
         "docs/marketing/07a_YouTube競合分析_技術士建設部門_2026-09.md",
         "data/analysis/qualification-market/2026-11-06.json"
       ],
-      "summary": "部門に絞った動画は少なく、note は小泉と study_room358 が部門別の問題を出し、ココナラの論文添削もある。動画は作らず、2027 年の筆記の前に X で既存の note へ案内する。",
+      "summary": "部門に絞った動画は少なく、note は小泉と study_room358 が部門別の問題を出し、ココナラの論文添削もある。動画は試験の全体像だけを置き（2026-12-29 運営者の決定）、2027 年の筆記の前に X で既存の note へ案内する。",
       "rivals": [
         {
           "channel": "youtube",
@@ -1576,7 +1576,7 @@
         {
           "id": "pw-essay",
           "stage": "2027 年の筆記の前",
-          "text": "既存の note を X で案内する。動画は作らない",
+          "text": "既存の note を X で案内する。動画は試験の全体像だけにする",
           "why": "受験者が限られ、既存の教材への案内で販売の有無を確かめる",
           "state": "untested",
           "channels": [
@@ -1854,6 +1854,113 @@
       ]
     },
     {
+      "id": "overview-only",
+      "topic": "題名だけを確かめた資格（試験の全体像だけ）",
+      "exams": [
+        "pe-fisheries",
+        "building-construction-1",
+        "pipe-work-1",
+        "it-passport",
+        "fundamental-information-engineer",
+        "applied-information-engineer",
+        "administrative-scrivener"
+      ],
+      "reviewedOn": "2026-12-29",
+      "read": [
+        "docs/strategy/05_多資格展開戦略.md",
+        "data/youtube/competitors/2026-11-06.json",
+        "data/analysis/qualification-market/2026-10-26.json"
+      ],
+      "summary": "建築と管工事は大手と講習会社の動画が二次と聞き流しを押さえている。水産と情報系・行政書士は動画の相手を調べていない。運営者がすべての資格に試験の全体像の動画を置くと決めたので載せた。続きは公開後の再生とサイトへの移動を見て、競合を調べてから決める。",
+      "rivals": [
+        {
+          "channel": "youtube",
+          "handle": "UCmFYf1O6xcc36SUuOWPw5gw",
+          "holds": "建築の二次対策と勉強の進め方"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCK_CBOhixLYF-QXFti_5mug",
+          "holds": "管工事の聞き流し"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCI0JdmXJgCXyshWAnBbSMBw",
+          "holds": "管工事と建築の分野別の要点と経験記述の講習"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCuSGRLcIrq20nw9gyisjlRg",
+          "holds": "建築の出題予想と経験記述"
+        },
+        {
+          "channel": "youtube",
+          "handle": "UCYnxfpH3-jFAno0kKemgISQ",
+          "holds": "管工事の過去問解説と建築の耳で覚える教材"
+        },
+        {
+          "channel": "note",
+          "handle": "kensetsu_dx_data",
+          "holds": "建築の経験記述の型と予想"
+        }
+      ],
+      "dismissed": [
+        {
+          "channel": "youtube",
+          "handle": "UCkPzQ2eOtwur4huFCeebDHA",
+          "label": "ヤンチャンネル",
+          "why": "プラント設計とバイクが中心で、試験対策は資格の体験談だけ"
+        },
+        {
+          "channel": "note",
+          "handle": "butarounet",
+          "label": "butarounet",
+          "why": "建築の予想模試の文章の教材で、試験の全体像の動画とは直接比べない。この資格では追跡していない"
+        },
+        {
+          "channel": "note",
+          "handle": "kuzirappa",
+          "label": "kuzirappa",
+          "why": "水産土木の再現答案の文章の教材で、試験の全体像の動画とは直接比べない。この資格では追跡していない"
+        },
+        {
+          "channel": "note",
+          "handle": "study_room358",
+          "label": "study_room358",
+          "why": "資格横断の対策問題集と想定論文の文章の教材で、試験の全体像の動画とは直接比べない。この資格では追跡していない"
+        },
+        {
+          "channel": "note",
+          "handle": "chokuzen_note",
+          "label": "chokuzen_note",
+          "why": "資格横断の直前の要点の文章の教材で、試験の全体像の動画とは直接比べない。この資格では追跡していない"
+        }
+      ],
+      "avoid": [],
+      "stances": [
+        {
+          "id": "overview-start",
+          "stage": "学習開始",
+          "text": "受験資格から当日・合格までを通しで示す全体像の動画を置き、記事へつなぐ",
+          "why": "動画がまだ無く、入口から需要を確かめる",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "data/youtube/analytics/2026-12-25.json"
+          ],
+          "probes": []
+        }
+      ],
+      "limits": [
+        "競合は取得物の題名だけを見ていて、本編と本文は比べていない",
+        "情報系と行政書士は、動画・note・ココナラの競合を調べていない",
+        "全体像の動画に需要があるかは確かめていない"
+      ]
+    },
+    {
       "id": "beyond-exam",
       "topic": "試験の外（実務・発注者・転職）",
       "exams": [],
@@ -1946,6 +2053,21 @@
           ],
           "evidence": [
             "docs/reviews/competitors/2026-11_試験の外.md"
+          ],
+          "probes": []
+        },
+        {
+          "id": "beyond-exam-overview",
+          "stage": "学習開始",
+          "text": "どの資格にも、受験資格から当日・合格までを通しで示す全体像の動画を置く",
+          "why": "論点別の動画だけでは、受けるか決める前の人の入口が無い。資格ごとの競合との比較はまだしていない",
+          "state": "untested",
+          "channels": [
+            "youtube",
+            "site"
+          ],
+          "evidence": [
+            "data/youtube/analytics/2026-12-25.json"
           ],
           "probes": []
         }
