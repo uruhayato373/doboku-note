@@ -601,7 +601,7 @@
         "items": [
           "派遣労働",
           "有期と短時間労働",
-          "職務型と人材型"
+          "職務で雇う形と人に割り当てる形"
         ]
       },
       "sourceRef": "content/site/pe-comprehensive-management/r04-primary/article.mdx"
@@ -986,8 +986,8 @@
         "kind": "points",
         "heading": "2つの指標",
         "items": [
-          "度数率は死傷者数",
-          "強度率は損失日数",
+          "度数率は死傷者数×100万",
+          "強度率は損失日数×1000",
           "どちらも延べ時間で割る"
         ]
       },
@@ -1424,7 +1424,7 @@
         "items": [
           "国土強靭化の基本法",
           "公益通報者の保護",
-          "改正点を年表に"
+          "古い制度との違いを1行で"
         ]
       },
       "sourceRef": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
@@ -1823,8 +1823,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261227",
-    "coverRevision": "cover-pop-20261227",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
     "layout": "diagram-led"
   }
 }
