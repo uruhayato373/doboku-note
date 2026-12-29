@@ -171,16 +171,30 @@
       "sceneId": "c02-compose",
       "start": 175.6,
       "end": 200.8,
-      "narration": "直角に働く2つの力は、1本にまとめられます。架空の値で、横向き6キロニュートンと縦向き8キロニュートンなら、二乗して足して平方根を取り、合わせた力は10キロニュートンです。単純な足し算の14にはなりません。矢印を2辺にした平行四辺形の対角線が合力です。向きも変わることを忘れないでください。",
+      "narration": "同じ点に働く2つの力は、1本にまとめられます。架空の値で、横向き6キロニュートンと縦向き8キロニュートンなら、二乗して足して平方根を取り、合わせた力は10キロニュートンです。単純な足し算の14にはなりません。矢印を2辺にした平行四辺形の対角線が合力です。向きも変わることを忘れないでください。",
       "caption": "2つの力は1つにまとまる",
       "visual": {
-        "kind": "points",
+        "kind": "sheet",
         "heading": "力の合成",
-        "items": [
-          "横に6",
-          "縦に8",
-          "合わせて10"
-        ]
+        "sheetTitle": "直角に働く2つの力",
+        "rows": [
+          {
+            "label": "横向き",
+            "value": "6kN"
+          },
+          {
+            "label": "縦向き",
+            "value": "8kN"
+          },
+          {
+            "label": "合わせた力",
+            "value": "10kN",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
     },
@@ -194,10 +208,13 @@
         "kind": "points",
         "heading": "力の分解",
         "items": [
-          "斜め20",
-          "縦は10",
-          "横は約17.3"
-        ]
+          "斜め20kN（水平から30度）",
+          "鉛直の分は10kN",
+          "水平の分は約17.3kN"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/guide-structural-mechanics-basics/article.mdx"
     },
@@ -334,7 +351,7 @@
         "heading": "例題の手順",
         "items": [
           "長さ6メートル",
-          "Aから2メートルに12",
+          "Aから2メートルに12kN",
           "Aまわりで解く"
         ]
       },
@@ -350,8 +367,8 @@
         "kind": "points",
         "heading": "検算",
         "items": [
-          "右が4",
-          "左が8",
+          "右が4kN",
+          "左が8kN",
           "近い支点ほど大きい"
         ]
       },
@@ -780,10 +797,13 @@
         "kind": "points",
         "heading": "図心の高さ",
         "items": [
-          "下30の中心1",
-          "上10の中心5",
-          "合計80÷40"
-        ]
+          "下の面積30×高さ1＝30",
+          "上の面積10×高さ5＝50",
+          "合計80÷全面積40＝2cm"
+        ],
+        "art": {
+          "type": "sheet"
+        }
       },
       "sourceRef": "content/site/civil-construction-1/primary-r06-a/article.mdx"
     },
@@ -1231,7 +1251,7 @@
       "sceneId": "c06-wrap",
       "start": 1459.1,
       "end": 1473,
-      "narration": "静水圧は深さで決まり、壁の力は深さの二乗で増え、位置は下から3分の1。圧力と力は別の量なので、単位を見て、平方メートルあたりか、まとめた力かを区別してください。",
+      "narration": "静水圧は深さで決まり、水面から底まで水が当たる壁では、力は深さの二乗で増え、位置は下から3分の1。圧力と力は別の量なので、単位を見て、平方メートルあたりか、まとめた力かを区別してください。",
       "caption": "第6章の要点",
       "visual": {
         "kind": "points",
@@ -2025,8 +2045,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261228",
-    "coverRevision": "cover-pop-20261228",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
     "layout": "diagram-led"
   }
 }

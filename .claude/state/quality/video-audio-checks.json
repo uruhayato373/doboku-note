@@ -3578,10 +3578,10 @@
       }
     },
     "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform": {
-      "videoSha256": "ae38b718fbcfe8a65b6c12347120a2ba0c6de3007ee92403e7714febad7452e3",
-      "at": "2026-12-28T09:06:28.423Z",
-      "similarity": 0.958,
-      "sceneSimilarityMin": 0.764,
+      "videoSha256": "3b5b38153f14bc51df88bbe949cd31a5a0531c11f0e923dcf183d68a996b80e3",
+      "at": "2026-12-29T01:48:34.377Z",
+      "similarity": 0.956,
+      "sceneSimilarityMin": 0.753,
       "sceneSimilarityMinScene": 33,
       "sceneCount": 119,
       "tokenMisreads": [
@@ -3592,18 +3592,8 @@
         },
         {
           "scene": 4,
-          "token": "A",
-          "expected": "エイ"
-        },
-        {
-          "scene": 4,
           "token": "1番",
           "expected": "イチバン"
-        },
-        {
-          "scene": 4,
-          "token": "5番",
-          "expected": "ゴバン"
         },
         {
           "scene": 4,
@@ -3614,6 +3604,11 @@
           "scene": 9,
           "token": "1",
           "expected": "イチ"
+        },
+        {
+          "scene": 10,
+          "token": "10キロニュートン",
+          "expected": "ジュッキロニュウトン"
         },
         {
           "scene": 11,
@@ -3666,6 +3661,11 @@
           "expected": "イチ"
         },
         {
+          "scene": 28,
+          "token": "16キロニュートンメ",
+          "expected": "ジュウロッキロニュウトンメ"
+        },
+        {
           "scene": 35,
           "token": "1",
           "expected": "イチ"
@@ -3674,6 +3674,11 @@
           "scene": 36,
           "token": "1",
           "expected": "イチ"
+        },
+        {
+          "scene": 38,
+          "token": "10",
+          "expected": "ジュウ"
         },
         {
           "scene": 45,
@@ -3702,6 +3707,11 @@
         },
         {
           "scene": 48,
+          "token": "10ニュートン",
+          "expected": "ジュウニュウトン"
+        },
+        {
+          "scene": 48,
           "token": "1平",
           "expected": "イチタイラ"
         },
@@ -3709,6 +3719,16 @@
           "scene": 52,
           "token": "10メートル",
           "expected": "ジュウメエトル"
+        },
+        {
+          "scene": 52,
+          "token": "3メートル",
+          "expected": "サンメエトル"
+        },
+        {
+          "scene": 60,
+          "token": "4問",
+          "expected": "ヨンモン"
         },
         {
           "scene": 62,
@@ -3719,6 +3739,11 @@
           "scene": 64,
           "token": "1立",
           "expected": "イチダテ"
+        },
+        {
+          "scene": 64,
+          "token": "5メートル",
+          "expected": "ゴメエトル"
         },
         {
           "scene": 64,
@@ -3769,6 +3794,11 @@
           "scene": 81,
           "token": "2本",
           "expected": "ニホン"
+        },
+        {
+          "scene": 81,
+          "token": "0.2",
+          "expected": "レエテンニ"
         },
         {
           "scene": 84,
@@ -3824,18 +3854,13 @@
           "scene": 114,
           "token": "5",
           "expected": "ゴ"
-        },
-        {
-          "scene": 117,
-          "token": "A",
-          "expected": "エイ"
         }
       ],
-      "maxVolumeDb": -1.3,
+      "maxVolumeDb": -1.4,
       "durationGapSec": 0,
       "chars": {
-        "expected": 13348,
-        "heard": 13054
+        "expected": 13363,
+        "heard": 13053
       }
     },
     "civil-construction-1/owner-ichinen/youtube.longform": {
