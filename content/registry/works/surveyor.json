@@ -7,6 +7,18 @@
       "kind": "x-thread",
       "definition": "content/sns/x/draft/128-surveyor-pm-2027",
       "legacyKey": "128-surveyor-pm-2027"
+    },
+    {
+      "id": "sv-shiken-zentaizou",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/surveyor/sv-shiken-zentaizou",
+      "qa": {
+        "avg": 2.17,
+        "blocks": 1,
+        "at": "2026-12-29",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "4435b449f87006b982551f8219284f9ecff37668d6f5f7e1b49317b7254b5972"
+      }
     }
   ]
 }

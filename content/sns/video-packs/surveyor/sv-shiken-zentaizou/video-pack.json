@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "packId": "sv-shiken-zentaizou",
+  "exam": "surveyor",
+  "title": "測量士・測量士補 試験の全体像｜違い・受験資格・合格基準・勉強の順番",
+  "audience": "測量士か測量士補を受けようと考え始めた人",
+  "pain": "どちらを受けるか、午前と午後の違い、何から始めるかが分からない",
+  "promise": "受験資格から勉強の順番まで、全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-difficulty/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/surveyor/guide-start-study/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.gsi.go.jp/LAW/R9shiken_00001.html",
+      "title": "国土地理院 令和9年測量士・測量士補試験のご案内"
+    },
+    {
+      "type": "external",
+      "url": "https://www.gsi.go.jp/LAW/SHIKEN/shiken_online.html",
+      "title": "国土地理院 願書の電子申請の手順"
+    },
+    {
+      "type": "external",
+      "url": "https://www.gsi.go.jp/sokuryosidou/examsubjects.html",
+      "title": "国土地理院 測量士・測量士補試験科目"
+    },
+    {
+      "type": "external",
+      "url": "https://www.gsi.go.jp/LAW/SHIKEN/past.html",
+      "title": "国土地理院 過去の試験問題と実施結果"
+    },
+    {
+      "type": "external",
+      "url": "https://laws.e-gov.go.jp/law/324AC0000000188",
+      "title": "e-Gov法令検索 測量法（第48条・第50条・第51条）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/surveyor/guide-overview/article.mdx",
+    "campaign": "sv-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "測量士・測量士補 試験の全体像｜違い・受験資格・合格基準・勉強の順番",
+      "測量士と測量士補、どちらを受ける？｜試験の中身と合否の決まり方"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと2つの違い",
+        "body": "どちらを受けるかと役割"
+      },
+      {
+        "at": "1:51",
+        "title": "受験資格と中身",
+        "body": "択一と記述の形式"
+      },
+      {
+        "at": "4:10",
+        "title": "合否と合格率",
+        "body": "2区分の基準"
+      },
+      {
+        "at": "5:52",
+        "title": "日程と申込",
+        "body": "令和9年の日程と手数料"
+      },
+      {
+        "at": "7:30",
+        "title": "勉強の順番",
+        "body": "過去問から午後まで"
+      }
+    ],
+    "free": [
+      "制度・日程・合格基準と勉強の順番"
+    ],
+    "paid": [
+      "択一の過去問PDF・直前の暗記教材"
+    ],
+    "beforeScript": [
+      "日程と手数料は令和9年の受験案内の値。次年度の案内が出たら照合する"
+    ]
+  }
+}
