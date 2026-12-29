@@ -3205,7 +3205,7 @@
       "work": "pe-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-construction/pe-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-001",
@@ -3247,7 +3247,42 @@
         "contentSha256": "659043e0cfdf79b749432db727cb179d6e05583baa23f3504f16f960ca6dca49"
       },
       "times": {
-        "rendered": "2026-12-29T03:13:05.740Z"
+        "rendered": "2026-12-29T03:13:05.740Z",
+        "uploaded": "2026-12-29T03:23:41.222Z",
+        "scheduled": "2026-12-29T03:23:51.104Z"
+      },
+      "delivery": {
+        "inputSha256": "738cf4bc5034ead50de53419fde94f4a973ccb6bca65972b858cac62a50104b2",
+        "marker": "dn-single-1f34c5f1b8706a441d3e58fccbd81b5ef41ea754",
+        "uploadRequestedAt": "2026-12-29T03:22:32.995Z",
+        "videoId": "Bv2lWD4jHBY",
+        "processedAt": "2026-12-29T03:23:40.575Z",
+        "thumbnailRequestedAt": "2026-12-29T03:23:41.367Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/default.jpg?sqp=CODNzNkG&rs=AOn4CLAxZQEhSuv0R7dk8QZIxtWGsNH-dQ",
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/mqdefault.jpg?sqp=CODNzNkG&rs=AOn4CLD6QzLwpjoPPXbhk4Q4UcI3wJmeCg",
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/hqdefault.jpg?sqp=CODNzNkG&rs=AOn4CLCWEYkxrgPuZu__f7rxkG0zcKxU7Q",
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/sddefault.jpg?sqp=CODNzNkG&rs=AOn4CLA9wYF1DDIVRENAuI5WRESN7NmwHw",
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/maxresdefault.jpg?sqp=CODNzNkG&rs=AOn4CLD1vzPcIAiK26EXtmDCtSSrntkW4g",
+          "https://i9.ytimg.com/vi/Bv2lWD4jHBY/fhddefault.jpg?sqp=CODNzNkG&rs=AOn4CLCVW8TQQ9n9TlgiDp_XEWvIp4_mSQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:23:45.597Z",
+        "scheduleRequestedAt": "2026-12-29T03:23:46.896Z",
+        "scheduleAt": "2027-01-06T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:23:51.104Z"
+      },
+      "platform": {
+        "id": "Bv2lWD4jHBY",
+        "url": "https://www.youtube.com/watch?v=Bv2lWD4jHBY",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-construction/pe-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:23:45.597Z"
       }
     },
     {
