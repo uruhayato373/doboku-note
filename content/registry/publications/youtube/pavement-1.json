@@ -8,7 +8,7 @@
       "work": "pv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pavement-1/pv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pavement-1/pv-shiken-zentaizou/youtube.longform/scene-001",
@@ -34,7 +34,21 @@
         "video": "pavement-1/pv-shiken-zentaizou/youtube.longform/video",
         "subtitles": "pavement-1/pv-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pavement-1/pv-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/pavement-1/pv-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-14T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T03:47:02.870Z",
+          "digest": "576c099da15715274d3be3646c0106913c1a0b011b5c0e250480d26ddc97485f"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T03:47:02.870Z",
+        "contentSha256": "ea465117f2284f4375eedd13d568e1361233d1cb4e400e73b02db3ce194a48bd"
+      }
     }
   ]
 }

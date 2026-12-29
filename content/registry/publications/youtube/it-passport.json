@@ -8,7 +8,7 @@
       "work": "ip-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "it-passport/ip-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "it-passport/ip-shiken-zentaizou/youtube.longform/scene-001",
@@ -33,7 +33,21 @@
         "video": "it-passport/ip-shiken-zentaizou/youtube.longform/video",
         "subtitles": "it-passport/ip-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/it-passport/ip-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/it-passport/ip-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-15T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T03:47:03.372Z",
+          "digest": "ede8ba2b37e0217c60841c6e15505fd763ab9426ed8e1fe494d8cb6bb2ee5dff"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T03:47:03.372Z",
+        "contentSha256": "5ec638c61dde9c7b627f71f003fb33312374f31e23c4f99a329e0f9321efa1a7"
+      }
     }
   ]
 }
