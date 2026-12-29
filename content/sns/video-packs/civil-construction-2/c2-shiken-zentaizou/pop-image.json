@@ -1,0 +1,919 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #2A7050 と濃色 #1C5038、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『2級土木』『受検の』『全体像』を大きく配置。上部の黄色帯に小さく『総監・元発注者』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-cover.f41e7424.png",
+          "sha256": "f41e74246a92b7ab8ddf20ad50c2338478d3f7703fa657705b29e0a3e2a6cc3c"
+        },
+        "generatedAt": "2026-12-29T02:05:25.098Z"
+      },
+      "copy": {
+        "exam": "civil-construction-2",
+        "headline": [
+          "2級土木",
+          "受検の",
+          "全体像"
+        ],
+        "authority": "総監・元発注者"
+      },
+      "output": {
+        "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/cover-pop.b3cd6ec9.png",
+        "sha256": "b3cd6ec9f5aee5de65cb6d4507139920fee4f3942a36a1e23ebfc079e06604d6",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "f41e74246a92b7ab8ddf20ad50c2338478d3f7703fa657705b29e0a3e2a6cc3c"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T02:05:25.098Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "『総監・元発注者』『2級土木』『受検の』『全体像』とヘルメットの「doboku-note」が1字ずつ一致し、先生の顔・服装・手指に破綻なし。「全体像」の下縁は下端18%へ少し入るが読みは妨げない",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "7415da48396a0deddce0d8510a8b06e3c34cddd8913c361be23c8d3929a2995b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に答え』。 図に入れる文字: 『検定は第一次と第二次の2段階』 『第一次は17歳から・実務経験不問』 『資格と日程を確かめてから勉強』。 この場面の説明（文字にしない）: 答えを先に言います。2級土木は、第一次検定と第二次検定の2段階です。第一次は17歳から実務経験なしで受けられ、第二次には実務経験が要ります。勉強は、自分の受検資格と申込の時期を確かめ、第一次の過去問、工事の記録、第二次の記述の順で進めます。順番には理由があります。資格と日程が分からないと、いつまでに何をするかが決まらないからです。 前回の不合格の理由を直す: 本文: 並列の3つの答え（2段階・第一次の受検資格・勉強の前の確認）の円を右向き矢印で一列につなぎ、語りに無い順序・因果を作る。文字は指示と一致。直し方: 円と円の間の矢印を無くし、3つを並べるだけにする",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-answer.065f90b5.png",
+              "sha256": "065f90b51ed2eb4cd8d74a9ae914f1dcf4adf4ccc4669519298f0de38f89191a"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/answer-diagram.1da7651b.png",
+            "sha256": "1da7651be55d40698a20d4c23f63d79d4aca4fa77473c30ecb67e1c93a9133e8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "065f90b51ed2eb4cd8d74a9ae914f1dcf4adf4ccc4669519298f0de38f89191a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字列は指示と一字ずつ一致し誤字・余分な文字なし。段・合格証・日程の絵は内容に合い、矢印や端の切れ、字幕帯への侵入もない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "scope",
+          "inputSha256": "0394b4f689b94fd7db4e7e4bfc73f6576c5da8c6ad86996fe17438bb19f9d148",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この1本で分かること』。 図に入れる文字: 『受検資格』 『第一次と第二次の中身』 『合否の決まり方』 『申込から合格までの流れ』 『勉強の順番』 『次に見るもの』。 この場面の説明（文字にしない）: この動画では、受検資格、第一次と第二次の中身、合否の決まり方、申込から合格までの流れ、勉強の順番、次に見るものを話します。対象は土木の種別です。鋼構造物塗装と薬液注入の種別は扱いません。細かい表を全部覚える必要はありません。今の自分が、どの入口に立っているかをつかむ回です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-scope.9e6ad00b.png",
+              "sha256": "9e6ad00bbb850de4013e85124040a409d31a6881c794a676c6e272d376b160ba"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/scope-diagram.185d54fe.png",
+            "sha256": "185d54fe4612d701fa3eb8421e8e5a7bc1a0ecc8395008679def471f1c689b2b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9e6ad00bbb850de4013e85124040a409d31a6881c794a676c6e272d376b160ba"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと6項目の文字が指示と一致。矢印は語りと動画の章の順どおりで、絵の崩れと切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "two-stage",
+          "inputSha256": "f407f8c2183e809af505458c1203e3ef351a9c1e0f736a994b37fe4ee16f0914",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『取れる資格の順番』。 図に入れる文字: 『第一次に合格 → 2級技士補』 『第二次に合格 → 2級技士』 『技士は主任技術者を担える』。 この場面の説明（文字にしない）: まず全体の形です。第一次検定に合格すると、2級土木施工管理技士補になります。さらに第二次検定に合格すると、2級土木施工管理技士です。技士になると、建設業法上の主任技術者として、工事現場の施工管理を担えるようになります。第一次に受かった時点で、技士補という名前がつきます。途中の段階にも意味があるので、2つを一度に取れないと無駄になる、と考えなくて大丈夫です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-two-stage.78984727.png",
+              "sha256": "7898472789053a7fd9269f84314154ed1357f835d0338f31eb1a9d75fb682df9"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/two-stage-diagram.e0a6331c.png",
+            "sha256": "e0a6331c8c319b4252abb5f0e4262555d049bfff42248a3a47d11fc29585f17f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7898472789053a7fd9269f84314154ed1357f835d0338f31eb1a9d75fb682df9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字が一致。第一次から第二次へ上がる段の順と技士の説明が語りどおりで破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-two",
+          "inputSha256": "ec127b28270a69f7841ecb08ffb4716e3af4a9f942b54383d2bee08207cab9b1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問われる力の違い』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『第一次で問うもの』 『施工管理の知識（四肢択一）』、2行目 『第二次で問うもの』 『現場で使う力（記述式）』、3行目 『第一次を受ける条件』 『17歳から』、4行目 『第二次を受ける条件』 『実務経験を積んで』。 この場面の説明（文字にしない）: なぜ2つに分かれているのでしょうか。第一次は、施工管理に必要な知識を問います。第二次は、主任技術者として、その知識を現場でどう使うかを記述で問います。知識は年齢の条件だけで先に確かめられて、現場の力は経験を積んでから問う、という組み立てです。この違いを知っておくと、勉強の中身が途中で変わることも、前もって見込めます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-why-two.775ead39.png",
+              "sha256": "775ead395330333fca25f81717c2246e1a1454203c9c99617ac8a71f956383f8"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/why-two-diagram.7574b1b7.png",
+            "sha256": "7574b1b756a2cab9085fba7f7fb344680dd66c9602a304b748596430f83ab7c4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "775ead395330333fca25f81717c2246e1a1454203c9c99617ac8a71f956383f8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の項目と値が1字ずつ一致。罫線の表で行どうしの矢印は無く、切れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "age",
+          "inputSha256": "ed26f4b58ff179aa483bff1a01f41dc96fe350174f50b186b332ad15a265903c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度 第一次の受検資格』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『年齢』 『令和9年度中に17歳以上』、2行目 『学歴』 『問わない』、3行目 『実務経験』 『問わない』。 この場面の説明（文字にしない）: 受検資格です。令和9年度の第一次検定は、令和9年度中の年齢が17歳以上なら受けられます。学歴も実務経験も問いません。高校に在学していても、働き始めたばかりでも対象です。だから、現場の経験がまだ少ない人ほど、第一次を先に受ける意味があります。反対に、第二次は年齢だけでは受けられません。ここを混同しないようにしてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-age.772d028b.png",
+              "sha256": "772d028ba82739d974ab78be0e2490705894547469e13dc0777457d44e7e0d1b"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/age-diagram.0a573d9b.png",
+            "sha256": "0a573d9b61f8d6e4ca975577e2b569648cc97fc085b8a4c7a0fce967f9e369a8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "772d028ba82739d974ab78be0e2490705894547469e13dc0777457d44e7e0d1b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目と値が1字ずつ一致し、罫線の表に崩れや切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "second-new",
+          "inputSha256": "228e285dd136b536da0c3062757a8f55bc8412e7a52eba47c53982ff6e6a44aa",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第二次の新しい受検資格』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2級第一次の合格後』 『実務経験3年以上』、2行目 『1級第一次の合格後』 『実務経験1年以上』、3行目 『技術士第二次の合格後』 『実務経験1年以上（対象部門）』。 この場面の説明（文字にしない）: 第二次検定は条件があります。新しい受検資格では、2級第一次の合格後に実務経験3年以上。1級第一次の合格後なら1年以上。建設部門などの技術士第二次試験に合格した人は、その後1年以上です。年数は、どれも合格した後の経験を数えます。ですから、第一次に合格した年に、そのまま第二次を受けることは、この新しい数え方ではできません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-second-new.ea54e6cb.png",
+              "sha256": "ea54e6cbc7fd2065ac71f208eb05146fb7893d4647105a5d45346d6682732166"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/second-new-diagram.cd28ecbe.png",
+            "sha256": "cd28ecbea93a83c5c80a0e7e8075137d44f0836103c78856422056784150cfe1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ea54e6cbc7fd2065ac71f208eb05146fb7893d4647105a5d45346d6682732166"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目と値が一致。矢印は各行の合格から必要年数への対応で語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "second-old",
+          "inputSha256": "6ca8669e9f07cd4389828dba7f4fcaf4ff694818307261792a33d936b3fb2e4f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2つの数え方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『旧受検資格』 『学歴ごとの年数（令和10年度まで）』、2行目 『新受検資格』 『合格後の年数（令和6年度から）』、3行目 『旧資格の新規申込』 『書面』、4行目 『新資格の申込』 『インターネット』。 この場面の説明（文字にしない）: もう一つ、経過措置があります。令和6年度から令和10年度までは、学歴ごとの実務経験年数で数える、旧受検資格でも第二次を受けられます。どちらで申し込むかで、受けられる年が変わることがあります。自分がどれに当てはまるかは、受検の手引で確かめてください。学校を卒業してからの年数が十分にある人は、旧受検資格のほうが早く届く場合があります。両方の条件を並べて比べてから決めてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-second-old.1f7d6ea8.png",
+              "sha256": "1f7d6ea8ccb3fad01225dad6e8bc588b7fe19fc56281e4bb920ff45a9ae265a9"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/second-old-diagram.afdef0bc.png",
+            "sha256": "afdef0bc52fb5729555963593afaeff89490b95cdf64ed01d0abdac0792eb23e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1f7d6ea8ccb3fad01225dad6e8bc588b7fe19fc56281e4bb920ff45a9ae265a9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の項目と値が一致し、行どうしの矢印や偏った強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "first-content",
+          "inputSha256": "46751cbf54d9c77d88b48eb7efad0ea703b124483425ebde80a3c0ccd35170b7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第一次の4つの範囲』。 図に入れる文字: 『土木一般：土工・コンクリート・基礎工』 『専門土木：河川・道路・上下水道など』 『法規：建設業法・労働基準法など』 『施工管理法：工程・安全・品質』。 この場面の説明（文字にしない）: 第一次の中身です。範囲は、土木一般、専門土木、法規、施工管理法などで、マークシートの四肢択一です。全部の問題を解くのではなく、令和8年度は、必ず解く24問と、選んで解く21問の、合わせて45問でした。土工やコンクリートなどの土木一般から、河川や道路などの専門土木まで並びます。専門土木は範囲が広いので、現場で触れた工種から手をつけると、問題文の場面を思い浮かべやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-first-content.1dd7d466.png",
+              "sha256": "1dd7d466a9990a19de8f60de895c752368b1f32b0df2f4077108008b3be4ee48"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/first-content-diagram.b202f414.png",
+            "sha256": "b202f4142178ffaf47721c75aa7822fe718a47744fe8726677f0e643dcef050c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1dd7d466a9990a19de8f60de895c752368b1f32b0df2f4077108008b3be4ee48"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4範囲の文字が一致し、各アイコンに読み違える崩れや矢印は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "first-numbers",
+          "inputSha256": "f5ea7eac86cd6deaabbd7d9bc5de48427de41ed544e540cc5e66b8e5e127b6c7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度 前期の第一次』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『出題』 『66問』、2行目 『解答』 『45問』、3行目 『合格基準』 『得点60%以上（目安27問）』。 この場面の説明（文字にしない）: 数で見ると、令和8年度の前期は66問出題で、解くのは45問でした。合格基準は得点の60パーセント以上で、この回では27問が目安です。問題数や選び方は、年度の問題で確かめてください。合格基準は、試験の実施状況で変わる可能性があると手引に書かれています。半分以上を解いて、その6割を正解する試験です。苦手な問題を全部つぶすより、取れる問題を落とさないことが大切です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-first-numbers.091e54d6.png",
+              "sha256": "091e54d64311e482434bb91520c28515176b3ab7b70a42e4ba68a2db674ea2a4"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/first-numbers-diagram.3cb618b6.png",
+            "sha256": "3cb618b670c5e6b877b4b08f552887f7a5927a3921d7d6fed9b8f679312828fc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "091e54d64311e482434bb91520c28515176b3ab7b70a42e4ba68a2db674ea2a4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと出題66問・解答45問・得点60%以上（目安27問）が1字ずつ一致し、破綻なし",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "second-content",
+          "inputSha256": "891fab66ff5dcf7fddc5d88e2ebdab1d6de45d57367ffac92db1f4cfdd7808f1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第二次の2本柱』。 図に入れる文字: 『施工経験記述：自分の工事を書く』 『学科記述：土工・コンクリートなど』 『経験していない工事は書けない』。 この場面の説明（文字にしない）: 第二次は記述式です。自分が経験した土木工事について書く施工経験記述と、土工やコンクリート、品質管理、安全管理などを問う学科記述があります。施工経験記述は、必ず解く問題です。経験していない工事を書くことはできません。自分の工事で書けるかが、準備の中心になります。記述の試験なので、知っているだけでは点になりません。自分の言葉で、状況と対応を書き切る必要があります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-second-content.ace6dde4.png",
+              "sha256": "ace6dde480213ddde4b8d5b2caff319fe895285f1604843b46aa7539f40521bd"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/second-content-diagram.2dd9b424.png",
+            "sha256": "2dd9b424c77f0d24d90858ec1b40e05335f6a5abae07fa7d7b9b7f9b9767dc1c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ace6dde480213ddde4b8d5b2caff319fe895285f1604843b46aa7539f40521bd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2本柱と注記の文字が一致し、書類と土工の絵に破綻は無く下端の切れも無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass",
+          "inputSha256": "dce474a64c727bf385f9249d57c2c1f578d7caf0744e81e8b72b6c4b58a8aaa4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合否の基準』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『第一次』 『得点60%以上』、2行目 『第二次』 『得点60%以上』、3行目 『第二次の配点』 『公表されていない』。 この場面の説明（文字にしない）: 合否は、第一次も第二次も、得点60パーセント以上が基準です。第二次は記述式で、配点は公表されていません。ですから、何点取れたかを自分で正確に計算することはできません。なお、不合格の場合の第二次の成績は、AからCの評定のうち、BかCで通知されます。書く問題は、答え合わせをしても自分の点が読めません。だからこそ、指示された内容を漏らさず書くことを、練習のときから意識します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-pass.e34bf041.png",
+              "sha256": "e34bf0416be9e438d34a8ad8810b9548b6798cde0512dc261c541b25999914f7"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/pass-diagram.9747166f.png",
+            "sha256": "9747166f1f1ec0a6e27eb0497aab005a4edc09f6cab4f516d3212221938b8fd3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e34bf0416be9e438d34a8ad8810b9548b6798cde0512dc261c541b25999914f7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目と値が一致し、罫線の表に矢印や偏った強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rate",
+          "inputSha256": "f4f7c09a876a87a7cd95831c520edff4b6c605555031371dca3ff46466af2a51",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度の合格率（土木）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『第一次 前期』 『51.8%』、2行目 『第一次 後期』 『49.7%』、3行目 『第二次』 『53.7%』。 この場面の説明（文字にしない）: 令和7年度の合格率は、第一次の前期が51.8パーセント、後期が49.7パーセント、第二次が53.7パーセントでした。半分ほどの人が合格に届いていない試験です。合格率は年度で大きく動くので、易しい年に当たるのを待つより、基準の60パーセントを超える準備をするほうが確実です。数字は目安です。受ける人の構成や制度の改正でも変わるので、低い年があっても、それだけで難しくなったとは言えません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-rate.982ee2ab.png",
+              "sha256": "982ee2ab170816065091dd5f6fb23746cdab664adf71ed0e0fcf5ec50ab9728c"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/rate-diagram.0c5dc29d.png",
+            "sha256": "0c5dc29df11cdcdd07adec00fa7cd0cedb15dc711732a7924f43fe652982f5b1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "982ee2ab170816065091dd5f6fb23746cdab664adf71ed0e0fcf5ec50ab9728c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと51.8%・49.7%・53.7%が一致し、棒の長さの大小も数値の順と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule-early",
+          "inputSha256": "4d31727c4f2eae7c09716d95aabe160cdde5808b08fe784aab0951c9f0d01aaf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度 第一次（前期）』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『手引の掲載予定』 『2月18日』、2行目 『申込』 『3月3日〜3月17日』、3行目 『試験』 『6月6日』、4行目 『合格発表』 『7月6日』。 この場面の説明（文字にしない）: ここから日程です。令和9年度は、第一次の前期の申込が3月3日から3月17日まで、試験が6月6日、合格発表が7月6日です。前期は第一次だけで、種別は土木のみです。受検の手引の前期版は、2月18日に掲載予定とされています。申込は2週間ほどです。思い立ってから書類をそろえると間に合わないこともあるので、手引が出たら早めに目を通してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-schedule-early.78a985c2.png",
+              "sha256": "78a985c29ec2f95b818374aebfd0d4f7785daef6e5410e4f75a6f7846ac89e99"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/schedule-early-diagram.f22e7f55.png",
+            "sha256": "f22e7f55391f6658e980940d7a48a9b7f250079e323421bdec8fd901e4a55e05",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "78a985c29ec2f95b818374aebfd0d4f7785daef6e5410e4f75a6f7846ac89e99"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の日程が1字ずつ一致し、時系列の線の並び順も正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule-late",
+          "inputSha256": "1532a7b91010b0b4dfa8a8479da7b218ed79478fb8e13757d2057626870a220a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度 後期・第二次』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込』 『7月7日〜7月21日』、2行目 『旧資格の用紙（郵送）』 『7月13日まで』、3行目 『試験』 『10月24日』、4行目 『第一次の発表』 『12月2日』、5行目 『第二次の発表』 『令和10年2月2日』。 この場面の説明（文字にしない）: 後期は、申込が7月7日から7月21日まで、試験が10月24日です。第一次の後期の合格発表は12月2日、第二次の合格発表は令和10年の2月2日です。第二次だけの申込も、第一次と第二次を同時に申し込む場合も、この夏の受付です。旧受検資格で新しく申し込む人は、書面の申込用紙を先に買います。郵送の販売は7月13日までです。春を逃しても、後期があります。第二次を受けたい人は、この夏の2週間を逃すと、次の年になります。予定表に申込の開始日を先に書き込んでおきましょう。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-schedule-late.9c1bb14a.png",
+              "sha256": "9c1bb14a0ab3a49b3761c79316df4ccd84d75f4238dbf67b6b64be3cba2be13d"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/schedule-late-diagram.1f591b35.png",
+            "sha256": "1f591b358960e8eee057516e7a062962d056aa650a1236ddd1a55454b9abbc3a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9c1bb14a0ab3a49b3761c79316df4ccd84d75f4238dbf67b6b64be3cba2be13d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5行の日程が1字ずつ一致し、罫線の表に崩れや切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "apply",
+          "inputSha256": "846216607b6eb85232e73caec17b36a0b189ad3e304c43dcb9edd2a8ea1f8bcb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和9年度の申込』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『第一次のみ』 『6,000円』、2行目 『第二次のみ』 『6,000円』、3行目 『第一次・第二次』 『12,000円（旧受検資格）』、4行目 『ネット申込』 『別に250円』。 この場面の説明（文字にしない）: 申込の入口は3つです。第一次だけ、第二次だけ、第一次と第二次の同時申込です。同時申込は、旧受検資格の人が対象です。受検手数料は、第一次が6,000円、第二次が6,000円、同時なら12,000円です。インターネット申込は、ほかに事務手数料250円がかかります。コンビニ払いは、締切の3日前までしか選べません。締切の直前は、支払い方法にも注意してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-apply.4e0db841.png",
+              "sha256": "4e0db84101f630e5de8fe82823c8734272ee845f340fdf3621cf11a27f25f1a4"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/apply-diagram.a4ceaad8.png",
+            "sha256": "a4ceaad84d442a26d2e9c97697dd3045feccbbfe24d19b96a27a13ecc6f00d18",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4e0db84101f630e5de8fe82823c8734272ee845f340fdf3621cf11a27f25f1a4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の区分と金額が1字ずつ一致し、余分な文字や矢印は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "after",
+          "inputSha256": "2d2b33058a2fc17d87c896c19a6d2a9b248778136e9c0f531625d805b9691391",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込から合格まで』。 図に入れる文字: 『受検資格を確かめる』 『手引を読んで申し込む』 『受検票が届いて受験』 『合格発表』 『経験を積んで第二次へ』。 この場面の説明（文字にしない）: 流れをつなぐと、こうなります。受検資格を確かめ、手引を読んで、期間内に申し込む。受検票が届き、試験を受けて、合格発表を待つ。第一次の合格は、第二次を受ける年がすぐでなくても使えます。経験が足りない間に第一次を済ませておけるのは、この仕組みがあるからです。働きながらでも、区切りごとに進められます。今年はここまで、と決めて取り組めば、途中で見失いにくくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-after.e9c621f4.png",
+              "sha256": "e9c621f44c968975391dd85abba46ba3a2519025556e0302693450d13867c633"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/after-diagram.4300824e.png",
+            "sha256": "4300824e881776ad9d27d9288cfe317fb1b0fad3b17bf15e829e5aec2b40343b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e9c621f44c968975391dd85abba46ba3a2519025556e0302693450d13867c633"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5段階の文字が一致し、矢印の順が語りの流れどおりで絵の崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order",
+          "inputSha256": "8d3f10f2091c86e480c965bf6daa0535795d6d4b68f970b80e37e701d67f1bbb",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『勉強の順番』。 図に入れる文字: 『1 受検資格と申込期間』 『2 第一次の過去問』 『3 工事の記録を残す』 『4 第二次の記述練習』。 この場面の説明（文字にしない）: では勉強の順番です。一番目は、受検資格と申込期間の確認。二番目は、第一次の過去問。三番目は、自分の工事の記録を残すこと。四番目は、経験記述と学科記述の練習です。期間を逃すと勉強しても受けられないので、確認が先です。逆の順番にすると、書く練習をしたのに受けられない、という無駄が出ることがあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-order.9f0b9051.png",
+              "sha256": "9f0b9051b939581018a60c5cabfff76791e81c094e3588cf420703d3d7b998d5"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/order-diagram.dd5b95a8.png",
+            "sha256": "dd5b95a8ea985182f448214403d7e1e9f674d89e2b5b6df4a9d8e546fc14c29d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9f0b9051b939581018a60c5cabfff76791e81c094e3588cf420703d3d7b998d5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと1から4の文字が一致し、矢印の順が語りの勉強順と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "why-first",
+          "inputSha256": "6947666987dc9736a9e2758e5965254a90b6b6ddec0f762563b8b7d1d57798e7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『過去問から入る』。 図に入れる文字: 『過去問を解く』 『間違えた所をテキストで確認』 『もう一度解く』 『第二次の学科記述の土台に』。 この場面の説明（文字にしない）: 過去問から入るのは、何がどの深さで問われるかが先に分かるからです。テキストを初めから読むと、どこに時間をかけるかを決められません。解いて、間違えた所だけテキストに戻ります。分からない分野は、選択問題なら後回しにする判断もできます。第一次の知識は、第二次の学科記述の土台にもなります。過去問を解くと、数値で覚えるものと、考え方で解くものの区別もついてきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-why-first.354725db.png",
+              "sha256": "354725dbba0586b6c8d40352260ded914a4f9f43e4805056eb756435b7b6b97d"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/why-first-diagram.f55ef6f7.png",
+            "sha256": "f55ef6f7c9fe63e9824b4cf8171173e07ee63d1f0e202ebe2b47a4ff41005eac",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "354725dbba0586b6c8d40352260ded914a4f9f43e4805056eb756435b7b6b97d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4つの文字が一致し、解く・確認・解き直し・土台の流れは語りと矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "record",
+          "inputSha256": "c2eb20d13ad64de39c8a8e3410421b76e04310daf525ba84390eb141bccc17fe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『今のうちに残すもの』。 図に入れる文字: 『工事名・発注者・工期』 『自分の立場』 『起きた課題と対応』 『施工計画書・打合せ記録』。 この場面の説明（文字にしない）: 工事の記録は、第二次の直前に思い出そうとすると苦労します。工事名、発注者、工期、自分の立場、起きた課題と、その対応。私は元、自治体の土木職で、工事を発注する側にいました。施工計画書や打合せの記録を残しておくと、あとで工事をたどる手がかりになります。数値も一緒に残しておくと、あとで記述を具体的にしやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-record.285b995f.png",
+              "sha256": "285b995ff2985249ad5f2adbd181de7985e3ba050f029299b16f25bd70291696"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/record-diagram.71012cd9.png",
+            "sha256": "71012cd977c0448af484c02746d07d1365b80fbecc69fd527e45566cf706dae4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "285b995ff2985249ad5f2adbd181de7985e3ba050f029299b16f25bd70291696"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4項目の文字が一致し、つなぎ線は矢印でなく並列の関係を示し、絵の崩れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "write",
+          "inputSha256": "7300293b99c95eb930b7a35f15ad88a223fa8d1f8277584eb54fb2b70324ea94",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『経験記述の準備』。 図に入れる文字: 『品質・安全・工程で整理』 『課題と対応を具体的に』 『数値と行為が書けているか』 『現場を知る人に読んでもらう』。 この場面の説明（文字にしない）: 経験記述は、品質、安全、工程のように、管理の種類を指定して問われます。令和6年度から形式が変わり、複数の管理項目を書く形になりました。どれが出ても書けるよう、自分の工事で整理しておきます。書いたら、数値と実際の対応が書けているかを読み返し、現場を知る人にも見てもらいます。第一次の勉強をしている間に、題材の候補を1つか2つ決めておくと、切り替えが楽になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-write.d7d19de7.png",
+              "sha256": "d7d19de774f6bba82d4168d44c512c8880ebb2a29bbcf18ffc6ef28de4f78da4"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/write-diagram.29be7082.png",
+            "sha256": "29be70829942276a7b0ee24950414d5de3e1c84c026bfba233417d2d500ee082",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d7d19de774f6bba82d4168d44c512c8880ebb2a29bbcf18ffc6ef28de4f78da4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4段階の文字が一致し、整理から読んでもらうまでの矢印の順が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "82beed2d8a71b566d8ca794ad6269ca905dd2eb13a6ac4a198aa4c5cce34658c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 図に入れる文字: 『第一次は17歳から／第二次は実務経験』 『基準は得点60%以上』 『令和9年度の申込は3月と7月』 『確認 → 過去問 → 記録 → 記述』。 この場面の説明（文字にしない）: まとめます。第一次は17歳から実務経験なしで受けられ、合格すると技士補。第二次には実務経験が要ります。基準はどちらも得点60パーセント以上。令和9年度は、前期の申込が3月3日から、後期と第二次が7月7日からです。勉強は、確認、過去問、記録、記述の順です。迷ったら、今の自分が受けられる検定はどれか、というところに戻ってください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-summary.b3d8b91d.png",
+              "sha256": "b3d8b91d4c95cc4f68bedfee572b890e19f9f63fec6b8b76b8653f01a2d970e6"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/summary-diagram.de3d6f82.png",
+            "sha256": "de3d6f82a1c7b695626955c0bf6cea98946509ad9065f89f8e702eb5726b53ec",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b3d8b91d4c95cc4f68bedfee572b890e19f9f63fec6b8b76b8653f01a2d970e6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行と4段の順の文字が一致し、矢羽根の順が語りどおりで切れは無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next",
+          "inputSha256": "5e034897c2b5121773b9093151242a1f51aa286e6354ec0d91efa15ef15aa55b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『いまの立ち位置で選ぶ』。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『第一次から始める』 『過去問を1年分開く』、2行目 『第二次が近い』 『2級第二次の全体像の回』。 この場面の説明（文字にしない）: 次に見るものです。第二次の中身をもう少し知りたい人は、このチャンネルの、2級の第二次検定の全体像の回へ。経験記述の出題テーマと、学科記述を1問解く見本があります。第一次から始める人は、サイトの過去問を1年分、まず開いてみてください。どちらにしても、今日のうちに自分の年齢と実務経験を書き出しておくと、次の一歩が決めやすくなります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-next.e5520639.png",
+              "sha256": "e55206397420833bd5db6ef4cef632d53ab04146a32dfb8cbf9b8745fe9c9b2d"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/next-diagram.f5cab970.png",
+            "sha256": "f5cab9708c1e73edb1bcef1ae547e2cdc30ad1cedc71d9e1c92d833c0a9dfb9e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e55206397420833bd5db6ef4cef632d53ab04146a32dfb8cbf9b8745fe9c9b2d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2行の項目と値が一致し、矢印は各行の立場から行き先への対応で語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "88a08bd8f85785c088ce597b11ec2c011065202fc469f792fc84894bcdb04237",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #2A7050 と濃色 #1C5038の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の行動』。 図に入れる文字: 『概要欄の試験概要の記事を読む』 『令和9年度の手引を確かめる』。 この場面の説明（文字にしない）: 受検資格、区画ごとの出題数、合格率の表は、概要欄の2級土木の試験概要の記事にまとめています。申し込む前に、全国建設研修センターの最新の手引も確かめてください。 前回の不合格の理由を直す: 本文: 並列の2つの行動（概要欄の記事・手引の確認）を大きな矢印でつなぎ、記事を読んだ後に手引という語りに無い順序を作る（語りは「手引も確かめて」）。文字は指示と一致。直し方: 矢印を無くして2つを並べる",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/factory/raw-cta.830dd8f7.png",
+              "sha256": "830dd8f78b26d1d55787f9d2502d3d4490ccc74c345751c2c04fe5acbd641951"
+            },
+            "generatedAt": "2026-12-29T02:05:25.098Z"
+          },
+          "output": {
+            "path": ".tmp/media/civil-construction-2/c2-shiken-zentaizou/work/cta-diagram.79127044.png",
+            "sha256": "7912704460054c523c73af07ff4a34e51c3d1df7b582d127c6c3bd7cc1ef5f74",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "830dd8f78b26d1d55787f9d2502d3d4490ccc74c345751c2c04fe5acbd641951"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T02:05:25.098Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し『次の行動』と2つの文字列は指示と一字ずつ一致。記事画面と手引の本の絵は内容に合い、擬似文字や端の切れ、字幕帯への侵入もない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}
