@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-28T22-40-07Z",
-  "collectedAt": "2026-12-28T22:40:07.823Z",
+  "runId": "2026-12-29T23-30-10Z",
+  "collectedAt": "2026-12-29T23:30:10.153Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "33178b3f2",
+  "scriptVersion": "df7939783",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 174,
+  "targetCount": 168,
   "items": [
     {
       "slug": "/exam/pe-comprehensive-management/keywords/hr-systems",
@@ -47,23 +47,6 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/civil-construction-1/guide/career-salary",
-      "url": "https://doboku-note.com/exam/civil-construction-1/guide/career-salary",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/18 23:33:08",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
       "slug": "/exam/civil-construction-2/guide/quit-or-stay",
       "url": "https://doboku-note.com/exam/civil-construction-2/guide/quit-or-stay",
       "inspected": {
@@ -77,57 +60,6 @@
       "request": {
         "requested": false,
         "status": "already-indexed"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-comprehensive-management/keywords/followership",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/followership",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/17 19:49:25",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/civil-construction-1/primary/h30-b",
-      "url": "https://doboku-note.com/exam/civil-construction-1/primary/h30-b",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/17 22:13:32",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/standards/mlit/common/3-2-6",
-      "url": "https://doboku-note.com/standards/mlit/common/3-2-6",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "検出 - インデックス未登録",
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
       },
       "reachedVerdict": true
     },
@@ -149,40 +81,6 @@
       "reachedVerdict": true
     },
     {
-      "slug": "/exam/pe-comprehensive-management/past-exams/r02-secondary",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/r02-secondary",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/17 2:50:24",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-comprehensive-management/keywords/accident-cost",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/accident-cost",
-      "inspected": {
-        "state": "not-indexed",
-        "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/21 16:24:44",
-        "discoveredVia": "sitemap",
-        "crawlAllowed": true,
-        "indexingAllowed": true
-      },
-      "request": {
-        "requested": true,
-        "status": "accepted"
-      },
-      "reachedVerdict": true
-    },
-    {
       "slug": "/exam/pe-comprehensive-management/keywords/location-limited-employee",
       "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/location-limited-employee",
       "inspected": {
@@ -200,10 +98,10 @@
       "reachedVerdict": true
     }
   ],
-  "status": "ok",
+  "status": "no-requests",
   "summary": {
-    "inspected": 11,
-    "accepted": 6,
+    "inspected": 5,
+    "accepted": 0,
     "alreadyIndexed": 4,
     "unreadable": 0
   }
