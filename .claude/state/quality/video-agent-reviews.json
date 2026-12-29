@@ -1040,12 +1040,12 @@
       "contentDigest": "f2aaab9e9958c3b265e4a6de3dbf0a15c3fe732cba0630004a0a1e27853c6b33"
     },
     "civil-construction-1/c1-kouzou-suiri-kiso/youtube.longform": {
-      "verdict": "fail",
-      "note": "場面087「水平な管」: 左のマノメーターの水面の高さに引いた破線に「位置の高さは同じ」と書いてあり、圧力水頭の水面を位置の高さと読み違える。破線を外すか管の中心軸に引き直す。場面113「答え3」: 「速度水頭が増える」の吹き出しが変化前(左)の小さい区画を指している。変化後(右)の区画を指すように直し、前後の棒がどちらの管かも示す。軽微: 場面046の図は上の部分の中心が5の高さに描かれていない(下の中心1に対し約3.2)。表紙・題名・場面順・CTA・試験日の記述に問題は見当たらない。場面の確認は一覧画像と一部の原寸のみ。音声は未確認",
-      "at": "2026-12-29T00:25:03.277Z",
-      "visualDigest": "bb2aa05efa7e121d449e9236ea4b27f378048722b0b33f4afe9c62c5e642932c",
-      "finalDigest": "02e139c1939251b2abf1fc540c970573cd56f756a10e561d8442c3214728f598",
-      "contentDigest": "02e139c1939251b2abf1fc540c970573cd56f756a10e561d8442c3214728f598"
+      "verdict": "pass",
+      "note": "表紙・題名・全119場面の一覧(一部は原寸)・台本を確認。文字の切れ・重なり・誤字は見当たらず、順序は台本と一致。有料CTAは1次出る順ノート1件(ほかに無料解説リンク)で資格・時期に合う。日程の断定なし。音声は未確認、動画ファイルの再生も未確認",
+      "at": "2026-12-29T01:37:57.289Z",
+      "visualDigest": "c4a162086fd56370276aa9bb82e8d89cd359449ba221f897e4cdd75f927c6fdc",
+      "finalDigest": "a8e9ce491a2c33e435958b3900cf9d9c37ddc479b84e145c6959ae68d625402c",
+      "contentDigest": "a8e9ce491a2c33e435958b3900cf9d9c37ddc479b84e145c6959ae68d625402c"
     },
     "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform": {
       "verdict": "pass",
@@ -1134,6 +1134,38 @@
       "visualDigest": "66e4e4d9ed71efe698b24803fcb16f8b626b5cbb18b41c2d54b4dea18446b9e2",
       "finalDigest": "8dbe91c14425ab8f280d5ef8ffd5aeb7d1f42d1b5860eacb257d2ba1fd33d411",
       "contentDigest": "8dbe91c14425ab8f280d5ef8ffd5aeb7d1f42d1b5860eacb257d2ba1fd33d411"
+    },
+    "civil-construction-1/c1-next-pe-construction/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全46場面の一覧・台本・説明文を確認。題名と表紙は中身に合い、切れ・重なり・誤字は見当たらない。場面順は台本どおり、CTAはサイト記事1件、日程は暦と矛盾なし。軽微: 場面3の表は「すること: 語らない/保証しない」と読み取りにくい（意味は台本と一致）。表紙の見出し3行目は「別」で止まる。音声と完成動画の再生は未確認。公開枠は期限切れ（slotExpired）",
+      "at": "2026-12-29T01:34:44.203Z",
+      "visualDigest": "cefdf47367d2023af008a92d75cd79a7b9dfad7799c426b400be7ec8ebeabb46",
+      "finalDigest": "6f77cff804bc6ef9aad18d11f50ec52eb464d4226c4185eb2d68fd396b4d7a67",
+      "contentDigest": "6f77cff804bc6ef9aad18d11f50ec52eb464d4226c4185eb2d68fd396b4d7a67"
+    },
+    "applied-information-engineer/ap-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と場面一覧26枚(一部は原寸)を確認。題名・台本の順と一致し、切れ・重なり・誤字は見当たらない。日程は exam-calendar.json と一致、手数料・申込・成績照会はIPAの公開ページ(2026-12-29取得)と一致、合格率はサイト記事と一致。CTAは1件でリンク先は200。動画の再生と音声は確認していない",
+      "at": "2026-12-29T01:40:03.437Z",
+      "visualDigest": "e2168bd9c29463c33a4b613b6578cade53d9e78c40777b940775134d5a663042",
+      "finalDigest": "6ae48518bcdf0ec48e468806ca4fdbb02e1b4b0c26db472c840d85ebbd96a958",
+      "contentDigest": "6ae48518bcdf0ec48e468806ca4fdbb02e1b4b0c26db472c840d85ebbd96a958"
+    },
+    "pe-fisheries/pf-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全20場面の一覧・台本・説明文を確認。表紙と題名は中身に一致し、場面順は台本どおり、切れ・重なり・誤字は見当たらない。CTAはサイト記事1本。令和8/9年度の値はサイト記事と一致（exam-calendar.jsonには令和9年度の水産の日程が未登録で矛盾はなし。MEXT原文は今回開いていない）。軽微: 説明文の定型文とタグが受検表記（技術士は受験）。音声と動画本体の再生は未確認。",
+      "at": "2026-12-29T01:43:07.445Z",
+      "visualDigest": "aa9c996d4eb585e8c1429ac04dc5da8be3b9775c84a6099e4cba6e952bf5ac67",
+      "finalDigest": "91b6a19fd15b4f4667020e3c7ee0ccdd63255f5ec2d0123f81cb4f5764c85a71",
+      "contentDigest": "91b6a19fd15b4f4667020e3c7ee0ccdd63255f5ec2d0123f81cb4f5764c85a71"
+    },
+    "concrete-engineer/ce-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・全20場面(一覧と主要場面の原寸)を台本と照合。順序一致・切れ誤字なし。CTAは試験概要の記事1件。日程・受験料・受験資格はexam-calendarとサイト記事に矛盾なし。軽微: 場面5の表は経路Bの見出しが2行に重複(誤りではない)。未確認: 音声・動画の通し再生・JCIの原典PDF(基準点や改正1年以内の扱い等)との突合",
+      "at": "2026-12-29T01:43:40.923Z",
+      "visualDigest": "9f7cb24e72c931005d3a36827d56fa76db59f8ebc4bce33ce38eeb8a40d59b99",
+      "finalDigest": "09c22c74ec7db6e7b1468cc9df95f530d5cd259f41b0a7debd8c4b638af7b05f",
+      "contentDigest": "09c22c74ec7db6e7b1468cc9df95f530d5cd259f41b0a7debd8c4b638af7b05f"
     }
   }
 }

@@ -1,0 +1,771 @@
+{
+  "revisions": {
+    "cover-pop-20261229": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #168080 と濃色 #0F6262、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『コンクリ技士』『試験の』『全体像』を大きく配置。上部の黄色帯に小さく『元発注者が解説』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-cover.c2b639a9.png",
+          "sha256": "c2b639a950f0993c56ec496bbef30498c3c9d2f060a3699e03daf3f46c3c63a1"
+        },
+        "generatedAt": "2026-12-29T01:40:01.036Z"
+      },
+      "copy": {
+        "exam": "concrete-engineer",
+        "headline": [
+          "コンクリ技士",
+          "試験の",
+          "全体像"
+        ],
+        "authority": "元発注者が解説"
+      },
+      "output": {
+        "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/cover-pop.6b13ca19.png",
+        "sha256": "6b13ca19ebc397a83903bb4bfc78751aab2ae4433153f3a634350d54ff773189",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "c2b639a950f0993c56ec496bbef30498c3c9d2f060a3699e03daf3f46c3c63a1"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-29T01:40:01.036Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指示の4つの文字列とヘルメットのdoboku-noteが一字ずつ一致し、先生の顔・服装と手指に破綻がない。「全体像」の縁取りは下端18%の帯へわずかに入るが可読性に影響しない",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261229": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "172f6fdd7aea1c15809ce2495677cb92a7810b0a88d90ab9ceafac57cea6dcb9",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『確かめる順番』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『1 受験資格』 『2 試験の中身』 『3 合否の決まり方』 『4 申込から登録』 『5 勉強の順番』。 この場面の説明（文字にしない）: 先に答えです。まず受験資格。次に試験の中身と、合否の決まり方。それから申込から登録までの日程。勉強の計画は、そのあとです。受けられるかどうかで必要な準備が変わり、試験の形で練習の仕方が変わるからです。この順で見ていきます。知りたいのは勉強法かもしれませんが、条件を確かめずに始めると、受けられない年に時間を使うことになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-answer.88f4a2d2.png",
+              "sha256": "88f4a2d2bb6dbdf298e466308b5bf03dfdaa54370bb6827d437e33adb06312f2"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/answer-diagram.07c6456b.png",
+            "sha256": "07c6456b0c93e776687f1eca48d29349ee99c464b710cb3155745bc55300cf36",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "88f4a2d2bb6dbdf298e466308b5bf03dfdaa54370bb6827d437e33adb06312f2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5段階の番号・項目名が指示と一致し、語りの順番どおりの矢印で、文字の崩れや端の切れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "who",
+          "inputSha256": "3c2b8cb870f87e8c59f9d0bbff7710cc4465c2441bdc002f92b0f828669f7df4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『資格の位置づけ』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『技士』 『日常の技術業務を実施』、2行目 『主任技士』 『計画・管理・指導』、3行目 『次の資格』 『診断士の受験資格の一つ』。 この場面の説明（文字にしない）: コンクリート技士は、日本コンクリート工学会が認定する資格です。製造、施工、試験、検査、管理といった、日常の技術的な業務を実施する能力のある技術者と位置づけられています。上の区分の主任技士は、計画や指導まで担う位置づけです。また、この二つの資格は、コンクリート診断士の受験資格の一つにもなっています。製造の工場だけでなく、現場の施工、製品の製造、試験や調査、維持管理など、コンクリートに関わる幅広い仕事が対象です。受けるかどうかは、自分の仕事のどこで使うかを考えて決めると、勉強の続け方も決まります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-who.b6dc8ed7.png",
+              "sha256": "b6dc8ed7767fd915d000d34609a8f0d82e3fcbd0875535a0b8ffe56ff1916859"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/who-diagram.306b0719.png",
+            "sha256": "306b0719b14a987accca6d76e03da2207ded74c2d87884e0142a5570f9b4df10",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b6dc8ed7767fd915d000d34609a8f0d82e3fcbd0875535a0b8ffe56ff1916859"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目・値が指示と一致し、語りの位置づけと矛盾せず、行を矢印で結んでいない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "orderer",
+          "inputSha256": "6222d8251795df9c39553c8b93cee1bf9d6825cbc16d21f32b4cb1820c73cac6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『仕様書とのつながり』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『生コン工場を選ぶ条件』 『技術者の常駐』 『例 コンクリート主任技士等』。 この場面の説明（文字にしない）: 元自治体の土木職、つまり発注する側だった立場から一つ補足します。受験の案内には、国の土木工事共通仕様書の記述が載っています。生コンの工場を選ぶ条件に、技術的な業務を実施できる技術者の常駐があり、例として主任技士などが挙がっています。資格は、工場の体制を確かめる場面につながっています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-orderer.f2b0d2cb.png",
+              "sha256": "f2b0d2cb8354f8b655375ab9bffdbc1f442ae7ff0b01488a44b1888741528c31"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/orderer-diagram.7923abf2.png",
+            "sha256": "7923abf238cbbba75b0170ef1332d3baa3bcfa0a7273060c79b103358fd76ea4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f2b0d2cb8354f8b655375ab9bffdbc1f442ae7ff0b01488a44b1888741528c31"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3項目の文字が指示と一致し、工場の条件から常駐、例示へ進む並びが語りどおりで、図の破綻がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility",
+          "inputSha256": "6908f888af9118a242441a35896978939af6270428c1bd905db66369cb9f4bd6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度の受験資格』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『経路A』 『診断士・一級建築士・技術士（建設）などの登録』、2行目 『経路B』 『実務経験1年以上』、3行目 『経路B』 『学歴・年齢は問わない』。 この場面の説明（文字にしない）: では受験資格です。令和8年度の条件は、大きく二つの経路です。一つは、診断士や一級建築士、建設部門の技術士など、指定された資格を登録している人。もう一つは、コンクリートの技術関係業務の実務経験が一年以上ある人です。一級の土木や建築の施工管理技士は、監理技術者資格者証を持っている場合です。ほかに、大学院でコンクリートの研究をした期間を使う区分もあります。一年以上の経路は、学歴も年齢も問いません。指定資格の経路は、実務経歴書の記入や勤務先の証明が要りません。まず手元の資格が一覧に当たるかを見て、当たらなければ実務経験を確かめる、という順が早道です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-eligibility.f28dcdab.png",
+              "sha256": "f28dcdabbe0214b95bf2d6a775c491d04eab76080337807a8ce1b2b23e928f95"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/eligibility-diagram.c36d7976.png",
+            "sha256": "c36d7976d14d9043e500667b43d3461d19f96a15b95d574eb273bc61972e0efb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f28dcdabbe0214b95bf2d6a775c491d04eab76080337807a8ce1b2b23e928f95"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと経路A・Bの3行が指示と一字ずつ一致し、語りの二つの経路と矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility-change",
+          "inputSha256": "624fa22d7d6df4139c7fee01b9df184c345c872e01dd656dc1ab786247dee80c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『改定の前と後』。 構図: 左右2つの枠を比べ、右を強調する構図。 左の列の見出し『以前』、右の列の見出し『令和8年度』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 項目『学歴による受験資格』 左『あった』 右『なくなった』、2行目 項目『必要な実務経験』 左『1年より長い』 右『1年以上』。 この場面の説明（文字にしない）: 注意したいのは、令和8年度に条件が変わったことです。以前あった学歴による受験資格は、なくなりました。必要な実務経験が一年以上に短くなったことに伴う変更です。古い体験談や古い表を見て判断すると、間違えます。経路の区分や必要な年数は、受ける年度の受験の案内で、もう一度確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-eligibility-change.2bca964b.png",
+              "sha256": "2bca964b33f81f1f3dc3701686bd3129dc55baed948eacbd8cfd152d84a710a3"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/eligibility-change-diagram.4ae98ebf.png",
+            "sha256": "4ae98ebf70abc9a64998c72204491e68462f7c7e3eb02e295fad329c8c96b877",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2bca964b33f81f1f3dc3701686bd3129dc55baed948eacbd8cfd152d84a710a3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し・列名・2行の文字が指示と一致し、強調は語りの対象である令和8年度の列に付いている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "eligibility-check",
+          "inputSha256": "e4ae15e49819a98b2b46d2c15907a0ba7186a2a3f4194c952adec523a23220cd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『実務経験の確かめ方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『仕事の中身』 『品質管理や施工管理など』、2行目 『基準日』 『令和8年度は9月1日』、3行目 『証明』 『勤務先の証明が必要』。 この場面の説明（文字にしない）: 実務経験で受ける人は、二つを確かめます。一つは仕事の中身です。配合の確認、受入検査、品質管理、施工管理のように、コンクリートに技術的に関わった業務かどうか。販売や営業などは、原則として認められません。もう一つは基準日です。令和8年度は、九月一日時点で数えました。勤務先の証明も必要です。期間が一年に近い人は、申込の締切ではなく基準日で数えてください。複数の勤務先を合わせるときは、期間と仕事の内容を整理しておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-eligibility-check.26f7a18b.png",
+              "sha256": "26f7a18bcb55cb8e57948bb5f3b813532d920024800b2edf95c1c88838a64f94"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/eligibility-check-diagram.7d26f1e9.png",
+            "sha256": "7d26f1e9b67ecf181e4bff572de378392450dd0a11237d0eb5b01551002247ff",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "26f7a18bcb55cb8e57948bb5f3b813532d920024800b2edf95c1c88838a64f94"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の項目・値（9月1日を含む）が指示と一致し、文字の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "exam-form",
+          "inputSha256": "10db9f10ba86932792749c58e20a3e020abecf387fd9cba106f93f8d4c9be31e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度の試験』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『形式』 『四肢択一式』、2行目 『時間』 『120分』、3行目 『小論文』 『なし』。 この場面の説明（文字にしない）: 次に試験の中身です。令和8年度の技士試験は、四肢択一式で、時間は百二十分でした。小論文はありません。問題数は、受験の案内に固定の値として書かれていないので、この動画では言いません。四つの選択肢を一つずつ判定する力と、二時間の中で見直す時間を残す力が必要になります。だから勉強では、用語を覚えるだけでなく、どこが違うと誤りになるかを言えるようにします。同じ内容が言い換えて問われるからです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-exam-form.3fd0c412.png",
+              "sha256": "3fd0c4120947acbdec5c64e6a102853f8e2fe0a5b4b589f01ef6baa66320060c"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/exam-form-diagram.5f625c33.png",
+            "sha256": "5f625c334f1fc37b1842d55b07fae4176523cc75d775395026ee80336002da91",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3fd0c4120947acbdec5c64e6a102853f8e2fe0a5b4b589f01ef6baa66320060c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと形式・時間・小論文の3行が指示と一致し、語りの内容どおりである",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "range",
+          "inputSha256": "cd0aea42c183b228557d7f7c11658c7e2528f8995b804a8829cddbdf7342d7d1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『出題範囲の8つの柱』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『標準示方書・JASS 5』 『材料』 『配合設計』 『試験』 『プラントの管理』 『製造・品質管理』 『施工』 『環境問題』。 この場面の説明（文字にしない）: 範囲は、受験の手引の表を八つの柱にまとめて整理できます。示方書と建築工事の標準仕様書、材料、配合設計、試験、プラントの計画管理、製造と品質管理、施工、そして環境問題です。ほかに、その他の基礎知識と、関係する法令やJISの知識も表にあります。構造設計そのものの内容は除かれます。この動画の整理では、ばらばらの暗記ではなく、一つの流れとして読みます。JISの試験を実施して結果を判定する力や、通常の材料で所要の性質を満たす配合を定める力が、柱ごとに書かれています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-range.e5d7ad42.png",
+              "sha256": "e5d7ad42635fa016c0b744ae6d23ab6c6f95f715e233ff423ea3f3bad0fd1700"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/range-diagram.25f9f0e0.png",
+            "sha256": "25f9f0e0dd5031094931de94f578a4c1c5466ba9cd550f220ff9498b6b92ff4d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e5d7ad42635fa016c0b744ae6d23ab6c6f95f715e233ff423ea3f3bad0fd1700"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと8枠の文字が指示と一致し、枠は8個で矢印や線で結ばれていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass-rule",
+          "inputSha256": "aea893104589b4e8c34c47c58761a3106db69d86713da0f960493f28554b260e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合否の決まり方』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『基準点を超えることが要件』 『基準点の値は案内にない』 『大きな穴を残さない』。 この場面の説明（文字にしない）: 合否の決まり方です。令和8年度の受験の手引では、基準点を超えることが合格の要件とされています。基準点の値は、案内に書かれていません。ですから、何割取れば必ず合格、とは言えません。目標は点数の線をねらうことではなく、分からない分野を残さず、余裕をもって正答できる状態にすることです。なお、試験日から一年以内に制定されたり改正されたりした規格や基準の変更点は、出題の対象にしないとされています。直前の改正を追いかけるより、基本を固める時間に使えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-pass-rule.16c8d9cf.png",
+              "sha256": "16c8d9cf6513a6f3695a5c7ee7762a7166c6019127b56cc995e8e54915da02b9"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/pass-rule-diagram.9f034899.png",
+            "sha256": "9f034899a17020e6cecf83d75f44246acf8f83ecfd2782c02caf96a26aa40e33",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "16c8d9cf6513a6f3695a5c7ee7762a7166c6019127b56cc995e8e54915da02b9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3枠の文字が指示と一致し、基準点の具体値を描いておらず、図の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pass-rate",
+          "inputSha256": "6e883f44e76c48798b7e9b6e330eab49731cb12ed1cc2a7840a7f41fbabcb17b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『技士の合格率』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和5年度』 『31.9%』、2行目 『令和6年度』 『30.4%』、3行目 『令和7年度』 『31.5%』。 この場面の説明（文字にしない）: 合格率の実績も見ておきます。学会の公表では、令和5年度が三十一・九パーセント、令和6年度が三十・四パーセント、令和7年度が三十一・五パーセントでした。おおよそ三人に一人弱です。ただし合格率は、難しさや受ける人の層で動くので、今年の合格の見込みを示す数字ではありません。数字を見て易しい、難しいと決めるより、自分が説明できない分野を数えるほうが、勉強の役に立ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-pass-rate.d73753ef.png",
+              "sha256": "d73753ef699b9e36dd008dd18576a9f324bd5f296428d704781aee6db378094c"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/pass-rate-diagram.7ff00663.png",
+            "sha256": "7ff00663090baa1e48c968789ca7bc56d742760cf923ac626ffc5533a19cb5fd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d73753ef699b9e36dd008dd18576a9f324bd5f296428d704781aee6db378094c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3年度の合格率（31.9%・30.4%・31.5%）が指示と語りに一致する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "schedule",
+          "inputSha256": "0abd752c1e76a58dd81954e2ab44b2cc405c5f8f03de3988d870df00faeee419",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度の流れ』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『申込』 『7月1日〜8月25日』、2行目 『試験』 『11月29日』、3行目 『合格発表』 『1月15日の予定』、4行目 『受験料』 『一般14,740円』、5行目 『受験料』 『会員13,200円』。 この場面の説明（文字にしない）: 申込から登録までの流れを、令和8年度を例に示します。申込は七月一日から八月二十五日まで、オンラインだけでした。試験は十一月二十九日。合格発表は翌年の一月十五日の予定とされていました。受験料は、一般が一万四千七百四十円、会員が一万三千二百円でした。申込後の返金はありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-schedule.646b87de.png",
+              "sha256": "646b87de982bf7719823a3104f5350b5580af9b24b815c45a7cc47e18e73c9a8"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/schedule-diagram.7290730f.png",
+            "sha256": "7290730f8de13de9debbefa43a18c31cad0eb3a90168bec05cdce05e6995c6a3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "646b87de982bf7719823a3104f5350b5580af9b24b815c45a7cc47e18e73c9a8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと5行の日付・受験料の数字が指示と語りに一致し、文字の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next-year",
+          "inputSha256": "e6373d837bf7adfa801ce1d67ca7d4846dec7aaf296468b4492924259e73295b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『申込の前に』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『日程は公式で確認』 『個人のメールアドレス』 『顔写真と証明書類』 『受験票を印刷する環境』。 この場面の説明（文字にしない）: 令和9年度の日程は、この動画を作った時点では公表されていません。前の年の日付を、そのまま当てはめないでください。受ける年は、学会の資格取得までのスケジュールと受験の案内で確かめます。令和8年度の申込は、パソコンだけでした。準備するものは、個人のメールアドレス、顔写真、証明書類の控え、それに受験票を印刷する環境です。受験票は郵送されず、自分で紙に印刷して持参します。スマートフォンの画面は受験票として認められません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-next-year.79117b5e.png",
+              "sha256": "79117b5e50e54cba45928abf3d464445671e0356b2f6407876bffa878e3b9a4e"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/next-year-diagram.50ea6193.png",
+            "sha256": "50ea6193ac3171a6beca17cf3f4341e478fe122ce0f7ac4d2b5d5832617dd506",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "79117b5e50e54cba45928abf3d464445671e0356b2f6407876bffa878e3b9a4e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4枠の文字が指示と一致し、アイコンが項目に対応して破綻がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "register",
+          "inputSha256": "adabb79371b58e2fed3e59623ef25502d09dff14002beed8e58fcc481af3a764",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合格の後』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『合格発表』 『登録の申込』 『4月1日から有効』 『4年ごとに研修と更新』。 この場面の説明（文字にしない）: 合格したあとも、手続きがあります。登録しないと、コンクリート技士の称号は使えません。令和8年度の合格者は、二月五日が登録の受付期限とされています。有効期間は、合格した年度の次の四月一日から四年間で、研修を受けて更新します。合格発表の日に、登録の案内まで読んでおくと安心です。登録には倫理の規程を守ることの誓約があります。登録料の支払いもあるので、金額は合格後の案内で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-register.e45e40f7.png",
+              "sha256": "e45e40f786f3ae435584e16c14630d4573c6c430a0781bf806f95f57fab45ec2"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/register-diagram.d790669c.png",
+            "sha256": "d790669ce29c17a369bce948957569d92646a51ad000568c1b8cdd0cfc173211",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e45e40f786f3ae435584e16c14630d4573c6c430a0781bf806f95f57fab45ec2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4段階の文字が指示と一致し、合格後の手続きの順の矢印で、図の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "exam-day",
+          "inputSha256": "c158db4e51d9e8e890fd246036ce2ecced7cde264a355e8604d7154e8dc48197",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『当日の持ち物』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『紙の受験票』 『HBかBの鉛筆と消しゴム』 『腕時計』 『四則演算だけの電卓』。 この場面の説明（文字にしない）: 当日の持ち物も、早めに知っておくと練習に使えます。紙に印刷した受験票、黒鉛筆かシャープペンシル、消しゴム、腕時計、そして四則演算程度の機能だけの電卓です。関数電卓や、スマートフォン、スマートウォッチは使えません。配合計算の練習は、本番と同じ種類の電卓でしておきます。令和8年度の手引の内容なので、受ける年の手引で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-exam-day.d2724e92.png",
+              "sha256": "d2724e92f521312d82def9ac6e6abd90bbfcc4ef07d36b79f500901dac41d0a1"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/exam-day-diagram.d5cddc93.png",
+            "sha256": "d5cddc93263ec014ba8af4370830b028af31b1db484f052d0eaf9f618b1184bf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d2724e92f521312d82def9ac6e6abd90bbfcc4ef07d36b79f500901dac41d0a1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4枠の文字が指示と一致し、鉛筆・腕時計・電卓などの絵に破綻がなく、記事の筆記用具の記述と矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-why",
+          "inputSha256": "f07d2b7e1945c76550f6c2be3120825beb8cd4be1e81c61c6e807e09ebe5d447",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『最初の2週間』。 構図: 同じ大きさの枠を並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『問題を一回解いて現在地を知る』 『目次で全体を一周する』 『分野のつながりをつかむ』。 この場面の説明（文字にしない）: ここから勉強の順番です。最初の二週間は、まず問題を一回解いて、現在地を知ります。次に、八つの柱を教材の目次と照らして、全体を一周します。いきなり数値を覚え始めないのは、材料の性質が配合を決め、配合が施工と耐久性に効くからです。つながりを先に持つと、あとで覚える数値に置き場所ができます。最初に一回解くのは、点数を見るためではなく、知らないのか、数値を取り違えたのか、条件を読み落としたのかを分けるためです。原因が違えば、直し方が違います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-order-why.15724370.png",
+              "sha256": "15724370470a53926423045e73a31d2c5cd88dfe0c095a99e0aa68e64325726a"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/order-why-diagram.e72f1fe9.png",
+            "sha256": "e72f1fe9da14687822dbd2b2defb2392c701a62e66d53a5b577724564ff73f1f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "15724370470a53926423045e73a31d2c5cd88dfe0c095a99e0aa68e64325726a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3枠の文字が指示と一致し、枠を矢印で結ばず、絵の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-materials",
+          "inputSha256": "05620e3617d4a2f12eda4574a25d1ec184c87ffcf1348fc0633f37440993de87",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『積み上げる順番』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『材料』 『性質と試験』 『配合計算』。 この場面の説明（文字にしない）: 次は、材料、性質と試験、配合の順に積みます。材料を先にするのは、セメントや骨材、混和材料の特徴が、あとの性質を説明する部品になるからです。性質は試験方法と組にします。配合計算がその後なのは、水セメント比や表面水率の意味を知らないと、式を覚えても条件が変わると解けなくなるからです。たとえば骨材の表面水率が変わると、現場で計量する水と骨材の量を直す必要があります。ここがわかれば、配合の問題も現場の問題も同じ話になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-order-materials.bcd289fb.png",
+              "sha256": "bcd289fbc3ede6fba67913f40e8730cc1c024f8436f955793852fbc21c1d7524"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/order-materials-diagram.82a33ead.png",
+            "sha256": "82a33ead07771be6622910b9e391e45c01b51ad033fd46b027386cabbf5ad903",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bcd289fbc3ede6fba67913f40e8730cc1c024f8436f955793852fbc21c1d7524"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3段階の文字が指示と一致し、材料・圧縮試験・電卓の絵が語りの順の矢印で並び、破綻がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-site",
+          "inputSha256": "35ab7cb6d1af56f4bbb1ab8ff6b9ebf2b2f3f36e787c09a1f7efa178c05ef3e2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『工程の順に追う』。 構図: 左から右へ進む段階の図。 図に入れる文字: 『貯蔵・計量』 『練混ぜ・運搬』 『打込み・締固め』 『養生』。 この場面の説明（文字にしない）: その次は、製造と品質管理、そして施工です。材料の貯蔵から計量、練混ぜ、運搬、打込み、締固め、養生へと、工程の順に追います。各工程で、何が遅れたり足りなかったりすると、どの品質が下がるのかを一緒に覚えます。暑い時期や寒い時期の対策も、通常の条件との違いとして理解できます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-order-site.d82f978c.png",
+              "sha256": "d82f978cd6d81447ae8ed1590a6a5bead88858267e1317c87008ce4875a917aa"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/order-site-diagram.c50f2c3c.png",
+            "sha256": "c50f2c3cf03c918b813cb867c02ff81b5e0c2ecc8db33ebd5008d770a8466648",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d82f978cd6d81447ae8ed1590a6a5bead88858267e1317c87008ce4875a917aa"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4工程の文字が指示と一致し、ミキサ車はドラムが後方へ上がる形で、工程順の矢印と絵に破綻がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "order-final",
+          "inputSha256": "29c0fe18ea31e3c049271ef089a2deee07dd7b3dce51c878d4f7031d7aaddb53",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『後半の仕上げ』。 構図: 番号付きの大きな枠を横に並べる構図。枠どうしを矢印や線で結ばない。 図に入れる文字: 『全肢を理由で判定』 『迷った問題を一覧に残す』 『2時間の通し演習』。 この場面の説明（文字にしない）: 後半は、過去問の四つの選択肢を全部、理由つきで判定します。誤りの肢は、どこを直せば正しくなるかまで書きます。正解番号が合っていても、迷った問題は弱点の一覧に残します。直前の二週間は、二時間を通して解き、見直す時間が残るかを確かめます。なお、合格に必要な勉強時間は公表されていません。直前に新しい教材を増やすより、間違えた問題を理由つきで解き直せる状態に戻すほうが、点の伸びは見込みやすいと考えています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-order-final.44314a41.png",
+              "sha256": "44314a41bed4e5e44ea1dd2d931bcc9911e3293c74db820bcc95ac1fe4337eb8"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/order-final-diagram.7f26acf9.png",
+            "sha256": "7f26acf9690817ccd54452cf59e1c136142ae15c86dc8395f889b0caf6369ca9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "44314a41bed4e5e44ea1dd2d931bcc9911e3293c74db820bcc95ac1fe4337eb8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと番号付き3枠の文字が指示と一致し、枠を矢印で結ばず、絵の崩れがない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "next",
+          "inputSha256": "33f6899a97b88965c59a9944432d2005c1fe6a6d97beea9570172c45bf2c8d26",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #168080 と濃色 #0F6262の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次に見るもの』。 構図: 教材のノートを中央に置く構図。価格とURLは描かない。 図に入れる文字: 『基礎の通しの講義』 『配合計算の動画』 『サイトの試験概要の記事』。 この場面の説明（文字にしない）: 次に見るものです。コンクリートの中身を理由でつなげたい人は、このチャンネルの基礎の通しの講義へ。計算が不安な人は、配合計算の動画へ進んでください。出題の八つの柱と当日の流れは、概要欄のサイトの試験概要の記事にまとめています。受験資格の経路と必要書類は、そこから進める受験資格の記事で確かめられます。まず自分の受験経路を確かめることから始めてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/factory/raw-next.0095c9a3.png",
+              "sha256": "0095c9a36fd2c1ec886885c8b2d70d782f52a097aff04373181361544e3cdab3"
+            },
+            "generatedAt": "2026-12-29T01:40:01.036Z"
+          },
+          "output": {
+            "path": ".tmp/media/concrete-engineer/ce-shiken-zentaizou/work/next-diagram.7b301711.png",
+            "sha256": "7b30171135a5c64874b2506e6c0a12579d28d28104a0b6253f8f0aeec8f82e2c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0095c9a36fd2c1ec886885c8b2d70d782f52a097aff04373181361544e3cdab3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-29T01:40:01.036Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3項目の文字が指示と一致し、価格やURLはなく、ノートの絵に破綻がない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261229",
+  "activeBodyRevision": "body-diagram-20261229"
+}

@@ -4425,6 +4425,63 @@
         "expected": 3842,
         "heard": 3740
       }
+    },
+    "concrete-engineer/ce-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "cc74429d3fc50d4bc60a1586a8973b850167546d66650278b30925288c840d95",
+      "at": "2026-12-29T01:44:12.433Z",
+      "similarity": 0.968,
+      "sceneSimilarityMin": 0.9,
+      "sceneSimilarityMinScene": 3,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 8,
+          "token": "JIS",
+          "expected": "ジス"
+        },
+        {
+          "scene": 8,
+          "token": "JIS",
+          "expected": "ジス"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3707,
+        "heard": 3604
+      }
+    },
+    "civil-construction-1/c1-next-pe-construction/youtube.longform": {
+      "videoSha256": "efb0857ca9d48f0cb4ce41e5b13f8cd2e4e5acb6e917cc9d9c7dbae7bbf81568",
+      "at": "2026-12-29T01:44:45.981Z",
+      "similarity": 0.957,
+      "sceneSimilarityMin": 0.88,
+      "sceneSimilarityMinScene": 19,
+      "sceneCount": 46,
+      "tokenMisreads": [
+        {
+          "scene": 26,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 29,
+          "token": "24字",
+          "expected": "ニジュウヨンジ"
+        },
+        {
+          "scene": 31,
+          "token": "60",
+          "expected": "ロクジュウ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3686,
+        "heard": 3540
+      }
     }
   }
 }
