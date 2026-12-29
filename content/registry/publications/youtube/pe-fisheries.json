@@ -8,7 +8,7 @@
       "work": "pf-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-fisheries/pf-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-fisheries/pf-shiken-zentaizou/youtube.longform/scene-001",
@@ -50,7 +50,42 @@
         "contentSha256": "759afd166d5990c9b18a8974f41c564a235afda48ff53409ef2242d6ecca9593"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:27.891Z"
+        "rendered": "2026-12-29T03:14:27.891Z",
+        "uploaded": "2026-12-29T03:44:25.831Z",
+        "scheduled": "2026-12-29T03:44:34.139Z"
+      },
+      "delivery": {
+        "inputSha256": "dfcab869a8d5db2b216aaffa5896bfb1d2a56387bfc3ee28fd180b46be55b73a",
+        "marker": "dn-single-a02e8ccbfbdbba727a9a378b012eeefb2e55fc3d",
+        "uploadRequestedAt": "2026-12-29T03:43:33.346Z",
+        "videoId": "ovwjW84OC54",
+        "processedAt": "2026-12-29T03:44:25.181Z",
+        "thumbnailRequestedAt": "2026-12-29T03:44:25.960Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/ovwjW84OC54/default.jpg?sqp=CJDXzNkG&rs=AOn4CLBRjmKm03MDQLK1rdrsKgZmbLnpig",
+          "https://i9.ytimg.com/vi/ovwjW84OC54/mqdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLDcvFQA4cSe-_i1Vq4f4I2nYRrT2w",
+          "https://i9.ytimg.com/vi/ovwjW84OC54/hqdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLD_pxXGiZDUe4gkTPVnftyW6qQugA",
+          "https://i9.ytimg.com/vi/ovwjW84OC54/sddefault.jpg?sqp=CJDXzNkG&rs=AOn4CLDvKIO3zlLiy2-2OueDI_FCa4VVzQ",
+          "https://i9.ytimg.com/vi/ovwjW84OC54/maxresdefault.jpg?sqp=CJDXzNkG&rs=AOn4CLBtXaoP1Tfjeb2jdRKM7nyuluHp_g",
+          "https://i9.ytimg.com/vi/ovwjW84OC54/fhddefault.jpg?sqp=CJDXzNkG&rs=AOn4CLD2faFkhxZGFuTc8lgZicHHLAobrA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:44:29.322Z",
+        "scheduleRequestedAt": "2026-12-29T03:44:30.696Z",
+        "scheduleAt": "2027-01-10T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:44:34.139Z"
+      },
+      "platform": {
+        "id": "ovwjW84OC54",
+        "url": "https://www.youtube.com/watch?v=ovwjW84OC54",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-fisheries/pf-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:44:29.322Z"
       }
     }
   ]
