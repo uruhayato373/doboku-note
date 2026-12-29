@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "packId": "cd-shiken-zentaizou",
+  "exam": "concrete-diagnostician",
+  "title": "試験の全体像｜講習の申込から合格後の登録まで",
+  "audience": "コンクリート診断士を目指したいが、講習の受講・四肢択一式・記述式の関係が分からない人",
+  "pain": "講習、受験資格、四肢択一式と記述式、合否の決まり方がどうつながり、何から始めればよいか分からない",
+  "promise": "受験資格、講習と試験の日程、合否の決まり方、合格後の登録、勉強の順番と次に見るものが分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-juken-tejun/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-study-method/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/concrete-diagnostician/guide-essay/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/pdf/shindan_announcement_20261106_a.pdf",
+      "title": "2027年度コンクリート診断士講習eラーニングおよび試験のご案内（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/pdf/sds_tbk2026.pdf",
+      "title": "2026年度コンクリート診断士試験 受験申込みの手引き（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/info/situation_2026.html",
+      "title": "2026年度 コンクリート診断士試験結果の概況（日本コンクリート工学会）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jci-net.or.jp/j/exam/shindan/info/situation_2025.html",
+      "title": "2025年度 コンクリート診断士試験結果の概況（日本コンクリート工学会）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/concrete-diagnostician/guide-overview/article.mdx",
+    "campaign": "cd-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

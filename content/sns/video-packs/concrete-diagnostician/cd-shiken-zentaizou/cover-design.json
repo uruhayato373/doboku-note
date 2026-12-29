@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "concrete-diagnosis",
+      "headline": [
+        "診断士",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "講習の申込から登録まで",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "plan",
+        "authority": "元発注者が解説"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/concrete-diagnostician/cd-shiken-zentaizou/work/cover-pop.c6c9c1ee.png",
+        "sha256": "c6c9c1ee15b3e64b0e089af5edfc8ed8377fb3726531d6d1c1ff0331f0a32e14",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "bdb56c3b8205e411df2d49263655295bb6716ce0e1351d6584bb277bb4f01cba"
+      }
+    }
+  }
+}

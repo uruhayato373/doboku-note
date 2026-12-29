@@ -4182,6 +4182,72 @@
         "expected": 3846,
         "heard": 3763
       }
+    },
+    "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "79652343c8d500b7955ceeba3141a6a80cce2e35a672ef4b4edaf1d8a2c8e8b8",
+      "at": "2026-12-29T01:21:05.389Z",
+      "similarity": 0.956,
+      "sceneSimilarityMin": 0.843,
+      "sceneSimilarityMinScene": 15,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 4,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 5,
+          "token": "2026年",
+          "expected": "ニセンニジュウロクネン"
+        },
+        {
+          "scene": 5,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 6,
+          "token": "eラーニング",
+          "expected": "イイラアニング"
+        },
+        {
+          "scene": 6,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 7,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 7,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 15,
+          "token": "4月",
+          "expected": "シガツ"
+        },
+        {
+          "scene": 18,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 18,
+          "token": "eラーニング",
+          "expected": "イイラアニング"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3671,
+        "heard": 3521
+      }
     }
   }
 }
