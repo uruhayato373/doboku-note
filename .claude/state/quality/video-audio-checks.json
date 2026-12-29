@@ -5426,6 +5426,107 @@
         "expected": 4106,
         "heard": 4039
       }
+    },
+    "it-passport/ip-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "4772d897aa8bae340fdf419c4d621f479502557e3e64ba7a05bfb00c428c4e3e",
+      "at": "2026-12-29T03:43:24.508Z",
+      "similarity": 0.98,
+      "sceneSimilarityMin": 0.955,
+      "sceneSimilarityMinScene": 5,
+      "sceneCount": 19,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 2,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT系",
+          "expected": "アイテイイケエ"
+        },
+        {
+          "scene": 3,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 5,
+          "token": "CBT方",
+          "expected": "シイビイティイカタ"
+        },
+        {
+          "scene": 6,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "AI時",
+          "expected": "エエアイトキ"
+        },
+        {
+          "scene": 7,
+          "token": "3分",
+          "expected": "サンプン"
+        },
+        {
+          "scene": 8,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 9,
+          "token": "IRT",
+          "expected": "アイアアルティイ"
+        },
+        {
+          "scene": 10,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 11,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 12,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 15,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 4057,
+        "heard": 4006
+      }
     }
   }
 }
