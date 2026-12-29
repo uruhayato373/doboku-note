@@ -38,10 +38,10 @@
     "calendarBasis": "2027 年度の日程は公式発表前で確定しない。window の月は config/exam-calendar.json の 2026 年度の実績を目安にした仮の月で、anchors の行事が公式に出たら改める。試験日はこの設定へ写さない",
     "frontLoad": {
       "from": "2026-11-13",
-      "to": "2026-12-15",
+      "to": "2027-01-31",
       "weeklyMax": 14,
-      "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。在庫が尽きる 12 月上旬の後は、元の週 2 本（山場 3 本）に戻す（同日の決定・DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json",
-      "decidedAt": "2026-11-12"
+      "why": "在庫の通常動画とショートをできるだけ短期間に全部出す（運営者の決定・2026-11-12）。この間は枠の時期を問わず、通常動画を 1 日 2 本まで出す。運営者の決定（2026-12-29）で、在庫 12 本と全資格の試験の全体像 17 本も最短で出すため 1 月末まで延ばした。その後は、元の週 2 本（山場 3 本）に戻す（DN-1145）。時刻と 1 日の本数は config/video-auto-publish.json",
+      "decidedAt": "2026-12-29"
     }
   },
   "metrics": {
@@ -6789,7 +6789,8 @@
       "slot": "pc-zentaizou-2027",
       "deadline": "2027-04-01",
       "priority": "P1",
-      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受験申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）"
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受験申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "pe-construction/pe-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-ce-zentaizou-1",
@@ -6798,7 +6799,8 @@
       "action": "new",
       "slot": "ce-zentaizou-2027",
       "priority": "P2",
-      "note": "試験の全体像（2026-12-29 運営者が採用）。2027年度の日程は未公表なので、公表後に期限を入れる。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）"
+      "note": "試験の全体像（2026-12-29 運営者が採用）。2027年度の日程は未公表なので、公表後に期限を入れる。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "concrete-engineer/ce-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-cm-zentaizou-1",
@@ -6807,7 +6809,8 @@
       "action": "new",
       "slot": "cm-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-rc-zentaizou-1",
@@ -6816,7 +6819,8 @@
       "action": "new",
       "slot": "rc-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "rccm/rccm-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-cd-zentaizou-1",
@@ -6825,7 +6829,8 @@
       "action": "new",
       "slot": "cd-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-wa-zentaizou-1",
@@ -6834,7 +6839,8 @@
       "action": "new",
       "slot": "wa-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-water-supply/pw-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-fi-zentaizou-1",
@@ -6843,7 +6849,8 @@
       "action": "new",
       "slot": "fi-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pe-fisheries/pf-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-bc-zentaizou-1",
@@ -6852,7 +6859,8 @@
       "action": "new",
       "slot": "bc-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "building-construction-1/bc-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-pw-zentaizou-1",
@@ -6861,7 +6869,8 @@
       "action": "new",
       "slot": "pw-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-pv-zentaizou-1",
@@ -6870,7 +6879,8 @@
       "action": "new",
       "slot": "pv-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "pavement-1/pv-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-su-zentaizou-1",
@@ -6879,7 +6889,8 @@
       "action": "new",
       "slot": "su-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "surveyor/sv-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-ip-zentaizou-1",
@@ -6888,7 +6899,8 @@
       "action": "new",
       "slot": "ip-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "it-passport/ip-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-fe-zentaizou-1",
@@ -6897,7 +6909,8 @@
       "action": "new",
       "slot": "fe-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-ap-zentaizou-1",
@@ -6906,7 +6919,8 @@
       "action": "new",
       "slot": "ap-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-gs-zentaizou-1",
@@ -6915,7 +6929,8 @@
       "action": "new",
       "slot": "gs-zentaizou-2027",
       "priority": "P1",
-      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する"
+      "note": "試験の全体像。運営者がすべての資格での制作と公開を決めた（2026-12-29）。受験資格・日程・合格率は台本の前に公式の案内で照合する",
+      "publicationId": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform"
     }
   ]
 }

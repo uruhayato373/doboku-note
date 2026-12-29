@@ -820,7 +820,7 @@
       "work": "pe-fugoukaku-ichinen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/cover",
         "scene-001": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/scene-001",
@@ -902,7 +902,21 @@
         "video": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/video",
         "subtitles": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform",
+      "publishAt": "2027-01-02T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:53.447Z",
+          "digest": "685748e2d0abe2c1d66365ebd6c6aa783eef037f0f1de4a95086bff7740862d6"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:53.447Z",
+        "contentSha256": "b10e75cd12f23f96be87a0f628bedec549ef76849bd5e6c2695f635a73719ab8"
+      }
     },
     {
       "id": "pe-construction/pe-fugoukaku-toan/youtube.longform",
@@ -3153,7 +3167,7 @@
       "work": "pe-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-construction/pe-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-construction/pe-shiken-zentaizou/youtube.longform/scene-001",
@@ -3179,7 +3193,21 @@
         "video": "pe-construction/pe-shiken-zentaizou/youtube.longform/video",
         "subtitles": "pe-construction/pe-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-construction/pe-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-construction/pe-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-06T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:09.341Z",
+          "digest": "66e4e4d9ed71efe698b24803fcb16f8b626b5cbb18b41c2d54b4dea18446b9e2"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:09.341Z",
+        "contentSha256": "659043e0cfdf79b749432db727cb179d6e05583baa23f3504f16f960ca6dca49"
+      }
     },
     {
       "id": "pe-construction/pe-tunnel-shutsudai-yomikata/youtube.longform",

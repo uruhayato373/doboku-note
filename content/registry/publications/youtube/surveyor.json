@@ -8,7 +8,7 @@
       "work": "sv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "surveyor/sv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-001",
@@ -34,7 +34,21 @@
         "video": "surveyor/sv-shiken-zentaizou/youtube.longform/video",
         "subtitles": "surveyor/sv-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/surveyor/sv-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/surveyor/sv-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-12T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T02:35:25.679Z",
+          "digest": "255de1d728e49ce21541c1d5d171787763c30f9f36c23b3cd15bb3a97ba3fd81"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T02:35:25.679Z",
+        "contentSha256": "64dd993e2c8081799646f11f3985687b4b8d555450fbd16508502939e1fea8b5"
+      }
     }
   ]
 }

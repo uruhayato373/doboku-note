@@ -113,7 +113,7 @@
       "work": "cd-hibiware-mitame",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/scene-001",
@@ -209,7 +209,21 @@
         "video": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-hibiware-mitame/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-hibiware-mitame/youtube.json#longform",
+      "publishAt": "2026-12-31T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:50.492Z",
+          "digest": "c4fbec4465d0f96bbfcf4033cdc6ca2ed63066b7fb60c3913eba94dea6689f3f"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:50.492Z",
+        "contentSha256": "e13b43daf021b87a9269012d095b322afc0ae98d44b818e4e1204354e081e1d4"
+      }
     },
     {
       "id": "concrete-diagnostician/cd-mondai-b-kakikata/youtube.longform",
@@ -293,7 +307,7 @@
       "work": "cd-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/scene-001",
@@ -319,14 +333,28 @@
         "video": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-06T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:08.813Z",
+          "digest": "ab9532e7ced72f852e0a84972011e4cd23525d872cd61a68b3d5297901517110"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:08.813Z",
+        "contentSha256": "437988cdddd47ea4cd1be37fa7017ed2aa4a081ad9002f3836e19c0c78bbef7f"
+      }
     },
     {
       "id": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform",
       "work": "cd-shoujou-rekka-miwake",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/cover",
         "scene-001": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/scene-001",
@@ -433,7 +461,21 @@
         "video": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/video",
         "subtitles": "concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-diagnostician/cd-shoujou-rekka-miwake/youtube.json#longform",
+      "publishAt": "2027-01-03T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:56.302Z",
+          "digest": "0743d8c98057d987b4c69b8d347a0e34fb16411b99b1ec65f9038b1b69ae0fcb"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:56.302Z",
+        "contentSha256": "cc887e9471618fcd648363bd91e1325fca4bb693f7e002be4afc9559fd55fa83"
+      }
     }
   ]
 }

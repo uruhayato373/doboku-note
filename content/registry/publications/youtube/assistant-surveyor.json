@@ -84,7 +84,7 @@
       "work": "as-keisan-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-001",
@@ -212,7 +212,21 @@
         "video": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/video",
         "subtitles": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform",
+      "publishAt": "2027-01-01T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:52.612Z",
+          "digest": "e0abb799406e658db99fd95c1b8c9353832626c511ee057f47e6d772c19a4fb9"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:52.612Z",
+        "contentSha256": "64a2089c9f93872f60fd4d8805096a1905a3cd2dce695f0bed1545cd255f9ff3"
+      }
     }
   ]
 }

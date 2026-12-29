@@ -420,7 +420,7 @@
       "work": "pe1-kiso-keisan-matome",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/cover",
         "scene-001": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/scene-001",
@@ -545,7 +545,21 @@
         "video": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/video",
         "subtitles": "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-first-stage/pe1-kiso-keisan-matome/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-first-stage/pe1-kiso-keisan-matome/youtube.json#longform",
+      "publishAt": "2027-01-07T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:10.647Z",
+          "digest": "b33b2262316eac3e80c403c1aef5d7980e072a0e97d8cfad8898105b8ffcfedd"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:10.647Z",
+        "contentSha256": "76e2ee3bb378f89d0b866bf9d0635ff08b89207e0b77619506b9efc9e26b531e"
+      }
     },
     {
       "id": "pe-first-stage/pe1-kiso-newton-hou/youtube.longform",

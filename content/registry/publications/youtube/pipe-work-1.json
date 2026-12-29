@@ -8,7 +8,7 @@
       "work": "pwk-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-001",
@@ -40,7 +40,21 @@
         "video": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/video",
         "subtitles": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pipe-work-1/pwk-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/pipe-work-1/pwk-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-14T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T02:36:33.725Z",
+          "digest": "d6903bebb9642d808e2b73207d1806fc0254b63f3a02215dfcb84296838da6c5"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T02:36:33.725Z",
+        "contentSha256": "f7d25a2f0a5d7213dd49df1f982cdef92e1e81759a42159b0b887b006b800f3e"
+      }
     }
   ]
 }

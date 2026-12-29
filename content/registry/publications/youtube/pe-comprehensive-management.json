@@ -8,7 +8,7 @@
       "work": "cem-5kanri-ichikouji",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/scene-001",
@@ -132,14 +132,28 @@
         "video": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/video",
         "subtitles": "pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-5kanri-ichikouji/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-5kanri-ichikouji/youtube.json#longform",
+      "publishAt": "2027-01-01T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:51.517Z",
+          "digest": "bcb45139b6db9e99845b65059ff7e709d1a57e8ffaf3198941f90273f7049e37"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:51.517Z",
+        "contentSha256": "794f64adcae60800e7118c28e0193e4fe136c0ab003598c63bd748d8be8e10f9"
+      }
     },
     {
       "id": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform",
       "work": "cem-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/scene-001",
@@ -164,14 +178,28 @@
         "video": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/video",
         "subtitles": "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-07T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:31:09.856Z",
+          "digest": "54b2fe5bf36a4774318e4410f726a4e9e44bfe834816cee1b7c855ad8084fa18"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:31:09.856Z",
+        "contentSha256": "1e4ad279d35592e53f774e06ccd94c38048d3fdaf4cd1bcea86967f86e357a19"
+      }
     },
     {
       "id": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform",
       "work": "cem-takuitsu-18nen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/scene-001",
@@ -285,7 +313,21 @@
         "video": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/video",
         "subtitles": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-takuitsu-18nen/youtube.json#longform"
+      "copy": "content/sns/video-packs/pe-comprehensive-management/cem-takuitsu-18nen/youtube.json#longform",
+      "publishAt": "2027-01-03T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:55.352Z",
+          "digest": "03902c117e090539316a910ce8dd3198425a893d2f8552a6cc528cce37f1dea6"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:55.352Z",
+        "contentSha256": "4a12dd6f9e7251ca4f0dce0f2413105ba4812d86d8390850892bc14d9aa6dfdd"
+      }
     },
     {
       "id": "pe-comprehensive-management/cm-essay-tradeoff-kakikata/youtube.longform",

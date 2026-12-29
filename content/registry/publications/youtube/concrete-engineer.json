@@ -233,7 +233,7 @@
       "work": "ce-haigou-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/scene-001",
@@ -329,7 +329,21 @@
         "video": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-haigou-tekeisan-tooshi/youtube.json#longform",
+      "publishAt": "2027-01-02T11:30:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:54.357Z",
+          "digest": "7f90fcff025b68c3fa8ef2d89d113de6d521320c8cb24bc32079a7c2d74a2e7f"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:54.357Z",
+        "contentSha256": "192e11a3420e3f0994d7762ed826793b53f5b524a5476f055b3e57eec783c2fd"
+      }
     },
     {
       "id": "concrete-engineer/ce-kiso-ippon/youtube.longform",
@@ -550,7 +564,7 @@
       "work": "ce-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-001",
@@ -576,14 +590,28 @@
         "video": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-08T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:46:45.628Z",
+          "digest": "9f7cb24e72c931005d3a36827d56fa76db59f8ebc4bce33ce38eeb8a40d59b99"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:46:45.628Z",
+        "contentSha256": "12cf2fcb6c6b3978fbe474c525283c7e1584f61607aa0b24eb877f42229422e0"
+      }
     },
     {
       "id": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform",
       "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "approved",
       "media": {
         "cover": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/scene-001",
@@ -679,7 +707,21 @@
         "video": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/video",
         "subtitles": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform"
+      "copy": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform",
+      "publishAt": "2026-12-31T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T01:11:49.630Z",
+          "digest": "e5b7ef81d5e4844a2e3bd64f09d0ff5d2e99db36fa854bc21ecea4e9d42683e7"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T01:11:49.630Z",
+        "contentSha256": "633ececc846c5ac4d0bd7d010fa092deeffb67a7af1c38841b5a26d72da6eaef"
+      }
     }
   ]
 }
