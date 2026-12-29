@@ -3687,10 +3687,10 @@
       "id": "c1-mindset-next-pe-2027",
       "exam": "civil-construction-1",
       "format": "mindset",
-      "title": "1級の次に技術士を受ける前に（候補）",
+      "title": "1級の次に技術士を受ける前に（試行）",
       "stance": "beyond-next-license",
       "materials": {
-        "status": "proposed",
+        "status": "accepted",
         "packs": [],
         "products": [],
         "make": ""
@@ -6403,11 +6403,11 @@
       "id": "y27-c1-mindset-next-pe-1",
       "exam": "civil-construction-1",
       "publicationId": "civil-construction-1/c1-next-pe-construction/youtube.longform",
-      "title": "1級の次に技術士を受ける前に（候補）",
+      "title": "1級の次に技術士を受ける前に",
       "action": "new",
       "slot": "c1-mindset-next-pe-2027",
       "priority": "P3",
-      "note": "候補。先の 4 本の結果を見てから採否を決める。章立ては未着手（video-pack.json の outline）"
+      "note": "運営者が未公開の長尺をすべて公開すると決めた（2026-12-29）。台本を公式の値で直して制作する"
     },
     {
       "id": "y27-pc-kanban-goukaku-1",
@@ -6767,7 +6767,8 @@
       "slot": "c2-zentaizou-2027",
       "deadline": "2027-03-03",
       "priority": "P1",
-      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は第一次（前期）の申込開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）"
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は第一次（前期）の申込開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "civil-construction-2/c2-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-c1-zentaizou-1",
@@ -6777,7 +6778,8 @@
       "slot": "c1-zentaizou-2027",
       "deadline": "2027-03-23",
       "priority": "P1",
-      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受検申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）"
+      "note": "試験の全体像（2026-12-29 運営者が採用）。出す目安は受検申込の開始まで。受験資格・日程・合格率は台本の前に公式の案内で照合する。完成したらすぐ出す（2026-12-29 運営者の決定）",
+      "publicationId": "civil-construction-1/c1-shiken-zentaizou/youtube.longform"
     },
     {
       "id": "y27-pc-zentaizou-1",

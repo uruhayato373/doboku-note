@@ -4,16 +4,16 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **127**（更新: 2026-12-28）
+パック数: **130**（更新: 2026-12-29）
 
-## 1級土木施工管理技士（36）
+## 1級土木施工管理技士（37）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `c1-after-ichiji-niji-junbi` | 1級土木｜第一次検定のあとにやる二次の準備 | 第一次検定のあと、第二次検定の準備を何から始めればよいか分からず、参考書を読み進めて書く材料が決まらない | roadmap | 公開 | 台本/構成 | `civil-1-niji-marugoto-pack` |
 | `c1-enshu-insatsu-tsukaikata` | 1級土木 一次｜無料演習と印刷する練習用紙の使い方 | 画面で解くと流し読みになりがちで、紙に書いて試す用意に手間がかかる | howto | 予約 | 台本/構成 | `site-article` |
 | `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-pack` |
-| `c1-ichiji-doko-soumatome` | 1級土木 第一次検定｜土工の総まとめ【聞き流し】 | 土工の範囲が広く、選択肢のどこが誤りになるのかを聞き分けられない | exam-point | レビュー | 台本/構成 | `civil-1-ichiji-ronten` |
+| `c1-ichiji-doko-soumatome` | 1級土木 第一次検定｜土工の総まとめ【聞き流し】 | 土工の範囲が広く、選択肢のどこが誤りになるのかを聞き分けられない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-ichiji-quiz-houki` | 1級土木 第一次検定｜法規の一問一答20問（聞き流し） | 法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-juken-junjo-2027` | 1級土木｜2027 年度の受検の順序 | 2027 年度に1級土木を受けたいが、申込・第一次検定・第二次検定の時期と、それに合わせて何をどの順で準備すればよいか分からない | roadmap | 公開 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-keiken-anzen-kakikata` | 1級土木 経験記述｜安全管理の書き方 | 経験記述で安全管理が出たとき、危険予知活動や安全パトロールしか浮かばず、何を課題にして書けばよいか分からない | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
@@ -28,6 +28,7 @@
 | `c1-next-pe-construction` | 1級土木に受かった人が技術士を受ける前に知ること｜同じ「記述」でも別の試験 | 1級の次に技術士（建設部門）を考えているが、経験記述の延長で書けるのか、何が違うのか分からない | roadmap | レビュー | 台本/構成 | `site-article` |
 | `c1-niji-muryo-moshi` | 1級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 二次の準備をしても、本番の形で解ける分野と解けない分野が自分で分からない | exam-point | 予約 | 台本/構成 | `civil-1-niji-marugoto-pack` |
 | `c1-sanmon-fukushu` | 1級土木 一次｜3問解いて復習の予定まで決める | 過去問を解いても、間違えた問題をいつ解き直すか決めないまま忘れる | howto | 予約 | 台本/構成 | `site-article` |
+| `c1-shiken-zentaizou` | 1級土木 試験の全体像｜受検資格・一次と二次・勉強を始める順番 | 受検資格、第一次と第二次の中身、何から始めるかが分からない | roadmap | 未登録 | 台本/構成 | `site-article` |
 | `c1-tensaku-nagare` | 1級・2級土木 経験記述の診断と添削｜返るものと申し込み方 | 下書きは書いたが、頼むと何が返ってくるのか分からず、申し込みをためらっている | diagnosis | 予約 | 台本/構成 | `coconala-shindan` |
 | `c1-tensaku-zengo-jitsuen` | 1級土木 経験記述｜架空の答案で添削の前後を実演 | 下書きは書いたが、どの文が弱いのか、どう直せばよいのかが分からない | howto | 予約 | 台本/構成 | `site-article` |
 | `civil-license-ladder-order` | 2級から1級、技術士へ進む順序 | 2級の次に1級を取るか技術士に進むか迷い、三つの資格の役割と受験の起点の違いが分からず、進む順序を決められない | roadmap | 公開 | 台本/構成 | `site-article` |
@@ -38,16 +39,16 @@
 | `owner-eye-sekkei-henkou-hantei` | 設計変更を発注者はどう判断するか | 設計変更を申し出ても、発注者が何を見て判断するのか分からず、通る申出の組み立てが分からない | howto | 公開 | 台本/構成 | `site-article` |
 | `owner-eye-sekkei-tosho` | 発注者の目で読む設計図書 | 設計図書のどこを先に読み、発注者が何を前提に書いているかが分からず、着工前の照査や食い違いの確認が後手になる | howto | 公開 | 台本/構成 | `site-article` |
 | `owner-eye-suryo-sekisan` | 数量と積算を発注者の目で見る | 積算や数量の話が総額でしか読めず、どの費目や数量が動いたのか、何を根拠に言えばよいかが分からない | howto | 公開 | 台本/構成 | `site-article` |
-| `owner-henkou-seisan` | 設計変更｜最初の協議から精算まで | 現場の条件が違ったとき、何から始めて、指示や契約や精算へどうつなぐのかが分からない | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-ichinen` | 自治体の土木担当の1年｜予算・発注・出水・検査 | 予算・発注・現場・災害・検査が、いつどこで重なるのか分からず、後手に回る | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-kensa-zenbu` | 工事検査の全部｜中間・既済部分・完成で何を見るか | 中間・既済部分・完成の検査が何を確かめるのか分からず、準備を何から始めるかで迷う | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-saigai-satei` | 災害復旧｜被災の翌日から査定まで（災害査定の流れと写真・設計書） | 被災の直後に何を残し、どの順で設計書にまとめて査定に持っていけばよいか分からない | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-sekisan-nagare` | 数量から予定価格まで｜積算の流れ | 設計書の金額がどこから来たのか、順番と根拠を説明できない | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-shashin-dekigata` | 工事写真と出来形｜手戻りになるところ | 撮り直せない写真や測定の数え間違いに後で気づき、検査の前に慌てる | howto | 未登録 | 台本/構成 | `site-article` |
-| `owner-shinro-hikaku` | 公務員土木・建設会社・発注者支援｜仕事の中身で比べる | 給料や会社名だけで比べると、入ってから仕事の中身で迷うのに、3つの働き方の違いが分からない | career | レビュー | 台本/構成 | `site-article` |
-| `owner-zumen-yomikata` | 土木図面の読み方｜若手が最初に覚える見方 | 図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない | howto | レビュー | 台本/構成 | `site-article` |
+| `owner-henkou-seisan` | 設計変更｜最初の協議から精算まで | 現場の条件が違ったとき、何から始めて、指示や契約や精算へどうつなぐのかが分からない | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-ichinen` | 自治体の土木担当の1年｜予算・発注・出水・検査 | 予算・発注・現場・災害・検査が、いつどこで重なるのか分からず、後手に回る | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-kensa-zenbu` | 工事検査の全部｜中間・既済部分・完成で何を見るか | 中間・既済部分・完成の検査が何を確かめるのか分からず、準備を何から始めるかで迷う | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-saigai-satei` | 災害復旧｜被災の翌日から査定まで（災害査定の流れと写真・設計書） | 被災の直後に何を残し、どの順で設計書にまとめて査定に持っていけばよいか分からない | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-sekisan-nagare` | 数量から予定価格まで｜積算の流れ | 設計書の金額がどこから来たのか、順番と根拠を説明できない | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-shashin-dekigata` | 工事写真と出来形｜手戻りになるところ | 撮り直せない写真や測定の数え間違いに後で気づき、検査の前に慌てる | howto | 予約 | 台本/構成 | `site-article` |
+| `owner-shinro-hikaku` | 公務員土木・建設会社・発注者支援｜仕事の中身で比べる | 給料や会社名だけで比べると、入ってから仕事の中身で迷うのに、3つの働き方の違いが分からない | career | 予約 | 台本/構成 | `site-article` |
+| `owner-zumen-yomikata` | 土木図面の読み方｜若手が最初に覚える見方 | 図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない | howto | 予約 | 台本/構成 | `site-article` |
 
-## 2級土木施工管理技士（11）
+## 2級土木施工管理技士（12）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -55,6 +56,7 @@
 | `c2-juken-junjo-2027` | 2級土木｜2027 年度の受検の順序 | 2027 年度に2級土木を受けたいが、第一次検定の前期・後期と第二次検定をどう分けて受け、何をどの順で準備すればよいか分からない | roadmap | レビュー | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `c2-niji-gakka-mihon` | 第二次検定の全体像｜経験記述の出題履歴と学科記述の解き方の見本 | 学科記述は分野が広く、何がどの形式で出るのか、どう書けば部分点が取れるのか分からない | exam-point | 公開 | 台本/構成 | `civil-2-niji-marugoto-pack` |
 | `c2-niji-muryo-moshi` | 2級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 2級の二次は何から直せばよいか分からず、用語を見れば分かるのに書くと出てこない | exam-point | 予約 | 台本/構成 | `civil-2-niji-marugoto-pack` |
+| `c2-shiken-zentaizou` | 2級土木 試験の全体像｜受検資格・一次と二次・勉強を始める順番 | 受検資格、第一次と第二次の関係、何から始めるかが分からない | roadmap | 未登録 | 台本/構成 | `site-article` |
 | `gakka-2kyu-doko` | 2級土木 土工の頻出点 — 最短で押さえる | 土工の範囲が広くどこから覚えれば得点になるか分からない | exam-point | 公開 | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `hinshitsu-touan-gutaika` | 品質管理｜試験をした、だけで終わらせない | 品質管理の答案が「試験をした」で終わり、現場条件に合った管理の内容が伝わらない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
 | `keiken-anzen-kakikata` | 安全管理の書き方｜課題・検討・処置を欄ごとに分ける | 安全管理の答案で、課題に対策まで書いたり、検討と処置が重なったりして、欄の役割が分からない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
@@ -106,7 +108,7 @@
 | `pe-kojutsu-keireki` | 技術士建設部門の口頭対策 — 業務経歴とコンピテンシーを結ぶ | 業務経歴は説明できても、自分の判断と成果をコンピテンシーにつなげて語れない | howto | 公開 | 台本/構成 | `pe-construction-oral-guide` |
 | `pe-river-coast-shutsudai-yomikata` | 建設部門 河川、砂防及び海岸・海洋｜出題の読み方 | 河川、砂防及び海岸・海洋の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、河川・ダム・砂防・海岸のどこに気を付けて問題文を読めばよいか分からない | howto | 予約 | 台本/構成 | `pe-construction-river-coast-magazine` |
 | `pe-road-shutsudai-yomikata` | 建設部門 道路｜出題の読み方 | 道路の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、どこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-road-magazine` |
-| `pe-sentaku-11-erabikata` | 技術士 建設部門｜11の選択科目をどう選ぶか | 11の選択科目の違いが分からず、申込の前に決められない | howto | レビュー | 台本/構成 | `pe-construction-required-magazine` |
+| `pe-sentaku-11-erabikata` | 技術士 建設部門｜11の選択科目をどう選ぶか | 11の選択科目の違いが分からず、申込の前に決められない | howto | 予約 | 台本/構成 | `pe-construction-required-magazine` |
 | `pe-tunnel-shutsudai-yomikata` | 建設部門 トンネル｜出題の読み方 | トンネルの過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、山岳・開削・シールドの条件をどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-tunnel-magazine` |
 | `pe-urban-planning-shutsudai-yomikata` | 建設部門 都市及び地方計画｜出題の読み方 | 都市及び地方計画の過去問を開いても、II-1・II-2・IIIで何がどう問われるのか、制度の説明と課題の抽出でどこに気を付けて読めばよいか分からない | howto | 公開 | 台本/構成 | `pe-construction-urban-planning-magazine` |
 | `toan-kousei-template` | 答案構成のテンプレート — 課題抽出から効果・リスクまで | 書き始めてから構成が崩れ時間内に論文がまとまらない | howto | 公開 | 台本/構成 | `pe-construction-required-magazine` |
@@ -139,14 +141,15 @@
 | `rccm-mondai1-keiken-kakikata` | RCCM｜問題Ⅰの業務経験の書き方 — 証明書と整合させ、判断を主語に書く | 問題Ⅰで業務の選び方と、技術上・業務上の問題点の書き分けが分からず、業務の説明だけで字数が終わる | howto | 公開 | 台本/構成 | `rccm-mondai1-template` |
 | `rccm-mondai3-ronbun-kata` | RCCM｜問題Ⅲの論文の型 — 骨子・用語の因果・配分・立場 | 問題Ⅲで、テーマが選べない中の備え方と、指定用語の使い方、設問①②の配分が分からず、用語を並べるだけの答案になる | howto | 公開 | 台本/構成 | `rccm-mondai3-magazine` |
 
-## コンクリート技士（4）
+## コンクリート技士（5）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `ce-haigou-kakunin-jun` | コンクリート技士 配合計算を、確認順で1問解き切る | 配合計算で、百分率・単位・空気量・表面水のどこかでずれ、選択肢の数字と合わない | howto | 公開 | 台本/構成 | `ce-mix-jis-practice` |
 | `ce-haigou-tekeisan-tooshi` | コンクリート技士｜配合計算を最初から最後まで手で解く | 配合計算の途中で、次に何を求めるか、割るか掛けるかが分からなくなる | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
-| `ce-kiso-ippon` | コンクリートの基礎を1本で｜材料・配合・施工・劣化 | 材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない | exam-point | レビュー | 台本/構成 | `ce-mix-jis-practice` |
-| `ce-uchikomi-zenjitsu-dakkei` | コンクリートの打込み｜前日の準備から型枠を外すまで | 打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない | howto | レビュー | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-kiso-ippon` | コンクリートの基礎を1本で｜材料・配合・施工・劣化 | 材料・配合・施工・劣化の用語を別々に覚えていて、なぜそうなるかがつながらない | exam-point | 予約 | 台本/構成 | `ce-mix-jis-practice` |
+| `ce-shiken-zentaizou` | コンクリート技士 試験の全体像｜受験資格から勉強の順番まで | 受験資格、出題範囲、合否の決まり方、申込の流れ、勉強の順番のどこから確かめればよいか分からない | roadmap | 未登録 | 台本/構成 | `site-article` |
+| `ce-uchikomi-zenjitsu-dakkei` | コンクリートの打込み｜前日の準備から型枠を外すまで | 打込みの段取りが、何をどの順で確かめ、なぜその順なのか分からない | howto | 下書き | 台本/構成 | `ce-mix-jis-practice` |
 
 ## コンクリート主任技士（14）
 
