@@ -2342,7 +2342,7 @@
       "work": "c1-next-pe-construction",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "civil-construction-1/c1-next-pe-construction/youtube.longform/cover",
         "scene-001": "civil-construction-1/c1-next-pe-construction/youtube.longform/scene-001",
@@ -2410,7 +2410,42 @@
         "contentSha256": "34d1a693cbddeb9704d5b98685ffa8899df49c7491b7c0e79068e9b23def61fb"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:10.820Z"
+        "rendered": "2026-12-29T03:14:10.820Z",
+        "uploaded": "2026-12-29T03:39:30.859Z",
+        "scheduled": "2026-12-29T03:39:40.869Z"
+      },
+      "delivery": {
+        "inputSha256": "3876d00aa9670e21a13d0cb99a7c18cbedebc116625104be07b5aadb8e4ec224",
+        "marker": "dn-single-ea508719e06f419dd160f2882ffb774430fc271e",
+        "uploadRequestedAt": "2026-12-29T03:38:39.230Z",
+        "videoId": "Egp3NAvXL9c",
+        "processedAt": "2026-12-29T03:39:30.178Z",
+        "thumbnailRequestedAt": "2026-12-29T03:39:30.977Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/default.jpg?sqp=COTUzNkG&rs=AOn4CLBI-c019u_VDy0QuttnM33Qhk_rJA",
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/mqdefault.jpg?sqp=COTUzNkG&rs=AOn4CLBuRtFKWt0wZGrY6Apu1m4L6fRTrw",
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/hqdefault.jpg?sqp=COTUzNkG&rs=AOn4CLAgolZ9B1a_NJ0n__cOweNbnRYwLg",
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/sddefault.jpg?sqp=COTUzNkG&rs=AOn4CLAIXMffWSADDpDGyMhsqMGfkBW-Ug",
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/maxresdefault.jpg?sqp=COTUzNkG&rs=AOn4CLB94O7RKkZPgAzQgvL1JxDvwgvkEQ",
+          "https://i9.ytimg.com/vi/Egp3NAvXL9c/fhddefault.jpg?sqp=COTUzNkG&rs=AOn4CLD__0tnnB83c7upxJ_MQ5a-DgG9ew"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:39:35.586Z",
+        "scheduleRequestedAt": "2026-12-29T03:39:36.795Z",
+        "scheduleAt": "2027-01-09T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:39:40.869Z"
+      },
+      "platform": {
+        "id": "Egp3NAvXL9c",
+        "url": "https://www.youtube.com/watch?v=Egp3NAvXL9c",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/civil-construction-1/c1-next-pe-construction/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:39:35.586Z"
       }
     },
     {
