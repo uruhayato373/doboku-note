@@ -237,7 +237,7 @@
       "work": "cem-takuitsu-18nen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/cover",
         "scene-001": "pe-comprehensive-management/cem-takuitsu-18nen/youtube.longform/scene-001",
@@ -367,7 +367,42 @@
         "contentSha256": "4a12dd6f9e7251ca4f0dce0f2413105ba4812d86d8390850892bc14d9aa6dfdd"
       },
       "times": {
-        "rendered": "2026-12-29T02:42:39.374Z"
+        "rendered": "2026-12-29T02:42:39.374Z",
+        "uploaded": "2026-12-29T03:08:37.346Z",
+        "scheduled": "2026-12-29T03:08:47.519Z"
+      },
+      "delivery": {
+        "inputSha256": "2aa08e013229a6f40b3ab76ae3e3fb89f141ac83fd856bae4594cf13c84e5719",
+        "marker": "dn-single-0152990d64be6ec72fd7c8927418a9f8122d61f4",
+        "uploadRequestedAt": "2026-12-29T03:06:56.721Z",
+        "videoId": "ktHm6gYN2kc",
+        "processedAt": "2026-12-29T03:08:36.555Z",
+        "thumbnailRequestedAt": "2026-12-29T03:08:37.775Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/default.jpg?sqp=CNzGzNkG&rs=AOn4CLBgu22fd3K-6EJoMUn07qP7-6OoPg",
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/mqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLDe2YITxh52jJfLrtbKNYC-yXIghA",
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/hqdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLB89-25qc0r1Ik2eRnY180Q-CDQAw",
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/sddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLCzNih8biyYbHj7GQ1e4F_sVOsVkQ",
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/maxresdefault.jpg?sqp=CNzGzNkG&rs=AOn4CLADIXDc-SLzDuh8QJmMU0xX_i1ngA",
+          "https://i9.ytimg.com/vi/ktHm6gYN2kc/fhddefault.jpg?sqp=CNzGzNkG&rs=AOn4CLAYz-iscIcCd70CE7q3AtXJc1kW4w"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:08:41.162Z",
+        "scheduleRequestedAt": "2026-12-29T03:08:43.604Z",
+        "scheduleAt": "2027-01-03T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:08:47.519Z"
+      },
+      "platform": {
+        "id": "ktHm6gYN2kc",
+        "url": "https://www.youtube.com/watch?v=ktHm6gYN2kc",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pe-comprehensive-management/cem-takuitsu-18nen/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:08:41.162Z"
       }
     },
     {
