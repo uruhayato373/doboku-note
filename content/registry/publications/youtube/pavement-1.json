@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "pavement-1",
+  "publications": [
+    {
+      "id": "pavement-1/pv-shiken-zentaizou/youtube.longform",
+      "work": "pv-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_blocked"
+    }
+  ]
+}

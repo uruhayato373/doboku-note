@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "packId": "pv-shiken-zentaizou",
+  "exam": "pavement-1",
+  "title": "舗装施工管理技術者 試験の全体像｜1級・2級の受験資格と勉強の順番",
+  "audience": "舗装施工管理技術者（1級・2級）を受けようと決めたが、試験の全体が分からない人",
+  "pain": "一般試験と応用試験の違いと、受験資格、何から勉強するかが分からない",
+  "promise": "受験資格から合否の決まり方、申込の流れ、勉強の順番まで、1級と2級の全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pavement/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pavement/guide-difficulty/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pavement/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.dohkenkyo.or.jp/Portals/0/%E2%91%A12026hoso-shiken_1kyuu_tebiki.pdf",
+      "title": "令和9年度 1級舗装施工管理技術者資格試験 受験の手引き"
+    },
+    {
+      "type": "external",
+      "url": "https://www.dohkenkyo.or.jp/Portals/0/%E2%91%A22026hoso-2kyuu_tebiki.pdf",
+      "title": "令和9年度 2級舗装施工管理技術者資格試験 受験の手引き"
+    },
+    {
+      "type": "external",
+      "url": "https://www.dohkenkyo.or.jp/shikakushiken/pavement/shikakusyutoku/",
+      "title": "日本道路建設業協会 舗装施工管理技術者資格試験 受験案内"
+    },
+    {
+      "type": "external",
+      "url": "https://www.dohkenkyo.or.jp/Portals/0/images/shikakushiken/pavement/goukakukigyu.pdf",
+      "title": "舗装施工管理技術者資格試験の合格基準の公表"
+    },
+    {
+      "type": "external",
+      "url": "https://www.dohkenkyo.or.jp/shikakushiken/pavement/shikakusyutoku/tabid334.html",
+      "title": "日本道路建設業協会 舗装技術者資格試験の受験状況"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pavement/guide-overview/article.mdx",
+    "campaign": "pv-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "舗装施工管理技術者 試験の全体像｜1級・2級の受験資格と勉強の順番",
+      "舗装施工管理を受ける前に｜一般と応用、申込から合格まで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと思い込み",
+        "body": "区分と記録が先"
+      },
+      {
+        "at": "1:14",
+        "title": "受験資格",
+        "body": "1級と2級の区分"
+      },
+      {
+        "at": "4:40",
+        "title": "試験の中身と合否",
+        "body": "一般と応用、60%"
+      },
+      {
+        "at": "7:54",
+        "title": "日程と申込",
+        "body": "令和9年度"
+      },
+      {
+        "at": "8:32",
+        "title": "勉強の順番",
+        "body": "理由と今日やること"
+      }
+    ],
+    "free": [
+      "制度と日程、勉強の順番"
+    ],
+    "paid": [
+      "経験記述の解答例、選択問題の予想と穴埋め"
+    ]
+  }
+}
