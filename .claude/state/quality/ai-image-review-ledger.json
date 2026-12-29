@@ -18095,6 +18095,252 @@
       "reason": "指定文字『コンクリート』『技士・主任技士』を原寸で照合。先生の顔・服装と赤ペン/ノートの手指が自然で、骨材・砂・水・供試体の装飾図像に誤認を招く破綻がない。",
       "reviewedAt": "2026-10-31T06:10:52.983Z"
     },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/cover": {
+      "sha": "3f2fd06bef56d361",
+      "verdict": "ok",
+      "reason": "表紙の4つの文字列とヘルメットのdoboku-noteを1字ずつ照合して一致。先生の顔・眼鏡・ひげ・服装・手指に破綻なく、文字は切れていない",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-001": {
+      "sha": "3f2fd06bef56d361",
+      "verdict": "ok",
+      "reason": "表紙の4つの文字列とヘルメットのdoboku-noteを1字ずつ照合して一致。先生の顔・眼鏡・ひげ・服装・手指に破綻なく、文字は切れていない",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-002": {
+      "sha": "91543f416eb91129",
+      "verdict": "ok",
+      "reason": "見出しと6項目の文字が指示と一致し、番号と矢印の順は語りの確認順どおり。字幕域は無地",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-003": {
+      "sha": "5942de7642f73a81",
+      "verdict": "ok",
+      "reason": "見出しと2行4欄の文字が指示と一致。表は行ごとに区切られ矢印なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-004": {
+      "sha": "de1d8476de05b13b",
+      "verdict": "ok",
+      "reason": "見出しの年月と（予定）、4行8欄の文字が指示と一致し語りと矛盾しない。矢印なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-005": {
+      "sha": "f5d999f7dd88189a",
+      "verdict": "ok",
+      "reason": "見出しと3行6欄の文字が指示と一致し、語りの受験条件と矛盾しない。矢印なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-006": {
+      "sha": "be3b39bd70c6aef0",
+      "verdict": "ok",
+      "reason": "90分・四肢択一60問・56問・知識を1字ずつ照合して一致。拡大して択一の字も確認",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-007": {
+      "sha": "8e087fe57d0e2686",
+      "verdict": "ok",
+      "reason": "100分・20問・16問・4問・擬似言語など5行の文字が指示と一致し語りの内訳と合う",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-008": {
+      "sha": "bf048cec8ae9b90f",
+      "verdict": "ok",
+      "reason": "配列3,7,5からmax=7までの5行の式と文が指示と一致し、追跡の結果も正しい",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-009": {
+      "sha": "ba6bd03b2da8f9dc",
+      "verdict": "ok",
+      "reason": "見出しと2科目の1,000点中600点以上が指示と一致し、両行を同じ扱いで示している",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-010": {
+      "sha": "5ff3361ab0bce517",
+      "verdict": "ok",
+      "reason": "左右の見出しと4欄の文字が指示と一致し、強調は正しい側の実際の仕組みだけ",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-011": {
+      "sha": "e4d26b704166a651",
+      "verdict": "ok",
+      "reason": "令和6年度40.8%と令和7年度38.3%が指示と語りに一致",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-012": {
+      "sha": "838cfd155e998ee7",
+      "verdict": "ok",
+      "reason": "4枠の文字が指示と一致し、枠は矢印や線で結ばれていない。絵に文字の崩れなし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-013": {
+      "sha": "959eac2d11b88d2e",
+      "verdict": "ok",
+      "reason": "5行の日付と予定の文字が指示と一致し、語りの日程と矛盾しない",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-014": {
+      "sha": "6c1ebe544c73a32e",
+      "verdict": "ok",
+      "reason": "5段階の文字と手数料7,500円（2026年度）が指示と一致し、順序は語りの流れに沿う",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-015": {
+      "sha": "48457be42fa31a15",
+      "verdict": "ok",
+      "reason": "見出しと5つの文字が指示と1字ずつ一致し余計な文字は無い。受験日、現在地、科目Aとプログラム追跡の並行(同じ枠内で矢印なし)、通し演習の順が語りと合い、端の切れと字幕域への侵入も無い",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-016": {
+      "sha": "2f7249821de443ce",
+      "verdict": "ok",
+      "reason": "3つの立場と重点の6欄が指示と一致し、矢印なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-017": {
+      "sha": "5450b636f338b8b0",
+      "verdict": "ok",
+      "reason": "番号付き4枠の文字が指示と一致し、枠は結ばれていない。絵に破綻なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-018": {
+      "sha": "cc1f9ebf35af7ea4",
+      "verdict": "ok",
+      "reason": "番号付き5枠の文字と数値が指示と語りに一致し、枠は結ばれていない",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform/scene-019": {
+      "sha": "ce3ede5ce74104f3",
+      "verdict": "ok",
+      "reason": "見出しと4項目の文字が指示と一致し、価格やURLはなく、ノートの絵に破綻なし",
+      "reviewedAt": "2026-12-29T02:20:04.441Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/cover": {
+      "sha": "894d82c678056e62",
+      "verdict": "ok",
+      "reason": "指定の4文字列とヘルメットのdoboku-noteが一字ずつ一致し、人物の顔・服装・手指に破綻はなく端の切れもない（左の文字の余白は約6%）",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-001": {
+      "sha": "894d82c678056e62",
+      "verdict": "ok",
+      "reason": "指定の4文字列とヘルメットのdoboku-noteが一字ずつ一致し、人物の顔・服装・手指に破綻はなく端の切れもない（左の文字の余白は約6%）",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-002": {
+      "sha": "4a7e291f7f59240d",
+      "verdict": "ok",
+      "reason": "見出しと3段階の文字が指示どおりで、矢印の順序は語りの順番と一致し、字幕域も空いている",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-003": {
+      "sha": "b6f5c201b90d25b0",
+      "verdict": "ok",
+      "reason": "左右の比較の全文字が指示と一致し、強調は正しい側の実際の列だけで、破綻はない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-004": {
+      "sha": "aacfd36d339d4d3c",
+      "verdict": "ok",
+      "reason": "見出しと3項目の文字が一致し、日程と会場・業務移管・資格者証確認の絵が語りと矛盾しない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-005": {
+      "sha": "3fec3fceaa016722",
+      "verdict": "ok",
+      "reason": "表題と5行の学歴・年数の文字が指示と一字ずつ一致し、矢印はなく表の崩れもない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-006": {
+      "sha": "cb1b0fe95b482f2b",
+      "verdict": "ok",
+      "reason": "見出し・3区分・書類の注記の文字と金額が指示どおりで、並列項目は矢印で結ばれていない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-007": {
+      "sha": "0d8681b9a5b30ce7",
+      "verdict": "ok",
+      "reason": "表題と2級の5行の年数・区分の文字が指示と一致し、表の崩れや端の切れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-008": {
+      "sha": "1646c55cb7c5abed",
+      "verdict": "ok",
+      "reason": "3行の区分と数える・数えないの対応が指示と語りどおりで、誤字はない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-009": {
+      "sha": "c7bbe194aa66d420",
+      "verdict": "ok",
+      "reason": "1級・2級の時刻と退室不可の注意が指示と一字ずつ一致し、表の崩れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-010": {
+      "sha": "4b194608c35fd0f9",
+      "verdict": "ok",
+      "reason": "法規と舗装全般の内容の2枠で文字が指示どおり、舗装断面と図面の絵に誤解を招く崩れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-011": {
+      "sha": "bc4e6c10f2c3e178",
+      "verdict": "ok",
+      "reason": "表題と4行の記述式の内容が指示と一致し、語りと矛盾せず誤字もない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-012": {
+      "sha": "fbebafab8d3e94d0",
+      "verdict": "ok",
+      "reason": "見出しと4つの指定文字列が1字ずつ一致し、2つの答案が両方判定される構図は語りと矛盾しない。余計な文字や端の切れは無い",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-013": {
+      "sha": "1490af71028efa2c",
+      "verdict": "ok",
+      "reason": "合格率17.6%と53.5%、免除の年度と区分の文字が指示と一致し、表の崩れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-014": {
+      "sha": "c11e53237fd9e831",
+      "verdict": "ok",
+      "reason": "申込・受験票・試験・発表・手数料の日付と金額が指示と一字ずつ一致し、表の崩れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-015": {
+      "sha": "7f8c5586f8924daf",
+      "verdict": "ok",
+      "reason": "4段階の文字が指示どおりで、矢印の順序は語りの勉強順と一致し、端の切れはない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-016": {
+      "sha": "872150314a7aa23c",
+      "verdict": "ok",
+      "reason": "3行の項目と理由の文字が指示と一致し、矢印はなく表の崩れもない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-017": {
+      "sha": "6fea029a42e141ad",
+      "verdict": "ok",
+      "reason": "見出しと4つの指定文字列が1字ずつ一致し、受験資格から2つの場合を経て経験記述の検討へ進む流れは語りと矛盾しない。余計な文字や端の切れは無い",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-018": {
+      "sha": "882c1b79388889d1",
+      "verdict": "ok",
+      "reason": "見出し・表題・3行の文字が指示と一致し、表の崩れはなく文字は切れていない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-019": {
+      "sha": "64dd364945a625e4",
+      "verdict": "ok",
+      "reason": "番号付き4枠の文字が指示と一致し、枠は矢印で結ばれず破綻もない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
+    "media:pavement-1/pv-shiken-zentaizou/youtube.longform/scene-020": {
+      "sha": "da62c59af2bcb90f",
+      "verdict": "ok",
+      "reason": "ノート枠内の3行の文字が指示どおりで、価格やURLはなく端の切れもない",
+      "reviewedAt": "2026-12-29T02:22:40.476Z"
+    },
     "media:pe-comprehensive-management/cem-5kanri-ichikouji/youtube.longform/cover": {
       "sha": "c6e5bea050d9ef84",
       "verdict": "ok",
@@ -27929,6 +28175,168 @@
       "reason": "3つの記事名が指示どおりで、概要記事から2記事への矢印は語りと合い、価格やURLは無い",
       "reviewedAt": "2026-12-29T02:05:12.976Z"
     },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/cover": {
+      "sha": "153910406eeb9146",
+      "verdict": "ok",
+      "reason": "指定の4つの文字列とヘルメットのdoboku-noteが一字ずつ一致し、先生の顔・眼鏡・手指にも崩れがない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-001": {
+      "sha": "153910406eeb9146",
+      "verdict": "ok",
+      "reason": "指定の4つの文字列とヘルメットのdoboku-noteが一字ずつ一致し、先生の顔・眼鏡・手指にも崩れがない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-002": {
+      "sha": "103604938ce8768d",
+      "verdict": "ok",
+      "reason": "見出しと図の4文が指示どおりで、第一次から第二次への矢印は語りの段階順と合い、端の切れもない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-003": {
+      "sha": "bdfe038d5b9759a8",
+      "verdict": "ok",
+      "reason": "見出しと5項目の文字が指示と一字ずつ一致。5つの絵は内容に合い、順序を作る矢印や偏った強調、端の切れは無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-004": {
+      "sha": "43d15505a832cf42",
+      "verdict": "ok",
+      "reason": "第一次合格で技士補、第二次まで合格で技士の段階図と4文の文字が指示と語りに一致する",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-005": {
+      "sha": "4013f6652d5eba79",
+      "verdict": "ok",
+      "reason": "指定の文字が一致し、第一次から1級・2級の第二次へ分かれる図が語りと矛盾しない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-006": {
+      "sha": "4574bba2a5cf8967",
+      "verdict": "ok",
+      "reason": "見出しと3つの文が指示と一致し誤字は無い。受注者が定めて発注者に通知する主体が語りと合い、崩れや端の切れも無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-007": {
+      "sha": "f24a2ee643f584fd",
+      "verdict": "ok",
+      "reason": "表の4行の年齢と条件の文字が指示と一字ずつ一致し、矢印や端の切れはない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-008": {
+      "sha": "5597094cec2ba418",
+      "verdict": "ok",
+      "reason": "表4行の区分と年数が指示と一致し、行を矢印で結ばず端の切れもない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-009": {
+      "sha": "28132ac7950a87e5",
+      "verdict": "ok",
+      "reason": "表3行の区分と年数が指示と一致し、文字の崩れや端の切れはない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-010": {
+      "sha": "e911169e65af7e3c",
+      "verdict": "ok",
+      "reason": "旧・新受検資格と申込後の3行が指示と一致し、年度の数字にも誤りがない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-011": {
+      "sha": "108fb7d9dfe8e1d3",
+      "verdict": "ok",
+      "reason": "見出しと4つの文が指示と一字ずつ一致。並列の項目を矢印でつながず、本、暦、記章の絵に崩れや端の切れは無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-012": {
+      "sha": "dc7ae645561028b6",
+      "verdict": "ok",
+      "reason": "科目と内容の4行が指示と一字ずつ一致し、誤字や余計な文字はない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-013": {
+      "sha": "a8e0a7d23c4293cb",
+      "verdict": "ok",
+      "reason": "問題番号と分野の4行が指示と一致し、必須と選択の区別も語りと合う",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-014": {
+      "sha": "42575ddb231fb5e3",
+      "verdict": "ok",
+      "reason": "見出しと4つの引き出し文字が指示と一致。横軸ポンプと電動機は吸込み、吐出し、軸継手、架台のつながりが成り立ち、崩れは無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-015": {
+      "sha": "17be8124e42cd730",
+      "verdict": "ok",
+      "reason": "合格基準の5行の数値と文字が指示と一致し、端の切れもない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-016": {
+      "sha": "d584d54f804774e4",
+      "verdict": "ok",
+      "reason": "合格率5行の区分と小数の値が指示と一字ずつ一致する",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-017": {
+      "sha": "8180df4a0319eb22",
+      "verdict": "ok",
+      "reason": "1級の日程6行の項目と日付が指示と一字ずつ一致する",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-018": {
+      "sha": "48d5ed8cfe825581",
+      "verdict": "ok",
+      "reason": "2級の日程6行の項目と日付が指示と一字ずつ一致する",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-019": {
+      "sha": "bef3c5ffdc4dcb72",
+      "verdict": "ok",
+      "reason": "手数料5行の区分と金額が指示と一字ずつ一致し、端の切れもない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-020": {
+      "sha": "5a3ff84fccc3fdd9",
+      "verdict": "ok",
+      "reason": "申込から合格発表までの5段階の文字と矢印の順が語りと合い、崩れはない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-021": {
+      "sha": "8024f45ec643c0da",
+      "verdict": "ok",
+      "reason": "番号1から5の文字と矢印の順が語りの勉強順と一致し、崩れはない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-022": {
+      "sha": "39b4808f4b2897e1",
+      "verdict": "ok",
+      "reason": "4つの理由の文字が指示と一致し、工程表・時計・配管・機器の絵も語りと矛盾しない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-023": {
+      "sha": "b9e748c6a5f28643",
+      "verdict": "ok",
+      "reason": "4段階の文字が指示と一致し、時系列の線と逆向きの矢印は逆算の語りと合う",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-024": {
+      "sha": "99fabb609e47fd9a",
+      "verdict": "ok",
+      "reason": "見出しと4行の文字と数字が指示と一致。矢印は語りにある勉強の順番だけに使われ、端の切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-025": {
+      "sha": "144e8051595fc338",
+      "verdict": "ok",
+      "reason": "対象と次に見るものの3行が指示と一致し、矢印や端の切れはない",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
+    "media:pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-026": {
+      "sha": "5256ec43c00fa9ba",
+      "verdict": "ok",
+      "reason": "見出しと2つの説明の文字が指示と一字ずつ一致し、余計な文字は無い。記事画面と手引の絵に崩れや端の切れは無い",
+      "reviewedAt": "2026-12-29T02:17:43.969Z"
+    },
     "media:rccm/rccm-mondai1-keiken-kakikata/youtube.longform/cover": {
       "sha": "6772e9d82152f647",
       "verdict": "ok",
@@ -28216,6 +28624,132 @@
       "verdict": "ok",
       "reason": "見出しとノート内の3つの文が指示と一致し、価格やURLがなく、文字は画面の内側に収まる",
       "reviewedAt": "2026-12-29T00:58:16.254Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/cover": {
+      "sha": "2636ab1adfaecc2d",
+      "verdict": "ok",
+      "reason": "文字は測量士・元発注者、測量士・士補、試験の、全体像、ヘルメットのdoboku-noteが指示と1字ずつ一致。先生の顔・眼鏡・作業服・反射帯と手指に崩れは無く、文字と顔は切れていない（全体像の左余白は指示の8%よりやや狭い）",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-001": {
+      "sha": "2636ab1adfaecc2d",
+      "verdict": "ok",
+      "reason": "文字は測量士・元発注者、測量士・士補、試験の、全体像、ヘルメットのdoboku-noteが指示と1字ずつ一致。先生の顔・眼鏡・作業服・反射帯と手指に崩れは無く、文字と顔は切れていない（全体像の左余白は指示の8%よりやや狭い）",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-002": {
+      "sha": "4d9aca109eb3179d",
+      "verdict": "ok",
+      "reason": "見出しと4文は指示と一致し、誤字や余計な文字は無い。下向き矢印は答えから勉強の区分決定への流れで語りと合い、文字の切れや字幕との重なりは無い",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-003": {
+      "sha": "73ea8ed75ff39e59",
+      "verdict": "ok",
+      "reason": "見出し「役割の違い」と表5行の項目・値が指示と1字ずつ一致し、誤字や余計な文字は無い。見出しと表は画面端から離れ、下端の字幕の帯も空いている",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-004": {
+      "sha": "572ff6d2e1c6d28c",
+      "verdict": "ok",
+      "reason": "見出しと2つの枠、下段の文が指示と1字ずつ一致する。三脚上の器械と分岐の矢印は語りと合う。左右の枠は約93px内側で、見出し上端は約23pxで指示の5%より狭いが切れていない",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-005": {
+      "sha": "69f03cc7a4c39cf3",
+      "verdict": "ok",
+      "reason": "見出し受験資格と4行（年齢・性別、学歴、実務経験、国籍がすべて問わない）が指示と一致し、切れや余計な文字は無い",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-006": {
+      "sha": "38e720c614bf648a",
+      "verdict": "ok",
+      "reason": "見出しと4行（5肢択一28問、13:30〜16:30、電卓は使えない、法規・測地・測図・応用）が指示と一致し、切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-007": {
+      "sha": "a03f6e26781abc4c",
+      "verdict": "ok",
+      "reason": "見出しと4行（5肢択一28問、10:00〜12:30、国土地理院の用意品、士補とは別）が指示と一致。矢印は項目と値の対応で、切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.779Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-008": {
+      "sha": "41a5207b05792ac8",
+      "verdict": "ok",
+      "reason": "見出しと4行（13:30〜16:00、1題（設問4問）、4題から2題、自分で書き出す）が指示と一致し、切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-009": {
+      "sha": "30e1c540ca918ebd",
+      "verdict": "ok",
+      "reason": "文字は指示と一致。丸は28個中18個が塗られ、点数バーの区切りは450/700の位置に近く、矢印は点数から問数への換算で語りと合う",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-010": {
+      "sha": "46ee78ddffbbdef2",
+      "verdict": "ok",
+      "reason": "4行の文字は指示と一致し、18問450点と460点、21問525点と385点、24問600点と310点の対応は合計910点と合う。切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-011": {
+      "sha": "9731cb5d017b3188",
+      "verdict": "ok",
+      "reason": "見出しと5行の年度・率・人数（24.2%、44.4%、485人、1,487人、961人）が指示と1字ずつ一致し、切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-012": {
+      "sha": "748ec791c87c299b",
+      "verdict": "ok",
+      "reason": "受付12月14日〜1月14日、試験5月16日（日）、士補6月24日、士7月8日が指示と一致し、時系列の線の順も正しい",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-013": {
+      "sha": "d7d22cf416b2d4bd",
+      "verdict": "ok",
+      "reason": "見出しと6行の手数料4,250円・4,200円・2,850円・2,800円と締切の文言が指示と一致し、切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-014": {
+      "sha": "ade1f24a1bf73dbf",
+      "verdict": "ok",
+      "reason": "4段の文字は指示と一致し、受験票、受験、発表、登録の矢印の順は語りどおり。絵に崩れや切れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-015": {
+      "sha": "f11ff41da79e01c7",
+      "verdict": "ok",
+      "reason": "4段の文字は指示と一致し、矢印の順は語りの一番目から四番目と合う。絵に崩れや切れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-016": {
+      "sha": "31a8aa76c2b1c5c7",
+      "verdict": "ok",
+      "reason": "見出しと3つの文は指示と一致。2つの分かることから分野の配分へまとめる矢印と棒の図は語りと合い、余計な数字や切れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-017": {
+      "sha": "02a5ba84f3d57c42",
+      "verdict": "ok",
+      "reason": "5行の文字は指示と一致し、32mm×2,500＝80,000mm＝80mの計算も正しい。切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-018": {
+      "sha": "b1da51beca498bf9",
+      "verdict": "ok",
+      "reason": "見出しと3つの文は指示と一致し、午前を固めてから記述2種の練習へ進む矢印は語りと合う。切れや崩れは無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-019": {
+      "sha": "2ec524b9d8584ac9",
+      "verdict": "ok",
+      "reason": "見出しと4つの文は指示と一致し、門・2条件・暦・本の絵は各項目と合う。見出しは上端に近い（約12px）が切れていない",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
+    },
+    "media:surveyor/sv-shiken-zentaizou/youtube.longform/scene-020": {
+      "sha": "e668c977df48bb78",
+      "verdict": "ok",
+      "reason": "見出し次の行動と2つの文は指示と一致し、本と受験案内の確認の絵に矢印や余計な文字は無く、切れも無い",
+      "reviewedAt": "2026-12-29T02:15:22.780Z"
     },
     "pe-comprehensive-management/liquefaction/img/photo-liquefaction-manhole-uplift": {
       "sha": "f9ac6c9e44a99f05",

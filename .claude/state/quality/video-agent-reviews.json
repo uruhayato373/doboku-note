@@ -1182,6 +1182,38 @@
       "visualDigest": "e0efe3a3ae7545b8d89e20fc56ba59b115d98762dc1b514e982e736a5934749a",
       "finalDigest": "75ddc47147c7d54c6089e932ed87ea85dc671536fbb8e49661c8ae747a3814e1",
       "contentDigest": "75ddc47147c7d54c6089e932ed87ea85dc671536fbb8e49661c8ae747a3814e1"
+    },
+    "surveyor/sv-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "完成動画の表紙・場面20枚・抜き出しフレーム・台本・説明文を確認。日程・手数料・合格基準・合格率はexam-calendar/exam-stats/試験概要記事と一致、CTAは1つ。音声は未確認。軽微: 説明文の定型句とタグに「受検」表記あり(測量は受験)",
+      "at": "2026-12-29T02:16:04.188Z",
+      "visualDigest": "255de1d728e49ce21541c1d5d171787763c30f9f36c23b3cd15bb3a97ba3fd81",
+      "finalDigest": "f52ee3a347a50b80fe906d797ec1687642ef59bb1ecd1c1261a5d37c55c72a0e",
+      "contentDigest": "f52ee3a347a50b80fe906d797ec1687642ef59bb1ecd1c1261a5d37c55c72a0e"
+    },
+    "pipe-work-1/pwk-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全26場面を目視。文字切れ・重なり・誤字なし、順序は台本と一致。日程はexam-calendar.json(pipe-work-1/2)、合格率・手数料・受検年齢はサイトの試験概要記事と一致。説明文のリンクは試験概要記事1件。旧受検資格の用紙販売期限(5/12・7/19)はcalendarに無くJCTC原文は未照合。音声と完成mp4の再生は未確認",
+      "at": "2026-12-29T02:18:37.440Z",
+      "visualDigest": "d6903bebb9642d808e2b73207d1806fc0254b63f3a02215dfcb84296838da6c5",
+      "finalDigest": "8d7ce2de398b9f7c80c62e6a95a27772552fb67cb5405552e411ce5b92a27edf",
+      "contentDigest": "8d7ce2de398b9f7c80c62e6a95a27772552fb67cb5405552e411ce5b92a27edf"
+    },
+    "fundamental-information-engineer/fe-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・全19場面の一覧(一部は原寸)・台本・説明文を確認。場面順は台本と一致、切れ・重なり・誤字なし、CTAはサイト記事1件、日程と制度はexam-calendarと矛盾なし。申込受付日は1月15日予定(1月12日表記ありの注意は音声台本のみで画面には無い)。音声と動画の再生は未確認",
+      "at": "2026-12-29T02:20:31.741Z",
+      "visualDigest": "bbd4aff8b3e1233cedf992021f0dd3a791f7a0a0ce8649fc95fcb792d2451d66",
+      "finalDigest": "5df2a397c9b5c33876d6127edb0a5a7f13505762c76de3ed7ee2da34fcf8487d",
+      "contentDigest": "5df2a397c9b5c33876d6127edb0a5a7f13505762c76de3ed7ee2da34fcf8487d"
+    },
+    "pavement-1/pv-shiken-zentaizou/youtube.longform": {
+      "verdict": "fail",
+      "note": "動画の修正は不要、保留理由はリンク先のみ。説明文CTAの本番ページ https://doboku-note.com/exam/pavement/guide/overview が2026-12-29時点で令和8年度の日程のまま(題名も令和8年度)で、動画の令和9年度と時期が合わない。手元の記事は令和9年度に更新済み。本番反映を確かめてから再判定する。表紙・全20場面(欠け0)・題名・台本順は目視で問題なし、日程・手数料・時間割・2級の受験年数は手引と一致。音声は未確認",
+      "at": "2026-12-29T02:23:42.462Z",
+      "visualDigest": "576c099da15715274d3be3646c0106913c1a0b011b5c0e250480d26ddc97485f",
+      "finalDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9",
+      "contentDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9"
     }
   }
 }
