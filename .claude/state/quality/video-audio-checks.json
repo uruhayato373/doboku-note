@@ -4507,6 +4507,172 @@
         "expected": 3686,
         "heard": 3540
       }
+    },
+    "applied-information-engineer/ap-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "84231105dbf232feb717e0eae09dcd945c432fdf7551a618bb26eac5ca031436",
+      "at": "2026-12-29T01:49:16.602Z",
+      "similarity": 0.971,
+      "sceneSimilarityMin": 0.902,
+      "sceneSimilarityMinScene": 5,
+      "sceneCount": 26,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "2027年",
+          "expected": "ニセンニジュウナナネン"
+        },
+        {
+          "scene": 1,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 1,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 1,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 2,
+          "token": "2026年",
+          "expected": "ニセンニジュウロクネン"
+        },
+        {
+          "scene": 2,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 5,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 5,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 5,
+          "token": "CBT方",
+          "expected": "シイビイティイカタ"
+        },
+        {
+          "scene": 5,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 5,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 6,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 6,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 8,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 8,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 10,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 10,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 10,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 11,
+          "token": "CBT",
+          "expected": "シイビイティイ"
+        },
+        {
+          "scene": 13,
+          "token": "ATM",
+          "expected": "エイティイエム"
+        },
+        {
+          "scene": 15,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 15,
+          "token": "AI",
+          "expected": "エエアイ"
+        },
+        {
+          "scene": 15,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 15,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 16,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 16,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 16,
+          "token": "5問",
+          "expected": "ゴモン"
+        },
+        {
+          "scene": 24,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3936,
+        "heard": 3880
+      }
     }
   }
 }

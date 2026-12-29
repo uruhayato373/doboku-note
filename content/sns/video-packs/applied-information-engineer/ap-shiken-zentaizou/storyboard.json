@@ -1,0 +1,766 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 4,
+      "narration": "応用情報を受けたい。いまの試験か、新制度か？",
+      "caption": "いま受ける？新制度を待つ？",
+      "visual": {
+        "kind": "points",
+        "heading": "応用情報技術者 試験の全体像",
+        "items": [
+          "最後の後期と新制度"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "answer",
+      "start": 4,
+      "end": 35,
+      "narration": "答えを先に言います。応用情報という今の形の試験は、2026年度で終わります。最後の後期の申込は、2027年1月27日から2月16日までです。受けるなら、まず科目Aの準備から始めます。科目Aが基準点に届かないと、科目Bは採点されないからです。間に合わない人は、2027年秋以降とされる新しい試験が行き先になります。どちらを選ぶかで、今日やることが変わります。",
+      "caption": "今の形は2026年度で終了。受けるなら科目Aから",
+      "visual": {
+        "kind": "points",
+        "heading": "先に答え",
+        "items": [
+          "今の応用情報は2026年度で終了",
+          "後期の申込は1月27日〜2月16日",
+          "受けるなら科目Aから準備",
+          "間に合わなければ新試験へ"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "scope",
+      "start": 35,
+      "end": 59,
+      "narration": "この動画では、受験の条件、試験の中身、合否の決まり方、申込から合格までの流れ、新制度、勉強の順番、次に見るものを話します。問題の解き方そのものには入りません。日程や手数料は、2026年12月29日に確認した内容です。申し込む前に、IPAの最新の案内をもう一度見てください。",
+      "caption": "2026年12月29日に確認した内容で話す",
+      "visual": {
+        "kind": "points",
+        "heading": "この1本で分かること",
+        "items": [
+          "受験の条件と試験の中身",
+          "合否の決まり方",
+          "申込から合格まで",
+          "新制度の公表内容",
+          "勉強の順番と次に見るもの"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "what",
+      "start": 59,
+      "end": 89,
+      "narration": "応用情報技術者試験は、独立行政法人の情報処理推進機構、IPAが実施する国家試験です。システムやサービスを設計して開発し、運用する技術者に向けた区分で、基本情報技術者の一つ上に位置づけられます。出題は、経営の戦略、開発やプロジェクトの管理、コンピュータやネットワークの技術まで広く及びます。範囲が広いので、順番を決めずに始めると散らかります。",
+      "caption": "IPAの国家試験。技術から経営まで広く問う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "応用情報技術者試験",
+        "sheetTitle": "応用情報技術者試験",
+        "rows": [
+          {
+            "label": "実施",
+            "value": "IPA（情報処理推進機構）"
+          },
+          {
+            "label": "対象",
+            "value": "システムを作り運用する技術者"
+          },
+          {
+            "label": "位置づけ",
+            "value": "基本情報の次の区分"
+          },
+          {
+            "label": "出題",
+            "value": "戦略・管理・技術の広い範囲",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "eligibility",
+      "start": 89,
+      "end": 121,
+      "narration": "受験の条件です。IPAの試験要綱を確かめた範囲では、年齢や学歴、基本情報の合格といった、受験の条件は定められていません。基本情報を飛ばして、応用情報から受けることもできます。また、応用情報には、試験の一部を免除する制度がありません。過去に何かに合格していても、科目Aと科目Bの両方を受けます。条件がない分、自分の力がいまどこにあるかは、過去問で確かめる必要があります。",
+      "caption": "受験の条件の定めはなく、科目の免除もない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受験の条件",
+        "sheetTitle": "受験の条件",
+        "rows": [
+          {
+            "label": "年齢・学歴",
+            "value": "定めは見当たらない"
+          },
+          {
+            "label": "基本情報の合格",
+            "value": "条件にされていない"
+          },
+          {
+            "label": "科目の免除",
+            "value": "応用情報にはない",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "format",
+      "start": 121,
+      "end": 152,
+      "narration": "試験は、科目Aと科目Bの2つです。2026年度からコンピュータで受けるCBT方式になり、午前と午後という呼び方が、科目Aと科目Bに変わりました。科目Aは四肢択一で80問を全部解きます。科目Bは記述式で、11問のうち5問を選びます。どちらも150分で、別の日に受けます。名前と方式は変わっても、問う範囲と出題の形は変わらないと、IPAは案内しています。",
+      "caption": "科目Aは80問、科目Bは11問から5問。各150分",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2026年度の試験の形",
+        "sheetTitle": "2026年度の試験の形",
+        "rows": [
+          {
+            "label": "科目A（旧 午前）",
+            "value": "四肢択一 80問・全問"
+          },
+          {
+            "label": "科目B（旧 午後）",
+            "value": "記述式 11問から5問",
+            "state": "focus"
+          },
+          {
+            "label": "時間",
+            "value": "それぞれ150分"
+          },
+          {
+            "label": "実施",
+            "value": "別の日・CBT方式"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "a-scope",
+      "start": 152,
+      "end": 178,
+      "narration": "科目Aは、戦略、管理、技術の3つの分野から、短い知識問題が出ます。問われるのは、用語を見て意味が言えるか、仕組みを理解しているかです。1問ずつは短くても、80問あります。得意な分野だけでは、点がそろいにくくなります。普段の仕事で触れない分野ほど、早めに一度解いて、穴を見つけておくことが大切です。",
+      "caption": "3分野の知識問題80問。苦手分野の穴を早く探す",
+      "visual": {
+        "kind": "points",
+        "heading": "科目Aで問われる3分野",
+        "items": [
+          "ストラテジ（経営・戦略）",
+          "マネジメント（開発・運用の管理）",
+          "テクノロジ（コンピュータ・ネットワーク）"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "b-scope",
+      "start": 178,
+      "end": 206,
+      "narration": "科目Bは、長い文章や図表を読んで、記述や選択で答えます。論文はありません。問1は情報セキュリティで、必ず解きます。残りの問2から問11の10問から、4問を選びます。分野は、経営戦略、プログラミング、ネットワーク、データベース、プロジェクトマネジメント、システム監査などです。問1は選べないので、ここの準備は避けられません。",
+      "caption": "問1の情報セキュリティは必須。残りから4問選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "科目Bの構成",
+        "sheetTitle": "科目Bの構成",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "情報セキュリティ（必須）",
+            "state": "focus"
+          },
+          {
+            "label": "問2〜問11",
+            "value": "10問から4問を選ぶ"
+          },
+          {
+            "label": "答え方",
+            "value": "記述・選択（論文なし）"
+          },
+          {
+            "label": "時間",
+            "value": "150分で5問"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-gogo-erabikata/article.mdx"
+    },
+    {
+      "sceneId": "b-choose",
+      "start": 206,
+      "end": 234,
+      "narration": "選択の4問は、本番で11問を見比べて決めると、それだけで時間を使います。事前に、候補の分野を5つか6つに絞っておきます。開発の経験がない人は、文章を読んで根拠を探す、管理系の問題が取り組みやすいこともあります。ただし個人差が大きいので、どの分野が楽だとは言い切れません。過去問を数問解いて、読み切れる分野を選びます。",
+      "caption": "候補は5〜6分野に絞り、過去問で読み切れるか試す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "4問の選び方",
+        "sheetTitle": "4問の選び方",
+        "rows": [
+          {
+            "label": "事前に",
+            "value": "候補を5〜6分野に絞る",
+            "state": "focus"
+          },
+          {
+            "label": "経験がある分野",
+            "value": "状況を想像しやすい"
+          },
+          {
+            "label": "管理・監査系",
+            "value": "文章から根拠を探す形"
+          },
+          {
+            "label": "決め手",
+            "value": "過去問を解いて確かめる"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-gogo-erabikata/article.mdx"
+    },
+    {
+      "sceneId": "pass",
+      "start": 234,
+      "end": 259,
+      "narration": "合否です。科目Aと科目Bは、それぞれ100点満点で、どちらも60点以上なら合格です。片方が高くても、もう片方が60点未満なら不合格です。問題の難しさに差があったときは、基準点を変えることがあると、試験要綱に書かれています。満点を狙う必要はありません。両方で6割を確実に取る配分を考えます。",
+      "caption": "科目A・科目Bとも100点満点で60点以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "合格の基準",
+        "sheetTitle": "合格の基準",
+        "rows": [
+          {
+            "label": "科目A",
+            "value": "100点満点・60点以上",
+            "state": "focus"
+          },
+          {
+            "label": "科目B",
+            "value": "100点満点・60点以上",
+            "state": "focus"
+          },
+          {
+            "label": "片方だけ高い",
+            "value": "合格にならない"
+          },
+          {
+            "label": "基準点",
+            "value": "難易差で変更の可能性"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "multi",
+      "start": 259,
+      "end": 284,
+      "narration": "もう一つ、大事な仕組みがあります。多段階選抜方式です。科目Aの得点が基準点に届かないと、科目Bの採点は行われず、不合格になります。科目Bの対策にどれだけ時間をかけても、科目Aで届かなければ見てもらえません。だから勉強は、科目Aの土台を先に固めます。これが、この後の順番の理由です。",
+      "caption": "科目Aが60点未満だと、科目Bは採点されない",
+      "visual": {
+        "kind": "points",
+        "heading": "多段階選抜の流れ",
+        "items": [
+          "科目Aを採点",
+          "60点に届かなければ不合格",
+          "届けば科目Bを採点",
+          "両方60点以上で合格"
+        ],
+        "flow": [
+          "科目Aを採点",
+          "60点に届かなければ不合格",
+          "届けば科目Bを採点",
+          "両方60点以上で合格"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "rate",
+      "start": 284,
+      "end": 312,
+      "narration": "合格率は、令和7年度の春が22.1パーセント、秋が24.5パーセントで、年度の合計では23.4パーセントでした。受けた人の、およそ4人に1人の水準です。当時は年2回の春と秋の試験でした。2026年度のCBTの統計は、確認した時点でまだ公表されていません。率は受けた人が分母です。自分の合否は、率より60点に届くかで考えます。",
+      "caption": "令和7年度の合格率は年度合計23.4%",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和7年度の合格率",
+        "sheetTitle": "令和7年度の合格率",
+        "rows": [
+          {
+            "label": "春期",
+            "value": "22.1%"
+          },
+          {
+            "label": "秋期",
+            "value": "24.5%"
+          },
+          {
+            "label": "年度合計",
+            "value": "23.4%",
+            "state": "focus"
+          },
+          {
+            "label": "2026年度（CBT）",
+            "value": "統計は未公表"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "config/exam-stats.json"
+    },
+    {
+      "sceneId": "dates",
+      "start": 312,
+      "end": 340,
+      "narration": "ここからは、2026年度の日程です。前期は、すでに実施期間が終わっています。これから受けられるのは後期です。申込は2027年1月27日の10時から、2月16日の17時まで。科目Aは2月6日から19日、科目Bは3月3日から15日の間に受けます。合格発表は2027年6月ごろの予定です。現行の制度で受けられる、最後の回です。",
+      "caption": "後期：申込は2027年1月27日〜2月16日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2026年度後期の日程",
+        "sheetTitle": "2026年度後期の日程",
+        "rows": [
+          {
+            "label": "申込",
+            "value": "1月27日10時〜2月16日17時",
+            "state": "focus"
+          },
+          {
+            "label": "科目A",
+            "value": "2月6日〜2月19日"
+          },
+          {
+            "label": "科目B",
+            "value": "3月3日〜3月15日"
+          },
+          {
+            "label": "合格発表",
+            "value": "2027年6月ごろ"
+          },
+          {
+            "label": "対象年",
+            "value": "日付はすべて2027年"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "apply",
+      "start": 340,
+      "end": 370,
+      "narration": "申込はインターネットだけです。受験手数料は7,500円で、支払いはクレジットカード、コンビニや銀行のATM、バウチャーチケットから選びます。申込のときに、科目Aと科目Bの受験日と会場を、空いている枠から一緒に予約します。1回の期で申し込めるのは1回だけで、ほかの区分との併願はできません。希望の日に空きがあるうちに、早めに動くと安心です。",
+      "caption": "手数料7,500円。科目AとBの日を一緒に予約",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2026年度後期の申込",
+        "sheetTitle": "2026年度後期の申込",
+        "rows": [
+          {
+            "label": "方法",
+            "value": "インターネット申込"
+          },
+          {
+            "label": "受験手数料",
+            "value": "7,500円",
+            "state": "focus"
+          },
+          {
+            "label": "予約",
+            "value": "科目AとBの日と会場を同時に"
+          },
+          {
+            "label": "回数",
+            "value": "1回だけ・併願はできない"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "flow",
+      "start": 370,
+      "end": 399,
+      "narration": "当日は、受験票が送られてこないので、有効な本人確認書類を忘れないでください。書類がないと受験できません。科目Aの得点は、試験の後に画面で表示されます。科目Bの得点は画面には出ず、後期は2027年5月ごろからマイページで確認できる予定です。そして6月ごろに合格発表です。試験の問題は非公開なので、持ち帰って人に伝えることはできません。",
+      "caption": "受験票は送られない。本人確認書類を忘れない",
+      "visual": {
+        "kind": "points",
+        "heading": "申込から合格まで",
+        "items": [
+          "申込と日程の予約",
+          "本人確認書類を持って受験",
+          "科目Aの得点は終了後に表示",
+          "科目Bの得点は5月ごろ",
+          "6月ごろに合格発表"
+        ],
+        "flow": [
+          "申込と日程の予約",
+          "本人確認書類を持って受験",
+          "科目Aの得点は終了後に表示",
+          "科目Bの得点は5月ごろ",
+          "6月ごろに合格発表"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "new-kinds",
+      "start": 399,
+      "end": 430,
+      "narration": "次に新制度です。2026年12月22日に、国の省令が公布され、IPAが内容を公表しました。案ではなく、正式に決まった区分です。応用情報と高度試験は再編され、高度情報技術試験になります。中身は、マネジメント、データ・AI、システムの3つの試験です。IPAは、3つすべてに合格することをすすめています。応用情報という名前の試験は、この先は実施されません。",
+      "caption": "応用情報と高度試験は高度情報技術試験に再編",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2027年度からの後継",
+        "sheetTitle": "2027年度からの後継",
+        "rows": [
+          {
+            "label": "公表",
+            "value": "2026年12月22日（正式）"
+          },
+          {
+            "label": "高度情報技術",
+            "value": "マネジメント試験（MG）"
+          },
+          {
+            "label": "高度情報技術",
+            "value": "データ・AI試験（DA）"
+          },
+          {
+            "label": "高度情報技術",
+            "value": "システム試験（SY）"
+          },
+          {
+            "label": "IPAのすすめ",
+            "value": "3つすべての合格",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "new-format",
+      "start": 430,
+      "end": 459,
+      "narration": "形も大きく変わります。新しい3つの試験は、それぞれ科目A-1と、科目A-2・Bです。A-1は90分で60問の四肢択一、共通の知識を問います。A-2とBは合わせて120分で35問です。内訳はA-2が23問、Bが12問で、どれも選んで答える形式です。記述式で5問を選ぶ今の科目Bとは、準備の仕方が変わります。同じ日に続けて受けます。",
+      "caption": "新試験は全て選ぶ形式。共通知識と専門知識",
+      "visual": {
+        "kind": "sheet",
+        "heading": "今の応用情報と新試験",
+        "sheetTitle": "今の応用情報と新試験",
+        "rows": [
+          {
+            "label": "今の科目B",
+            "value": "記述式・11問から5問"
+          },
+          {
+            "label": "新A-1",
+            "value": "90分・60問・四肢択一"
+          },
+          {
+            "label": "新A-2・B",
+            "value": "120分・35問（全問必須）"
+          },
+          {
+            "label": "新Bの形",
+            "value": "選んで答える形式",
+            "state": "focus"
+          },
+          {
+            "label": "受ける日",
+            "value": "1日で続けて受ける"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "new-undecided",
+      "start": 459,
+      "end": 487,
+      "narration": "一方で、まだ決まっていないことがあります。新しい試験の実施時期は、2027年秋以降の見込みとされるだけで、具体的な日程や申込の時期は公表されていません。配点と基準点も検討中です。出題の細目をまとめたシラバスには、案の段階のものがあります。これから受ける人は、決まった事と未定の事を分けて、IPAの公表を追ってください。",
+      "caption": "新試験の日程・配点・基準点は未定",
+      "visual": {
+        "kind": "sheet",
+        "heading": "まだ決まっていないこと",
+        "sheetTitle": "まだ決まっていないこと",
+        "rows": [
+          {
+            "label": "開始時期",
+            "value": "2027年秋以降の見込み"
+          },
+          {
+            "label": "日程・申込",
+            "value": "未公表",
+            "state": "focus"
+          },
+          {
+            "label": "配点・基準点",
+            "value": "検討中",
+            "state": "focus"
+          },
+          {
+            "label": "シラバス",
+            "value": "案の段階のものがある"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "choose",
+      "start": 487,
+      "end": 515,
+      "narration": "では、どちらを選ぶか。2月の科目Aまでに準備できそうなら、後期に申し込む道があります。今の形式の過去問と解説が使え、応用情報という名前の資格として取れるのは、この回までです。準備の時間がとれない人や、データやAIの分野を広く学びたい人は、新試験を待つ考え方もあります。ただし日程が未定なので、待つ間も基礎は積んでおきます。",
+      "caption": "2月に間に合うなら後期、難しければ新試験を準備",
+      "visual": {
+        "kind": "compare",
+        "heading": "どちらに向かうか",
+        "ngLabel": "後期を受ける",
+        "okLabel": "新試験を待つ",
+        "rows": [
+          {
+            "label": "時期",
+            "ng": "2027年2〜3月",
+            "ok": "2027年秋以降の見込み"
+          },
+          {
+            "label": "科目Bの形",
+            "ng": "記述式",
+            "ok": "選んで答える形式"
+          },
+          {
+            "label": "使える過去問",
+            "ng": "公開された分がある",
+            "ok": "サンプル問題"
+          }
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "order",
+      "start": 515,
+      "end": 539,
+      "narration": "勉強の順番です。一番目は、受ける回と申込の期間を決めること。二番目は、科目Aの過去問を一周すること。三番目は、科目Bの問1、情報セキュリティに触れること。四番目は、選ぶ4問の候補を絞って練習することです。順番の理由は、科目Aで届かないと先がなく、問1は避けられないからです。",
+      "caption": "回を決める、科目A、問1、選択の順",
+      "visual": {
+        "kind": "points",
+        "heading": "勉強の順番",
+        "items": [
+          "1 受ける回と申込期間",
+          "2 科目Aの過去問を1周",
+          "3 科目Bの問1に触れる",
+          "4 選択の4問を絞って練習"
+        ],
+        "flow": [
+          "1 受ける回と申込期間",
+          "2 科目Aの過去問を1周",
+          "3 科目Bの問1に触れる",
+          "4 選択の4問を絞って練習"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "a-practice",
+      "start": 539,
+      "end": 568,
+      "narration": "科目Aは過去問から始めます。IPAは、令和7年度秋期までの問題と解答例を公開しています。このサイトでは、令和5年度から7年度の午前6回、480問を解説しています。答えの記号は覚えません。ほかの選択肢が何の説明かまで言えるようにします。1周目は時間を測らず、間違えた問題と迷った問題に印を付けます。2周目はその印だけを解き直します。",
+      "caption": "記号を覚えず、各選択肢の意味を説明できるように",
+      "visual": {
+        "kind": "points",
+        "heading": "午前480問の回し方",
+        "items": [
+          "1周目：印を付けながら解く",
+          "2周目：印の問題だけ解き直す",
+          "3周目：直近を150分で通す"
+        ],
+        "flow": [
+          "1周目：印を付けながら解く",
+          "2周目：印の問題だけ解き直す",
+          "3周目：直近を150分で通す"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "a-check",
+      "start": 568,
+      "end": 594,
+      "narration": "科目Aの受験が近づいたら、直近の2回分を150分で通して解き、60点に届くかを確かめます。古い年度で練習して、新しい回を本番の形の確認に残しておくと、仕上がりが分かりやすくなります。届かないときは、点の低い分野に戻ります。新しい範囲に手を広げるより、間違えた所の意味を確かめ直すほうが効きます。",
+      "caption": "直近2回分を150分で解き、60点に届くか確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "直前の確認",
+        "sheetTitle": "直前の確認",
+        "rows": [
+          {
+            "label": "解く量",
+            "value": "直近2回分"
+          },
+          {
+            "label": "時間",
+            "value": "1回150分"
+          },
+          {
+            "label": "目安",
+            "value": "60点に届くか",
+            "state": "focus"
+          },
+          {
+            "label": "届かないとき",
+            "value": "低い分野に戻る"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "b-practice",
+      "start": 594,
+      "end": 620,
+      "narration": "科目Aの見通しが立ったら、科目Bを週に数問のペースで加えます。ただし、科目Aが仕上がるまで一切触らないのも避けます。記述の形式に慣れるには時間がかかるので、早いうちに1問だけ解いてみます。IPAの採点講評は、間違えやすい所を知る手がかりです。答えは自分の経験ではなく、問題文の条件に沿って書きます。",
+      "caption": "早めに1問解いて形式を知り、講評で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "科目Bの練習",
+        "items": [
+          "早いうちに1問だけ解く",
+          "まず問1の情報セキュリティ",
+          "候補分野の過去問を解く",
+          "採点講評で誤りを確かめる"
+        ],
+        "flow": [
+          "早いうちに1問だけ解く",
+          "まず問1の情報セキュリティ",
+          "候補分野の過去問を解く",
+          "採点講評で誤りを確かめる"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 620,
+      "end": 646,
+      "narration": "まとめます。受験の条件はなく、科目Aと科目Bの両方で60点以上が合格です。科目Aが届かないと、科目Bは採点されません。今の形の最後の後期は、2027年1月27日から申込です。新しい試験は、高度情報技術試験として2027年秋以降の見込みで、日程は未定です。まず、どちらの回に向かうかを決めてください。",
+      "caption": "回を決めてから、科目Aの過去問を始める",
+      "visual": {
+        "kind": "points",
+        "heading": "まとめ",
+        "items": [
+          "科目A・Bとも60点以上",
+          "科目Aが届かないとBは採点なし",
+          "後期の申込は1月27日から",
+          "新試験は2027年秋以降の見込み"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    },
+    {
+      "sceneId": "next",
+      "start": 646,
+      "end": 673,
+      "narration": "次に見るものです。後期を受ける人は、サイトの午前の過去問を1回分開いて、時間を測らずに解いてみてください。科目Bの選び方が気になる人は、午後の問題の選び方の記事へ。勉強の段取りを組みたい人は、学習計画の記事があります。新試験を待つ人は、IPAの新制度のページで、サンプル問題と公表の更新を確かめてください。",
+      "caption": "自分の段階に合うものを1つ開く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "次に見るもの",
+        "sheetTitle": "次に見るもの",
+        "rows": [
+          {
+            "label": "後期を受ける",
+            "value": "午前の過去問を1回分"
+          },
+          {
+            "label": "科目Bの選び方",
+            "value": "午後の選び方の記事"
+          },
+          {
+            "label": "段取り",
+            "value": "学習計画の記事"
+          },
+          {
+            "label": "新試験を待つ",
+            "value": "IPAの新制度のページ",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-study-plan/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 673,
+      "end": 687,
+      "narration": "試験の形式、合格基準、合格率の表は、概要欄の応用情報の試験概要の記事にまとめています。新制度の最新の内容と日程は、申し込む前にIPAの公表で確かめてください。",
+      "caption": "形式・合格基準・合格率は、概要欄の記事で",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "概要欄の試験概要の記事を読む",
+          "IPAの最新の案内を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/applied-information-engineer/guide-overview/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
+    "layout": "diagram-led"
+  }
+}

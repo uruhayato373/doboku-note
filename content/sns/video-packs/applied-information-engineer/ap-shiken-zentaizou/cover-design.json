@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "explaining",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "applied-information-engineer",
+      "headline": [
+        "応用情報",
+        "試験の",
+        "全体像"
+      ],
+      "accentLine": 2,
+      "subtitle": "最後の後期と新制度、勉強の順番",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "試験合格者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/applied-information-engineer/ap-shiken-zentaizou/work/cover-pop.6774b8c1.png",
+        "sha256": "6774b8c1c90688b954d8a12980ff15cf879f2e5cce0fd387a81f3cb04f98817a",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "c04ee045bd2d486224279ecd5e47e502421f206bb1e8f228f4075501cfe3a1e2"
+      }
+    }
+  }
+}

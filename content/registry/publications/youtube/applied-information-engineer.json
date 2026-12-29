@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "channel": "youtube",
+  "exam": "applied-information-engineer",
+  "publications": [
+    {
+      "id": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform",
+      "work": "ap-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed",
+      "media": {
+        "cover": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-020",
+        "scene-021": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-021",
+        "scene-022": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-022",
+        "scene-023": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-023",
+        "scene-024": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-024",
+        "scene-025": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-025",
+        "scene-026": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-026",
+        "video": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/applied-information-engineer/ap-shiken-zentaizou/youtube.json#longform"
+    }
+  ]
+}
