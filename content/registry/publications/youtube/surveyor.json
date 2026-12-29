@@ -8,7 +8,33 @@
       "work": "sv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_blocked"
+      "status": "qa_passed",
+      "media": {
+        "cover": "surveyor/sv-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "surveyor/sv-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "surveyor/sv-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/surveyor/sv-shiken-zentaizou/youtube.json#longform"
     }
   ]
 }

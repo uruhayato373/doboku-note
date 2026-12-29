@@ -509,5 +509,12 @@
       },
       "sourceRef": "content/site/surveyor/guide-overview/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261229",
+    "coverRevision": "cover-pop-20261229",
+    "layout": "diagram-led"
+  }
 }

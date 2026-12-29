@@ -4975,6 +4975,57 @@
         "expected": 3707,
         "heard": 3560
       }
+    },
+    "surveyor/sv-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "e8f6e248e180d52f4804747cdb292068c0876a7be8e5c53238e207cebb5f483f",
+      "at": "2026-12-29T02:26:30.642Z",
+      "similarity": 0.949,
+      "sceneSimilarityMin": 0.769,
+      "sceneSimilarityMinScene": 0,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 5,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 6,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 8,
+          "token": "10問",
+          "expected": "ジュウモン"
+        },
+        {
+          "scene": 9,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 12,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 12,
+          "token": "Gov",
+          "expected": "ゴヴ"
+        },
+        {
+          "scene": 13,
+          "token": "1",
+          "expected": "イチ"
+        }
+      ],
+      "maxVolumeDb": -1.3,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3768,
+        "heard": 3718
+      }
     }
   }
 }

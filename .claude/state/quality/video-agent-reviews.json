@@ -1214,6 +1214,22 @@
       "visualDigest": "576c099da15715274d3be3646c0106913c1a0b011b5c0e250480d26ddc97485f",
       "finalDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9",
       "contentDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9"
+    },
+    "administrative-scrivener/gs-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・全20場面の一覧（一部は原寸）・台本・説明文を確認。場面順は台本と一致し、切れ・重なり・誤字は見当たらない。申込・試験日・合格発表は exam-calendar と一致、CTA は行政法総論の記事1つ（本番URLは200）。音声と動画の再生・字幕の重なりは未確認。説明文の資格一覧に行政書士が入る（合格済み・未登録。定型文と author.ts の表記どおり）",
+      "at": "2026-12-29T02:25:47.127Z",
+      "visualDigest": "5f03ebbc786bb11b5fc4c5ed7d480180ce9b5c2a0a46b2ee7b3bda05a66cf621",
+      "finalDigest": "51506ebafa28acb174f7772ae4e833c9e29e931787fb8f30e9c525452c791875",
+      "contentDigest": "51506ebafa28acb174f7772ae4e833c9e29e931787fb8f30e9c525452c791875"
+    },
+    "civil-construction-1/c1-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と場面23枚を原寸寄りで確認。文字切れ・重なり・誤字なし、順序は台本と一致。令和9年度の日程・手数料・19歳は2026-12-29にJCTC公式ページと一致、exam-calendarと矛盾なし。合格率はexam-statsと一致。CTAは試験概要記事1つ(記事側の日程表は令和8年度のまま)。音声は未確認",
+      "at": "2026-12-29T02:28:27.434Z",
+      "visualDigest": "abd1963fc04de0c9961f0a2fcd5e1aa8dd5d7d0d989635f5e50dc99f07f04464",
+      "finalDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592",
+      "contentDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592"
     }
   }
 }

@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "測量士・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/surveyor/sv-shiken-zentaizou/work/cover-pop.2636ab1a.png",
+        "sha256": "2636ab1adfaecc2dd859bd8ffa2d4e24f3ee5dd44abf1e7907ab62cbbfc7c3f4",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "1bf0bb9bb7e059140d745772488390ff926729c544938b580d8be88158a9cb28"
+      }
     }
   }
 }
