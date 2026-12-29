@@ -20,7 +20,14 @@
         "variant": "plan",
         "authority": "基本情報の合格者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/it-passport/ip-shiken-zentaizou/work/cover-pop.30b9d3e3.png",
+        "sha256": "30b9d3e3877f3709a07c8e6241e7e9a2c62c803e48f7ff18a073f1d407a7e90a",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "4f2eec05cc887235eefd6b94bd6224567d95466576820eee63313ff8e9c2a92d"
+      }
     }
   }
 }
