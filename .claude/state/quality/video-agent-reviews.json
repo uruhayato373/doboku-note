@@ -433,11 +433,11 @@
     },
     "civil-construction-2/c2-juken-junjo-2027/youtube.longform": {
       "verdict": "pass",
-      "note": "全13場面を台本の順序と照合し、表紙・題名・場面の文字に切れ・重なり・誤字なし。日程は exam-calendar と一致し、令和8年度の例と明示、2027年度は断定せず。合格保証なし、概要欄CTAはnote PDF1つ（無料サイト記事リンクは補助）で価格記載なし。音声は未確認。受検の手引PDFとの突合は台本上も未了。",
-      "at": "2026-11-10T12:40:46.512Z",
-      "visualDigest": "1ff03871e685c711f9826bc5b0637e5ee08abf92f517b39cb0d49938eac734fc",
-      "finalDigest": "beab9016472427402f7e0ecf55fc0a14831b2d113a7fcdb58a30a30062f5aab3",
-      "contentDigest": "868e5faed16d777e1662ee967e61a15b1e07128e62d459169a8ecf345a437ce5"
+      "note": "表紙・題名は中身と一致。全13場面の順序は台本どおりで、一覧画像で切れ・重なり・誤字は見当たらない。令和9年度前期の日付は exam-calendar の events と、後期・第二次(10/24・12/2・翌2/2・7/7-7/21)は同 verification.pending と一致。66問中45問・必須24問はサイト記事と一致、PDFの令和3-8年度762問は products.json と一致。主CTAはnote PDF1つ(サイトは無料の関連リンク)、価格・合格の約束なし。軽微: 題名が「【2級土木】2級土木」と重複、場面4の「前期は土木のみ」が合格発表の枠内にある、場面10「対象の工事か手引で確かめる」は読点が無く読みにくい。受検の手引PDFとの突合は台本上未了。音声は未確認。",
+      "at": "2026-12-29T01:19:44.277Z",
+      "visualDigest": "f421f8979ca3ccbab4f2383e55acdcc0ff85050d75d1612a4035690db3b2ce23",
+      "finalDigest": "7156c9436f926da42646772582f63c27de9005da0766f7540f5f1b6fa244bdae",
+      "contentDigest": "7156c9436f926da42646772582f63c27de9005da0766f7540f5f1b6fa244bdae"
     },
     "pe-construction/pe-fugoukaku-toan/youtube.longform": {
       "verdict": "pass",
@@ -1049,11 +1049,11 @@
     },
     "pe-first-stage/pe1-kiso-keisan-matome/youtube.longform": {
       "verdict": "pass",
-      "note": "描画し直した完成動画(sha e05d97d0)。前回指摘の13場面(24/36/51/56/62/68/70/72/76/80/96/111/115)は文字の表に置き換わり直っている(場面画像と動画の抜き出しで確認)。ほかの場面画像は前回と同じハッシュ。概要欄の章の時刻8件は字幕の章の頭と一致。音声は未確認。出題年度の記述は過去問の原文と未照合。",
-      "at": "2026-12-28T08:21:18.307Z",
-      "visualDigest": "28d2b3a036aea12797fb1e056cddc46088167f17b866043fa3b7e078129e8c52",
-      "finalDigest": "3b3923b3ba7f525a6604ef1c3deecfbc20b10a3dd2c9cd1d9861452b5cceaddf",
-      "contentDigest": "3b3923b3ba7f525a6604ef1c3deecfbc20b10a3dd2c9cd1d9861452b5cceaddf"
+      "note": "表紙・全119場面の一覧・題名・説明文・台本を確認。表紙と題名は中身に合い、文字の切れ・重なり・誤字は見当たらない。主な数値例と章の順序は台本どおり、説明文の章の時刻は字幕と一致。CTAは有料PDF合本1件と無料解説リンク。50%基準は過去問ガイド本文と整合。軽微(差し止めない): 場面41の真理値表の枠は空で黄色の目印だけ(条件は横の文字で読める)、題名は「技術士 第一次】技術士一次」と重複気味。一覧以外の原寸確認は一部の場面のみ。音声は未確認。",
+      "at": "2026-12-29T01:15:57.425Z",
+      "visualDigest": "b33b2262316eac3e80c403c1aef5d7980e072a0e97d8cfad8898105b8ffcfedd",
+      "finalDigest": "79b3eb63e665614b088242cd64ccfad7c447d18fccd890a7092f03b7f95f24dc",
+      "contentDigest": "79b3eb63e665614b088242cd64ccfad7c447d18fccd890a7092f03b7f95f24dc"
     },
     "civil-construction-1/owner-ichinen/youtube.longform": {
       "verdict": "pass",
@@ -1104,12 +1104,12 @@
       "contentDigest": "f91f7662cfd6181ab2dcb2dfe0c6a83f370ffd1fa116754a48934438f510e023"
     },
     "concrete-diagnostician/cd-shiken-zentaizou/youtube.longform": {
-      "verdict": "fail",
-      "note": "場面9(4:05-4:40)の台本・字幕が「2025年度より前の受講者は、もう一度受ける」で、画面の「2025年度以前は再受講」と食い違う。修了証は2年間有効(記事: 2027年度は2026年度か2027年度の講習が必要)なので2025年度の受講者も再受講が必要だが、「より前」だと2025年度は受け直さなくてよいと読める。ナレーションと字幕を「2025年度以前」(または「2025年度までの」)に直して音声・動画を作り直す。表紙・場面20枚の文字・日程・費用・合格率に他の指摘なし。音声は未確認",
-      "at": "2026-12-29T00:55:53.041Z",
-      "visualDigest": "b34036595237ad5e6f48ffc952bf840053f0c6329326ce5f50d0758a5a4b752f",
-      "finalDigest": "54e1cf6fe669371fc449ded910e9b674ec59fb45a78f47384795356c6897f191",
-      "contentDigest": "54e1cf6fe669371fc449ded910e9b674ec59fb45a78f47384795356c6897f191"
+      "verdict": "pass",
+      "note": "表紙・全20場面・映像の抜き出しを確認。切れ・重なり・誤字なし、場面順は台本と一致。日程(講習申込2/1・試験7/25)は exam-calendar と一致、9月研修はJCI 2027年度案内の記載を確認。CTAは試験概要記事1件。合格の約束なし。音声は未確認",
+      "at": "2026-12-29T01:16:58.531Z",
+      "visualDigest": "ab9532e7ced72f852e0a84972011e4cd23525d872cd61a68b3d5297901517110",
+      "finalDigest": "5a5553b16b433171c93309b9a794a6e5efd1c66f3fc634b4f15df25b35bd2060",
+      "contentDigest": "5a5553b16b433171c93309b9a794a6e5efd1c66f3fc634b4f15df25b35bd2060"
     },
     "rccm/rccm-shiken-zentaizou/youtube.longform": {
       "verdict": "pass",
@@ -1118,6 +1118,22 @@
       "visualDigest": "853444b5f111877d4a17657cf60af5d874e79ebda44c3479dd7fd6d1f64502c3",
       "finalDigest": "b219de220aec357018fa63a515de91e945b4309ede83b90dd6d7ac78fc52da9e",
       "contentDigest": "b219de220aec357018fa63a515de91e945b4309ede83b90dd6d7ac78fc52da9e"
+    },
+    "pe-comprehensive-management/cem-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・19場面の順序と台本の一致を確認。文字の切れ・重なり・誤字は見当たらない。令和9年度の日程と手数料は exam-calendar.json の pending 記載と一致。CTAは概要記事1本(HTTP 200)。音声と動画本体の再生は未確認。令和8年度案内・文科省通知の原典との再照合はしていない",
+      "at": "2026-12-29T01:12:52.390Z",
+      "visualDigest": "54b2fe5bf36a4774318e4410f726a4e9e44bfe834816cee1b7c855ad8084fa18",
+      "finalDigest": "c54549ce003c95b8571eb2ac48eb3c9da9f2a8da33bfca1f8c54562707d92d4e",
+      "contentDigest": "c54549ce003c95b8571eb2ac48eb3c9da9f2a8da33bfca1f8c54562707d92d4e"
+    },
+    "pe-construction/pe-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・題名・場面20枚の順序は台本と一致。一覧と抜粋の原寸で切れ・重なり・誤字は見当たらず。令和9年度の日程と手数料はexam-calendarのverification.pendingと一致。説明欄のCTAは記述式答案ガイド1件。音声と動画の再生は未確認。公式原典との再照合はしていない",
+      "at": "2026-12-29T01:18:51.265Z",
+      "visualDigest": "66e4e4d9ed71efe698b24803fcb16f8b626b5cbb18b41c2d54b4dea18446b9e2",
+      "finalDigest": "8dbe91c14425ab8f280d5ef8ffd5aeb7d1f42d1b5860eacb257d2ba1fd33d411",
+      "contentDigest": "8dbe91c14425ab8f280d5ef8ffd5aeb7d1f42d1b5860eacb257d2ba1fd33d411"
     }
   }
 }

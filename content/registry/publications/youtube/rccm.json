@@ -159,6 +159,39 @@
         "status": "set",
         "setAt": "2026-11-24T13:04:02.905Z"
       }
+    },
+    {
+      "id": "rccm/rccm-shiken-zentaizou/youtube.longform",
+      "work": "rccm-shiken-zentaizou",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed",
+      "media": {
+        "cover": "rccm/rccm-shiken-zentaizou/youtube.longform/cover",
+        "scene-001": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-001",
+        "scene-002": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-002",
+        "scene-003": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-003",
+        "scene-004": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-004",
+        "scene-005": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-005",
+        "scene-006": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-006",
+        "scene-007": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-007",
+        "scene-008": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-008",
+        "scene-009": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-009",
+        "scene-010": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-010",
+        "scene-011": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-011",
+        "scene-012": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-012",
+        "scene-013": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-013",
+        "scene-014": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-014",
+        "scene-015": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-015",
+        "scene-016": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-016",
+        "scene-017": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-017",
+        "scene-018": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-018",
+        "scene-019": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-019",
+        "scene-020": "rccm/rccm-shiken-zentaizou/youtube.longform/scene-020",
+        "video": "rccm/rccm-shiken-zentaizou/youtube.longform/video",
+        "subtitles": "rccm/rccm-shiken-zentaizou/youtube.longform/subtitles"
+      },
+      "copy": "content/sns/video-packs/rccm/rccm-shiken-zentaizou/youtube.json#longform"
     }
   ]
 }

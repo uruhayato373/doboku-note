@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "packId": "rccm-shiken-zentaizou",
+  "exam": "rccm",
+  "title": "試験の全体像｜受験資格・4つの問題・勉強を始める順番",
+  "audience": "RCCM を受けようと決めたが、受験資格・問題I〜IV・CBT の流れが分からない人",
+  "pain": "受験資格、問題I〜IVの中身、申込と予約の流れ、何から始めるかが分からない",
+  "promise": "受験資格から合否の決まり方、申込の流れ、勉強の順番まで、全体像が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/rccm/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/rccm/guide-eligibility-application/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/rccm/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.rccm-cpd.com/rccm/jukentebiki/juken-no-tebiki26.pdf",
+      "title": "建設コンサルタンツ協会 2026年度RCCM資格試験 受験の手引"
+    },
+    {
+      "type": "external",
+      "url": "https://www.rccm-cpd.com/rccm/hdmenu/jtk-pdf2/r3-gaiyo.pdf",
+      "title": "建設コンサルタンツ協会 RCCM資格制度概要"
+    },
+    {
+      "type": "external",
+      "url": "https://www.rccm-cpd.com/rccm/2026_mondai_3.pdf",
+      "title": "2026年度RCCM試験B 問題III 出題テーマ"
+    },
+    {
+      "type": "external",
+      "url": "https://www.prometric-jp.com/examinee/test_list/archives/31",
+      "title": "プロメトリック RCCM資格試験（試験時間・予約）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.jcca-si.jp/rccmresults/2025/results/2025/goukaku_cbt.html",
+      "title": "令和7年度RCCM資格試験 合格発表（合格基準・合格率）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/rccm/guide-overview/article.mdx",
+    "campaign": "rccm-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "RCCM 試験の全体像｜受験資格・4つの問題・勉強を始める順番",
+      "RCCMを受ける前に｜申込から合格までの流れ"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "答えと思い込み",
+        "body": "業務の棚卸しが先"
+      },
+      {
+        "at": "1:13",
+        "title": "資格と受験資格",
+        "body": "役割と実務経験年数"
+      },
+      {
+        "at": "3:11",
+        "title": "4つの問題",
+        "body": "試験A・BとCBT"
+      },
+      {
+        "at": "5:31",
+        "title": "合否と流れ",
+        "body": "合格基準と日程"
+      },
+      {
+        "at": "7:52",
+        "title": "勉強の順番",
+        "body": "理由と今日やること"
+      }
+    ],
+    "free": [
+      "制度と日程、勉強の順番"
+    ],
+    "paid": [
+      "模範論文、部門別の記入例、択一の予想問題"
+    ]
+  }
+}
