@@ -8,7 +8,7 @@
       "work": "sv-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "surveyor/sv-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "surveyor/sv-shiken-zentaizou/youtube.longform/scene-001",
@@ -50,7 +50,42 @@
         "contentSha256": "64dd993e2c8081799646f11f3985687b4b8d555450fbd16508502939e1fea8b5"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:39.440Z"
+        "rendered": "2026-12-29T03:14:39.440Z",
+        "uploaded": "2026-12-29T03:49:56.653Z",
+        "scheduled": "2026-12-29T03:50:05.131Z"
+      },
+      "delivery": {
+        "inputSha256": "47f8457b14fffb6bb681d7692d06c1f9b870ca6b9868693ee0489bfee6596be4",
+        "marker": "dn-single-b4f08abe1780673590d843e6a66a3cf234376c39",
+        "uploadRequestedAt": "2026-12-29T03:48:26.730Z",
+        "videoId": "N1C1h5nTPd4",
+        "processedAt": "2026-12-29T03:49:55.782Z",
+        "thumbnailRequestedAt": "2026-12-29T03:49:56.765Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/default.jpg?sqp=CLzZzNkG&rs=AOn4CLBVsCv9BdBU9MXI_Re2S32RIA91zA",
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/mqdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLD54GkJxIVuYVnrtjkTHvYvk-1_Ng",
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/hqdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLB5RBmBF-JrGdWvEX0CzkKQ1FXsYg",
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/sddefault.jpg?sqp=CLzZzNkG&rs=AOn4CLDX9DB047QJ6JCkKrNFy99Jrdcggw",
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/maxresdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLD88WnTOkWRfNAHst9dVsfaagABUg",
+          "https://i9.ytimg.com/vi/N1C1h5nTPd4/fhddefault.jpg?sqp=CLzZzNkG&rs=AOn4CLAv8eoThUB4ZE8zCq_5vupLVu8StQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:49:59.729Z",
+        "scheduleRequestedAt": "2026-12-29T03:50:01.071Z",
+        "scheduleAt": "2027-01-12T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:50:05.131Z"
+      },
+      "platform": {
+        "id": "N1C1h5nTPd4",
+        "url": "https://www.youtube.com/watch?v=N1C1h5nTPd4",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/surveyor/sv-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:49:59.729Z"
       }
     }
   ]
