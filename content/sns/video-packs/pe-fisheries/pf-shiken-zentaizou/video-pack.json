@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "packId": "pf-shiken-zentaizou",
+  "exam": "pe-fisheries",
+  "title": "試験の全体像｜受験資格・合否・勉強の順番",
+  "audience": "水産部門の技術士第二次試験を受けようと考え始めた人",
+  "pain": "受けようと決めたが、受験資格・科目の選び方・筆記と口頭の流れと、何から勉強するかが分からない",
+  "promise": "受験資格、試験の中身、合否の決まり方、申込みから合格までの流れ、勉強の順番が1本で分かる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-fisheries/guide-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-fisheries/guide-sentaku-kamoku/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-fisheries/guide-study-plan/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-fisheries/guide-hissu-kamoku/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm",
+      "title": "文部科学省 令和9年度技術士第二次試験の実施について"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1412635_00010.htm",
+      "title": "文部科学省 令和9年度技術士試験合否決定基準"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf",
+      "title": "日本技術士会 令和8年度技術士第二次試験 受験申込み案内"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/010/attached/attach_10868_2.pdf",
+      "title": "日本技術士会 令和7年度技術士第二次試験統計"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-fisheries/guide-overview/article.mdx",
+    "campaign": "pf-shiken-zentaizou"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 11,
+    "titleCandidates": [
+      "技術士 水産部門 試験の全体像｜受験資格・合否・勉強の順番",
+      "水産部門の技術士二次、何から始める？3つの選択科目と口頭試験まで"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに"
+      },
+      {
+        "at": "1:22",
+        "title": "受験資格"
+      },
+      {
+        "at": "2:20",
+        "title": "試験の中身と選択科目"
+      },
+      {
+        "at": "6:18",
+        "title": "合否の決まり方"
+      },
+      {
+        "at": "7:22",
+        "title": "申込みから合格まで"
+      },
+      {
+        "at": "7:59",
+        "title": "勉強を始める順番"
+      },
+      {
+        "at": "9:44",
+        "title": "まとめと次に読むもの"
+      }
+    ],
+    "free": [
+      "受験資格",
+      "試験の形式と合否基準",
+      "日程",
+      "勉強の順番"
+    ],
+    "paid": [
+      "必須科目の模範解答",
+      "選択科目の模範解答集"
+    ],
+    "beforeScript": [
+      "令和9年度の受験申込み案内が出たら、形式・口頭の配点・様式を照合する"
+    ]
+  }
+}
