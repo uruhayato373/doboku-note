@@ -26230,6 +26230,20 @@
       "verification": null,
       "commit": "ac53d620bb4b",
       "reopenWhen": "リポジトリを Organization へ移すか、GitHub が個人のリポジトリで GitHub Actions を対象外にできるようにしたとき"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-30",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30 の棚卸し: 専用トークンは作らなくてよい。CLOUDFLARE_CACHE_PURGE_TOKEN が空なら purge-r2-changed は反映用の CLOUDFLARE_API_TOKEN を使うので、そのトークンに doboku-note.com のキャッシュ パージ権限を足せば済む（値は変わらず GitHub の再登録も不要）。GitHub の Cloudflare 系の鍵は全部使用中で余りなし。未確認は Cloudflare 側のトークン一覧・反映用トークンの権限と期限。運営者が権限を足したら r2-sync で確かめ、ci-cd-security-hardening.md に鍵ごとの用途・権限・期限を書く（同じ文書の AWS 系4件は削除済みなので表も直す）",
+      "verification": null,
+      "commit": "a5533b10d800"
     }
   ]
 }

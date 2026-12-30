@@ -1329,6 +1329,8 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **観測（2026-12-25）**　2026-12-25 本番反映の r2-sync 2回が purge 401 で失敗表示。アップロードは成功し、抜き取り41枚が新しい画像と一致。通常URLは最長1日で切り替わる。トークン未登録のまま
 
+**観測（2026-12-30）**　2026-12-30 の棚卸し: 専用トークンは作らなくてよい。CLOUDFLARE_CACHE_PURGE_TOKEN が空なら purge-r2-changed は反映用の CLOUDFLARE_API_TOKEN を使うので、そのトークンに doboku-note.com のキャッシュ パージ権限を足せば済む（値は変わらず GitHub の再登録も不要）。GitHub の Cloudflare 系の鍵は全部使用中で余りなし。未確認は Cloudflare 側のトークン一覧・反映用トークンの権限と期限。運営者が権限を足したら r2-sync で確かめ、ci-cd-security-hardening.md に鍵ごとの用途・権限・期限を書く（同じ文書の AWS 系4件は削除済みなので表も直す）
+
 
 
 
