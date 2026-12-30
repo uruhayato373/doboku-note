@@ -90,6 +90,7 @@ import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors
 import { insertTocBlock } from '../lib/note-toc.mjs';
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
+import { staleProblem } from '../lib/note-pdf-freshness.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
 import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
 import { clearAttachmentLoss, expectedPdfs, isDraftOnlyLoss, publicAttachmentCount } from '../lib/note-attachments.mjs';
@@ -483,6 +484,13 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
     }
     toReattach = resolved;
     console.log(`[3-pre] --reattach-pdf: 添付 ${resolved.length} 件を置換後に貼り直す（${resolved.map((r) => r.base).join(' / ')}）`);
+  }
+  // 控えと違う版は貼らない。ここも本文を消す前（差し替え済みの PDF を旧版へ戻さない・DN-1558）
+  const stale = toReattach.map((f) => staleProblem(f.abs, ROOT)).filter(Boolean);
+  if (stale.length) {
+    abortReason = 'pdf-missing';
+    console.error(`[FAIL] --reattach-pdf: 本文を変更しません ${stale.join('\n')}`);
+    return false;
   }
   // 日次上限は本文を消す前に判定する。note は未公開でもエディタの変更を保持するため、
   // 復元時まで待って止めると翌日の再開時に「添付なし」の下書きが残ってしまう。

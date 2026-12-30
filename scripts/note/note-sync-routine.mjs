@@ -8,6 +8,7 @@
  * （playwright-auth-profile は CI の投稿系スクリプトにプロファイルを渡さない）。判定は CI の check-note-sync と共通。
  *
  * 1 回の実行でやること（scripts/ops/weekly-collect.mjs が収集用 worktree＝最新の develop で呼ぶ）:
+ *   0. 手元に残る配布 PDF を Drive の控えの台帳と照合し、違う版は脇へよける（旧版を貼り直さない・DN-1558）
  *   1. 反映計画（scripts/lib/note-sync-plan.mjs）＋ note 上の今のカバー → 記事ごとの未反映の部品（本文・カバー・タグ）
  *   2. 文の書き換えと段落の追加だけの記事は、note-patch-body で変えた箇所だけを直す（本文を消さないので PDF 添付に触れず、
  *      添付の上げ直しも取り寄せも要らない。判定は lib/note-patch-plan.mjs・--dry-run で内訳が出る）。直せなければ 3・4 へ回す
@@ -53,6 +54,7 @@ import { NOTE_CREATOR } from '../lib/site-identity.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { lastLines, runAccountGated, runWithRetry } from '../lib/note-sync-save.mjs';
 import { runNodeMerged } from '../lib/spawn-merged-output.mjs';
+import { setAsideStalePdfs } from '../lib/note-pdf-freshness.mjs';
 import { DRIVE_FAIL_LIMIT, driveState, fitCount, isTransientFailure, perArticleMs } from '../lib/note-sync-budget.mjs';
 
 const TAG = '[note-sync]';
@@ -338,6 +340,11 @@ function commitAndPush() {
 
 // ---- 1. 計画
 const startedAt = new Date().toISOString();
+// 計画の前に、Drive の控えと違う版の配布 PDF を脇へよける。残すと旧版を「変わった PDF」と見て note へ貼り直す（DN-1558）
+if (!MAGAZINES_ONLY) {
+  const aside = setAsideStalePdfs(ROOT, join(WORK, `stale-pdf-${stamp()}`), { dryRun: DRY });
+  console.log(`${TAG} 手元の配布 PDF ${aside.checked} 件を Drive の控えと照合: 違う版 ${aside.stale.length} 件${aside.stale.length ? (DRY ? '（本番ではよけてから計画する。下の計画はよける前の値）' : `を ${relative(ROOT, WORK)}/ へよけた`) : ''}`);
+}
 const plan = MAGAZINES_ONLY ? { items: [] } : await buildSyncPlan(ROOT);
 const { targets } = await loadNoteCoverInventory(ROOT);
 const byKey = new Map(targets.map((t) => [t.key, t]));

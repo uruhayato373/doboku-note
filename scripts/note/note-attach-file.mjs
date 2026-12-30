@@ -28,6 +28,7 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
+import { staleProblem } from '../lib/note-pdf-freshness.mjs';
 import { recordPublishedAssetHash } from '../lib/note-republish-hash.mjs';
 import { basename, join } from 'node:path';
 import { NOTE_BASE } from '../lib/site-identity.mjs';
@@ -71,6 +72,8 @@ if (copy && basename(fileAbs).normalize('NFC') === copy.name.normalize('NFC')) {
   const problem = deliveryProblem(copy, fileAbs);
   if (problem) { console.error('[prep] 添付を中止 ' + problem); process.exit(1); }
 }
+const stale = staleProblem(fileAbs, ROOT);
+if (stale) { console.error('[prep] 添付を中止 ' + stale); process.exit(1); }
 const BOUNDARY = resolvePaidBoundary({ cli: getArg('--boundary-regex') || '', paidBoundary: article ? frontmatterValue(article.raw, 'paidBoundary') : '' });
 console.log(`[prep] 原稿=${article ? article.path : '逆引きできず'} 境界=${BOUNDARY}`);
 console.log(`[prep] note=${NOTE} file=${fileAbs} mode=${COMMIT ? 'COMMIT' : DRAFT_ONLY ? 'DRAFT_ONLY' : 'PROBE'}`);

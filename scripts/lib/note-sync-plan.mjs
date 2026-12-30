@@ -112,6 +112,14 @@ export function drivePdfDirs(root, entries = driveEntries(root)) {
 }
 
 /**
+ * 台帳にある配布 PDF のうち、手元に無いものが記事の dir（直下か pdf/）にあるか。
+ * 1 つの dir に複数の記事の PDF が並ぶので、「1 本でも手元にある」では自分の PDF があるとは言えない。
+ */
+export function vaultPdfMissing(root, dir, entries) {
+  return Object.keys(entries).some((k) => /\.pdf$/i.test(k) && (dirname(k) === dir || dirname(k) === `${dir}/pdf`) && !existsSync(join(root, k)));
+}
+
+/**
  * 本文を上げ直すとき配布 PDF の実体（手元 or Drive vault）を要する記事か。純関数。
  * 本文が「印刷用PDF」等に触れているだけ（もくじが別商品の PDF を紹介する等）では要らない。
  * 添付が期待されるのは実体が手元か台帳にあるときだけ（check-note-attachments の expectedPdfs と同じ考え方）。
@@ -210,7 +218,7 @@ export async function buildSyncPlan(root = process.cwd(), { retryBoundaryPath } 
     const copy = bodyReason || asset.has(path) ? deliveryCopy(path, root) : null;
     const pdf = copy ? deliveryForSync(copy, root, entries) : {
       pdfPending: isPdfPending({ localPdfs: a.localPdfs, driveHas: drivePdf.has(dirname(path)) }),
-      pdfLocal: a.localPdfs.length > 0,
+      pdfLocal: a.localPdfs.length > 0 && !vaultPdfMissing(root, dirname(path), entries),
     };
     const c = classifySync({
       publicationHold: String(a.data.publicationHold) === 'true',
