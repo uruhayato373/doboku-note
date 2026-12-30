@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-1",
+      "headline": [
+        "工事成績",
+        "65点から"
+      ],
+      "accentLine": 1,
+      "subtitle": "考査項目と評定者3人",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "発注者の経験で解説"
+      },
+      "layout": "diagram-led"
+    }
+  }
+}

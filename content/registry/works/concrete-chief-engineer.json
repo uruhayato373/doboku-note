@@ -159,6 +159,18 @@
       }
     },
     {
+      "id": "shunin-shouronbun-14nen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-chief-engineer/shunin-shouronbun-14nen",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "42e92026b6525c6c3d7764d7eb4ffcb81efa03a696962d7728f1ce9f90d60af9"
+      }
+    },
+    {
       "id": "shunin-shouronbun-kousei",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/concrete-chief-engineer/shunin-shouronbun-kousei",

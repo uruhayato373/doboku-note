@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "packId": "shunin-shouronbun-14nen",
+  "exam": "concrete-chief-engineer",
+  "title": "主任技士 小論文 14年分のテーマと問われ方",
+  "audience": "コンクリート主任技士の小論文で、何が出てきたかを知ってから準備の範囲を決めたい受験者",
+  "pain": "小論文で何が出てきたか、令和の形式で何が変わったか分からない",
+  "promise": "平成24年度からの問いを並べ、形式の変わり目と続けて出る論点が分かる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://koneka1130.com/31568/",
+      "title": "コンクリート技士・主任技士+診断士 勉強ノート 主任技士小論文の出題傾向（二次情報。平成30〜令和7年度の項目・行数を2026-12-30に確認）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/concrete-chief-engineer/guide-essay/article.mdx",
+    "campaign": "shunin-shouronbun-14nen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 14,
+    "titleCandidates": [
+      "主任技士 小論文 14年分のテーマと問われ方",
+      "主任技士 小論文の過去テーマ｜令和2年度で何が変わった？",
+      "コンクリート主任技士 小論文 出題履歴【平成24〜令和7年度】"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "何が出て、何が変わったか"
+      },
+      {
+        "at": "0:33",
+        "title": "この一覧の読み方",
+        "body": "出どころと確かさ"
+      },
+      {
+        "at": "1:28",
+        "title": "平成24〜28年度",
+        "body": "経験を問う問いと社会の問い"
+      },
+      {
+        "at": "3:27",
+        "title": "平成29〜令和元年度",
+        "body": "選ぶ問いが増えた時期"
+      },
+      {
+        "at": "4:26",
+        "title": "形式の変わり目",
+        "body": "令和2年度の1題化"
+      },
+      {
+        "at": "5:39",
+        "title": "令和2〜4年度",
+        "body": "1題形式の最初の3年"
+      },
+      {
+        "at": "7:10",
+        "title": "令和5〜7年度",
+        "body": "新しい課題が加わる"
+      },
+      {
+        "at": "8:53",
+        "title": "続けて出る論点",
+        "body": "14年を分類して数える"
+      },
+      {
+        "at": "11:29",
+        "title": "問われ方の変化",
+        "body": "項目名の移り変わり"
+      },
+      {
+        "at": "12:26",
+        "title": "履歴を準備に使う",
+        "body": "系統ごとの仕込み方"
+      },
+      {
+        "at": "13:20",
+        "title": "まとめ",
+        "body": "3つの持ち帰り"
+      }
+    ],
+    "free": [
+      "平成24〜令和7年度の主題と問われ方",
+      "形式の変わり目",
+      "5系統の出題年度"
+    ],
+    "paid": [
+      "立場別の模範答案"
+    ],
+    "beforeScript": [
+      "令和8年度の出題を確認して出題履歴に追記するかを決める",
+      "受ける年度の受験案内で形式を照合する"
+    ]
+  }
+}

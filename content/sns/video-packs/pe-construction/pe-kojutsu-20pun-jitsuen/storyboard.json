@@ -1,0 +1,1262 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 5.4,
+      "narration": "口頭試験の20分は、自分が書いたことを土台にした対話です。",
+      "caption": "20分は、書いたことを土台にした対話",
+      "visual": {
+        "kind": "cover",
+        "heading": "口頭試験の20分を通して見る",
+        "items": [
+          "技術士 建設部門・口頭試験",
+          "架空の受験者で通す想定"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "はじめに"
+    },
+    {
+      "sceneId": "promise",
+      "start": 5.4,
+      "end": 25.2,
+      "narration": "どう進むのか、どこで深掘りされるのか。想像できないまま当日を迎えるのは不安です。この動画では、架空の受験者を一人立てて、最初の質問から終わりまでを順に追います。答え方が分かれる場面では、いったん止まって考える時間も置きます。",
+      "caption": "最初の質問から終わりまでを順に追う",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で追うこと",
+        "items": [
+          "最初の質問から終わりまで",
+          "深掘りされる場面",
+          "答え方の分かれ目"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "fiction",
+      "start": 25.2,
+      "end": 41.9,
+      "narration": "はじめにお断りします。登場する受験者も業務も、質問のやり取りも、すべて架空の作り物です。実際の試験の再現ではなく、特定の人の体験でもありません。流れをつかむための練習台として見てください。",
+      "caption": "受験者も業務もやり取りも、すべて架空",
+      "visual": {
+        "kind": "sheet",
+        "heading": "この動画の前提",
+        "sheetTitle": "この動画の前提",
+        "rows": [
+          {
+            "label": "受験者",
+            "value": "架空の人物"
+          },
+          {
+            "label": "業務",
+            "value": "架空の事例"
+          },
+          {
+            "label": "質問と答え",
+            "value": "練習用の想定"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "official-items",
+      "start": 41.9,
+      "end": 62.4,
+      "narration": "まず、公表されている事実を押さえます。総合技術監理部門を除く部門の口頭試験は、実務能力と取組姿勢の二つを試問します。実務能力にはマネジメント・評価と、コミュニケーション・リーダーシップ。取組姿勢には技術者倫理と継続研さんが入ります。",
+      "caption": "試問は実務能力と取組姿勢の4項目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "公表されている試問事項",
+        "sheetTitle": "公表されている試問事項",
+        "rows": [
+          {
+            "label": "マネジメント、評価",
+            "value": "30点"
+          },
+          {
+            "label": "コミュニケーション、リーダーシップ",
+            "value": "30点"
+          },
+          {
+            "label": "技術者倫理",
+            "value": "20点"
+          },
+          {
+            "label": "継続研さん",
+            "value": "20点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "公表されていることと、されていないこと"
+    },
+    {
+      "sceneId": "official-time",
+      "start": 62.4,
+      "end": 84.6,
+      "narration": "時間は20分で、10分程度延長される場合もあります。合否決定基準は、四つの項目それぞれで60パーセント以上の得点です。一つの項目が得意でも、別の項目の不足を埋める前提にはできません。これは令和8年度の案内の内容です。受ける年の案内でも確かめてください。",
+      "caption": "20分、4項目それぞれ60%以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "時間と合否の基準",
+        "sheetTitle": "時間と合否の基準",
+        "rows": [
+          {
+            "label": "試問時間",
+            "value": "20分"
+          },
+          {
+            "label": "延長",
+            "value": "10分程度の場合あり"
+          },
+          {
+            "label": "基準",
+            "value": "4項目それぞれ60%以上"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "official-base",
+      "start": 84.6,
+      "end": 104.2,
+      "narration": "もう一つ大事な点があります。口頭試験は、筆記の記述式の答案と業務経歴を踏まえて行われます。実施大綱には、筆記試験の繰り返しにならないよう留意すると書かれています。案内は、試問の意図を考えて簡潔明瞭に答えるよう求めています。",
+      "caption": "答案と経歴を踏まえ、簡潔明瞭に答える",
+      "visual": {
+        "kind": "points",
+        "heading": "口頭試験の土台",
+        "items": [
+          "記述式の答案",
+          "業務経歴",
+          "簡潔明瞭な回答"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "not-official",
+      "start": 104.2,
+      "end": 124.7,
+      "narration": "反対に、公表されていないこともあります。質問の順番、項目ごとの時間の割り振り、質問の文言、一つひとつの答えがどう点になるか。これらは分かりません。この動画で示す順番や時間は、練習のための想定です。当日はこの通りに進むとは限りません。",
+      "caption": "順番と時間配分は公表されていない",
+      "visual": {
+        "kind": "points",
+        "heading": "公表されていないこと",
+        "items": [
+          "質問の順番と文言",
+          "項目ごとの時間",
+          "答えごとの点の付け方"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "plan",
+      "start": 124.7,
+      "end": 142.3,
+      "narration": "そのうえで、練習用の割り振りを置きます。最初の経歴の説明に3分、実務能力の二項目に10分、取組姿勢の二項目に7分です。繰り返しますが、これは公表されたものではなく、20分を体で覚えるための目安です。",
+      "caption": "練習用の割り振り（公表値ではない）",
+      "visual": {
+        "kind": "sheet",
+        "heading": "練習用の割り振り（想定）",
+        "sheetTitle": "練習用の割り振り（想定）",
+        "rows": [
+          {
+            "label": "経歴の説明",
+            "value": "3分"
+          },
+          {
+            "label": "実務能力の2項目",
+            "value": "10分"
+          },
+          {
+            "label": "取組姿勢の2項目",
+            "value": "7分"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "persona",
+      "start": 142.3,
+      "end": 160.4,
+      "narration": "受験者はAさんとします。架空の人物で、市の道路担当として働く技術職員、受験するのは建設部門の道路です。発注者の立場なので、設計や施工を委託しつつ、方針を考えて上司に提案する場面が多い、という設定にします。",
+      "caption": "架空の受験者Aさんは市の道路担当",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受験者Aさん（架空）",
+        "sheetTitle": "受験者Aさん（架空）",
+        "rows": [
+          {
+            "label": "立場",
+            "value": "市の道路担当の技術職員"
+          },
+          {
+            "label": "受験",
+            "value": "建設部門 道路"
+          },
+          {
+            "label": "役割",
+            "value": "方針を考えて提案する"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "架空の受験者と業務"
+    },
+    {
+      "sceneId": "work",
+      "start": 160.4,
+      "end": 178.3,
+      "narration": "業務も架空です。大雨のたびに冠水する市道の区間を改修しました。通学路でもあり、長い通行止めはできません。Aさんは現地の状況と既存の側溝の流れを確認し、側溝の断面を大きくする案を提案して、決裁を得ました。",
+      "caption": "冠水する市道の改修という架空の業務",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Aさんの業務（架空）",
+        "sheetTitle": "Aさんの業務（架空）",
+        "rows": [
+          {
+            "label": "課題",
+            "value": "大雨で冠水する市道"
+          },
+          {
+            "label": "制約",
+            "value": "通学路で長く止められない"
+          },
+          {
+            "label": "提案",
+            "value": "側溝の断面を大きくする"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "material",
+      "start": 178.3,
+      "end": 197.4,
+      "narration": "Aさんが手元に置くのは、提出した業務内容の詳細と、覚えている範囲の筆記答案です。日本技術士会は、実務経験証明書は採点しないものの、口頭試験の際に参考にすると説明しています。書いた業務から質問が始まると考えて備えます。",
+      "caption": "経験証明書は採点外、質問の参考になる",
+      "visual": {
+        "kind": "points",
+        "heading": "手元に置く材料",
+        "items": [
+          "業務内容の詳細",
+          "筆記の答案（覚えている範囲）",
+          "4項目に使える場面のメモ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q1-ask",
+      "start": 197.4,
+      "end": 214.4,
+      "narration": "ここから20分の始まりです。想定の質問です。あなたの経歴を、簡潔に説明してください。Aさんの立場で、まず何から言うかを考えてください。",
+      "caption": "問い1　経歴を簡潔に説明してください",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1　経歴を簡潔に",
+        "items": [
+          "何から言いますか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5,
+      "chapter": "最初の質問、経歴の説明"
+    },
+    {
+      "sceneId": "q1-split",
+      "start": 214.4,
+      "end": 233.5,
+      "narration": "ここが最初の分かれ目です。入庁してからの部署を古い順に全部並べると、時間が経っても、試問に使いやすい場面が出てきません。案内は簡潔明瞭を求めています。経歴の全体は短く、中心の業務で自分が担ったことを少し厚く話します。",
+      "caption": "経歴は短く、中心の業務を少し厚く",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い1の分かれ目",
+        "ngLabel": "直す前",
+        "okLabel": "直した後",
+        "rows": [
+          {
+            "label": "順番",
+            "ng": "部署を古い順に全部",
+            "ok": "全体は短く一言で"
+          },
+          {
+            "label": "中心",
+            "ng": "どの業務も同じ厚さ",
+            "ok": "中心の業務を厚く"
+          },
+          {
+            "label": "主語",
+            "ng": "所属の仕事の紹介",
+            "ok": "自分が担ったこと"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q1-answer",
+      "start": 233.5,
+      "end": 251.6,
+      "narration": "Aさんなら、道路の維持と改良に携わってきた、と全体を一言で述べます。続けて、冠水する区間の改修では、原因の整理と対策案の提案を担当した、と中心を示します。詳しい経緯は、聞かれたら答える形で残しておきます。",
+      "caption": "全体を一言、担当の中心を一言",
+      "visual": {
+        "kind": "points",
+        "heading": "答えに入れる要素",
+        "items": [
+          "携わってきた分野",
+          "中心の業務",
+          "自分の担当",
+          "詳しい話は聞かれてから"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q1-next",
+      "start": 251.6,
+      "end": 271.6,
+      "narration": "短く終えると、言い足りないと感じるかもしれません。それでも、最初の答えは次の質問の入口になります。Aさんが口にした提案という言葉から、なぜその提案だったのか、という問いにつながる想定です。自分の言葉は、次の質問を呼び込みます。",
+      "caption": "自分の言葉が、次の質問の入口になる",
+      "visual": {
+        "kind": "points",
+        "heading": "言葉が次の入口になる",
+        "items": [
+          "担当した内容",
+          "提案した理由",
+          "確かめた結果"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "m-intro",
+      "start": 271.6,
+      "end": 286.9,
+      "narration": "ここから実務能力の一つ目、マネジメントと評価です。限られた条件の中で何をどう配分し、結果をどう確かめたか。そうした場面を話せるようにしておく、という準備の考え方で進めます。",
+      "caption": "1項目目　マネジメント、評価",
+      "visual": {
+        "kind": "sheet",
+        "heading": "1項目目で準備する材料",
+        "sheetTitle": "1項目目で準備する材料",
+        "rows": [
+          {
+            "label": "配分",
+            "value": "時間、費用、人、情報"
+          },
+          {
+            "label": "判断",
+            "value": "何を優先したか"
+          },
+          {
+            "label": "確認",
+            "value": "結果をどう確かめたか"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "マネジメント、評価"
+    },
+    {
+      "sceneId": "q2-ask",
+      "start": 286.9,
+      "end": 302.7,
+      "narration": "想定の質問です。その改修で、なぜ側溝の断面を大きくする案を選んだのですか。Aさんになったつもりで、理由を考えてください。",
+      "caption": "問い2　なぜその案を選んだのですか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2　その案を選んだ理由",
+        "items": [
+          "結論と条件は何か",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q2-split",
+      "start": 302.7,
+      "end": 321.6,
+      "narration": "分かれ目は、理由に条件が入るかどうかです。安全性と経済性を総合的に判断した、という言い方は、どの業務にも当てはまってしまいます。何が制約で、どの案と比べ、どこが決め手だったかを言えると、Aさんの業務の話になります。",
+      "caption": "理由に、制約と決め手を入れる",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い2の分かれ目",
+        "ngLabel": "直す前",
+        "okLabel": "直した後",
+        "rows": [
+          {
+            "label": "理由",
+            "ng": "総合的に判断した",
+            "ok": "通行を長く止められない"
+          },
+          {
+            "label": "比較",
+            "ng": "最適な案を選んだ",
+            "ok": "別の案と比べた点を言う"
+          },
+          {
+            "label": "決め手",
+            "ng": "経験から選んだ",
+            "ok": "規制の期間が短い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q2-answer",
+      "start": 321.6,
+      "end": 340.0,
+      "narration": "Aさんは、まず結論として断面を大きくする案を提案したと述べます。次に、通学路で長い通行止めができないことを制約に挙げます。舗装の下に貯留する案と比べ、掘る範囲と規制の期間を抑えられる点を決め手として示します。",
+      "caption": "結論、制約、比べた案、決め手の順",
+      "visual": {
+        "kind": "points",
+        "heading": "答えの組み立て",
+        "items": [
+          "結論",
+          "制約",
+          "比べた案",
+          "決め手"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q3-ask",
+      "start": 340.0,
+      "end": 355.3,
+      "narration": "答えを受けて、深掘りが来る想定です。比べた案を採らなかったことで、何か残る問題はありませんか。少し考えてください。",
+      "caption": "問い3　残る問題はありませんか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3　残る問題は",
+        "items": [
+          "何をどう見ますか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q3-split",
+      "start": 355.3,
+      "end": 373.4,
+      "narration": "ここで、問題はありません、と言い切ると、話が止まります。どの対策にも、効く範囲があります。Aさんなら、想定を超える雨では冠水が起こりうることを認め、その場合の巡回や通行の注意喚起をどうするかまで話します。",
+      "caption": "残るリスクは認めて、対応まで話す",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い3の分かれ目",
+        "ngLabel": "止まる答え",
+        "okLabel": "続く答え",
+        "rows": [
+          {
+            "label": "姿勢",
+            "ng": "問題はありません",
+            "ok": "効く範囲を示す"
+          },
+          {
+            "label": "対応",
+            "ng": "話はそこで終わる",
+            "ok": "想定超えの備えも言う"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q4-ask",
+      "start": 373.4,
+      "end": 389.5,
+      "narration": "評価の角度の質問も想定しておきます。対策の効果は、何で確かめましたか。事実として答えられるものは何かを、考えてみてください。",
+      "caption": "問い4　効果は何で確かめましたか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い4　効果の確かめ方",
+        "items": [
+          "記録は何があるか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q4-answer",
+      "start": 389.5,
+      "end": 408.8,
+      "narration": "Aさんは、施工後のまとまった雨のときに現地を見て、通報の記録も確かめた、と答えます。ただし、同じ強さの雨を前後で比べたわけではないので、効果はその範囲で確認した、と区切ります。言える範囲を区切るのも、大事な答え方です。",
+      "caption": "確かめた記録と、言える範囲を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "効果の答え（架空）",
+        "sheetTitle": "効果の答え（架空）",
+        "rows": [
+          {
+            "label": "現地",
+            "value": "まとまった雨の後に確認"
+          },
+          {
+            "label": "記録",
+            "value": "通報の記録を確認"
+          },
+          {
+            "label": "限界",
+            "value": "同じ雨量の比較ではない"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "m-tip",
+      "start": 408.8,
+      "end": 425.0,
+      "narration": "ここまでで、理由、残る問題、確かめ方の順に深掘りされる想定を見ました。自分の業務でも、書いた一文ごとに、なぜ、ほかは、どう確かめた、と三つ問い直しておくと、材料の抜けが見つかります。",
+      "caption": "書いた一文ごとに三つ問い直す",
+      "visual": {
+        "kind": "points",
+        "heading": "一文ごとの三つの問い",
+        "items": [
+          "なぜそうしたか",
+          "ほかに案はないか",
+          "どう確かめたか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c-intro",
+      "start": 425.0,
+      "end": 441.9,
+      "narration": "実務能力の二つ目は、コミュニケーションとリーダーシップです。立場の違う人の間で、誰の意見がどう食い違い、何をして合意に近づけたか。Aさんの業務では、沿道の住民と学校との調整が場面になります。",
+      "caption": "2項目目　調整の場面を話す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2項目目で準備する材料",
+        "sheetTitle": "2項目目で準備する材料",
+        "rows": [
+          {
+            "label": "相手",
+            "value": "沿道の住民と学校"
+          },
+          {
+            "label": "食い違い",
+            "value": "通行と工期の希望"
+          },
+          {
+            "label": "行動",
+            "value": "確認と調整の手順"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "コミュニケーション、リーダーシップ"
+    },
+    {
+      "sceneId": "q5-ask",
+      "start": 441.9,
+      "end": 457.4,
+      "narration": "想定の質問です。工事の調整で、意見が食い違ったことはありますか。どう対応しましたか。場面を一つ思い浮かべてください。",
+      "caption": "問い5　意見の食い違いはありましたか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い5　食い違いと対応",
+        "items": [
+          "誰と何がずれたか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q5-split",
+      "start": 457.4,
+      "end": 470.5,
+      "narration": "分かれ目は、丁寧に説明して理解を得た、で終わるかどうかです。誰が何を心配し、自分がどう聞き取り、何を変えたのかが見えると、調整の中身が伝わります。",
+      "caption": "誰の心配に、何を変えたかを話す",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い5の分かれ目",
+        "ngLabel": "直す前",
+        "okLabel": "直した後",
+        "rows": [
+          {
+            "label": "相手",
+            "ng": "関係者に説明した",
+            "ok": "学校と沿道の住民"
+          },
+          {
+            "label": "心配",
+            "ng": "理解を得られた",
+            "ok": "通学時間帯の通行"
+          },
+          {
+            "label": "行動",
+            "ng": "丁寧に対応した",
+            "ok": "時間帯の調整を相談"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q5-answer",
+      "start": 470.5,
+      "end": 489.8,
+      "narration": "Aさんは、学校が通学時間帯の安全を、沿道の住民が車の出入りを心配していた、と述べます。そこで施工業者と相談し、通学時間帯は重機を動かさず、車の出入りは事前に知らせて誘導する手順を提案して、双方に図で示した、と続けます。",
+      "caption": "心配を聞き取り、手順を提案する",
+      "visual": {
+        "kind": "sheet",
+        "heading": "調整の答え（架空）",
+        "sheetTitle": "調整の答え（架空）",
+        "rows": [
+          {
+            "label": "学校の心配",
+            "value": "通学時間帯の安全"
+          },
+          {
+            "label": "住民の心配",
+            "value": "車の出入り"
+          },
+          {
+            "label": "提案",
+            "value": "通学時は重機停止、出入りは誘導"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q6-ask",
+      "start": 489.8,
+      "end": 503.9,
+      "narration": "深掘りが来る想定です。それでも納得しない人がいたら、どうしますか。仮定の質問として、考えてください。",
+      "caption": "問い6　納得しない人がいたら",
+      "visual": {
+        "kind": "points",
+        "heading": "問い6　納得が得られないとき",
+        "items": [
+          "自分なら何をするか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q6-answer",
+      "start": 503.9,
+      "end": 522.2,
+      "narration": "仮定の質問には、事実と考えを分けて答えます。Aさんなら、実際にはそこまでの状況はなかったと断ったうえで、何に困るのかを聞き直し、変えられる点と変えられない点を示し、判断が必要なら上司に相談する、と話します。",
+      "caption": "仮定の問いは、事実と考えを分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "仮定の問いへの順序",
+        "items": [
+          "経験の有無を言う",
+          "困りごとを聞き直す",
+          "変えられる点を示す",
+          "必要なら上司に相談"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c-lead",
+      "start": 522.2,
+      "end": 540.3,
+      "narration": "リーダーシップは、役職の高さの話に限らない、と考えて準備します。Aさんは係長ではありませんが、関係する担当者の情報を集め、次に何を決めるかを整理して示しました。自分がまとめ役になった場面を探しておきます。",
+      "caption": "まとめ役になった場面を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "まとめ役の場面",
+        "items": [
+          "情報を集めた",
+          "論点を整理した",
+          "次の行動を決めた"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "c-own",
+      "start": 540.3,
+      "end": 556.5,
+      "narration": "ここでもう一つ気をつけたいのは、主語です。私たちは、という言い方が続くと、Aさん自身が何をしたのかが見えません。チームの成果と、自分が提案したこと、決裁を受けたことを分けて話します。",
+      "caption": "チームの成果と自分の行動を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主語を分ける",
+        "sheetTitle": "主語を分ける",
+        "rows": [
+          {
+            "label": "チーム",
+            "value": "改修の実施"
+          },
+          {
+            "label": "自分",
+            "value": "案の整理と提案"
+          },
+          {
+            "label": "組織",
+            "value": "決裁と予算の判断"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "e-intro",
+      "start": 556.5,
+      "end": 575.4,
+      "narration": "後半は取組姿勢です。一つ目は技術者倫理です。法令を守るという宣言だけでなく、実際の場面で何を優先し、誰に相談したかを話せるようにします。令和8年度の改訂では、影響を考える対象が、社会、経済及び環境と書かれています。",
+      "caption": "3項目目　倫理は行動で話す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3項目目で準備する材料",
+        "sheetTitle": "3項目目で準備する材料",
+        "rows": [
+          {
+            "label": "場面",
+            "value": "迷いが出た出来事"
+          },
+          {
+            "label": "影響",
+            "value": "社会、経済、環境"
+          },
+          {
+            "label": "行動",
+            "value": "優先と相談"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "技術者倫理"
+    },
+    {
+      "sceneId": "q7-ask",
+      "start": 575.4,
+      "end": 592.4,
+      "narration": "想定の質問です。業務で、倫理の面で迷った場面はありますか。どう判断しましたか。大きな事件である必要はありません。思い浮かべてください。",
+      "caption": "問い7　倫理で迷った場面はありますか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い7　倫理の場面",
+        "items": [
+          "何と何がぶつかったか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q7-split",
+      "start": 592.4,
+      "end": 609.6,
+      "narration": "ここの分かれ目は、ありません、で終わるかどうかです。迷いは不正の話に限りません。Aさんには、工期を急ぎたい事情と、通学する子どもの安全とがぶつかった場面があります。何を譲らなかったかを話します。",
+      "caption": "何がぶつかり、何を譲らなかったか",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い7の分かれ目",
+        "ngLabel": "直す前",
+        "okLabel": "直した後",
+        "rows": [
+          {
+            "label": "場面",
+            "ng": "特にありません",
+            "ok": "工期と安全がぶつかった"
+          },
+          {
+            "label": "行動",
+            "ng": "法令を守っています",
+            "ok": "歩行者の通路を優先した"
+          },
+          {
+            "label": "相談",
+            "ng": "自分で対応した",
+            "ok": "上司に理由を伝えた"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q7-answer",
+      "start": 609.6,
+      "end": 625.3,
+      "narration": "Aさんは、工程を詰める案があったが、歩行者の通路が狭くなるため採らず、上司に理由を伝えて工程を組み直した、と話します。何を失って何を守ったかまで言うと、判断の重みが伝わります。",
+      "caption": "守ったものと、引き受けた影響を言う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "倫理の答え（架空）",
+        "sheetTitle": "倫理の答え（架空）",
+        "rows": [
+          {
+            "label": "ぶつかり",
+            "value": "工期の短縮と通路の幅"
+          },
+          {
+            "label": "判断",
+            "value": "通路の幅を優先"
+          },
+          {
+            "label": "影響",
+            "value": "工程を組み直した"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q8-ask",
+      "start": 625.3,
+      "end": 640.1,
+      "narration": "深掘りの想定です。上司が、工期を優先しろと言っていたら、どうしましたか。仮定の場面です。考えてみてください。",
+      "caption": "問い8　上司が工期優先を指示したら",
+      "visual": {
+        "kind": "points",
+        "heading": "問い8　指示との衝突",
+        "items": [
+          "何をどう伝えるか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q8-answer",
+      "start": 640.1,
+      "end": 657.3,
+      "narration": "指示に従います、だけでも、拒みます、だけでも、考えた過程が見えません。安全を損なうおそれを具体的に示し、代わりの工程を提案し、それでも合わなければ組織の手続きで相談する。そう順を追って話します。",
+      "caption": "懸念を示し、代案を出し、相談する",
+      "visual": {
+        "kind": "points",
+        "heading": "指示と衝突したら",
+        "items": [
+          "懸念を具体的に示す",
+          "代わりの案を出す",
+          "組織の手続きで相談"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "e-secret",
+      "start": 657.3,
+      "end": 673.0,
+      "narration": "倫理では、話し方にも注意します。発注者の立場の説明では、公表前の情報や、個人や事業者が特定できる内容に触れないようにします。種類や規模で語る習慣をつけておくと、当日も安心です。",
+      "caption": "特定できる情報は出さず、種類で語る",
+      "visual": {
+        "kind": "points",
+        "heading": "話し方の注意",
+        "items": [
+          "公表前の情報は出さない",
+          "個人名や社名は出さない",
+          "種類と規模で語る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "s-intro",
+      "start": 673.0,
+      "end": 690.0,
+      "narration": "最後の項目は継続研さんです。改訂では、変わり続ける仕事の性質に適応する能力を高めることが書かれています。受けた研修の一覧を読み上げるより、何に困り、何を学び、どう使ったかを話せるようにします。",
+      "caption": "4項目目　学びを業務とつなぐ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "4項目目で準備する材料",
+        "sheetTitle": "4項目目で準備する材料",
+        "rows": [
+          {
+            "label": "きっかけ",
+            "value": "業務で足りなかったこと"
+          },
+          {
+            "label": "学び",
+            "value": "何をしたか"
+          },
+          {
+            "label": "活用",
+            "value": "どの業務で使ったか"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "継続研さん"
+    },
+    {
+      "sceneId": "q9-ask",
+      "start": 690.0,
+      "end": 704.1,
+      "narration": "想定の質問です。継続研さんとして、どんなことに取り組んでいますか。自分の学びを一つ、選んでください。",
+      "caption": "問い9　継続研さんの取組は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い9　継続研さん",
+        "items": [
+          "どの学びを話すか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q9-split",
+      "start": 704.1,
+      "end": 715.6,
+      "narration": "分かれ目は、並べるか、つなぐかです。講習の名前を続けて挙げると、本人の課題が見えません。一つに絞り、きっかけと使い道を添えます。",
+      "caption": "数を並べず、一つを業務につなぐ",
+      "visual": {
+        "kind": "compare",
+        "heading": "問い9の分かれ目",
+        "ngLabel": "直す前",
+        "okLabel": "直した後",
+        "rows": [
+          {
+            "label": "話し方",
+            "ng": "講習名を続けて挙げる",
+            "ok": "一つに絞る"
+          },
+          {
+            "label": "きっかけ",
+            "ng": "毎年受けている",
+            "ok": "冠水の原因が分からなかった"
+          },
+          {
+            "label": "使い道",
+            "ng": "知識が増えた",
+            "ok": "排水の確認に使った"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q9-answer",
+      "start": 715.6,
+      "end": 732.3,
+      "narration": "Aさんは、冠水の原因を流れの面から説明できなかったことをきっかけに、排水の計算を学び直したと話します。それを側溝の流れる量の確認に使い、次は維持管理の記録の生かし方を学びたい、と続けます。",
+      "caption": "きっかけ、学び、使い道、次の学び",
+      "visual": {
+        "kind": "points",
+        "heading": "学びの話の要素",
+        "items": [
+          "困ったきっかけ",
+          "学んだ内容",
+          "使った業務",
+          "次に学ぶこと"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "q10-ask",
+      "start": 732.3,
+      "end": 746.4,
+      "narration": "深掘りの想定です。今後、身につけたい力は何ですか。これまでの業務とつながる答えを考えてみてください。",
+      "caption": "問い10　今後身につけたい力は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い10　今後の力",
+        "items": [
+          "経験とつながるか",
+          "考える時間"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "q10-answer",
+      "start": 746.4,
+      "end": 763.3,
+      "narration": "Aさんは、道路の点検と補修の記録を蓄えて、対策の順番を決める力をつけたい、と答えます。流行の言葉を並べるより、自分の職場で実際に困っていることから話すと、次の質問にも落ち着いて応じられます。",
+      "caption": "自分の職場の困りごとから話す",
+      "visual": {
+        "kind": "points",
+        "heading": "今後の学びの答え",
+        "items": [
+          "職場の困りごと",
+          "身につける力",
+          "始める行動"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "stuck",
+      "start": 763.3,
+      "end": 778.1,
+      "narration": "20分の途中で、言葉が詰まることもあります。そのときは、質問を理解できたかを確かめ、少し考える時間をもらう言い方を用意しておきます。黙り続けるより、状況が伝わります。",
+      "caption": "詰まったら、確認して整理する",
+      "visual": {
+        "kind": "points",
+        "heading": "詰まったときの言葉",
+        "items": [
+          "質問の意味を確かめる",
+          "少し整理させてください",
+          "結論から短く答える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "詰まったときと、終わり方"
+    },
+    {
+      "sceneId": "unknown",
+      "start": 778.1,
+      "end": 795.1,
+      "narration": "知らないことや、担当していないことを聞かれる想定もしておきます。担当ではなかった、覚えていない、と範囲を区切り、考えを述べる場合は推測だと断ります。作り話で埋めると、次の質問で苦しくなります。",
+      "caption": "知らない範囲は区切り、推測と断る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "分からないとき",
+        "sheetTitle": "分からないとき",
+        "rows": [
+          {
+            "label": "担当外",
+            "value": "担当でないと言う"
+          },
+          {
+            "label": "記憶が曖昧",
+            "value": "曖昧だと言う"
+          },
+          {
+            "label": "考えを述べる",
+            "value": "推測と断る"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "wrong",
+      "start": 795.1,
+      "end": 808.7,
+      "narration": "言い間違いに気づいたら、先ほどの説明を訂正します、と短く言い直せばよいと考えます。一つの答えに引きずられて、次の質問を聞き逃さないことのほうが大切です。",
+      "caption": "言い間違いは短く訂正して次へ",
+      "visual": {
+        "kind": "points",
+        "heading": "言い間違えたら",
+        "items": [
+          "訂正すると短く言う",
+          "正しい内容を言う",
+          "次の質問に集中"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "extend",
+      "start": 808.7,
+      "end": 825.0,
+      "narration": "20分を超えて続くこともあります。案内にある通り、10分程度延長される場合があります。延長が何を意味するかは公表されていません。良い悪いを推し量らず、目の前の問いに同じように答えます。",
+      "caption": "延長の意味は推し量らない",
+      "visual": {
+        "kind": "points",
+        "heading": "時間が延びても",
+        "items": [
+          "意味は公表されていない",
+          "良否を推し量らない",
+          "問いに同じく答える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "end-q",
+      "start": 825.0,
+      "end": 841.5,
+      "narration": "終わりに、何か言いたいことはありますか、と聞かれる場面を想定しておくのもよいでしょう。必ず聞かれるとは限りません。用意するなら、長い決意表明ではなく、学びを続ける意思を一言にまとめます。",
+      "caption": "終わりの一言は短く用意する",
+      "visual": {
+        "kind": "points",
+        "heading": "終わりの一言（想定）",
+        "items": [
+          "短くまとめる",
+          "学びを続ける意思",
+          "聞かれない場合もある"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "review-flow",
+      "start": 841.5,
+      "end": 860.1,
+      "narration": "では、Aさんの20分を振り返ります。経歴を短く述べ、理由と残る問題と確かめ方を答え、調整の場面を話しました。続いて、倫理で何を譲らなかったか、学びをどう使ったかを示しました。順番は当日違っても、材料は同じです。",
+      "caption": "順番が違っても、使う材料は同じ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Aさんの20分（想定）",
+        "sheetTitle": "Aさんの20分（想定）",
+        "rows": [
+          {
+            "label": "経歴",
+            "value": "短く、担当を厚く"
+          },
+          {
+            "label": "実務能力",
+            "value": "理由と調整の場面"
+          },
+          {
+            "label": "取組姿勢",
+            "value": "行動と学びの使い道"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
+      "chapter": "通して振り返る"
+    },
+    {
+      "sceneId": "review-split",
+      "start": 860.1,
+      "end": 873.5,
+      "narration": "答え方の分かれ目は、三つにまとめられます。抽象的な言葉に条件を足すこと。全体の成果と自分の行動を分けること。そして、分かる範囲と推測を区切ることです。",
+      "caption": "分かれ目は条件、主語、範囲の3つ",
+      "visual": {
+        "kind": "points",
+        "heading": "分かれ目の3つ",
+        "items": [
+          "条件を足す",
+          "自分の行動を分ける",
+          "分かる範囲を区切る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "practice",
+      "start": 873.5,
+      "end": 890.2,
+      "narration": "練習するなら、質問役を一人頼み、20分を計って通します。質問の順番は毎回変えてもらいます。録音を聞き返し、長すぎた答えと、条件が抜けた答えに印を付けます。次の回で、その答えだけを直します。",
+      "caption": "20分を計り、順番を変えて通す",
+      "visual": {
+        "kind": "points",
+        "heading": "通し練習のしかた",
+        "items": [
+          "20分を計る",
+          "順番を毎回変える",
+          "録音して聞き返す",
+          "直す答えに印を付ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "no-memorize",
+      "start": 890.2,
+      "end": 903.3,
+      "narration": "想定のやり取りを丸暗記するのは避けます。角度が少し変わると、覚えた文は使えなくなります。覚えるのは文ではなく、自分の業務の事実と、判断の理由です。",
+      "caption": "文ではなく事実と理由を持っていく",
+      "visual": {
+        "kind": "points",
+        "heading": "持っていくもの",
+        "items": [
+          "業務の事実",
+          "判断の理由",
+          "確かめた記録"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 903.3,
+      "end": 921.0,
+      "narration": "まとめます。試問は四つの項目で、時間は20分です。順番は公表されていないので、どこから聞かれても話せるように、項目ごとに一つずつ場面を用意します。今日は、まず自分の業務内容の詳細を読み直してください。",
+      "caption": "まず業務内容の詳細を読み直す",
+      "visual": {
+        "kind": "points",
+        "heading": "今日やること",
+        "items": [
+          "業務内容を読み直す",
+          "4項目に場面を割り当てる",
+          "声に出して答える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 921.0,
+      "end": 931.5,
+      "narration": "口頭試験の準備の順番と、公表されている試問事項は、サイトの記事にまとめています。概要欄のリンクから確認してください。",
+      "caption": "準備の順は概要欄の記事で",
+      "visual": {
+        "kind": "points",
+        "heading": "続きはサイトの記事で",
+        "items": [
+          "試問事項と配点の確認",
+          "合格発表からの準備の順",
+          "概要欄のリンクから"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
+    }
+  ]
+}

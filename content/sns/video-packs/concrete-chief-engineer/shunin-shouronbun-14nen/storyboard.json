@@ -1,0 +1,1410 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 4.9,
+      "narration": "主任技士の小論文は、何を、どう問われてきたのでしょうか。",
+      "caption": "何を、どう問われてきたか",
+      "visual": {
+        "kind": "cover",
+        "heading": "小論文 14年分の出題",
+        "items": [
+          "コンクリート主任技士",
+          "平成24〜令和7年度"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "answer",
+      "start": 4.9,
+      "end": 19.3,
+      "narration": "先に結論です。形式の大きな変わり目は令和2年度で、2題から1題になりました。論点では、環境負荷の低減が繰り返し選ばれ、担い手不足や気候変動が後から加わっています。",
+      "caption": "令和2年度から1題。環境は常連",
+      "visual": {
+        "kind": "points",
+        "heading": "先に結論",
+        "items": [
+          "令和2年度から1題に",
+          "環境負荷低減が多い",
+          "新しい課題も加わる"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "scope",
+      "start": 19.3,
+      "end": 33.2,
+      "narration": "平成24年度から令和7年度まで、14年分を順に並べます。扱うのは出題の履歴で、書き方の手順ではありません。令和8年度以降の出題は、この動画に入っていません。",
+      "caption": "14年分の出題履歴を並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で見るもの",
+        "items": [
+          "14年分の問い",
+          "形式の変わり目",
+          "続けて出る論点"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "unpublished",
+      "start": 33.2,
+      "end": 53.2,
+      "narration": "最初に大事な断りです。日本コンクリート工学会は、小論文の問題文を公開していません。この一覧は、市販の過去問解説書と、受験者の公開記事を突き合わせた二次情報です。問題文そのものは読み上げず、主題と問われ方を言い換えて紹介します。",
+      "caption": "問題文は公式には非公開",
+      "visual": {
+        "kind": "points",
+        "heading": "問題文は非公開",
+        "items": [
+          "学会は公開していない",
+          "解説書と公開記事で整理",
+          "主題を言い換えて紹介"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "confidence",
+      "start": 53.2,
+      "end": 74.7,
+      "narration": "確かさは年度で違います。平成25年度から30年度は解説書の問題文で確認した年です。平成24年度は解説書1冊だけ、令和元年度は公開記事1つだけが出典です。この2つの年度は、そのつもりで聞いてください。令和の6年分は、複数の情報が一致した内容です。",
+      "caption": "年度で確かさが違います",
+      "visual": {
+        "kind": "sheet",
+        "heading": "確かさの目安",
+        "sheetTitle": "確かさの目安",
+        "rows": [
+          {
+            "label": "平成25〜30",
+            "value": "解説書で確認"
+          },
+          {
+            "label": "平成24",
+            "value": "解説書1冊のみ",
+            "state": "focus"
+          },
+          {
+            "label": "令和元",
+            "value": "1出典のみ",
+            "state": "focus"
+          },
+          {
+            "label": "令和2〜7",
+            "value": "複数の公開情報"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "check",
+      "start": 74.7,
+      "end": 88.6,
+      "narration": "もう一つ。過去の履歴は、次の出題の予告ではありません。字数や形式は年度で変わる可能性があるため、受ける年の受験案内と、当日の解答用紙を必ず優先してください。",
+      "caption": "履歴は次回の予告ではない",
+      "visual": {
+        "kind": "points",
+        "heading": "本番前の確認",
+        "items": [
+          "最新の要項を確認",
+          "項目名と行数を見る",
+          "履歴は予想ではない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h24",
+      "start": 88.6,
+      "end": 102.6,
+      "narration": "平成24年度から見ます。出典は解説書1冊だけです。内容は1題で、自分の知識や技術を使って社会に役立った事例を書く問いでした。経験そのものを直接たずねる形です。",
+      "caption": "経験の事例を1題。出典は1つ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成24年度",
+        "sheetTitle": "平成24年度",
+        "rows": [
+          {
+            "label": "問題数",
+            "value": "1題"
+          },
+          {
+            "label": "問われ方",
+            "value": "知識と技術の活用"
+          },
+          {
+            "label": "書く中身",
+            "value": "社会に貢献した事例"
+          },
+          {
+            "label": "出典",
+            "value": "解説書1冊のみ",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h25-two",
+      "start": 102.6,
+      "end": 115.1,
+      "narration": "翌年の平成25年度は、2題に増えました。問1で自分の仕事を書き、問2で技術や社会の話題を論じる分担です。この分担は、しばらく続いていきます。",
+      "caption": "経験と話題の2本立てへ",
+      "visual": {
+        "kind": "points",
+        "heading": "平成25年度は2題に",
+        "items": [
+          "問1は自分の仕事",
+          "問2は社会の話題",
+          "解説書で確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h25",
+      "start": 115.1,
+      "end": 130.7,
+      "narration": "問1は、それまでに携わった主な業務の説明です。問2は、これから心配される問題を自分で挙げ、どう対処するかを述べる形でした。話題の枠が広く、何を問題に据えるかも受験者が決めます。",
+      "caption": "業務の説明と今後の懸念",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成25年度の問い",
+        "sheetTitle": "平成25年度の問い",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "主な業務の説明"
+          },
+          {
+            "label": "問2",
+            "value": "今後の懸念と対処"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "oral",
+      "start": 130.7,
+      "end": 146.8,
+      "narration": "同じ平成25年度には、二次の口述試験が廃止されたと、業界紙で報じられています。面接で確かめていた業務の内容を、文章で示す場面が大切になった年とも読めます。これは当サイトの読み方です。",
+      "caption": "口述試験の廃止と同じ年",
+      "visual": {
+        "kind": "points",
+        "heading": "口述試験の廃止も同じ年",
+        "items": [
+          "二次の面接がなくなった",
+          "業務は文章で示す",
+          "業界紙の報道あり"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h26",
+      "start": 146.8,
+      "end": 163.4,
+      "narration": "平成26年度の問1は、仕事で苦労した課題と、その取り組み、さらに自分での評価まで求めました。問2は耐久性に関する最近の技術と、その使い方です。やったことの報告だけでは足りない問われ方です。",
+      "caption": "課題の取組みと耐久性",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成26年度",
+        "sheetTitle": "平成26年度",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "苦労した課題と評価"
+          },
+          {
+            "label": "問2",
+            "value": "耐久性の技術と活用"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h27",
+      "start": 163.4,
+      "end": 178.1,
+      "narration": "平成27年度の問1は、技術的な課題に対応した事例を示し、改めて評価し直す問いです。問2は、持続可能な社会に向けて、コンクリート分野の課題と取り組みを述べるものでした。",
+      "caption": "事例の再評価と持続可能性",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成27年度",
+        "sheetTitle": "平成27年度",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "対応事例と再評価"
+          },
+          {
+            "label": "問2",
+            "value": "持続可能な社会の課題"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h28",
+      "start": 178.1,
+      "end": 193.7,
+      "narration": "平成28年度の問1は、知識や経験を活かして技術的な課題に対応した事例。問2は、最近の技術的な進歩をどう活用するかです。問1の言い回しは変わっても、自分の対応を聞く点は同じです。",
+      "caption": "課題対応と技術の進歩",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成28年度",
+        "sheetTitle": "平成28年度",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "知識と経験で課題対応"
+          },
+          {
+            "label": "問2",
+            "value": "技術の進歩と活用"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "pattern-early",
+      "start": 193.7,
+      "end": 207.2,
+      "narration": "平成25年度からの並びをまとめると、問1は自分の経験、問2は分野の話題です。2つは別の答案なので、経験の話と社会の話を無理につなげなくてもよい形でした。",
+      "caption": "経験と話題を別々に書く形",
+      "visual": {
+        "kind": "points",
+        "heading": "前半に共通する形",
+        "items": [
+          "問1は自分の経験",
+          "問2は分野の話題",
+          "2つを別々に書ける"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h29",
+      "start": 207.2,
+      "end": 222.8,
+      "narration": "平成29年度は、問2の話題を4つの中から選ぶ形でした。自然災害、少子高齢化、情報技術、持続可能な社会の4つです。問1は、従事している業務と、力を入れていることを書く問いでした。",
+      "caption": "4つの話題から1つを選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成29年度の問2",
+        "sheetTitle": "平成29年度の問2",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "自然災害"
+          },
+          {
+            "label": "選択肢2",
+            "value": "少子高齢化"
+          },
+          {
+            "label": "選択肢3",
+            "value": "IT（情報技術）"
+          },
+          {
+            "label": "選択肢4",
+            "value": "持続可能な社会"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h30-mon1",
+      "start": 222.8,
+      "end": 236.7,
+      "narration": "平成30年度の問1は、技術的なトラブルや失敗の事例です。概要、原因、対策と評価の順に書く構成でした。うまくいった話ではなく、つまずきを扱うところが特徴です。",
+      "caption": "失敗の事例を順に書く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成30年度の問1",
+        "sheetTitle": "平成30年度の問1",
+        "rows": [
+          {
+            "label": "題材",
+            "value": "トラブルや失敗"
+          },
+          {
+            "label": "書く順",
+            "value": "概要と原因"
+          },
+          {
+            "label": "締め",
+            "value": "対策と評価"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "h30-mon2",
+      "start": 236.7,
+      "end": 249.2,
+      "narration": "問2は、環境負荷の低減、維持管理、耐震補強の3つから選ぶ形でした。平成29年度と30年度の解答欄は、1行25文字の指定だったとされています。",
+      "caption": "環境・維持管理・耐震補強",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成30年度の問2",
+        "sheetTitle": "平成30年度の問2",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "環境負荷の低減"
+          },
+          {
+            "label": "選択肢2",
+            "value": "構造物の維持管理"
+          },
+          {
+            "label": "選択肢3",
+            "value": "構造物の耐震補強"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r1",
+      "start": 249.2,
+      "end": 266.9,
+      "narration": "令和元年度は、出典が公開記事1つだけです。そこでは2題とされ、問1が業務、問2は耐久性と環境の両立、または現場の効率化と品質確保の両立でした。年度の取り違えの可能性も残るため、参考にとどめてください。",
+      "caption": "令和元年度は出典が1つ。参考まで",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和元年度（1出典のみ）",
+        "sheetTitle": "令和元年度（1出典のみ）",
+        "rows": [
+          {
+            "label": "問1",
+            "value": "従事している業務"
+          },
+          {
+            "label": "問2の例",
+            "value": "耐久性と環境の両立"
+          },
+          {
+            "label": "問2の例",
+            "value": "効率化と品質の両立"
+          },
+          {
+            "label": "出典",
+            "value": "公開記事1つだけ",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "q-change",
+      "start": 266.9,
+      "end": 278.7,
+      "narration": "ここで問いです。小論文が2題から、1題へ変わったと確かめやすいのは、何年度でしょうか。",
+      "caption": "問い：1題になった年度は",
+      "visual": {
+        "kind": "points",
+        "heading": "ここで問題です",
+        "items": [
+          "1題に変わったのは？",
+          "平成30年度より後"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "a-change",
+      "start": 278.7,
+      "end": 294.3,
+      "narration": "答えは令和2年度です。この年から1題になり、分量は約1,000字で、項目ごとに行数が指定される形になりました。令和元年度は出典が少ないので、境目は令和2年度と見るのが確実です。",
+      "caption": "答え：令和2年度から1題",
+      "visual": {
+        "kind": "points",
+        "heading": "答えは令和2年度",
+        "items": [
+          "令和2年度から1題",
+          "約1,000字",
+          "項目ごとに行数指定"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "volume",
+      "start": 294.3,
+      "end": 310.8,
+      "narration": "分量を比べます。予備校の整理では、以前は2題で、それぞれ約600字が上限でした。合計でおよそ1,200字です。令和の形式は1題で約1,000字です。以前の字数は公式の数字ではありません。",
+      "caption": "合計約1,200字から約1,000字へ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "分量の比較",
+        "sheetTitle": "分量の比較",
+        "rows": [
+          {
+            "label": "以前",
+            "value": "2題・各約600字"
+          },
+          {
+            "label": "令和2〜",
+            "value": "1題・約1,000字",
+            "state": "focus"
+          },
+          {
+            "label": "以前の出典",
+            "value": "予備校の整理"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "merge",
+      "start": 310.8,
+      "end": 324.8,
+      "narration": "変わったのは数だけではありません。以前は別々だった社会の話題と自分の業務を、1つの答案の中で結びつけて書くようになりました。そこへ今後の対策を加えて締めます。",
+      "caption": "社会の話題と業務を1本に",
+      "visual": {
+        "kind": "points",
+        "heading": "1つの答案にまとめる",
+        "items": [
+          "社会の話題",
+          "自分の業務",
+          "今後の対策"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "balance",
+      "start": 324.8,
+      "end": 339.4,
+      "narration": "そのため、背景の説明が長くなると、業務や対策を書く行が足りなくなります。これが1題の形式で気をつけたい点です。公式の配点ではなく、書くうえでの目安と考えてください。",
+      "caption": "背景を長くしすぎない",
+      "visual": {
+        "kind": "points",
+        "heading": "字数の配り方が課題に",
+        "items": [
+          "背景は短めに",
+          "業務を厚く",
+          "対策の行も残す"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r2-theme",
+      "start": 339.4,
+      "end": 352.6,
+      "narration": "令和の年度を1年ずつ見ます。令和2年度は、環境負荷の低減、耐久性の向上、生産性の向上の3つから1つを選ぶ形でした。いずれも分野の基本となる課題です。",
+      "caption": "環境・耐久性・生産性から選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和2年度の主題",
+        "sheetTitle": "令和2年度の主題",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "環境負荷低減"
+          },
+          {
+            "label": "選択肢2",
+            "value": "耐久性の向上"
+          },
+          {
+            "label": "選択肢3",
+            "value": "生産性の向上"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r2-item",
+      "start": 352.6,
+      "end": 368.6,
+      "narration": "書く欄は4つです。選んだテーマが1行、技術的知識が14から18行、業務との関係が10から14行、今後の展望が6から8行。行数は公開記事の情報で、知識の欄が最も大きく取られています。",
+      "caption": "知識の欄が最も長い",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和2年度の書く欄",
+        "sheetTitle": "令和2年度の書く欄",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "1行"
+          },
+          {
+            "label": "技術的知識",
+            "value": "14〜18行"
+          },
+          {
+            "label": "業務との関係",
+            "value": "10〜14行"
+          },
+          {
+            "label": "今後の展望",
+            "value": "6〜8行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r3",
+      "start": 368.6,
+      "end": 382.5,
+      "narration": "令和3年度は、選択肢がありませんでした。主題は環境負荷の低減で、気候変動対策の国際的な約束であるパリ協定を題材にした問いです。苦手でも避けられない形でした。",
+      "caption": "固定テーマは環境負荷低減",
+      "visual": {
+        "kind": "points",
+        "heading": "令和3年度は固定",
+        "items": [
+          "主題は環境負荷低減",
+          "パリ協定が題材",
+          "選択の余地なし"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r3-item",
+      "start": 382.5,
+      "end": 397.5,
+      "narration": "技術的知識から下の欄の行数は、前の年と同じです。最初の欄は、1行か2行の表題に変わりました。テーマを選ぶのではなく、決まった主題の中で、自分が何を言うかを短く示します。",
+      "caption": "最初の欄が表題に変わる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和3年度の書く欄",
+        "sheetTitle": "令和3年度の書く欄",
+        "rows": [
+          {
+            "label": "表題",
+            "value": "1〜2行"
+          },
+          {
+            "label": "技術的知識",
+            "value": "14〜18行"
+          },
+          {
+            "label": "業務との関係",
+            "value": "10〜14行"
+          },
+          {
+            "label": "今後の展望",
+            "value": "6〜8行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r4",
+      "start": 397.5,
+      "end": 417.5,
+      "narration": "令和4年度は、国連の持続可能な開発目標、SDGsの17目標から選ぶ形でした。例としては、働きがいと経済成長、つくる責任つかう責任、気候変動への対策が伝えられています。いくつ選ぶかは、情報源で2つと1つに分かれます。",
+      "speech": "令和4年度は、国連の持続可能な開発目標、エス・ディー・ジーズの17目標から選ぶ形でした。例としては、働きがいと経済成長、つくる責任つかう責任、気候変動への対策が伝えられています。いくつ選ぶかは、情報源で2つと1つに分かれます。",
+      "caption": "SDGsの目標から選ぶ形",
+      "visual": {
+        "kind": "points",
+        "heading": "令和4年度はSDGs",
+        "items": [
+          "17目標から選ぶ",
+          "働きがいや経済成長",
+          "気候変動など"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r4-item",
+      "start": 417.5,
+      "end": 430.5,
+      "narration": "欄は、選んだ目標、業務の現状と課題、貢献できることの3つです。一般的な知識を長く書く欄がなく、最初から自分の業務に引き寄せて答える問われ方でした。",
+      "caption": "自分の業務から答える欄",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和4年度の書く欄",
+        "sheetTitle": "令和4年度の書く欄",
+        "rows": [
+          {
+            "label": "選んだ目標",
+            "value": "1行"
+          },
+          {
+            "label": "現状と課題",
+            "value": "8〜10行"
+          },
+          {
+            "label": "貢献できること",
+            "value": "8〜10行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r5-theme",
+      "start": 430.5,
+      "end": 443.0,
+      "narration": "令和5年度は2つから選びます。環境負荷の低減か、情報通信の技術などで現場の生産性を高めるテーマです。デジタル化が、主題の名前に表れた年です。",
+      "caption": "環境か生産性・DXか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和5年度の主題",
+        "sheetTitle": "令和5年度の主題",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "環境負荷低減"
+          },
+          {
+            "label": "選択肢2",
+            "value": "生産性向上とDX"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r5-item",
+      "start": 443.0,
+      "end": 456.2,
+      "narration": "欄は、テーマ番号と表題、現状と課題、業務との関係、貢献できることの4つです。業務との関係の行数は、確かめられていません。当日は用紙で確認する欄です。",
+      "caption": "現状から貢献へ進む4欄",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和5年度の書く欄",
+        "sheetTitle": "令和5年度の書く欄",
+        "rows": [
+          {
+            "label": "番号と表題",
+            "value": "1〜2行"
+          },
+          {
+            "label": "現状と課題",
+            "value": "5〜10行"
+          },
+          {
+            "label": "業務との関係",
+            "value": "行数は未確認"
+          },
+          {
+            "label": "貢献できること",
+            "value": "7〜14行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r6-theme",
+      "start": 456.2,
+      "end": 471.5,
+      "narration": "令和6年度は、気候変動に対応したコンクリートの品質確保か、コンクリート分野を魅力的にする技術的な方策です。気候変動への対応と分野の魅力が、主題の名前として前面に出た年です。",
+      "caption": "気候変動か分野の魅力か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和6年度の主題",
+        "sheetTitle": "令和6年度の主題",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "気候変動と品質確保"
+          },
+          {
+            "label": "選択肢2",
+            "value": "分野を魅力的にする"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r6-item",
+      "start": 471.5,
+      "end": 484.7,
+      "narration": "欄にも特徴があります。現状とその原因を書き、次に業務の現状と課題、最後に課題を解くために講じる行動や活動。原因まで問い、行動の欄を大きく取る形です。",
+      "caption": "原因と行動まで問う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和6年度の書く欄",
+        "sheetTitle": "令和6年度の書く欄",
+        "rows": [
+          {
+            "label": "番号と表題",
+            "value": "1〜2行"
+          },
+          {
+            "label": "現状と原因",
+            "value": "7〜10行"
+          },
+          {
+            "label": "業務の課題",
+            "value": "7〜10行"
+          },
+          {
+            "label": "行動・活動",
+            "value": "10〜14行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "q-r6",
+      "start": 484.7,
+      "end": 496.8,
+      "narration": "ここで問いです。令和6年度は、国内の現状を書くとき、何をあわせて述べる欄だったでしょうか。",
+      "caption": "問い：現状とあわせて何を",
+      "visual": {
+        "kind": "points",
+        "heading": "ここで問題です",
+        "items": [
+          "令和6年度の問い",
+          "現状の次に何を書く？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "a-r6",
+      "start": 496.8,
+      "end": 506.3,
+      "narration": "答えは、その原因です。現状を並べて終わらず、なぜそうなっているかを示してから、自分の業務の課題へ進みます。",
+      "caption": "答え：現状の原因",
+      "visual": {
+        "kind": "points",
+        "heading": "答えは原因",
+        "items": [
+          "現状とその原因",
+          "次に業務の課題",
+          "最後に行動"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r7-theme",
+      "start": 506.3,
+      "end": 517.7,
+      "narration": "令和7年度は、環境負荷の低減か、建設分野の働き手が減る中で品質を高めるテーマです。担い手の問題が、品質と結びつけて問われました。",
+      "caption": "環境か、働き手減と品質か",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和7年度の主題",
+        "sheetTitle": "令和7年度の主題",
+        "rows": [
+          {
+            "label": "選択肢1",
+            "value": "環境負荷の低減"
+          },
+          {
+            "label": "選択肢2",
+            "value": "労働人口減と品質向上"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "r7-item",
+      "start": 517.7,
+      "end": 533.8,
+      "narration": "欄は3つです。表題、過去か現在の業務での具体的な技術的取り組みが15から20行、主任技士として今後なすべき対策が10から15行。背景を書く専用の欄は、確認できる項目名にはありません。",
+      "caption": "業務の取組みが中心の3欄",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和7年度の書く欄",
+        "sheetTitle": "令和7年度の書く欄",
+        "rows": [
+          {
+            "label": "表題",
+            "value": "1行"
+          },
+          {
+            "label": "技術的な取組み",
+            "value": "15〜20行"
+          },
+          {
+            "label": "今後の技術的対策",
+            "value": "10〜15行"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "method",
+      "start": 533.8,
+      "end": 548.9,
+      "narration": "ここからは、続けて出る論点を数えます。話題を5つに分け、固定の主題でも選択肢の一つでも、その年に出たら1年と数えます。経験を書く問いは除きます。分類は当サイトの整理です。",
+      "caption": "選択肢に出た年も1年と数える",
+      "visual": {
+        "kind": "points",
+        "heading": "数え方の約束",
+        "items": [
+          "話題を5つに分類",
+          "選択肢の年も数える",
+          "分類は当サイトの整理"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "count",
+      "start": 548.9,
+      "end": 562.2,
+      "narration": "結果です。多いのは、環境負荷の低減が9つの年度、生産性が6つ、耐久性と維持管理が5つです。この数には、出典が1つだけの令和元年度の情報も含んでいます。",
+      "caption": "環境9・生産性6・耐久性5年度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "多かった3系統",
+        "sheetTitle": "多かった3系統",
+        "rows": [
+          {
+            "label": "環境負荷低減",
+            "value": "9年度",
+            "state": "focus"
+          },
+          {
+            "label": "生産性・DX",
+            "value": "6年度"
+          },
+          {
+            "label": "耐久性・維持管理",
+            "value": "5年度"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "count2",
+      "start": 562.2,
+      "end": 574.3,
+      "narration": "残る2系統は、担い手不足が3つの年度、気候変動や自然災害と品質が2つの年度です。数は少なめでも、後ほど見るように直近の年度で出ています。",
+      "caption": "担い手3年度・気候2年度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "続く2系統",
+        "sheetTitle": "続く2系統",
+        "rows": [
+          {
+            "label": "担い手不足",
+            "value": "3年度"
+          },
+          {
+            "label": "気候変動と品質",
+            "value": "2年度"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "env",
+      "start": 574.3,
+      "end": 592.9,
+      "narration": "環境負荷の低減は、平成27、29、30年度と、令和元、2、3、4、5、7年度です。平成の持続可能な社会という言い方も同じ系統に入れました。令和4年度は、SDGsの目標の例に含まれるので数えています。",
+      "speech": "環境負荷の低減は、平成27、29、30年度と、令和元、2、3、4、5、7年度です。平成の持続可能な社会という言い方も同じ系統に入れました。令和4年度は、エス・ディー・ジーズの目標の例に含まれるので数えています。",
+      "caption": "持続可能な社会も同じ系統",
+      "visual": {
+        "kind": "sheet",
+        "heading": "環境負荷低減の年度",
+        "sheetTitle": "環境負荷低減の年度",
+        "rows": [
+          {
+            "label": "平成",
+            "value": "27・29・30"
+          },
+          {
+            "label": "令和",
+            "value": "元・2・3・4・5・7",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "prod",
+      "start": 592.9,
+      "end": 614.2,
+      "narration": "生産性の系統は、平成28年度の技術の進歩、29年度の情報技術から、令和元、2、4、5年度へ続きます。令和4年度は、目標の例の働きがいと経済成長を、この系統に対応させました。言い方は、技術の進歩からデジタル化へと具体的になりました。",
+      "speech": "生産性の系統は、平成28年度の技術の進歩、29年度の情報技術から、令和元、2、4、5年度へ続きます。令和4年度は、目標の例の働きがいと経済成長を、この系統に対応させました。言い方は、技術の進歩からディー・エックスへと具体的になりました。",
+      "caption": "技術の進歩からDXへ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "生産性・DXの年度",
+        "sheetTitle": "生産性・DXの年度",
+        "rows": [
+          {
+            "label": "平成",
+            "value": "28・29"
+          },
+          {
+            "label": "令和",
+            "value": "元・2・4・5"
+          },
+          {
+            "label": "注意",
+            "value": "元年度は1出典"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "dura",
+      "start": 614.2,
+      "end": 635.2,
+      "narration": "耐久性と維持管理は、平成26、30年度と、令和元、2、4年度です。令和4年度は、目標の例のつくる責任つかう責任を対応させています。主題の名前としては、令和5年度から7年度の一覧には出ていません。だからといって、次も出ないとは言えません。",
+      "caption": "令和5〜7年度の主題にはない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "耐久性・維持管理の年度",
+        "sheetTitle": "耐久性・維持管理の年度",
+        "rows": [
+          {
+            "label": "平成",
+            "value": "26・30"
+          },
+          {
+            "label": "令和",
+            "value": "元・2・4"
+          },
+          {
+            "label": "注意",
+            "value": "元年度は1出典"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "new",
+      "start": 635.2,
+      "end": 648.5,
+      "narration": "担い手不足は平成29年度の少子高齢化が先にあり、令和6年度と7年度に続けて出ました。気候の話題は、平成29年度の自然災害と、令和6年度の品質確保です。",
+      "caption": "担い手不足は直近2年で連続",
+      "visual": {
+        "kind": "sheet",
+        "heading": "後から目立つ話題",
+        "sheetTitle": "後から目立つ話題",
+        "rows": [
+          {
+            "label": "担い手不足",
+            "value": "平29・令6・令7"
+          },
+          {
+            "label": "気候と品質",
+            "value": "平29・令6"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "not-forecast",
+      "start": 648.5,
+      "end": 662.9,
+      "narration": "年数が多い話題が、次も出るとは限りません。優先順位を決める手がかりにして、1つに絞らず、複数の系統を用意してください。選択式の年が多くても、固定の年もありました。",
+      "caption": "1つに絞って準備しない",
+      "visual": {
+        "kind": "points",
+        "heading": "数字の読み方",
+        "items": [
+          "多い順は予想でない",
+          "直近の並びも見る",
+          "複数の系統を準備"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "q-env",
+      "start": 662.9,
+      "end": 677.1,
+      "narration": "ここで問いです。令和2年度から7年度のうち、環境負荷の低減が、主題や目標の例に入っていないのはどの年度でしょうか。",
+      "caption": "問い：環境がない令和の年は",
+      "visual": {
+        "kind": "points",
+        "heading": "ここで問題です",
+        "items": [
+          "令和の6年度で",
+          "環境が主題の例に",
+          "ないのはどの年？"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "a-env",
+      "start": 677.1,
+      "end": 689.4,
+      "narration": "答えは令和6年度です。この年の主題は、気候変動に対応した品質確保と、分野の魅力でした。残る5つの年度には、環境負荷の低減が含まれています。",
+      "caption": "答え：令和6年度",
+      "visual": {
+        "kind": "points",
+        "heading": "答えは令和6年度",
+        "items": [
+          "気候変動と品質",
+          "分野の魅力",
+          "残り5年度には入る"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "shift",
+      "start": 689.4,
+      "end": 705.2,
+      "narration": "問われ方を大きく並べると、平成24年度は経験を直接聞き、25年度からは経験と話題を分け、令和2年度からは1題の中で結びつける形です。経験を聞くこと自体は、形を変えて残っています。",
+      "caption": "経験を問う姿勢は残っている",
+      "visual": {
+        "kind": "sheet",
+        "heading": "問いの重心の移り方",
+        "sheetTitle": "問いの重心の移り方",
+        "rows": [
+          {
+            "label": "平成24〜",
+            "value": "経験を直接問う"
+          },
+          {
+            "label": "平成25〜",
+            "value": "経験と話題を分ける"
+          },
+          {
+            "label": "令和2〜",
+            "value": "1題で結びつける",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "words",
+      "start": 705.2,
+      "end": 720.6,
+      "narration": "最後の欄の名前も変わりました。今後の展望、貢献できること、講じるべき行動や活動、今後なすべき技術的対策。新しい年度ほど、自分が何をするかを具体的に求める言い方が目につきます。",
+      "caption": "展望から具体的な対策へ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "欄の名前の変化",
+        "sheetTitle": "欄の名前の変化",
+        "rows": [
+          {
+            "label": "令和2・3",
+            "value": "展望"
+          },
+          {
+            "label": "令和4・5",
+            "value": "貢献できること"
+          },
+          {
+            "label": "令和6",
+            "value": "行動・活動"
+          },
+          {
+            "label": "令和7",
+            "value": "今後の技術的対策",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "four",
+      "start": 720.6,
+      "end": 733.4,
+      "narration": "項目名が変わっても、準備は4つに置き換えられます。表題、現状と課題、業務との関係、今後の対策です。これは公式の区分ではなく、当サイトの整理です。",
+      "caption": "準備は4項目に置き換える",
+      "visual": {
+        "kind": "sheet",
+        "heading": "4つに置き換える整理",
+        "sheetTitle": "4つに置き換える整理",
+        "rows": [
+          {
+            "label": "1",
+            "value": "表題"
+          },
+          {
+            "label": "2",
+            "value": "現状と課題"
+          },
+          {
+            "label": "3",
+            "value": "業務との関係"
+          },
+          {
+            "label": "4",
+            "value": "今後の対策"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "paper",
+      "start": 733.4,
+      "end": 746.2,
+      "narration": "本番では、用意した順に書き出さず、まず解答用紙の項目名と行数を確かめます。そのうえで、各欄が4つのどれに当たるかを決めてから書き始めてください。",
+      "caption": "項目名と行数を先に見る",
+      "visual": {
+        "kind": "points",
+        "heading": "本番で最初にすること",
+        "items": [
+          "項目名を読む",
+          "行数を確かめる",
+          "4つのどれか決める"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "five",
+      "start": 746.2,
+      "end": 759.0,
+      "narration": "履歴は準備の単位に使えます。環境負荷の低減、耐久性と維持管理、生産性とデジタル化、気候変動と品質、担い手不足と品質。この5つの系統で整理します。",
+      "caption": "5つの系統で整理する",
+      "visual": {
+        "kind": "points",
+        "heading": "5つの系統を用意",
+        "items": [
+          "環境と耐久性",
+          "生産性とDX",
+          "気候・担い手と品質"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "facts",
+      "start": 759.0,
+      "end": 774.4,
+      "narration": "系統ごとに、自分の業務の事実を1つずつ決めておきます。何を判断し、何で確かめ、どんな課題が残ったか。経験がない成果を作ったり、他の人の答案を自分の話にしたりしないでください。",
+      "caption": "自分の事実を系統ごとに",
+      "visual": {
+        "kind": "points",
+        "heading": "業務の事実を1つずつ",
+        "items": [
+          "何を判断したか",
+          "何で確かめたか",
+          "何が残ったか"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "background",
+      "start": 774.4,
+      "end": 788.1,
+      "narration": "背景は、現状と原因を一文にまとめます。数字や方針を使うなら、公表資料などの一次情報で確かめてください。対策は、自分の立場でできることを2、3点用意します。",
+      "caption": "背景は短く、対策は自分の範囲",
+      "visual": {
+        "kind": "points",
+        "heading": "背景と対策の骨子",
+        "items": [
+          "現状と原因を一文",
+          "一次情報で数字確認",
+          "今後の対策を2〜3点"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "old",
+      "start": 788.1,
+      "end": 800.7,
+      "narration": "2題の時代の問いを練習に使うなら、600字を2本書くより、話題と経験を約1,000字の1本に組み直してみてください。今の形式の練習になります。",
+      "caption": "旧2題は1本に組み直す",
+      "visual": {
+        "kind": "points",
+        "heading": "古い年度の使い方",
+        "items": [
+          "話題を5系統へ",
+          "1,000字に組み直す",
+          "問題文は探さない"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "recap1",
+      "start": 800.7,
+      "end": 812.5,
+      "narration": "まとめます。平成25年度に2題となり、令和2年度に1題へ戻りました。令和元年度の内容は、出典が1つだけである点も忘れないでください。",
+      "caption": "平成25年度と令和2年度が節目",
+      "visual": {
+        "kind": "points",
+        "heading": "形式の変わり目",
+        "items": [
+          "平成25年度に2題",
+          "令和2年度に1題",
+          "元年度は1出典"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "recap2",
+      "start": 812.5,
+      "end": 826.0,
+      "narration": "論点は、環境負荷の低減が中心で、生産性と耐久性が続きます。直近では担い手不足や気候変動の切り口が加わりました。次の出題は、この一覧だけでは分かりません。",
+      "caption": "環境を軸に複数の系統を",
+      "visual": {
+        "kind": "points",
+        "heading": "続けて出る論点",
+        "items": [
+          "環境負荷低減",
+          "生産性と耐久性",
+          "担い手と気候"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "next",
+      "start": 826.0,
+      "end": 838.3,
+      "narration": "次にやることは1つです。紙に5つの系統を書き、それぞれの横に、自分の業務の事実を1行で添えてください。空いた欄が、これから準備する所です。",
+      "caption": "5系統に事実を1行ずつ",
+      "visual": {
+        "kind": "points",
+        "heading": "次にやること",
+        "items": [
+          "5系統を紙に書く",
+          "業務の事実を添える",
+          "空欄の系統を確認"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 838.3,
+      "end": 849.6,
+      "narration": "年度別の一覧と確かさの目安は、概要欄の解説記事にまとめています。新しい年度の出題を加えたときは、記事の一覧で確かめてください。",
+      "caption": "一覧は概要欄の解説記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "一覧は概要欄から",
+        "items": [
+          "年度別テーマの表",
+          "確かさの表示つき",
+          "書き方も解説"
+        ]
+      },
+      "sourceRef": "content/site/concrete-chief-engineer/guide-essay/article.mdx"
+    }
+  ]
+}

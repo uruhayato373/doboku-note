@@ -6499,6 +6499,7 @@
     {
       "id": "y27-owner-seiseki-hyoutei-1",
       "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-seiseki-hyoutei/youtube.longform",
       "title": "工事成績評定は65点から何で動くか",
       "action": "new",
       "slot": "owner-seiseki-hyoutei-2027",
@@ -6512,20 +6513,23 @@
       "action": "new",
       "slot": "pc-kanban-hissu-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform"
     },
     {
       "id": "y27-cm-kanban-kijutsu-1",
       "exam": "pe-comprehensive-management",
-      "title": "総監 記述式 20年分のテーマはどう変わったか",
+      "title": "技術士 総監 記述式｜テーマはどう変わったか【平成21〜令和8年度】",
       "action": "new",
       "slot": "cm-kanban-kijutsu-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "pe-comprehensive-management/cem-kijutsu-20nen/youtube.longform"
     },
     {
       "id": "y27-pc-mindset-hissu-1",
       "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-hissu1-kosshi-jitsuen/youtube.longform",
       "title": "必須科目Ⅰを1問、問題文から骨子まで考える",
       "action": "new",
       "slot": "pc-mindset-hissu-2027",
@@ -6548,11 +6552,13 @@
       "action": "new",
       "slot": "cc-kanban-essay-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform"
     },
     {
       "id": "y27-pc-mindset-kojutsu-1",
       "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform",
       "title": "技術士 口頭試験の20分を最初から最後まで",
       "action": "new",
       "slot": "pc-mindset-kojutsu-2027",

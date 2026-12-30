@@ -1902,6 +1902,13 @@
       }
     },
     {
+      "id": "pe-construction/pe-hissu1-kosshi-jitsuen/youtube.longform",
+      "work": "pe-hissu1-kosshi-jitsuen",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "pe-construction/pe-hissu1-risk-kakunin/youtube.longform",
       "work": "pe-hissu1-risk-kakunin",
       "account": "youtube:main",
@@ -2204,6 +2211,13 @@
       }
     },
     {
+      "id": "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform",
+      "work": "pe-hissu1-zenmon-ichiran",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
+    },
+    {
       "id": "pe-construction/pe-ii1-kakikata/youtube.longform",
       "work": "pe-ii1-kakikata",
       "account": "youtube:main",
@@ -2437,6 +2451,13 @@
         "status": "set",
         "setAt": "2026-11-20T13:01:15.114Z"
       }
+    },
+    {
+      "id": "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform",
+      "work": "pe-kojutsu-20pun-jitsuen",
+      "account": "youtube:main",
+      "format": "longform",
+      "status": "qa_passed"
     },
     {
       "id": "pe-construction/pe-kojutsu-fukabori/youtube.longform",

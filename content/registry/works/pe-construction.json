@@ -165,6 +165,18 @@
       }
     },
     {
+      "id": "pe-hissu1-kosshi-jitsuen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-hissu1-kosshi-jitsuen",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "7cfc0b71c330283dd8afb9b349372e11057a83612e4c10492173e2728322df95"
+      }
+    },
+    {
       "id": "pe-hissu1-risk-kakunin",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-construction/pe-hissu1-risk-kakunin",
@@ -186,6 +198,18 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "0fd51947a391b7406a9e231587f753207d028771d9612859b79d56146a06b145"
+      }
+    },
+    {
+      "id": "pe-hissu1-zenmon-ichiran",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-hissu1-zenmon-ichiran",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "6f17dbcfe34dc89296ad3a5b645507e9a99c39b7adbd2a79df01d9a3f220ef73"
       }
     },
     {
@@ -222,6 +246,18 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "9cb2586910fcfbe599bfc311071639f260f94bdd9207053c777443ee9c64c4bb"
+      }
+    },
+    {
+      "id": "pe-kojutsu-20pun-jitsuen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-kojutsu-20pun-jitsuen",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "89520aa0fdd41bb694f5cfab6283d824cd1bf962049c0285d29c38f3bc584a21"
       }
     },
     {

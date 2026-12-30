@@ -22,6 +22,18 @@
       "legacyKey": "103-cem-existing-figure-diagrams"
     },
     {
+      "id": "cem-kijutsu-20nen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cem-kijutsu-20nen",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "08c9553f37c8ff08dffa638c26dd05780e100cd21d256a687f24cae56d11578c"
+      }
+    },
+    {
       "id": "cem-restart",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/132-cem-restart-2027",

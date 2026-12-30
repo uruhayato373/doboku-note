@@ -550,6 +550,18 @@
       }
     },
     {
+      "id": "owner-seiseki-hyoutei",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/owner-seiseki-hyoutei",
+      "qa": {
+        "avg": 2.5,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "73bc966c495bf7b14f52c4666bf78e80f1b47320bd3e6327dc2aa4ad26ff42d6"
+      }
+    },
+    {
       "id": "owner-sekisan-nagare",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/owner-sekisan-nagare",
