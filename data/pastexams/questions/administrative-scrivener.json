@@ -4,6 +4,1445 @@
   "quizExam": "administrative-scrivener",
   "questions": [
     {
+      "id": "r01-01",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題1",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": null,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "no-source",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "試験センターが非掲載とした問題。設問を補作しない。"
+      }
+    },
+    {
+      "id": "r01-02",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題2",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 2,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-03",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題3",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 3,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-04",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題4",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 4,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-05",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題5",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 5,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-06",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題6",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 6,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-07",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題7",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 7,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-08",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題8",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 8,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-09",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題9",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 9,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-10",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題10",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 10,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-11",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題11",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 11,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-12",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題12",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 12,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-13",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題13",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 13,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-14",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題14",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 14,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-15",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題15",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 15,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-16",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題16",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 15,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-17",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題17",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 16,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-18",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題18",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 16,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-19",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題19",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 17,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-20",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題20",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": null,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "no-source",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "試験センターが非掲載とした問題。設問を補作しない。"
+      }
+    },
+    {
+      "id": "r01-21",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題21",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 18,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-22",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題22",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 19,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-23",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題23",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 19,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-24",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題24",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 20,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-25",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題25",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 21,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-26",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題26",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 22,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-27",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題27",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 23,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-28",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題28",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 24,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "全員正解"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-29",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題29",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 25,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-30",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題30",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 26,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-31",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題31",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 27,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-32",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題32",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 28,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-33",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題33",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 29,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-34",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題34",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 30,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-35",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題35",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 31,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-36",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題36",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 32,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-37",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題37",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 33,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-38",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題38",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 33,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-39",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題39",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 34,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-40",
+      "article": "administrative-scrivener/primary-r01-houreitou",
+      "no": "問題40",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 35,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-47",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題47",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 41,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-48",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題48",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 42,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-49",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題49",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 43,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-50",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題50",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 44,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-51",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題51",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 45,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-52",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題52",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 45,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-53",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題53",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 46,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          4
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-54",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題54",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 47,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          5
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-55",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題55",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 48,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-56",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題56",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 49,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-57",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題57",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 49,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          1
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。空白・字体を正規化して問題文と選択肢を照合。"
+      }
+    },
+    {
+      "id": "r01-58",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題58",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": null,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "no-source",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "試験センターが非掲載とした問題。設問を補作しない。"
+      }
+    },
+    {
+      "id": "r01-59",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題59",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": null,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          3
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "no-source",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "試験センターが非掲載とした問題。設問を補作しない。"
+      }
+    },
+    {
+      "id": "r01-60",
+      "article": "administrative-scrivener/primary-r01-kiso",
+      "no": "問題60",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": null,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "official",
+        "official": [
+          2
+        ],
+        "checkedAt": "2026-12-31",
+        "by": "agent"
+      },
+      "transcription": {
+        "status": "no-source",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "試験センターが非掲載とした問題。設問を補作しない。"
+      }
+    },
+    {
+      "id": "r01-41",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題41",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 36,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公式の4欄と一致（ア〜エ順 9,10,11,20）。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-42",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題42",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 37,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公式の4欄と一致（ア〜エ順 6,12,1,19）。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-43",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題43",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 38,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公式の4欄と一致（ア〜エ順 14,4,12,18）。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-44",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題44",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 39,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公表の正解例1件と一致。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-45",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題45",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 40,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公表の正解例1件と一致。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
+      "id": "r01-46",
+      "article": "administrative-scrivener/primary-r01-tashi-kijutsu",
+      "no": "問題46",
+      "source": {
+        "question": "R01/R01_試験問題.pdf",
+        "page": 40,
+        "answer": "R01/R01_試験問題の正解.pdf"
+      },
+      "answer": {
+        "status": "unchecked",
+        "official": null,
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "公表の正解例1件と一致。番号配列は択一の正答用のため空欄。"
+      },
+      "transcription": {
+        "status": "verified",
+        "checkedAt": "2026-12-31",
+        "by": "agent",
+        "note": "問題PDFの冒頭から数えたページ。原典と空欄・下線・表組み等の表示差を照合。"
+      }
+    },
+    {
       "id": "r02-01",
       "article": "administrative-scrivener/primary-r02-houreitou",
       "no": "問題1",

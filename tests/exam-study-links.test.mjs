@@ -159,3 +159,34 @@ test('行政書士の令和2年度3記事に全60問が順番どおり並び、�
     });
   }
 });
+
+test('行政書士の令和元年度3記事に全60問が順番どおり並び、公表55問にだけ解説がある', () => {
+  const category = 'administrative-scrivener';
+  const prefix = category + '-primary-';
+  const plan = [
+    { exam: 'r01-houreitou', from: 1, to: 40 },
+    { exam: 'r01-tashi-kijutsu', from: 41, to: 46 },
+    { exam: 'r01-kiso', from: 47, to: 60 },
+  ];
+  const noDetails = new Set([1, 20, 58, 59, 60]);
+  const targets = new Set(plan.map(p => prefix + p.exam));
+  const docs = collectPublishedDocs(REPO_ROOT).docs.filter(
+    d => d.data.category === category && d.data.group === 'primary' && targets.has(d.slug)
+  );
+  for (const { exam, from, to } of plan) {
+    const matched = docs.filter(d => d.slug === prefix + exam);
+    assert.equal(matched.length, 1, exam + ' の公開記事数');
+    const md = readFileSync(matched[0].filePath, 'utf8');
+    const sections = md.split(/^## 問題/m).slice(1);
+    const numbers = sections.map(s => Number(s.match(/^\d+/)?.[0]));
+    const expected = Array.from({ length: to - from + 1 }, (_, i) => from + i);
+    assert.deepEqual(numbers, expected, exam + ' の問の順番・欠番・重複');
+    sections.forEach((s, i) => {
+      assert.equal(
+        s.includes('<details>'),
+        !noDetails.has(numbers[i]),
+        exam + ' 問' + numbers[i] + ' の解説有無'
+      );
+    });
+  }
+});
