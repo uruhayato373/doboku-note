@@ -964,6 +964,18 @@
       "warningsByCode": {
         "jsonld_recommended_missing": 427
       }
+    },
+    {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-30T23:08:09.209Z",
+      "sitemapUrls": 2791,
+      "checked": 2791,
+      "errors": 0,
+      "warnings": 427,
+      "errorsByCode": {},
+      "warningsByCode": {
+        "jsonld_recommended_missing": 427
+      }
     }
   ]
 }
