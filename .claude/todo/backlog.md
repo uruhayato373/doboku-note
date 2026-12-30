@@ -1323,7 +1323,7 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 ### [DN-0756] R2画像の更新後も同じURLのCDNキャッシュが旧版を返す
-タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-10-16] [待ち:承認] [再開:運営者が計測用トークンの削除を承認したとき（確認 2027-01-15）]
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-10-16] [待ち:承認] [再開:運営者が Perplexity 向けの 403 を許可するか決め、上書きのある次の r2-sync の照合が一致したとき（確認 2027-01-15）]
 
 **起点**: DN-0754の本番反映後、R2 Sync Imagesは成功したが、変更画像140点の通常URLを照合すると22点が旧SVGのままだった。CDNはHIT・max-age=14400、キャッシュバスター付きでは22点すべてが確定版のSHA-256と一致した。現行Wrangler OAuthはCache Purge権限がなく、purge_cacheは401/10000。DN-0754分は22点に内容ハッシュ付きファイル名を採用して解消済み。29記事・140画像の本番照合で不一致0を確認した。
 
@@ -1333,7 +1333,7 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **済み（2026-10-20・PR #1134）**: r2-sync が上書き分を URL で purge してから通常 URL を SHA-256 で照合する（`scripts/storage/purge-r2-changed.mjs`。旧版は exit 1・取れない URL は exit 2）。
 
-**残り**: 計測用トークン（Secret `CLOUDFLARE_ANALYTICS_API_TOKEN` と Cloudflare の `doboku-note-analytics-read`）を承認後に削除し、計測の run が成功することと、上書きのある次の r2-sync で照合が一致 N/N になることを確かめて閉じる。専用の purge トークンは作らない。
+**残り**: 上書きのある次の r2-sync で照合が一致 N/N になることと、下の DN-1471 の判断。鍵の整理は 2026-12-31 に終わった。
 
 **統合**　DN-1412　CLOUDFLARE_API_TOKEN の期限と権限は 2026-12-31 に確認済み（ci-cd-security-hardening.md・期限の延長は DN-1572）。R2 の読み取り専用キーは、鍵を増やさない判断で作らない
 
@@ -1346,6 +1346,8 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 **観測（2026-12-30）**　2026-12-30 の棚卸し: 専用トークンは作らなくてよい。CLOUDFLARE_CACHE_PURGE_TOKEN が空なら purge-r2-changed は反映用の CLOUDFLARE_API_TOKEN を使うので、そのトークンに doboku-note.com のキャッシュ パージ権限を足せば済む（値は変わらず GitHub の再登録も不要）。GitHub の Cloudflare 系の鍵は全部使用中で余りなし。未確認は Cloudflare 側のトークン一覧・反映用トークンの権限と期限。運営者が権限を足したら r2-sync で確かめ、ci-cd-security-hardening.md に鍵ごとの用途・権限・期限を書く（同じ文書の AWS 系4件は削除済みなので表も直す）
 
 **観測（2026-12-31）**　2026-12-31 運営者の判断で鍵は増やさず1本にまとめる。反映用（CLOUDFLARE_API_TOKEN＝shy-violet-f749）に Cache Purge と計測用と同じ読み取り権限を足した。書き戻しなしの確認用 run 52858709926 で、反映用だけを渡して解析 7/7 日・設定の監査はドリフトなし・画像1件の purge 1/1 と照合一致を確認
+
+**観測（2026-12-31）**　2026-12-31 運営者の承認で、GitHub の CLOUDFLARE_ANALYTICS_API_TOKEN を外し、run 52859806332（解析と設定の監査）の成功を見てから、Cloudflare のプロフィール側の doboku-note-analytics-read と doboku-note を削除した。Mac の R2 の鍵がアカウント側の doboku-note（6/5 作成）であることは識別子で確認
 
 
 

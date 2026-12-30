@@ -26304,6 +26304,38 @@
         "待ち": "承認",
         "再開": "運営者が計測用トークンの削除を承認したとき（確認 2027-01-15）"
       }
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-31",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 運営者の承認で、GitHub の CLOUDFLARE_ANALYTICS_API_TOKEN を外し、run 52859806332（解析と設定の監査）の成功を見てから、Cloudflare のプロフィール側の doboku-note-analytics-read と doboku-note を削除した。Mac の R2 の鍵がアカウント側の doboku-note（6/5 作成）であることは識別子で確認",
+      "verification": null,
+      "commit": "a4bd9c3b45e8"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-31",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "鍵の整理は終わり、残りは統合した DN-1471 の判断と次の r2-sync の照合",
+      "verification": null,
+      "commit": "a4bd9c3b45e8",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が Perplexity 向けの 403 を許可するか決め、上書きのある次の r2-sync の照合が一致したとき（確認 2027-01-15）"
+      }
     }
   ]
 }

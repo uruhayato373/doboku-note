@@ -57,11 +57,11 @@ gh api -X PUT repos/uruhayato373/doboku-note/branches/main/protection \
 鍵は増やさず、`CLOUDFLARE_API_TOKEN` の 1 本へまとめる（2026-12-31 運営者の判断・DN-0756）。
 
 - **`CLOUDFLARE_API_TOKEN`** ＝ アカウントの API トークン `shy-violet-f749`（プロフィール側の一覧には出ない）。**期限は 2027-05-07 08:59 JST**。切れると本番反映・計測・画像の控えの削除がまとめて止まる。権限はアカウント全体の Pages Write・Account Settings Read・Account Analytics Read と、`doboku-note.com` だけの Cache Purge・Zone / Zone Settings / Analytics / Cache Settings / Zone WAF / Bot Management / Dynamic URL Redirects / Response Compression の Read
-- **`CLOUDFLARE_ANALYTICS_API_TOKEN`** ＝ プロフィール側の `doboku-note-analytics-read`（読み取り専用・期限なし）。上の 1 本だけで解析・設定の監査・控えの削除が通ることを確かめたので、削除してよい。計測のスクリプトは、無ければ `CLOUDFLARE_API_TOKEN` を使う
-- **`CLOUDFLARE_R2_ACCESS_KEY_ID`／`SECRET`** ＝ S3 方式の別の鍵で、API トークンへはまとめられない。R2 の鍵は一覧の「最終使用」が使っていても「—」のままなので、未使用と判断して消さない
+- `CLOUDFLARE_ANALYTICS_API_TOKEN`（計測専用）は 2026-12-31 に廃止し、Cloudflare 側のトークンも消した。計測のスクリプトは `CLOUDFLARE_API_TOKEN` を使う
+- **`CLOUDFLARE_R2_ACCESS_KEY_ID`／`SECRET`** ＝ アカウントの API トークン `doboku-note`（2026-06-05 作成）から出した S3 方式の鍵で、上の 1 本へはまとめられない。R2 の鍵は一覧の「最終使用」が使っていても「—」のままなので、未使用と判断して消さない
 - `CLOUDFLARE_CACHE_PURGE_TOKEN` と `CLOUDFLARE_R2_AUDIT_*` は作らない（workflow の式は、無ければ上の鍵を使う）
 
-どの Secret がどのトークンかは、トークンの作成日時と Secret の登録日時、最終使用と run の時刻を突き合わせて決める。名前では決めない（プロフィール側の `doboku-note` は 2026-03-19 が最後で、反映には使われていない）。
+どの Secret がどのトークンかは、トークンの作成日時と Secret の登録日時、最終使用と run の時刻を突き合わせて決める。名前では決めない（同じ名前のトークンがアカウント側に 2 本ある。R2 の鍵は Access Key ID とトークン ID が同じなので、それで見分ける）。
 
 ## 外部サービスへの書き込みは CI で行わない（2026-10-24 DN-0817）
 
