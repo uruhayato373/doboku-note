@@ -25520,6 +25520,224 @@
       "note": "2026-12-30 訂正と原因の修正: 前の版へ戻ったのは176本でなく170本（6本は同じフォルダの隣の記事の PDF が変わっただけ）。制度の誤りを含む旧版に戻ったのは河川砂防 R08予想 II-2、都市計画 R03 II-1、都市計画 R08予想 II-1・II-2 の4本。note-sync-routine が計画の前に控えと違う PDF をよけ、note-update-body と note-attach-file が控えと違う版を貼る前に止まるようにした（同期用の作業コピーには旧版が241件）。直したあとの計画は反映待ち233本＝戻った170本と残り63本で、すべて Drive から取り寄せて貼る",
       "verification": null,
       "commit": "b2c28f1122d6"
+    },
+    {
+      "id": "DN-1564",
+      "at": "2026-12-30",
+      "task": "基準書の章の本文に残る印刷用の文字と長音の化けを取り除く",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "番号だけの行のうち図表の外の75行を原本画像と照合し、頁番号は東北 参考資料 37-3 の1行だけ（除去済み）。残りは様式の行番号・グラフの目盛り・分数の分子・規格値で原本どおり。国交省 共通 3-2 の長音も直した。check-standards-data・check-standards-library・章の検査が合格、テスト387件合格",
+      "commit": "accacec45cd1",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-print-artifacts.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1555",
+      "at": "2026-12-30",
+      "task": "土曜の note 売上の収集が、題名が台帳に無いために失敗する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "題名の規則は実装済み。収集はエージェントから動かせないため、土曜の収集の結果だけを待つ",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1/2 の土曜の収集で note-sales が通り、12月の売上が sales.json に入ったとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-1557",
+      "at": "2026-12-30",
+      "task": "X のブックマーク収集が x.com/i/bookmarks への遷移で失敗する",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "直しは PR 2128 で develop に入っている。残りは実際の収集での確認だけ",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1/2 の土曜の収集で x-bookmarks が通り、bookmarks.json に新しい行が足されたとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-1566",
+      "at": "2026-12-30",
+      "task": "Kindle 未提出 19 冊の表紙を作り、目視して採用する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "3〜4月に出す6冊は採用済み。残り13冊は分冊を続けるかの判断のあとに作る",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "承認",
+        "再開": "DN-1392 で建設部門の分冊を続けると決まったとき（確認 2027-02-01）"
+      }
+    },
+    {
+      "id": "DN-1558",
+      "at": "2026-12-30",
+      "task": "配布PDFの残り155本を12月28〜29日に差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "PR 2166 の修正が develop に入った。同期は毎回 develop の最新に合わせてから1日90回まで貼るので、12/31 から順に進む",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "朝の同期が配布PDFの233本を貼り終えたとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-0441",
+      "at": "2026-12-30",
+      "task": "develop に「build 必須」のルールセットを作り、PR の自動マージが CI を待つようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-29",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に GitHub の API で確認。ルールセットは 0 件で未設定",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がdevelopのルールセットを設定したとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-30",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に Secrets の名前の一覧で確認。CLOUDFLARE_CACHE_PURGE_TOKEN は未登録",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がCache Purge用のトークンをGitHub Secretsへ登録したとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0846",
+      "at": "2026-12-30",
+      "task": "DN-0817 の運営者の後片づけ（Windows のタスク削除・R2 の auth-state/ 削除・自動化の Issue を閉じる・お客さま対応の通知の判断）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-24",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 時点で運営者から完了の連絡が無い。Windows と R2 の実物は未確認",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がWindowsのタスク削除とR2の削除を終えたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-30",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "12/26 の土曜の収集で A8・もしものログイン確認と A8 の検算が通った。残りは MacBook 側の停止と X の CLI",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が MacBook 側の予定タスクと launchd を止めたと分かり、Mac mini に X の CLI を入れたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "Select の判断は 12/22 に決定済み。残りは運営者の KDP の画面での表示確認だけで、期日 12/28 を過ぎている",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が KDP オンラインプレビューアで正誤記号と再出版した4冊の表示を確認したとき（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-1295",
+      "at": "2026-12-30",
+      "task": "X の posted_url 記録の確認と X カード画像の追跡方針を決める",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-11-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "確認日が無かったので付けた。1月の7本は予約済みなので、最初の投稿のあとに記録を見られる",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "承認",
+        "再開": "X の次の実投稿で posted_url が入ったと分かり、運営者が X カード画像の追跡方針を決めたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1558",
+      "at": "2026-12-30",
+      "task": "配布PDFの残り155本を12月28〜29日に差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "同期の不具合で170本が前の版へ戻り、貼り直しが233本に増えた。1日90回の上限で最短 1/2 まで掛かる",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "期日": "2027-01-03",
+        "時期": "2026-12..2027-01"
+      }
     }
   ]
 }
