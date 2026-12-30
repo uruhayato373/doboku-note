@@ -20,7 +20,14 @@
         "variant": "listen",
         "authority": "総監が解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/c1-ichiji-sekou-kanri-soumatome/work/cover-pop.d2c3e2cb.png",
+        "sha256": "d2c3e2cb8e0a25aafd04a6bc6bf68019425d746ed84e7eab246b1bb872879867",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "96ad80ce93513b66f853826d753ea29a04faeb23897b6f5a5bf9298ab8536628"
+      }
     }
   }
 }
