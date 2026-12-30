@@ -73,8 +73,8 @@
       "caption": "試問は実務能力と取組姿勢の4項目",
       "visual": {
         "kind": "sheet",
-        "heading": "公表されている試問事項",
-        "sheetTitle": "公表されている試問事項",
+        "heading": "公表の試問事項と配点",
+        "sheetTitle": "公表の試問事項と配点",
         "rows": [
           {
             "label": "マネジメント、評価",
@@ -267,7 +267,7 @@
         "items": [
           "業務内容の詳細",
           "筆記の答案（覚えている範囲）",
-          "4項目に使える場面のメモ"
+          "書いた業務からの質問に備える"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
@@ -351,7 +351,7 @@
         "items": [
           "担当した内容",
           "提案した理由",
-          "確かめた結果"
+          "次の質問の入口"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
@@ -463,7 +463,7 @@
         "kind": "points",
         "heading": "問い3　残る問題は",
         "items": [
-          "何をどう見ますか",
+          "採らなかった案の影響",
           "考える時間"
         ]
       },
@@ -577,7 +577,7 @@
           },
           {
             "label": "食い違い",
-            "value": "通行と工期の希望"
+            "value": "立場の違う人の意見"
           },
           {
             "label": "行動",
@@ -716,7 +716,7 @@
         "items": [
           "情報を集めた",
           "論点を整理した",
-          "次の行動を決めた"
+          "次に決めることを示した"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
@@ -1037,7 +1037,7 @@
         "items": [
           "職場の困りごと",
           "身につける力",
-          "始める行動"
+          "点検と補修の記録"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
@@ -1054,7 +1054,7 @@
         "items": [
           "質問の意味を確かめる",
           "少し整理させてください",
-          "結論から短く答える"
+          "黙り続けない"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx",
@@ -1219,7 +1219,7 @@
         "items": [
           "業務の事実",
           "判断の理由",
-          "確かめた記録"
+          "文は丸暗記しない"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
@@ -1236,7 +1236,7 @@
         "items": [
           "業務内容を読み直す",
           "4項目に場面を割り当てる",
-          "声に出して答える"
+          "どこからでも話せる"
         ]
       },
       "sourceRef": "content/site/pe-construction/koutou-shiken/article.mdx"
