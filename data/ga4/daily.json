@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-30T01:24:12.567Z",
+  "fetchedAt": "2026-12-30T23:13:22.061Z",
   "days": [
     {
       "date": "2026-09-01",
@@ -4388,8 +4388,8 @@
     },
     {
       "date": "2026-12-29",
-      "fetchedAt": "2026-12-30T01:24:12.567Z",
-      "sessions": 261,
+      "fetchedAt": "2026-12-30T23:13:22.061Z",
+      "sessions": 260,
       "organic": {
         "google": {
           "sessions": 46,
@@ -4415,6 +4415,44 @@
         "note_cta_click": 4,
         "internal_nav_click": 81,
         "qualification_bridge_impression": 19,
+        "qualification_bridge_click": 0
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "fetchedAt": "2026-12-30T23:13:22.061Z",
+      "sessions": 299,
+      "organic": {
+        "google": {
+          "sessions": 33,
+          "answerReveals": 131,
+          "nextNav": 55,
+          "noteClicks": 0
+        },
+        "bing": {
+          "sessions": 56,
+          "answerReveals": 60,
+          "nextNav": 35,
+          "noteClicks": 1
+        },
+        "yahoo": {
+          "sessions": 18,
+          "answerReveals": 8,
+          "nextNav": 20,
+          "noteClicks": 2
+        },
+        "other": {
+          "sessions": 1,
+          "answerReveals": 0,
+          "nextNav": 0,
+          "noteClicks": 0
+        }
+      },
+      "events": {
+        "answer_reveal": 289,
+        "note_cta_click": 4,
+        "internal_nav_click": 176,
+        "qualification_bridge_impression": 38,
         "qualification_bridge_click": 0
       }
     }
