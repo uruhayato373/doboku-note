@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "00-cover": {
+      "promptSha256": "cd8567a90c6318baae2275f323d2cc0b3725e0d9de6424dea638a79977975a7f",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:59:06.516Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "c103b4cc5ddadf99f905eaadc7100e3fb044268a23ef456098ec82afd960988a",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/00-cover.c103b4cc.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "01-bcc": {
+      "promptSha256": "e11c179771dcca931d64fd2dc8096d65aae941a04da244243dc3b28bd0ea27e3",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:59:12.312Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "5a8838035c4a570ffb1eb57b1cc14e7023b804015fb3741d4ee9282d3f38537b",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/01-bcc.5a883803.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "04-kosuu": {
+      "promptSha256": "80e7459a77534e6f9f0d18d9ce644e286764a162ead860177b53604b81cec09f",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:59:46.257Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "7645b0ac1adb20bc92c8d9e2eecccbcb4f64dd9510e9a19a82ae65ed21ca9905",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/04-kosuu.7645b0ac.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "02-fcc": {
+      "promptSha256": "f6093b3cf691a1b221be9ef79323a9a03efdb823ee2c87dc829fd9b20ec08fc0",
+      "attempts": 2,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:08:14.253Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "51c1e7aa92ccaa0f56e134bb696c691635e5ce957cc8b79a6aba4e318d9fd2ee",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/02-fcc.51c1e7aa.png",
+      "reason": "指定の文字が過不足なく正しく、図の構造と部材の数が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "03-hcp": {
+      "promptSha256": "b79640bb8cd0005ee8d4dcb6c2443f3b50de3d8200f944f157c61390f2cd6644",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:00:16.337Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "9a3f0f0276933fc7cddbf3517403603771ddb9f0c7ef67d5b27b9cbf232728eb",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/03-hcp.9a3f0f02.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "05-cta": {
+      "promptSha256": "c756d50b10a5d4b6ecebe8f28659be8120642fb07519f10d80ccb44a4861b9ac",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:00:47.264Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "2da89703376656094550136e145ab14284fdb3473518c5aeee06d30c80073b07",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kesshou--carousel/05-cta.2da89703.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "packId": "owner-seiseki-hyoutei",
+  "exam": "civil-construction-1",
+  "title": "工事成績評定は65点から何で動くか｜考査項目と評定者3人",
+  "audience": "工事を受ける建設会社の若手と、評定を任されたばかりの発注者の職員",
+  "pain": "工事の成績が何で上がり何で下がるのか、評価する側の見方が分からない",
+  "promise": "国の要領に沿って、考査項目と評定者3人の点の付き方を元発注者が順に示す",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.qsr.mlit.go.jp/site_files/file/nyusatu_joho/kohyo_johokoukai/tsusokujiko_koji_gyomu/kbetsu1(1)9_2_seisekihyoutei_unyou.pdf",
+      "title": "請負工事成績評定要領の運用について（国官技第93号・最終改正 平成25年3月25日）"
+    },
+    {
+      "type": "external",
+      "url": "https://www.mlit.go.jp/tec/content/001418536.pdf",
+      "title": "請負工事成績評定要領の運用の一部改正について（令和3年3月31日 国官技第359号）"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/civil-practice/construction-performance-rating/article.mdx",
+    "campaign": "owner-seiseki-hyoutei"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 12,
+    "titleCandidates": [
+      "工事成績評定は65点から何で動くか｜考査項目と評定者3人",
+      "工事成績評定の点はどう付くか｜65点と考査項目の地図",
+      "工事の成績は何で下がるのか｜国の要領で見る評定の仕組み"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "65点と3者の点が動かすもの"
+      },
+      {
+        "at": "0:59",
+        "title": "65点と7つの考査項目",
+        "body": "7項目と9つの区分"
+      },
+      {
+        "at": "2:07",
+        "title": "評定者3人と点の重み",
+        "body": "主任・総括・技術検査官と係数"
+      },
+      {
+        "at": "4:09",
+        "title": "何で上がり、何で下がるか",
+        "body": "段階と点の幅、割合の判定"
+      },
+      {
+        "at": "6:31",
+        "title": "加点だけの3項目",
+        "body": "工事特性・創意工夫・地域への貢献"
+      },
+      {
+        "at": "7:43",
+        "title": "点が下がる場面",
+        "body": "法令遵守の減点と文書指示"
+      },
+      {
+        "at": "8:58",
+        "title": "計算してみる（架空の例）",
+        "body": "架空の点で合計を出す"
+      },
+      {
+        "at": "10:01",
+        "title": "通知と説明、次の入札",
+        "body": "説明請求・総合評価・自治体の違い"
+      },
+      {
+        "at": "11:33",
+        "title": "まとめと次の行動",
+        "body": "版の確認と次の行動"
+      }
+    ],
+    "free": [
+      "7つの考査項目と評定者3人の分担",
+      "係数と法令遵守の減点を使う計算",
+      "通知後の説明請求と入札での使われ方"
+    ],
+    "paid": [],
+    "beforeScript": [
+      "国の要領と運用表の版が変わっていないかを確かめる"
+    ]
+  }
+}

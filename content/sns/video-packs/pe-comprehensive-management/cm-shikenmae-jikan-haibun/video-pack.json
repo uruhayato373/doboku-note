@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "packId": "cm-shikenmae-jikan-haibun",
+  "exam": "pe-comprehensive-management",
+  "title": "総監 記述｜試験前の確認と時間配分",
+  "audience": "総合技術監理部門の記述式を目前にして、時間の割り振りと設問どうしの整合の確かめ方を決めたい受験者",
+  "pain": "直前になっても、210分をどう分け、設問どうしのつながりをいつ確かめるかが決まっていない",
+  "promise": "練習用の時間配分と、骨子の後・1枚ごと・最後の3回で整合を確かめる順番が分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r06-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r07-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r08-secondary/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "essay-complete-pack",
+    "campaign": "cm-shikenmae-jikan-haibun"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "single-topic-zukai",
+    "minutes": 4,
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "答えの骨組みと前提"
+      },
+      {
+        "at": "0:49",
+        "title": "210分の分け方",
+        "body": "内訳と時計の例"
+      },
+      {
+        "at": "1:33",
+        "title": "指定の一覧と枚数",
+        "body": "指定を拾う・直近3年の割り振り"
+      },
+      {
+        "at": "2:03",
+        "title": "3回の整合確認",
+        "body": "骨子の後・1枚ごと・最後の見直し"
+      },
+      {
+        "at": "3:17",
+        "title": "2つの確認問題",
+        "body": "時間が足りないとき"
+      },
+      {
+        "at": "3:58",
+        "title": "試験前にすること",
+        "body": "通し練習と直前の過ごし方"
+      },
+      {
+        "at": "4:20",
+        "title": "まとめ",
+        "body": "配分と確認の順の振り返り"
+      }
+    ],
+    "free": [
+      "210分の練習用の配分",
+      "3回の整合確認の順番"
+    ],
+    "paid": [
+      "立場別の模範論文"
+    ],
+    "beforeScript": [
+      "受ける年度の受験票・要項と問題文の指定を確認する"
+    ]
+  }
+}

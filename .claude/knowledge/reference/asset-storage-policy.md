@@ -75,6 +75,7 @@ Google Drive 側が `config/drive-vault.json`（台帳 `.claude/state/assets/dri
 | `source-transcript` | human | 原資料ディレクトリ内の `ocr/**/*.md` | README を除く文字起こし。参考文献台帳から置き場を解決し、frontmatter の `source` / `sourcePdfs` で原本へ接続 |
 | `note-delivery-pdf` | human | Drive `制作物/note配布PDF/` | 添付は人が `note-attach-file` で実行 |
 | `ig-rendered-image` | human | Drive `制作物/IGレンダー/` | 生成途中も含むレンダー。投稿済みを public R2 に置いていたのは旧目標の名残 |
+| `sns-figure-original` | human | Drive `制作物/SNS図の元画像/` | Instagram・X の図の生成画像の元（`npm run sns-figures`。監査の判定は `figures.state.json` がハッシュで指す） |
 | `ig-muse-queue` | human | Drive `制作物/IGキュー/` | Muse が読んで投稿する完成品だけ（`content/sns/instagram/muse-queue/README.md`）。文字（`post.json`・`caption.txt`）は Git |
 | `x-rendered-image` | human | Drive `制作物/Xレンダー/` | サイト図から生成した番号付き `*-diagrams` 下書きの `img/tweet-NN-名前.png`。`images.json` の元図・元記事ハッシュを確認し `node scripts/build/render-x-figure-drafts.mjs --draft <番号付き下書き名>` で再生成 |
 | `video-render-artifact` | human | Drive `制作物/動画レンダー/` | render-longform を回す CI は存在しない。公開後は `content-media` と同じ中身のものを `npm run youtube-renders:prune -- --drive` がゴミ箱へ入れる（記録 `drive-trash.json`・[video-content-policy.md](video-content-policy.md)） |

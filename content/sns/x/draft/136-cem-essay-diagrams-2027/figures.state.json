@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "tweet-01-three-layers": {
+      "promptSha256": "5f83c84cff23aa59a3c0d08fefa45b09d5613d7b027fe8ea86ab58a454a6fe11",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:07.202Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e4b3749eefa2fe053fef80bee5d2450d1e46439d6b9bfb873e495a9d021e77e7",
+      "path": ".tmp/media/sns-figures/x--draft--136-cem-essay-diagrams-2027/tweet-01-three-layers.e4b3749e.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-02-safety-floor-first": {
+      "promptSha256": "6eb5930d5a67e7b8ca7d688f575dc4d3b90ce70c7e5392302f75310b642d0104",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:31.750Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0c5e86b36646c6c09e55aab5f8d066b6b0537a611494dfa9b66c7a6c7878ff97",
+      "path": ".tmp/media/sns-figures/x--draft--136-cem-essay-diagrams-2027/tweet-02-safety-floor-first.0c5e86b3.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-03-cost-environment-horizon": {
+      "promptSha256": "c9097a31ff1c760aae014a35fbfed7e1c30f00aa0321893b81c0d3d9c5ed6e97",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:57.149Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e8e6c8a58957d13757d5c885be6660fc8b096f7e12495b782b94145cb282f693",
+      "path": ".tmp/media/sns-figures/x--draft--136-cem-essay-diagrams-2027/tweet-03-cost-environment-horizon.e8e6c8a5.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-04-whitepaper-to-five": {
+      "promptSha256": "449dd1b50b30cdb97390bbd7756fa3c59cb369e35e52012872249e221f83015a",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:41:21.189Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "92da6571232831c8c6c28ffe6e78da8fd2f68c9ea4a07935cd4ee9295c856806",
+      "path": ".tmp/media/sns-figures/x--draft--136-cem-essay-diagrams-2027/tweet-04-whitepaper-to-five.92da6571.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

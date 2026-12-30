@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-kojutsu-20pun-jitsuen",
+  "exam": "pe-construction",
+  "title": "技術士 口頭試験の20分を最初から最後まで",
+  "audience": "建設部門の筆記試験に合格し、口頭試験の当日の進み方を想像できない受験者",
+  "pain": "口頭試験の20分がどう進み、どこで深掘りされるのか想像できない",
+  "promise": "架空の受験者で、最初の質問から終わりまでの流れと答え方の分かれ目を通して見せる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/koutou-shiken/article.mdx"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_2.pdf",
+      "title": "日本技術士会 令和8年度 技術士第二次試験 受験申込み案内"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/011/attached/attach_11631_1.pdf",
+      "title": "技術士第二次試験 実施大綱"
+    },
+    {
+      "type": "external",
+      "url": "https://www.engineer.or.jp/c_topics/009/009321.html",
+      "title": "日本技術士会 業務経歴に関するよくある質問"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-construction/koutou-shiken/article.mdx",
+    "campaign": "pe-kojutsu-20pun-jitsuen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

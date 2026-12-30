@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "civil-2",
+      "headline": [
+        "2級土木 一次",
+        "聞き流し",
+        "総まとめ"
+      ],
+      "accentLine": 2,
+      "subtitle": "選択肢を三つの軸で聞き分ける",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "listen",
+        "authority": "総監・元発注者"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-2/c2-ichiji-soumatome/work/cover-pop.e7312329.png",
+        "sha256": "e731232903568521b8a334eba4aab021abf3636b386957e901d2b2b4c39d40ff",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "8ba09818357c9f6510b30d4ad32fe09dd55c20e26907ac501d009119cf789882"
+      }
+    }
+  }
+}

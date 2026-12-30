@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-hissu1-kosshi-jitsuen",
+  "exam": "pe-construction",
+  "title": "建設部門 必須Ⅰ｜1問を問題文から骨子まで考える",
+  "audience": "技術士第二次試験 建設部門の必須科目Ⅰで、解答例は読めるが、白紙から骨子を作れない受験者",
+  "pain": "解答例は読めるが、白紙から何を考えて骨子にするのかが見えない",
+  "promise": "1問を使い、迷った所と採らなかった案も含めて、問題文から骨子までの考える順番が分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-construction/guide-required-essay/article.mdx",
+    "campaign": "pe-hissu1-kosshi-jitsuen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  }
+}

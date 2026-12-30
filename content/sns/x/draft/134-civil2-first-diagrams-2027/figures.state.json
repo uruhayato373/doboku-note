@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "tweet-01-rigid-pipe-bedding": {
+      "promptSha256": "dc235feaf406a857997163aed0f7df56c11c8b9aa3712136a25e5f106837b0bc",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:35:36.004Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c1273fedad8d618e7ab91a7585a7af3e7e98f63ec8d0fe5bdba31f9edb08202e",
+      "path": ".tmp/media/sns-figures/x--draft--134-civil2-first-diagrams-2027/tweet-01-rigid-pipe-bedding.c1273fed.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-03-steel-elastic-plastic": {
+      "promptSha256": "c1c1c0bb0a6b5c8f27d66e0b74a43049cfb9da644905ef0393f61e30bd014f81",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:45:12.656Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "fdcba1d8abd0fcf3d5c295d3bea787f89e213b5e3f949e788e2f36ef68294f73",
+      "path": ".tmp/media/sns-figures/x--draft--134-civil2-first-diagrams-2027/tweet-03-steel-elastic-plastic.fdcba1d8.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-02-incremental-launching": {
+      "promptSha256": "8a4f2aef32a852a5d599a78ca1a363f660ffbebc641471a299024ff0b2763c07",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:36:28.280Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0e7577c137e59feaa6ff6ff1029b6b2691e3a2af8145e435d5296722779ee9a5",
+      "path": ".tmp/media/sns-figures/x--draft--134-civil2-first-diagrams-2027/tweet-02-incremental-launching.0e7577c1.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-04-sabo-dam-parts": {
+      "promptSha256": "02b7073cf55fd5679bfb5ba786a0c192b95409efd25319e31a9d870e7adefdce",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:36:38.470Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "b65946b54b05d49c33dffa9c48cfb028ce7ab9e7978ffacd7d6d3dfa32b92080",
+      "path": ".tmp/media/sns-figures/x--draft--134-civil2-first-diagrams-2027/tweet-04-sabo-dam-parts.b65946b5.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-05-rcd-method": {
+      "promptSha256": "6e041ab25a74451a8245e5c5aaf0751391beb0cd503051ff8bfd528bd0720107",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:37:23.726Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "63168bcf224fa0535bacb918b899d23bb2a28f112def991148b5fd74c59bb8f2",
+      "path": ".tmp/media/sns-figures/x--draft--134-civil2-first-diagrams-2027/tweet-05-rcd-method.63168bcf.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

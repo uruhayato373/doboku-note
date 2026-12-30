@@ -1,0 +1,1955 @@
+{
+  "revisions": {
+    "cover-pop-20261230": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #16365C と濃色 #0E2645、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『総監 記述』『18年の』『テーマ変遷』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。 前回の不合格の理由を直す: 大見出し3行目「テーマ変遷」の下縁と縁取りが画面高の約89%まで下がり、下端18%の字幕帯に掛かる。文字ブロックを少し縮めて上へ寄せ、下端18%と左右8%は背景だけにする。文字、先生の顔立ち、「doboku-note」は今のまま正しい。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-cover.7c1a5002.png",
+          "sha256": "7c1a50020bf8fea755754c8034972604a96fd6c70a568e82cf4d7f4d90511663"
+        },
+        "generatedAt": "2026-12-30T12:16:36.811Z"
+      },
+      "copy": {
+        "exam": "pe-comprehensive-management",
+        "headline": [
+          "総監 記述",
+          "18年の",
+          "テーマ変遷"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/cover-pop.ca66fed5.png",
+        "sha256": "ca66fed5e2bc73d3b820fb8c94b605a035a9a53db2889e1c4aba1872eb77dd85",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "7c1a50020bf8fea755754c8034972604a96fd6c70a568e82cf4d7f4d90511663"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-30T12:16:36.811Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "大見出しが字幕帯より上に収まり、4文言とdoboku-note、先生の同一性も正確",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261230": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "intro-order",
+          "inputSha256": "ca732f8ec6c71be08afdbef8aaa6869d5915646f22855c482f2ddbb057893be6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読む順番の結論』。 図に入れる文字: 『令和3〜8年度が先』 『次に平成28〜令和2』 『平成21〜27は選ぶ』。 この場面の説明（文字にしない）: 古い年度は捨てる、という意味ではありません。次に平成28年度からの5年分、その前の7年分は弱いところを選んで読みます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-intro-order.95ddb69d.png",
+              "sha256": "95ddb69d6d1c7ae48c1ca0cdfae4ec6d3e75b3462f27302967f21966c2ebb01f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/intro-order-diagram.b13bfce1.png",
+            "sha256": "b13bfce11338775f3195b96679582007d0de20ff658533d76f7e5acffe643d5e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "95ddb69d6d1c7ae48c1ca0cdfae4ec6d3e75b3462f27302967f21966c2ebb01f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和3〜8、平成28〜令和2、平成21〜27選択の順が語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-range",
+          "inputSha256": "71e4b7b2524c6adb023b3830d16ab29a3e03375ec5789105113b35af4794c562",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の範囲』。 図に入れる文字: 『平成21〜令和8の18年分』 『平成19・20は扱わない』 『問題文を確認できた年度』。 この場面の説明（文字にしない）: 扱うのは、問題文を確かめられた平成21年度から令和8年度までの18年分です。平成19年度と20年度は、問題文を確認できていないため、この動画では扱いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-intro-range.63a403c7.png",
+              "sha256": "63a403c7c3f75ecd3e712819bc71ca16dcad2a43be47d726137bc960cd763812"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/intro-range-diagram.215aa9cb.png",
+            "sha256": "215aa9cb3500164d7d00a68b76cf8692ff2a0068a325ce10a68cc1b1db8a66b9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "63a403c7c3f75ecd3e712819bc71ca16dcad2a43be47d726137bc960cd763812"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成21〜令和8の18年分と平成19・20の除外が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-view",
+          "inputSha256": "465f8f312b844db0ac06bc26d02dc32a756ccf759170b13a2c746de7e318d5df",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『年度ごとに見る3つ』。 図に入れる文字: 『テーマ』 『答案に求めた作業』 『時代の出来事』。 この場面の説明（文字にしない）: 年度ごとに見るのは3つです。何がテーマだったか、何を書かせたか、そのころ世の中で何が起きていたか。時代の出来事は、問題文の前文と当サイトの記事の整理を使います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-intro-view.af6aa91f.png",
+              "sha256": "af6aa91fe9ea5b3ea5a8fb65fc5a329ba8929e35e9af00d9a2a1382d7ee00aac"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/intro-view-diagram.58b69fc5.png",
+            "sha256": "58b69fc583db31049b4404a90ebb12b035e8839e109942ef267d203d8d14c782",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "af6aa91fe9ea5b3ea5a8fb65fc5a329ba8929e35e9af00d9a2a1382d7ee00aac"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "テーマ・作業・出来事の3つが矢印なしで並び正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "intro-not",
+          "inputSha256": "ebb9c1022d139ccd8839ce89af9fb4c5e383bfbce1ad55455886e98ac763c269",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この並べ方の使い道』。 図に入れる文字: 『問い方をつかむ』 『出来事とテーマを並べる』 『予想には使わない』。 この場面の説明（文字にしない）: 出来事とテーマを並べるのは、問い方をつかむためです。次の年度の予想には使いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-intro-not.03273789.png",
+              "sha256": "03273789fa52b90b598ba16dbb8d40a0c3090829e7072bf7f8a40c2bf1a62574"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/intro-not-diagram.4fc3f590.png",
+            "sha256": "4fc3f590c9f5af9f7fc999e3ad408bac270cbad9ff665aff1e1685fbe2c3d67d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "03273789fa52b90b598ba16dbb8d40a0c3090829e7072bf7f8a40c2bf1a62574"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "並べて問い方をつかむ目的と予想に使わない旨が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c1-title",
+          "inputSha256": "82a1d8502494239d040dc8decb5179e060eb9d8a628ed16c68a8014d54cf84d3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第1章』。 図に入れる文字: 『平成21〜27年度』 『前提の変化への備え』。 この場面の説明（文字にしない）: まず平成21年度から27年度です。当サイトは、危機や前提の変化への備えが多い時期として整理しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c1-title.3374b7bb.png",
+              "sha256": "3374b7bbcbf85d0da1e6450648bd975a89d6d351456ee89af8fc93b27df7fb28"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c1-title-diagram.a3d13c20.png",
+            "sha256": "a3d13c2099795d5db719b419b5eebbc3f3ab17552fbe0cfdcde59383294e42bb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "3374b7bbcbf85d0da1e6450648bd975a89d6d351456ee89af8fc93b27df7fb28"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "第1章と平成21〜27年度、前提の変化への備えが正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h21",
+          "inputSha256": "55851a92ebcaaf61735fb652b8dc8b56c32f341ce2da2df2db9d8195cf641756",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成21年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『不測の事態への対応』、2行目 『書くこと』 『原因と想定の方法』、3行目 『時代』 『リーマンショック直後』。 この場面の説明（文字にしない）: 平成21年度は、不測の事態です。影響が大きくなった例か、対処して抑えられた例を1つ選びます。想定できなかった原因を掘り下げ、5つの管理のうち3つを使った想定方法を書く問いでした。記事の整理では、リーマンショック直後の時期です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h21.73650563.png",
+              "sha256": "73650563337260c1c51f5fe9d2277662bb1517d99456593a377c95b5e2b0e1ff"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h21-diagram.57f3210d.png",
+            "sha256": "57f3210d11500d103714f4bab389fcd9cfe8b4c8c7af2c6558c5189c12b6b203",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "73650563337260c1c51f5fe9d2277662bb1517d99456593a377c95b5e2b0e1ff"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成21年度のテーマ・作業・時代が語りと対応",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h22",
+          "inputSha256": "b722324b41c583e9fdf478e3ca44431c62dfc44cf80c145fb9333a010f1ca285",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成22年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『事業の前提の変化』、2行目 『題材』 『指定の3ケースから選ぶ』、3行目 『書くこと』 『デメリットを抑える方策』。 この場面の説明（文字にしない）: 平成22年度は、長期の事業の前提が変わるときです。エコカー、超高層ビル、大規模博物館の3つからケースを選びます。社会や市場の重要な変化を挙げ、生じるデメリットを抑えて便益を保つ方策を書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h22.cecc35aa.png",
+              "sha256": "cecc35aa1d2df5446f4bf7f039b71e5e26a4b1970967836b154c0e6844e7df08"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h22-diagram.1dba9d32.png",
+            "sha256": "1dba9d32f390465031007669c626c79d6814140998320338fe2e127a438e84dc",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cecc35aa1d2df5446f4bf7f039b71e5e26a4b1970967836b154c0e6844e7df08"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成22年度の3行と3ケースの数が語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h23",
+          "inputSha256": "d2e21a22bebdb26a0b6c970ccb3438e387747a0e80bfe6aa98883895c49c981e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成23年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『事業モデルの脅威』、2行目 『書くこと』 『シナリオと事前の準備』、3行目 『時代』 『東日本大震災』。 この場面の説明（文字にしない）: 平成23年度は、3月の東北地方太平洋沖地震を前文に置いた出題です。製品の製造か大規模構造物の建設を選び、事業を脅かすシナリオを3つ想定します。そのうち2つに、事業を続けるための事前の準備を答えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h23.a0bb7b86.png",
+              "sha256": "a0bb7b864bdb08203aa992c7287573d2d989e80d16eb0f6d7486dfce2bbe04f1"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h23-diagram.e03565d2.png",
+            "sha256": "e03565d211f22c19b5280928e499da504214dc58b1c985ada73a05692b81cb2c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a0bb7b864bdb08203aa992c7287573d2d989e80d16eb0f6d7486dfce2bbe04f1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成23年度の脅威・準備・震災の対応が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h24",
+          "inputSha256": "6da9db4d768efc9c9a9da10609c18664e279ff800572ee50068e73e73ed545f0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成24年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『要求と環境の変化』、2行目 『書くこと』 『3案を比べて決める』、3行目 『時代』 『震災復興の時期』。 この場面の説明（文字にしない）: 平成24年度は、進行中のプロジェクトの見直しです。社会環境や要求の変化にあたる課題を2つの群から1つずつ選び、3つの対応案を比べて最適な案を決めます。記事の整理では、震災復興の時期にあたります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h24.d181852b.png",
+              "sha256": "d181852b901f07a0f4573fbb49129d526fd27bdb33390388bf397028e34db077"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h24-diagram.1382f481.png",
+            "sha256": "1382f481c7117e7f866d5175a66a9eeace97eedd3baed3f8ca1cc56e454c9ace",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d181852b901f07a0f4573fbb49129d526fd27bdb33390388bf397028e34db077"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成24年度の3案の比較と震災復興期の対応が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h25",
+          "inputSha256": "8323039bd76c637230bcc69264994e9cf528551751294e371863c3f0a85b44bc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成25年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『メンテナンス』、2行目 『書くこと』 『3段階の課題と対策』、3行目 『時代』 『笹子トンネル事故など』。 この場面の説明（文字にしない）: 平成25年度は、メンテナンスです。前文は笹子トンネルの事故などに触れています。計画と設計、施工と製作、運転と維持の3段階に分けて、課題と対策を書かせました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h25.fb9b496a.png",
+              "sha256": "fb9b496a7c3393e5696fc1262b3da44988cc579721d3cc8dd639f36812f87030"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h25-diagram.e87b99e9.png",
+            "sha256": "e87b99e9a1247f5a5c5c7b7be7eb1559e06e421796efd3c4ee2a6b5bc15839b4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "fb9b496a7c3393e5696fc1262b3da44988cc579721d3cc8dd639f36812f87030"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成25年度のメンテナンス・3段階・笹子が一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h26",
+          "inputSha256": "18d49464ce0b306f8eb9ffcc64c1196166db81f1683343e71b19b6a607abb47e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成26年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『人口減少と施設の更新』、2行目 『書くこと』 『社会影響2つと対応策』、3行目 『時代』 『インフラ長寿命化の計画』。 この場面の説明（文字にしない）: 平成26年度は、人口減少のもとでの施設の更新です。人口減少が社会と経済に与える影響を2つ選び、更新計画の段階で打つ対応策を書きます。記事は、同じころのインフラ長寿命化基本計画を背景に挙げています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h26.21e0b373.png",
+              "sha256": "21e0b373baa0c83402bbd3516a4302f61d01316c506742051dafff159a4998a0"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h26-diagram.5050b663.png",
+            "sha256": "5050b663f0800adef428db3da5440b8c373ededeba5820cfdf2d5b3ae7cc7c98",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "21e0b373baa0c83402bbd3516a4302f61d01316c506742051dafff159a4998a0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成26年度の人口減少と社会影響2つが一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h27",
+          "inputSha256": "c7372542ffe33fbff7d138ca589680727d9efe9974b519f3fc50e1f7f0cfbba7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成27年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『国際イベントのリスク』、2行目 『書くこと』 『4つ挙げて2つ分析』、3行目 『時代』 『東京大会を控えた時期』。 この場面の説明（文字にしない）: 平成27年度は、国際的なイベントとリスク管理です。前文は2020年の東京オリンピック・パラリンピックに触れています。自分のプロジェクトをイベントに結び付け、リスクを4つ挙げて、影響の大きい2つを分析します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h27.7cad6a79.png",
+              "sha256": "7cad6a7988cbfc596b178e885354ce6d067f00d8e4c704995f3fb22c2da1dcd5"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h27-diagram.392a9c3a.png",
+            "sha256": "392a9c3a5c8f25ded05d5c55f77f8e4c1121d3b4ae988415dfb23a4da1771c8d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7cad6a7988cbfc596b178e885354ce6d067f00d8e4c704995f3fb22c2da1dcd5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成27年度の4つ挙げて2つ分析の数が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c1-recap1",
+          "inputSha256": "7a4ba84814490a9ad4ab991a944b64897027504abe3e0a95122d12e29d7e19de",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成21〜24年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平成21年度』 『不測の事態』、2行目 『平成22年度』 『前提の変化』、3行目 『平成23年度』 『事業の脅威』、4行目 『平成24年度』 『計画の見直し』。 この場面の説明（文字にしない）: 前半をまとめます。平成21年度から24年度は、不測の事態、前提の変化、事業の脅威、進行中の見直しでした。どれも、当初の前提が崩れる場面を扱っています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c1-recap1.ddf1e927.png",
+              "sha256": "ddf1e9272f44eba90ccc2123a21517fdb4c1945232a4ba2bbc1ae6e3243e213f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c1-recap1-diagram.c21da3dd.png",
+            "sha256": "c21da3ddebd256c09fd31ca6a75f3de675e8561fe8381959f655f10ee5f52083",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ddf1e9272f44eba90ccc2123a21517fdb4c1945232a4ba2bbc1ae6e3243e213f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成21〜24年度の4行の年度とテーマの対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c1-recap2",
+          "inputSha256": "a5e20a21e38cee77764fde977983af144e29165207ae122884eb884858162c75",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成25〜27年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平成25年度』 『メンテナンス』、2行目 『平成26年度』 『施設の更新』、3行目 『平成27年度』 『イベントのリスク』。 この場面の説明（文字にしない）: 平成25年度から27年度は、メンテナンス、施設の更新、イベントのリスクです。長い期間の事業を、先まで見て考える問いが続きました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c1-recap2.ec892488.png",
+              "sha256": "ec8924880201bfc8f945f22744067e3aae0143f776ad639fa547f1056477054a"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c1-recap2-diagram.8572098b.png",
+            "sha256": "8572098b9b8900fc149076f60ca7ab7ce2bdea8e62973e7b4a6dd98333c58a3b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ec8924880201bfc8f945f22744067e3aae0143f776ad639fa547f1056477054a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成25〜27年度の3行の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c2-title",
+          "inputSha256": "fee40536867f8a7d88262522af18f0786041d243a835cc25f5194ed47cd6d335",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第2章』。 図に入れる文字: 『平成28〜令和2年度』 『変化に合わせて見直す』。 この場面の説明（文字にしない）: 次は平成28年度から令和2年度です。社会や技術が変わるとき、事業をどう見直すかが中心になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c2-title.6b83900e.png",
+              "sha256": "6b83900ede4915feab2e72a886abc9acd826c6464feb3da667b6245284c5167c"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c2-title-diagram.08c3d3e6.png",
+            "sha256": "08c3d3e661cfcf28b9c0b5ad61ff87b300d0050e18b702a366733b9aaafe2db8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6b83900ede4915feab2e72a886abc9acd826c6464feb3da667b6245284c5167c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "第2章と平成28〜令和2年度、見直しの向きが正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h28",
+          "inputSha256": "1dbbcb1c56564d6173b15758974ca03e83d9e2fbbe8bc91ec137abd8739455d2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成28年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『科学技術の進展』、2行目 『書くこと』 『過去から遠い将来まで』、3行目 『時代』 『Society 5.0の提唱』。 この場面の説明（文字にしない）: 平成28年度は、科学技術の進展です。問いは4つ。事業の概要に続けて、過去に入れた技術の影響、近い将来の新技術、さらに遠い将来の技術へと時間を進めて答えます。記事は、第5期科学技術基本計画のSociety 5.0の提唱を背景に挙げています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h28.5eda4089.png",
+              "sha256": "5eda408995ac3aaf9fa279a8a0dd647ba3481ad64577bb174b3ecaf6c8194624"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h28-diagram.c0584154.png",
+            "sha256": "c0584154a349be8bf8c94e1f09ae8d6cee8703da63c83a1f657ebf42f6849fd8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5eda408995ac3aaf9fa279a8a0dd647ba3481ad64577bb174b3ecaf6c8194624"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成28年度の科学技術とSociety 5.0の表記が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h29",
+          "inputSha256": "2d82b1dbd9711677b7cba05fe51a587fd40ddd35b6907725798408fe1fd04c51",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成29年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『事業の持続可能性』、2行目 『書くこと』 『過去・現在・将来の課題』、3行目 『時代』 『SDGsの採択後』。 この場面の説明（文字にしない）: 平成29年度は、持続可能性です。前文は2015年に採択されたSDGsを含む目標に触れています。経済、社会、環境の課題を、過去、現在、将来に分けて書かせました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h29.4840d836.png",
+              "sha256": "4840d8365d25eed6da92234cf3a1d6a637583af28d8b06d3740579857b91015c"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h29-diagram.8a080d22.png",
+            "sha256": "8a080d227182f6035a95aeccfde3cc47d13b4930bdd9fc79d4025fc4b9f9aff1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4840d8365d25eed6da92234cf3a1d6a637583af28d8b06d3740579857b91015c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成29年度の持続可能性とSDGsの対応が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "h30",
+          "inputSha256": "f3004e56b2ca5e0871421822173ee1702ddb503b0ee932f381058bdf91bb0592",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成30年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『働き方改革』、2行目 『書くこと』 『課題2つと解決策』、3行目 『時代』 『働き方改革実行計画』。 この場面の説明（文字にしない）: 平成30年度は、働き方改革です。前文は平成29年3月の働き方改革実行計画を挙げています。現在の課題を2つ取り上げ、解決の技術や方策と、その障害と影響を答えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-h30.1a78463a.png",
+              "sha256": "1a78463a6167e421cbcf0b9d4bfa50488c959f0a0c6b11246fa58746d355e651"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/h30-diagram.b8a9f131.png",
+            "sha256": "b8a9f131617c97652d8e32397a06ee3cc8b919a6a518d7478f86551fd35c539b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1a78463a6167e421cbcf0b9d4bfa50488c959f0a0c6b11246fa58746d355e651"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成30年度の働き方改革と課題2つが一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r01",
+          "inputSha256": "956cee975eb16cfc0041552e212b80be9cb2039156b4536b9612a10700ecae4d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和元年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『ヒューマンエラー』、2行目 『書くこと』 『過去の例と今後の対策』、3行目 『最後の問い』 『新しい方策と実現の壁』。 この場面の説明（文字にしない）: 令和元年度は、ヒューマンエラーです。計画段階と実施段階で実際に起きた例を1つずつ書き、さらに今後起こりうるエラーを1つ考えます。新しい技術や方策と、その実現の壁まで問われました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r01.bf459910.png",
+              "sha256": "bf459910c23e081ab99a3e65d32dcdea1cbea44433453327f2f57be95ba671a2"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r01-diagram.4aaf3559.png",
+            "sha256": "4aaf355956f58068f12cb9846cd09c088adcc7aa02cb27396327a9093c2228af",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "bf459910c23e081ab99a3e65d32dcdea1cbea44433453327f2f57be95ba671a2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和元年度のヒューマンエラーの3行が一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r02",
+          "inputSha256": "817fee1c17b8c04d79104e472500ab4716b65fb8bae06b8d3875a745eba73670",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和2年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『自然災害の事前対策』、2行目 『書くこと』 『被害3つと実施計画』、3行目 『時代』 『前年の多くの災害』。 この場面の説明（文字にしない）: 令和2年度は、自然災害への事前の対策です。前文は前の年の多くの自然災害に触れています。事業場と自然現象を1つずつ選び、被害を3つ挙げて、対策と実施の順番を組み立てます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r02.ba5870de.png",
+              "sha256": "ba5870dec9a11f747df937f14bbbb446c9475b56ded86d89d5ac7794cd6a2848"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r02-diagram.1b03b206.png",
+            "sha256": "1b03b206f35dcd22eb476f6359df4a0de8d656144ab596a5dbcfc6fc7851dcc5",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ba5870dec9a11f747df937f14bbbb446c9475b56ded86d89d5ac7794cd6a2848"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和2年度の自然災害と被害3つが一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c2-recap",
+          "inputSha256": "44dd32327b4a1a3a78fa4c78b9b432efb2365c6d381cab64c4c65678480b9f17",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『平成28〜令和2年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平成28・29年度』 『技術の進展・持続可能性』、2行目 『平成30・令和元年度』 『働き方・ヒューマンエラー』、3行目 『令和2年度』 『自然災害』。 この場面の説明（文字にしない）: この5年は、対象がはっきりした社会の課題です。技術の進展、持続可能性、働き方、エラー、災害と並びます。現状を説明するだけでなく、変化の前後を比べて対応を選ぶ練習になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c2-recap.e144524d.png",
+              "sha256": "e144524d05997b77f84aa6ced0d613203a4faa19a6b22158a8a0ac563f7f64f5"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c2-recap-diagram.d05f8830.png",
+            "sha256": "d05f88307fcf9664e4df3a257734d584a6578514c223f317af3a07de3588abdf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e144524d05997b77f84aa6ced0d613203a4faa19a6b22158a8a0ac563f7f64f5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成28から令和2年度の年度とテーマの対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c3-title",
+          "inputSha256": "38978f90b0239d3942e04b8036dfd32dc18230ea487684465e108db971026efd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第3章』。 図に入れる文字: 『令和3〜8年度』 『直近の6年分』。 この場面の説明（文字にしない）: 最後は令和3年度から8年度です。データやデジタル、脱炭素、人口の問題が続きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c3-title.ba0c9f22.png",
+              "sha256": "ba0c9f22ca3bc55031e859cd6b759fd29e1a290ff54449711d3a4f61db3acde6"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c3-title-diagram.8045f550.png",
+            "sha256": "8045f550f4a793d7ce1cee59a713176ff328f2a3e39920cb1b521d8adc3f3d0b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ba0c9f22ca3bc55031e859cd6b759fd29e1a290ff54449711d3a4f61db3acde6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "第3章と令和3〜8年度、点6個が6年分と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r03",
+          "inputSha256": "893fcc816ebe9751e12541a3beb049bc9e4578bc8517406d2572cbf3607599a1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和3年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『データ利活用』、2行目 『書くこと』 『現在・今後・将来の使い方』、3行目 『将来の時期』 『おおむね5〜10年後』。 この場面の説明（文字にしない）: 令和3年度は、データの利活用です。現在の使い方、今後入れられる方法を2つ、そしておおむね5年から10年後の新しい使い方を書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r03.0890d104.png",
+              "sha256": "0890d104016c5068b9735d6f4c3235069b21652091bd4b8bae2a767e09ab54f4"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r03-diagram.97e80b39.png",
+            "sha256": "97e80b392204d03adcefefa09f702d5b1e032fd794481dce7efed72f0ef95376",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0890d104016c5068b9735d6f4c3235069b21652091bd4b8bae2a767e09ab54f4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和3年度のデータ利活用と5〜10年後が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r04",
+          "inputSha256": "270ea85b30487bec4a994fd6a5a91ac2348861fbda41547831b3828ceb6e099c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和4年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『DXの推進計画』、2行目 『書くこと』 『13週の工程と体制』、3行目 『振り返り』 『デジタル技術の移り変わり』。 この場面の説明（文字にしない）: 令和4年度は、DXです。これまでのデジタル技術の移り変わりを振り返り、5か年の推進計画を考えます。13週で計画を作るタスクフォースの人選と工程まで問われました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r04.7de84f4a.png",
+              "sha256": "7de84f4a57d733ebe2e7f1ee05b1f171661801beb44710075effd6c5f40ce792"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r04-diagram.091926f1.png",
+            "sha256": "091926f13eab722fd69a621202f5ef84ad7dbd3e66fa9ea13eb69b3e1cc60061",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7de84f4a57d733ebe2e7f1ee05b1f171661801beb44710075effd6c5f40ce792"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和4年度のDXと13週の工程の数字が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r05",
+          "inputSha256": "0133df6091346c0cf099f21b54404b97e0396a14697e4cd4342ea63f4bc51d5f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和5年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『組織の戦略』、2行目 『書くこと』 『戦略3つと障害の対策』、3行目 『時代』 『感染症の流行など』。 この場面の説明（文字にしない）: 令和5年度は、SWOT分析を使った組織の戦略です。強み、弱み、機会、脅威を掛け合わせ、3つの戦略と、障害の乗り越え方を書きます。前文は感染症の流行などのリスク要因を挙げています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r05.9daa7618.png",
+              "sha256": "9daa76180b8aaec5e0169aa078c30c19c9916299bbc89b108e06b6d79dcc84f7"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r05-diagram.e0bbb685.png",
+            "sha256": "e0bbb685979216930464c15e31e7d3f8707fd92066bbb87462a00ba0bfa25aeb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9daa76180b8aaec5e0169aa078c30c19c9916299bbc89b108e06b6d79dcc84f7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和5年度の組織の戦略と戦略3つが一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r06",
+          "inputSha256": "914d45e1a15fd8efe0a10e209d0937cbc2e60c4d4c1a3c36b37c3df8442b43cd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和6年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『カーボンニュートラル』、2行目 『書くこと』 『組織と国の施策』、3行目 『前文の目標』 『2030年度46%削減』。 この場面の説明（文字にしない）: 令和6年度は、カーボンニュートラルです。組織で5年以内に入れる施策を2つ書き、さらに2050年に向けた国の施策を2つ考えます。前文は2030年度の46パーセント削減の目標にも触れています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r06.defed870.png",
+              "sha256": "defed870a90e442025af6705fa0628ac45625bc03e81122b27a56164b916745f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r06-diagram.7e49e117.png",
+            "sha256": "7e49e117fc0c791060571a93384c5e1e4049edeaa5640197c2590a5f67b94512",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "defed870a90e442025af6705fa0628ac45625bc03e81122b27a56164b916745f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和6年度の2030年度46%削減の数字が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r07",
+          "inputSha256": "d546a89dfc5915b8d17df78f7670bbedfb4c2a7985c813dfdc57b8ad2ef00f68",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『少子高齢化』、2行目 『書くこと』 『組織と国の課題と施策』、3行目 『時代』 『出生数が70万人割れ』。 この場面の説明（文字にしない）: 令和7年度は、少子高齢化です。組織の課題と施策を2組、続けて日本全体の課題と施策を2組書きます。前文は、令和6年の出生数が70万人を割ったことを示しています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r07.f5f23bd6.png",
+              "sha256": "f5f23bd6a206ad6b78cb9e944a2ca01dca4a92c41030b203fecc36d45995802b"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r07-diagram.6d7fc0b6.png",
+            "sha256": "6d7fc0b6fd118b02ce9afa4655154772003fb0914c2476016c3843d1cbaea434",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f5f23bd6a206ad6b78cb9e944a2ca01dca4a92c41030b203fecc36d45995802b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和7年度の少子高齢化と70万人割れが正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r08",
+          "inputSha256": "9c42ad224dc4f689865705d17c6b83abdb55e9d7182e1f63746797738b3d1d08",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『テーマ』 『地方創生』、2行目 『書くこと』 『取組と国の施策』、3行目 『時代』 『地方創生2.0基本構想』。 この場面の説明（文字にしない）: 令和8年度は、地方創生です。図の18項目から目指す成果を選び、地域の関係者と連携する取組を2つ書きます。国の施策も2つ求められました。前文は、前年に閣議決定された地方創生2.0基本構想を挙げています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-r08.7fa46bef.png",
+              "sha256": "7fa46bef2d14488388b1a1071904395c2101272a71eb85402237dafe12ef021d"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/r08-diagram.5d27328f.png",
+            "sha256": "5d27328fe3c6688a7aff75f28705ae330fa43befc469e6d08f510c854ae33c17",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7fa46bef2d14488388b1a1071904395c2101272a71eb85402237dafe12ef021d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和8年度の地方創生と2.0基本構想が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c3-recap1",
+          "inputSha256": "8d684263e8b3a304b49b66e6eee6f1254a7da202d86f16b7d82d84a26b763e70",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和3〜5年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和3年度』 『データ利活用』、2行目 『令和4年度』 『DX推進』、3行目 『令和5年度』 『組織の戦略』。 この場面の説明（文字にしない）: 前半の3年は、データ利活用、DX、組織の戦略でした。組織の中の計画を、具体的に組み立てる問いです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c3-recap1.0c65a89f.png",
+              "sha256": "0c65a89fc2b670d802adda534fa0fa2dc12ffcea1369439c4d4ab019764bb35b"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c3-recap1-diagram.32ba7e2c.png",
+            "sha256": "32ba7e2ce9d14590b3089310426158877522d0c9c5aba00cbcd289372d1aa333",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0c65a89fc2b670d802adda534fa0fa2dc12ffcea1369439c4d4ab019764bb35b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和3〜5年度の年度とテーマの対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c3-recap2",
+          "inputSha256": "2eb8603314de8bd2f52cab2a27e35155ab3927f1e2ec420e442320fa8bc75442",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和6〜8年度』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和6年度』 『カーボンニュートラル』、2行目 『令和7年度』 『少子高齢化』、3行目 『令和8年度』 『地方創生』。 この場面の説明（文字にしない）: 後半の3年は、脱炭素、少子高齢化、地方創生です。3年とも、自分の組織の外に出て、国として取るべき施策まで聞かれました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c3-recap2.a84a8add.png",
+              "sha256": "a84a8add66da9baf7dce0d8685e4cfa7826630358fa34612bea320e3fdc48bb9"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c3-recap2-diagram.9edf1c6a.png",
+            "sha256": "9edf1c6a321c7f473a2f4f992c4313d307e3ecde781cf613fef0aea9d48748f4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a84a8add66da9baf7dce0d8685e4cfa7826630358fa34612bea320e3fdc48bb9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和6〜8年度の年度とテーマの対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-title",
+          "inputSha256": "8e35fdd5fa6b3892183a697cf4933ecbb99f0401366e4837fbdece14c6f6260d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第4章』。 図に入れる文字: 『18年を横に並べる』 『変化と共通点』。 この場面の説明（文字にしない）: ここからは18年を横に並べて、変わったところと変わらないところを見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-title.89e52d9f.png",
+              "sha256": "89e52d9f735704ded4dda211ec6e9376519d63020dec7ac98d180d36e6675e1f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-title-diagram.b028fd09.png",
+            "sha256": "b028fd09a55c8b3eecf9607cb1ae3411392e6f0e3f3abf07e12217e72e636b07",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "89e52d9f735704ded4dda211ec6e9376519d63020dec7ac98d180d36e6675e1f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "第4章の文言が正確で、点は18個で18年と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-count",
+          "inputSha256": "572beaf86ff0561a0d15804789972865823ae8bce47b4fd9097ae0f9273fe9d3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問いの数』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2つ』 『平成25・令和元年度』、2行目 『4つ』 『平成28・29年度』、3行目 『3つ』 『そのほかの年度』。 この場面の説明（文字にしない）: 問いの数は、年度によって違いました。平成25年度と令和元年度は2つ、平成28年度と29年度は4つ、ほかの年度は3つです。型を固定せず、問題文の指定に合わせてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-count.1bf22d0a.png",
+              "sha256": "1bf22d0add5bade19cec54e4ad7f098415e4eb96bffef42b4e3c832d6e92e508"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-count-diagram.e088ae26.png",
+            "sha256": "e088ae26aa865d00407e7969b2210a247a2977e096e8a67086bccb603b9f13f1",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1bf22d0add5bade19cec54e4ad7f098415e4eb96bffef42b4e3c832d6e92e508"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "問いの数2つ・4つ・3つと年度の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-scope",
+          "inputSha256": "4dddcb8a5c885a7aa99abeba97b0c0ed80b8c47da7c56c4921e22829d2f5fdd6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3つ目の問いの範囲』。 図に入れる文字: 『令和3〜5は組織の中』 『令和6〜8は国の施策』 『問う範囲が広がった』。 この場面の説明（文字にしない）: 大きな変化は、問う範囲です。令和3年度から5年度の3つ目の問いは、自分の事業や組織の中の話でした。令和6年度からは、国として取るべき施策が加わりました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-scope.5f0ac43c.png",
+              "sha256": "5f0ac43c777895ca427a419d5f80271a91a53f8e44ba1293fb7bf5be2dd70b19"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-scope-diagram.64c65e3c.png",
+            "sha256": "64c65e3cd27c20bb1b69706234e9aeefcfa33c88b375209788130f37b69dc37f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5f0ac43c777895ca427a419d5f80271a91a53f8e44ba1293fb7bf5be2dd70b19"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "組織の中から国の施策へ広がる向きと年度が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-five",
+          "inputSha256": "a4ab140735809e568bde0a05d99b24fc93dcd04d2022715a9ee56af0c10982fe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『変わらない土台』。 図に入れる文字: 『5つの管理で考える』 『経済性・安全など』 『テーマが変わっても同じ』。 この場面の説明（文字にしない）: 変わらないのは軸です。経済性、人的資源、情報、安全、社会環境の5つの管理で考えることが、テーマが何であっても土台になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-five.4b5b9df7.png",
+              "sha256": "4b5b9df70cf95ea3fb6e95bda8ac53c52a94486b22dbe685b70aa4cb7969a19f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-five-diagram.687a06e2.png",
+            "sha256": "687a06e20035bcf2e3abb2a91034c5b22e48800107935f46925e43e43b22dd87",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "4b5b9df70cf95ea3fb6e95bda8ac53c52a94486b22dbe685b70aa4cb7969a19f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "支柱が5本で5つの管理と一致し文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-echo1",
+          "inputSha256": "8d904e2d5f083b24711c0a3e0e09f3c65925e60fdff39e6bd446d620b8cc554d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『近い題材の例』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平成26年度』 『人口減少と施設の更新』、2行目 『令和7年度』 『少子高齢化と施策』。 この場面の説明（文字にしない）: 題材が、角度を変えてまた現れた例もあります。平成26年度は人口減少と施設の更新、令和7年度は少子高齢化と組織の施策でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-echo1.9b30da74.png",
+              "sha256": "9b30da74a92379e4c235b3cc4bd5761e570560f68175c706b34fa608a26552d4"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-echo1-diagram.248d9fbc.png",
+            "sha256": "248d9fbc582423d98c0535cc1dfb6aacbfeee3790102193fa72cb9712467eec9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9b30da74a92379e4c235b3cc4bd5761e570560f68175c706b34fa608a26552d4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成26年度と令和7年度の題材の対応が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-echo2",
+          "inputSha256": "4662dd4651783d0cb65b20929084144f4693e551ed7b3c9c487aac40bd4c8046",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『近い題材の例』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『平成23・令和2年度』 『事業を脅かす事態への備え』、2行目 『平成28・令和3・4年度』 『技術の進展とデジタル』。 この場面の説明（文字にしない）: 平成23年度の事業継続の備えと、令和2年度の自然災害の事前対策。平成28年度の技術の進展と、令和3年度と4年度のデータやDX。こちらも、近い材料を別の問い方で扱っています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-echo2.f38598a4.png",
+              "sha256": "f38598a408e870ef159c6e1722d7369fa964a535fc8277928082185d40ae6ce6"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-echo2-diagram.a9400d1a.png",
+            "sha256": "a9400d1a61e1b35d5c57fb81cbf406da2790e4c0714d3a36150e1744d5ea3af2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f38598a408e870ef159c6e1722d7369fa964a535fc8277928082185d40ae6ce6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "平成23・令和2と平成28・令和3・4の対応が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c4-old",
+          "inputSha256": "20c95e37741238b5f7e7e2982a673a37c36c3441384104a368956bec4bd4a909",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『古い年度の使いどころ』。 図に入れる文字: 『考え方の練習に使う』 『同じ出題の予告ではない』 『影響を確かめる練習』。 この場面の説明（文字にしない）: だから古い年度も役に立ちます。テーマは時代に合わせて変わりますが、前提を置き、対策を選び、影響を確かめる考え方は練習できます。同じテーマがまた出る、という意味ではありません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c4-old.5ee12343.png",
+              "sha256": "5ee12343f4e5fac4c6d6e55269f279aa387c58b5fcb632dd70e41c85f7da5606"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c4-old-diagram.b762b0a0.png",
+            "sha256": "b762b0a0a53aa7103f61e1ae6be5d289581badb22a1328281a86da2eec758ecb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5ee12343f4e5fac4c6d6e55269f279aa387c58b5fcb632dd70e41c85f7da5606"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "練習への活用と予告ではない旨が正確に分かれている",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-title",
+          "inputSha256": "4bbbc404b91cee75b953db4cf9c08964f0f6092c74a107f7c5eab8791805a7dd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『第5章』。 図に入れる文字: 『どの年度から読むか』 『当サイトのおすすめ』。 この場面の説明（文字にしない）: では、どの年度から読むかを決めます。ここからは当サイトのおすすめの順番です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-title.cd8acd97.png",
+              "sha256": "cd8acd97bb334185ecde66ba2d88ad9e4f5a70e69fb83e2420f41df188302bf7"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-title-diagram.3d96c879.png",
+            "sha256": "3d96c879f13b0d05d804443ef1b3b05056720e6ba32c630e507033a429eeb8c0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cd8acd97bb334185ecde66ba2d88ad9e4f5a70e69fb83e2420f41df188302bf7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "第5章の問いから当サイトのおすすめへ進む構成が整合",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-order",
+          "inputSha256": "2c97583de78ca10dbc69bb7bfd34050b301cb825cffd53f4853e9c205838364f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読む順番』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『1段目』 『令和3〜8年度の6年分』、2行目 『2段目』 『平成28〜令和2の5年分』、3行目 『3段目』 『平成21〜27から選ぶ』。 この場面の説明（文字にしない）: 3段階で進めます。最初に令和3年度から8年度、次に平成28年度から令和2年度、最後に、平成21年度から27年度の中から選びます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-order.8e81099f.png",
+              "sha256": "8e81099f44b06930751f96ec48bd6035577fd449df2171976cb7f0408444382b"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-order-diagram.8890cae8.png",
+            "sha256": "8890cae8bbac03e5039c6548e5cedf341783d0884162a80340df4b6370be5af3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8e81099f44b06930751f96ec48bd6035577fd449df2171976cb7f0408444382b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3段の範囲と6年分・5年分の数が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-step1",
+          "inputSha256": "e244d0de02227696d455021509f87bd1c543f3d551768636f7a8253c7ecec0c4",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1段目の読み方』。 図に入れる文字: 『令和8年度からさかのぼる』 『国の施策まで問う年』 『時間がなければ3年分』。 この場面の説明（文字にしない）: 1段目は、令和8年度から順にさかのぼります。直近ほど、今の問い方に近いからです。時間が取れない人は、国の施策まで問われた令和6年度から8年度の3年分を先に読んでください。 前回の不合格の理由を直す: 1段目は令和3〜8年度の6年分なのに、時間軸の点が8個あり数が合わない。点を6個にし、右端（令和8年度）から3個を括弧で囲む形にする。左向きの矢印と文字は今のまま。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-step1.f34538f7.png",
+              "sha256": "f34538f7fe67f3669441592d6da62bb0cb3682b80f58d9400698dd4a4517ca1b"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-step1-diagram.a59595d0.png",
+            "sha256": "a59595d0d7e18db152a8b317e696310f966dceee80a3d024e725065bfb9f958e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f34538f7fe67f3669441592d6da62bb0cb3682b80f58d9400698dd4a4517ca1b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "点が6個で6年分と一致し、直近側3個を括弧で囲み文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-step1b",
+          "inputSha256": "6fd4be27f234606e8013d08e5423664f7dcda3b8d87b88092cb80e8f16803baf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読むときの作業』。 図に入れる文字: 『指定された数』 『対象の範囲』 『時期の指定』。 この場面の説明（文字にしない）: 読むときは、解答を見る前に問題文だけを読みます。指定された数、対象の範囲、時期の指定に印を付けます。テーマ名より、こうした条件のほうが答案を左右します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-step1b.cbefccd4.png",
+              "sha256": "cbefccd4d3482508d1c01dfcfbecfab265757090b9963314beb22270e62083a8"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-step1b-diagram.91a47b7f.png",
+            "sha256": "91a47b7f54b3f0a58ba089fb83bc19fac0b67956e1df117aa5c84e7b89a10f94",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cbefccd4d3482508d1c01dfcfbecfab265757090b9963314beb22270e62083a8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "数・範囲・時期の3条件が印と並び文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-step2",
+          "inputSha256": "4119c3650966e4e9b005ff35e765477ea88e361845bc426442549632a4bcdad1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2段目の読み方』。 図に入れる文字: 『いまの状況を1行』 『対策した後を1行』 『自分の事業に置く』。 この場面の説明（文字にしない）: 2段目の5年分では、いまの状況と、対策した後の姿を1行ずつ書き出します。働き方、自然災害、ヒューマンエラーは、身近な事業に置き換えやすい題材です。 前回の不合格の理由を直す: 「自分の事業に置く」は状況と対策後を書いた次の手順ではなく題材の置き換えの話なのに、2本目の矢印で3段目の工程に見える。2本目の矢印を無くし、「自分の事業に置く」は下に全体の心がけとして離して置く（「いまの状況」から「対策した後」への矢印は残してよい）。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-step2.43d66def.png",
+              "sha256": "43d66def377b068cefe820fe946957078b70a68f0257e2caf963776485b5ed08"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-step2-diagram.4a3a39f9.png",
+            "sha256": "4a3a39f9e9429be30cf309eccf11e196f52dfa9c74527e557227c23b0370f271",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "43d66def377b068cefe820fe946957078b70a68f0257e2caf963776485b5ed08"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "状況から対策後への矢印だけが残り、事業に置く話は下に分かれて文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-step3",
+          "inputSha256": "07ef641e83b3e41cef30fcbe7981b38769b7d1ca1adfcfd2bfe9ed05d6678aa7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3段目の選び方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『事前の備え』 『平成21・23年度』、2行目 『途中の見直し』 『平成24年度』、3行目 『維持と更新』 『平成25・26年度』、4行目 『リスクの分析』 『平成27年度』。 この場面の説明（文字にしない）: 3段目は、全部を通しで読まなくてかまいません。弱いと感じる型で選びます。事前の備えなら21年度と23年度、進行中の見直しなら24年度、維持と更新なら25年度と26年度、リスク分析なら27年度です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-step3.d59ce4c9.png",
+              "sha256": "d59ce4c9ccc7b81468a4a091c1b33d74a0dd2026398e32a4b44ec641d8dbf1c4"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-step3-diagram.00a72290.png",
+            "sha256": "00a7229043d849dd2c02c168869c2c448624ff13aca03852b57c16a5d305a893",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d59ce4c9ccc7b81468a4a091c1b33d74a0dd2026398e32a4b44ec641d8dbf1c4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "4つの型と年度の対応が語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c5-next",
+          "inputSha256": "f50b382ebbd36827b7eacf6f6608da1a567d6b047edb0b9694f63d17c3091994",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読んだあとの一歩』。 図に入れる文字: 『自分の経験を1つ』 『骨子を数行で書く』 『平成22年度は変化の練習』。 この場面の説明（文字にしない）: 平成22年度は、条件の変化でデメリットがどう出るかを考える練習に向きます。どの年度も、読んだあとに自分の経験1つを当てはめて、骨子を数行で書いてみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-c5-next.0d586af8.png",
+              "sha256": "0d586af8c9a6d24f22d939ee9d26cea88fd7beaecd7eb3c97be113b6450e377e"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/c5-next-diagram.e8e27af0.png",
+            "sha256": "e8e27af03c630eb41423faed39a767a43ff2b21a1870b36d47fdeab1d6c3e627",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0d586af8c9a6d24f22d939ee9d26cea88fd7beaecd7eb3c97be113b6450e377e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "経験を当てはめて骨子を書く順が語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q-title",
+          "inputSha256": "f98f75f720d6d45b96b02edf46e3fd4551f12455e10dcb9c661fd644c6ccdbca",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『通しの確認』。 図に入れる文字: 『2つの問い』 『声に出して答える』。 この場面の説明（文字にしない）: 最後に2問だけ確認します。声に出して答えてから、次の画面に進んでください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-q-title.14d1c7ce.png",
+              "sha256": "14d1c7ce935a35d16fef65b7007489bb1b3c2410c39c40f50c6badf21e361d1e"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/q-title-diagram.97243a20.png",
+            "sha256": "97243a20ef64f184bd8fd250e55ed01848679bf62481c4fed6d8267df9ed2132",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "14d1c7ce935a35d16fef65b7007489bb1b3c2410c39c40f50c6badf21e361d1e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "2つの問いに声で答える流れで文字が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q1",
+          "inputSha256": "dda62cc733c23b1b9fb3dec10ca6cea44642ef59b3828cabea9fffc114a07c9b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1問目』。 図に入れる文字: 『SWOT分析の戦略立案』 『令和の何年度？』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 1問目です。SWOT分析を使って、組織の戦略を立てる問題が出たのは、令和の何年度でしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-q1.8e5af8cf.png",
+              "sha256": "8e5af8cf05fbde30656c728dc6d4892a83f9d5936e44c9974a1926a13eabe124"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/q1-diagram.64e273ec.png",
+            "sha256": "64e273ec7b67e63fee91ce24e40528e7f553794b69c810574d96cbea8d9e6fa0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8e5af8cf05fbde30656c728dc6d4892a83f9d5936e44c9974a1926a13eabe124"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "問いの文言と空の4区画だけで年度の答えは出ていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a1",
+          "inputSha256": "dc5c1830ded28a036cbf4d5b5480c178b86e463a699043ae3e24e9db4c522890",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1問目の答え』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『年度』 『令和5年度』、2行目 『書くこと』 『戦略3つ』。 この場面の説明（文字にしない）: 答えは令和5年度です。3つの戦略を、それぞれ1枚以内にまとめる問いでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-a1.2bd929a5.png",
+              "sha256": "2bd929a52cde2e97ad6cc50b6a6ab6196ea84db99d9fb68bdb76de3aabc9b83c"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/a1-diagram.451b2e6e.png",
+            "sha256": "451b2e6ed290567d0aa53e1b5cbe76871b06813c8f62699971fa211dc2396e70",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2bd929a52cde2e97ad6cc50b6a6ab6196ea84db99d9fb68bdb76de3aabc9b83c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和5年度と戦略3つの答えが正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "q2",
+          "inputSha256": "3f43ca5ac2811b6a14e2aee426aa18ad6a4edcc5599cd22c94c7a61c9f22ede7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2問目』。 図に入れる文字: 『国として取るべき施策』 『何年度から続いた？』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 2問目です。国の施策まで答える問いが続いたのは、何年度からでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-q2.411aa9e4.png",
+              "sha256": "411aa9e461e3d3fa999e4d49c9a4709331f0c763f9eac8e6fe55568537564626"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/q2-diagram.5a7b6a78.png",
+            "sha256": "5a7b6a78f4d5f79164d47b346ee82e5cce3489fc0e3a73a510d4008d0e7267b2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "411aa9e461e3d3fa999e4d49c9a4709331f0c763f9eac8e6fe55568537564626"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "施策の問いの2文言のみで答えの年度は出ていない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "a2",
+          "inputSha256": "11fb76fa24cc4f63832b8fb8a81f779903de0cad5d1f18540eb15a92f863ab2b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2問目の答え』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『令和6年度』 『脱炭素の国の施策』、2行目 『令和7年度』 『人口の国の施策』、3行目 『令和8年度』 『地方創生の国の施策』。 この場面の説明（文字にしない）: 答えは令和6年度からです。令和7年度、8年度も続きました。次の年度も同じ形になるとは限りません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-a2.b23285fb.png",
+              "sha256": "b23285fb45b6ec04f7e8b74cc546c3841f33c26e04471c7bbc0290bda9c082f9"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/a2-diagram.3e6cd8be.png",
+            "sha256": "3e6cd8bef2a82b3755b9d39acfa982cc75443669ff5cd659ae64312c41fe98e3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "b23285fb45b6ec04f7e8b74cc546c3841f33c26e04471c7bbc0290bda9c082f9"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "令和6から8年度の国の施策の対応が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "end-recap",
+          "inputSha256": "c39b37739d0ce8fb3f44822d049367fd31bf9672963fbe4ff63f80d454b6192d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読み順のまとめ』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『先に』 『令和3〜8年度』、2行目 『次に』 『平成28〜令和2年度』、3行目 『選んで』 『平成21〜27年度』。 この場面の説明（文字にしない）: まとめます。先に令和3年度から8年度、次に平成28年度から令和2年度、最後は平成21年度から27年度の中から、弱い型を選んで読みます。平成19年度と20年度は、確認できていません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-end-recap.00960797.png",
+              "sha256": "009607971f3d5ef85b4d80e138979802e0743ac9a2ca34d3bcf38527b3fdd48f"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/end-recap-diagram.854f1cb0.png",
+            "sha256": "854f1cb0e5dda832dad33508f29b6e71bd75368af3d6257b9ee25fd6d260db6b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "009607971f3d5ef85b4d80e138979802e0743ac9a2ca34d3bcf38527b3fdd48f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "先に・次に・選んでの年度範囲が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "end-cta",
+          "inputSha256": "375dd9586557db624c607fa46af790b6edcc4f64b2bbd1d817da2ff950323e5a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次にやること』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『まず開く』 『令和8年度の問題文』、2行目 『印を付ける』 『指定の数』、3行目 『概要欄の記事』 『テーマの一覧と読み方』。 この場面の説明（文字にしない）: 年度ごとのテーマの一覧と、問題文の読み方は、概要欄の解説記事にまとめています。まず令和8年度の問題文を開いて、指定の数に印を付けるところから始めてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/factory/raw-end-cta.256be934.png",
+              "sha256": "256be93405f6e4b12aaab50a938dd1e9c17429ab4e3e9b056f051b3f561c8c99"
+            },
+            "generatedAt": "2026-12-30T12:16:36.811Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/end-cta-diagram.abf01e3e.png",
+            "sha256": "abf01e3efed6e5e437fb1ce31a8dd591ae4f6087259add975a78440a5c8d264c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "256be93405f6e4b12aaab50a938dd1e9c17429ab4e3e9b056f051b3f561c8c99"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T12:16:36.811Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "矢印の無い表3行が指定の文字と一致し、まず問題文を開く順も語りと合う。字幕帯にも掛からない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261230",
+  "activeBodyRevision": "body-diagram-20261230"
+}
