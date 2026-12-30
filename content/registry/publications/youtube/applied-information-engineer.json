@@ -8,7 +8,7 @@
       "work": "ap-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "applied-information-engineer/ap-shiken-zentaizou/youtube.longform/scene-001",
@@ -56,7 +56,42 @@
         "contentSha256": "687628c6352b1679594bb8ffa04ec1835f6db05529bd3585b6ba15fcffff1d1e"
       },
       "times": {
-        "rendered": "2026-12-29T03:13:45.817Z"
+        "rendered": "2026-12-29T03:13:45.817Z",
+        "uploaded": "2026-12-29T03:34:44.450Z",
+        "scheduled": "2026-12-29T03:34:52.584Z"
+      },
+      "delivery": {
+        "inputSha256": "ba2b791e723e0dfa93c42005248ff25f0f763894755af57882b5405f9a4b2710",
+        "marker": "dn-single-a217f51549c06c1b1bbddacc7c3684c95df819a8",
+        "uploadRequestedAt": "2026-12-29T03:32:23.673Z",
+        "videoId": "pyoS4Pxaidc",
+        "processedAt": "2026-12-29T03:34:43.747Z",
+        "thumbnailRequestedAt": "2026-12-29T03:34:44.539Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/default.jpg?sqp=CLjSzNkG&rs=AOn4CLCtmKSXIXM9sQyTvT1K7fKThPXq0g",
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/mqdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLA1zsxMki9fy1A9lfr2qGiU1dc-cQ",
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/hqdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLBCMEtDSTe17homJrXVMw_ICavkfw",
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/sddefault.jpg?sqp=CLjSzNkG&rs=AOn4CLDuAm39iiegZdQRjvMacVZgXdAR-Q",
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/maxresdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLAHUUUve71J82V_i6Exyys_wnouQg",
+          "https://i9.ytimg.com/vi/pyoS4Pxaidc/fhddefault.jpg?sqp=CLjSzNkG&rs=AOn4CLCbjXEOdGx4N77Bbpoes5-ikxo67w"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:34:47.975Z",
+        "scheduleRequestedAt": "2026-12-29T03:34:49.198Z",
+        "scheduleAt": "2027-01-08T11:30:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:34:52.584Z"
+      },
+      "platform": {
+        "id": "pyoS4Pxaidc",
+        "url": "https://www.youtube.com/watch?v=pyoS4Pxaidc",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/applied-information-engineer/ap-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:34:47.975Z"
       }
     }
   ]

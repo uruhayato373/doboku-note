@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監・元発注者"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/building-construction-1/bc-shiken-zentaizou/work/cover-pop.a799e2d7.png",
+        "sha256": "a799e2d7b3ade62dca5ec8ed8b966a514df22adef62bea1d987b306b55cd612c",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "40f413bddac553a5a01f1f55d4618d6f199bfd821f5081761171444f7ef11a47"
+      }
     }
   }
 }

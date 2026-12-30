@@ -8,7 +8,7 @@
       "work": "pwk-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "pipe-work-1/pwk-shiken-zentaizou/youtube.longform/scene-001",
@@ -56,7 +56,42 @@
         "contentSha256": "f7d25a2f0a5d7213dd49df1f982cdef92e1e81759a42159b0b887b006b800f3e"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:57.264Z"
+        "rendered": "2026-12-29T03:14:57.264Z",
+        "uploaded": "2026-12-29T08:07:55.018Z",
+        "scheduled": "2026-12-29T08:08:03.252Z"
+      },
+      "delivery": {
+        "inputSha256": "14cff9695cafb530e66b006034350a046fe541b8c5741bd6bdc1ebde4f606532",
+        "marker": "dn-single-6e57719936b834ab831c1599b28d1be2f2832406",
+        "uploadRequestedAt": "2026-12-29T08:07:09.392Z",
+        "videoId": "w7c8IDmtktE",
+        "processedAt": "2026-12-29T08:07:54.197Z",
+        "thumbnailRequestedAt": "2026-12-29T08:07:55.153Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/default.jpg?sqp=CKzTzdkG&rs=AOn4CLCHQB-N2anH7DOPW158wKCcqDQr6w",
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/mqdefault.jpg?sqp=CKzTzdkG&rs=AOn4CLB7B96ShS2HqIhJXvqjTw0EIK0RMA",
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/hqdefault.jpg?sqp=CKzTzdkG&rs=AOn4CLD6TMKwV9J_exrHCtrHP17KOCJZZA",
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/sddefault.jpg?sqp=CKzTzdkG&rs=AOn4CLBSZWhgdCJrGueM7pjp0gWzb8bWrw",
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/maxresdefault.jpg?sqp=CKzTzdkG&rs=AOn4CLCKwQFeP5fbtat90cRE5CN3l13zcA",
+          "https://i9.ytimg.com/vi/w7c8IDmtktE/fhddefault.jpg?sqp=CKzTzdkG&rs=AOn4CLBdzPM07i7baTj9SqxBldC3a-KFNg"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T08:07:58.336Z",
+        "scheduleRequestedAt": "2026-12-29T08:07:59.697Z",
+        "scheduleAt": "2027-01-14T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T08:08:03.252Z"
+      },
+      "platform": {
+        "id": "w7c8IDmtktE",
+        "url": "https://www.youtube.com/watch?v=w7c8IDmtktE",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/pipe-work-1/pwk-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T08:07:58.336Z"
       }
     }
   ]

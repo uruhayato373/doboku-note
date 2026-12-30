@@ -602,7 +602,7 @@
       "work": "ce-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-shiken-zentaizou/youtube.longform/scene-001",
@@ -644,7 +644,42 @@
         "contentSha256": "12cf2fcb6c6b3978fbe474c525283c7e1584f61607aa0b24eb877f42229422e0"
       },
       "times": {
-        "rendered": "2026-12-29T03:13:40.065Z"
+        "rendered": "2026-12-29T03:13:40.065Z",
+        "uploaded": "2026-12-29T03:31:03.118Z",
+        "scheduled": "2026-12-29T03:31:16.748Z"
+      },
+      "delivery": {
+        "inputSha256": "e2f79663d5e6ff47dc8b49620660127e14711fd77de0f3e469830b2f6c3e6f39",
+        "marker": "dn-single-b622496f0658effc48ed18429274cd82f8debd11",
+        "uploadRequestedAt": "2026-12-29T03:30:13.433Z",
+        "videoId": "xGkYhABP6ns",
+        "processedAt": "2026-12-29T03:31:02.493Z",
+        "thumbnailRequestedAt": "2026-12-29T03:31:03.341Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/default.jpg?sqp=CLjSzNkG&rs=AOn4CLCWLUahE32obf3EfPphdr-h55RP0g",
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/mqdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLAoVEKlomaNf-kevaaaLzPL8hj51w",
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/hqdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLAaqguZ4Kq59-dWUk2WvgA_XUW42Q",
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/sddefault.jpg?sqp=CLjSzNkG&rs=AOn4CLC0rz87ASszvjnaSgVmY3xr4dhmiA",
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/maxresdefault.jpg?sqp=CLjSzNkG&rs=AOn4CLA3wrbGHqQ-NezTm6rmWznXZzDFDg",
+          "https://i9.ytimg.com/vi/xGkYhABP6ns/fhddefault.jpg?sqp=CLjSzNkG&rs=AOn4CLBE4a-w3nM4lEtCapL74slO9yygXw"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:31:07.030Z",
+        "scheduleRequestedAt": "2026-12-29T03:31:12.651Z",
+        "scheduleAt": "2027-01-08T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:31:16.748Z"
+      },
+      "platform": {
+        "id": "xGkYhABP6ns",
+        "url": "https://www.youtube.com/watch?v=xGkYhABP6ns",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/concrete-engineer/ce-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:31:07.030Z"
       }
     },
     {

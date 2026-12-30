@@ -1208,9 +1208,9 @@
       "contentDigest": "5df2a397c9b5c33876d6127edb0a5a7f13505762c76de3ed7ee2da34fcf8487d"
     },
     "pavement-1/pv-shiken-zentaizou/youtube.longform": {
-      "verdict": "fail",
-      "note": "動画の修正は不要、保留理由はリンク先のみ。説明文CTAの本番ページ https://doboku-note.com/exam/pavement/guide/overview が2026-12-29時点で令和8年度の日程のまま(題名も令和8年度)で、動画の令和9年度と時期が合わない。手元の記事は令和9年度に更新済み。本番反映を確かめてから再判定する。表紙・全20場面(欠け0)・題名・台本順は目視で問題なし、日程・手数料・時間割・2級の受験年数は手引と一致。音声は未確認",
-      "at": "2026-12-29T02:23:42.462Z",
+      "verdict": "pass",
+      "note": "再判定。前回の保留理由(リンク先が令和8年度のまま)は解消: 本番 /exam/pavement/guide/overview は200で令和9年度の題名・日程(申込2/1〜2/19、試験6/27、発表10/27)。表紙・題名・全20場面の一覧(欠け0、5・6・11・14は原寸)・台本順を確認し、切れ・重なり・誤字は見当たらない。日程は exam-calendar と一致、CTAは全体像の記事1つ。音声と動画の再生・字幕の重なりは未確認",
+      "at": "2026-12-29T03:35:21.832Z",
       "visualDigest": "576c099da15715274d3be3646c0106913c1a0b011b5c0e250480d26ddc97485f",
       "finalDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9",
       "contentDigest": "deaadb523cf0869c58d9b63ad51be846c612ac763cc6ebe689d9308f9f1a7fd9"
@@ -1224,20 +1224,28 @@
       "contentDigest": "51506ebafa28acb174f7772ae4e833c9e29e931787fb8f30e9c525452c791875"
     },
     "civil-construction-1/c1-shiken-zentaizou/youtube.longform": {
-      "verdict": "fail",
-      "note": "動画の修正は不要、保留理由はリンク先のみ。説明文CTAの本番記事 https://doboku-note.com/exam/civil-construction-1/guide/exam-overview が2026-12-29時点で題名【2026】・日程は令和8年度の手引のままで令和9年度の記載が無く、動画の令和9年度と時期が合わない。記事を令和9年度の日程に更新し本番反映を確かめて再判定する。表紙と場面23枚は文字切れ・重なり・誤字なし、台本順と一致。日程・手数料・19歳はJCTC公式ページと一致、合格率はexam-statsと一致。音声は未確認",
-      "at": "2026-12-29T02:28:40.686Z",
+      "verdict": "pass",
+      "note": "前回の保留理由(リンク先に令和9年度の記載なし)は解消。2026-12-29に本番記事の「令和9年度の日程と受検手数料」の掲載を確認。表紙と場面23枚に文字切れ・重なり・誤字なし、台本順と一致。第二次の日程はexam-calendarのpendingの記載と一致、CTAは説明文の1件。合格基準と成績通知は令和8年度手引で照合。残る軽微点: 記事の題名は【2026】、descriptionは令和8年度の日程の表記。音声は未確認",
+      "at": "2026-12-29T03:35:53.435Z",
       "visualDigest": "abd1963fc04de0c9961f0a2fcd5e1aa8dd5d7d0d989635f5e50dc99f07f04464",
       "finalDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592",
       "contentDigest": "fa56c74ee3e4069c58982e31fb10a764154d62d6b1f2f53f9adce71f9fa36592"
     },
     "it-passport/ip-shiken-zentaizou/youtube.longform": {
-      "verdict": "fail",
-      "note": "動画の修正は不要、保留理由はリンク先のみ(直前の同日 pass 記録はリンク先の本番確認前で、これで置き換える)。説明文CTAの本番記事 https://doboku-note.com/exam/it-passport/guide/overview が2026-12-29時点で旧版のままで、新制度は『2027年度から始める予定・シラバス案Ver.0.1』、試験の休止・新申込サイト・試験要綱Ver.2.1.0の記載が無く、動画の内容と時期が合わない。手元の記事は更新済み。本番反映を確かめてから再判定する。表紙・場面19枚(欠け0)・題名・台本順は目視で問題なし(軽微: 場面4は下部が茶色帯で字幕は読める、新分野の区切りが中黒で4分野にも読める)。数値と日程はexam-calendar・手元記事・exam-statsと一致、評価92問は新要綱でも確認。音声は未確認。",
-      "at": "2026-12-29T02:32:16.392Z",
+      "verdict": "pass",
+      "note": "前回 fail の理由は解消。CTA の本番記事 /exam/it-passport/guide/overview を2026-12-29に再取得(HTTP 200)し、休止・新申込サイトの日程・要綱Ver.2.1.0・出題数45/25/30・シラバス案・7,500円・合格率が動画と一致、末尾に出題傾向と学習計画へのリンクもある。表紙・場面19枚(欠け0、一覧と一部原寸)・題名・台本順は問題なし、CTAは1つ。日程は exam-calendar と一致。軽微: 場面4の新分野の区切りが中黒で4分野にも読める(場面8で3分野と分かる)、場面4の下部は茶色帯。休止・再開を予定として語るため、公開が1月19日以降になる場合は再確認が要る。音声と動画ファイルの再生は未確認",
+      "at": "2026-12-29T03:35:32.847Z",
       "visualDigest": "ede8ba2b37e0217c60841c6e15505fd763ab9426ed8e1fe494d8cb6bb2ee5dff",
       "finalDigest": "7f4b63bd9a4875e30e44bfbfb5bfb8d3fb61166d8ecb5a914cad3dcdb15c9ab9",
       "contentDigest": "7f4b63bd9a4875e30e44bfbfb5bfb8d3fb61166d8ecb5a914cad3dcdb15c9ab9"
+    },
+    "building-construction-1/bc-shiken-zentaizou/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙・場面27枚(欠け0)を確認。題名と中身が一致、場面順は台本どおり、文字切れ・重なり・誤字は一覧画像で見当たらない。令和9年度の日程はexam-calendarと一致、CTAは1つでリンク先は200。注: 2級後期の申込の場面は書面の7/13開始のみ表示し、ネット受付6/29は語りのみ(締切7/27は一致)。受検資格・手数料・受検資格の細目は一次資料とは突合していない。音声は未確認、動画本体は再生していない",
+      "at": "2026-12-29T03:53:01.785Z",
+      "visualDigest": "db225246a983ff7797da352910071d8be0830b407dfd0867b5e9f417c6a55247",
+      "finalDigest": "4b68d1f5a7c082ee17853204de8366a228f0ece2db8e4424dda94277022a9b22",
+      "contentDigest": "4b68d1f5a7c082ee17853204de8366a228f0ece2db8e4424dda94277022a9b22"
     }
   }
 }

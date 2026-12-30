@@ -5310,6 +5310,335 @@
         "expected": 3665,
         "heard": 3578
       }
+    },
+    "pavement-1/pv-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "c622effd4da4dd0b273f0d0910030639f2638b3a7d6c1a9d325b10cb2dc67540",
+      "at": "2026-12-29T03:42:47.372Z",
+      "similarity": 0.954,
+      "sceneSimilarityMin": 0.818,
+      "sceneSimilarityMinScene": 0,
+      "sceneCount": 20,
+      "tokenMisreads": [
+        {
+          "scene": 2,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 2,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 4,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 4,
+          "token": "11年",
+          "expected": "ジュウイチネン"
+        },
+        {
+          "scene": 5,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 5,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 5,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 5,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 6,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 6,
+          "token": "6",
+          "expected": "ロク"
+        },
+        {
+          "scene": 8,
+          "token": "10都",
+          "expected": "ジュウト"
+        },
+        {
+          "scene": 12,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 13,
+          "token": "1日",
+          "expected": "イチニチ"
+        },
+        {
+          "scene": 13,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 16,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 17,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 17,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 17,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 17,
+          "token": "2件",
+          "expected": "ニケン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4106,
+        "heard": 4039
+      }
+    },
+    "it-passport/ip-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "4772d897aa8bae340fdf419c4d621f479502557e3e64ba7a05bfb00c428c4e3e",
+      "at": "2026-12-29T03:43:24.508Z",
+      "similarity": 0.98,
+      "sceneSimilarityMin": 0.955,
+      "sceneSimilarityMinScene": 5,
+      "sceneCount": 19,
+      "tokenMisreads": [
+        {
+          "scene": 1,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 2,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT",
+          "expected": "アイテイイ"
+        },
+        {
+          "scene": 2,
+          "token": "IT系",
+          "expected": "アイテイイケエ"
+        },
+        {
+          "scene": 3,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 5,
+          "token": "CBT方",
+          "expected": "シイビイティイカタ"
+        },
+        {
+          "scene": 6,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "AI時",
+          "expected": "エエアイトキ"
+        },
+        {
+          "scene": 7,
+          "token": "3分",
+          "expected": "サンプン"
+        },
+        {
+          "scene": 8,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 9,
+          "token": "IRT",
+          "expected": "アイアアルティイ"
+        },
+        {
+          "scene": 10,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 11,
+          "token": "IPA",
+          "expected": "アイピイエエ"
+        },
+        {
+          "scene": 12,
+          "token": "ITパスポート",
+          "expected": "アイテイイパスポオト"
+        },
+        {
+          "scene": 15,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 4057,
+        "heard": 4006
+      }
+    },
+    "civil-construction-1/c1-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "2daa3c42814be55fcf95c1d6a985a2d7b44cbb688a52c2fc4ecc0be87c593021",
+      "at": "2026-12-29T03:43:59.180Z",
+      "similarity": 0.975,
+      "sceneSimilarityMin": 0.952,
+      "sceneSimilarityMinScene": 12,
+      "sceneCount": 24,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 6,
+          "token": "3年",
+          "expected": "サンネン"
+        },
+        {
+          "scene": 7,
+          "token": "5年",
+          "expected": "ゴネン"
+        },
+        {
+          "scene": 16,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3870,
+        "heard": 3768
+      }
+    },
+    "building-construction-1/bc-shiken-zentaizou/youtube.longform": {
+      "videoSha256": "cdf7aae004c225b085952cdd5cd2d01ca20141b4e3a861b9c2e9d1efd521dcd1",
+      "at": "2026-12-29T03:53:33.784Z",
+      "similarity": 0.959,
+      "sceneSimilarityMin": 0.859,
+      "sceneSimilarityMinScene": 15,
+      "sceneCount": 27,
+      "tokenMisreads": [
+        {
+          "scene": 7,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 12,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 15,
+          "token": "8年",
+          "expected": "ハチネン"
+        },
+        {
+          "scene": 15,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 17,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 18,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 18,
+          "token": "12月",
+          "expected": "ジュウニガツ"
+        },
+        {
+          "scene": 18,
+          "token": "2月",
+          "expected": "ニガツ"
+        },
+        {
+          "scene": 19,
+          "token": "1級",
+          "expected": "イッキュウ"
+        },
+        {
+          "scene": 19,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 24,
+          "token": "2月",
+          "expected": "ニガツ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 3767,
+        "heard": 3572
+      }
     }
   }
 }

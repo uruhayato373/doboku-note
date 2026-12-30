@@ -8,7 +8,7 @@
       "work": "gs-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "rendered",
+      "status": "scheduled",
       "media": {
         "cover": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "administrative-scrivener/gs-shiken-zentaizou/youtube.longform/scene-001",
@@ -50,7 +50,42 @@
         "contentSha256": "bc62c3b2fb4db309f70229418a77d9024521d62907b84bc2ef479d2b5bffa280"
       },
       "times": {
-        "rendered": "2026-12-29T03:14:34.210Z"
+        "rendered": "2026-12-29T03:14:34.210Z",
+        "uploaded": "2026-12-29T03:47:14.244Z",
+        "scheduled": "2026-12-29T03:47:23.003Z"
+      },
+      "delivery": {
+        "inputSha256": "16653672402a52c19d437046036b11646e67563c962c36ef9023802f00059c94",
+        "marker": "dn-single-e3ccb70f79b4fd89c0eab005288151bf01c0df9c",
+        "uploadRequestedAt": "2026-12-29T03:46:04.688Z",
+        "videoId": "_hE1Hh3iujU",
+        "processedAt": "2026-12-29T03:47:13.668Z",
+        "thumbnailRequestedAt": "2026-12-29T03:47:14.387Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/default.jpg?sqp=CLzZzNkG&rs=AOn4CLBmnBYKzjO81rpa21m3WVoVcrTaFg",
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/mqdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLAHTn1YLEgWkSOKiTq-RdG5fwQrqQ",
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/hqdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLAQ8QEMuZ_MQs0tANEUrKIvP_gOiA",
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/sddefault.jpg?sqp=CLzZzNkG&rs=AOn4CLDEJ344ciGZc7qXcmd48VWO7fKifQ",
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/maxresdefault.jpg?sqp=CLzZzNkG&rs=AOn4CLDU8BPiZl5tASrJ7Hf74m5l9BNhKQ",
+          "https://i9.ytimg.com/vi/_hE1Hh3iujU/fhddefault.jpg?sqp=CLzZzNkG&rs=AOn4CLCakR50ErhUjly_WT_8CYwnwCw-EQ"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T03:47:18.034Z",
+        "scheduleRequestedAt": "2026-12-29T03:47:19.225Z",
+        "scheduleAt": "2027-01-12T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T03:47:23.003Z"
+      },
+      "platform": {
+        "id": "_hE1Hh3iujU",
+        "url": "https://www.youtube.com/watch?v=_hE1Hh3iujU",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/administrative-scrivener/gs-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T03:47:18.034Z"
       }
     }
   ]

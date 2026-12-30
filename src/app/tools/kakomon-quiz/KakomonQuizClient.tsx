@@ -1,6 +1,5 @@
 "use client";
 
-import { eyebrowClass } from '@/components/ui/Eyebrow/Eyebrow';
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import Link from "next/link";
 import Button, { ButtonLink } from "@/components/ui/Button/Button";
@@ -10,10 +9,7 @@ import { correctLabel, isCorrectChoice } from "@/lib/quiz/grading";
 import { event } from "@/lib/gtag";
 import {
   buildQuizFunnelEvent,
-  quizInterestStorageKey,
-  shouldShowMenuPremium,
   type QuizFunnelMode,
-  type QuizFunnelPlacement,
 } from "@/lib/quiz/funnel";
 import { fieldKeyOfId, fieldLabel } from "@/lib/quiz/fields";
 import {
@@ -74,8 +70,6 @@ export type KakomonQuizConfig = {
   specialties?: readonly { subject: string; label: string }[];
   placeholderYears?: QuizDataset["years"];
   placeholderSubjects?: NonNullable<QuizDataset["subjects"]>;
-  /** Phase 0の匿名Premium需要テスト対象。現時点では1級土木だけを有効化する。 */
-  premiumPilot?: boolean;
   noteCta: QuizNoteCta;
   /** 過去問 PDF の収録範囲がある試験（技術士一次）。収録外の年度・部門には reviewCta と注意書きを出す */
   resultCoverage?: { pageMatch: string; reviewCta: QuizNoteCta };
@@ -90,7 +84,6 @@ const DEFAULT_CONFIG: KakomonQuizConfig = {
   sourceNote:
     "出典: 1級土木施工管理技術検定 第一次検定 過去問（各設問は原典で照合済み）。施工管理法（応用能力）等の図・記述系設問は4択演習の対象外です。",
   yearTitleSuffix: "・第一次検定",
-  premiumPilot: true,
   placeholderYears: quizYearList('civil-1'),
   noteCta: {
     id: "civil-1-ichiji",
@@ -604,10 +597,6 @@ function MenuScreen({
         onSelect={(field) => onStart({ kind: "review", field })}
       />
 
-      {config.premiumPilot && shouldShowMenuPremium(completionCount, wrongCount) && (
-        <PremiumInterestCard config={config} placement="quiz_menu" mode="menu" />
-      )}
-
       {config.showSubjects && (data?.subjects ?? config.placeholderSubjects) && (
         <>
           <div className={`${TOOL_LABEL} mb-3`}>
@@ -704,7 +693,7 @@ function QuizRunner({
   onRecord: (id: string, isCorrect: boolean) => void;
   onComplete: () => number;
   onExit: () => void;
-  modeKind: Exclude<QuizFunnelMode, "menu">;
+  modeKind: QuizFunnelMode;
   specialty: string | null;
 }) {
   // 再開は解答済みを数えに入れ、最初の未解答から。全部解答済みなら結果を出す
@@ -799,9 +788,6 @@ function QuizRunner({
           </div>
         </div>
 
-        {config.premiumPilot && (
-          <PremiumInterestCard config={config} placement="quiz_result" mode={modeKind} />
-        )}
         <FunnelLinks config={config} mode={modeKind} questions={questions} specialty={specialty} />
         <WrittenGuideLinks
           guides={writtenGuidesFor(config.exam, specialty)}
@@ -950,90 +936,6 @@ function QuizRichText({
 
 /* ---------------- 送客導線 ---------------- */
 
-function PremiumInterestCard({
-  config,
-  placement,
-  mode,
-}: {
-  config: KakomonQuizConfig;
-  placement: QuizFunnelPlacement;
-  mode: QuizFunnelMode;
-}) {
-  const [selected, setSelected] = useState<Set<string>>(new Set());
-
-  useEffect(() => {
-    const current = new Set<string>();
-    for (const action of ["premium_intent", "email_interest", "line_interest"] as const) {
-      try {
-        if (localStorage.getItem(quizInterestStorageKey(config.exam, action)) === "1") current.add(action);
-      } catch {
-        /* localStorage不可でも表示と計測は継続 */
-      }
-    }
-    setSelected(current);
-    event(buildQuizFunnelEvent("premium_view", { exam: config.exam, placement, mode }));
-  }, [config.exam, mode, placement]);
-
-  function markInterest(action: "premium_intent" | "email_interest" | "line_interest") {
-    const key = quizInterestStorageKey(config.exam, action);
-    let alreadySent = selected.has(action);
-    try {
-      alreadySent ||= localStorage.getItem(key) === "1";
-      if (!alreadySent) localStorage.setItem(key, "1");
-    } catch {
-      /* localStorage不可時は現在のmount内だけ重複を抑える */
-    }
-    if (!alreadySent) event(buildQuizFunnelEvent(action, { exam: config.exam, placement, mode }));
-    setSelected((previous) => new Set(previous).add(action));
-  }
-
-  const interestButton = (
-    action: "email_interest" | "line_interest",
-    title: string,
-    description: string,
-  ) => {
-    const active = selected.has(action);
-    return (
-      <button
-        type="button"
-        onClick={() => markInterest(action)}
-        aria-pressed={active}
-        className="focus-ring rounded-card-content border border-(--rule-soft) bg-(--paper) p-3 text-left transition-colors hover:border-(--accent)"
-      >
-        <span className="block text-sm font-bold text-(--ink)">{active ? "希望を記録しました" : title}</span>
-        <span className="mt-1 block text-xs leading-5 text-(--ink-muted)">{description}</span>
-      </button>
-    );
-  };
-
-  const mainSelected = selected.has("premium_intent");
-  return (
-    <section className="card-surface-section mt-6 overflow-hidden" aria-labelledby={`premium-${placement}`}>
-      <div className="border-b border-(--rule-soft) bg-(--accent-fill) px-5 py-3">
-        <span className={eyebrowClass('label', 'accent')}>Premium 準備中</span>
-      </div>
-      <div className="p-5 sm:p-6">
-        <h2 id={`premium-${placement}`} className="font-serif text-xl font-black text-(--ink) sm:text-2xl">
-          解くだけで終わらない学習管理へ
-        </h2>
-        <p className="mt-2 text-sm leading-7 text-(--ink-body)">
-          全{quizQuestionCount("civil-1")}問の無料演習はそのまま。苦手分野の分析、復習スケジュール、端末間同期を追加する買い切り機能を検討しています。
-        </p>
-        <div className="mt-4 rounded-card-content bg-(--bg) p-4 text-sm leading-6 text-(--ink-body)">
-          資格ごとの買い切りを検討しています。利用希望を匿名で記録するだけで、決済や連絡先の入力はありません。
-        </div>
-        <Button onClick={() => markInterest("premium_intent")} aria-pressed={mainSelected} size="md" block className="mt-4">
-          {mainSelected ? "利用希望を記録しました" : "この内容なら使いたい（匿名で記録）"}
-        </Button>
-        <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {interestButton("email_interest", "メールで学習レポート", "復習状況と先行案内。今はアドレスを取得しません")}
-          {interestButton("line_interest", "LINEで試験日通知", "試験日・合格発表など期限通知。今は友だち追加しません")}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function FunnelLinks({
   config,
   mode,
@@ -1041,7 +943,7 @@ function FunnelLinks({
   specialty,
 }: {
   config: KakomonQuizConfig;
-  mode: Exclude<QuizFunnelMode, "menu">;
+  mode: QuizFunnelMode;
   questions: readonly QuizQuestion[];
   specialty: string | null;
 }) {

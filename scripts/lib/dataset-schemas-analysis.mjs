@@ -312,17 +312,18 @@ export const MonetizationCoverage = z
   })
   .meta({ title: '収益導線の網羅' });
 
-// ---- 演習アプリの有料化ファネル（analysis.quiz-premium-funnel・scripts/reports/report-quiz-premium-funnel.mjs が書く） ----
+// ---- 無料演習の利用（analysis.quiz-premium-funnel・scripts/reports/report-quiz-premium-funnel.mjs が書く） ----
 
+// premium*・*InterestUsers・gates は、有料版の購入意向を測っていた 2026-12-30 までの記録だけが持つ
 const QuizFunnelMetrics = z.object({
   quizUsers: count('演習の利用者（quiz_start の totalUsers）'),
   quizCompletions: count('演習の完了数（quiz_complete のイベント数）'),
   reviewUsers: count('復習の利用者'),
-  premiumViewUsers: count('有料プランの閲覧者'),
-  premiumIntentUsers: count('購入意向を示した利用者'),
-  premiumIntentRate: z.number().min(0).nullable().describe('購入意向 ÷ 閲覧（0〜1）。閲覧 0 のとき null'),
-  emailInterestUsers: count('メール関心'),
-  lineInterestUsers: count('LINE 関心'),
+  premiumViewUsers: count('有料プランの閲覧者').optional(),
+  premiumIntentUsers: count('購入意向を示した利用者').optional(),
+  premiumIntentRate: z.number().min(0).nullable().describe('購入意向 ÷ 閲覧（0〜1）。閲覧 0 のとき null').optional(),
+  emailInterestUsers: count('メール関心').optional(),
+  lineInterestUsers: count('LINE 関心').optional(),
   noteCtaUsers: count('note への遷移'),
   secondCompleteUsers: count('2 回目の完了（2026-12-25〜）').optional(),
   writtenGuideUsers: count('記述の解説への移動（2026-12-25〜）').optional(),
@@ -338,17 +339,17 @@ const QuizStage = z.object({
 
 const QuizDeviceStages = z.object({ mobile: z.array(QuizStage), desktop: z.array(QuizStage), tablet: z.array(QuizStage) }).strict().nullable();
 
-/** 演習アプリの有料化 Phase 0 の判定（data/analysis/quiz-premium-funnel.json）。未計測は 0 件でなく not_measured */
+/** 無料演習の利用（data/analysis/quiz-premium-funnel.json）。未計測は 0 件でなく not_measured */
 export const QuizPremiumFunnel = z
   .discriminatedUnion('measured', [
-    z.object({ schemaVersion: z.literal(1), measured: z.literal(false), status: z.literal('not_measured'), source: z.null(), metrics: z.null(), gates: z.null() }).strict(),
+    z.object({ schemaVersion: z.literal(1), measured: z.literal(false), status: z.literal('not_measured'), source: z.null(), metrics: z.null(), gates: z.null().optional() }).strict(),
     z.object({
       schemaVersion: z.literal(1),
       measured: z.literal(true),
-      status: z.enum(['ready', 'collecting']).describe('ready は 3 つの条件が全部成立'),
+      status: z.enum(['measured', 'ready', 'collecting']).describe('measured は数えただけ。ready・collecting は 2026-12-30 までの購入意向の判定'),
       source: z.object({ startDate: jstDate('計測の開始日'), endDate: jstDate('計測の終了日'), pagePath: z.string().min(1).describe('対象ページ') }).strict(),
       metrics: QuizFunnelMetrics,
-      gates: z.object({ quizUsers100: z.boolean().describe('利用者 100 人以上'), premiumIntentRate5Pct: z.boolean().describe('購入意向が閲覧の 5% 以上'), premiumIntentUsers10: z.boolean().describe('購入意向 10 人以上') }).strict(),
+      gates: z.object({ quizUsers100: z.boolean().describe('利用者 100 人以上'), premiumIntentRate5Pct: z.boolean().describe('購入意向が閲覧の 5% 以上'), premiumIntentUsers10: z.boolean().describe('購入意向 10 人以上') }).strict().optional(),
       peFirstStage: z.object({ quizUsers: count('利用者'), secondCompleteUsers: count('2 回目の完了'), writtenGuideUsers: count('記述の解説への移動') }).strict().nullable().optional(),
       stages: z.object({ civil1: z.array(QuizStage), peFirstStage: z.array(QuizStage) }).strict().optional().describe('資格別の段の人数'),
       deviceStages: z.object({ civil1: QuizDeviceStages, peFirstStage: QuizDeviceStages }).strict().optional().describe('端末別の段の人数。端末別の行を取っていない記録は null'),
@@ -357,12 +358,14 @@ export const QuizPremiumFunnel = z
   .superRefine((f, ctx) => {
     if (!f.measured) return;
     const { metrics: m, gates: g } = f;
+    if ((f.status === 'measured') !== !g) flag(ctx, ['status'], `status ${f.status} が gates の有無と合わない`);
+    if (!g) return;
     if (g.quizUsers100 !== m.quizUsers >= 100) flag(ctx, ['gates', 'quizUsers100'], '利用者 100 人の条件が metrics と合わない');
     if (g.premiumIntentUsers10 !== m.premiumIntentUsers >= 10) flag(ctx, ['gates', 'premiumIntentUsers10'], '購入意向 10 人の条件が metrics と合わない');
     if (g.premiumIntentRate5Pct !== (m.premiumIntentRate !== null && m.premiumIntentRate >= 0.05)) flag(ctx, ['gates', 'premiumIntentRate5Pct'], '購入意向 5% の条件が metrics と合わない');
     if ((f.status === 'ready') !== Object.values(g).every(Boolean)) flag(ctx, ['status'], `status ${f.status} が 3 条件の成否と合わない`);
   })
-  .meta({ title: '演習アプリの有料化ファネル' });
+  .meta({ title: '無料演習の利用' });
 
 // ---- 転職アフィリエイトのファネル（analysis.career-funnel・scripts/reports/report-career-funnel.mjs が書く） ----
 

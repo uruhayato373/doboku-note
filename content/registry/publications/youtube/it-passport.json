@@ -8,7 +8,7 @@
       "work": "ip-shiken-zentaizou",
       "account": "youtube:main",
       "format": "longform",
-      "status": "qa_passed",
+      "status": "scheduled",
       "media": {
         "cover": "it-passport/ip-shiken-zentaizou/youtube.longform/cover",
         "scene-001": "it-passport/ip-shiken-zentaizou/youtube.longform/scene-001",
@@ -33,7 +33,59 @@
         "video": "it-passport/ip-shiken-zentaizou/youtube.longform/video",
         "subtitles": "it-passport/ip-shiken-zentaizou/youtube.longform/subtitles"
       },
-      "copy": "content/sns/video-packs/it-passport/ip-shiken-zentaizou/youtube.json#longform"
+      "copy": "content/sns/video-packs/it-passport/ip-shiken-zentaizou/youtube.json#longform",
+      "publishAt": "2027-01-15T03:15:00Z",
+      "review": {
+        "visual": {
+          "status": "approved",
+          "by": "policy",
+          "at": "2026-12-29T03:47:03.372Z",
+          "digest": "ede8ba2b37e0217c60841c6e15505fd763ab9426ed8e1fe494d8cb6bb2ee5dff"
+        }
+      },
+      "approval": {
+        "by": "policy",
+        "at": "2026-12-29T03:47:03.372Z",
+        "contentSha256": "5ec638c61dde9c7b627f71f003fb33312374f31e23c4f99a329e0f9321efa1a7"
+      },
+      "times": {
+        "rendered": "2026-12-29T08:05:37.816Z",
+        "uploaded": "2026-12-29T08:12:13.581Z",
+        "scheduled": "2026-12-29T08:12:22.063Z"
+      },
+      "delivery": {
+        "inputSha256": "e15544a9f17ae5c28d50c0e1120626197cb67dfdb979b70611b6d921d8bcaeb0",
+        "marker": "dn-single-6dc9ed197b63d3209839d2da517dc61e7ffb2147",
+        "uploadRequestedAt": "2026-12-29T08:11:19.491Z",
+        "videoId": "jIRcKqssIQ0",
+        "processedAt": "2026-12-29T08:12:12.821Z",
+        "thumbnailRequestedAt": "2026-12-29T08:12:13.697Z",
+        "thumbnailUrls": [
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/default.jpg?sqp=CNjVzdkG&rs=AOn4CLC8D7vV69HN7SfvbueMl0AcNfvWZw",
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/mqdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLAnpGZP4v2HlyC_Vn9kVkSs2tUoUA",
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/hqdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLAmUGFKtT-g8BlO3cBdHJr1QtqF2Q",
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/sddefault.jpg?sqp=CNjVzdkG&rs=AOn4CLCNLj8K93iPPHmaR9eLFtTChGCKrA",
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/maxresdefault.jpg?sqp=CNjVzdkG&rs=AOn4CLDwUWJywvBtpjw5YBSLI75V0N-0EA",
+          "https://i9.ytimg.com/vi/jIRcKqssIQ0/fhddefault.jpg?sqp=CNjVzdkG&rs=AOn4CLBJ9y4rFwqnhZZF1mgRq-lqx3greA"
+        ],
+        "thumbnailAcceptedAt": "2026-12-29T08:12:17.267Z",
+        "scheduleRequestedAt": "2026-12-29T08:12:18.665Z",
+        "scheduleAt": "2027-01-15T03:15:00Z",
+        "scheduledVerifiedAt": "2026-12-29T08:12:22.063Z"
+      },
+      "platform": {
+        "id": "jIRcKqssIQ0",
+        "url": "https://www.youtube.com/watch?v=jIRcKqssIQ0",
+        "privacy": "private",
+        "evidence": {
+          "kind": "publisher-live-check",
+          "ref": "content/sns/video-packs/it-passport/ip-shiken-zentaizou/youtube.json#longform"
+        }
+      },
+      "thumbnail": {
+        "status": "set",
+        "setAt": "2026-12-29T08:12:17.267Z"
+      }
     }
   ]
 }

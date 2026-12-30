@@ -13,7 +13,7 @@
 
 // ---- 1. 組版ファイル名・白紙・本文なし ------------------------------------------
 
-const RE_INDD = /(?:印刷管理情報[：:][\s　]*)?25802[\s　]*[(（]CS[)）][0-9０-９]*\.indd(?:[\s　]+[0-9０-９]{1,3}(?![0-9０-９.．]))?/g;
+const RE_INDD = /(?:印刷管理情報[：:][\s　]*)?25802[\s　]*[(（]CS[)）][\s　]*[0-9０-９]*\.[\s　]*indd(?:[\s　]+[0-9０-９]{1,3}(?![0-9０-９.．]))?/g;
 const BLANK = '[（(][\\s　]*白[\\s　]*紙[\\s　]*[）)]';
 const NOBODY = '[（(][\\s　]*本[\\s　]*文[\\s　]*な[\\s　]*し[\\s　]*[）)]';
 const RE_ARTIFACT = new RegExp(`${RE_INDD.source}|${BLANK}|${NOBODY}`, 'g');
@@ -78,7 +78,7 @@ const DASH = '[-－―‐−–ー]';
 const RE_FOLIO_DASHED = new RegExp(`^[\\s　]*${DASH}[\\s　]*([0-9０-９]{1,4})[\\s　]*${DASH}[\\s　]*$`);
 const RE_FOLIO_PAIR = new RegExp(`^[\\s　]*([0-9０-９]{1,2}|[Ⅰ-Ⅹ])[\\s　]*${DASH}[\\s　]*([0-9０-９]{1,4})[\\s　]*$`);
 const RE_FOLIO_BARE = /^[\s　]*([0-9０-９]{1,4})[\s　]*$/;
-/** 横棒で挟まない番号は、版面の下端（最後の 3 行）にあるものだけを候補にする */
+/** 横棒で挟まない番号は、版面の下端（最後の 3 行）か、横向きの頁で番号が先に読まれる 1 行目だけを候補にする */
 const TAIL_LINES = 3;
 
 function folioOf(line) {
@@ -105,7 +105,8 @@ export function findSequentialFolios(pages) {
     if (content.length === 1 && folioOf(content[0])?.style === 'bare') folios.set(page, [content[0].trim()]);
     content.forEach((line, index) => {
       const folio = folioOf(line);
-      if (!folio || (!folio.anywhere && index < content.length - TAIL_LINES)) return;
+      const atEdge = index >= content.length - TAIL_LINES || (index === 0 && folio?.style === 'bare');
+      if (!folio || (!folio.anywhere && !atEdge)) return;
       candidates.push({ page, text: line.replace(/^[\s　]+|[\s　]+$/g, ''), key: `${folio.style}|${folio.number - page}` });
     });
   }
