@@ -1,0 +1,2436 @@
+{
+  "revisions": {
+    "cover-pop-20261230": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #33356B と濃色 #24264F、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『必須I 8年分』『全16問を』『並べる』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-cover.41d982bd.png",
+          "sha256": "41d982bd44fdca32dd61e78d8f25bbd9bb69edce7928a9ff286eba332378f77e"
+        },
+        "generatedAt": "2026-12-30T10:54:04.816Z"
+      },
+      "copy": {
+        "exam": "pe-construction",
+        "headline": [
+          "必須I 8年分",
+          "全16問を",
+          "並べる"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/cover-pop.c9cc518e.png",
+        "sha256": "c9cc518e2888f33ab6f115bc4a74aba7b02408ef0b0eeaec158dadcd3cc1e990",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "41d982bd44fdca32dd61e78d8f25bbd9bb69edce7928a9ff286eba332378f77e"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-30T10:54:04.816Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261230": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "pain",
+          "inputSha256": "9831ba7cfbe2f1933ffa2959f7daf7e1235d083db1f0ca305ae725035189dc5c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『こんな状態ではありませんか』。 図に入れる文字: 『年度ごとにしか読んでいない』 『全体の並びが分からない』 『テーマを決められない』。 この場面の説明（文字にしない）: 必須科目Ⅰの準備で、何が問われてきたのかを一度も一望しないまま、手元の年度だけを読んでいないでしょうか。全体が見えないと、準備するテーマを決める根拠が持てません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-pain.985989fb.png",
+              "sha256": "985989fb1a3f3f710444425cb3f0253abe3c43305b4a78056d9a308a5eac0213"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/pain-diagram.ecf6db52.png",
+            "sha256": "ecf6db5276832f475c146b1f226a516f7c625fe1b5b349428d5ae6ab07408ddd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "985989fb1a3f3f710444425cb3f0253abe3c43305b4a78056d9a308a5eac0213"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "premise",
+          "inputSha256": "6de58f15c834803e34329e463959dca8f64fca7cfa58a62f1ab377ace181efbe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『読み方の違い』。 左の列の見出し『名前だけ集める』、右の列の見出し『問いまで並べる』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『テーマの名称』 右『対象と条件』、2行目 左『分野の知識』 右『小問の聞き方』。 この場面の説明（文字にしない）: よくある思い込みが一つあります。テーマの名前を集めれば準備になる、という考えです。実際の設問には、対象や条件、小問ごとの聞き方が書かれています。名前だけ並べると、そこが抜け落ちます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-premise.62e2ae26.png",
+              "sha256": "62e2ae26df74327a04c8407a7408c42a0b6f4d5fa62c812719e54dcae713c691"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/premise-diagram.644280ca.png",
+            "sha256": "644280ca184611a87d7a2b7d556a973cae5d5fc502aa8f38fee3020f1d351bcf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "62e2ae26df74327a04c8407a7408c42a0b6f4d5fa62c812719e54dcae713c691"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "promise",
+          "inputSha256": "9a6a7901fa59cf5cafc017c4bf21124869c9d828dd07ed64098922348ec5d55a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『この動画の流れ』。 図に入れる文字: 『16問の一覧』 『変わらない問い方』 『変わった条件』 『通しの確認』。 この場面の説明（文字にしない）: この動画では、8年分の問題を一覧にしたうえで、問われ方の変わらない所と、変わった所を順に示します。最後に、問いで確かめます。過去の問いを並べる内容で、次の年度の見通しは話しません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-promise.ac267c17.png",
+              "sha256": "ac267c17d0c97bbb82dd7a0d85cef6edd3b916fa08adbe70613250dc8d19927e"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/promise-diagram.b35c8282.png",
+            "sha256": "b35c8282581e3550abb98329f91c4d473c50a8d3a81fe61582e3136c44b1e9d6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ac267c17d0c97bbb82dd7a0d85cef6edd3b916fa08adbe70613250dc8d19927e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "form-title",
+          "inputSha256": "f866278e22662749c260a6e18fae6722235eabc1eea7630a717c879667ce4851",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問題の形』。 図に入れる文字: 『2問から1問を選ぶ』。 この場面の説明（文字にしない）: まず、問題の形を確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-form-title.86a4a011.png",
+              "sha256": "86a4a011dfc7a2e2f31e1b4f4720dc55a788043bd71fee056ede2d2b60d8d871"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/form-title-diagram.c2f49577.png",
+            "sha256": "c2f4957725398860a79e1e7ca739e09892993c976df377b8b3c03a5cfd438bfa",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "86a4a011dfc7a2e2f31e1b4f4720dc55a788043bd71fee056ede2d2b60d8d871"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "form-basic",
+          "inputSha256": "68e97037558e9aa8f9b1d9fca2d551f8347f1ec3afb4429c4d880a69ae9d659d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『8年分の問題の数』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『毎年度』 『2問（Ⅰ-1とⅠ-2）』、2行目 『解答』 『1問を選ぶ』、3行目 『8年分』 『16問』。 この場面の説明（文字にしない）: 必須科目Ⅰは、毎年、Ⅰ-1とⅠ-2の2問が出ます。このうち1問を選び、答案用紙にまとめて解答します。建設部門全般から出る問題です。8年分で、合わせて16問になります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-form-basic.a671d527.png",
+              "sha256": "a671d527446f091b1a2df3cdbb063aa2f486c049587590a236ed3968d692cf28"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/form-basic-diagram.2cd6c4b1.png",
+            "sha256": "2cd6c4b1d7e406cadb9d1ab5924df11a4d0ae9c1ea6af0b79cc043a2de441be9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a671d527446f091b1a2df3cdbb063aa2f486c049587590a236ed3968d692cf28"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "form-sheets",
+          "inputSha256": "176953dc3ab0a001959314a3e8088f1095d89c8c5a01efd043ff96cbfd19e5be",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『枚数の指定』。 左の列の見出し『令和元年度』、右の列の見出し『令和2〜8年度』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『3枚以内』 右『3枚を用いて』。 この場面の説明（文字にしない）: 答案用紙の書き方は、令和元年度が3枚以内でした。令和2年度から8年度は、3枚を用いてまとめよ、という指定です。同じ3枚でも、言い回しは途中で変わっています。受ける年度の指定は、公式の案内と問題文で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-form-sheets.a80a8aa8.png",
+              "sha256": "a80a8aa877f9654b9cccb7a8abd99c4296e57e68912e53bd473d88291acfca99"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/form-sheets-diagram.f4a3f68e.png",
+            "sha256": "f4a3f68ece7e364c102a16140166ba3ef889aed9849a578ab5754645e9e401f6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a80a8aa877f9654b9cccb7a8abd99c4296e57e68912e53bd473d88291acfca99"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "form-four",
+          "inputSha256": "f748188e06fef0c1117e1d9f012925af790070a31d82aecb31ab6193a4cc4ed5",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問の骨組み』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『(1)』 『課題を抽出する』、2行目 『(2)』 『解決策を示す』、3行目 『(3)』 『解決策の先を考える』、4行目 『(4)』 『要件を述べる』。 この場面の説明（文字にしない）: どの問題も、小問は4つです。1つ目で課題を抽出し、2つ目で解決策を示します。3つ目は解決策の先に起きることを問い、4つ目は業務として行うときの要件を問います。この骨組みを先に頭に入れて、一覧を見てください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-form-four.46f25e39.png",
+              "sha256": "46f25e395e6ef855c4b604c49141353e8b828a7db8501517041f999a7b203173"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/form-four-diagram.76134dbd.png",
+            "sha256": "76134dbd2e9ee1651fd4e2f6374bc32e69569fa233fac2d708cf5d6f3584093d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "46f25e395e6ef855c4b604c49141353e8b828a7db8501517041f999a7b203173"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list-title",
+          "inputSha256": "6c698902e3633cceef3e8d12716ccf84c67aa46ba461fe4425c768d87c5329a8",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『16問の一覧』。 図に入れる文字: 『主題は問題文の要約』。 この場面の説明（文字にしない）: ここから、16問を一覧にします。題は、問題文の主題を短くまとめたもので、こちらの要約です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-list-title.cba99281.png",
+              "sha256": "cba992812cd4af1c1a032525b5fc113599a8c6c39c6d261bebf793b2892251c7"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/list-title-diagram.1e0eb716.png",
+            "sha256": "1e0eb7162ac39fde242c54ed26f662c97e18e9aeaac9989c3eb4264d973013ad",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "cba992812cd4af1c1a032525b5fc113599a8c6c39c6d261bebf793b2892251c7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list-a",
+          "inputSha256": "dd3c09cecc8a2133fd438904b23afb701832d41ef8c755441c81c2dc12b94180",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和元〜4年度（Ⅰ-1／Ⅰ-2）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『元年度』 『生産性向上／国土強靱化』、2行目 『2年度』 『担い手確保／老朽化』、3行目 『3年度』 『循環型社会／風水害』、4行目 『4年度』 『DX／脱炭素』。 この場面の説明（文字にしない）: 前半の4年分です。令和元年度は、生産性の向上と国土強靱化。2年度は、中小建設業の担い手と、インフラの老朽化。3年度は、循環型社会と風水害。4年度は、DXとカーボンニュートラルでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-list-a.00ed3340.png",
+              "sha256": "00ed3340e22c024272d33f16b737121aea131496028dac4c4800da8d7a5ff8ca"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/list-a-diagram.193d3780.png",
+            "sha256": "193d37803af2ab466c5de2b02f832bb7df4742ca726944b30337acb20d2f7695",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "00ed3340e22c024272d33f16b737121aea131496028dac4c4800da8d7a5ff8ca"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list-b",
+          "inputSha256": "0116668a53cb842e981b3cf1cc1aa7fc9eb5a0ee14a899c5b8e73a8455b1d89c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和5〜8年度（Ⅰ-1／Ⅰ-2）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『5年度』 『巨大地震／メンテ第2期』、2行目 『6年度』 『地域づくり／復旧復興』、3行目 『7年度』 『建設業／経済成長』、4行目 『8年度』 『新技術・DX／グリーンインフラ』。 この場面の説明（文字にしない）: 後半の4年分です。5年度は、巨大地震と、メンテナンスの第2フェーズ。6年度は、地域づくりと、災害後の復旧復興。7年度は、持続可能な建設業と、経済成長の社会資本整備。8年度は、新技術・DXと、グリーンインフラでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-list-b.17f14502.png",
+              "sha256": "17f145029f1569e709c1ddcc25dc43dc7ff40503037a6d25deb15d50b739da45"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/list-b-diagram.a86ea70b.png",
+            "sha256": "a86ea70bc736f853438c6d318d0597fbfbb061aaeec0f9fbad5b32dffd7d7eef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "17f145029f1569e709c1ddcc25dc43dc7ff40503037a6d25deb15d50b739da45"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list-note",
+          "inputSha256": "e66aac448f5726735db33dfbbf3fadebad14bedd1cf22f06f01509a360e6ef17",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次に見ること』。 図に入れる文字: 『主題の中身』 『問いに付いた条件』 『小問(3)の聞き方』。 この場面の説明（文字にしない）: 一覧の上だけを見ると、毎年ばらばらのテーマに見えます。しかし、問題文まで読むと、毎年の条件の付き方に共通点と違いがあります。次の章で、年度順に1問ずつ見ていきます。 前回の不合格の理由を直す: 矢印: 「主題の中身」「問いに付いた条件」「小問(3)の聞き方」は次の章で見る並列の観点で、語りに順序も因果も無いのに矢印でつながれている。矢印を外し、3つを横に並べるだけにする（図と文字はそのままでよい）。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-list-note.893f077a.png",
+              "sha256": "893f077a8b43c283fdee0f66bd606b2adc0a3f2113ab0172a863f9522ed1e188"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/list-note-diagram.8b587c13.png",
+            "sha256": "8b587c1384d2a83159b2adf3c48c2af793fc7eead17eb17b7d05f0e89f1f5761",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "893f077a8b43c283fdee0f66bd606b2adc0a3f2113ab0172a863f9522ed1e188"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字を照合して一致。3観点は矢印なしの並列。文字と図は切れていない（丸の外周は左右端に近いが欠けなし）。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "y-title",
+          "inputSha256": "baa7ac237510e5e33b0fb9a7e8693a46fd76a80ab7546493c7b405079d25b2cf",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『年度ごとの16問』。 図に入れる文字: 『主題と条件』。 この場面の説明（文字にしない）: 年度順に、主題と、問いに付いた条件を確かめます。 前回の不合格の理由を直す: 本文（個数）: 見出しは「年度ごとの16問」なのに、年度を思わせる丸が4つ、各2印で8問分しか描かれず、8年分16問と合わない。丸を8つ（各2印、計16）にするか、数を数えられる印を使わない図にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-y-title.d4ae66b3.png",
+              "sha256": "d4ae66b35a23b990aceaaf68fa18ed584b41665a373137403f0df16d7c8640f8"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/y-title-diagram.9c8edb45.png",
+            "sha256": "9c8edb45d26a7946ab9945b5ff4b402ea852163812b98161597705c61c5cefee",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d4ae66b35a23b990aceaaf68fa18ed584b41665a373137403f0df16d7c8640f8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は一致。丸8つに各2点で8年分16問と合う。矢印は年度順で語りと一致。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r01-1",
+          "inputSha256": "a063e57086a1f119a05978281bb595ed76956b74960571090ae0651b043e67a1",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和元年度 Ⅰ-1』。 図に入れる文字: 『生産性向上』 『働き手の減少』 『課題の抽出と分析』。 この場面の説明（文字にしない）: 令和元年度です。Ⅰ-1は、働き手の減少が続く中で、建設分野の生産性を向上させる問題です。小問の1は、多面的な観点から課題を抽出し、分析せよ、という指定でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r01-1.8f46b75a.png",
+              "sha256": "8f46b75aaa7410e95769d0aa4c9724fb9aba7ae5795b082d70b7a1479a052b8c"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r01-1-diagram.f33f5c03.png",
+            "sha256": "f33f5c033ddd352d221afd8b5e03b89cc38f2b1f71488f13ed8b1117023dbc08",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "8f46b75aaa7410e95769d0aa4c9724fb9aba7ae5795b082d70b7a1479a052b8c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r01-2",
+          "inputSha256": "c6db115bfa81fc661ad053c7716ff1344b3a75827a7fca8b93bb17cfdb23332d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和元年度 Ⅰ-2』。 図に入れる文字: 『国土強靱化』 『想定を超える災害』 『安全・安心な地域』。 この場面の説明（文字にしない）: Ⅰ-2は、大規模な自然災害に対して、国土強靱化を進める問題です。小問の1には、ハード整備の想定を超える災害という前提が置かれました。施設を造るだけでは守れない場面を含めて考える問いです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r01-2.02012e1c.png",
+              "sha256": "02012e1c8702755cec8cfd507b185cd14556a9f2aebc17c306ce219905f71a69"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r01-2-diagram.311a3457.png",
+            "sha256": "311a34571e7e11d5de90efc28f08cd6188db85c9c5bd4ae8389180b9d7ef499a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "02012e1c8702755cec8cfd507b185cd14556a9f2aebc17c306ce219905f71a69"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r02-1",
+          "inputSha256": "2352a57ec4449c7208aaa505d4f8d222386358c80061cee366806e96d3c96638",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和2年度 Ⅰ-1』。 図に入れる文字: 『担い手確保』 『地域の中小建設業』 『地域の守り手』。 この場面の説明（文字にしない）: 令和2年度です。Ⅰ-1は、地域の中小建設業が担い手を確保していく問題です。対象は建設業の全体ではなく、地域の中小建設業に絞られています。背景には、総人口の減少と将来の推計が示されました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r02-1.70a45c5f.png",
+              "sha256": "70a45c5f0de0f915d458e72d67533ee6417c7224997c7caf50b7800f061c6be5"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r02-1-diagram.5379df8e.png",
+            "sha256": "5379df8eef3259af73fd3f24c7db1379087ab2d99ff09a3d7370e7e25d7596fb",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "70a45c5f0de0f915d458e72d67533ee6417c7224997c7caf50b7800f061c6be5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r02-2",
+          "inputSha256": "60c656f7ac9c324fbd0b82e75f0404028907b61ae1c36e63c34d43fec22e5be3",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和2年度 Ⅰ-2』。 図に入れる文字: 『老朽化対策』 『戦略的メンテナンス』 『情勢の変化が前提』。 この場面の説明（文字にしない）: Ⅰ-2は、社会インフラの戦略的なメンテナンスです。建設後50年以上の施設の割合が、今後加速度的に高くなる見込みが示されました。社会や経済の情勢が変化している点も、前提になっています。 前回の不合格の理由を直す: 本文（矢印の向き）: 「戦略的メンテナンス」から分岐した矢印が「情勢の変化が前提」へ向かい、メンテナンスの結果として社会・経済が変化するように読める。語りでは情勢の変化は前提条件。分岐矢印をやめ、「情勢の変化が前提」の側から「戦略的メンテナンス」へ向ける（または下敷きの土台として置き矢印なし）。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r02-2.d22c6f7e.png",
+              "sha256": "d22c6f7e90a6c8caebfc3cbfec9a0d35010fc6df7d8a37f0d339d8cc8cf287f0"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r02-2-diagram.f5366563.png",
+            "sha256": "f5366563642881899ddd79b8a824c91c54737c9dddda2cc74e26d221435efa85",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d22c6f7e90a6c8caebfc3cbfec9a0d35010fc6df7d8a37f0d339d8cc8cf287f0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は一致。老朽化から戦略的メンテナンスへ進み、情勢の変化は土台の前提として描かれ、向きの誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r03-1",
+          "inputSha256": "058d21a0ef393bdac7bea5e3d6beedd8a5cd930d5de56a4443b1af0b6f4a3f60",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和3年度 Ⅰ-1』。 図に入れる文字: 『循環型社会』 『廃棄物の問題に限定』 『インフラの生涯全体』。 この場面の説明（文字にしない）: 令和3年度です。Ⅰ-1は、循環型社会の構築です。問いは、建設分野の廃棄物に関する問題に絞られています。環境という大きな言葉から答案を始めると、この限定を落としがちです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r03-1.d9b40a41.png",
+              "sha256": "d9b40a41516c036553bdd4a57c3bb14280058eb7addd8a13185c88e99f722a06"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r03-1-diagram.7a27c3df.png",
+            "sha256": "7a27c3df3dadb78c9ba3a8a26ff1ae2b51aa04c1aeec4fac9b7d9340b8b9793a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d9b40a41516c036553bdd4a57c3bb14280058eb7addd8a13185c88e99f722a06"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r03-2",
+          "inputSha256": "a32fb38edf4ba3dfcc0f4a2e290fdbc1d765a26e86522f56632c6d07b009bf06",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和3年度 Ⅰ-2』。 図に入れる文字: 『風水害対策』 『地震ではなく風水害』 『新たな取組を加える』。 この場面の説明（文字にしない）: Ⅰ-2は、激甚化・頻発化する風水害への対策です。地震ではなく、降雨、強風、高潮や波浪による被害が対象です。新たな取組を加えた幅広い対策、という指定も付いています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r03-2.1ed187f2.png",
+              "sha256": "1ed187f252f0e5333493c63ef0a8f8bfd0be89fb3d9c562b9e8f48cc47689664"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r03-2-diagram.c0c5e24b.png",
+            "sha256": "c0c5e24bfcbcaba643d45fc7e2b06f55374d76e0bfeb2b309e76041e3f426a0f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1ed187f252f0e5333493c63ef0a8f8bfd0be89fb3d9c562b9e8f48cc47689664"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r04-1",
+          "inputSha256": "033c4902770e67ad4de10af505f4e25cc6f841fe50483959b85e80784dfa56c6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和4年度 Ⅰ-1』。 図に入れる文字: 『DX推進』 『整備・維持・利活用』 『業務や組織の変革』。 この場面の説明（文字にしない）: 令和4年度です。Ⅰ-1は、デジタル・トランスフォーメーション、DXの推進です。社会資本の効率的な整備、維持管理、利活用に向けた取組が問われました。機器の導入だけでなく、業務や組織の変革として説明されています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r04-1.46559ab6.png",
+              "sha256": "46559ab68628130471e32805cad98f5554e7bd75be632e9fb556e70ce12aafe2"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r04-1-diagram.46a0650f.png",
+            "sha256": "46a0650f3fbbc04e86fe782aaf57155fd97203ed20a1a920b590ed0996da54c0",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "46559ab68628130471e32805cad98f5554e7bd75be632e9fb556e70ce12aafe2"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r04-2",
+          "inputSha256": "2507bd1830e5c92201cfbc4907464608c227eeaa2a8d275ad2335ba99cabd502",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和4年度 Ⅰ-2』。 図に入れる文字: 『脱炭素』 『排出量の削減』 『吸収量の増加』。 この場面の説明（文字にしない）: Ⅰ-2は、カーボンニュートラルに向けた取組です。対象は建設分野で、二酸化炭素の排出量の削減と、吸収量の増加の両方が書かれています。削減だけで終えると、片方が抜けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r04-2.180a6476.png",
+              "sha256": "180a64769eb6de792009a787f1ce70972e87d3dc0e7991b4cd7bc614f9fe2a20"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r04-2-diagram.bf36cc85.png",
+            "sha256": "bf36cc85b90a9052e99bebd162ee5f98f0b8b0cac0681f4279c42a0bd32cbf00",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "180a64769eb6de792009a787f1ce70972e87d3dc0e7991b4cd7bc614f9fe2a20"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r05-1",
+          "inputSha256": "6ea722de1d26d225d27e516e605146689aa66e3f5a6dc69951b3c284f240728c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和5年度 Ⅰ-1』。 図に入れる文字: 『巨大地震対策』 『建物・社会資本・都市』 『担い手と資金の制約』。 この場面の説明（文字にしない）: 令和5年度です。Ⅰ-1は、巨大地震に屈しない強靭な社会の構築です。関東大震災から100年という背景があります。建築物、社会資本の整備事業、都市の防災対策が対象で、技術者や資金の制約にも触れています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r05-1.0ceecfdb.png",
+              "sha256": "0ceecfdb5eda23cc2dab5922e4193e04a9c76cb5c1865d73a1facfe9775b1f7c"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r05-1-diagram.b47b6b18.png",
+            "sha256": "b47b6b18af2cfd632e843c9681fa307c59c7e8012623d3409736f363b7e1a246",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "0ceecfdb5eda23cc2dab5922e4193e04a9c76cb5c1865d73a1facfe9775b1f7c"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r05-2",
+          "inputSha256": "b9934c5fc7fe6ed34ead3a836c53b2e2ac6f8d310bff69995bb2d0504dec8320",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和5年度 Ⅰ-2』。 図に入れる文字: 『メンテ第2フェーズ』 『10年の取組を踏まえる』 『予防保全の観点』。 この場面の説明（文字にしない）: Ⅰ-2は、社会資本のメンテナンスです。これまで10年の取組を踏まえて、第2フェーズとして位置づける、という条件です。老朽化の説明だけではなく、10年の次に何をするかを問われました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r05-2.25214e0f.png",
+              "sha256": "25214e0fe819042fc96976d7f50b301684f1f11687129f059d32b531d1b3e912"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r05-2-diagram.2757fb1d.png",
+            "sha256": "2757fb1d7c1003759d441679f9bf15ddd8f08062f8279165e2ba861bf498412c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "25214e0fe819042fc96976d7f50b301684f1f11687129f059d32b531d1b3e912"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r06-1",
+          "inputSha256": "45af0992e66303c7e8eb5737afeefb0e62609dd7830ab19d3e3dc71445dad030",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和6年度 Ⅰ-1』。 図に入れる文字: 『地域づくり』 『ネットワークの強化』 『人員と予算の限り』。 この場面の説明（文字にしない）: 令和6年度です。Ⅰ-1は、第三次国土形成計画を背景にした、持続可能で暮らしやすい地域社会の実現です。問われたのは、全国や地域のネットワークを強化する社会資本整備で、投入できる人員と予算に限りがあることが前提でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r06-1.c0d634c4.png",
+              "sha256": "c0d634c4d69a2eb35c01a139d2e69279243efcb853d6ee9549eeb050db375101"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r06-1-diagram.b6c8953d.png",
+            "sha256": "b6c8953dd94a1409961bb5d87cf8ba92d2d36ed45cd6adb1c0dc8833bd21437c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c0d634c4d69a2eb35c01a139d2e69279243efcb853d6ee9549eeb050db375101"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r06-2",
+          "inputSha256": "dc0e076d14e20d34a4af38a7a8baad1a99ace4a197b4845fa2a1a4e431ca1580",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和6年度 Ⅰ-2』。 図に入れる文字: 『復旧・復興とDX』 『発災後が中心』 『人員と予算の限り』。 この場面の説明（文字にしない）: Ⅰ-2は、能登半島地震などを背景にした大規模災害です。問いの中心は、発災後の復旧と復興を、DXを使って迅速かつ効率的に進めることです。ここでも、人員と予算の限りが前提になりました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r06-2.6ee1e2fb.png",
+              "sha256": "6ee1e2fb68ff399a76576f9ca466e1b57c46b7f1994b0b10273db9e2c5cc189d"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r06-2-diagram.3a66b7b3.png",
+            "sha256": "3a66b7b3c631023d2de3bb923b9f5996b27a9da04678720c972fccebc9da6258",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6ee1e2fb68ff399a76576f9ca466e1b57c46b7f1994b0b10273db9e2c5cc189d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r07-1",
+          "inputSha256": "0bce3f16e9329942b1ef74b0c6a92d3aea35fbf5fbad55562af12e1c20f91fb7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度 Ⅰ-1』。 図に入れる文字: 『持続可能な建設業』 『担い手3法の改正』 『制度の課題も含む』。 この場面の説明（文字にしない）: 令和7年度です。Ⅰ-1は、持続可能な建設業です。担い手3法の改正が背景で、就業者の減少や高齢化、時間外労働の規制にも触れています。技術課題には、構造上、制度上、管理上などの課題も含むと注記されました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r07-1.273fcb5a.png",
+              "sha256": "273fcb5a5e15fe9b5a6dc3cca3a712796155b44a25c968990fcd82ffb716818f"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r07-1-diagram.9b228e3f.png",
+            "sha256": "9b228e3f4afc7ab6f364699b74fdb8cf3f19b8e15c59e4050b00ae0cd2769b64",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "273fcb5a5e15fe9b5a6dc3cca3a712796155b44a25c968990fcd82ffb716818f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r07-2",
+          "inputSha256": "95a7e20d39d17099e1364e125c45e2fd23ab3d76d63dcecbb5732d41cc918adc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和7年度 Ⅰ-2』。 図に入れる文字: 『経済成長の基盤』 『国際競争力と地域産業』 『制度の課題も含む』。 この場面の説明（文字にしない）: Ⅰ-2は、第5次社会資本整備重点計画を背景に、経済成長の実現を目的とする社会資本整備を問いました。国際競争力の強化や地域産業の振興が軸です。こちらも、制度上の課題を含むと注記されました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r07-2.87dd5676.png",
+              "sha256": "87dd567668ffa5e4ab846980c18064251e8c4b7cece070f134764536e34ff527"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r07-2-diagram.bcbcf7d7.png",
+            "sha256": "bcbcf7d7ddc8273b4280f5aa87f35ac6d0a53b4aa2fd8cd0e78216a0cc27f963",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "87dd567668ffa5e4ab846980c18064251e8c4b7cece070f134764536e34ff527"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r08-1",
+          "inputSha256": "e96f160973fee384237315496632a2723401e272772b27b21f4f95cf042f5b8c",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度 Ⅰ-1』。 図に入れる文字: 『新技術・DX』 『インフラの価値向上』 『観点を指定』。 この場面の説明（文字にしない）: 令和8年度です。Ⅰ-1は、新技術・DXの活用による、インフラの価値向上です。第6次社会資本整備重点計画が背景で、観点はインフラの価値に関するもの、という指定が付きました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r08-1.d6267dac.png",
+              "sha256": "d6267dac10e33f33853f40a7451cd04a5c327fec784f5630a12c975b9b57cb79"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r08-1-diagram.af0ed199.png",
+            "sha256": "af0ed1992d58735065799aef70aef167d44caf1dab5fe8c1feb5e9a631d8f3ff",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d6267dac10e33f33853f40a7451cd04a5c327fec784f5630a12c975b9b57cb79"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "r08-2",
+          "inputSha256": "da8525c7fce07a540fd2cdaaf6f4523bf175399289efe839318a9d4f51ead483",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和8年度 Ⅰ-2』。 図に入れる文字: 『グリーンインフラ』 『推進戦略2030を踏まえる』 『観点を指定』。 この場面の説明（文字にしない）: Ⅰ-2は、グリーンインフラを活かす社会づくりです。グリーンインフラ推進戦略2030を踏まえ、人と自然が共生する社会づくりに関する観点を挙げるよう指定されました。 前回の不合格の理由を直す: 矢印: 「グリーンインフラ」から「推進戦略2030を踏まえる」、そこから「観点を指定」へ矢印でつないでいる。戦略は踏まえる前提で、グリーンインフラから生まれるものではなく、語りに無い順序・因果になる。矢印を外して並べるか、戦略は主題を下支えする土台として描く。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-r08-2.a061b0f1.png",
+              "sha256": "a061b0f152982d4cc10d1c69af1ad5946165445a9566ae9bb9a1ae536374d87f"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/r08-2-diagram.dc235630.png",
+            "sha256": "dc235630884574b720692669ac5d39e230615cb5595fb6096b47c2f35ccf4e9d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a061b0f152982d4cc10d1c69af1ad5946165445a9566ae9bb9a1ae536374d87f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は一致。矢印がなく、推進戦略2030は土台の前提、主題と観点の指定は並置されている。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-title",
+          "inputSha256": "29542dd76387ddce1671c7de6129c6bd9d7ad1a6b5742bf4bbf9cf354361c63d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『主題の群』。 図に入れる文字: 『この動画の整理』。 この場面の説明（文字にしない）: 16問が出そろいました。主題を、似たもの同士の群に分けます。分け方はこの動画の整理で、公式の区分ではありません。 前回の不合格の理由を直す: 本文（個数）: 16個の印が4個ずつ4つの群に分かれて描かれているが、実際の群は災害4問、担い手と生産性3問、環境3問などで同数ではない（後の問い・答えの場面とも矛盾する）。群ごとの数が読める同数の図にせず、大きさや数を示さない「ばらばらの印を群に分ける」図にする（次が問いの場面なので正しい数も見せない）。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-title.e3838d17.png",
+              "sha256": "e3838d179d6992dceba67fe93562ab96875dc77bb30ba33f08e221b842c1f515"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-title-diagram.37f81056.png",
+            "sha256": "37f81056e9f1e54edade10164af7b9728f00fdd948924fae5829a75710d28594",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e3838d179d6992dceba67fe93562ab96875dc77bb30ba33f08e221b842c1f515"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "文字は一致。絡んだ線を群に分ける図で語りと合い、問いの答えになる数や強調はない。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-q",
+          "inputSha256": "bac57d8e354653a1e4dcc47382d6e388089dcc7fef1cb8adee2864419c16ab45",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い：多い群は』。 図に入れる文字: 『災害』 『環境』 『担い手と生産性』 『維持管理』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: ここで問いです。16問のうち、いちばん問題の数が多い群は何でしょうか。災害、環境、担い手、維持管理の中から考えてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-q.d15017bd.png",
+              "sha256": "d15017bd0cf843eb6f00e572ec2f6d1cb592d78bd2ae91face1a0b0fa7cfc5ab"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-q-diagram.eb239067.png",
+            "sha256": "eb23906746a10d6309a723f1788335176220305ac95f97dcef778bd884d72f4a",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d15017bd0cf843eb6f00e572ec2f6d1cb592d78bd2ae91face1a0b0fa7cfc5ab"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-a",
+          "inputSha256": "87451f93ba1672e685eee89da212ffbcf9f086f30cfbf5a9cef01d87f532cfad",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『災害の4問』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『元年度』 『国土強靱化』、2行目 『3年度』 『風水害』、3行目 『5年度』 『巨大地震』、4行目 『6年度』 『復旧・復興』。 この場面の説明（文字にしない）: 答えは災害で、4問です。元年度の国土強靱化、3年度の風水害、5年度の巨大地震、6年度の復旧復興です。ただし中身は、想定を超える災害、風水害、地震、発災後の対応と、毎回違います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-a.c87187b4.png",
+              "sha256": "c87187b4f7c7b6a532a60381b8bae6a1ddb4fd5868bcb2d65005321525d8df46"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-a-diagram.05be81d2.png",
+            "sha256": "05be81d2769d70b34b9317e20b28a34bdda12162f81e41706765ba01c60c374f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c87187b4f7c7b6a532a60381b8bae6a1ddb4fd5868bcb2d65005321525d8df46"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-b",
+          "inputSha256": "7d919ae947c22ceae327f04b85ceb2c9624c98d4b1cff9a4d68fa0ee63cb3abc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3問ずつの群』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『担い手・生産性』 『元・2・7年度』、2行目 『環境』 『3・4・8年度』。 この場面の説明（文字にしない）: 次に多いのは、3問の群が2つです。担い手と生産性は、元年度、2年度、7年度。環境は、3年度の循環型社会、4年度の脱炭素、8年度のグリーンインフラです。環境という同じ群でも、問いの対象は別々でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-b.9ec0c199.png",
+              "sha256": "9ec0c199ff02690c543021d2c203617e3535813441835bce001bf8496d54af0a"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-b-diagram.2a40cef9.png",
+            "sha256": "2a40cef93ace6d385e4a74f91415c975e656f69473aa7d5051b85e759ff8b804",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9ec0c199ff02690c543021d2c203617e3535813441835bce001bf8496d54af0a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指示の文字を照合し、誤字・欠け・余計な文字なし。図の対応と数に誤りなし。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-c",
+          "inputSha256": "99942cc7bff369015fab7ac801bdea511ddba8f7067095efaf908f7bda5e9c83",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2問ずつの群』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『維持管理』 『2・5年度』、2行目 『DX・新技術』 『4・8年度』、3行目 『国土・経済』 『6・7年度』。 この場面の説明（文字にしない）: 残りは2問ずつです。維持管理は2年度と5年度。DXと新技術は4年度と8年度。国土や経済の社会資本整備は、6年度と7年度です。6年度の復旧復興もDXを使う問いですが、ここでは災害に数えました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-c.e5e9e8dd.png",
+              "sha256": "e5e9e8dd45e1c1278f37eb07bff8e6429965660b513e66a13fefb4ec5dd57fb4"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-c-diagram.93935443.png",
+            "sha256": "93935443ba72009499792715f5a3455d4a873292e31e21f2d57d73456df6f655",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e5e9e8dd45e1c1278f37eb07bff8e6429965660b513e66a13fefb4ec5dd57fb4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行の表を照合。維持管理は2・5年度、DX・新技術は4・8年度、国土・経済は6・7年度で対応が合い、矢印は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "g-read",
+          "inputSha256": "fb2196a15dcb73b4ad4385bbbdb67c6f3dafae0618fd93525209f5b321aea217",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『数の使い方』。 図に入れる文字: 『過去の記録として読む』 『少ない群も外さない』 『知識をつなぐ材料』。 この場面の説明（文字にしない）: 群の数は、過去に出た回数を数えたものです。多い群だから次も出る、という意味ではありません。数の少ない群も含めて、どの知識をどの問いにつなぐかを整理する材料にしてください。 前回の不合格の理由を直す: 中央の丸の群が9個・4個・1個で、直前の説明（災害4問、3問の群、2問の群）と食い違う。中央の図は、左から丸4個、丸3個、丸2個の3つのまとまりにして、同じ括弧でくくる。ほかの2つの図と文字はそのまま",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-g-read.33ec1090.png",
+              "sha256": "33ec1090f7f876c8f03d0f31ddc95cb7d296601c202a197eb6231a824b1f6e10"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/g-read-diagram.a99a4db9.png",
+            "sha256": "a99a4db9340f12156eab705c4fc8e8895a48bfa08d6f35142229fddaa1e8c289",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "33ec1090f7f876c8f03d0f31ddc95cb7d296601c202a197eb6231a824b1f6e10"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3つの文字を照合して一致。3項目は矢印なしの並列。点の群は大小を示す模式で、群名や特定の群の強調はない。",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "k-title",
+          "inputSha256": "9d0907de5caf311eabf31e0a75c3efddb6d5aa6d008683d6bf75785921b7e9e7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『変わらない所』。 図に入れる文字: 『16問に共通』。 この場面の説明（文字にしない）: ここから、問い方の話です。まず、8年間変わらなかった所を見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-k-title.1b92a5da.png",
+              "sha256": "1b92a5da33b71abac4ec6a5305e739c5841c18138d5146deb131d11410adde97"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/k-title-diagram.0a43607b.png",
+            "sha256": "0a43607b357469e5c34d3cb8525db63b4aa9926503e1473e49edd83635da1006",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1b92a5da33b71abac4ec6a5305e739c5841c18138d5146deb131d11410adde97"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『変わらない所』『16問に共通』を照合。丸は4×4の16個で数が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "k-one",
+          "inputSha256": "dad4243f8b1fae334dbf2088b08796ac261550cb4791097085885936ea14cfee",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問(1)の共通点』。 図に入れる文字: 『技術者としての立場』 『多面的な観点』 『課題の抽出』。 この場面の説明（文字にしない）: 1つ目は、小問の1の入口です。16問すべてで、技術者としての立場で、多面的な観点から課題を抽出する問い方になっています。自分の立場と、複数の観点。この2つは、どの主題でも外せません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-k-one.1a2e6f82.png",
+              "sha256": "1a2e6f82ab6902f9fe93ac55d4f02005b02f726f32206ed6bdadf4cb5bd80509"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/k-one-diagram.b0275e0a.png",
+            "sha256": "b0275e0a98139c0d0bcbba3758d574dc3438a81dbec9653daf7d9d2ad07b6f40",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1a2e6f82ab6902f9fe93ac55d4f02005b02f726f32206ed6bdadf4cb5bd80509"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3語を照合。立場と多面的な観点の2つが合流して課題の抽出へ向かい、語りの関係と合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "k-two",
+          "inputSha256": "74b064f33ed743afaa56228733db270ec53bb93c6a12cb83603357ec835f50e2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問(2)の共通点』。 図に入れる文字: 『最も重要な課題を1つ』 『解決策は複数』 『16問で共通』。 この場面の説明（文字にしない）: 2つ目は、小問の2です。抽出した課題の中から、最も重要と考える課題を1つ挙げ、複数の解決策を示します。16問とも同じです。解決策を1つだけ書くと、問いに応えていないことになります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-k-two.5342b33c.png",
+              "sha256": "5342b33cbddde5c45f14b371c98fcad06abd0ef2b2bc818b4f7d9addaa622983"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/k-two-diagram.661771af.png",
+            "sha256": "661771af8f489423995e82959c25d4dea964d58241307cb8400a10eaa7c49b18",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "5342b33cbddde5c45f14b371c98fcad06abd0ef2b2bc818b4f7d9addaa622983"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3語を照合。課題1つを示す丸から解決策3本へ分岐し、複数の解決策という語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "k-four",
+          "inputSha256": "bf3f1b9cf5b8ccd4b1b74b35c71bc472fe4828231e368c208728a84e7d875e54",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問(4)の共通点』。 図に入れる文字: 『技術者倫理』 『社会の持続性』 『業務の要件』。 この場面の説明（文字にしない）: 3つ目は、小問の4です。業務として遂行するときの要件を、技術者としての倫理と、社会の持続可能性の観点から述べます。言い回しに小さな違いはありますが、倫理と持続性の2つは16問すべてに入っています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-k-four.1ee7aadd.png",
+              "sha256": "1ee7aadd71218c56d157fcee3a4fab8c030da1972bb0c0d388f07edf117ccc2e"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/k-four-diagram.32f8469e.png",
+            "sha256": "32f8469e1b9534412504963e43759d79e159d93498c31e63c27241ca0f015926",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "1ee7aadd71218c56d157fcee3a4fab8c030da1972bb0c0d388f07edf117ccc2e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3語を照合。技術者倫理と社会の持続性の2観点から業務の要件へ向かう対応が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "k-use",
+          "inputSha256": "142ab98f691ca9281c17b97992fae85a38bb0844d6b81ad23b42a6c5f707dbe6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『土台の準備』。 図に入れる文字: 『多面的な観点の例』 『解決策を複数出す練習』 『倫理と持続性の言葉』。 この場面の説明（文字にしない）: この3つは、テーマが何であっても使う土台です。準備では、主題の知識を集める前に、この土台に自分の言葉を用意しておくと、どの群でも使い回せます。ただし、問いの主題に合わせた書き直しは必要です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-k-use.c6e2c49b.png",
+              "sha256": "c6e2c49b5b5355d50873f8ec4792b91dc70b00dc89c954085b9a4a7192184abc"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/k-use-diagram.0bba0784.png",
+            "sha256": "0bba07841d3c65c03f22957c97f098f91e983df9736060cd93176f55aaa15119",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c6e2c49b5b5355d50873f8ec4792b91dc70b00dc89c954085b9a4a7192184abc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3本の柱の文字を照合。観点の例、解決策の練習、倫理と持続性の言葉が欠けなく並び、順序の矢印は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-title",
+          "inputSha256": "8f206cf3eef50cf2ca9935c67518764f691b1fc316bbbed6924cfed7fdab4ef7",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『変わった所』。 図に入れる文字: 『3つの点』。 この場面の説明（文字にしない）: 次に、変わった所です。観点の書き方、条件の付け方、小問の3の順に見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-title.98bb8e24.png",
+              "sha256": "98bb8e2495754328bc20de4b278e3c8cfc8f47e241d659baa17b6d29f2e8b480"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-title-diagram.d35d620e.png",
+            "sha256": "d35d620ead91681ee6637d61573f5c9e026adac69b7fef07ac8b35274964b46b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "98bb8e2495754328bc20de4b278e3c8cfc8f47e241d659baa17b6d29f2e8b480"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『変わった所』『3つの点』を照合。点は3個で、矢印形は語りの見る順（観点・条件・小問3）に沿う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-three",
+          "inputSha256": "37db39f5d8b131d05c64fcd7f0c61d6757047c621b37ab8082e1fc335a9ff1ba",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『課題の数』。 左の列の見出し『令和元・2年度』、右の列の見出し『令和3〜8年度』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『数の指定なし』 右『3つを指定』。 この場面の説明（文字にしない）: 1つ目は、課題の数です。元年度と2年度は、数の指定がありませんでした。3年度からは、3つの課題を抽出する指定になっています。6年分で続いているので、3つを別々の観点で出せるように練習しておきます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-three.e4c2045c.png",
+              "sha256": "e4c2045cd78a4813090273cb96ecc15288824e1815611502184fe889bc5977b7"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-three-diagram.f6506286.png",
+            "sha256": "f6506286f73c18635019f6df41c15a5a6f3b0a884212561f43d7f1619590dd1e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e4c2045cd78a4813090273cb96ecc15288824e1815611502184fe889bc5977b7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと左右の列を照合。元・2年度は数の指定なし、3〜8年度は3つを指定で対応が合い、強調は左右同等",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-meta",
+          "inputSha256": "a9023a0d99254f885341ab6beee1158850948ff149f22f44dc83f1b461da9897",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『観点の指定』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『元年度』 『抽出して分析』、2行目 『2年度』 『観点とともに示す』、3行目 『3〜8年度』 『観点を明記』。 この場面の説明（文字にしない）: 観点の扱いも変わりました。元年度は観点から抽出して分析する形、2年度は内容を観点とともに示す形でした。3年度からは、それぞれの観点を明記する指定です。観点を書かずに課題だけを並べると、指定に合いません。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-meta.7242d1de.png",
+              "sha256": "7242d1de427d2e137140ec6218c8055880abc9e1f774c136329f2208fae3b570"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-meta-diagram.7449b13b.png",
+            "sha256": "7449b13b2a16962f16d0085963cf4edc9069f8535f05a578ed96802a92f56106",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7242d1de427d2e137140ec6218c8055880abc9e1f774c136329f2208fae3b570"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行を照合。元年度、2年度、3〜8年度と観点の扱いの対応が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-q",
+          "inputSha256": "33c7108d449cb6edce5050c2b15dd5080470701192bf640cacb70a8e35dc5d91",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い：注記が始まった年度』。 図に入れる文字: 『令和4年度』 『令和6年度』 『令和8年度』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: ここで問いです。課題より先に観点を述べるよう、注記で求め始めたのは、何年度からでしょうか。一覧の条件を思い出してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-q.af5b1bfc.png",
+              "sha256": "af5b1bfc4aed8e1d81f14637f513d9b5ecb0e04d24be683b3b5970c96b3f44b0"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-q-diagram.05147c0b.png",
+            "sha256": "05147c0bb6765612573d761b842d379c47dd0048f7faebe3a0e391b2879d8187",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "af5b1bfc4aed8e1d81f14637f513d9b5ecb0e04d24be683b3b5970c96b3f44b0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと選択肢の令和4・6・8年度を照合。3点は同じ形と色で、答えを示す印や強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-a",
+          "inputSha256": "cc928240174c85c80f2bc9848f4295edf33b4c61cb29f59d6f378433510a5dab",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『観点を先に述べる注記』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『元〜5年度』 『なし』、2行目 『6〜8年度』 『あり（6問）』。 この場面の説明（文字にしない）: 答えは令和6年度です。6年度、7年度、8年度の6問には、解答の際には必ず観点を述べてから課題を示せ、という趣旨の注記があります。5年度までは、この注記がありません。書く順番そのものが条件になっています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-a.2e01a254.png",
+              "sha256": "2e01a25471b0e348c5b6b6d9c8b93a15ea7f6e0bf47d6883696186a86161d4a1"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-a-diagram.62702ddb.png",
+            "sha256": "62702ddb04f8102dd497067487efc3568a6f5aeedffee6435a77dcfe43e47079",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "2e01a25471b0e348c5b6b6d9c8b93a15ea7f6e0bf47d6883696186a86161d4a1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと2行を照合。元〜5年度はなし、6〜8年度はあり（6問）で対応と数が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-word",
+          "inputSha256": "21a2a1f94f99df945a7b015759d012f678cf9a7f832db40ed4da9a615e6c9b24",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『呼び方の変化』。 左の列の見出し『令和元〜6年度』、右の列の見出し『令和7・8年度』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『課題』 右『技術課題』、2行目 左『含む範囲の注記なし』 右『7年度は制度も含む』。 この場面の説明（文字にしない）: 呼び方も変わりました。6年度までは課題、7年度と8年度は技術課題です。7年度は、構造上や制度上の課題も含むと書き添えられました。技術という言葉に引かれて、機械や工法の話だけに狭めないでください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-word.ff31c2b6.png",
+              "sha256": "ff31c2b6c4da45c3a01ba6b7ee42267c9ed19055c967233094b070be990c1195"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-word-diagram.96bb5459.png",
+            "sha256": "96bb545930c48a59051d1deade57006bfdcfb2a9cf80a876de01e2d7dd79f98e",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ff31c2b6c4da45c3a01ba6b7ee42267c9ed19055c967233094b070be990c1195"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと左右3段を照合。元〜6年度は課題、7・8年度は技術課題で、注記の有無の対応が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "c-cond",
+          "inputSha256": "275f97f2c037fc0beae1a82cd7019b1a24736fec4da76fb857a0ab8cfb467d62",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問に付いた条件』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『6年度』 『人員と予算の限り』、2行目 『8年度 Ⅰ-1』 『観点はインフラの価値』、3行目 『8年度 Ⅰ-2』 『観点は自然との共生』。 この場面の説明（文字にしない）: 条件の付け方も見ておきます。6年度は、人員や予算に限りがあることが、小問の文に入りました。8年度は、観点の中身が指定されています。主題が同じ群でも、前提を読み落とすと、答案の向きがずれます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-c-cond.da096c2e.png",
+              "sha256": "da096c2e37daf8a80354146e2aa23f07b038b091dc418d2277bbec601de339e7"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/c-cond-diagram.5ee62c5f.png",
+            "sha256": "5ee62c5fa6b6b51903300d2f24a1a305c9ad9190d6143e3bfa6e1a7377eb6bce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "da096c2e37daf8a80354146e2aa23f07b038b091dc418d2277bbec601de339e7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行を照合。6年度と8年度のⅠ-1・Ⅰ-2の条件の対応が指示どおり",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-title",
+          "inputSha256": "5972a7896ee03d55d3211b53ce0cd3b3baa480eefa6b0e8b0bfb93a301babd8f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『小問(3)の聞き方』。 図に入れる文字: 『3つに分ける』。 この場面の説明（文字にしない）: 変わった所の中で、見落としやすいのが小問の3です。聞き方を3つに分けます。分け方はこの動画の整理です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-title.05b786e6.png",
+              "sha256": "05b786e61a4b7222b93c594fa3747796df96ef42adb458df337643a554d277d6"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-title-diagram.ceb82814.png",
+            "sha256": "ceb8281421c1f9cf5d5019908f8e28b778172f11bdbcb75dfc243aaa60bc4cc3",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "05b786e61a4b7222b93c594fa3747796df96ef42adb458df337643a554d277d6"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『小問(3)の聞き方』『3つに分ける』を照合。分岐は3本で数が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-types",
+          "inputSha256": "4935dfb20d04865735f4d6d2b4254d447a5fa6a3f95b86dd2d7bf6cf70186c52",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3つの聞き方』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『型1』 『新たに生じるリスク』、2行目 『型2』 『波及効果と懸念』、3行目 『型3』 『将来的な懸念』。 この場面の説明（文字にしない）: 1つ目は、解決策で新たに生じうるリスクや懸念と、その対策。2つ目は、実行で生じる波及効果と、懸念への対応。3つ目は、解決策に関連して浮かび上がる将来的な懸念事項と、対策です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-types.eee67ea3.png",
+              "sha256": "eee67ea3f4ff0088cbf02926e3b5cb28ddd41e5e8e085b3bdfc6c7acbb2bd14e"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-types-diagram.d80ce34c.png",
+            "sha256": "d80ce34c79e8c0269e07feb8a1955a544923904a0a356dc259d947d7958ae6ab",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "eee67ea3f4ff0088cbf02926e3b5cb28ddd41e5e8e085b3bdfc6c7acbb2bd14e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと型1〜3の3行を照合。リスク、波及効果と懸念、将来的な懸念の対応が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-q",
+          "inputSha256": "0c3d1799bafb333a352031a0b1da71fb29cda4326ebbe0ad9d2ae5705bd73acd",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い：波及効果は何問』。 図に入れる文字: 『2問』 『4問』 『8問』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 問いです。16問のうち、波及効果まで聞いたのは何問でしょうか。2問、4問、8問から選んでください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-q.d23d8a0c.png",
+              "sha256": "d23d8a0c86b5eee653749206fff4cc7382e9714e98e67c8431355e072687a5c0"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-q-diagram.890cc3a1.png",
+            "sha256": "890cc3a174aa514f72aa9e020436ce5d09839528b360cf3312de34a59eefccc4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d23d8a0c86b5eee653749206fff4cc7382e9714e98e67c8431355e072687a5c0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと選択肢の2問・4問・8問を照合。3つの丸は同じ扱いで、答えは分からない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-a",
+          "inputSha256": "b417c518b922d99c895823843e972b289924748cdc8f7b13a3eaad7de5aa54fc",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『波及効果を聞いた4問』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『2年度』 『Ⅰ-1 担い手』、2行目 『4年度』 『Ⅰ-1 DX』、3行目 『6年度』 『Ⅰ-1 地域づくり』、4行目 『7年度』 『Ⅰ-2 経済成長』。 この場面の説明（文字にしない）: 答えは4問です。2年度Ⅰ-1、4年度Ⅰ-1、6年度Ⅰ-1、7年度Ⅰ-2です。この型では、良くなる影響と、残る心配の両方を書きます。リスクだけを書くと、聞かれた片方が抜けます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-a.c2d2d78f.png",
+              "sha256": "c2d2d78fe02517beaa0ed33c77305ee10c27d265df0a8a28ffa1e813dd37f5fc"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-a-diagram.0be689ed.png",
+            "sha256": "0be689edbeff55f9d5721851c1f368bf8a630e0805b953a0471d67294aaee5da",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c2d2d78fe02517beaa0ed33c77305ee10c27d265df0a8a28ffa1e813dd37f5fc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと4行の年度、問題番号、主題を照合。指示どおりの4問で語りとも合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-future",
+          "inputSha256": "a250189d3711d5edb53b974babd85f494a15bf23a11e50f2f5c80baebbe8ae66",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『16問の内訳』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『リスク・懸念型』 『10問』、2行目 『波及効果型』 『4問』、3行目 『将来の懸念型』 『2問』。 この場面の説明（文字にしない）: 将来的な懸念の型は2問で、7年度Ⅰ-1と8年度Ⅰ-2です。残りの10問は、解決策で新たに生じるリスクや懸念を聞く形でした。同じ年度の2問でも型が違うことがあるので、選んだ問題の文を読み直してください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-future.7661b3e6.png",
+              "sha256": "7661b3e690eb402acb2b4533ceadb47569baaf5558bc8e1d7e96c3df018a5aa0"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-future-diagram.f174e84c.png",
+            "sha256": "f174e84c2974f04ac1f16d5862ea928e9df27d4443d092d83b1dcb5aef9196cd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7661b3e690eb402acb2b4533ceadb47569baaf5558bc8e1d7e96c3df018a5aa0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3行を照合。10問・4問・2問で合計16問となり、型との対応が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "s-ex",
+          "inputSha256": "443d1a234a8486c0e2c5acf048a605019b0610e9da90ad289a9260c0e9db3ebe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『架空の例：点検ロボット』。 左の列の見出し『実行後の懸念』、右の列の見出し『波及効果も問う形』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『操作する人の不足』 右『記録を計画に生かす』、2行目 左『育成の手当てが必要』 右『残る懸念と対応』。 この場面の説明（文字にしない）: 例を一つ挙げます。架空の解決策で、点検にロボットを使うと書いたとします。実行後の懸念なら、操作する人が育たないといった心配を書きます。波及効果なら、点検の記録がたまり、計画に生かせる点も加えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-s-ex.ce777219.png",
+              "sha256": "ce777219e2bdc286a46e3ae2e13fd7f3dab06e5c8493e2eddee5f922623d59bb"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/s-ex-diagram.812cd894.png",
+            "sha256": "812cd894a14da134189b8dacdb59933747da40c3993c737148c742e378db5a96",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "ce777219e2bdc286a46e3ae2e13fd7f3dab06e5c8493e2eddee5f922623d59bb"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、列見出し、4項目の文字を照合。左右の対応が指示どおりで、アイコンは内容と矛盾しない",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "u-title",
+          "inputSha256": "280e59c635955c6a2530df914c34f40fec498e05e99215aff97b23654001ffd0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『一覧の使い方』。 図に入れる文字: 『3つの手順』。 この場面の説明（文字にしない）: 最後に、この一覧の使い方です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-u-title.a88f5855.png",
+              "sha256": "a88f5855fc8a060043a8d78819707035518174c5d63fcdb99f426fc66cbc6c67"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/u-title-diagram.b2592b11.png",
+            "sha256": "b2592b11cd9154d8ee0d0406a035e580765a1ed30af9409ad795dce87acdc51b",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a88f5855fc8a060043a8d78819707035518174c5d63fcdb99f426fc66cbc6c67"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『一覧の使い方』『3つの手順』を照合。丸は3個で、矢印は手順の順序を表す",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "u-pick",
+          "inputSha256": "f154e7811f2a51df4fda8e5eb036b7957b52bd54fc7f4f6933b3971c9398dd11",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『手順』。 図に入れる文字: 『1問を選び条件に印』 『(3)の型を確かめる』 『同じ群と比べる』。 この場面の説明（文字にしない）: まず、16問の中から1問を選び、主題の群と、小問に付いた条件に印を付けます。次に、小問の3がどの型かを確かめます。そのうえで、同じ群の別の年度と並べて、対象や前提の違いを書き出します。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-u-pick.eaf178ff.png",
+              "sha256": "eaf178ffc8b437a14bd549cbbd8b02a5fec941ed07b3087e3d43b62a5fbb513d"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/u-pick-diagram.3f18c589.png",
+            "sha256": "3f18c58967e457e4363e1d053e383a6d93a020379bb758df4a6d65289c5cec72",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "eaf178ffc8b437a14bd549cbbd8b02a5fec941ed07b3087e3d43b62a5fbb513d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3手順の文字を照合。選ぶ、型を確かめる、同じ群と比べるの順が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "u-pair",
+          "inputSha256": "f1cfe38bcc4f6f76e8c2e05db7c48a96ecfe54c27bb4c2be46ae1676a18397b6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『維持管理の2問』。 左の列の見出し『令和2年度』、右の列の見出し『令和5年度』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『情勢の変化が前提』 右『10年の取組が前提』、2行目 左『戦略的な推進』 右『第2フェーズの推進』。 この場面の説明（文字にしない）: たとえば維持管理の群なら、2年度は情勢の変化、5年度は10年の取組と第2フェーズが前提でした。同じ老朽化の知識でも、答案での使いどころは変わります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-u-pair.a9e09399.png",
+              "sha256": "a9e093991e5def7991759057956774c1bd9bb4916462d32e3b472d02f413ca0d"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/u-pair-diagram.91083bb5.png",
+            "sha256": "91083bb5d9dc729ad5cda2cf85b5e416679eed9548a61da030d1cc11230f16ce",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a9e093991e5def7991759057956774c1bd9bb4916462d32e3b472d02f413ca0d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと左右の列を照合。2年度は情勢の変化と戦略的な推進、5年度は10年の取組と第2フェーズで対応が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-title",
+          "inputSha256": "8c8ba754a29ad5459d23b41449298df839874ca49c464d936f274e7b94941635",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『通しの確認』。 図に入れる文字: 『3問』。 この場面の説明（文字にしない）: 通しの確認です。3問あります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-title.41a3a184.png",
+              "sha256": "41a3a184b3710be1759cccb7ef8b8f730cfd4aef3f27413d561b6ccb299fb991"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-title-diagram.59fcd368.png",
+            "sha256": "59fcd368105e6e87abbb8aa1fd069a7d2d2917f6bc0b35e37eeee3faf623e009",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "41a3a184b3710be1759cccb7ef8b8f730cfd4aef3f27413d561b6ccb299fb991"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『通しの確認』『3問』を照合。余計な文字は無く、数が語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-q1",
+          "inputSha256": "e49e1b56b07d12699dee4f3165083f9a9c60c5d62f2724aee81a2e63921ef977",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い1』。 図に入れる文字: 『令和元年度』 『令和3年度』 『令和6年度』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 1問目です。課題を3つ抽出する指定が始まったのは、何年度からでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-q1.af268256.png",
+              "sha256": "af26825612ff5410bd146d17f3488da68057d500ce5222e8cbf5afe12f7abf76"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-q1-diagram.90db7571.png",
+            "sha256": "90db7571a77c0fd41e0796702b0ad1c3e2915f8fa3e3a9be4f593bd716a09059",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "af26825612ff5410bd146d17f3488da68057d500ce5222e8cbf5afe12f7abf76"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『問い1』と選択肢の元・3・6年度を照合。3つの丸は同じ扱いで、答えの強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-a1",
+          "inputSha256": "ca2e6d75ea2ec72a401d7c31053c6c66b1b3c33c4a3a254656d1d02a6a8a380d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え1』。 図に入れる文字: 『令和3年度から』 『元・2年度は指定なし』。 この場面の説明（文字にしない）: 答えは令和3年度です。元年度と2年度には、数の指定がありませんでした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-a1.df1c0fe3.png",
+              "sha256": "df1c0fe34612492657c3398c24949eeaed2f3971371cb8986843a62a3fd96671"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-a1-diagram.4d89fa2f.png",
+            "sha256": "4d89fa2f60ced1983ec6d96a5d17ec24b2e874458d0ceb82aa17156f09208824",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "df1c0fe34612492657c3398c24949eeaed2f3971371cb8986843a62a3fd96671"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『答え1』『令和3年度から』『元・2年度は指定なし』を照合。時間軸の区切りの前後と対応が合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-q2",
+          "inputSha256": "159cbe1424c214c0fbf1b59fbca6b3212a4d746cc6d9f801104339027f554664",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い2』。 図に入れる文字: 『小問(4)の観点』 『16問すべてに共通』 『2つ』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 2問目です。小問の4で、16問すべてに入っている2つの観点は、何と何でしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-q2.59ac8614.png",
+              "sha256": "59ac8614e2c803bb9ecd1ae955fe248946d679c650479af3d53c77e96a84afc1"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-q2-diagram.db8a5a11.png",
+            "sha256": "db8a5a11c93ca056e9611a51b37ed471ddc7139ae7a236a3880e3ff6fb0cae64",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "59ac8614e2c803bb9ecd1ae955fe248946d679c650479af3d53c77e96a84afc1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『問い2』と3つの語を照合。『2つ』は問いの条件で、観点の名称や答えを示す絵は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-a2",
+          "inputSha256": "df0bdc7514c95cbb8193facc4dfac07ef2177be4ea55c2ca26e09b0deadfda8b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え2』。 図に入れる文字: 『技術者倫理』 『社会の持続性』。 この場面の説明（文字にしない）: 答えは、技術者としての倫理と、社会の持続性です。表現は持続可能性と書く年度もあります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-a2.976040b1.png",
+              "sha256": "976040b17a7be79a469e98b66b9eaeae2d66af90777e83b7db057f2d0508900e"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-a2-diagram.92fa48a6.png",
+            "sha256": "92fa48a65967c5b6f8323badd7fa6bc5ca4fa0562138ec8cd94773d0af57d028",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "976040b17a7be79a469e98b66b9eaeae2d66af90777e83b7db057f2d0508900e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『答え2』『技術者倫理』『社会の持続性』を照合。天秤と地球・葉の絵が各語に対応する",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-q3",
+          "inputSha256": "d4e5d6c3792cf34e8b42634b9f05767c315bcd025a9947a5f9a03f12b9bc8038",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い3』。 図に入れる文字: 『課題と観点』 『どちらを先に書くか』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: 3問目です。令和6年度から付いた、書く順番の指定は何でしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-q3.249e4c98.png",
+              "sha256": "249e4c98f090b3ddd38506abb45ed52d3a2f1ef7327ebe57d212b095b223c0fc"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-q3-diagram.e8755838.png",
+            "sha256": "e875583824ce363ba9b031bda5c67a92b84b9b269e6007dbe08840d2950fb6d7",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "249e4c98f090b3ddd38506abb45ed52d3a2f1ef7327ebe57d212b095b223c0fc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『問い3』『課題と観点』『どちらを先に書くか』を照合。順番を示す矢印や答えの強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "v-a3",
+          "inputSha256": "b820856b698a8e8ee6bb744a8835d8278f1be55d86bd3ab2f3b712ce941f7985",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え3』。 図に入れる文字: 『観点を先に』 『その次に課題』。 この場面の説明（文字にしない）: 答えは、観点を述べてから課題を示すことです。7年度と8年度は、技術課題の前に観点を置きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-v-a3.31ee9e97.png",
+              "sha256": "31ee9e979d92adf9553a3be5fa7c0d8057e70e8768eb0e726825ad4365709957"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/v-a3-diagram.6ada223d.png",
+            "sha256": "6ada223daa56905c09ee635373236cd9faa8aa0948324093373e52f8b30f7daf",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "31ee9e979d92adf9553a3be5fa7c0d8057e70e8768eb0e726825ad4365709957"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "『答え3』と2語を照合。矢印は観点を先に、次に課題の順で語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "summary",
+          "inputSha256": "48d4763a564eb12ade876a88724ebe991d20fff3a47993f7ec79fd4b12e47d4b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 左の列の見出し『変わらない』、右の列の見出し『変わった』。 左右の2列を比べる図に、次の文字を全部入れる: 1行目 左『立場と多面的な観点』 右『課題は3つ』、2行目 左『解決策は複数』 右『観点を先に述べる』、3行目 左『倫理と持続性』 右『(3)の聞き方』。 この場面の説明（文字にしない）: まとめます。骨組みは、課題、解決策、その先、要件の4つで変わりません。変わったのは、課題を3つにする指定、観点を先に述べる注記、技術課題という呼び方、そして小問の3の聞き方でした。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-summary.755127eb.png",
+              "sha256": "755127ebc6ddc4f133c402cbf9abb39cc40c53180e86c93ae085138214a697e3"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/summary-diagram.b00c0c3d.png",
+            "sha256": "b00c0c3d3a6f6a487dc8d32745b4014930d6dac50a43a974db1928cc4cb4270f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "755127ebc6ddc4f133c402cbf9abb39cc40c53180e86c93ae085138214a697e3"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出し、列見出し、3行6項目を照合。変わらない点と変わった点の列の振り分けが語りと合う",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "c84dcfe66083d44a346725ae368ad32a1c6aac02d4d3ff19ccab64cc1388c5ac",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #33356B と濃色 #24264Fの太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『次の一歩』。 図に入れる文字: 『概要欄のリンクを開く』 『年度のリンクを選ぶ』 『問題文を1問読む』。 この場面の説明（文字にしない）: 年度ごとの問題文は、概要欄のサイトの出題テーマ分析ページから開けます。一覧の表にある年度のリンクから、気になる1問を読んでみてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/factory/raw-cta.76a93242.png",
+              "sha256": "76a932421f71f32a9cb33bbad64326f9a52b7443ef759800d2eec9f25390d89d"
+            },
+            "generatedAt": "2026-12-30T10:54:04.816Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/cta-diagram.491dcd6b.png",
+            "sha256": "491dcd6b9e035e9af73a9826be6153714affd2937584e27c946ccbddb8444e94",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "76a932421f71f32a9cb33bbad64326f9a52b7443ef759800d2eec9f25390d89d"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T10:54:04.816Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "見出しと3手順の文字を照合。概要欄、年度のリンク、問題文の順が語りと合い、余計な文字は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261230",
+  "activeBodyRevision": "body-diagram-20261230"
+}

@@ -1246,6 +1246,14 @@
       "visualDigest": "db225246a983ff7797da352910071d8be0830b407dfd0867b5e9f417c6a55247",
       "finalDigest": "4b68d1f5a7c082ee17853204de8366a228f0ece2db8e4424dda94277022a9b22",
       "contentDigest": "4b68d1f5a7c082ee17853204de8366a228f0ece2db8e4424dda94277022a9b22"
+    },
+    "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform": {
+      "verdict": "pass",
+      "note": "動画は前回確認と同一(sha 84a884c8)。youtube.json の題名・概要欄を台本と照合し一致。CTAはサイトの出題テーマ分析1件。試験日・合格の約束の記述なし。概要欄にチャプターは無い(総まとめ以外は入れない実装)。定型文の「受検年度」は技術士では「受験」が適切(全動画共通のテンプレ)。音声は未確認",
+      "at": "2026-12-30T11:01:31.819Z",
+      "visualDigest": "654544f37df9c8aebde9befbe31c5cedebc4632bb02919663d4ff57e72d2f9cc",
+      "finalDigest": "7702126b7675d65e4ebf5d5a97c43410d62ca4ae60f4ebec7137a22b9119fe58",
+      "contentDigest": "7702126b7675d65e4ebf5d5a97c43410d62ca4ae60f4ebec7137a22b9119fe58"
     }
   }
 }

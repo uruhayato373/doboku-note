@@ -5639,6 +5639,257 @@
         "expected": 3767,
         "heard": 3572
       }
+    },
+    "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform": {
+      "videoSha256": "84a884c80a9a1e8bec935949afa0316145affb549367b11c1bb5cf02290b4863",
+      "at": "2026-12-30T10:59:41.868Z",
+      "similarity": 0.98,
+      "sceneSimilarityMin": 0.883,
+      "sceneSimilarityMinScene": 27,
+      "sceneCount": 65,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 1,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 5,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 7,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 7,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 7,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 13,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 14,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 15,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 16,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 17,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 18,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 19,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 20,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 21,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 22,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 23,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 24,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 25,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 25,
+          "token": "3法",
+          "expected": "サンホオ"
+        },
+        {
+          "scene": 26,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 27,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 27,
+          "token": "6次",
+          "expected": "ロクジ"
+        },
+        {
+          "scene": 28,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 36,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 37,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 37,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 38,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 38,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 39,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 41,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 41,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 48,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 48,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 48,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 50,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 50,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 50,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 50,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 51,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 51,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 51,
+          "token": "10問",
+          "expected": "ジュウモン"
+        },
+        {
+          "scene": 63,
+          "token": "4",
+          "expected": "ヨン"
+        }
+      ],
+      "maxVolumeDb": -1.2,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 5018,
+        "heard": 4940
+      }
     }
   }
 }
