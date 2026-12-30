@@ -63,6 +63,8 @@ gh api -X PUT repos/uruhayato373/doboku-note/branches/main/protection \
 
 どの Secret がどのトークンかは、トークンの作成日時と Secret の登録日時、最終使用と run の時刻を突き合わせて決める。名前では決めない（同じ名前のトークンがアカウント側に 2 本ある。R2 の鍵は Access Key ID とトークン ID が同じなので、それで見分ける）。
 
+**最低 TLS は 2 か所**（2026-12-31 に両方 1.2 へ）: サイトは SSL/TLS → エッジ証明書、画像（`storage.`）は R2 のバケットの設定 → カスタム ドメイン → オプションの設定。前者だけ変えても画像は TLS 1.0 でつながったままになる。設定の監査が見るのは前者だけ。
+
 ## 外部サービスへの書き込みは CI で行わない（2026-10-24 DN-0817）
 
 note・ココナラ・KDP・X・Instagram への書き込みを CI から行う入口（`ops-write.yml`・`scheduled-publish.yml`・書き込みカタログ・plan hash）は廃止した。書き込みは運営者の Mac で、運営者の依頼を受けたセッションが既存の profile で行う。resolver は CI では profile を返さない（`AUTH_CI_NO_LOGIN`）。Instagram は Graph API を使わない（2026-09-23 ユーザー決定）。

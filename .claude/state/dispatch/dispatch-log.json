@@ -26400,6 +26400,20 @@
         "待ち": "観測",
         "再開": "変更後7日分の集計で ChatGPT-User の失敗が減り、上書きのある次の r2-sync の照合が一致したとき（確認 2027-01-07）"
       }
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-31",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 運営者の承認で、doboku-note と stats47 の最低 TLS を 1.0 から 1.2 へ（サイトと画像配信の両方）、Smart Tiered Cache をオンにした。stats47 の AI のエージェントも許可へ変えた（変更前7日は ChatGPT-User が許可2・失敗733）。監査の基準は最低 TLS だけ更新",
+      "verification": null,
+      "commit": "82ea89bb101f"
     }
   ]
 }
