@@ -30,6 +30,17 @@ test('印刷ページ番号は物理ページと連番の行だけ。表の数�
   assert.equal(findSequentialFolios(pages.slice(0, 2)).size, 0, '前後 2 ページ分の根拠が無ければ除かない');
 });
 
+test('横向きの頁で本文より先に読まれる番号も、前後の頁と連番なら除く', () => {
+  const pages = [
+    { page: 692, lines: ['本文', '6'] }, { page: 693, lines: ['本文', '7'] },
+    { page: 695, lines: ['9', '凡例', '表', '注', '判定', '合格'] },
+    { page: 696, lines: ['3', '凡例', '表', '注', '判定', '10'] },
+  ];
+  const folios = findSequentialFolios(pages);
+  assert.deepEqual(folios.get(695), ['9']);
+  assert.deepEqual(folios.get(696), ['10'], '連番でない 1 行目の数値は残す');
+});
+
 test('長音の化けは実在する語になる箇所だけ直し、区切り・型式・範囲は変えない', () => {
   const repair = chouonRepairer(['コンクリート モニター スリーブ プラスチック デザイン メタクリル データ']);
   assert.equal(repair('コンクリ-ト・モニタ-・スリ-ブソケット・デ－タ'), 'コンクリート・モニター・スリーブソケット・データ');
