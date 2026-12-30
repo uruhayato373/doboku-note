@@ -30,8 +30,8 @@ import { readJsonIf } from './json-io.mjs';
 import { datasetPath } from './datasets.mjs';
 
 export const IG_ROOT = 'content/sns/instagram';
-const EXAM_OF_DIR = { cem: 'pe-comprehensive-management', 'civil-1': 'civil-construction-1', 'civil-2': 'civil-construction-2', 'pe-first-stage': 'pe-first-stage', 'pe-construction': 'pe-construction' };
-const PREFIX_OF_DIR = { cem: 'cem', 'civil-1': 'c1', 'civil-2': 'c2', 'pe-first-stage': 'pe1', 'pe-construction': 'pec' };
+const EXAM_OF_DIR = { cem: 'pe-comprehensive-management', 'civil-1': 'civil-construction-1', 'civil-2': 'civil-construction-2', 'pe-first-stage': 'pe-first-stage', 'pe-construction': 'pe-construction', 'concrete-chief-engineer': 'concrete-chief-engineer' };
+const PREFIX_OF_DIR = { cem: 'cem', 'civil-1': 'c1', 'civil-2': 'c2', 'pe-first-stage': 'pe1', 'pe-construction': 'pec', 'concrete-chief-engineer': 'cc' };
 // 末尾の「-数字」は ID の規則（末尾の連番）に触れるので、数字を前の語にくっつける（civil-1 → civil1・iso-14000 → iso14000）
 const slugify = (s) => String(s).toLowerCase().replace(/_/g, '-').replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/[^a-z0-9-]/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').replace(/-(\d+)$/, '$1');
 const isDir = (p) => existsSync(p) && statSync(p).isDirectory();
