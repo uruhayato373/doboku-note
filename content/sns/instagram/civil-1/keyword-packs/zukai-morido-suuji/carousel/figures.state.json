@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "01-dangiri": {
+      "promptSha256": "ca03dc9b283867cb57d8b2f531cf3e94b2727a89c7bae10892b1f4df648319cc",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:18:48.629Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "9dfaf0e42ed51071b3f1e7b8b8c5e87022934081114e229a45e8746f11e06023",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/01-dangiri.9dfaf0e4.png",
+      "reason": "文字・数字・図の配置を確認し、誤りなし",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "02-kodan": {
+      "promptSha256": "542a59cdd90f469815145caa772ce27098dd505ddd5656c6f1b4ade4823d75c7",
+      "attempts": 3,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:34:46.512Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "a8e8a84fc08dfd338908e89368425b955d5267568bada33da61c83d54266e528",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/02-kodan.a8e8a84f.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "00-cover": {
+      "promptSha256": "6ecd8b2409956997c1119b41cf4d58513a15a27a23da6d9a990ef5152549562c",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:19:18.076Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "0239bf4b4eb4278e9b68bb95aec58be781e3663f7cc87bdc61a016fc691d48c9",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/00-cover.0239bf4b.png",
+      "reason": "文字・数字・図の配置を確認し、誤りなし",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "03-shimekatame": {
+      "promptSha256": "85d884c35d48aac2a1fe4c5a261f087e089e0073d7e69db79bfc6c7198e8bfa4",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:19:52.066Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "46c0de67469c3582c1fe5db5252e33ce2d9c5f266244b7da861164ec93e96282",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/03-shimekatame.46c0de67.png",
+      "reason": "文字・数字・図の配置を確認し、誤りなし",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "04-nanjaku": {
+      "promptSha256": "4deb45739c528a5df79847991de6fef67707807b59542d45335d0ecfd8726b08",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:20:05.007Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "ca44ff5b8497b648d3fd14feeb316c5bdb40939cd9ff64bb7a8d11265018ec72",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/04-nanjaku.ca44ff5b.png",
+      "reason": "文字・数字・図の配置を確認し、誤りなし",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "05-cta": {
+      "promptSha256": "0d6db9d42bf3a77b840867ab0117a1df029d68c2c4e27bd100dcab5fb12a0294",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:20:24.659Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "e1f3297096bd44efea0cbb3e9fb5bdda7fd1b8392c475ef04f3182cfc17709bc",
+      "path": ".tmp/media/sns-figures/instagram--civil-1--keyword-packs--zukai-morido-suuji--carousel/05-cta.e1f32970.png",
+      "reason": "文字・数字・図の配置を確認し、誤りなし",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

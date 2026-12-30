@@ -221,7 +221,7 @@
       "status": "active",
       "audience": "human",
       "match": {
-        "pathRegex": "^content/sns/x/draft/\\d{3}-[a-z0-9-]+-diagrams/img/tweet-\\d{2}-[^/]+\\.png$"
+        "pathRegex": "^content/sns/x/draft/\\d{3}-[a-z0-9-]+-diagrams(-\\d{4})?/img/tweet-\\d{2}-[^/]+\\.png$"
       },
       "vaultDir": "制作物/Xレンダー",
       "keyFrom": "stripPrefix:content/sns/x/",
@@ -435,6 +435,20 @@
       "generator": "reels/script.txt・script.json から VOICEVOX 再合成＋ffmpeg（旧リール生成は 2026-11 に削除。現行は shorts-factory と instagram-reels:render）",
       "requiredBy": [],
       "reason": "IG リールの wav/mp4 と YouTube Shorts の mp4。読むのは人（手元の JIT 投稿）だけで、サイトは配信せず CI も読まない（旧 post-youtube-scheduled.yml（廃止済み）の Shorts 台帳は 2026-08-18 に手動投入へ切替済み・pending 0・参照キー sns/youtube-shorts/ は R2 に 0 件）。2026-09-05（DN-0170）に旧 upload-sns-r2 系統（public R2 sns/）から統合。"
+    },
+    {
+      "id": "sns-figure-original",
+      "status": "active",
+      "audience": "human",
+      "match": {
+        "pathRegex": "^\\.tmp/media/sns-figures/[a-z0-9-]+/[a-z0-9-]+\\.[0-9a-f]{8}\\.png$"
+      },
+      "vaultDir": "制作物/SNS図の元画像",
+      "keyFrom": "stripPrefix:.tmp/media/sns-figures/",
+      "regenerable": false,
+      "generator": null,
+      "requiredBy": [],
+      "reason": "Instagram・X の図の生成画像の元（監査の判定は figures.state.json がハッシュで指す）。同じ指示でも同じ絵は出ないので残す。書き出したあとの完成品は ig-muse-queue と x-rendered-image。"
     },
     {
       "id": "ig-muse-queue",

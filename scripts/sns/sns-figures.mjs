@@ -132,7 +132,9 @@ if (args.export) {
   for (const i of w.spec.images) {
     const src = join(ROOT, w.state.images[i.id].path);
     if (sha(readFileSync(src)) !== w.state.images[i.id].sha256) { console.error(`画像の sha が違う: ${i.id}`); process.exit(1); }
-    await sharp(src).resize(width, height, { fit: 'cover' }).flatten({ background: '#ffffff' }).jpeg({ quality: 92 }).toFile(join(dir, `${i.id}.jpg`));
+    const out = sharp(src).resize(width, height, { fit: 'cover' }).flatten({ background: '#ffffff' });
+    // X の下書きの画像は PNG（.gitignore と drive-vault の x-rendered-image の型）、Instagram は JPEG
+    await (w.spec.format === 'xcard' ? out.png().toFile(join(dir, `${i.id}.png`)) : out.jpeg({ quality: 92 }).toFile(join(dir, `${i.id}.jpg`)));
   }
   console.log(`書き出し ${w.spec.images.length} 枚（${width}x${height}）→ ${relative(ROOT, dir)}`);
 }
