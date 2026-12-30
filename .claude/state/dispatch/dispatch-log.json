@@ -25520,6 +25520,617 @@
       "note": "2026-12-30 訂正と原因の修正: 前の版へ戻ったのは176本でなく170本（6本は同じフォルダの隣の記事の PDF が変わっただけ）。制度の誤りを含む旧版に戻ったのは河川砂防 R08予想 II-2、都市計画 R03 II-1、都市計画 R08予想 II-1・II-2 の4本。note-sync-routine が計画の前に控えと違う PDF をよけ、note-update-body と note-attach-file が控えと違う版を貼る前に止まるようにした（同期用の作業コピーには旧版が241件）。直したあとの計画は反映待ち233本＝戻った170本と残り63本で、すべて Drive から取り寄せて貼る",
       "verification": null,
       "commit": "b2c28f1122d6"
+    },
+    {
+      "id": "DN-1564",
+      "at": "2026-12-30",
+      "task": "基準書の章の本文に残る印刷用の文字と長音の化けを取り除く",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "番号だけの行のうち図表の外の75行を原本画像と照合し、頁番号は東北 参考資料 37-3 の1行だけ（除去済み）。残りは様式の行番号・グラフの目盛り・分数の分子・規格値で原本どおり。国交省 共通 3-2 の長音も直した。check-standards-data・check-standards-library・章の検査が合格、テスト387件合格",
+      "commit": "accacec45cd1",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/standards-print-artifacts.test.mjs"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1555",
+      "at": "2026-12-30",
+      "task": "土曜の note 売上の収集が、題名が台帳に無いために失敗する",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "題名の規則は実装済み。収集はエージェントから動かせないため、土曜の収集の結果だけを待つ",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1/2 の土曜の収集で note-sales が通り、12月の売上が sales.json に入ったとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-1557",
+      "at": "2026-12-30",
+      "task": "X のブックマーク収集が x.com/i/bookmarks への遷移で失敗する",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "直しは PR 2128 で develop に入っている。残りは実際の収集での確認だけ",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1/2 の土曜の収集で x-bookmarks が通り、bookmarks.json に新しい行が足されたとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-1566",
+      "at": "2026-12-30",
+      "task": "Kindle 未提出 19 冊の表紙を作り、目視して採用する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "3〜4月に出す6冊は採用済み。残り13冊は分冊を続けるかの判断のあとに作る",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "承認",
+        "再開": "DN-1392 で建設部門の分冊を続けると決まったとき（確認 2027-02-01）"
+      }
+    },
+    {
+      "id": "DN-1558",
+      "at": "2026-12-30",
+      "task": "配布PDFの残り155本を12月28〜29日に差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "PR 2166 の修正が develop に入った。同期は毎回 develop の最新に合わせてから1日90回まで貼るので、12/31 から順に進む",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "観測",
+        "再開": "朝の同期が配布PDFの233本を貼り終えたとき（確認 2027-01-03）"
+      }
+    },
+    {
+      "id": "DN-0441",
+      "at": "2026-12-30",
+      "task": "develop に「build 必須」のルールセットを作り、PR の自動マージが CI を待つようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-29",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に GitHub の API で確認。ルールセットは 0 件で未設定",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がdevelopのルールセットを設定したとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-30",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に Secrets の名前の一覧で確認。CLOUDFLARE_CACHE_PURGE_TOKEN は未登録",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がCache Purge用のトークンをGitHub Secretsへ登録したとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0846",
+      "at": "2026-12-30",
+      "task": "DN-0817 の運営者の後片づけ（Windows のタスク削除・R2 の auth-state/ 削除・自動化の Issue を閉じる・お客さま対応の通知の判断）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-10-24",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 時点で運営者から完了の連絡が無い。Windows と R2 の実物は未確認",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者がWindowsのタスク削除とR2の削除を終えたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-30",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "12/26 の土曜の収集で A8・もしものログイン確認と A8 の検算が通った。残りは MacBook 側の停止と X の CLI",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が MacBook 側の予定タスクと launchd を止めたと分かり、Mac mini に X の CLI を入れたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "Select の判断は 12/22 に決定済み。残りは運営者の KDP の画面での表示確認だけで、期日 12/28 を過ぎている",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "外部作業",
+        "再開": "運営者が KDP オンラインプレビューアで正誤記号と再出版した4冊の表示を確認したとき（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-1295",
+      "at": "2026-12-30",
+      "task": "X の posted_url 記録の確認と X カード画像の追跡方針を決める",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-11-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "確認日が無かったので付けた。1月の7本は予約済みなので、最初の投稿のあとに記録を見られる",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "待ち": "承認",
+        "再開": "X の次の実投稿で posted_url が入ったと分かり、運営者が X カード画像の追跡方針を決めたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1558",
+      "at": "2026-12-30",
+      "task": "配布PDFの残り155本を12月28〜29日に差し替える",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "同期の不具合で170本が前の版へ戻り、貼り直しが233本に増えた。1日90回の上限で最短 1/2 まで掛かる",
+      "verification": null,
+      "commit": "accacec45cd1",
+      "changes": {
+        "期日": "2027-01-03",
+        "時期": "2026-12..2027-01"
+      }
+    },
+    {
+      "id": "DN-1328",
+      "at": "2026-12-30",
+      "task": "技術士 第二次（総監・建設部門）の合格発表の直後に、再現論文の添削・診断を再受験の人向けに前に出す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "DN-0979 から引き継ぎ: 受付中の出品文の季節替えの案（content/coconala/出品文の季節替え案_2027年1-3月.md）。1/8 の1級土木、1/15 の技士・主任技士、2/3 の2級土木の発表後に冒頭の1段落を差し替える。どれも運営者の承認が要る。Muse #2021 の価格の3段の案もここで材料にする",
+      "verification": null,
+      "commit": "31aa96295891"
+    },
+    {
+      "id": "DN-1328",
+      "at": "2026-12-30",
+      "task": "技術士 第二次（総監・建設部門）の合格発表の直後に、再現論文の添削・診断を再受験の人向けに前に出す",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-28",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "1/8 と 1/15 の発表後の出品文の差し替えを引き継いだため、始まりを1月にした",
+      "verification": null,
+      "commit": "31aa96295891",
+      "changes": {
+        "時期": "2027-01..2027-03"
+      }
+    },
+    {
+      "id": "DN-0979",
+      "at": "2026-12-30",
+      "task": "添削の販売実績を積み、動画と公式LINEからの集客を作る",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-11-04",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "受注12件を商品別に記録済み（orders.json）。受注枠は単発2〜5・月額10で運用中（coconala-services.ts）。導線は X の販売投稿を公開済み、ココナラへ直接つなぐ動画 c1-tensaku-nagare と添削の実演動画を予約済み。評価の依頼文は運用テンプレにある。公式LINEは DN-1469、許諾が要る実例記事は DN-1468、出品文の季節替えは DN-1328 が持つ",
+      "commit": "31aa96295891",
+      "delivery": "implemented",
+      "plan": null
+    },
+    {
+      "id": "DN-1049",
+      "at": "2026-12-30",
+      "task": "土木職の公務員試験の対策を立ち上げる（無料ハブ→有料 note）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-08",
+      "executor": "Claude Code",
+      "session": "fa465be51775f295f50b6540",
+      "outcome": "released",
+      "note": "運営者の指示で片付け。担当だったセッションは12/26で終わっていて、比較ページは公開済み。次に動けるのは受験案内が出る日",
+      "verification": null,
+      "commit": "31aa96295891"
+    },
+    {
+      "id": "DN-1049",
+      "at": "2026-12-30",
+      "task": "土木職の公務員試験の対策を立ち上げる（無料ハブ→有料 note）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-08",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "比較ページは12/24に公開済み。残りは受験案内の公表・運営者の体験・公開後の計測を待つ",
+      "verification": null,
+      "commit": "31aa96295891",
+      "changes": {
+        "待ち": "観測",
+        "再開": "国家一般職の2027年度の受験案内が出たとき（確認 2027-01-20）。比較ページの値を更新し、続けて 2/12・3/5 の案内も反映する。論文と面接の無料記事は運営者の体験の聞き取りが要る"
+      }
+    },
+    {
+      "id": "DN-1561",
+      "at": "2026-12-30",
+      "task": "X の1日2本（1/23〜3/31・136本）を1週間分ずつ予約する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30 確認: 1/23〜3/31 の136本は台帳で全部 approved（運営者の承認済み）。計画の承認待ちは無い。残りは 1/16 以降の週ごとの予約だけ",
+      "verification": null,
+      "commit": "79ace2a177d6"
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-30",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 確認: 3本とも制作と予約まで済み。無料模試2本は 12/24 の一括の前倒しで、令和9年度版の有料模試より先に予約された。2027-08-20 までに有料模試が令和9年度版になっていなければ予約を外す",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が無料模試2本の予約（1級 2027-08-27・2級 2027-10-01）を残すと決め、案内先の有料模試が令和9年度版に変わったとき（確認 2027-04-01）"
+      }
+    },
+    {
+      "id": "DN-1490",
+      "at": "2026-12-30",
+      "task": "土木公務員の実務演習240案を先行12件で検証し、後続の採否を決める",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-18",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "制作と公開は216本とも完了。12/24 までの GA4 では48本に計116セッション、GSC（〜12/21）では表示357・クリック15。96本は12/25の公開なので、この数字に入っていない",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "観測",
+        "再開": "1/8 の GA4・GSC の週次の取得で、公開後の閲覧と親の講義からの移動を読む（確認 2027-01-09）"
+      }
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "下書き6本の片付けは済み。残りは置き場の決定だけ",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、診断士6本の原稿の置き場と同期の方法を決めたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-0872",
+      "at": "2026-12-30",
+      "task": "主任技士 令和8年度の小論文の出題を、試験後にガイド・出題履歴・当日ページへ追記する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-10-26",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に公式の試験ページを確認し、令和8年度の問題・正解肢・小論文の出題は未掲載",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "観測",
+        "再開": "日本コンクリート工学会が令和8年度の問題か正解肢を公表したとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1000",
+      "at": "2026-12-30",
+      "task": "コンクリート技士の試験後に出題を確かめ、2027 年度の予想問題へ改題する",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-11-05",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 に公式の試験ページを確認し、令和8年度の正解肢は未掲載。掲載は試験の約2か月後と案内されている",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "観測",
+        "再開": "合格発表に合わせて択一式の正解肢が公表されたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1302",
+      "at": "2026-12-30",
+      "task": "コンクリート技士の教材の規定値を、JISC の閲覧の再開後に JIS の表の数値で照合する",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-11-25",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30: JISC の JIS 検索は2回とも502で、照合はまだできない",
+      "verification": null,
+      "commit": "79ace2a177d6"
+    },
+    {
+      "id": "DN-0220",
+      "at": "2026-12-30",
+      "task": "図解整備を公開・配信し資格別KPIの初回実測を閉じる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-13",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30: 側圧の訂正（11/28 07:40 の予約）の公開は記録で確かめられない。自分の投稿の取得が 11/21 で止まっているため。X の CLI を入れるか（DN-1359）、運営者が X の画面で見る",
+      "verification": null,
+      "commit": "79ace2a177d6"
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-30",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30: X の CLI が無いので自分の投稿の取得が 11/21 で止まり、11/21〜11/30 に予約した27本の公開を台帳で照合できていない",
+      "verification": null,
+      "commit": "79ace2a177d6"
+    },
+    {
+      "id": "DN-0115",
+      "at": "2026-12-30",
+      "task": "PWA買い切り・メール主／LINE補助の収益導線pilot",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-08-22",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-30 確認: 11/27〜12/24 の28日で演習の利用者2人・案内の表示1人・購入希望0人。判定に要る利用者100人に遠い。止める場合も無料の演習は残す",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が、課金の意向を測る案内を続けるか止めるかを決めたとき（確認 2027-01-15）"
+      }
+    },
+    {
+      "id": "DN-1295",
+      "at": "2026-12-30",
+      "task": "X の posted_url 記録の確認と X カード画像の追跡方針を決める",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-11-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "merged",
+      "note": "残りの2点は、どちらも X の予約と照合の作業の中で決着する",
+      "verification": null,
+      "commit": "79ace2a177d6",
+      "into": "DN-1561",
+      "transfer": "DN-1295 から: (1) 予約した投稿が公開されたら reconcile-x で実URLが台帳に入り、二重公開が無いことを確かめる。11/20〜21 の公開分までは実URLと一致済み。(2) X カードの画像は .gitignore の決まりどおり新しい分は Git に入れず Drive に置く。検査 check-x-card-render は追跡済みの50枚だけを見るので、画像つきの本を入れる前に新しい画像も検査できる形にするかを決める"
+    },
+    {
+      "id": "DN-0115",
+      "at": "2026-12-30",
+      "task": "PWA買い切り・メール主／LINE補助の収益導線pilot",
+      "kind": "改善",
+      "tier": "low",
+      "filed": "2026-08-22",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "dropped",
+      "note": "運営者の決定（2026-12-30）: 購入の意向を測る案内を外して閉じる。11/27〜12/24 の28日で利用者2人・購入希望0人で、判定に要る100人に遠い。無料の演習と利用の計測は残す",
+      "verification": null,
+      "commit": "1bb2c6822bf1",
+      "reopenWhen": "1級土木の無料演習の利用者が28日で100人を超えたとき"
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-30",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "運営者の決定（2026-12-30）: 無料模試2本の予約（1級 2027-08-27・2級 2027-10-01）は残す。案内先の有料模試（ココナラ coconala-1kyu-moshi-pdf・coconala-2kyu-moshi-pdf と note の模試）を 2027-08-20 までに令和9年度版へ改訂する。間に合わない級は、その日に動画の予約を外して在庫へ戻す",
+      "verification": null,
+      "commit": "f34235c4c2aa",
+      "changes": {
+        "期日": "2027-08-20",
+        "時期": "2027-04..2027-08"
+      }
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-30",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "予約を残すことは運営者が決定済み。残りは有料模試の改訂と 8/20 の判定",
+      "verification": null,
+      "commit": "f34235c4c2aa",
+      "changes": {
+        "待ち": "観測",
+        "再開": "4月に有料模試の令和9年度版の改訂に着手する（確認 2027-04-01）。8/20 に級ごとに、改訂済みなら予約どおり公開、未改訂なら予約を外す"
+      }
+    },
+    {
+      "id": "DN-1405",
+      "at": "2026-12-30",
+      "task": "無料模試とサービス紹介の動画パックを 3 本作る（同じ形式の無料版→有料版、申し込み方の実演）",
+      "kind": "制作",
+      "tier": "low",
+      "filed": "2026-12-08",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-30 運営者の決定: 無料模試2本の予約（1級 2027-08-27・2級 2027-10-01）は残す。案内先の有料模試を 2027-08-20 までに令和9年度版へ改訂し、間に合わない級はその日に予約を外して在庫へ戻す",
+      "verification": null,
+      "commit": "f34235c4c2aa"
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "運営者の決定（2026-12-30）: 診断士の公開中の6本は、非公開フォルダの全文を正とし、自動の同期から外したままにする（publicationHold は外さない）。直すときだけ全文から note-patch-body で反映する",
+      "verification": null,
+      "commit": "ac860b6ea943"
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "resumed",
+      "note": "運営者が原稿の置き場と同期の方法を決めた（2026-12-30）",
+      "verification": null,
+      "commit": "ac860b6ea943",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "決定が 12/30 に出たので、今月のうちに記録して閉じる",
+      "verification": null,
+      "commit": "ac860b6ea943",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "運営者の決定（2026-12-30）: 診断士の公開中の6本は、非公開フォルダの全文を正とし、自動の同期から外したままにする。6本とも公開中・has_draft false を公開 API で確認し、全文の段落は12/25に控えた公開版と一致。完了条件の「publicationHold を外しても一致」は、外さない決定に置き換わった。手順は note-correction-procedure.md「全文を非公開で持つ公開中の記事」",
+      "commit": "ac860b6ea943",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-draft-guard.test.mjs"
+      },
+      "plan": null
     }
   ]
 }

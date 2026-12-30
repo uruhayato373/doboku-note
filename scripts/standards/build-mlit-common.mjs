@@ -28,6 +28,7 @@ import { datasetPath } from '../lib/datasets.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { writeMdxFile } from '../lib/mdx-io.mjs';
 import { sleep } from '../lib/sleep.mjs';
+import { chouonRepairer } from '../lib/standards-print-artifacts.mjs';
 import {
   cleanText, escapeMarkdown, parseSectionPage, renderSectionMarkdown, splitNumberedHeading, splitSectionHeading, tableToGfm,
 } from '../lib/standards-mlit-html.mjs';
@@ -179,8 +180,11 @@ async function main() {
   rmSync(join(OUT, 'chapters'), { recursive: true, force: true });
   mkdirSync(join(OUT, 'chapters'), { recursive: true });
   const header = '{/* 自動生成: scripts/standards/build-mlit-common.mjs。直接編集しない。\n    原典は国土交通省「土木工事共通仕様書（案）」の HTML 版（' + MLIT_COMMON_BASE + '）。 */}\n\n';
-  const manifestChapters = chapters.map((chapter) => {
-    const body = chapter.parts.map(({ parsed }) => renderSectionMarkdown(parsed, { imageSrc: (block) => imageInfo.get(block.image.src) ?? null })).join('\n');
+  const bodies = chapters.map((chapter) => chapter.parts.map(({ parsed }) => renderSectionMarkdown(parsed, { imageSrc: (block) => imageInfo.get(block.image.src) ?? null })).join('\n'));
+  // 原本の HTML にも長音「ー」を横棒で打った語がある（各整備局の PDF 版と同じ規則で直す・DN-1564）
+  const repairChouon = chouonRepairer(bodies);
+  const manifestChapters = chapters.map((chapter, index) => {
+    const body = repairChouon(bodies[index]);
     const markdown = `${header}${body.replace(/\n{3,}/gu, '\n\n').trimEnd()}\n`;
     const file = `chapters/${chapter.chapterId}.md`;
     writeMdxFile(join(OUT, file), markdown);

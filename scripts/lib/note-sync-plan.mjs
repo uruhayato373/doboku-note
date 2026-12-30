@@ -50,7 +50,7 @@ export const SAFE_ABORTS = new Set(['img-settle', 'img-lost', 'pdf-missing', 'co
 
 /** 止まっている理由の語彙。label＝管理画面の表示、action＝直し方（人が読む 1 行）。 */
 export const BLOCKERS = {
-  approval: { label: '原稿の公開承認待ち', action: '承認された原稿だけ publicationHold を削除し、同期の対象と変更点を再確認する' },
+  approval: { label: '原稿の公開承認待ち', action: '承認された原稿だけ publicationHold を削除し、同期の対象と変更点を再確認する。診断士の公開中の6本は外さない（note-correction-procedure.md「全文を非公開で持つ公開中の記事」）' },
   aborted: { label: '前回の更新が途中で止まった', action: 'note の公開ページを確認し、問題なければ note-update-body --sync --article <path> --force-retry --commit' },
   'trial-guard': { label: '会員特典マガジン内の無料記事（公開範囲の指定が要る）', action: '誰でも読めるなら frontmatter に memberTrial: bottom、全文を会員限定にするなら memberTrial: lock を書く' },
   'image-missing': { label: '本文の画像ファイルが手元に無い', action: '画像を記事の img/ に戻す（意図して外すなら本文から画像行を消す）' },
