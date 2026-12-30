@@ -28,3 +28,10 @@ test('記事に枠つきで書いた空欄（［ア］・［　］）も、演�
   assert.doesNotMatch(html, /［/);
   assert.match(renderQuizMarkdown('［ア］である。'), /［ア］/, '問題文以外（解説など）では変えない');
 });
+
+test('印を抜いた跡の空白・かぎ括弧の隣・閉じ忘れでも、太字の記号を文字のまま出さない', () => {
+  assert.equal(renderQuizMarkdown('**記述は誤り **'), '<p><strong>記述は誤り</strong></p>');
+  assert.equal(renderQuizMarkdown('正しくは**「5 cm」**である'), '<p>正しくは<strong>「5 cm」</strong>である</p>');
+  assert.equal(renderQuizMarkdown('**所有者の負担で、誤り'), '<p>所有者の負担で、誤り</p>');
+  assert.equal(renderQuizMarkdown('**太字**と**太字**'), '<p><strong>太字</strong>と<strong>太字</strong></p>');
+});

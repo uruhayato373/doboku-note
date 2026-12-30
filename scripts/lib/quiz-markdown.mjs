@@ -59,6 +59,8 @@ export function renderQuizMarkdown(value, { blanks = false } = {}) {
     token(katex.renderToString(math.trim(), { displayMode: false, throwOnError: false })),
   );
 
+  // 太字は先にタグへ直す。正誤の印を抜いた跡の空白（`**…誤り **`）や、かぎ括弧の隣（`は**「…」**が`）では remark が太字と読まず、** がそのまま画面に出る
+  source = source.replace(/\*\*([^*\n]+?)\*\*/g, (_, text) => (text.trim() ? `<strong>${text.trim()}</strong>` : '')).replace(/\*\*/g, '');
   let html = String(
     remark()
       .use(remarkGfm)
