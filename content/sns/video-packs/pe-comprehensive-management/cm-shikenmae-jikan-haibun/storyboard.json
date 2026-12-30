@@ -290,7 +290,7 @@
     {
       "sceneId": "sheets-next",
       "start": 113.7,
-      "end": 123.0,
+      "end": 123,
       "narration": "令和9年度が同じ割り振りとは限りません。当日の問題文の指定を読み、答案用紙を替える指示があれば従います。",
       "caption": "当日の指定に従う",
       "visual": {
@@ -306,7 +306,7 @@
     },
     {
       "sceneId": "check1",
-      "start": 123.0,
+      "start": 123,
       "end": 133.2,
       "narration": "1回目の確認は、骨子の後の5分です。見るのは3つ。5つの管理の網羅、管理どうしのトレードオフ、論文全体の流れです。",
       "caption": "1回目は骨子の後の5分",
@@ -430,7 +430,7 @@
     {
       "sceneId": "check-q1",
       "start": 197.8,
-      "end": 213.0,
+      "end": 213,
       "narration": "ここで1問です。通し練習で、時間が足りないと分かりました。配分を直すとき、考える60分を先に削ってよいでしょうか。",
       "caption": "問い 考える時間を削るか",
       "visual": {
@@ -446,7 +446,7 @@
     },
     {
       "sceneId": "check-a1",
-      "start": 213.0,
+      "start": 213,
       "end": 227.2,
       "narration": "当サイトのおすすめは、削らないことです。考える時間を削って設問1の条件があいまいになると、後ろの整合が崩れやすいので、考える時間を削るのは最後の手段にします。",
       "caption": "考える時間は最後の手段",
@@ -549,7 +549,7 @@
     {
       "sceneId": "cta",
       "start": 272.7,
-      "end": 285.0,
+      "end": 285,
       "narration": "立場別の模範論文で答案のつながりを確かめたい方は、概要欄の有料の教材、総監記述式の完全パックをご覧ください。ご視聴ありがとうございました。",
       "caption": "概要欄の記述式 完全パックへ",
       "visual": {
@@ -563,5 +563,12 @@
       },
       "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
     }
-  ]
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
 }

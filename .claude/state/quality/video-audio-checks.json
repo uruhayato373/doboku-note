@@ -6364,6 +6364,128 @@
         "expected": 7585,
         "heard": 7193
       }
+    },
+    "pe-comprehensive-management/cm-shikenmae-jikan-haibun/youtube.longform": {
+      "videoSha256": "165e1e8bdae96047ea26ff58f7806c234b9f2ce19a4b0e31f6e7480c8b3fcd37",
+      "at": "2026-12-30T12:00:07.200Z",
+      "similarity": 0.955,
+      "sceneSimilarityMin": 0.863,
+      "sceneSimilarityMinScene": 9,
+      "sceneCount": 24,
+      "tokenMisreads": [
+        {
+          "scene": 5,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 11,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 1590,
+        "heard": 1507
+      }
+    },
+    "pe-construction/pe-kakiwake-2-3/youtube.longform": {
+      "videoSha256": "4e37befa43ebbbf65fcb5ccb8d3a888ced0a7042ca14e4206de27e1de73292fb",
+      "at": "2026-12-30T12:06:18.837Z",
+      "similarity": 0.954,
+      "sceneSimilarityMin": 0.881,
+      "sceneSimilarityMinScene": 13,
+      "sceneCount": 98,
+      "tokenMisreads": [
+        {
+          "scene": 6,
+          "token": "4設",
+          "expected": "ヨンシツラエ"
+        },
+        {
+          "scene": 6,
+          "token": "2設",
+          "expected": "ニシツラエ"
+        },
+        {
+          "scene": 6,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 9,
+          "token": "60",
+          "expected": "ロクジュウ"
+        },
+        {
+          "scene": 14,
+          "token": "4問",
+          "expected": "ヨンモン"
+        },
+        {
+          "scene": 16,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 33,
+          "token": "2設",
+          "expected": "ニシツラエ"
+        },
+        {
+          "scene": 34,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 34,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 44,
+          "token": "m未",
+          "expected": "エムミ"
+        },
+        {
+          "scene": 44,
+          "token": "m以",
+          "expected": "エム"
+        },
+        {
+          "scene": 44,
+          "token": "m未",
+          "expected": "エムミ"
+        },
+        {
+          "scene": 44,
+          "token": "m以",
+          "expected": "エム"
+        },
+        {
+          "scene": 58,
+          "token": "III",
+          "expected": "サン"
+        },
+        {
+          "scene": 61,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 96,
+          "token": "10分",
+          "expected": "ジュップン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 7257,
+        "heard": 6846
+      }
     }
   }
 }

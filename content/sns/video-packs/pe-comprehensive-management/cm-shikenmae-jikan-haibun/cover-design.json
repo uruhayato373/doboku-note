@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/cover-pop.db4fab2a.png",
+        "sha256": "db4fab2a53142ca3566c961b3184a4efe7c039996e55489e97d5b6ada4e196f7",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "5e320d3977d54d70dc0f5f4e572541caa44ef287e201e85bc2c8db1432bd9bec"
+      }
     }
   }
 }
