@@ -16,7 +16,7 @@
 //            1問=1ファイル分割で問題/解答ページを目次に並べないために使う
 //     resources: [{ id, href, mediaType, data }]          // data=Buffer|string（画像等）
 //
-// 補助エクスポート: xesc / xinline / xhtmlDoc（呼び出し側のページ生成用）
+// 補助エクスポート: xesc / xinline / xhtmlDoc / plainJudgeMarks（呼び出し側のページ生成用）
 
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
@@ -121,6 +121,9 @@ export function xhtmlDoc(title, inner) {
 <body>${inner}</body></html>`
 }
 
+// 正誤の印 ✅❌ は絵文字で、端末のフォントによっては欠けうる。普通の文字の ○× で出す（DN-1435・iOS の書き出しと同じ）。
+export const plainJudgeMarks = (s) => s.replace(/✅\uFE0F?/g, '○').replace(/❌\uFE0F?/g, '×')
+
 export function writeEpub({ meta, css, pages, resources = [] }, { outDir, fileName }) {
   const uuid = meta.uuid || `urn:uuid:${randomUUID()}`
   const today = meta.date || new Date().toISOString().slice(0, 10)
@@ -146,7 +149,7 @@ export function writeEpub({ meta, css, pages, resources = [] }, { outDir, fileNa
   W('OEBPS/style.css', css)
 
   // ページ本体
-  for (const p of pages) W(`OEBPS/${p.href}`, p.content)
+  for (const p of pages) W(`OEBPS/${p.href}`, plainJudgeMarks(p.content))
   // リソース（画像等）
   for (const r of resources) W(`OEBPS/${r.href}`, r.data)
 

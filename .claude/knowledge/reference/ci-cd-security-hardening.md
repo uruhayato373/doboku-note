@@ -11,10 +11,8 @@ DN-0137（旧DN-0109 Phase 4）の設計成果物。**実行はユーザーがGi
 | branch protection (`main`) | 無設定（`gh api repos/uruhayato373/doboku-note/branches/main/protection` → 404 "Branch not protected"） | `cloudflare-deploy.yml`が`push: branches:[main]`で即本番デプロイ。force-push・削除・直pushを止めるものが無い |
 | branch protection (`develop`) | 同上・無設定 | 複数セッション常態下でforce-pushされると他セッションの未pushコミットが消える（CLAUDE.md §10で既知のリスク） |
 | GitHub Environments | `Production`(id 2754677196)・`Preview`(id 2755100617)が存在するが、**どのworkflowからも`environment:`キーで参照されていない**（`grep -rln "environment:" .github/workflows/*.yml` → 0件）。`protection_rules:[]`・`can_admins_bypass:true` | 存在するが機能していない飾り設定 |
-| Secrets（15個中4個が未参照） | `ACCESS_KEY_ID`(2024-05-24)・`AWS_CF_ID`(2024-05-24)・`AWS_S3_BUCKET`(2024-05-27)・`SECRET_ACCESS_KEY`(2024-05-24)。`grep -rl "secrets\.<name>" .github/workflows/*.yml`がいずれも0件。登録日から旧AWS S3/CloudFront構成（現CLOUDFLARE_R2_*移行前）の残骸と推定 | 使っていない認証情報が漏洩リスクだけを持ち続けている |
-| Secrets（新規・DN-0254 API 収集の CI 化） | `IG_GRAPH_ACCESS_TOKEN`・`IG_BUSINESS_ACCOUNT_ID`（`fetch-ig-insights.yml` の廃止〔2026-10-24〕で参照する workflow が無くなった。Graph API は使わない方針のため不要なら削除）・`CLOUDFLARE_ANALYTICS_API_TOKEN`（`cloudflare-metrics.yml`（毎日の解析と金曜の設定の監査）が使用。scope: `Zone.Analytics:Read`, `Zone.Zone:Read`, `Zone.Zone Settings:Read`。既存`CLOUDFLARE_API_TOKEN`にAnalytics:Readがあれば新規登録は省略可＝要確認） | 漏洩時の影響（IG投稿権限・Cloudflareゾーン読み取り）と60日更新の運用負荷。DN-0254参照 |
+| Secrets（新規・DN-0254 API 収集の CI 化） | `IG_GRAPH_ACCESS_TOKEN`・`IG_BUSINESS_ACCOUNT_ID`（`fetch-ig-insights.yml` の廃止〔2026-10-24〕で参照する workflow が無くなった。Graph API は使わない方針のため不要なら削除）。Cloudflare の鍵は下の「Cloudflare の鍵」 | 漏洩時の影響（IG投稿権限）と60日更新の運用負荷。DN-0254参照 |
 | R2削除 (`r2-delete.yml`) | 既に良い設計: `workflow_dispatch`限定・既定dry-run・`commit=true`明示が必要・`concurrency: {group: r2-delete, cancel-in-progress: false}` | 対応不要 |
-| R2監査キー最小権限化 | `r2-sync.yml`の「main と R2 の画像差分」step は`CLOUDFLARE_R2_AUDIT_ACCESS_KEY_ID || CLOUDFLARE_R2_ACCESS_KEY_ID`のフォールバック式が既にある（設計済み）が、専用の読み取り専用キー自体が未作成のため常に書き込み可能な既存キーへフォールバックしている | 最小権限化が半分で止まっている |
 | CODEOWNERS | 無し | 必須レビュー者を指定できない（ただし単独運用なら優先度低） |
 | ワークフロー衛生（SHA-pin・permissions・timeout） | `scripts/checks/check-workflow-hygiene.mjs`が既にpre-commit/quality:auditでゲート済み | 対応不要 |
 
@@ -43,23 +41,7 @@ gh api -X PUT repos/uruhayato373/doboku-note/branches/main/protection \
   -F allow_force_pushes=false -F allow_deletions=false
 ```
 
-**1-b. 未使用Secretsを削除する**
-
-`Settings → Secrets and variables → Actions` から以下4件を削除（どのworkflowも参照していないことは上表で確認済み）:
-- `ACCESS_KEY_ID`
-- `AWS_CF_ID`
-- `AWS_S3_BUCKET`
-- `SECRET_ACCESS_KEY`
-
-または:
-```bash
-gh secret delete ACCESS_KEY_ID
-gh secret delete AWS_CF_ID
-gh secret delete AWS_S3_BUCKET
-gh secret delete SECRET_ACCESS_KEY
-```
-
-**1-c. 未使用GitHub Environmentsの扱いを決める**
+**1-b. 未使用GitHub Environmentsの扱いを決める**
 
 `Production`/`Preview`はどのworkflowからも参照されず、保護ルールも空。以下いずれかを選ぶ:
 - **削除する**（推奨・単純）: `Settings → Environments` から削除。または `gh api -X DELETE repos/uruhayato373/doboku-note/environments/Production` / `.../Preview`
@@ -67,9 +49,21 @@ gh secret delete SECRET_ACCESS_KEY
 
 ### 優先2: 検討事項（ワークフローや運用を変える意思決定）
 
-- **R2監査キーの最小権限化**: Cloudflareダッシュボードで「R2への読み取り専用」スコープのAPIトークンを新規発行し、GitHub Secretsへ`CLOUDFLARE_R2_AUDIT_ACCESS_KEY_ID`/`CLOUDFLARE_R2_AUDIT_SECRET_ACCESS_KEY`として登録する。登録するだけで`r2-sync.yml`のフォールバック式が自動的に優先利用する（ワークフロー変更不要）
 - **mainへのPRレビュー必須化**: 単独運用のため必須ではないが、`/deploy`前にセルフレビューの型を強制したいなら「Require a pull request before merging」を有効化（承認数0でも「PRを経由する」制約は課せる）
 - **automation-failure Issue #457のクローズ**: 対象workflowは回復済みだが18日openのまま。dedup仕様で以後の失敗コメントが埋没している。DN-0135のIssue #473と同種のため統合を検討（2026-09-18 から起票元 workflow の次回成功で `--resolve` が自動クローズ。gsc-auto-review channel は土曜の Mac の weekly-review.sh が起票し、weekly-review-guard.yml が記録の鮮度で閉じる・2026-10-25〜 DN-0849）
+
+## Cloudflare の鍵（2026-12-31 に管理画面と実行で確認）
+
+鍵は増やさず、`CLOUDFLARE_API_TOKEN` の 1 本へまとめる（2026-12-31 運営者の判断・DN-0756）。
+
+- **`CLOUDFLARE_API_TOKEN`** ＝ アカウントの API トークン `shy-violet-f749`（プロフィール側の一覧には出ない）。**期限は 2027-05-07 08:59 JST**。切れると本番反映・計測・画像の控えの削除がまとめて止まる。権限はアカウント全体の Pages Write・Account Settings Read・Account Analytics Read と、`doboku-note.com` だけの Cache Purge・Zone / Zone Settings / Analytics / Cache Settings / Zone WAF / Bot Management / Dynamic URL Redirects / Response Compression の Read
+- `CLOUDFLARE_ANALYTICS_API_TOKEN`（計測専用）は 2026-12-31 に廃止し、Cloudflare 側のトークンも消した。計測のスクリプトは `CLOUDFLARE_API_TOKEN` を使う
+- **`CLOUDFLARE_R2_ACCESS_KEY_ID`／`SECRET`** ＝ アカウントの API トークン `doboku-note`（2026-06-05 作成）から出した S3 方式の鍵で、上の 1 本へはまとめられない。R2 の鍵は一覧の「最終使用」が使っていても「—」のままなので、未使用と判断して消さない
+- `CLOUDFLARE_CACHE_PURGE_TOKEN` と `CLOUDFLARE_R2_AUDIT_*` は作らない（workflow の式は、無ければ上の鍵を使う）
+
+どの Secret がどのトークンかは、トークンの作成日時と Secret の登録日時、最終使用と run の時刻を突き合わせて決める。名前では決めない（同じ名前のトークンがアカウント側に 2 本ある。R2 の鍵は Access Key ID とトークン ID が同じなので、それで見分ける）。
+
+**最低 TLS は 2 か所**（2026-12-31 に両方 1.2 へ）: サイトは SSL/TLS → エッジ証明書、画像（`storage.`）は R2 のバケットの設定 → カスタム ドメイン → オプションの設定。前者だけ変えても画像は TLS 1.0 でつながったままになる。設定の監査が見るのは前者だけ。
 
 ## 外部サービスへの書き込みは CI で行わない（2026-10-24 DN-0817）
 
