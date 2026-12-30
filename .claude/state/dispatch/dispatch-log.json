@@ -26131,6 +26131,56 @@
         "ref": "tests/note-draft-guard.test.mjs"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "運営者の決定（2026-12-30）: 正誤の印 ✅❌ はプレビューで目視せず、本を作る処理で ○× に置き換える（epub-writer.mjs の plainJudgeMarks・e-02 で 5,204 か所の置き換えを確認）。販売中の本は差し替えない。再出版した4冊（c-I・c-04・c-04-r07・c-05-r07）は印を使わず、本棚で販売中・未出版の変更なし（12/22）なので表示の確認は要らない。残りはA系の巻末の note 案内を残すかの判断と、g-02 の副題の次の改版",
+      "verification": null,
+      "commit": "fd151ec16f76"
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "正誤の印と4冊の表示の確認は運営者の決定で不要になった。残る判断は巻末の案内の1つ",
+      "verification": null,
+      "commit": "fd151ec16f76",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が1級土木一次の論点別（A系）の巻末の note 案内を、セレクト加入中も残すか決めたとき（確認 2027-01-07）"
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "残りが判断1つになったので、確認日に合わせる",
+      "verification": null,
+      "commit": "fd151ec16f76",
+      "changes": {
+        "期日": "2027-01-07",
+        "時期": "2026-12..2027-01"
+      }
     }
   ]
 }
