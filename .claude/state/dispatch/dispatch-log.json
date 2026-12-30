@@ -26062,6 +26062,75 @@
       "note": "2026-12-30 運営者の決定: 無料模試2本の予約（1級 2027-08-27・2級 2027-10-01）は残す。案内先の有料模試を 2027-08-20 までに令和9年度版へ改訂し、間に合わない級はその日に予約を外して在庫へ戻す",
       "verification": null,
       "commit": "f34235c4c2aa"
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "運営者の決定（2026-12-30）: 診断士の公開中の6本は、非公開フォルダの全文を正とし、自動の同期から外したままにする（publicationHold は外さない）。直すときだけ全文から note-patch-body で反映する",
+      "verification": null,
+      "commit": "ac860b6ea943"
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "resumed",
+      "note": "運営者が原稿の置き場と同期の方法を決めた（2026-12-30）",
+      "verification": null,
+      "commit": "ac860b6ea943",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "決定が 12/30 に出たので、今月のうちに記録して閉じる",
+      "verification": null,
+      "commit": "ac860b6ea943",
+      "changes": {
+        "時期": "2026-12"
+      }
+    },
+    {
+      "id": "DN-1534",
+      "at": "2026-12-30",
+      "task": "診断士 note 6 本に残る下書きを片付け、非公開の全文から更新できるようにする",
+      "kind": "不具合",
+      "tier": "low",
+      "filed": "2026-12-23",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "運営者の決定（2026-12-30）: 診断士の公開中の6本は、非公開フォルダの全文を正とし、自動の同期から外したままにする。6本とも公開中・has_draft false を公開 API で確認し、全文の段落は12/25に控えた公開版と一致。完了条件の「publicationHold を外しても一致」は、外さない決定に置き換わった。手順は note-correction-procedure.md「全文を非公開で持つ公開中の記事」",
+      "commit": "ac860b6ea943",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "gate",
+        "ref": "tests/note-draft-guard.test.mjs"
+      },
+      "plan": null
     }
   ]
 }
