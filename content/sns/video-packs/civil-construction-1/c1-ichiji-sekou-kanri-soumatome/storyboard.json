@@ -1,0 +1,2174 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 13.3,
+      "narration": "先に答えの骨組みです。施工計画は調査と書類の相手、工程は一番長い経路、墜落防止は2メートルから、品質は工程の安定、環境は発生源から。この五つが軸です。",
+      "caption": "施工管理の答えの骨組み",
+      "visual": {
+        "kind": "cover",
+        "heading": "施工管理の総まとめ",
+        "items": [
+          "1級土木施工管理｜第一次検定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "intro-use",
+      "start": 13.3,
+      "end": 34.6,
+      "narration": "この動画は耳だけで分かるように作りました。分野ごとに、覚える要点、ひっかけの対比、1問の確認の順で進みます。途中で問いを出すので、答えを言ってから先を聞いてください。測量、契約、配筋図、情報化施工は扱いません。過去問で別に確かめてください。",
+      "caption": "要点・対比・1問の順",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の使い方",
+        "items": [
+          "覚える要点",
+          "ひっかけの対比",
+          "1問の確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 34.6,
+      "end": 39.4,
+      "narration": "第1章は、施工管理がまとまって出る問題Bの全体像です。",
+      "caption": "第1章 問題Bの全体像",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 問題Bの全体像",
+        "items": [
+          "解答数と合格基準",
+          "毎年出たテーマ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c01-count",
+      "start": 39.4,
+      "end": 49.3,
+      "narration": "令和8年度の問題Bは35問で、全部に解答します。選んで捨てることはできません。問題Aと合わせた解答は70問です。",
+      "caption": "問題Bは35問すべて解答",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和8年度の解答数",
+        "sheetTitle": "令和8年度の解答数",
+        "rows": [
+          {
+            "label": "問題B",
+            "value": "35問すべて解答"
+          },
+          {
+            "label": "問題AとB",
+            "value": "合わせて70問を解答"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c01-pass",
+      "start": 49.3,
+      "end": 61.3,
+      "narration": "合格の基準は、全体で6割以上に加えて、施工管理法の応用能力でも6割以上です。応用能力は15問中9問が目安で、両方を満たす必要があります。",
+      "caption": "全体と応用能力の両方で6割",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの合格基準",
+        "sheetTitle": "二つの合格基準",
+        "rows": [
+          {
+            "label": "全体",
+            "value": "6割以上"
+          },
+          {
+            "label": "施工管理法の応用能力",
+            "value": "6割以上（15問中9問）"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-freq",
+      "start": 61.3,
+      "end": 72.5,
+      "narration": "令和元年度から8年度の問題Bを数えると、ネットワーク式工程表の図の問い、明り掘削、埋設物と架空線の問いは、8年とも出ています。",
+      "caption": "8年とも出たテーマ",
+      "visual": {
+        "kind": "points",
+        "heading": "8年とも出た三つ",
+        "items": [
+          "ネットワーク式工程表の図",
+          "明り掘削",
+          "埋設物と架空線"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c01-freq2",
+      "start": 72.5,
+      "end": 83.5,
+      "narration": "品質では、レディーミクストコンクリートの受入れ検査と、舗装の品質管理が8年とも出ました。移動式クレーンは8年のうち7年です。",
+      "caption": "受入れ検査・舗装・クレーン",
+      "visual": {
+        "kind": "sheet",
+        "heading": "ほかの常連",
+        "sheetTitle": "ほかの常連",
+        "rows": [
+          {
+            "label": "受入れ検査",
+            "value": "8年とも"
+          },
+          {
+            "label": "舗装の品質管理",
+            "value": "8年とも"
+          },
+          {
+            "label": "移動式クレーン",
+            "value": "8年中7年"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c01-year",
+      "start": 83.5,
+      "end": 91.6,
+      "narration": "2027年度の問題数や合格基準は、受検の手引で確かめてください。では、施工計画から始めます。",
+      "caption": "2027年度は受検の手引で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "受検前の確認",
+        "items": [
+          "問題数と解答数",
+          "合格基準",
+          "受検の手引で照合"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 91.6,
+      "end": 100.1,
+      "narration": "第2章は、施工計画です。事前調査、仮設工事、建設機械、原価、そして施工体制台帳の順に押さえます。",
+      "caption": "第2章 施工計画",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 施工計画",
+        "items": [
+          "事前調査と仮設工事",
+          "機械と原価",
+          "施工体制台帳"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-survey",
+      "start": 100.1,
+      "end": 114.3,
+      "narration": "事前調査は、契約条件と現場条件の二本です。契約条件では、数量や仕様、設計変更の可能性を確かめます。現場条件は、複数の人で、回数を重ねて調べると精度が上がります。",
+      "caption": "契約条件と現場条件の二本",
+      "visual": {
+        "kind": "sheet",
+        "heading": "事前調査の二本",
+        "sheetTitle": "事前調査の二本",
+        "rows": [
+          {
+            "label": "契約条件",
+            "value": "数量・仕様・設計変更の可能性"
+          },
+          {
+            "label": "現場条件",
+            "value": "複数の人で回数を重ねる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-trap1",
+      "start": 114.3,
+      "end": 128.6,
+      "narration": "ひっかけは相手と前提です。輸送で不明な点を相談するのは、道路管理者と所轄の警察署です。運輸支局ではありません。発注者の示す工期は、経済的な最適工期とは限りません。",
+      "caption": "相談先と発注者の工期",
+      "visual": {
+        "kind": "compare",
+        "heading": "事前調査のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "輸送の相談先",
+            "ng": "所轄の運輸支局",
+            "ok": "道路管理者・警察署"
+          },
+          {
+            "label": "発注者の工期",
+            "ng": "最適工期と考える",
+            "ok": "最適とは限らない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-temp",
+      "start": 128.6,
+      "end": 140.8,
+      "narration": "仮設工事は、ユニット化、市販品、規格の統一、他の工事への転用がそろえば適当です。作業員不足を考えて省力化し、宿舎や厚生施設は充実させます。",
+      "caption": "仮設は市販品と規格の統一",
+      "visual": {
+        "kind": "points",
+        "heading": "仮設工事の計画",
+        "items": [
+          "ユニット化と市販品",
+          "規格の統一と転用",
+          "省力化と厚生施設の充実"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-machine",
+      "start": 140.8,
+      "end": 155.0,
+      "narration": "機械の選定では、作業能率を実績などから見積もります。選んだ機械は、最大能率を発揮できる施工方法と組み合わせます。平均能率と言い換えた記述は、誤りとして出ました。",
+      "caption": "発揮させるのは最大能率",
+      "visual": {
+        "kind": "compare",
+        "heading": "機械選定のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "目指す能率",
+            "ng": "平均能率",
+            "ok": "最大能率"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-combi",
+      "start": 155.0,
+      "end": 166.9,
+      "narration": "組合せ機械は、主作業の能力を最大限に生かします。従作業の能力は、主作業と同じか、少し高めにします。低めにすると、主作業が待たされます。",
+      "caption": "従作業は同等かやや高め",
+      "visual": {
+        "kind": "sheet",
+        "heading": "組合せ機械",
+        "sheetTitle": "組合せ機械",
+        "rows": [
+          {
+            "label": "主作業",
+            "value": "能力を最大限に生かす"
+          },
+          {
+            "label": "従作業",
+            "value": "同等かやや高め"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-cost",
+      "start": 166.9,
+      "end": 180.7,
+      "narration": "原価管理は、実行予算を作るところから始まる、計画、実施、確認、処置の繰り返しです。不可抗力の損害も考えます。発生原価を実行予算より高く設定する、は誤りです。",
+      "caption": "原価管理は実行予算から",
+      "visual": {
+        "kind": "compare",
+        "heading": "原価管理のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "不可抗力の損害",
+            "ng": "考慮しない",
+            "ok": "考慮する"
+          },
+          {
+            "label": "発生原価",
+            "ng": "予算より高く設定",
+            "ok": "実行予算と対比して抑える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-ledger",
+      "start": 180.7,
+      "end": 197.2,
+      "narration": "施工体制台帳です。公共工事では、下請契約を結ぶなら、下請金額にかかわらず作ります。一定額以上の場合、と言われたら注意してください。台帳には、下請負人の名称や健康保険の加入状況も載せます。",
+      "caption": "公共工事は下請金額にかかわらず作成",
+      "visual": {
+        "kind": "sheet",
+        "heading": "公共工事の施工体制台帳",
+        "sheetTitle": "公共工事の施工体制台帳",
+        "rows": [
+          {
+            "label": "作る条件",
+            "value": "下請金額にかかわらず"
+          },
+          {
+            "label": "記載の例",
+            "value": "下請負人の名称・健康保険の加入状況"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-chart",
+      "start": 197.2,
+      "end": 212.6,
+      "narration": "台帳と一緒に作るのが施工体系図で、分担関係を示して工事関係者や公衆の見やすい場所に掲げます。下請がさらに下請に出したら、再下請負通知書を元請に出します。発注者ではありません。",
+      "caption": "施工体系図と再下請負通知書",
+      "visual": {
+        "kind": "sheet",
+        "heading": "掲示と提出先",
+        "sheetTitle": "掲示と提出先",
+        "rows": [
+          {
+            "label": "施工体系図",
+            "value": "見やすい場所に掲げる"
+          },
+          {
+            "label": "再下請負通知書",
+            "value": "元請に提出"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-notice",
+      "start": 212.6,
+      "end": 224.8,
+      "narration": "届出の相手も入れ替えられます。道路を継続して使う占用許可は道路管理者、特殊車両の通行許可も道路管理者です。警察署長と言われたら、誤りです。",
+      "caption": "占用と特殊車両は道路管理者",
+      "visual": {
+        "kind": "compare",
+        "heading": "許可の相手",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "特殊車両の通行許可",
+            "ng": "所轄の警察署長",
+            "ok": "道路管理者"
+          },
+          {
+            "label": "道路の占用許可",
+            "ng": "所轄の警察署長",
+            "ok": "道路管理者"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r03-b/article.mdx"
+    },
+    {
+      "sceneId": "c02-q1",
+      "start": 224.8,
+      "end": 239.4,
+      "narration": "ここで問いです。公共工事で、下請金額が小さい下請契約を結びました。施工体制台帳は、作らなくてよいでしょうか。",
+      "caption": "台帳は金額が小さくても要るか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "下請金額が小さい公共工事",
+          "施工体制台帳は要る？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c02-a1",
+      "start": 239.4,
+      "end": 250.9,
+      "narration": "答えは、作る必要があります。公共工事では、下請金額にかかわらず作成します。掲げるのは施工体系図、再下請負通知書の提出先は元請です。",
+      "caption": "答え　作成する",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　作成する",
+        "items": [
+          "下請金額にかかわらず",
+          "施工体系図を掲げる",
+          "再下請負通知書は元請へ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 250.9,
+      "end": 254.4,
+      "narration": "第3章は、工程管理の考え方と工程表です。",
+      "caption": "第3章 工程管理と工程表",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 工程管理と工程表",
+        "items": [
+          "統制機能と改善機能",
+          "工程表の使い分け",
+          "バナナ曲線"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-aim",
+      "start": 254.4,
+      "end": 268.2,
+      "narration": "工程管理は、早く終わらせることが最優先ではありません。品質、原価、安全を調整しながら、工期内に完成させる管理です。大きくは、統制機能と改善機能に分かれます。",
+      "caption": "早さだけが目的ではない",
+      "visual": {
+        "kind": "compare",
+        "heading": "工程管理の目的",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "優先するもの",
+            "ng": "早い完成が最優先",
+            "ok": "品質・原価・安全と調整"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-func",
+      "start": 268.2,
+      "end": 281.3,
+      "narration": "統制機能の進度管理は、計画と実施を比べて報告することです。改善機能は、施工の途中で基本計画を評価し直し、作業の改善や工程の促進、再計画につなげます。",
+      "caption": "統制は比較、改善は再計画",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの機能",
+        "sheetTitle": "二つの機能",
+        "rows": [
+          {
+            "label": "統制機能",
+            "value": "計画と実施を比べて報告"
+          },
+          {
+            "label": "改善機能",
+            "value": "再評価して促進・再計画"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-relation",
+      "start": 281.3,
+      "end": 292.8,
+      "narration": "工程と原価の関係も出ます。施工を速めると原価は下がりますが、さらに速めて突貫作業にすると、原価は逆に高くなり、品質は悪くなります。",
+      "caption": "突貫は原価が上がり品質が下がる",
+      "visual": {
+        "kind": "points",
+        "heading": "速めすぎると",
+        "items": [
+          "原価は逆に高くなる",
+          "品質は悪くなる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-bar",
+      "start": 292.8,
+      "end": 309.3,
+      "narration": "工程表は四つの組で覚えます。ガントチャートは各作業の進み具合が分かりますが、所要日数は分かりません。バーチャートは所要日数が見えて流れも追えますが、全体の工期への影響ははっきりしません。",
+      "caption": "ガントとバーの違い",
+      "visual": {
+        "kind": "sheet",
+        "heading": "横線式の二つ",
+        "sheetTitle": "横線式の二つ",
+        "rows": [
+          {
+            "label": "ガントチャート",
+            "value": "進み具合が分かる・日数は不明"
+          },
+          {
+            "label": "バーチャート",
+            "value": "日数が見える・工期への影響は不明確"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-other",
+      "start": 309.3,
+      "end": 322.0,
+      "narration": "斜線式工程表は、トンネルのように線状に長く、一方向に進む工事に向きます。ネットワーク式は、作業の影響と全体の工期への響きを、はっきりつかめます。",
+      "caption": "斜線式とネットワーク式",
+      "visual": {
+        "kind": "sheet",
+        "heading": "残りの二つ",
+        "sheetTitle": "残りの二つ",
+        "rows": [
+          {
+            "label": "斜線式工程表",
+            "value": "線状に長く一方向の工事"
+          },
+          {
+            "label": "ネットワーク式",
+            "value": "影響と工期への響きが明確"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-banana",
+      "start": 322.0,
+      "end": 333.7,
+      "narration": "工程管理曲線、通称バナナ曲線は、上と下の許容限界線で挟んで、出来高の進みを見ます。出来高は、初めと終わりは緩く、中ほどが急な形です。",
+      "caption": "勾配は緩・急・緩",
+      "visual": {
+        "kind": "points",
+        "heading": "バナナ曲線の形",
+        "items": [
+          "初期は緩い",
+          "中期は急",
+          "終期は緩い"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-over",
+      "start": 333.7,
+      "end": 348.2,
+      "narration": "上の限界を超えたら、進みすぎです。機械を入れすぎて不経済になっていないかを検討します。下の限界を下回ると、突貫工事が避けられなくなり、施工計画を根本から見直します。",
+      "caption": "上は不経済、下は突貫",
+      "visual": {
+        "kind": "sheet",
+        "heading": "限界を超えたとき",
+        "sheetTitle": "限界を超えたとき",
+        "rows": [
+          {
+            "label": "上方限界を超える",
+            "value": "不経済を検討"
+          },
+          {
+            "label": "下方限界を下回る",
+            "value": "施工計画を根本から見直す"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-trap",
+      "start": 348.2,
+      "end": 361.3,
+      "narration": "ひっかけは、下の限界に近づいたときです。そのまま維持する、ではなく、直ちに対策をとります。中ほどの勾配は、急にするのではなく、できるだけ緩くします。",
+      "caption": "下限に近づいたら直ちに対策",
+      "visual": {
+        "kind": "compare",
+        "heading": "バナナ曲線のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "下方限界に接近",
+            "ng": "この状態を維持",
+            "ok": "直ちに対策"
+          },
+          {
+            "label": "中期の勾配",
+            "ng": "急にする",
+            "ok": "できるだけ緩くする"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c03-q1",
+      "start": 361.3,
+      "end": 377.6,
+      "narration": "ここで問いです。実施工程曲線がバナナ曲線の上方限界を超えました。工程が遅れて突貫工事が必要になる、という説明は正しいでしょうか。",
+      "caption": "上方限界を超えたら遅れか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "上方限界を超えた",
+          "遅れで突貫工事？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-b/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c03-a1",
+      "start": 377.6,
+      "end": 390.5,
+      "narration": "誤りです。上方限界を超えるのは、工程が進みすぎている状態です。見直すのは、無理や無駄がないかです。突貫を心配するのは、下方限界を下回ったときです。",
+      "caption": "答え　進みすぎ",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "上方超えは進みすぎ",
+          "無理や無駄を点検",
+          "突貫の心配は下方"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-b/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 390.5,
+      "end": 403.2,
+      "narration": "第4章は、ネットワーク工程表の計算です。問題Bのネットワーク式工程表の図の問いは、8年とも出ました。耳で解けるように、小さな工事を一つ組みます。",
+      "caption": "第4章 工期とフロートの計算",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 工期とフロートの計算",
+        "items": [
+          "クリティカルパス",
+          "余裕の日数"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-setup",
+      "start": 403.2,
+      "end": 415.8,
+      "narration": "作業Aは4日。Aが終わると、Bの6日と、Cの3日が始まります。Bの後にDが2日、Cの後にEが8日。DとEの両方が終わると、最後のFが3日です。",
+      "caption": "例題の作業と日数",
+      "visual": {
+        "kind": "sheet",
+        "heading": "例題の工事",
+        "sheetTitle": "例題の工事",
+        "rows": [
+          {
+            "label": "最初",
+            "value": "A 4日"
+          },
+          {
+            "label": "上の道",
+            "value": "B 6日 → D 2日"
+          },
+          {
+            "label": "下の道",
+            "value": "C 3日 → E 8日"
+          },
+          {
+            "label": "最後",
+            "value": "F 3日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-path",
+      "start": 415.8,
+      "end": 428.5,
+      "narration": "道は二本です。Aから、B、D、Fと進むと、4と6と2と3で15日。A、C、E、Fと進むと、4と3と8と3で18日です。長いほうが工期になります。",
+      "caption": "長い道が工期18日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二本の道の合計",
+        "sheetTitle": "二本の道の合計",
+        "rows": [
+          {
+            "label": "A・B・D・F",
+            "value": "15日"
+          },
+          {
+            "label": "A・C・E・F",
+            "value": "18日"
+          },
+          {
+            "label": "工期",
+            "value": "長いほうの18日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-cp",
+      "start": 428.5,
+      "end": 441.6,
+      "narration": "この一番長い道がクリティカルパスで、A、C、E、Fです。この道の作業は余裕がなく、1日遅れれば工期も1日延びます。最短の道と取り違えないでください。",
+      "caption": "クリティカルパスは最長の経路",
+      "visual": {
+        "kind": "points",
+        "heading": "クリティカルパス",
+        "items": [
+          "A・C・E・Fの道",
+          "余裕はゼロ",
+          "最短ではなく最長"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-est",
+      "start": 441.6,
+      "end": 455.4,
+      "narration": "最早開始時刻は、前から足し算します。合流する所では、大きいほうを選びます。Dの終わりは12日目、Eの終わりは15日目なので、Fは15日たってから始まります。",
+      "caption": "合流点は大きい値",
+      "visual": {
+        "kind": "sheet",
+        "heading": "最早開始の計算",
+        "sheetTitle": "最早開始の計算",
+        "rows": [
+          {
+            "label": "Dの終わり",
+            "value": "12日"
+          },
+          {
+            "label": "Eの終わり",
+            "value": "15日"
+          },
+          {
+            "label": "Fの開始",
+            "value": "大きいほうの15日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-lft",
+      "start": 455.4,
+      "end": 466.6,
+      "narration": "最遅完了時刻は、後ろから引き算します。分かれる所では、小さいほうを選びます。前から足すときは最大、後ろから引くときは最小です。",
+      "caption": "前は最大、後ろは最小",
+      "visual": {
+        "kind": "sheet",
+        "heading": "計算の向き",
+        "sheetTitle": "計算の向き",
+        "rows": [
+          {
+            "label": "前から足す",
+            "value": "合流点は最大"
+          },
+          {
+            "label": "後ろから引く",
+            "value": "分かれ目は最小"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-tf",
+      "start": 466.6,
+      "end": 479.0,
+      "narration": "全余裕、トータルフロートは、工期を延ばさずに使える余裕です。上の道は15日で、18日の道より3日短いので、BとDは合わせて3日まで待てます。",
+      "caption": "全余裕は3日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "トータルフロート",
+        "sheetTitle": "トータルフロート",
+        "rows": [
+          {
+            "label": "意味",
+            "value": "工期を延ばさない余裕"
+          },
+          {
+            "label": "B・Dの道",
+            "value": "合わせて3日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-ff",
+      "start": 479.0,
+      "end": 491.6,
+      "narration": "自由余裕、フリーフロートは、次の作業の最早開始に響かない余裕です。Bが遅れるとDがすぐ遅れるので、Bの自由余裕はゼロ。Dの自由余裕は3日です。",
+      "caption": "自由余裕はBが0日、Dが3日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "フリーフロート",
+        "sheetTitle": "フリーフロート",
+        "rows": [
+          {
+            "label": "意味",
+            "value": "次の開始に響かない余裕"
+          },
+          {
+            "label": "Bの自由余裕",
+            "value": "0日"
+          },
+          {
+            "label": "Dの自由余裕",
+            "value": "3日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-if",
+      "start": 491.6,
+      "end": 505.1,
+      "narration": "干渉余裕、インターフェアリングフロートは、全余裕から自由余裕を引いた値です。Bは3引く0で3日。使っても工期は延びませんが、後ろの作業の余裕が減ります。",
+      "caption": "干渉余裕は全余裕－自由余裕",
+      "visual": {
+        "kind": "sheet",
+        "heading": "干渉余裕",
+        "sheetTitle": "干渉余裕",
+        "rows": [
+          {
+            "label": "式",
+            "value": "全余裕 － 自由余裕"
+          },
+          {
+            "label": "Bの値",
+            "value": "3 － 0 ＝ 3日"
+          },
+          {
+            "label": "使うと",
+            "value": "後ろの余裕が減る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-dummy",
+      "start": 505.1,
+      "end": 514.1,
+      "narration": "点線の矢印のダミーは、作業の順番だけを示し、日数はゼロです。日数を持つ作業と数えると、工期がずれます。",
+      "caption": "ダミーは日数ゼロ",
+      "visual": {
+        "kind": "points",
+        "heading": "ダミー",
+        "items": [
+          "点線の矢印",
+          "順番だけを示す",
+          "日数はゼロ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-q1",
+      "start": 514.1,
+      "end": 531.7,
+      "narration": "ここで問いです。同じ工事で、作業Bが4日遅れました。工期は何日延びるでしょうか。BとDの全余裕は3日でした。",
+      "caption": "Bが4日遅れると工期は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "作業Bが4日遅れる",
+          "工期は何日延びる？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx",
+      "thinkSec": 8
+    },
+    {
+      "sceneId": "c04-a1",
+      "start": 531.7,
+      "end": 544.8,
+      "narration": "答えは1日です。余裕の3日を使い切り、残りの1日だけ工期が延びて、19日になります。遅れた日数がそのまま延びるのは、クリティカルパスの作業だけです。",
+      "caption": "答え　1日延びて19日",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　1日延びる",
+        "items": [
+          "4日－余裕3日",
+          "工期は19日"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c04-recap",
+      "start": 544.8,
+      "end": 555.2,
+      "narration": "図の問いは、工期を出し、長い道に印を付け、遅れと余裕を比べる。この順番で解けば、選択肢の四つを一つずつ確かめられます。",
+      "caption": "工期・経路・余裕の順",
+      "visual": {
+        "kind": "points",
+        "heading": "解く順番",
+        "items": [
+          "工期を出す",
+          "長い道を確かめる",
+          "遅れと余裕を比べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 555.2,
+      "end": 562.3,
+      "narration": "第5章は、安全管理の前半、墜落と足場です。数値を高さの小さい順に並べて覚えます。",
+      "caption": "第5章 墜落と足場",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 墜落と足場",
+        "items": [
+          "高さの基準",
+          "作業床の寸法",
+          "点検と届出"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c05-height",
+      "start": 562.3,
+      "end": 576.5,
+      "narration": "高さか深さが1.5メートルを超える場所には、昇降設備。高さ2メートル以上の作業床の端や開口部には、囲いや手すり。設けるのが難しければ、防網と墜落制止用器具です。",
+      "caption": "1.5メートル超と2メートル以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの高さ",
+        "sheetTitle": "二つの高さ",
+        "rows": [
+          {
+            "label": "1.5m を超える",
+            "value": "昇降設備"
+          },
+          {
+            "label": "2m 以上",
+            "value": "囲い・手すり"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c05-heighttrap",
+      "start": 576.5,
+      "end": 587.8,
+      "narration": "ひっかけは、囲いを1.5メートルから、と書く形です。正しくは2メートル。防網や器具、取付設備の点検も、基準は2メートル以上です。",
+      "caption": "囲いは2メートルから",
+      "visual": {
+        "kind": "compare",
+        "heading": "高さのひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "囲いと手すり",
+            "ng": "1.5m 以上",
+            "ok": "2m 以上"
+          },
+          {
+            "label": "防網と器具",
+            "ng": "1.5m 以上",
+            "ok": "2m 以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c05-floor",
+      "start": 587.8,
+      "end": 602.1,
+      "narration": "作業床は、幅40センチ以上、床材のすき間は3センチ以下です。床材と建地とのすき間は12センチ未満。3センチ以下は含む、12センチ未満は含まない、と分けてください。",
+      "caption": "幅40・すき間3・建地12",
+      "visual": {
+        "kind": "sheet",
+        "heading": "作業床の寸法",
+        "sheetTitle": "作業床の寸法",
+        "rows": [
+          {
+            "label": "幅",
+            "value": "40cm 以上"
+          },
+          {
+            "label": "床材のすき間",
+            "value": "3cm 以下"
+          },
+          {
+            "label": "建地とのすき間",
+            "value": "12cm 未満"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c05-rail",
+      "start": 602.1,
+      "end": 614.0,
+      "narration": "わく組足場でない足場では、手すりは85センチ以上、中桟は35センチ以上50センチ以下。物が落ちないようにする幅木は10センチ以上です。",
+      "caption": "手すり85・中桟35〜50・幅木10",
+      "visual": {
+        "kind": "sheet",
+        "heading": "墜落と落下の防止",
+        "sheetTitle": "墜落と落下の防止",
+        "rows": [
+          {
+            "label": "手すり",
+            "value": "85cm 以上"
+          },
+          {
+            "label": "中桟",
+            "value": "35〜50cm"
+          },
+          {
+            "label": "幅木",
+            "value": "10cm 以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c05-frame",
+      "start": 614.0,
+      "end": 628.2,
+      "narration": "わく組足場は扱いが違います。交さ筋かいに、15センチ以上40センチ以下の下桟か、15センチ以上の幅木を組み合わせます。同じ幅木でも、10と15で役目が違います。",
+      "caption": "わく組は下桟か幅木15",
+      "visual": {
+        "kind": "sheet",
+        "heading": "わく組足場",
+        "sheetTitle": "わく組足場",
+        "rows": [
+          {
+            "label": "下桟",
+            "value": "15〜40cm"
+          },
+          {
+            "label": "代わりの幅木",
+            "value": "15cm 以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c05-chief",
+      "start": 628.2,
+      "end": 639.9,
+      "narration": "つり足場と張出し足場、または高さ5メートル以上の足場の組立てや解体では、作業主任者を選びます。2メートルから、と書かれたら誤りです。",
+      "caption": "足場の作業主任者は5メートル以上",
+      "visual": {
+        "kind": "compare",
+        "heading": "作業主任者の高さ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "足場の組立て等",
+            "ng": "2m 以上で選任",
+            "ok": "5m 以上で選任"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c05-weather",
+      "start": 639.9,
+      "end": 653.5,
+      "narration": "悪天候などの後は、作業を始める前に足場を点検します。10分間の平均風速10メートル以上、1回の降雨50ミリ以上、降雪25センチ以上、震度4以上の地震です。",
+      "caption": "風10・雨50・雪25・震度4",
+      "visual": {
+        "kind": "sheet",
+        "heading": "点検の目安",
+        "sheetTitle": "点検の目安",
+        "rows": [
+          {
+            "label": "強風",
+            "value": "平均風速 10m/s 以上"
+          },
+          {
+            "label": "大雨",
+            "value": "1回 50mm 以上"
+          },
+          {
+            "label": "大雪",
+            "value": "1回 25cm 以上"
+          },
+          {
+            "label": "地震",
+            "value": "震度4以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-b/article.mdx"
+    },
+    {
+      "sceneId": "c05-notify",
+      "start": 653.5,
+      "end": 669.1,
+      "narration": "届出は、高さ10メートル以上で、組立てから解体まで60日以上の足場です。つり足場と張出し足場は、高さに関係なく60日以上で対象。開始の30日前までに労働基準監督署長へ出します。",
+      "caption": "届出は30日前に労基署長",
+      "visual": {
+        "kind": "sheet",
+        "heading": "設置計画の届出",
+        "sheetTitle": "設置計画の届出",
+        "rows": [
+          {
+            "label": "足場",
+            "value": "10m 以上かつ60日以上"
+          },
+          {
+            "label": "つり・張出し",
+            "value": "60日以上"
+          },
+          {
+            "label": "期限と相手",
+            "value": "30日前・労働基準監督署長"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c05-org",
+      "start": 669.1,
+      "end": 681.8,
+      "narration": "安全の体制も問われます。特定元方事業者は、混在する労働者が常時50人以上なら統括安全衛生責任者を選びます。ずい道や圧気工法などは30人以上です。",
+      "caption": "統括安全衛生責任者は50人以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "統括安全衛生責任者",
+        "sheetTitle": "統括安全衛生責任者",
+        "rows": [
+          {
+            "label": "原則",
+            "value": "常時 50人以上"
+          },
+          {
+            "label": "ずい道・圧気など",
+            "value": "30人以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c05-q1",
+      "start": 681.8,
+      "end": 699.2,
+      "narration": "ここで問いです。高さ4メートルの足場を組み立てます。足場の組立て等作業主任者の選任は、必要でしょうか。つり足場でも張出し足場でもありません。",
+      "caption": "高さ4メートルの作業主任者",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "高さ4mの足場の組立て",
+          "作業主任者は要る？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c05-a1",
+      "start": 699.2,
+      "end": 709.6,
+      "narration": "答えは、不要です。作業主任者は5メートル以上が基準です。ただし墜落の危険があるので、作業を直接指揮する人を指名します。",
+      "caption": "答え　選任は不要",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　不要",
+        "items": [
+          "基準は5m以上",
+          "作業指揮者を指名"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 709.6,
+      "end": 717.9,
+      "narration": "第6章は、安全管理の後半です。掘削、型枠支保工、建設機械、クレーン、埋設物、酸素欠乏の順です。",
+      "caption": "第6章 掘削と機械の安全",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 掘削と機械の安全",
+        "items": [
+          "掘削面の勾配と点検",
+          "クレーンと建設機械",
+          "埋設物と酸素欠乏"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-slope1",
+      "start": 717.9,
+      "end": 735.8,
+      "narration": "手掘りの勾配です。岩盤や堅い粘土は、高さ5メートル未満なら90度、5メートル以上なら75度以下。その他の地山は、2メートル未満が90度、2から5メートル未満が75度以下、5メートル以上が60度以下です。",
+      "caption": "岩盤5m、その他は2mと5m",
+      "visual": {
+        "kind": "sheet",
+        "heading": "手掘りの勾配",
+        "sheetTitle": "手掘りの勾配",
+        "rows": [
+          {
+            "label": "岩盤・堅い粘土",
+            "value": "5m未満 90度／5m以上 75度"
+          },
+          {
+            "label": "その他の地山",
+            "value": "2m未満 90度／5m未満 75度／5m以上 60度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-slope2",
+      "start": 735.8,
+      "end": 750.5,
+      "narration": "砂の地山は、35度以下か、高さ5メートル未満。発破などで崩れやすい地山は、45度以下か、高さ2メートル未満です。砂は35と5、崩れやすい地山は45と2の組で覚えます。",
+      "caption": "砂は35と5、崩れやすい地山は45と2",
+      "visual": {
+        "kind": "sheet",
+        "heading": "砂と崩れやすい地山",
+        "sheetTitle": "砂と崩れやすい地山",
+        "rows": [
+          {
+            "label": "砂",
+            "value": "35度以下か高さ5m未満"
+          },
+          {
+            "label": "崩れやすい地山",
+            "value": "45度以下か高さ2m未満"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-inspect",
+      "start": 750.5,
+      "end": 764.7,
+      "narration": "掘削面の高さが2メートル以上なら、地山の掘削作業主任者を選びます。地山の点検は、点検者を指名して、作業開始前、大雨の後、中震以上の地震の後、発破の後に行います。",
+      "caption": "掘削の主任者は2メートル以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "明り掘削",
+        "sheetTitle": "明り掘削",
+        "rows": [
+          {
+            "label": "作業主任者",
+            "value": "掘削面 2m 以上"
+          },
+          {
+            "label": "点検の時期",
+            "value": "開始前・大雨・中震・発破の後"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-shoring",
+      "start": 764.7,
+      "end": 777.6,
+      "narration": "土止め支保工の点検は、7日を超えない期間ごとと、中震以上の地震や大雨の後です。切りばりなど圧縮材の継手は突合せ継手。重ね継手と言われたら誤りです。",
+      "caption": "土止めは7日以内ごとに点検",
+      "visual": {
+        "kind": "sheet",
+        "heading": "土止め支保工",
+        "sheetTitle": "土止め支保工",
+        "rows": [
+          {
+            "label": "定期点検",
+            "value": "7日を超えない期間ごと"
+          },
+          {
+            "label": "圧縮材の継手",
+            "value": "突合せ継手"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-form",
+      "start": 777.6,
+      "end": 790.7,
+      "narration": "型枠支保工も同じ型のひっかけです。支柱の継手は突合せか差込みで、重ね継手は使えません。支柱の高さが3.5メートル以上なら、30日前の届出が必要です。",
+      "caption": "型枠の支柱に重ね継手は不可",
+      "visual": {
+        "kind": "compare",
+        "heading": "型枠支保工",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "支柱の継手",
+            "ng": "重ね継手",
+            "ok": "突合せか差込み"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c06-excav-trap",
+      "start": 790.7,
+      "end": 806.1,
+      "narration": "明り掘削の言い回しは三つ。運搬の経路は関係労働者に周知します。作業主任者にだけ知らせる、は誤り。後ろ向きに近づく機械には誘導者。埋設物を壊すおそれがあれば、機械は使いません。",
+      "caption": "周知・誘導者・使用禁止",
+      "visual": {
+        "kind": "compare",
+        "heading": "掘削のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "経路を知らせる相手",
+            "ng": "作業主任者",
+            "ok": "関係労働者"
+          },
+          {
+            "label": "後進する機械",
+            "ng": "運転者が確認",
+            "ok": "誘導者を配置"
+          },
+          {
+            "label": "埋設物の近く",
+            "ng": "十分に注意して使用",
+            "ok": "使用しない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-buried",
+      "start": 806.1,
+      "end": 819.4,
+      "narration": "埋設物は、管理者の台帳と設計図面を照らし合わせたうえで試掘し、原則として目で確かめます。防護や移設は、作業と並行ではなく、措置を講じた後で作業します。",
+      "caption": "台帳と試掘、防護が先",
+      "visual": {
+        "kind": "compare",
+        "heading": "埋設物のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "確認の方法",
+            "ng": "台帳だけで判断",
+            "ok": "試掘して目で確認"
+          },
+          {
+            "label": "防護と作業",
+            "ng": "並行して進める",
+            "ok": "防護が先"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-wire",
+      "start": 819.4,
+      "end": 832.9,
+      "narration": "架空線は、着工前の現地調査で種類、位置、管理者を確かめます。近くで工事をするときは、必要に応じてその管理者に立会いを求めます。必ず発注者に、は誤りです。",
+      "caption": "架空線は管理者に必要に応じて",
+      "visual": {
+        "kind": "compare",
+        "heading": "架空線の立会い",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "誰に",
+            "ng": "必ず発注者に",
+            "ok": "必要に応じて管理者に"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-crane",
+      "start": 832.9,
+      "end": 847.4,
+      "narration": "移動式クレーンの定格荷重は、つり具の重さを含みません。運転者は荷をつったまま運転位置を離れず、合図者を指名し、強風で危険なら中止します。注意して続ける、は誤りです。",
+      "caption": "定格荷重はつり具を含まない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "移動式クレーン",
+        "sheetTitle": "移動式クレーン",
+        "rows": [
+          {
+            "label": "定格荷重",
+            "value": "つり具の重さを含まない"
+          },
+          {
+            "label": "運転位置",
+            "value": "荷をつったまま離れない"
+          },
+          {
+            "label": "強風",
+            "value": "作業を中止"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-shovel",
+      "start": 847.4,
+      "end": 863.2,
+      "narration": "クレーン機能付きの油圧ショベルをクレーンとして使うとき、車両系建設機械の講習だけでは運転できません。また、ブームを上げてその下で修理するときは、安全支柱や安全ブロックを使います。",
+      "caption": "車両系の講習だけでは不可",
+      "visual": {
+        "kind": "points",
+        "heading": "機械の注意",
+        "items": [
+          "車両系の講習だけでは不可",
+          "修理は安全支柱・安全ブロック"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-oxygen",
+      "start": 863.2,
+      "end": 877.9,
+      "narration": "酸素欠乏は、酸素が18パーセント未満の状態です。濃度の測定は、その日の作業を始める前。入場と退場のときに点検するのは人員です。空気呼吸器は、人数と同数以上を備えます。",
+      "caption": "測定は作業開始前、点検は人員",
+      "visual": {
+        "kind": "sheet",
+        "heading": "酸素欠乏の対策",
+        "sheetTitle": "酸素欠乏の対策",
+        "rows": [
+          {
+            "label": "酸素欠乏",
+            "value": "酸素 18%未満"
+          },
+          {
+            "label": "濃度の測定",
+            "value": "その日の作業開始前"
+          },
+          {
+            "label": "入退場時の点検",
+            "value": "人員"
+          },
+          {
+            "label": "空気呼吸器",
+            "value": "人数と同数以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c06-q1",
+      "start": 877.9,
+      "end": 892.8,
+      "narration": "ここで問いです。手掘りで、その他の地山を高さ3メートル掘ります。掘削面の勾配は、何度以下にすればよいでしょうか。",
+      "caption": "その他の地山3mの勾配",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "その他の地山を高さ3m",
+          "勾配は何度以下？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c06-a1",
+      "start": 892.8,
+      "end": 902.2,
+      "narration": "答えは75度以下です。2メートル以上5メートル未満の区分です。5メートル以上なら60度以下に緩くなります。",
+      "caption": "答え　75度以下",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　75度以下",
+        "items": [
+          "2m以上5m未満の区分",
+          "5m以上は60度以下"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 902.2,
+      "end": 910.5,
+      "narration": "第7章は、品質管理です。管理図、ヒストグラム、工程能力指数、そして受入れ検査と舗装を扱います。",
+      "caption": "第7章 品質管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 品質管理",
+        "items": [
+          "管理図と点の並び",
+          "工程能力指数",
+          "受入れ検査と舗装"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-control-chart/article.mdx"
+    },
+    {
+      "sceneId": "c07-idea",
+      "start": 910.5,
+      "end": 925.2,
+      "narration": "品質特性は、構造物の品質に大きく影響し、測定しやすいものを選びます。影響が小さいもの、という記述は誤りです。完成後の検査ではなく、施工の各段階で品質をつくり込みます。",
+      "caption": "品質は施工の段階でつくり込む",
+      "visual": {
+        "kind": "compare",
+        "heading": "品質管理のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "品質特性の選び方",
+            "ng": "影響が小さいもの",
+            "ok": "影響が大きいもの"
+          },
+          {
+            "label": "確かめる時期",
+            "ng": "完成検査だけ",
+            "ok": "施工の各段階"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r01-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-chart",
+      "start": 925.2,
+      "end": 937.8,
+      "narration": "管理図は、工程が安定しているかを調べる図です。管理限界線は規格値ではありません。個々の値が規格内かを直接確かめる道具ではない、ということです。",
+      "caption": "管理図は工程の安定を見る",
+      "visual": {
+        "kind": "compare",
+        "heading": "管理図の役目",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "見ているもの",
+            "ng": "規格に入るか",
+            "ok": "工程が安定か"
+          },
+          {
+            "label": "管理限界線",
+            "ng": "規格値と同じ",
+            "ok": "規格値とは別"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-control-chart/article.mdx"
+    },
+    {
+      "sceneId": "c07-type",
+      "start": 937.8,
+      "end": 953.6,
+      "narration": "長さや強度のように連続して測る値は計量値で、エックスバー・アール管理図を使います。不良の本数のように数える値は計数値。不良率はピー管理図です。計量値と計数値の入れ替えに注意です。",
+      "caption": "計量値と計数値",
+      "visual": {
+        "kind": "sheet",
+        "heading": "値の種類と管理図",
+        "sheetTitle": "値の種類と管理図",
+        "rows": [
+          {
+            "label": "計量値（強度・長さ）",
+            "value": "エックスバー・アール管理図"
+          },
+          {
+            "label": "計数値（不良率）",
+            "value": "ピー管理図"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-calc",
+      "start": 953.6,
+      "end": 963.7,
+      "narration": "計算を一つ。エックスバー管理図の上の限界は、総平均に、係数エーツーと範囲の平均の積を足します。下の限界は引きます。",
+      "caption": "上下の限界はエーツー掛けるアール",
+      "visual": {
+        "kind": "sheet",
+        "heading": "エックスバー管理図",
+        "sheetTitle": "エックスバー管理図",
+        "rows": [
+          {
+            "label": "上方管理限界",
+            "value": "総平均 ＋ A2 × 範囲の平均"
+          },
+          {
+            "label": "下方管理限界",
+            "value": "総平均 － A2 × 範囲の平均"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-control-chart/article.mdx"
+    },
+    {
+      "sceneId": "c07-calc2",
+      "start": 963.7,
+      "end": 976.1,
+      "narration": "仮の数で、総平均が30、範囲の平均が5、1群が5個なら、係数は0.58です。0.58かける5で2.9。上は32.9、下は27.1になります。",
+      "caption": "例　上32.9、下27.1",
+      "visual": {
+        "kind": "sheet",
+        "heading": "計算の例（仮の値）",
+        "sheetTitle": "計算の例（仮の値）",
+        "rows": [
+          {
+            "label": "係数（1群5個）",
+            "value": "0.58"
+          },
+          {
+            "label": "幅",
+            "value": "0.58 × 5 ＝ 2.9"
+          },
+          {
+            "label": "上と下",
+            "value": "32.9 と 27.1"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-control-chart/article.mdx"
+    },
+    {
+      "sceneId": "c07-pattern",
+      "start": 976.1,
+      "end": 992.2,
+      "narration": "限界線の内側でも、異常と考える並びがあります。中心線の片側に続けて並ぶ、限界線の近くにしばしば現れる、中心線の近くに全部集まる。連続して上がり下がりする傾向がなく散らばれば安定です。",
+      "caption": "限界内でも異常な並びがある",
+      "visual": {
+        "kind": "points",
+        "heading": "異常を疑う並び",
+        "items": [
+          "片側に続けて並ぶ",
+          "限界線の近くに何度も",
+          "中心線の近くに全部集まる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-hist",
+      "start": 992.2,
+      "end": 1006.4,
+      "narration": "ヒストグラムは、値の分布を見る柱の図で、時間の順は分かりません。二つの山は、二台の機械や二種類の材料が混ざった疑い。離れ小島の形は、測定の誤りや異常を疑います。",
+      "caption": "ヒストグラムは分布を見る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "分布の形",
+        "sheetTitle": "分布の形",
+        "rows": [
+          {
+            "label": "二つの山",
+            "value": "異なる機械や材料の混在を疑う"
+          },
+          {
+            "label": "離れ小島型",
+            "value": "測定の誤りや異常を疑う"
+          },
+          {
+            "label": "時間の変化",
+            "value": "分からない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-histogram/article.mdx"
+    },
+    {
+      "sceneId": "c07-cp",
+      "start": 1006.4,
+      "end": 1020.6,
+      "narration": "工程能力指数のシーピーは、規格の幅を、標準偏差の6倍で割ります。仮に上が26、下が14、標準偏差が1.5なら、12割る9で約1.33。1.33以上なら十分です。",
+      "caption": "シーピーは規格幅÷6σ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Cp の例（仮の値）",
+        "sheetTitle": "Cp の例（仮の値）",
+        "rows": [
+          {
+            "label": "式",
+            "value": "規格の幅 ÷ 6×標準偏差"
+          },
+          {
+            "label": "計算",
+            "value": "12 ÷ 9 ≒ 1.33"
+          },
+          {
+            "label": "目安",
+            "value": "1.33以上なら十分"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-histogram/article.mdx"
+    },
+    {
+      "sceneId": "c07-cpk",
+      "start": 1020.6,
+      "end": 1033.7,
+      "narration": "偏りも見るのがシーピーケーで、平均から近い方の規格までを、標準偏差の3倍で割ります。平均が22に寄ると、4割る4.5で約0.89。1未満は不足です。",
+      "caption": "偏りがあるとシーピーケーは下がる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Cpk の例（仮の値）",
+        "sheetTitle": "Cpk の例（仮の値）",
+        "rows": [
+          {
+            "label": "平均",
+            "value": "22（上の規格は26）"
+          },
+          {
+            "label": "計算",
+            "value": "4 ÷ 4.5 ≒ 0.89"
+          },
+          {
+            "label": "判定",
+            "value": "1未満は不足"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-histogram/article.mdx"
+    },
+    {
+      "sceneId": "c07-mix",
+      "start": 1033.7,
+      "end": 1050.5,
+      "narration": "受入れ検査です。空気量の許容差はプラスマイナス1.5パーセント。塩化物イオン量は1立方メートルに0.30キログラム以下。スランプ12センチの指定なら、許容差はプラスマイナス2.5センチです。",
+      "caption": "空気量±1.5・塩化物0.30以下",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受入れ検査",
+        "sheetTitle": "受入れ検査",
+        "rows": [
+          {
+            "label": "空気量",
+            "value": "±1.5%"
+          },
+          {
+            "label": "塩化物イオン量",
+            "value": "0.30kg/m³以下"
+          },
+          {
+            "label": "スランプ12cm指定",
+            "value": "±2.5cm"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-strength",
+      "start": 1050.5,
+      "end": 1062.0,
+      "narration": "強度の合否は二つの条件です。1回の試験結果は呼び強度の85パーセント以上、3回の平均は呼び強度以上。片方だけでは合格になりません。",
+      "caption": "85%以上と平均が呼び強度以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "強度の二条件",
+        "sheetTitle": "強度の二条件",
+        "rows": [
+          {
+            "label": "1回の結果",
+            "value": "呼び強度の85%以上"
+          },
+          {
+            "label": "3回の平均",
+            "value": "呼び強度以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-pave",
+      "start": 1062.0,
+      "end": 1078.1,
+      "narration": "舗装は試験の組合せです。路床の支持力は平板載荷試験。表層の耐摩耗性はラベリング試験で、ベンケルマンビームはたわみを測ります。工程の初めや組合せを変えたときは、試験の頻度を増やします。",
+      "caption": "舗装は試験の組合せ",
+      "visual": {
+        "kind": "compare",
+        "heading": "舗装の品質管理",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "表層の耐摩耗性",
+            "ng": "ベンケルマンビーム",
+            "ok": "ラベリング試験"
+          },
+          {
+            "label": "組合せを変えたとき",
+            "ng": "頻度はそのまま",
+            "ok": "頻度を増やす"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c07-q1",
+      "start": 1078.1,
+      "end": 1096.0,
+      "narration": "ここで問いです。管理図で、点が全部、管理限界線の内側にありました。ただし、中心線の上側にばかり並んでいます。異常はない、と判断してよいでしょうか。",
+      "caption": "限界内で片側に並んだら",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "点は限界線の内側",
+          "上側にばかり並ぶ",
+          "異常はない？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c07-a1",
+      "start": 1096.0,
+      "end": 1107.2,
+      "narration": "誤りです。限界線の内側でも、片側に並ぶときは、工程に異常があると考えます。原因を調べます。内側にあるから安心、とは言えません。",
+      "caption": "答え　異常を疑う",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "片側に並ぶのは異常",
+          "原因を調べる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1107.2,
+      "end": 1114.5,
+      "narration": "第8章は、環境保全です。騒音と振動、濁水と土壌、建設副産物と廃棄物の順に進みます。",
+      "caption": "第8章 環境保全",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 環境保全",
+        "items": [
+          "騒音と振動",
+          "濁水と土壌",
+          "副産物と廃棄物"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-noise-vibration-regulation/article.mdx"
+    },
+    {
+      "sceneId": "c08-noise",
+      "start": 1114.5,
+      "end": 1126.5,
+      "narration": "特定建設作業の基準は、敷地の境界線で、騒音85デシベル、振動75デシベル。指定地域で行うときは、開始の7日前までに市町村長へ届け出ます。",
+      "caption": "85と75、7日前に市町村長",
+      "visual": {
+        "kind": "sheet",
+        "heading": "騒音と振動の規制",
+        "sheetTitle": "騒音と振動の規制",
+        "rows": [
+          {
+            "label": "騒音",
+            "value": "敷地境界で 85dB"
+          },
+          {
+            "label": "振動",
+            "value": "敷地境界で 75dB"
+          },
+          {
+            "label": "届出",
+            "value": "7日前までに市町村長"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-noise-vibration-regulation/article.mdx"
+    },
+    {
+      "sceneId": "c08-source",
+      "start": 1126.5,
+      "end": 1140.5,
+      "narration": "対策は、発生源が基本です。低騒音型や振動の小さい機械を選びます。受ける側の対策が一番有効、は誤りです。遮音壁は長さが足りないと、音が回り込んで効果が落ちます。",
+      "caption": "対策は発生源が基本",
+      "visual": {
+        "kind": "compare",
+        "heading": "騒音振動のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "振動対策で最も有効",
+            "ng": "受振側の対策",
+            "ok": "発生源の対策"
+          },
+          {
+            "label": "遮音壁",
+            "ng": "長さに関係なく効く",
+            "ok": "長さが要る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-water",
+      "start": 1140.5,
+      "end": 1154.3,
+      "narration": "濁水は、切土や盛土の面積をできるだけ小さくして発生を抑えます。きれいな水は、濁水と分けます。脱水機やフィルタープレスは脱水の方法で、凝集処理ではありません。",
+      "caption": "面積は小さく、清水は分ける",
+      "visual": {
+        "kind": "compare",
+        "heading": "濁水のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "切土や盛土の面積",
+            "ng": "大きくする",
+            "ok": "小さくする"
+          },
+          {
+            "label": "フィルタープレス",
+            "ng": "凝集処理",
+            "ok": "脱水処理"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-soil",
+      "start": 1154.3,
+      "end": 1167.4,
+      "narration": "汚染土壌の対策では、タイヤを洗った水を、そのまま場外へ流してはいけません。運搬の途中で、汚染土壌から岩やコンクリートくずを分別することもできません。",
+      "caption": "洗浄水は直接流さない",
+      "visual": {
+        "kind": "points",
+        "heading": "汚染土壌の注意",
+        "items": [
+          "洗浄水は直接排水しない",
+          "運搬中は分別しない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-recycle",
+      "start": 1167.4,
+      "end": 1181.2,
+      "narration": "建設リサイクル法の特定建設資材は四品目。コンクリート、コンクリートと鉄から成る資材、木材、アスファルト・コンクリートです。プラスチックや伐採木は入りません。",
+      "caption": "特定建設資材は四品目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "特定建設資材の四品目",
+        "sheetTitle": "特定建設資材の四品目",
+        "rows": [
+          {
+            "label": "一つ目",
+            "value": "コンクリート"
+          },
+          {
+            "label": "二つ目",
+            "value": "コンクリートと鉄から成る資材"
+          },
+          {
+            "label": "三つ目",
+            "value": "木材"
+          },
+          {
+            "label": "四つ目",
+            "value": "アスファルト・コンクリート"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-scale",
+      "start": 1181.2,
+      "end": 1193.2,
+      "narration": "土木工事などの対象は、請負代金500万円以上です。元請は、再資源化が完了したときに、発注者へ書面で報告します。着手する前ではありません。",
+      "caption": "土木は500万円以上、完了で報告",
+      "visual": {
+        "kind": "compare",
+        "heading": "リサイクル法のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "発注者への報告",
+            "ng": "着手する前",
+            "ok": "完了したとき"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-soilplan",
+      "start": 1193.2,
+      "end": 1207.2,
+      "narration": "建設発生土は、できるだけ現場内で使います。全部を場外に出す、は誤りです。500立方メートル以上を出し入れする工事では、再生資源の計画を作り、5年間保存します。",
+      "caption": "発生土は500立方メートル以上で計画",
+      "visual": {
+        "kind": "sheet",
+        "heading": "建設発生土の計画",
+        "sheetTitle": "建設発生土の計画",
+        "rows": [
+          {
+            "label": "対象",
+            "value": "500m³以上の搬入・搬出"
+          },
+          {
+            "label": "保存",
+            "value": "完成後5年間"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-construction-byproduct-recycle/article.mdx"
+    },
+    {
+      "sceneId": "c08-waste",
+      "start": 1207.2,
+      "end": 1219.9,
+      "narration": "建設廃棄物の排出事業者は元請です。マニフェストは、産業廃棄物の引渡しと同時に交付します。処分が終わってから、は誤りです。写しは5年間保存します。",
+      "caption": "マニフェストは引渡しと同時",
+      "visual": {
+        "kind": "compare",
+        "heading": "廃棄物のひっかけ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "交付の時期",
+            "ng": "処分が終わった後",
+            "ok": "引渡しと同時"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-pref",
+      "start": 1219.9,
+      "end": 1236.5,
+      "narration": "委託は、収集運搬業者と処分業者のそれぞれと、書面で契約します。現場の外の300平方メートル以上の場所で、自ら保管するときの届出と、多量排出事業者の計画の提出先は、どちらも都道府県知事です。",
+      "caption": "届出と計画は都道府県知事",
+      "visual": {
+        "kind": "sheet",
+        "heading": "廃棄物の相手",
+        "sheetTitle": "廃棄物の相手",
+        "rows": [
+          {
+            "label": "委託契約",
+            "value": "運搬と処分のそれぞれと書面"
+          },
+          {
+            "label": "場外300㎡以上の自社保管",
+            "value": "都道府県知事へ届出"
+          },
+          {
+            "label": "多量排出の計画",
+            "value": "都道府県知事へ提出"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r04-b/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1236.5,
+      "end": 1252.1,
+      "narration": "ここで問いです。産業廃棄物の処理を業者に委託しました。マニフェストは、処分の終了を確認してから交付すればよいでしょうか。",
+      "caption": "マニフェストはいつ交付するか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "処分の終了を確認してから",
+          "マニフェストを交付？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r05-b/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c08-a1",
+      "start": 1252.1,
+      "end": 1259.9,
+      "narration": "誤りです。交付は、廃棄物を引き渡すのと同時です。終了の確認は、返ってくる写しで行います。",
+      "caption": "答え　引渡しと同時",
+      "visual": {
+        "kind": "points",
+        "heading": "答え　誤り",
+        "items": [
+          "引渡しと同時に交付",
+          "写しで終了を確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/textbook-waste-disposal-manifest/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1259.9,
+      "end": 1274.4,
+      "narration": "最後に、五つの軸をもう一度。相手を取り違えない。一番長い経路。2メートルと各数値。工程の安定。発生源と引渡しの時点。外れた問いは、その章に戻って聞き直してください。",
+      "caption": "五つの軸をもう一度",
+      "visual": {
+        "kind": "points",
+        "heading": "五つの軸",
+        "items": [
+          "相手を取り違えない",
+          "一番長い経路",
+          "2メートルと各数値",
+          "工程の安定",
+          "発生源と引渡しの時点"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1274.4,
+      "end": 1287.9,
+      "narration": "次の行動は一つです。令和8年度の問題Bを解き、誤りの理由を声に出してください。施工管理法の出る順を整理した第一次検定のノートは、概要欄の先頭にあります。",
+      "caption": "次は令和8年度の問題Bを解く",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "令和8年度の問題Bを解く",
+          "誤りの理由を声に出す",
+          "出る順ノートは概要欄"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    }
+  ]
+}

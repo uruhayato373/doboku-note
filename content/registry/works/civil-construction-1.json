@@ -94,6 +94,19 @@
       }
     },
     {
+      "id": "c1-ichiji-sekou-kanri-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-sekou-kanri-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "864024f3c18b229dbc559c4a300ef350d07b8a7841c8938bad3d0cea9f3e1e21"
+      }
+    },
+    {
       "id": "c1-juken-junjo-2027",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027",

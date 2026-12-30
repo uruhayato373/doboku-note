@@ -1,0 +1,2030 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 13.5,
+      "narration": "2級土木の一次は、三つを聞けば、多くの選択肢を絞れます。目的は合っているか。数字と向きは合っているか。誰の仕事か、です。最後まで、この三つで聞いていきます。",
+      "caption": "解き分けの骨組みは三つ",
+      "visual": {
+        "kind": "cover",
+        "heading": "一次の総まとめ",
+        "items": [
+          "2級土木施工管理｜第一次検定"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "intro-skeleton",
+      "start": 13.5,
+      "end": 27.9,
+      "narration": "一つ目は名前と目的の組合せ。二つ目は、以上と以下、割る数といった数字と向き。三つ目は、許可や届出、選任を誰がするかです。どれも、誤りの選択肢が入れ替えてくる場所です。",
+      "caption": "目的・数字と向き・担当",
+      "visual": {
+        "kind": "points",
+        "heading": "三つの聞き分け",
+        "items": [
+          "名前と目的",
+          "数字と向き",
+          "誰がするか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "intro-use",
+      "start": 27.9,
+      "end": 50.4,
+      "narration": "力学の計算と、測量・契約は扱いません。過去問で別に確かめてください。画面を見なくても聞けるように話します。分野ごとに、覚える要点、ひっかけの対比、確認の一問、の順です。苦手な章は目次から戻ってください。問いでは少し間を空けるので、声に出して答えてみてください。",
+      "caption": "要点・対比・一問の順で進む",
+      "visual": {
+        "kind": "points",
+        "heading": "分野ごとの進め方",
+        "items": [
+          "覚える要点",
+          "ひっかけの対比",
+          "確認の一問"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 50.4,
+      "end": 62.2,
+      "narration": "第1章は、試験の形と解き方です。覚える前に、何問を解くのかを押さえます。解く数が分かると、どの分野に時間をかけるかも決めやすくなります。",
+      "caption": "第1章 試験の形と解き方",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 試験の形と解き方",
+        "items": [
+          "何問を解くのか"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-count",
+      "start": 62.2,
+      "end": 78.3,
+      "narration": "令和8年度前期の問題冊子では、66問のうち45問を解きました。合格の基準は60パーセント以上で、27問以上の正解にあたると発表されています。全部を解く試験ではない、という点が出発点です。",
+      "caption": "66問から45問、27問以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和8年度前期の形",
+        "sheetTitle": "令和8年度前期の形",
+        "rows": [
+          {
+            "label": "出題と解答",
+            "value": "66問のうち45問"
+          },
+          {
+            "label": "合格の基準",
+            "value": "60パーセント以上"
+          },
+          {
+            "label": "目安の正解数",
+            "value": "27問以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-must",
+      "start": 78.3,
+      "end": 93.0,
+      "narration": "必ず解くのは24問で、力学と、施工管理法などです。選んで解くのは21問。土木一般、専門土木、法規から選びます。土台になるのは必須の問題なので、苦手を残さないようにします。",
+      "caption": "必須24問と選択21問",
+      "visual": {
+        "kind": "sheet",
+        "heading": "解答の枠",
+        "sheetTitle": "解答の枠",
+        "rows": [
+          {
+            "label": "必ず解く",
+            "value": "24問"
+          },
+          {
+            "label": "選んで解く",
+            "value": "21問"
+          },
+          {
+            "label": "選ぶ分野",
+            "value": "土木一般・専門土木・法規"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c01-over",
+      "start": 93.0,
+      "end": 114.8,
+      "narration": "令和8年度前期の冊子の注意事項には、指定より多く解答すると減点されるとあります。迷って多めに塗らず、解く問題を決めてから塗りましょう。受ける年度の数は、受検の手引で確かめてください。回や年度で変わることがあるので、古い資料の数は使い回さないでください。",
+      "caption": "多く塗らない。数は手引で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "解答の注意",
+        "items": [
+          "指定より多く解くと減点",
+          "解く問題を決めて塗る",
+          "受検の手引で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 114.8,
+      "end": 126.9,
+      "narration": "第2章は土工です。土の性質の言葉、試験の名前、締固め、軟弱地盤の四つを聞き分けます。どれも、言葉の組合せを入れ替える形の誤りに気を付けます。",
+      "caption": "第2章 土工",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 土工",
+        "items": [
+          "性質・試験・締固め・軟弱地盤"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c02-water",
+      "start": 126.9,
+      "end": 140.1,
+      "narration": "含水比は、水の質量を土の粒の質量で割った割合です。濡れた土全体で割ったり、体積で比べたりしたら誤りです。分母は何か、と自分に聞くと見抜きやすくなります。",
+      "caption": "含水比は水を土の粒で割る",
+      "visual": {
+        "kind": "compare",
+        "heading": "含水比の分母",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "分母",
+            "ng": "濡れた土全体",
+            "ok": "土の粒の質量"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c02-sat",
+      "start": 140.1,
+      "end": 154.1,
+      "narration": "飽和度は、すき間の体積に対する水の体積の割合です。すき間の体積を全体の体積で割ったものは、間隙率という別の量です。どちらも分子と分母を声にして、区別してください。",
+      "caption": "飽和度と間隙率を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "体積の割合",
+        "sheetTitle": "体積の割合",
+        "rows": [
+          {
+            "label": "飽和度",
+            "value": "水の体積÷すき間の体積"
+          },
+          {
+            "label": "間隙率",
+            "value": "すき間の体積÷全体の体積"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-test",
+      "start": 154.1,
+      "end": 167.6,
+      "narration": "試験は、分かることと対にします。透水試験は透水係数。圧密試験は粘性土の沈下量。CBR試験は舗装の設計です。試験の名前と結果を、入れ替えた組合せに注意します。",
+      "caption": "試験名と使い道を対にする",
+      "visual": {
+        "kind": "sheet",
+        "heading": "土質試験の使い道",
+        "sheetTitle": "土質試験の使い道",
+        "rows": [
+          {
+            "label": "透水試験",
+            "value": "透水係数"
+          },
+          {
+            "label": "圧密試験",
+            "value": "粘性土の沈下量"
+          },
+          {
+            "label": "CBR試験",
+            "value": "舗装の設計"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-field",
+      "start": 167.6,
+      "end": 183.0,
+      "narration": "現場の試験では、標準貫入試験が打撃の回数から地盤の硬さを示すN値を求めます。砂置換法は、締め固めた土の密度を現場で調べる方法です。何を測る試験かを、先に言えるようにしてください。",
+      "caption": "現場の試験はN値と密度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "現場で行う試験",
+        "sheetTitle": "現場で行う試験",
+        "rows": [
+          {
+            "label": "標準貫入試験",
+            "value": "打撃回数・N値"
+          },
+          {
+            "label": "砂置換法",
+            "value": "現場の密度"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c02-compact",
+      "start": 183.0,
+      "end": 198.4,
+      "narration": "締固めの目的は、土のすき間の空気を減らして密度を高め、水を通しにくくすることです。水を加えて含水比を増やすことが目的ではありません。目的を聞かれたら、空気を追い出す、と答えます。",
+      "caption": "締固めの目的は空気を減らす",
+      "visual": {
+        "kind": "compare",
+        "heading": "締固めの目的",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "目的",
+            "ng": "含水比を増やす",
+            "ok": "空気を減らし密度を高める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-thick",
+      "start": 198.4,
+      "end": 214.7,
+      "narration": "盛土の一層の仕上り厚さは、道路では路床が20センチ以下、路体が30センチ以下です。路床30センチ、路体50センチと言われたら誤りです。路床は舗装のすぐ下の層なので、薄く仕上げると覚えます。",
+      "caption": "路床20、路体30",
+      "visual": {
+        "kind": "compare",
+        "heading": "1層の仕上り厚さ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "路床",
+            "ng": "30cm以下",
+            "ok": "20cm以下"
+          },
+          {
+            "label": "路体",
+            "ng": "50cm以下",
+            "ok": "30cm以下"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-material",
+      "start": 214.7,
+      "end": 227.0,
+      "narration": "盛土の材料は、敷き均しやすく、締め固めた後の強度が大きく、水を吸って膨らみにくいものが適しています。膨らみやすい土がよい、という文は誤りです。",
+      "caption": "盛土材料の三つの条件",
+      "visual": {
+        "kind": "points",
+        "heading": "盛土材料の条件",
+        "items": [
+          "敷き均しやすい",
+          "締固め後の強度が大きい",
+          "水を吸って膨らみにくい"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c02-roller",
+      "start": 227.0,
+      "end": 241.6,
+      "narration": "機械では、タンピングローラは突起があり、含水比の高い粘性土を深く締め固めます。狭い場所向け、と言われたら誤りです。機械の名前と、得意な土と場所を組にして聞いてください。",
+      "caption": "タンピングローラの用途",
+      "visual": {
+        "kind": "compare",
+        "heading": "タンピングローラ",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "用途",
+            "ng": "狭い場所の締固め",
+            "ok": "含水比の高い粘性土"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-soft",
+      "start": 241.6,
+      "end": 257.2,
+      "narration": "軟弱地盤は、工法の仕組みで聞き分けます。サンドマットは敷いた砂で水を抜く排水層。石灰やセメントを混ぜるのは、表層混合処理です。水を抜くのか、固めるのか。仕組みの違いが手がかりです。",
+      "caption": "敷く工法と混ぜる工法",
+      "visual": {
+        "kind": "sheet",
+        "heading": "表層の対策",
+        "sheetTitle": "表層の対策",
+        "rows": [
+          {
+            "label": "サンドマット",
+            "value": "敷いた砂の排水層"
+          },
+          {
+            "label": "表層混合処理",
+            "value": "石灰やセメントを混ぜる"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c02-load",
+      "start": 257.2,
+      "end": 272.8,
+      "narration": "プレローディングは、先に重みをかけて圧密を進め、沈下を前もって起こす工法です。バイブロフローテーションは、振動で締め固めます。載せる、揺する。動きで覚えると、入れ替えに気付けます。",
+      "caption": "載せる工法と揺する工法",
+      "visual": {
+        "kind": "sheet",
+        "heading": "名前と仕組み",
+        "sheetTitle": "名前と仕組み",
+        "rows": [
+          {
+            "label": "プレローディング",
+            "value": "先に重みをかけ圧密"
+          },
+          {
+            "label": "バイブロフローテーション",
+            "value": "振動で締固め"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c02-q1",
+      "start": 272.8,
+      "end": 286.9,
+      "narration": "確認の一問です。地山600立方メートルを掘ります。ほぐし率を1.25とすると、ほぐした土は何立方メートルでしょうか。",
+      "caption": "問い。ほぐした土量は",
+      "visual": {
+        "kind": "points",
+        "heading": "地山600立方メートル",
+        "items": [
+          "ほぐし率は1.25",
+          "ほぐした土量は？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-earthwork-key-points/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c02-q1-ans",
+      "start": 286.9,
+      "end": 300.8,
+      "narration": "答えは750立方メートルです。ほぐし率は、ほぐした土量を地山の土量で割った値なので、地山に1.25をかけます。締固め率と取り違えないでください。数は仮の例です。",
+      "caption": "答え 750立方メートル",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 750立方メートル",
+        "items": [
+          "地山に1.25をかける",
+          "締固め率と取り違えない"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 300.8,
+      "end": 311.2,
+      "narration": "第3章はコンクリートです。配合、打込み、養生、劣化の順に聞きます。数字の多い章なので、大小の向きも一緒に聞いてください。",
+      "caption": "第3章 コンクリート",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 コンクリート",
+        "items": [
+          "配合・打込み・養生・劣化"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-concrete-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c03-wc",
+      "start": 311.2,
+      "end": 326.3,
+      "narration": "水とセメントの質量の比が水セメント比です。小さいほど強度と耐久性は高くなります。水を増やせば強くなる、は逆です。水だけを減らすと施工しにくくなるので、混和剤などで調整します。",
+      "caption": "水セメント比は小さいほど強い",
+      "visual": {
+        "kind": "compare",
+        "heading": "水セメント比と強度",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "強度",
+            "ng": "大きいほど強い",
+            "ok": "小さいほど強い"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-concrete-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c03-ae",
+      "start": 326.3,
+      "end": 341.4,
+      "narration": "AE剤は、細かい独立した気泡を入れて、施工のしやすさと、凍結への抵抗を高めます。強度を高めるための薬剤、とまとめないでください。役割を二つ、まとめて言えるようにしておきます。",
+      "caption": "AE剤は気泡の役割",
+      "visual": {
+        "kind": "points",
+        "heading": "AE剤の働き",
+        "items": [
+          "細かい独立した気泡",
+          "施工しやすくする",
+          "凍結への抵抗を高める"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c03-place",
+      "start": 341.4,
+      "end": 355.6,
+      "narration": "打込みは、落とす高さを1.5メートル以下、一層は40から50センチ以下が目安です。型枠の中で横に移して均すのは誤りです。材料が分離しないようにするための決まりです。",
+      "caption": "高さ1.5m以下、横移動はしない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "打込みの目安",
+        "sheetTitle": "打込みの目安",
+        "rows": [
+          {
+            "label": "落とす高さ",
+            "value": "1.5m以下"
+          },
+          {
+            "label": "一層の厚さ",
+            "value": "40〜50cm以下"
+          },
+          {
+            "label": "横移動",
+            "value": "させない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c03-joint",
+      "start": 355.6,
+      "end": 367.7,
+      "narration": "先に打った層が固まり始めてから次を打つと、一体にならない継ぎ目ができます。これがコールドジョイントです。打重ねの時間の限度を守って防ぎます。",
+      "caption": "コールドジョイントを防ぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "コールドジョイント",
+        "items": [
+          "固まり始めた層への打重ね",
+          "一体にならない継ぎ目",
+          "打重ね時間の限度を守る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-concrete-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c03-vib",
+      "start": 367.7,
+      "end": 382.8,
+      "narration": "棒状の振動機は、鉛直に差し込み、一か所につき5から15秒程度かけます。横に動かすための道具ではありません。引き抜くときは、ゆっくりです。早く抜くと、穴が残るおそれがあります。",
+      "caption": "振動機は鉛直に、ゆっくり",
+      "visual": {
+        "kind": "points",
+        "heading": "棒状の振動機",
+        "items": [
+          "鉛直に差し込み5〜15秒程度",
+          "横移動には使わない",
+          "ゆっくり引き抜く"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c03-form",
+      "start": 382.8,
+      "end": 396.7,
+      "narration": "型枠は二つを分けます。木の型枠は、水を吸わないように事前に湿らせます。一方、打つ前に型枠の中にたまった水は取り除きます。どちらの水の話かを、聞き分けてください。",
+      "caption": "湿らせる。たまった水は除く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "型枠と水",
+        "sheetTitle": "型枠と水",
+        "rows": [
+          {
+            "label": "木製の型枠",
+            "value": "事前に湿らせる"
+          },
+          {
+            "label": "中にたまった水",
+            "value": "取り除く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c03-cure",
+      "start": 396.7,
+      "end": 413.3,
+      "narration": "湿潤養生の期間は、日平均気温が15度以上なら、普通ポルトランドセメントが5日、混合セメントB種が7日。混合のほうが長くなります。養生は、乾かさないことと、急な温度の変化を避けることが基本です。",
+      "caption": "普通5日、混合B種7日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "湿潤養生の目安（15度以上）",
+        "sheetTitle": "湿潤養生の目安（15度以上）",
+        "rows": [
+          {
+            "label": "普通ポルトランド",
+            "value": "5日"
+          },
+          {
+            "label": "混合セメントB種",
+            "value": "7日"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c03-temp",
+      "start": 413.3,
+      "end": 427.5,
+      "narration": "日平均気温が4度以下なら寒中コンクリート。部材の大きいマスコンクリートは、セメントの水和熱による温度ひび割れに注意します。低い温度の話か、内部の熱の話かで分けます。",
+      "caption": "寒中は4度以下、マスは水和熱",
+      "visual": {
+        "kind": "sheet",
+        "heading": "気温と熱",
+        "sheetTitle": "気温と熱",
+        "rows": [
+          {
+            "label": "寒中コンクリート",
+            "value": "日平均4度以下"
+          },
+          {
+            "label": "マスコンクリート",
+            "value": "水和熱のひび割れ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c03-deter",
+      "start": 427.5,
+      "end": 441.4,
+      "narration": "劣化は原因で聞き分けます。中性化は二酸化炭素、凍害は水が凍るときの膨張が原因です。凍害を乾燥収縮と言ったら誤りです。劣化の名前と原因を、一対一で結んでください。",
+      "caption": "中性化は二酸化炭素、凍害は凍結",
+      "visual": {
+        "kind": "sheet",
+        "heading": "劣化の原因",
+        "sheetTitle": "劣化の原因",
+        "rows": [
+          {
+            "label": "中性化",
+            "value": "二酸化炭素"
+          },
+          {
+            "label": "凍害",
+            "value": "水が凍る膨張"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c03-asr",
+      "start": 441.4,
+      "end": 454.4,
+      "narration": "アルカリシリカ反応を抑えるには、高炉やフライアッシュなどの混合セメントを使うか、アルカリの総量を抑えます。材料を選ぶ段階で対策を取る、と整理できます。",
+      "caption": "アルカリシリカ反応の対策",
+      "visual": {
+        "kind": "points",
+        "heading": "アルカリシリカ反応の対策",
+        "items": [
+          "混合セメントを使う",
+          "アルカリ総量を抑える"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c03-q1",
+      "start": 454.4,
+      "end": 467.9,
+      "narration": "確認の一問です。湿潤養生の標準日数は、混合セメントより普通ポルトランドセメントのほうが長い。正しいでしょうか。",
+      "caption": "問い。養生が長いのはどちら",
+      "visual": {
+        "kind": "points",
+        "heading": "湿潤養生の標準日数",
+        "items": [
+          "普通ポルトランドのほうが長い",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c03-q1-ans",
+      "start": 467.9,
+      "end": 477.3,
+      "narration": "誤りです。強さが出るのが遅い混合セメントのほうが長くします。15度以上なら、混合B種は7日、普通は5日です。",
+      "caption": "答え 誤り。混合が長い",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 誤り",
+        "items": [
+          "混合セメントが長い",
+          "混合B種7日、普通5日"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 477.3,
+      "end": 490.5,
+      "narration": "第4章は基礎工と構造物です。基礎の選び方、杭の孔の守り方、土留めの部材、鋼材の性質を聞き分けます。名前が似ている言葉が多いので、対にして聞いてください。",
+      "caption": "第4章 基礎工と構造物",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 基礎工と構造物",
+        "items": [
+          "基礎・杭・土留め・鋼材"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c04-direct",
+      "start": 490.5,
+      "end": 505.2,
+      "narration": "直接基礎の良い支持層の目安は、砂や砂れきでN値30程度以上、粘性土で20程度以上です。二つの数字を入れ替えないでください。支持層が深い場合は、杭などの深い基礎を考えます。",
+      "caption": "支持層は砂30、粘性土20",
+      "visual": {
+        "kind": "sheet",
+        "heading": "支持層のN値の目安",
+        "sheetTitle": "支持層のN値の目安",
+        "rows": [
+          {
+            "label": "砂・砂れき",
+            "value": "30程度以上"
+          },
+          {
+            "label": "粘性土",
+            "value": "20程度以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c04-pile",
+      "start": 505.2,
+      "end": 517.3,
+      "narration": "先に孔を掘って既製杭を入れるのがプレボーリング工法。杭の中を掘りながら沈めるのは、中掘り杭工法です。どちらも、工場で作った杭を使う工法です。",
+      "caption": "先に掘るか、中を掘るか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "既製杭の施工",
+        "sheetTitle": "既製杭の施工",
+        "rows": [
+          {
+            "label": "プレボーリング",
+            "value": "先に孔を掘る"
+          },
+          {
+            "label": "中掘り杭",
+            "value": "杭の中を掘る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c04-noise",
+      "start": 517.3,
+      "end": 531.2,
+      "narration": "中掘り杭工法は騒音と振動が小さい一方、打撃で打つ工法に比べると支持力は小さくなるため、先端の処理で支持力を確保します。長所と短所を、両方そろえて覚えてください。",
+      "caption": "中掘りは先端処理が要る",
+      "visual": {
+        "kind": "points",
+        "heading": "中掘り杭工法",
+        "items": [
+          "騒音と振動が小さい",
+          "支持力は打撃より小さい",
+          "先端処理で確保する"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-hole",
+      "start": 531.2,
+      "end": 544.4,
+      "narration": "場所打ち杭は孔の守り方で聞きます。オールケーシングはケーシングチューブ。アースドリルは表層ケーシングと安定液です。工法の名前と、使う材料を結び付けます。",
+      "caption": "孔の壁は何で守るか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "孔壁の守り方",
+        "sheetTitle": "孔壁の守り方",
+        "rows": [
+          {
+            "label": "オールケーシング",
+            "value": "ケーシングチューブ"
+          },
+          {
+            "label": "アースドリル",
+            "value": "表層ケーシング＋安定液"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-hole2",
+      "start": 544.4,
+      "end": 558.1,
+      "narration": "残る二つです。リバース工法はスタンドパイプと水頭の圧力、深礎工法はライナープレートで、掘った壁を支えます。安定液と水頭の圧力を、入れ替えないように注意します。",
+      "caption": "リバースは水圧、深礎は土留め",
+      "visual": {
+        "kind": "sheet",
+        "heading": "孔壁の守り方の続き",
+        "sheetTitle": "孔壁の守り方の続き",
+        "rows": [
+          {
+            "label": "リバース工法",
+            "value": "スタンドパイプと水頭圧"
+          },
+          {
+            "label": "深礎工法",
+            "value": "ライナープレート"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-shoring",
+      "start": 558.1,
+      "end": 571.4,
+      "narration": "土留めの部材は三つです。壁に沿う水平材が腹おこし。向かい合う壁を突っ張るのが切ばり。隅の斜材が火打ちです。どの向きに力を支えるかを、思い浮かべてください。",
+      "caption": "腹おこし・切ばり・火打ち",
+      "visual": {
+        "kind": "sheet",
+        "heading": "土留めの部材",
+        "sheetTitle": "土留めの部材",
+        "rows": [
+          {
+            "label": "腹おこし",
+            "value": "壁に沿う水平材"
+          },
+          {
+            "label": "切ばり",
+            "value": "壁どうしを突っ張る"
+          },
+          {
+            "label": "火打ち",
+            "value": "隅の斜材"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c04-heave",
+      "start": 571.4,
+      "end": 585.4,
+      "narration": "掘削の底では、軟らかい粘性土が盛り上がるのがヒービング。砂の地盤で水と一緒に砂が湧き上がるのがボイリングです。どちらも底の安定が崩れる現象ですが、地盤が違います。",
+      "caption": "粘性土と砂で名前が違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "掘削底面の現象",
+        "sheetTitle": "掘削底面の現象",
+        "rows": [
+          {
+            "label": "ヒービング",
+            "value": "軟弱な粘性土"
+          },
+          {
+            "label": "ボイリング",
+            "value": "砂地盤と地下水"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c04-steel",
+      "start": 585.4,
+      "end": 599.6,
+      "narration": "鋼材は、弾性限度までは力を外すと元に戻ります。超えて塑性の領域に入ると、ひずみが残ります。外せば必ず戻る、は誤りです。弾性と塑性を、戻るか残るかの一言で区別します。",
+      "caption": "弾性は戻る、塑性は残る",
+      "visual": {
+        "kind": "compare",
+        "heading": "鋼材の変形",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "塑性領域",
+            "ng": "必ず元に戻る",
+            "ok": "ひずみが残る"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-bolt",
+      "start": 599.6,
+      "end": 611.9,
+      "narration": "高力ボルトの摩擦接合は、部材どうしを強く締め付け、接した面の摩擦の力で応力を伝えます。ボルトの軸のせん断だけで伝える、という説明とは違います。",
+      "caption": "高力ボルト摩擦接合の伝え方",
+      "visual": {
+        "kind": "compare",
+        "heading": "力の伝え方",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "摩擦接合",
+            "ng": "軸のせん断で伝える",
+            "ok": "面の摩擦で伝える"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c04-q1",
+      "start": 611.9,
+      "end": 625.8,
+      "narration": "確認の一問です。砂の地盤で、地下水の上向きの流れによって底から砂が湧き上がりました。この現象の名前は何でしょうか。",
+      "caption": "問い。砂が湧き上がる現象は",
+      "visual": {
+        "kind": "points",
+        "heading": "砂の地盤の掘削底面",
+        "items": [
+          "底から砂が湧き上がる",
+          "現象の名前は？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c04-q1-ans",
+      "start": 625.8,
+      "end": 634.8,
+      "narration": "答えはボイリングです。盛り上がるのが軟らかい粘性土なら、ヒービング。地盤の種類と対にして覚えてください。",
+      "caption": "答え ボイリング",
+      "visual": {
+        "kind": "points",
+        "heading": "答え ボイリング",
+        "items": [
+          "粘性土の盛り上がりはヒービング",
+          "地盤の種類と対にする"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 634.8,
+      "end": 649.4,
+      "narration": "第5章は専門土木です。選ぶ分野ですが、令和6年度と7年度の4回は、道路と舗装、河川と砂防が、毎回4問ずつ出ました。自分が選ぶ分野は、過去問を見て先に決めておきましょう。",
+      "caption": "第5章 専門土木",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 専門土木",
+        "items": [
+          "道路・舗装と河川・砂防",
+          "令和6・7年度は毎回4問ずつ"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c05-coat",
+      "start": 649.4,
+      "end": 662.2,
+      "narration": "まず舗装です。路盤の上にまくのがプライムコート。アスファルト混合物の層どうしを接着するのがタックコートです。どの面にまくのかを、聞き分けてください。",
+      "caption": "プライムは路盤、タックは層どうし",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つのコート",
+        "sheetTitle": "二つのコート",
+        "rows": [
+          {
+            "label": "プライムコート",
+            "value": "路盤の上"
+          },
+          {
+            "label": "タックコート",
+            "value": "混合物の層どうし"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c05-roll",
+      "start": 662.2,
+      "end": 676.6,
+      "narration": "締固めの順は、継目、初転圧、二次転圧、仕上げです。初転圧はロードローラ、二次転圧はタイヤローラを使うのが基本です。機械の順番を入れ替えた文章は、疑ってかかりましょう。",
+      "caption": "舗装の転圧は順番で聞く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "舗装の締固め順",
+        "sheetTitle": "舗装の締固め順",
+        "rows": [
+          {
+            "label": "1",
+            "value": "継目転圧"
+          },
+          {
+            "label": "2",
+            "value": "初転圧　ロードローラ"
+          },
+          {
+            "label": "3",
+            "value": "二次転圧　タイヤローラ"
+          },
+          {
+            "label": "4",
+            "value": "仕上げ転圧"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c05-temp",
+      "start": 676.6,
+      "end": 689.4,
+      "narration": "舗装の交通開放は、表面の温度が50度以下になってからが目安です。熱いうちに車を通すと、変形の原因になります。数字は、以下の向きまで合わせて覚えます。",
+      "caption": "交通開放は50度以下",
+      "visual": {
+        "kind": "points",
+        "heading": "交通開放の目安",
+        "items": [
+          "表面の温度50度以下",
+          "熱いうちは変形の原因"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c05-bank",
+      "start": 689.4,
+      "end": 701.4,
+      "narration": "河川です。堤防の高さは、計画高水位に余裕高を足して決めます。右岸と左岸は、上流から下流を向いて呼びます。下流を向いて右手の側が、右岸です。",
+      "caption": "堤防の高さと左右の呼び方",
+      "visual": {
+        "kind": "sheet",
+        "heading": "河川の基本",
+        "sheetTitle": "河川の基本",
+        "rows": [
+          {
+            "label": "堤防の高さ",
+            "value": "計画高水位＋余裕高"
+          },
+          {
+            "label": "右岸・左岸",
+            "value": "上流から下流を見て"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c05-weir",
+      "start": 701.4,
+      "end": 713.7,
+      "narration": "砂防堰堤では、水叩きと副堰堤が前庭保護工です。落ちる水で本堰堤の基礎が掘られないように守ります。守る場所がどこかを聞くと、名前が思い出せます。",
+      "caption": "水叩きと副堰堤は基礎を守る",
+      "visual": {
+        "kind": "points",
+        "heading": "前庭保護工",
+        "items": [
+          "水叩きと副堰堤",
+          "落ちる水から基礎を守る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c05-order",
+      "start": 713.7,
+      "end": 726.4,
+      "narration": "砂礫の堆積層の上に造る砂防堰堤は、本堰堤の基礎の部分、副堰堤、側壁護岸と水叩き、本堰堤の上の部分、の順が基本です。順番を入れ替えた文に注意します。",
+      "caption": "砂防堰堤の施工順",
+      "visual": {
+        "kind": "sheet",
+        "heading": "施工順（砂礫堆積層上）",
+        "sheetTitle": "施工順（砂礫堆積層上）",
+        "rows": [
+          {
+            "label": "1",
+            "value": "本堰堤の基礎部"
+          },
+          {
+            "label": "2",
+            "value": "副堰堤"
+          },
+          {
+            "label": "3",
+            "value": "側壁護岸・水叩き"
+          },
+          {
+            "label": "4",
+            "value": "本堰堤の上部"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c05-slide",
+      "start": 726.4,
+      "end": 741.3,
+      "narration": "地すべりは、抑制工と抑止工を分けます。水路工や排土工は、原因の条件を和らげる抑制工。杭工やシャフト工は、直接止める抑止工です。水を抜くのか、杭で支えるのか、で判断できます。",
+      "caption": "抑制は条件を変え、抑止は止める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "地すべり防止工",
+        "sheetTitle": "地すべり防止工",
+        "rows": [
+          {
+            "label": "抑制工",
+            "value": "水路工・排土工"
+          },
+          {
+            "label": "抑止工",
+            "value": "杭工・シャフト工"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c05-q1",
+      "start": 741.3,
+      "end": 752.4,
+      "narration": "確認の一問です。地すべりの排水トンネル工は、抑止工に分類される。正しいでしょうか。",
+      "caption": "問い。排水トンネル工の分類",
+      "visual": {
+        "kind": "points",
+        "heading": "排水トンネル工",
+        "items": [
+          "抑止工に分類される",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c05-q1-ans",
+      "start": 752.4,
+      "end": 760.9,
+      "narration": "誤りです。水を抜いて条件を変えるので、抑制工です。抑止は、杭などの力で動きを直接止める仕組みです。",
+      "caption": "答え 誤り。抑制工",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 誤り",
+        "items": [
+          "水を抜くので抑制工",
+          "抑止は力で直接止める"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 760.9,
+      "end": 771.6,
+      "narration": "第6章は法規です。数字だけでなく、誰に対して何をするかで聞き分けます。誰が誰に、何をするのか。文の主語にも注意してください。",
+      "caption": "第6章 法規",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 法規",
+        "items": [
+          "数字と相手を聞き分ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-law-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c06-hours",
+      "start": 771.6,
+      "end": 784.4,
+      "narration": "労働時間は、休憩を除いて1日8時間、1週40時間が原則です。休憩は、原則として一斉に与えます。時間の数字は、1日と1週を組にして聞き取ってください。",
+      "caption": "8時間・40時間、休憩は一斉",
+      "visual": {
+        "kind": "points",
+        "heading": "労働時間の原則",
+        "items": [
+          "1日8時間・週40時間",
+          "休憩時間は含めない",
+          "休憩は原則一斉に"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-young",
+      "start": 784.4,
+      "end": 798.1,
+      "narration": "18歳に満たない人の深夜業の禁止は、午後10時から午前5時までです。午後9時から午前6時と言われたら誤りです。二つの時刻を、そのまま口に出して覚えてください。",
+      "caption": "深夜業は午後10時から午前5時",
+      "visual": {
+        "kind": "compare",
+        "heading": "年少者の深夜業",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "時間帯",
+            "ng": "午後9時〜午前6時",
+            "ok": "午後10時〜午前5時"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c06-contract",
+      "start": 798.1,
+      "end": 812.5,
+      "narration": "未成年者の労働契約は、親権者や後見人が、本人に代わって結ぶことはできません。代わって締結できる、は誤りです。本人を守るための決まりだと考えると、理解しやすくなります。",
+      "caption": "親が代わりに契約はできない",
+      "visual": {
+        "kind": "compare",
+        "heading": "未成年者の労働契約",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "親権者・後見人",
+            "ng": "代わって締結できる",
+            "ok": "代わって締結できない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-rules",
+      "start": 812.5,
+      "end": 824.3,
+      "narration": "就業規則に必ず書く事項は、始業と終業の時刻、休憩、休日と休暇、賃金、退職に関することです。定めがあるときだけ書く事項とは分けて覚えます。",
+      "caption": "就業規則に必ず書く事項",
+      "visual": {
+        "kind": "points",
+        "heading": "必ず書く事項",
+        "items": [
+          "始業・終業の時刻と休憩",
+          "休日・休暇と賃金",
+          "退職に関すること"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c06-pay",
+      "start": 824.3,
+      "end": 833.7,
+      "narration": "使用者の都合で休ませたときの休業手当は、平均賃金の60パーセント以上です。数字は、平均賃金に対する割合です。",
+      "caption": "休業手当は平均賃金の60%以上",
+      "visual": {
+        "kind": "points",
+        "heading": "休業手当",
+        "items": [
+          "使用者の都合で休ませる",
+          "平均賃金の60%以上"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-license",
+      "start": 833.7,
+      "end": 846.5,
+      "narration": "建設業の許可は、営業所が二つ以上の都道府県にあれば国土交通大臣、一つの都道府県だけなら知事です。工事の現場の場所ではなく、営業所の場所で決まります。",
+      "caption": "許可は営業所の場所で決まる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "建設業の許可",
+        "sheetTitle": "建設業の許可",
+        "rows": [
+          {
+            "label": "2以上の都道府県",
+            "value": "国土交通大臣"
+          },
+          {
+            "label": "1の都道府県のみ",
+            "value": "都道府県知事"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c06-duty",
+      "start": 846.5,
+      "end": 861.2,
+      "narration": "主任技術者と監理技術者の仕事は、施工計画、工程、品質の管理と、作業する人の指導監督です。契約や代金の事務は含みません。現場の技術を管理する人、と覚えておくと判断できます。",
+      "caption": "技術者の仕事は技術の管理",
+      "visual": {
+        "kind": "compare",
+        "heading": "技術者の職務",
+        "ngLabel": "含まない",
+        "okLabel": "含む",
+        "rows": [
+          {
+            "label": "含むもの",
+            "ng": "請負契約や代金の事務",
+            "ok": "施工計画・工程・品質の管理"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c06-full",
+      "start": 861.2,
+      "end": 877.3,
+      "narration": "専任が必要なのは、公共性のある重要な工事で、請負代金4500万円以上、建築一式なら9000万円以上です。金額に関係なく専任、は誤りです。建築一式だけ、金額が大きいことに注意してください。",
+      "caption": "専任は4500万円以上",
+      "visual": {
+        "kind": "sheet",
+        "heading": "専任が必要な請負代金",
+        "sheetTitle": "専任が必要な請負代金",
+        "rows": [
+          {
+            "label": "建築一式以外",
+            "value": "4500万円以上"
+          },
+          {
+            "label": "建築一式",
+            "value": "9000万円以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-road",
+      "start": 877.3,
+      "end": 893.8,
+      "narration": "道路です。道路標識のような道路の附属物を設けるときは、占用の許可は要りません。車の幅の一般的な限度は2.5メートル、高さは3.8メートルです。許可が要るものと要らないものを、分けて聞きます。",
+      "caption": "道路は占用と車両の限度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "道路の決まり",
+        "sheetTitle": "道路の決まり",
+        "rows": [
+          {
+            "label": "道路の附属物",
+            "value": "占用許可は不要"
+          },
+          {
+            "label": "車両の幅",
+            "value": "2.5m"
+          },
+          {
+            "label": "車両の高さ",
+            "value": "3.8m"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-river",
+      "start": 893.8,
+      "end": 908.5,
+      "narration": "河川は、一級が国土交通大臣、二級が知事の管理です。河川区域で工作物を作る、土を採る、といった行為は、許可が必要です。許可が要らない軽易な行為もあるので、条件まで聞きます。",
+      "caption": "一級は大臣、二級は知事",
+      "visual": {
+        "kind": "sheet",
+        "heading": "河川法",
+        "sheetTitle": "河川法",
+        "rows": [
+          {
+            "label": "一級河川",
+            "value": "国土交通大臣"
+          },
+          {
+            "label": "二級河川",
+            "value": "都道府県知事"
+          },
+          {
+            "label": "工作物・土の採取",
+            "value": "許可が必要"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-noise",
+      "start": 908.5,
+      "end": 921.3,
+      "narration": "指定地域の騒音の特定建設作業は、敷地の境界で85デシベルを超えてはいけません。振動は75デシベルです。騒音と振動で数字が違うので、組にして覚えます。",
+      "caption": "騒音85、振動75",
+      "visual": {
+        "kind": "sheet",
+        "heading": "敷地境界の基準",
+        "sheetTitle": "敷地境界の基準",
+        "rows": [
+          {
+            "label": "騒音",
+            "value": "85デシベル以下"
+          },
+          {
+            "label": "振動",
+            "value": "75デシベル以下"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-port",
+      "start": 921.3,
+      "end": 932.7,
+      "narration": "港則法では、特定港の中の工事や作業と、危険物の積み下ろしは港長の許可。出入港は、届出です。許可と届出は、手続きの重さが違う言葉です。",
+      "caption": "港則法は許可と届出を分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "港則法",
+        "sheetTitle": "港則法",
+        "rows": [
+          {
+            "label": "港内の工事・作業",
+            "value": "港長の許可"
+          },
+          {
+            "label": "危険物の積み下ろし",
+            "value": "港長の許可"
+          },
+          {
+            "label": "出入港",
+            "value": "届出"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c06-q1",
+      "start": 932.7,
+      "end": 945.7,
+      "narration": "確認の一問です。建築基準法で、容積率を計算します。分母に来るのは、敷地面積と建築面積のどちらでしょうか。",
+      "caption": "問い。容積率の分母は",
+      "visual": {
+        "kind": "points",
+        "heading": "容積率の分母",
+        "items": [
+          "敷地面積か建築面積か",
+          "どちら？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c06-q1-ans",
+      "start": 945.7,
+      "end": 955.9,
+      "narration": "敷地面積です。容積率は延べ面積を敷地面積で割り、建ぺい率は建築面積を敷地面積で割ります。分母は同じで、分子が違います。",
+      "caption": "答え 敷地面積",
+      "visual": {
+        "kind": "sheet",
+        "heading": "二つの割合",
+        "sheetTitle": "二つの割合",
+        "rows": [
+          {
+            "label": "容積率",
+            "value": "延べ面積÷敷地面積"
+          },
+          {
+            "label": "建ぺい率",
+            "value": "建築面積÷敷地面積"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 955.9,
+      "end": 966.3,
+      "narration": "第7章は、施工計画と工程管理です。順番と、図表の得意なことを聞き分けます。文章の中の順番や対応を、ていねいに確かめます。",
+      "caption": "第7章 施工計画と工程管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 施工計画と工程管理",
+        "items": [
+          "順番と図表の得意なこと"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-construction-plan-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c07-order",
+      "start": 966.3,
+      "end": 979.8,
+      "narration": "施工計画は、事前調査、基本計画、詳細計画、管理計画の順に具体化します。調べる前に詳細を決めるのは、順番が逆です。大枠を決めてから細かくする、という流れです。",
+      "caption": "調査から具体化へ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "施工計画の順",
+        "sheetTitle": "施工計画の順",
+        "rows": [
+          {
+            "label": "1",
+            "value": "事前調査"
+          },
+          {
+            "label": "2",
+            "value": "基本計画"
+          },
+          {
+            "label": "3",
+            "value": "詳細計画"
+          },
+          {
+            "label": "4",
+            "value": "管理計画"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-construction-plan-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c07-survey",
+      "start": 979.8,
+      "end": 992.1,
+      "narration": "事前調査では、地質や地下水は自然条件、交通量は社会条件です。分類を入れ替えた選択肢に注意します。自然の条件か、人の社会の条件かを聞き分けます。",
+      "caption": "地下水は自然、交通量は社会",
+      "visual": {
+        "kind": "sheet",
+        "heading": "事前調査の条件",
+        "sheetTitle": "事前調査の条件",
+        "rows": [
+          {
+            "label": "地質・地下水",
+            "value": "自然条件"
+          },
+          {
+            "label": "交通量",
+            "value": "社会条件"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c07-temp",
+      "start": 992.1,
+      "end": 1004.8,
+      "narration": "仮設には二つあります。発注者が構造や数量を指定するのが指定仮設。施工者の工夫に任されるのが任意仮設です。仮設の計画には、撤去と後片付けも含みます。",
+      "caption": "指定仮設と任意仮設",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仮設の区分",
+        "sheetTitle": "仮設の区分",
+        "rows": [
+          {
+            "label": "指定仮設",
+            "value": "発注者が指定する"
+          },
+          {
+            "label": "任意仮設",
+            "value": "施工者に任される"
+          },
+          {
+            "label": "計画の範囲",
+            "value": "撤去・後片付けも"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-construction-plan-key-points/article.mdx"
+    },
+    {
+      "sceneId": "c07-ledger",
+      "start": 1004.8,
+      "end": 1018.0,
+      "narration": "公共工事の施工体制台帳は、下請の金額にかかわらず作り、写しを発注者に出します。現場に掲げるのは、施工体系図です。似た名前の二つの書類を、役割で分けます。",
+      "caption": "台帳は写し、掲げるのは体系図",
+      "visual": {
+        "kind": "sheet",
+        "heading": "公共工事の書類",
+        "sheetTitle": "公共工事の書類",
+        "rows": [
+          {
+            "label": "施工体制台帳",
+            "value": "金額にかかわらず作る"
+          },
+          {
+            "label": "発注者へ",
+            "value": "写しを提出"
+          },
+          {
+            "label": "現場に掲げる",
+            "value": "施工体系図"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c07-chart",
+      "start": 1018.0,
+      "end": 1033.1,
+      "narration": "ガントチャートは作業ごとの達成度、バーチャートは日数を横の棒で見ます。作業どうしの関係が分かるのは、ネットワーク式です。達成度と日数。何を表すかが、長所と短所につながります。",
+      "caption": "工程表は得意なことで分ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "工程表の得意",
+        "sheetTitle": "工程表の得意",
+        "rows": [
+          {
+            "label": "ガントチャート",
+            "value": "作業ごとの達成度"
+          },
+          {
+            "label": "バーチャート",
+            "value": "日数と工程"
+          },
+          {
+            "label": "ネットワーク式",
+            "value": "作業の関係"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c07-curve",
+      "start": 1033.1,
+      "end": 1046.1,
+      "narration": "出来高の曲線は、上と下の限界の線の間で管理します。下の限界を下回れば、工程の遅れ。上を超えれば、進み過ぎです。どちら側に外れたかで、意味が変わります。",
+      "caption": "下なら遅れ、上なら進み過ぎ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "出来高の曲線",
+        "sheetTitle": "出来高の曲線",
+        "rows": [
+          {
+            "label": "下方限界を下回る",
+            "value": "遅れ"
+          },
+          {
+            "label": "上方限界を超える",
+            "value": "進み過ぎ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c07-net",
+      "start": 1046.1,
+      "end": 1060.7,
+      "narration": "ネットワーク式で工期を決めるのは、所要日数が最も長い経路です。これがクリティカルパスです。最も短い経路、ではありません。この経路の作業が遅れると、全体の工期も遅れます。",
+      "caption": "クリティカルパスは最長の経路",
+      "visual": {
+        "kind": "compare",
+        "heading": "クリティカルパス",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "経路",
+            "ng": "所要日数が最短",
+            "ok": "所要日数が最長"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-schedule-management/article.mdx"
+    },
+    {
+      "sceneId": "c07-q1",
+      "start": 1060.7,
+      "end": 1076.3,
+      "narration": "確認の一問です。経路は二つ。一つは3日と5日の作業。もう一つは6日と4日の作業。両方終わるまで何日でしょうか。仮の例です。",
+      "caption": "問い。工期は何日",
+      "visual": {
+        "kind": "points",
+        "heading": "二つの経路（仮の例）",
+        "items": [
+          "3日のあと5日",
+          "6日のあと4日",
+          "工期は何日？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-schedule-management/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c07-q1-ans",
+      "start": 1076.3,
+      "end": 1085.7,
+      "narration": "10日です。3日と5日は合わせて8日、6日と4日は10日。長いほうが工期になり、これがクリティカルパスです。",
+      "caption": "答え 10日",
+      "visual": {
+        "kind": "sheet",
+        "heading": "経路の合計",
+        "sheetTitle": "経路の合計",
+        "rows": [
+          {
+            "label": "3日＋5日",
+            "value": "8日"
+          },
+          {
+            "label": "6日＋4日",
+            "value": "10日（最長）"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-schedule-management/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 1085.7,
+      "end": 1098.2,
+      "narration": "第8章は、安全、品質、環境です。令和6年度から8年度の6回の試験では、特定建設資材の問いが毎回出ています。数字と品目を、続けて確認していきます。",
+      "caption": "第8章 安全・品質・環境",
+      "visual": {
+        "kind": "cover",
+        "heading": "第8章 安全・品質・環境",
+        "items": [
+          "足場・品質・リサイクル",
+          "令和6〜8年度の6回"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-safety-management/article.mdx"
+    },
+    {
+      "sceneId": "c08-floor",
+      "start": 1098.2,
+      "end": 1111.4,
+      "narration": "高さ2メートル以上の足場の作業床は、つり足場を除くと、幅40センチ以上、床材どうしのすき間は3センチ以下です。3センチちょうどは、基準の範囲に入ります。",
+      "caption": "作業床は40以上、すき間3以下",
+      "visual": {
+        "kind": "sheet",
+        "heading": "足場の作業床",
+        "sheetTitle": "足場の作業床",
+        "rows": [
+          {
+            "label": "幅",
+            "value": "40cm以上"
+          },
+          {
+            "label": "床材どうしのすき間",
+            "value": "3cm以下"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-rail",
+      "start": 1111.4,
+      "end": 1124.7,
+      "narration": "床材と建地のすき間は12センチ未満が原則です。手すりは85センチ以上、中さんは35センチ以上50センチ以下です。すき間は未満、高さは以上。向きが違います。",
+      "caption": "建地とのすき間と手すりの高さ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "すき間と手すり",
+        "sheetTitle": "すき間と手すり",
+        "rows": [
+          {
+            "label": "床材と建地",
+            "value": "12cm未満"
+          },
+          {
+            "label": "手すり",
+            "value": "85cm以上"
+          },
+          {
+            "label": "中さん",
+            "value": "35〜50cm"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-cone",
+      "start": 1124.7,
+      "end": 1138.9,
+      "narration": "建設機械が現場の土の上を走れるかどうかが、トラフィカビリティーです。判断にはコーン指数を使います。コンクリートの施工しやすさを指すワーカビリティーとは別の言葉です。",
+      "caption": "走行性はトラフィカビリティー",
+      "visual": {
+        "kind": "compare",
+        "heading": "走行性を表す言葉",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "建設機械の走行性",
+            "ng": "ワーカビリティー",
+            "ok": "トラフィカビリティー"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c08-stop",
+      "start": 1138.9,
+      "end": 1155.2,
+      "narration": "強風や悪天候で危険が予想されるときは、作業を中止します。注意して続ける、は誤りです。大きな衝撃を受けた保護帽は、傷がなくても使いません。危険が予想される場面では、止める側の選択を考えます。",
+      "caption": "危険なら中止。衝撃の保護帽は廃棄",
+      "visual": {
+        "kind": "compare",
+        "heading": "危険が予想されるとき",
+        "ngLabel": "誤り",
+        "okLabel": "正しい",
+        "rows": [
+          {
+            "label": "対応",
+            "ng": "注意して続ける",
+            "ok": "作業を中止する"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r06-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-qreg",
+      "start": 1155.2,
+      "end": 1169.9,
+      "narration": "品質管理です。品質規定方式は、出来上がりの品質を示して工法は施工者に任せます。工法規定方式は、機械の種類や回数を決めます。名前に品質とあるか、工法とあるかで聞き分けます。",
+      "caption": "品質を示すか、やり方を決めるか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "盛土の管理方式",
+        "sheetTitle": "盛土の管理方式",
+        "rows": [
+          {
+            "label": "品質規定方式",
+            "value": "品質を示し工法は任せる"
+          },
+          {
+            "label": "工法規定方式",
+            "value": "機械や回数を決める"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c08-chart",
+      "start": 1169.9,
+      "end": 1183.2,
+      "narration": "ヒストグラムは度数の柱状図で、データの分布を見ます。管理図は、時間の順に点を打ち、工程が安定しているかを見ます。工程表の仲間と混同しないようにしましょう。",
+      "caption": "分布はヒストグラム、安定は管理図",
+      "visual": {
+        "kind": "sheet",
+        "heading": "品質の図",
+        "sheetTitle": "品質の図",
+        "rows": [
+          {
+            "label": "ヒストグラム",
+            "value": "分布"
+          },
+          {
+            "label": "管理図",
+            "value": "工程の安定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c08-ready",
+      "start": 1183.2,
+      "end": 1199.0,
+      "narration": "生コンの品質項目は、強度、スランプ、空気量、塩化物含有量の四つです。塩化物イオン量は、原則1立方メートルあたり0.30キログラム以下です。受け入れるときに確かめる項目として覚えます。",
+      "caption": "生コンの四項目と塩化物0.30",
+      "visual": {
+        "kind": "points",
+        "heading": "生コンの四項目",
+        "items": [
+          "強度・スランプ",
+          "空気量・塩化物含有量",
+          "塩化物イオン0.30kg/m3以下"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-strength",
+      "start": 1199.0,
+      "end": 1210.8,
+      "narration": "強度の判定は二つの条件です。1回の結果は呼び強度の85パーセント以上。3回の平均は、呼び強度以上です。二つとも満たして、初めて合格です。",
+      "caption": "1回は85%、3回平均は呼び強度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "強度の合格条件",
+        "sheetTitle": "強度の合格条件",
+        "rows": [
+          {
+            "label": "1回の結果",
+            "value": "呼び強度の85%以上"
+          },
+          {
+            "label": "3回の平均",
+            "value": "呼び強度以上"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-tol",
+      "start": 1210.8,
+      "end": 1225.4,
+      "narration": "スランプが8から18センチの指定なら、許容差はプラスマイナス2.5センチ。空気量の許容差は、プラスマイナス1.5パーセントです。指定値からのずれとして、聞いてください。",
+      "caption": "許容差は2.5と1.5",
+      "visual": {
+        "kind": "sheet",
+        "heading": "受入れの許容差",
+        "sheetTitle": "受入れの許容差",
+        "rows": [
+          {
+            "label": "スランプ8〜18cm",
+            "value": "±2.5cm"
+          },
+          {
+            "label": "空気量",
+            "value": "±1.5%"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c08-recycle",
+      "start": 1225.4,
+      "end": 1239.4,
+      "narration": "特定建設資材は四つです。コンクリート、コンクリートと鉄の建設資材、木材、アスファルト・コンクリート。建設発生土は含みません。土は入らない。これが定番の確認点です。",
+      "caption": "特定建設資材は4品目",
+      "visual": {
+        "kind": "points",
+        "heading": "特定建設資材の4品目",
+        "items": [
+          "コンクリート",
+          "コンクリートと鉄の建設資材",
+          "木材・アスファルトコンクリート"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c08-env",
+      "start": 1239.4,
+      "end": 1252.2,
+      "narration": "騒音対策は、受ける側よりも、発生源で抑えるのが中心です。作業待ちの機械は、できるだけエンジンを止めます。周りへの影響を、原因の側で減らす考え方です。",
+      "caption": "騒音は発生源で抑える",
+      "visual": {
+        "kind": "points",
+        "heading": "環境への配慮",
+        "items": [
+          "騒音は発生源で抑える",
+          "作業待ちはエンジンを止める"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "sceneId": "c08-q1",
+      "start": 1252.2,
+      "end": 1264.0,
+      "narration": "確認の一問です。建設リサイクル法の特定建設資材に、建設発生土は含まれる。正しいでしょうか。",
+      "caption": "問い。発生土は含まれるか",
+      "visual": {
+        "kind": "points",
+        "heading": "特定建設資材",
+        "items": [
+          "建設発生土は含まれる",
+          "正しい？誤り？"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c08-q1-ans",
+      "start": 1264.0,
+      "end": 1273.9,
+      "narration": "誤りです。含まれません。コンクリート、鉄と合わせたコンクリートの資材、木材、アスファルト・コンクリートの四つです。",
+      "caption": "答え 誤り。四品目に含まない",
+      "visual": {
+        "kind": "points",
+        "heading": "答え 誤り",
+        "items": [
+          "発生土は含まれない",
+          "4品目を数え直す"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "sceneId": "c09-title",
+      "start": 1273.9,
+      "end": 1279.4,
+      "narration": "第9章はまとめです。聞き流した内容を、三つの聞き分けに戻します。",
+      "caption": "第9章 まとめ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第9章 まとめ",
+        "items": [
+          "三つの聞き分けに戻る"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap1",
+      "start": 1279.4,
+      "end": 1295.5,
+      "narration": "名前と目的では、透水試験と透水係数、腹おこしと切ばり、抑制と抑止を対にします。数字と向きでは、路床20と路体30を思い出してください。数字だけを覚えず、何の数字かも一緒に言ってください。",
+      "caption": "目的の対、数字と向き",
+      "visual": {
+        "kind": "points",
+        "heading": "聞き分けの例",
+        "items": [
+          "透水試験と透水係数",
+          "抑制と抑止",
+          "路床20・路体30"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "c09-wrap2",
+      "start": 1295.5,
+      "end": 1311.8,
+      "narration": "誰がするかは、河川の管理者、港長の許可と届出、技術者の職務で確かめます。迷った所は、その章に戻って聞き直してください。一度で全部覚えなくて大丈夫です。繰り返し聞いて、解いて確かめましょう。",
+      "caption": "担当は法規の章で確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "誰がするか",
+        "items": [
+          "河川の管理者",
+          "港長の許可と届出",
+          "技術者の職務"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1311.8,
+      "end": 1326.7,
+      "narration": "次の行動は一つです。過去問を解いて、誤りの理由を声に出してください。令和3年度から8年度の前期と後期を、全選択肢の解説つきでまとめた過去問PDFは、概要欄の先頭にあります。",
+      "caption": "次は過去問で誤りの理由を言う",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "過去問を解いて理由を言う",
+          "過去問PDFは概要欄の先頭"
+        ]
+      },
+      "sourceRef": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    }
+  ]
+}

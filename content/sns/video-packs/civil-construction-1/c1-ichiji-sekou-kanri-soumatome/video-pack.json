@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "packId": "c1-ichiji-sekou-kanri-soumatome",
+  "exam": "civil-construction-1",
+  "title": "1級土木 第一次検定｜施工管理の総まとめ【聞き流し】",
+  "audience": "2027年度に1級土木の一次を受け、現場の移動中や作業の合間に施工管理を耳で覚えたい人",
+  "pain": "施工管理は数値と言い回しが多く、選択肢のどこが誤りなのかを聞き分けられない",
+  "promise": "施工計画・工程・安全・品質・環境の数値と計算を通して聞き、誤りの選択肢を見分けられる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-exam-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/guide-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r01-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r02-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r03-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r04-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r05-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r06-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r07-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/primary-r08-b/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-construction-byproduct-recycle/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-control-chart/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-histogram/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-network-schedule/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-noise-vibration-regulation/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-safety-excavation-shoring/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-safety-scaffolding/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-1/textbook-waste-disposal-manifest/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-1-ichiji-ronten",
+    "campaign": "c1-ichiji-sekou-kanri-soumatome"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 21,
+    "titleCandidates": [
+      "1級土木 第一次検定｜施工管理の総まとめ【聞き流し】",
+      "【聞き流し】1級土木 一次の施工管理｜工期の計算・足場と掘削の数値・管理図",
+      "1級土木 一次 施工管理まとめ｜クリティカルパス・墜落防止・品質・環境"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに 答えの骨組み",
+        "body": "五つの分野の答えを先に言う"
+      },
+      {
+        "at": "0:34",
+        "title": "第1章 問題Bの全体像",
+        "body": "解答数・合格基準と、毎年出たテーマ"
+      },
+      {
+        "at": "1:31",
+        "title": "第2章 施工計画",
+        "body": "事前調査・仮設・機械・原価・施工体制台帳"
+      },
+      {
+        "at": "4:10",
+        "title": "第3章 工程管理の考え方と工程表",
+        "body": "機能・工程表の使い分け・バナナ曲線"
+      },
+      {
+        "at": "6:30",
+        "title": "第4章 ネットワーク工程表の計算",
+        "body": "クリティカルパス・フロートを耳で解く"
+      },
+      {
+        "at": "9:15",
+        "title": "第5章 安全管理 墜落と足場",
+        "body": "高さの基準・作業床・点検と届出"
+      },
+      {
+        "at": "11:49",
+        "title": "第6章 安全管理 掘削・機械・埋設物",
+        "body": "勾配・点検・土止め・クレーン・酸欠"
+      },
+      {
+        "at": "15:02",
+        "title": "第7章 品質管理",
+        "body": "管理図・工程能力・受入れ検査・舗装"
+      },
+      {
+        "at": "18:27",
+        "title": "第8章 環境保全",
+        "body": "騒音振動・濁水・土壌・副産物と廃棄物"
+      },
+      {
+        "at": "20:59",
+        "title": "まとめと次の行動",
+        "body": "過去問を解いて理由を言う"
+      }
+    ],
+    "free": [
+      "問題Bで毎年のように出たテーマ",
+      "施工管理の数値と誤りになる言い回し",
+      "計算の手順と確認の問い"
+    ],
+    "paid": [
+      "出る順の論点ごとの出題年数の全表（出る順 合格ノート）",
+      "全選択肢の解説"
+    ],
+    "beforeScript": [
+      "2027年度の受検の手引で問題数・解答数・合格基準を照合する"
+    ]
+  }
+}

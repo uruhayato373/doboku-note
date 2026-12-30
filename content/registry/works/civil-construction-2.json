@@ -14,6 +14,19 @@
       }
     },
     {
+      "id": "c2-ichiji-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-2/c2-ichiji-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "e611d1c473511673eedd166833f185231136a600cedf588308d310c98a1c37e5"
+      }
+    },
+    {
       "id": "c2-juken-junjo-2027",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-2/c2-juken-junjo-2027",

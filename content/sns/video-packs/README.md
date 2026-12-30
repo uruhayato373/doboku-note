@@ -4,9 +4,9 @@
 > 真実源: 各 `video-pack.json` ＋ コンテンツ台帳 `content/registry/`（YouTube の状態は台帳が正本）。契約: `.claude/knowledge/reference/video-content-policy.md`
 > 管理画面の企画ボード（資格・段階で絞り込める表）: `/content/video`
 
-パック数: **152**（更新: 2026-12-30）
+パック数: **154**（更新: 2026-12-30）
 
-## 1級土木施工管理技士（38）
+## 1級土木施工管理技士（39）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | `c1-ichiji-derujun-tokuten` | 1級土木 第一次検定｜分野ごとの出題数から逆算する、46問の取り方 | 一次の範囲が広すぎて、どこから手をつけ、どこを捨ててよいのかが分からない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-pack` |
 | `c1-ichiji-doko-soumatome` | 1級土木 第一次検定｜土工の総まとめ【聞き流し】 | 土工の範囲が広く、選択肢のどこが誤りになるのかを聞き分けられない | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-ichiji-quiz-houki` | 1級土木 第一次検定｜法規の一問一答20問（聞き流し） | 法規の条文の数字が似ていて、覚えたつもりでも選択肢で迷う | exam-point | 予約 | 台本/構成 | `civil-1-ichiji-ronten` |
+| `c1-ichiji-sekou-kanri-soumatome` | 1級土木 第一次検定｜施工管理の総まとめ【聞き流し】 | 施工管理は数値と言い回しが多く、選択肢のどこが誤りなのかを聞き分けられない | exam-point | 未登録 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-juken-junjo-2027` | 1級土木｜2027 年度の受検の順序 | 2027 年度に1級土木を受けたいが、申込・第一次検定・第二次検定の時期と、それに合わせて何をどの順で準備すればよいか分からない | roadmap | 公開 | 台本/構成 | `civil-1-ichiji-ronten` |
 | `c1-keiken-anzen-kakikata` | 1級土木 経験記述｜安全管理の書き方 | 経験記述で安全管理が出たとき、危険予知活動や安全パトロールしか浮かばず、何を課題にして書けばよいか分からない | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
 | `c1-keiken-hacchusha-yomu` | 1級土木 経験記述｜発注者はどこを読むか | 経験記述を書いたが、一般論になっていないか、工事の書類を読む側にどう読まれるか分からず不安 | howto | 公開 | 台本/構成 | `civil-1-experience-essay` |
@@ -49,11 +50,12 @@
 | `owner-shinro-hikaku` | 公務員土木・建設会社・発注者支援｜仕事の中身で比べる | 給料や会社名だけで比べると、入ってから仕事の中身で迷うのに、3つの働き方の違いが分からない | career | 予約 | 台本/構成 | `site-article` |
 | `owner-zumen-yomikata` | 土木図面の読み方｜若手が最初に覚える見方 | 図面の束を渡されても、どの図から開き、何と何を照らせばよいか分からない | howto | 公開 | 台本/構成 | `site-article` |
 
-## 2級土木施工管理技士（12）
+## 2級土木施工管理技士（13）
 
 | packId | タイトル | 悩み | intent | 段階 | 台本/構成 | 主CTA |
 |---|---|---|---|---|---|---|
 | `anzen-touan-gutaika-kaitei` | 安全管理の答案を具体化する — 総監・元発注者の解説（改訂版） | 安全対策を並べた答案になり、自分の現場の条件とつながらない | howto | 公開 | 台本/構成 | `civil-2-experience-essay` |
+| `c2-ichiji-soumatome` | 2級土木 第一次検定｜総まとめ【聞き流し】 | 第一次検定は分野が広く、試験の前に耳で一周して選択肢の聞き分けを確かめる手段がほしい | exam-point | 未登録 | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `c2-juken-junjo-2027` | 2級土木｜2027 年度の受検の順序 | 2027 年度に2級土木を受けたいが、第一次検定の前期・後期と第二次検定をどう分けて受け、何をどの順で準備すればよいか分からない | roadmap | 予約 | 台本/構成 | `civil-2-takuitsu-pdf` |
 | `c2-niji-gakka-mihon` | 第二次検定の全体像｜経験記述の出題履歴と学科記述の解き方の見本 | 学科記述は分野が広く、何がどの形式で出るのか、どう書けば部分点が取れるのか分からない | exam-point | 公開 | 台本/構成 | `civil-2-niji-marugoto-pack` |
 | `c2-niji-muryo-moshi` | 2級土木 第二次検定｜無料模試（学科記述7問＋経験記述1問） | 2級の二次は何から直せばよいか分からず、用語を見れば分かるのに書くと出てこない | exam-point | 予約 | 台本/構成 | `civil-2-niji-marugoto-pack` |
