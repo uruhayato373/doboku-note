@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "00-cover": {
+      "promptSha256": "e39d3b907e6873e449853d7ac710769c0b522d878c0b21b7c6ed03a69701dd9d",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:00:58.700Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "3bc9f93c3f1d59a8f20883ed51366c2abe7738d7df5de6a5bb9e0142ae1854f9",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/00-cover.3bc9f93c.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "03-suteru": {
+      "promptSha256": "da1e88a636101a246fcc0bfc707f0a61e9da2a2f68aa9cdb16d3bd87eb11f8ff",
+      "attempts": 2,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:08:10.743Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "331451af0331b790b167cac93299fb7baffe13ac6399c59d02a7a98260530bd9",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/03-suteru.331451af.png",
+      "reason": "指定の文字が過不足なく正しく、図の構造と部材の数が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "02-erabu": {
+      "promptSha256": "24d3e8a4f3fa3d0a734f9ca3b98c155bd405fb6d20d756e8bed729a22d04affb",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:01:45.384Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "5f6ffa80fc17358831f96dfb4a19ef6243e86fffa14d2b90a002a4f8593e0737",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/02-erabu.5f6ffa80.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "01-kousei": {
+      "promptSha256": "f9470cdb4e89f5de550305cd71efd89a708cdb16e38e87130d585db10c0840d0",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:01:47.943Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "46e95f9927d8dd87f459dfdfbb874e735ae7eb951cad6ad843d7db012b831eb8",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/01-kousei.46e95f99.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "05-cta": {
+      "promptSha256": "c756d50b10a5d4b6ecebe8f28659be8120642fb07519f10d80ccb44a4861b9ac",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:02:34.219Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "d45dc961e91ac9a5942aff32fbdc08a55928e74975179b78b768a87506dcdcb5",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/05-cta.d45dc961.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "04-junban": {
+      "promptSha256": "b6d025fed74441b876d220c52c1700e2a19057bff699b07cf1f17d3b3c1c92d6",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T11:02:38.154Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "aaa34be6b23b79a2ec2001e1dfb13e9ddd55db9b64e2db30f2b416d8f769a98b",
+      "path": ".tmp/media/sns-figures/instagram--pe-first-stage--keyword-packs--zukai-kiso-5gun--carousel/04-junban.aaa34be6.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-construction",
+      "headline": [
+        "II・III",
+        "同じ知識を",
+        "書き分ける"
+      ],
+      "accentLine": 2,
+      "subtitle": "",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-kakiwake-2-3/work/cover-pop.76b05a0b.png",
+        "sha256": "76b05a0b497eb10057b195b92245252f801d9f62631355a6e60a87544b167db8",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "2a7d295b6a2f5cf6348937e038a5108ec2cf5993fd07b33ebd7bc930d58882ee"
+      }
+    }
+  }
+}

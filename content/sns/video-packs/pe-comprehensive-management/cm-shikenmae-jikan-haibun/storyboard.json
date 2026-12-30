@@ -1,0 +1,574 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 9.3,
+      "narration": "総監の記述式は、210分をどう分けて、設問どうしのつながりをいつ確かめるか。先に答えの骨組みを示します。",
+      "caption": "時間の分け方と整合の確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "試験前の時間配分と整合確認",
+        "items": [
+          "技術士 総合技術監理部門",
+          "記述式 210分"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "answer",
+      "start": 9.3,
+      "end": 21.6,
+      "narration": "練習用の目安は、考える60分、書く135分、見直す15分です。設問どうしの整合は、骨子の後、1枚書くごと、最後の見直しの3回で確かめます。",
+      "caption": "60分・135分・15分と3回の確認",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答えの骨組み",
+        "sheetTitle": "答えの骨組み",
+        "rows": [
+          {
+            "label": "考える",
+            "value": "60分",
+            "state": "done"
+          },
+          {
+            "label": "書く",
+            "value": "135分",
+            "state": "done"
+          },
+          {
+            "label": "見直す",
+            "value": "15分",
+            "state": "done"
+          },
+          {
+            "label": "整合の確認",
+            "value": "骨子の後・1枚ごと・最後",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "premise",
+      "start": 21.6,
+      "end": 38.6,
+      "narration": "当サイトの記事の基本は1枚30分です。この動画は、見直しを残すために1枚27分にした案を使います。公式の指定ではありません。開始時刻や解答枚数は、受ける年度の受験票と要項で確かめてください。",
+      "caption": "配分は練習用の目安",
+      "visual": {
+        "kind": "points",
+        "heading": "先に確かめること",
+        "items": [
+          "見直しを残す1枚27分の案",
+          "公式の指定ではない",
+          "開始時刻と解答枚数",
+          "受験票と要項で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "format",
+      "start": 38.6,
+      "end": 49.3,
+      "narration": "試験の大綱では、必須科目の記述式は3時間30分、つまり210分です。解答用紙は600字で5枚、あわせて3,000字です。",
+      "caption": "210分で600字の用紙5枚",
+      "visual": {
+        "kind": "sheet",
+        "heading": "記述式の条件",
+        "sheetTitle": "記述式の条件",
+        "rows": [
+          {
+            "label": "時間",
+            "value": "3時間30分（210分）",
+            "state": "done"
+          },
+          {
+            "label": "解答用紙",
+            "value": "600字×5枚",
+            "state": "done"
+          },
+          {
+            "label": "合計",
+            "value": "3,000字",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "sum",
+      "start": 49.3,
+      "end": 58.9,
+      "narration": "合計を確かめます。考える60分に、1枚27分を5枚で135分、見直しの15分を足すと、ちょうど210分です。",
+      "caption": "60分と135分と15分で210分",
+      "visual": {
+        "kind": "sheet",
+        "heading": "合計の確かめ",
+        "sheetTitle": "合計の確かめ",
+        "rows": [
+          {
+            "label": "考える",
+            "value": "60分",
+            "state": "done"
+          },
+          {
+            "label": "書く",
+            "value": "27分×5枚＝135分",
+            "state": "done"
+          },
+          {
+            "label": "見直す",
+            "value": "15分",
+            "state": "done"
+          },
+          {
+            "label": "合計",
+            "value": "210分",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "think",
+      "start": 58.9,
+      "end": 70.3,
+      "narration": "考える60分の中身は4つです。問題文と指定条件の確認に10分、前文の整理に25分、骨子の設計に20分、セルフチェックに5分です。",
+      "caption": "考える60分の内訳",
+      "visual": {
+        "kind": "sheet",
+        "heading": "考える60分",
+        "sheetTitle": "考える60分",
+        "rows": [
+          {
+            "label": "問題文と指定条件の確認",
+            "value": "10分",
+            "state": "done"
+          },
+          {
+            "label": "前文の整理",
+            "value": "25分",
+            "state": "done"
+          },
+          {
+            "label": "骨子の設計",
+            "value": "20分",
+            "state": "done"
+          },
+          {
+            "label": "セルフチェック",
+            "value": "5分",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "clock",
+      "start": 70.3,
+      "end": 83.3,
+      "narration": "13時30分に始まると想定した例では、14時30分まで考え、16時45分まで書き、17時まで見直します。当日は、指定された開始時刻に置き換えます。",
+      "caption": "13時30分開始と想定した例",
+      "visual": {
+        "kind": "sheet",
+        "heading": "時計の例（13時30分開始の想定）",
+        "sheetTitle": "時計の例（13時30分開始の想定）",
+        "rows": [
+          {
+            "label": "考える",
+            "value": "13:30〜14:30",
+            "state": "done"
+          },
+          {
+            "label": "書く",
+            "value": "14:30〜16:45",
+            "state": "done"
+          },
+          {
+            "label": "見直す",
+            "value": "16:45〜17:00",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "pace",
+      "start": 83.3,
+      "end": 93.3,
+      "narration": "1枚600字を27分で書くと、1分あたり約22字です。書きながら考えるより、骨子に沿って書き進める練習をします。",
+      "caption": "1分あたり約22字",
+      "visual": {
+        "kind": "points",
+        "heading": "1枚の書き方",
+        "items": [
+          "1枚600字を27分",
+          "1分あたり約22字",
+          "骨子に沿って書き進める"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "list",
+      "start": 93.3,
+      "end": 102.8,
+      "narration": "整合の土台は、指定の一覧です。問題文の、記せ、ただし、なお、という指定を拾い、余白に条件の一覧を作ります。",
+      "caption": "指定を拾って余白に一覧",
+      "visual": {
+        "kind": "points",
+        "heading": "指定の一覧を作る",
+        "items": [
+          "「記せ」",
+          "「ただし」「なお」",
+          "余白に条件の一覧"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "sheets",
+      "start": 102.8,
+      "end": 113.7,
+      "narration": "枚数の指定も一覧に入れます。令和6年度から8年度は、設問1が1枚以内、設問2と設問3は2つを1枚ずつ、あわせて5枚でした。",
+      "caption": "直近3年の枚数の割り振り",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和6〜8年度の指定",
+        "sheetTitle": "令和6〜8年度の指定",
+        "rows": [
+          {
+            "label": "設問1",
+            "value": "1枚以内",
+            "state": "done"
+          },
+          {
+            "label": "設問2",
+            "value": "1枚以内×2",
+            "state": "done"
+          },
+          {
+            "label": "設問3",
+            "value": "1枚以内×2",
+            "state": "done"
+          },
+          {
+            "label": "合計",
+            "value": "5枚",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r08-secondary/article.mdx"
+    },
+    {
+      "sceneId": "sheets-next",
+      "start": 113.7,
+      "end": 123,
+      "narration": "令和9年度が同じ割り振りとは限りません。当日の問題文の指定を読み、答案用紙を替える指示があれば従います。",
+      "caption": "当日の指定に従う",
+      "visual": {
+        "kind": "points",
+        "heading": "当日は問題文が優先",
+        "items": [
+          "令和9年度は同じと限らない",
+          "問題文の指定を読む",
+          "用紙を替える指示に従う"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r07-secondary/article.mdx"
+    },
+    {
+      "sceneId": "check1",
+      "start": 123,
+      "end": 133.2,
+      "narration": "1回目の確認は、骨子の後の5分です。見るのは3つ。5つの管理の網羅、管理どうしのトレードオフ、論文全体の流れです。",
+      "caption": "1回目は骨子の後の5分",
+      "visual": {
+        "kind": "points",
+        "heading": "1回目 骨子の後の5分",
+        "items": [
+          "5つの管理の網羅",
+          "管理どうしのトレードオフ",
+          "論文全体の流れ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "check1-link",
+      "start": 133.2,
+      "end": 152.4,
+      "narration": "流れは、設問をまたぐ線で見ます。設問1で置いた条件を、設問2の施策が使っているか。設問3は、問題文が指定する範囲に答えているか。自分の事業を問うなら設問2の結果とつなぎ、国の施策を問うなら事業の枠を超えて書きます。",
+      "caption": "条件と施策をつなぎ、設問3は範囲を確認",
+      "visual": {
+        "kind": "points",
+        "heading": "設問をまたぐ線",
+        "items": [
+          "設問1で置いた条件",
+          "設問2の施策が使う",
+          "設問3は問題文の範囲で書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "check2",
+      "start": 152.4,
+      "end": 163.5,
+      "narration": "2回目は、1枚書き終えるごとの約1分です。27分の中で、直前の論理を読み返し、指定の一覧に戻って、答え忘れがないかを見ます。",
+      "caption": "2回目は1枚ごとの約1分",
+      "visual": {
+        "kind": "points",
+        "heading": "2回目 1枚ごとの約1分",
+        "items": [
+          "直前の論理を読み返す",
+          "指定の一覧に戻る",
+          "答え忘れを見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "check3",
+      "start": 163.5,
+      "end": 173.9,
+      "narration": "3回目は、最後の15分です。指定の一覧、指定の枚数と数、そして設問1の条件の語が後ろの設問とずれていないかを見ます。",
+      "caption": "3回目は最後の15分",
+      "visual": {
+        "kind": "points",
+        "heading": "3回目 最後の15分",
+        "items": [
+          "指定の一覧",
+          "指定の枚数と数",
+          "設問1の条件の語とのずれ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "example",
+      "start": 173.9,
+      "end": 186.4,
+      "narration": "仮の例です。設問1で、担当は自治体の道路の維持、制約は人手不足と置いたとします。設問2の施策が、増員を前提にしていたら、条件とずれています。",
+      "caption": "仮の例 人手不足と増員",
+      "visual": {
+        "kind": "sheet",
+        "heading": "仮の例",
+        "sheetTitle": "仮の例",
+        "rows": [
+          {
+            "label": "担当",
+            "value": "自治体の道路の維持",
+            "state": "done"
+          },
+          {
+            "label": "制約",
+            "value": "人手不足",
+            "state": "done"
+          },
+          {
+            "label": "施策の前提",
+            "value": "増員",
+            "state": "done"
+          },
+          {
+            "label": "判定",
+            "value": "条件とずれている",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "example-fix",
+      "start": 186.4,
+      "end": 197.8,
+      "narration": "直すなら、点検の記録の集め方を変えて、今の人数で回す施策にします。そのうえで設問3は、問題文が指定する範囲を読み直して書きます。",
+      "caption": "今の人数で回る施策に直す",
+      "visual": {
+        "kind": "points",
+        "heading": "直し方の例",
+        "items": [
+          "点検の記録の集め方を変える",
+          "今の人数で回す",
+          "設問3は指定の範囲で書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "check-q1",
+      "start": 197.8,
+      "end": 213,
+      "narration": "ここで1問です。通し練習で、時間が足りないと分かりました。配分を直すとき、考える60分を先に削ってよいでしょうか。",
+      "caption": "問い 考える時間を削るか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "時間が足りないと分かった",
+          "考える60分を先に削る？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "check-a1",
+      "start": 213,
+      "end": 227.2,
+      "narration": "当サイトのおすすめは、削らないことです。考える時間を削って設問1の条件があいまいになると、後ろの整合が崩れやすいので、考える時間を削るのは最後の手段にします。",
+      "caption": "考える時間は最後の手段",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "削るのは最後の手段",
+          "設問1の条件があいまいになる",
+          "後ろの整合が崩れやすい"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "short",
+      "start": 227.2,
+      "end": 238.8,
+      "narration": "本番で書き切れないときは、空白で終えず、最後の段落を、今後の課題を示す一文で結びます。指定された項目を落とさないことを先に見ます。",
+      "caption": "空白で終えず一文で結ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "書き切れないとき",
+        "items": [
+          "空白で終えない",
+          "今後の課題の一文で結ぶ",
+          "指定の項目を落とさない"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "rehearsal",
+      "start": 238.8,
+      "end": 250.2,
+      "narration": "試験前には、210分を通して手で書く練習をしてください。考える60分、書く135分、見直す15分の、どこで遅れたかを記録します。",
+      "caption": "210分を通して手で書く",
+      "visual": {
+        "kind": "points",
+        "heading": "試験前の練習",
+        "items": [
+          "210分を通して手で書く",
+          "考える・書く・見直す",
+          "どこで遅れたかを記録"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "sceneId": "week",
+      "start": 250.2,
+      "end": 260.7,
+      "narration": "試験前の1週間は、新しい論点に手を広げず、学んだ範囲を確かめます。受験票と要項で、開始時刻、持ち物、会場を確かめます。",
+      "caption": "直前は確認に絞る",
+      "visual": {
+        "kind": "points",
+        "heading": "試験前の1週間",
+        "items": [
+          "新しい論点に手を広げない",
+          "学んだ範囲を確かめる",
+          "開始時刻・持ち物・会場",
+          "受験票と要項で確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/exam-passing-strategy/article.mdx"
+    },
+    {
+      "sceneId": "recap",
+      "start": 260.7,
+      "end": 272.7,
+      "narration": "まとめます。練習用の目安は60分、135分、15分。整合の確認は、骨子の後、1枚ごと、最後の3回です。指定は、当日の問題文が優先です。",
+      "caption": "配分と3回の確認のまとめ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "まとめ",
+        "sheetTitle": "まとめ",
+        "rows": [
+          {
+            "label": "配分",
+            "value": "60分・135分・15分",
+            "state": "done"
+          },
+          {
+            "label": "整合の確認",
+            "value": "骨子の後・1枚ごと・最後",
+            "state": "done"
+          },
+          {
+            "label": "指定",
+            "value": "当日の問題文が優先",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 272.7,
+      "end": 285,
+      "narration": "立場別の模範論文で答案のつながりを確かめたい方は、概要欄の有料の教材、総監記述式の完全パックをご覧ください。ご視聴ありがとうございました。",
+      "caption": "概要欄の記述式 完全パックへ",
+      "visual": {
+        "kind": "points",
+        "heading": "概要欄の教材案内",
+        "items": [
+          "立場別の模範論文",
+          "総監記述式の完全パック",
+          "有料の教材"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
+}

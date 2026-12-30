@@ -1,0 +1,1331 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 9,
+      "narration": "必須科目Ⅰの8年分、全16問を並べると、変わらない問い方と、年度で変わる条件が分かれて見えます。",
+      "caption": "全16問を並べると見えること",
+      "visual": {
+        "kind": "cover",
+        "heading": "必須Ⅰ 全16問を並べる",
+        "items": [
+          "技術士 建設部門",
+          "令和元〜8年度"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "pain",
+      "start": 9,
+      "end": 23.8,
+      "narration": "必須科目Ⅰの準備で、何が問われてきたのかを一度も一望しないまま、手元の年度だけを読んでいないでしょうか。全体が見えないと、準備するテーマを決める根拠が持てません。",
+      "caption": "全体が見えないとテーマを決めにくい",
+      "visual": {
+        "kind": "points",
+        "heading": "こんな状態ではありませんか",
+        "items": [
+          "年度ごとにしか読んでいない",
+          "全体の並びが分からない",
+          "テーマを決められない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "premise",
+      "start": 23.8,
+      "end": 40.4,
+      "narration": "よくある思い込みが一つあります。テーマの名前を集めれば準備になる、という考えです。実際の設問には、対象や条件、小問ごとの聞き方が書かれています。名前だけ並べると、そこが抜け落ちます。",
+      "caption": "テーマ名だけでは条件が抜ける",
+      "visual": {
+        "kind": "compare",
+        "heading": "読み方の違い",
+        "ngLabel": "名前だけ集める",
+        "okLabel": "問いまで並べる",
+        "rows": [
+          {
+            "ng": "テーマの名称",
+            "ok": "対象と条件"
+          },
+          {
+            "ng": "分野の知識",
+            "ok": "小問の聞き方"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "promise",
+      "start": 40.4,
+      "end": 56.8,
+      "narration": "この動画では、8年分の問題を一覧にしたうえで、問われ方の変わらない所と、変わった所を順に示します。最後に、問いで確かめます。過去の問いを並べる内容で、次の年度の見通しは話しません。",
+      "caption": "変わらない所と変わった所を示す",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の流れ",
+        "items": [
+          "16問の一覧",
+          "変わらない問い方",
+          "変わった条件",
+          "通しの確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "form-title",
+      "start": 56.8,
+      "end": 59.8,
+      "narration": "まず、問題の形を確かめます。",
+      "caption": "問題の形を確かめる",
+      "visual": {
+        "kind": "cover",
+        "heading": "問題の形",
+        "items": [
+          "2問から1問を選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "form-basic",
+      "start": 59.8,
+      "end": 75,
+      "narration": "必須科目Ⅰは、毎年、Ⅰ-1とⅠ-2の2問が出ます。このうち1問を選び、答案用紙にまとめて解答します。建設部門全般から出る問題です。8年分で、合わせて16問になります。",
+      "caption": "2問から1問を選ぶ。8年で16問",
+      "visual": {
+        "kind": "sheet",
+        "heading": "8年分の問題の数",
+        "sheetTitle": "8年分の問題の数",
+        "rows": [
+          {
+            "label": "毎年度",
+            "value": "2問（Ⅰ-1とⅠ-2）"
+          },
+          {
+            "label": "解答",
+            "value": "1問を選ぶ"
+          },
+          {
+            "label": "8年分",
+            "value": "16問",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "form-sheets",
+      "start": 75,
+      "end": 94.4,
+      "narration": "答案用紙の書き方は、令和元年度が3枚以内でした。令和2年度から8年度は、3枚を用いてまとめよ、という指定です。同じ3枚でも、言い回しは途中で変わっています。受ける年度の指定は、公式の案内と問題文で確かめてください。",
+      "caption": "元年度は3枚以内、2年度からは3枚を用いて",
+      "visual": {
+        "kind": "compare",
+        "heading": "枚数の指定",
+        "ngLabel": "令和元年度",
+        "okLabel": "令和2〜8年度",
+        "rows": [
+          {
+            "ng": "3枚以内",
+            "ok": "3枚を用いて"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r01-required/article.mdx"
+    },
+    {
+      "sceneId": "form-four",
+      "start": 94.4,
+      "end": 113,
+      "narration": "どの問題も、小問は4つです。1つ目で課題を抽出し、2つ目で解決策を示します。3つ目は解決策の先に起きることを問い、4つ目は業務として行うときの要件を問います。この骨組みを先に頭に入れて、一覧を見てください。",
+      "caption": "小問は4つ。課題・解決策・その先・要件",
+      "visual": {
+        "kind": "sheet",
+        "heading": "小問の骨組み",
+        "sheetTitle": "小問の骨組み",
+        "rows": [
+          {
+            "label": "(1)",
+            "value": "課題を抽出する"
+          },
+          {
+            "label": "(2)",
+            "value": "解決策を示す"
+          },
+          {
+            "label": "(3)",
+            "value": "解決策の先を考える"
+          },
+          {
+            "label": "(4)",
+            "value": "要件を述べる"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "list-title",
+      "start": 113,
+      "end": 121.5,
+      "narration": "ここから、16問を一覧にします。題は、問題文の主題を短くまとめたもので、こちらの要約です。",
+      "caption": "16問の主題を一覧にする",
+      "visual": {
+        "kind": "cover",
+        "heading": "16問の一覧",
+        "items": [
+          "主題は問題文の要約"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "list-a",
+      "start": 121.5,
+      "end": 138.1,
+      "narration": "前半の4年分です。令和元年度は、生産性の向上と国土強靱化。2年度は、中小建設業の担い手と、インフラの老朽化。3年度は、循環型社会と風水害。4年度は、DXとカーボンニュートラルでした。",
+      "caption": "前半4年分の主題",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和元〜4年度（Ⅰ-1／Ⅰ-2）",
+        "sheetTitle": "令和元〜4年度（Ⅰ-1／Ⅰ-2）",
+        "rows": [
+          {
+            "label": "元年度",
+            "value": "生産性向上／国土強靱化"
+          },
+          {
+            "label": "2年度",
+            "value": "担い手確保／老朽化"
+          },
+          {
+            "label": "3年度",
+            "value": "循環型社会／風水害"
+          },
+          {
+            "label": "4年度",
+            "value": "DX／脱炭素"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r04-required/article.mdx"
+    },
+    {
+      "sceneId": "list-b",
+      "start": 138.1,
+      "end": 157.5,
+      "narration": "後半の4年分です。5年度は、巨大地震と、メンテナンスの第2フェーズ。6年度は、地域づくりと、災害後の復旧復興。7年度は、持続可能な建設業と、経済成長の社会資本整備。8年度は、新技術・DXと、グリーンインフラでした。",
+      "caption": "後半4年分の主題",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和5〜8年度（Ⅰ-1／Ⅰ-2）",
+        "sheetTitle": "令和5〜8年度（Ⅰ-1／Ⅰ-2）",
+        "rows": [
+          {
+            "label": "5年度",
+            "value": "巨大地震／メンテ第2期"
+          },
+          {
+            "label": "6年度",
+            "value": "地域づくり／復旧復興"
+          },
+          {
+            "label": "7年度",
+            "value": "建設業／経済成長"
+          },
+          {
+            "label": "8年度",
+            "value": "新技術・DX／グリーンインフラ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "list-note",
+      "start": 157.5,
+      "end": 172.4,
+      "narration": "一覧の上だけを見ると、毎年ばらばらのテーマに見えます。しかし、問題文まで読むと、毎年の条件の付き方に共通点と違いがあります。次の章で、年度順に1問ずつ見ていきます。",
+      "caption": "一覧の次は、問題文の条件を読む",
+      "visual": {
+        "kind": "points",
+        "heading": "次に見ること",
+        "items": [
+          "主題の中身",
+          "問いに付いた条件",
+          "小問(3)の聞き方"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "y-title",
+      "start": 172.4,
+      "end": 177.2,
+      "narration": "年度順に、主題と、問いに付いた条件を確かめます。",
+      "caption": "年度順に条件を確かめる",
+      "visual": {
+        "kind": "cover",
+        "heading": "年度ごとの16問",
+        "items": [
+          "主題と条件"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "r01-1",
+      "start": 177.2,
+      "end": 191.7,
+      "narration": "令和元年度です。Ⅰ-1は、働き手の減少が続く中で、建設分野の生産性を向上させる問題です。小問の1は、多面的な観点から課題を抽出し、分析せよ、という指定でした。",
+      "caption": "令和元年度 Ⅰ-1　生産性向上",
+      "visual": {
+        "kind": "points",
+        "heading": "令和元年度 Ⅰ-1",
+        "items": [
+          "生産性向上",
+          "働き手の減少",
+          "課題の抽出と分析"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r01-required/article.mdx"
+    },
+    {
+      "sceneId": "r01-2",
+      "start": 191.7,
+      "end": 208.6,
+      "narration": "Ⅰ-2は、大規模な自然災害に対して、国土強靱化を進める問題です。小問の1には、ハード整備の想定を超える災害という前提が置かれました。施設を造るだけでは守れない場面を含めて考える問いです。",
+      "caption": "令和元年度 Ⅰ-2　国土強靱化",
+      "visual": {
+        "kind": "points",
+        "heading": "令和元年度 Ⅰ-2",
+        "items": [
+          "国土強靱化",
+          "想定を超える災害",
+          "安全・安心な地域"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r01-required/article.mdx"
+    },
+    {
+      "sceneId": "r02-1",
+      "start": 208.6,
+      "end": 225.5,
+      "narration": "令和2年度です。Ⅰ-1は、地域の中小建設業が担い手を確保していく問題です。対象は建設業の全体ではなく、地域の中小建設業に絞られています。背景には、総人口の減少と将来の推計が示されました。",
+      "caption": "令和2年度 Ⅰ-1　担い手確保",
+      "visual": {
+        "kind": "points",
+        "heading": "令和2年度 Ⅰ-1",
+        "items": [
+          "担い手確保",
+          "地域の中小建設業",
+          "地域の守り手"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r02-required/article.mdx"
+    },
+    {
+      "sceneId": "r02-2",
+      "start": 225.5,
+      "end": 242.1,
+      "narration": "Ⅰ-2は、社会インフラの戦略的なメンテナンスです。建設後50年以上の施設の割合が、今後加速度的に高くなる見込みが示されました。社会や経済の情勢が変化している点も、前提になっています。",
+      "caption": "令和2年度 Ⅰ-2　老朽化対策",
+      "visual": {
+        "kind": "points",
+        "heading": "令和2年度 Ⅰ-2",
+        "items": [
+          "老朽化対策",
+          "戦略的メンテナンス",
+          "情勢の変化が前提"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r02-required/article.mdx"
+    },
+    {
+      "sceneId": "r03-1",
+      "start": 242.1,
+      "end": 257.4,
+      "narration": "令和3年度です。Ⅰ-1は、循環型社会の構築です。問いは、建設分野の廃棄物に関する問題に絞られています。環境という大きな言葉から答案を始めると、この限定を落としがちです。",
+      "caption": "令和3年度 Ⅰ-1　循環型社会",
+      "visual": {
+        "kind": "points",
+        "heading": "令和3年度 Ⅰ-1",
+        "items": [
+          "循環型社会",
+          "廃棄物の問題に限定",
+          "インフラの生涯全体"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "sceneId": "r03-2",
+      "start": 257.4,
+      "end": 272.3,
+      "narration": "Ⅰ-2は、激甚化・頻発化する風水害への対策です。地震ではなく、降雨、強風、高潮や波浪による被害が対象です。新たな取組を加えた幅広い対策、という指定も付いています。",
+      "caption": "令和3年度 Ⅰ-2　風水害対策",
+      "visual": {
+        "kind": "points",
+        "heading": "令和3年度 Ⅰ-2",
+        "items": [
+          "風水害対策",
+          "地震ではなく風水害",
+          "新たな取組を加える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "sceneId": "r04-1",
+      "start": 272.3,
+      "end": 291.1,
+      "narration": "令和4年度です。Ⅰ-1は、デジタル・トランスフォーメーション、DXの推進です。社会資本の効率的な整備、維持管理、利活用に向けた取組が問われました。機器の導入だけでなく、業務や組織の変革として説明されています。",
+      "caption": "令和4年度 Ⅰ-1　DX推進",
+      "visual": {
+        "kind": "points",
+        "heading": "令和4年度 Ⅰ-1",
+        "items": [
+          "DX推進",
+          "整備・維持・利活用",
+          "業務や組織の変革"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r04-required/article.mdx"
+    },
+    {
+      "sceneId": "r04-2",
+      "start": 291.1,
+      "end": 306.3,
+      "narration": "Ⅰ-2は、カーボンニュートラルに向けた取組です。対象は建設分野で、二酸化炭素の排出量の削減と、吸収量の増加の両方が書かれています。削減だけで終えると、片方が抜けます。",
+      "caption": "令和4年度 Ⅰ-2　脱炭素",
+      "visual": {
+        "kind": "points",
+        "heading": "令和4年度 Ⅰ-2",
+        "items": [
+          "脱炭素",
+          "排出量の削減",
+          "吸収量の増加"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r04-required/article.mdx"
+    },
+    {
+      "sceneId": "r05-1",
+      "start": 306.3,
+      "end": 324.2,
+      "narration": "令和5年度です。Ⅰ-1は、巨大地震に屈しない強靭な社会の構築です。関東大震災から100年という背景があります。建築物、社会資本の整備事業、都市の防災対策が対象で、技術者や資金の制約にも触れています。",
+      "caption": "令和5年度 Ⅰ-1　巨大地震対策",
+      "visual": {
+        "kind": "points",
+        "heading": "令和5年度 Ⅰ-1",
+        "items": [
+          "巨大地震対策",
+          "建物・社会資本・都市",
+          "担い手と資金の制約"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r05-required/article.mdx"
+    },
+    {
+      "sceneId": "r05-2",
+      "start": 324.2,
+      "end": 340.6,
+      "narration": "Ⅰ-2は、社会資本のメンテナンスです。これまで10年の取組を踏まえて、第2フェーズとして位置づける、という条件です。老朽化の説明だけではなく、10年の次に何をするかを問われました。",
+      "caption": "令和5年度 Ⅰ-2　メンテ第2フェーズ",
+      "visual": {
+        "kind": "points",
+        "heading": "令和5年度 Ⅰ-2",
+        "items": [
+          "メンテ第2フェーズ",
+          "10年の取組を踏まえる",
+          "予防保全の観点"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r05-required/article.mdx"
+    },
+    {
+      "sceneId": "r06-1",
+      "start": 340.6,
+      "end": 360,
+      "narration": "令和6年度です。Ⅰ-1は、第三次国土形成計画を背景にした、持続可能で暮らしやすい地域社会の実現です。問われたのは、全国や地域のネットワークを強化する社会資本整備で、投入できる人員と予算に限りがあることが前提でした。",
+      "caption": "令和6年度 Ⅰ-1　地域づくり",
+      "visual": {
+        "kind": "points",
+        "heading": "令和6年度 Ⅰ-1",
+        "items": [
+          "地域づくり",
+          "ネットワークの強化",
+          "人員と予算の限り"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "r06-2",
+      "start": 360,
+      "end": 376.4,
+      "narration": "Ⅰ-2は、能登半島地震などを背景にした大規模災害です。問いの中心は、発災後の復旧と復興を、DXを使って迅速かつ効率的に進めることです。ここでも、人員と予算の限りが前提になりました。",
+      "caption": "令和6年度 Ⅰ-2　復旧・復興とDX",
+      "visual": {
+        "kind": "points",
+        "heading": "令和6年度 Ⅰ-2",
+        "items": [
+          "復旧・復興とDX",
+          "発災後が中心",
+          "人員と予算の限り"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "r07-1",
+      "start": 376.4,
+      "end": 394.5,
+      "narration": "令和7年度です。Ⅰ-1は、持続可能な建設業です。担い手3法の改正が背景で、就業者の減少や高齢化、時間外労働の規制にも触れています。技術課題には、構造上、制度上、管理上などの課題も含むと注記されました。",
+      "caption": "令和7年度 Ⅰ-1　持続可能な建設業",
+      "visual": {
+        "kind": "points",
+        "heading": "令和7年度 Ⅰ-1",
+        "items": [
+          "持続可能な建設業",
+          "担い手3法の改正",
+          "制度の課題も含む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "sceneId": "r07-2",
+      "start": 394.5,
+      "end": 411.4,
+      "narration": "Ⅰ-2は、第5次社会資本整備重点計画を背景に、経済成長の実現を目的とする社会資本整備を問いました。国際競争力の強化や地域産業の振興が軸です。こちらも、制度上の課題を含むと注記されました。",
+      "caption": "令和7年度 Ⅰ-2　経済成長の基盤",
+      "visual": {
+        "kind": "points",
+        "heading": "令和7年度 Ⅰ-2",
+        "items": [
+          "経済成長の基盤",
+          "国際競争力と地域産業",
+          "制度の課題も含む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "sceneId": "r08-1",
+      "start": 411.4,
+      "end": 427,
+      "narration": "令和8年度です。Ⅰ-1は、新技術・DXの活用による、インフラの価値向上です。第6次社会資本整備重点計画が背景で、観点はインフラの価値に関するもの、という指定が付きました。",
+      "caption": "令和8年度 Ⅰ-1　新技術・DX",
+      "visual": {
+        "kind": "points",
+        "heading": "令和8年度 Ⅰ-1",
+        "items": [
+          "新技術・DX",
+          "インフラの価値向上",
+          "観点を指定"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "r08-2",
+      "start": 427,
+      "end": 441.6,
+      "narration": "Ⅰ-2は、グリーンインフラを活かす社会づくりです。グリーンインフラ推進戦略2030を踏まえ、人と自然が共生する社会づくりに関する観点を挙げるよう指定されました。",
+      "caption": "令和8年度 Ⅰ-2　グリーンインフラ",
+      "visual": {
+        "kind": "points",
+        "heading": "令和8年度 Ⅰ-2",
+        "items": [
+          "グリーンインフラ",
+          "推進戦略2030を踏まえる",
+          "観点を指定"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "g-title",
+      "start": 441.6,
+      "end": 452,
+      "narration": "16問が出そろいました。主題を、似たもの同士の群に分けます。分け方はこの動画の整理で、公式の区分ではありません。",
+      "caption": "主題を群に分ける（この動画の整理）",
+      "visual": {
+        "kind": "cover",
+        "heading": "主題の群",
+        "items": [
+          "この動画の整理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "g-q",
+      "start": 452,
+      "end": 467.3,
+      "narration": "ここで問いです。16問のうち、いちばん問題の数が多い群は何でしょうか。災害、環境、担い手、維持管理の中から考えてください。",
+      "caption": "いちばん多い群はどれ",
+      "visual": {
+        "kind": "points",
+        "heading": "問い：多い群は",
+        "items": [
+          "災害",
+          "環境",
+          "担い手と生産性",
+          "維持管理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "g-a",
+      "start": 467.3,
+      "end": 483.4,
+      "narration": "答えは災害で、4問です。元年度の国土強靱化、3年度の風水害、5年度の巨大地震、6年度の復旧復興です。ただし中身は、想定を超える災害、風水害、地震、発災後の対応と、毎回違います。",
+      "caption": "災害が4問。ただし中身は毎回違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "災害の4問",
+        "sheetTitle": "災害の4問",
+        "rows": [
+          {
+            "label": "元年度",
+            "value": "国土強靱化"
+          },
+          {
+            "label": "3年度",
+            "value": "風水害"
+          },
+          {
+            "label": "5年度",
+            "value": "巨大地震"
+          },
+          {
+            "label": "6年度",
+            "value": "復旧・復興"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "g-b",
+      "start": 483.4,
+      "end": 501.1,
+      "narration": "次に多いのは、3問の群が2つです。担い手と生産性は、元年度、2年度、7年度。環境は、3年度の循環型社会、4年度の脱炭素、8年度のグリーンインフラです。環境という同じ群でも、問いの対象は別々でした。",
+      "caption": "担い手と環境がそれぞれ3問",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3問ずつの群",
+        "sheetTitle": "3問ずつの群",
+        "rows": [
+          {
+            "label": "担い手・生産性",
+            "value": "元・2・7年度"
+          },
+          {
+            "label": "環境",
+            "value": "3・4・8年度"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "g-c",
+      "start": 501.1,
+      "end": 518.4,
+      "narration": "残りは2問ずつです。維持管理は2年度と5年度。DXと新技術は4年度と8年度。国土や経済の社会資本整備は、6年度と7年度です。6年度の復旧復興もDXを使う問いですが、ここでは災害に数えました。",
+      "caption": "維持管理・DX・国土と経済が各2問",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2問ずつの群",
+        "sheetTitle": "2問ずつの群",
+        "rows": [
+          {
+            "label": "維持管理",
+            "value": "2・5年度"
+          },
+          {
+            "label": "DX・新技術",
+            "value": "4・8年度"
+          },
+          {
+            "label": "国土・経済",
+            "value": "6・7年度"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "g-read",
+      "start": 518.4,
+      "end": 533.9,
+      "narration": "群の数は、過去に出た回数を数えたものです。多い群だから次も出る、という意味ではありません。数の少ない群も含めて、どの知識をどの問いにつなぐかを整理する材料にしてください。",
+      "caption": "回数は過去の記録として使う",
+      "visual": {
+        "kind": "points",
+        "heading": "数の使い方",
+        "items": [
+          "過去の記録として読む",
+          "少ない群も外さない",
+          "知識をつなぐ材料"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "k-title",
+      "start": 533.9,
+      "end": 540.1,
+      "narration": "ここから、問い方の話です。まず、8年間変わらなかった所を見ます。",
+      "caption": "8年間変わらない所",
+      "visual": {
+        "kind": "cover",
+        "heading": "変わらない所",
+        "items": [
+          "16問に共通"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "k-one",
+      "start": 540.1,
+      "end": 556.7,
+      "narration": "1つ目は、小問の1の入口です。16問すべてで、技術者としての立場で、多面的な観点から課題を抽出する問い方になっています。自分の立場と、複数の観点。この2つは、どの主題でも外せません。",
+      "caption": "技術者の立場で多面的な観点から課題を抽出",
+      "visual": {
+        "kind": "points",
+        "heading": "小問(1)の共通点",
+        "items": [
+          "技術者としての立場",
+          "多面的な観点",
+          "課題の抽出"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "k-two",
+      "start": 556.7,
+      "end": 573.1,
+      "narration": "2つ目は、小問の2です。抽出した課題の中から、最も重要と考える課題を1つ挙げ、複数の解決策を示します。16問とも同じです。解決策を1つだけ書くと、問いに応えていないことになります。",
+      "caption": "重要な課題を1つ、解決策は複数",
+      "visual": {
+        "kind": "points",
+        "heading": "小問(2)の共通点",
+        "items": [
+          "最も重要な課題を1つ",
+          "解決策は複数",
+          "16問で共通"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "k-four",
+      "start": 573.1,
+      "end": 590.9,
+      "narration": "3つ目は、小問の4です。業務として遂行するときの要件を、技術者としての倫理と、社会の持続可能性の観点から述べます。言い回しに小さな違いはありますが、倫理と持続性の2つは16問すべてに入っています。",
+      "caption": "倫理と持続性は16問すべて",
+      "visual": {
+        "kind": "points",
+        "heading": "小問(4)の共通点",
+        "items": [
+          "技術者倫理",
+          "社会の持続性",
+          "業務の要件"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "k-use",
+      "start": 590.9,
+      "end": 608.2,
+      "narration": "この3つは、テーマが何であっても使う土台です。準備では、主題の知識を集める前に、この土台に自分の言葉を用意しておくと、どの群でも使い回せます。ただし、問いの主題に合わせた書き直しは必要です。",
+      "caption": "土台はどの群でも使う。主題には合わせる",
+      "visual": {
+        "kind": "points",
+        "heading": "土台の準備",
+        "items": [
+          "多面的な観点の例",
+          "解決策を複数出す練習",
+          "倫理と持続性の言葉"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c-title",
+      "start": 608.2,
+      "end": 615.1,
+      "narration": "次に、変わった所です。観点の書き方、条件の付け方、小問の3の順に見ます。",
+      "caption": "問い方の変わった所",
+      "visual": {
+        "kind": "cover",
+        "heading": "変わった所",
+        "items": [
+          "3つの点"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "c-three",
+      "start": 615.1,
+      "end": 632.9,
+      "narration": "1つ目は、課題の数です。元年度と2年度は、数の指定がありませんでした。3年度からは、3つの課題を抽出する指定になっています。6年分で続いているので、3つを別々の観点で出せるように練習しておきます。",
+      "caption": "3年度から課題は3つの指定",
+      "visual": {
+        "kind": "compare",
+        "heading": "課題の数",
+        "ngLabel": "令和元・2年度",
+        "okLabel": "令和3〜8年度",
+        "rows": [
+          {
+            "ng": "数の指定なし",
+            "ok": "3つを指定"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "sceneId": "c-meta",
+      "start": 632.9,
+      "end": 651.2,
+      "narration": "観点の扱いも変わりました。元年度は観点から抽出して分析する形、2年度は内容を観点とともに示す形でした。3年度からは、それぞれの観点を明記する指定です。観点を書かずに課題だけを並べると、指定に合いません。",
+      "caption": "3年度から観点の明記が指定に",
+      "visual": {
+        "kind": "sheet",
+        "heading": "観点の指定",
+        "sheetTitle": "観点の指定",
+        "rows": [
+          {
+            "label": "元年度",
+            "value": "抽出して分析"
+          },
+          {
+            "label": "2年度",
+            "value": "観点とともに示す"
+          },
+          {
+            "label": "3〜8年度",
+            "value": "観点を明記",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "sceneId": "c-q",
+      "start": 651.2,
+      "end": 666.5,
+      "narration": "ここで問いです。課題より先に観点を述べるよう、注記で求め始めたのは、何年度からでしょうか。一覧の条件を思い出してください。",
+      "caption": "観点を先に述べる注記はいつから",
+      "visual": {
+        "kind": "points",
+        "heading": "問い：注記が始まった年度",
+        "items": [
+          "令和4年度",
+          "令和6年度",
+          "令和8年度"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "c-a",
+      "start": 666.5,
+      "end": 684.8,
+      "narration": "答えは令和6年度です。6年度、7年度、8年度の6問には、解答の際には必ず観点を述べてから課題を示せ、という趣旨の注記があります。5年度までは、この注記がありません。書く順番そのものが条件になっています。",
+      "caption": "令和6年度から観点を先に述べる注記",
+      "visual": {
+        "kind": "sheet",
+        "heading": "観点を先に述べる注記",
+        "sheetTitle": "観点を先に述べる注記",
+        "rows": [
+          {
+            "label": "元〜5年度",
+            "value": "なし"
+          },
+          {
+            "label": "6〜8年度",
+            "value": "あり（6問）",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "c-word",
+      "start": 684.8,
+      "end": 702.4,
+      "narration": "呼び方も変わりました。6年度までは課題、7年度と8年度は技術課題です。7年度は、構造上や制度上の課題も含むと書き添えられました。技術という言葉に引かれて、機械や工法の話だけに狭めないでください。",
+      "caption": "7年度からは技術課題という呼び方",
+      "visual": {
+        "kind": "compare",
+        "heading": "呼び方の変化",
+        "ngLabel": "令和元〜6年度",
+        "okLabel": "令和7・8年度",
+        "rows": [
+          {
+            "ng": "課題",
+            "ok": "技術課題"
+          },
+          {
+            "ng": "含む範囲の注記なし",
+            "ok": "7年度は制度も含む"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "sceneId": "c-cond",
+      "start": 702.4,
+      "end": 719.7,
+      "narration": "条件の付け方も見ておきます。6年度は、人員や予算に限りがあることが、小問の文に入りました。8年度は、観点の中身が指定されています。主題が同じ群でも、前提を読み落とすと、答案の向きがずれます。",
+      "caption": "前提や観点の中身が指定される年度がある",
+      "visual": {
+        "kind": "sheet",
+        "heading": "小問に付いた条件",
+        "sheetTitle": "小問に付いた条件",
+        "rows": [
+          {
+            "label": "6年度",
+            "value": "人員と予算の限り"
+          },
+          {
+            "label": "8年度 Ⅰ-1",
+            "value": "観点はインフラの価値"
+          },
+          {
+            "label": "8年度 Ⅰ-2",
+            "value": "観点は自然との共生"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "s-title",
+      "start": 719.7,
+      "end": 729.2,
+      "narration": "変わった所の中で、見落としやすいのが小問の3です。聞き方を3つに分けます。分け方はこの動画の整理です。",
+      "caption": "小問(3)は聞き方が分かれる",
+      "visual": {
+        "kind": "cover",
+        "heading": "小問(3)の聞き方",
+        "items": [
+          "3つに分ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "s-types",
+      "start": 729.2,
+      "end": 745.1,
+      "narration": "1つ目は、解決策で新たに生じうるリスクや懸念と、その対策。2つ目は、実行で生じる波及効果と、懸念への対応。3つ目は、解決策に関連して浮かび上がる将来的な懸念事項と、対策です。",
+      "caption": "リスク型・波及効果型・将来の懸念型",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3つの聞き方",
+        "sheetTitle": "3つの聞き方",
+        "rows": [
+          {
+            "label": "型1",
+            "value": "新たに生じるリスク"
+          },
+          {
+            "label": "型2",
+            "value": "波及効果と懸念"
+          },
+          {
+            "label": "型3",
+            "value": "将来的な懸念"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "sceneId": "s-q",
+      "start": 745.1,
+      "end": 758.3,
+      "narration": "問いです。16問のうち、波及効果まで聞いたのは何問でしょうか。2問、4問、8問から選んでください。",
+      "caption": "波及効果を聞いたのは何問",
+      "visual": {
+        "kind": "points",
+        "heading": "問い：波及効果は何問",
+        "items": [
+          "2問",
+          "4問",
+          "8問"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "s-a",
+      "start": 758.3,
+      "end": 774.1,
+      "narration": "答えは4問です。2年度Ⅰ-1、4年度Ⅰ-1、6年度Ⅰ-1、7年度Ⅰ-2です。この型では、良くなる影響と、残る心配の両方を書きます。リスクだけを書くと、聞かれた片方が抜けます。",
+      "caption": "波及効果は4問。良い影響も書く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "波及効果を聞いた4問",
+        "sheetTitle": "波及効果を聞いた4問",
+        "rows": [
+          {
+            "label": "2年度",
+            "value": "Ⅰ-1 担い手"
+          },
+          {
+            "label": "4年度",
+            "value": "Ⅰ-1 DX"
+          },
+          {
+            "label": "6年度",
+            "value": "Ⅰ-1 地域づくり"
+          },
+          {
+            "label": "7年度",
+            "value": "Ⅰ-2 経済成長"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "s-future",
+      "start": 774.1,
+      "end": 792.3,
+      "narration": "将来的な懸念の型は2問で、7年度Ⅰ-1と8年度Ⅰ-2です。残りの10問は、解決策で新たに生じるリスクや懸念を聞く形でした。同じ年度の2問でも型が違うことがあるので、選んだ問題の文を読み直してください。",
+      "caption": "将来の懸念型は2問、残り10問はリスク型",
+      "visual": {
+        "kind": "sheet",
+        "heading": "16問の内訳",
+        "sheetTitle": "16問の内訳",
+        "rows": [
+          {
+            "label": "リスク・懸念型",
+            "value": "10問"
+          },
+          {
+            "label": "波及効果型",
+            "value": "4問"
+          },
+          {
+            "label": "将来の懸念型",
+            "value": "2問"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "s-ex",
+      "start": 792.3,
+      "end": 810.1,
+      "narration": "例を一つ挙げます。架空の解決策で、点検にロボットを使うと書いたとします。実行後の懸念なら、操作する人が育たないといった心配を書きます。波及効果なら、点検の記録がたまり、計画に生かせる点も加えます。",
+      "caption": "架空の例：同じ解決策でも書く中身が違う",
+      "visual": {
+        "kind": "compare",
+        "heading": "架空の例：点検ロボット",
+        "ngLabel": "実行後の懸念",
+        "okLabel": "波及効果も問う形",
+        "rows": [
+          {
+            "ng": "操作する人の不足",
+            "ok": "記録を計画に生かす"
+          },
+          {
+            "ng": "育成の手当てが必要",
+            "ok": "残る懸念と対応"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "u-title",
+      "start": 810.1,
+      "end": 813.3,
+      "narration": "最後に、この一覧の使い方です。",
+      "caption": "一覧の使い方",
+      "visual": {
+        "kind": "cover",
+        "heading": "一覧の使い方",
+        "items": [
+          "3つの手順"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "u-pick",
+      "start": 813.3,
+      "end": 830.1,
+      "narration": "まず、16問の中から1問を選び、主題の群と、小問に付いた条件に印を付けます。次に、小問の3がどの型かを確かめます。そのうえで、同じ群の別の年度と並べて、対象や前提の違いを書き出します。",
+      "caption": "条件に印を付け、同じ群の年度と比べる",
+      "visual": {
+        "kind": "points",
+        "heading": "手順",
+        "items": [
+          "1問を選び条件に印",
+          "(3)の型を確かめる",
+          "同じ群と比べる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "u-pair",
+      "start": 830.1,
+      "end": 843.7,
+      "narration": "たとえば維持管理の群なら、2年度は情勢の変化、5年度は10年の取組と第2フェーズが前提でした。同じ老朽化の知識でも、答案での使いどころは変わります。",
+      "caption": "維持管理の2問を比べる",
+      "visual": {
+        "kind": "compare",
+        "heading": "維持管理の2問",
+        "ngLabel": "令和2年度",
+        "okLabel": "令和5年度",
+        "rows": [
+          {
+            "ng": "情勢の変化が前提",
+            "ok": "10年の取組が前提"
+          },
+          {
+            "ng": "戦略的な推進",
+            "ok": "第2フェーズの推進"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r05-required/article.mdx"
+    },
+    {
+      "sceneId": "v-title",
+      "start": 843.7,
+      "end": 847,
+      "narration": "通しの確認です。3問あります。",
+      "caption": "3問で通しの確認",
+      "visual": {
+        "kind": "cover",
+        "heading": "通しの確認",
+        "items": [
+          "3問"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "v-q1",
+      "start": 847,
+      "end": 857.9,
+      "narration": "1問目です。課題を3つ抽出する指定が始まったのは、何年度からでしょうか。",
+      "caption": "課題3つの指定はいつから",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "令和元年度",
+          "令和3年度",
+          "令和6年度"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "v-a1",
+      "start": 857.9,
+      "end": 864.6,
+      "narration": "答えは令和3年度です。元年度と2年度には、数の指定がありませんでした。",
+      "caption": "答え　令和3年度から",
+      "visual": {
+        "kind": "points",
+        "heading": "答え1",
+        "items": [
+          "令和3年度から",
+          "元・2年度は指定なし"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "sceneId": "v-q2",
+      "start": 864.6,
+      "end": 876.2,
+      "narration": "2問目です。小問の4で、16問すべてに入っている2つの観点は、何と何でしょうか。",
+      "caption": "小問(4)に共通する2つの観点",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2",
+        "items": [
+          "小問(4)の観点",
+          "16問すべてに共通",
+          "2つ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "v-a2",
+      "start": 876.2,
+      "end": 884.4,
+      "narration": "答えは、技術者としての倫理と、社会の持続性です。表現は持続可能性と書く年度もあります。",
+      "caption": "答え　倫理と持続性",
+      "visual": {
+        "kind": "points",
+        "heading": "答え2",
+        "items": [
+          "技術者倫理",
+          "社会の持続性"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r08-required/article.mdx"
+    },
+    {
+      "sceneId": "v-q3",
+      "start": 884.4,
+      "end": 894.6,
+      "narration": "3問目です。令和6年度から付いた、書く順番の指定は何でしょうか。",
+      "caption": "6年度から付いた順番の指定は",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3",
+        "items": [
+          "課題と観点",
+          "どちらを先に書くか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "v-a3",
+      "start": 894.6,
+      "end": 903.3,
+      "narration": "答えは、観点を述べてから課題を示すことです。7年度と8年度は、技術課題の前に観点を置きます。",
+      "caption": "答え　観点を先に述べる",
+      "visual": {
+        "kind": "points",
+        "heading": "答え3",
+        "items": [
+          "観点を先に",
+          "その次に課題"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 903.3,
+      "end": 919.6,
+      "narration": "まとめます。骨組みは、課題、解決策、その先、要件の4つで変わりません。変わったのは、課題を3つにする指定、観点を先に述べる注記、技術課題という呼び方、そして小問の3の聞き方でした。",
+      "caption": "骨組みは同じ、指定と聞き方が変わる",
+      "visual": {
+        "kind": "compare",
+        "heading": "まとめ",
+        "ngLabel": "変わらない",
+        "okLabel": "変わった",
+        "rows": [
+          {
+            "ng": "立場と多面的な観点",
+            "ok": "課題は3つ"
+          },
+          {
+            "ng": "解決策は複数",
+            "ok": "観点を先に述べる"
+          },
+          {
+            "ng": "倫理と持続性",
+            "ok": "(3)の聞き方"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 919.6,
+      "end": 932.2,
+      "narration": "年度ごとの問題文は、概要欄のサイトの出題テーマ分析ページから開けます。一覧の表にある年度のリンクから、気になる1問を読んでみてください。",
+      "caption": "問題文は概要欄のページから",
+      "visual": {
+        "kind": "points",
+        "heading": "次の一歩",
+        "items": [
+          "概要欄のリンクを開く",
+          "年度のリンクを選ぶ",
+          "問題文を1問読む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/required-exam-themes/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
+}

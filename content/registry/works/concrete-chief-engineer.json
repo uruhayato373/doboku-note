@@ -3,6 +3,26 @@
   "exam": "concrete-chief-engineer",
   "works": [
     {
+      "id": "cc-kw-zukai-asr-3houshiki",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-asr-3houshiki"
+    },
+    {
+      "id": "cc-kw-zukai-chuuseika",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-chuuseika"
+    },
+    {
+      "id": "cc-kw-zukai-keiken-5gyou",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-keiken-5gyou"
+    },
+    {
+      "id": "cc-kw-zukai-shouronbun-4koumoku",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-shouronbun-4koumoku"
+    },
+    {
       "id": "concrete-chief-08-boost",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/086-concrete-chief-2026-08-boost",
@@ -156,6 +176,18 @@
         "blocks": 0,
         "at": "2026-10-31",
         "by": "Codex independent content QA (Claude CLI unavailable)"
+      }
+    },
+    {
+      "id": "shunin-shouronbun-14nen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/concrete-chief-engineer/shunin-shouronbun-14nen",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "0681cb84e858db4ac68fdbef7d4901f97458c7e0350df889243202b1714f6be8"
       }
     },
     {

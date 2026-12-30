@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "channel": "instagram",
+  "exam": "civil-construction-2",
+  "publications": [
+    {
+      "id": "civil-construction-2/c2-kw-zukai-doryou-lc/instagram.carousel",
+      "work": "c2-kw-zukai-doryou-lc",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-doryou-lc",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-doryou-lc/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    },
+    {
+      "id": "civil-construction-2/c2-kw-zukai-kiso-erabi/instagram.carousel",
+      "work": "c2-kw-zukai-kiso-erabi",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-kiso-erabi",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-kiso-erabi/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    },
+    {
+      "id": "civil-construction-2/c2-kw-zukai-kouteihyou/instagram.carousel",
+      "work": "c2-kw-zukai-kouteihyou",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-kouteihyou",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-kouteihyou/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    },
+    {
+      "id": "civil-construction-2/c2-kw-zukai-qc4/instagram.carousel",
+      "work": "c2-kw-zukai-qc4",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-qc-4",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-qc-4/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    },
+    {
+      "id": "civil-construction-2/c2-kw-zukai-tsuiraku-boushi/instagram.carousel",
+      "work": "c2-kw-zukai-tsuiraku-boushi",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-tsuiraku-boushi",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-tsuiraku-boushi/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    },
+    {
+      "id": "civil-construction-2/c2-kw-zukai-ukeire-kensa/instagram.carousel",
+      "work": "c2-kw-zukai-ukeire-kensa",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "civil-2/keyword-packs/zukai-ukeire-kensa",
+      "copy": "content/sns/instagram/civil-2/keyword-packs/zukai-ukeire-kensa/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-c2-first-2027"
+    }
+  ]
+}

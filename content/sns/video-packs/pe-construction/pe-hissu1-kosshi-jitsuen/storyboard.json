@@ -1,0 +1,1400 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8.7,
+      "narration": "必須科目Ⅰの解答例は読めるのに、白紙を前にすると、何から考えればよいか止まってしまいませんか。",
+      "caption": "白紙から何を考えるか",
+      "visual": {
+        "kind": "cover",
+        "heading": "白紙から骨子まで考える",
+        "items": [
+          "技術士 建設部門・必須科目Ⅰ",
+          "1問を使って順番を見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "promise",
+      "start": 8.7,
+      "end": 31.2,
+      "narration": "この動画では、過去問を1問だけ使い、問題文を読んでから骨子ができるまでの考え方を順に見せます。迷った所と、採らなかった案も隠さずに出します。大きな流れは、条件に線を引く、材料を分ける、一つ選ぶ、実行した先を考える、の順です。最後に骨子にまとめます。",
+      "caption": "迷った所も含めて見せる",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画で見せること",
+        "items": [
+          "問題文の読み方",
+          "迷った所と判断",
+          "骨子の形"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "disclaimer",
+      "start": 31.2,
+      "end": 48.4,
+      "narration": "先にお断りします。これから示す考える過程は、説明用に組んだ例です。誰かが本番で実際に書いた記録ではありません。完成した答案も出しません。選ぶ課題や解決策は、一つの正解ではないと考えてください。",
+      "caption": "考える過程は説明用の例",
+      "visual": {
+        "kind": "points",
+        "heading": "前提",
+        "items": [
+          "説明用に組んだ考え方の例",
+          "完成答案は出さない",
+          "正解は一つではない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "pick",
+      "start": 48.4,
+      "end": 64.3,
+      "narration": "使うのは、令和6年度の必須科目ⅠのうちⅠ-1です。テーマは、持続可能で暮らしやすい地域社会です。問題文の全文は、サイトの過去問ページと日本技術士会の公表問題で確かめてください。",
+      "caption": "使うのは令和6年度のⅠ-1",
+      "visual": {
+        "kind": "sheet",
+        "heading": "今回の1問",
+        "sheetTitle": "今回の1問",
+        "rows": [
+          {
+            "label": "年度と問題",
+            "value": "令和6年度 Ⅰ-1"
+          },
+          {
+            "label": "テーマ",
+            "value": "持続可能で暮らしやすい地域社会"
+          },
+          {
+            "label": "全文",
+            "value": "過去問ページと公表問題"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "why-stop",
+      "start": 64.3,
+      "end": 80,
+      "narration": "解答例に並んでいるのは、選び終わった後の結果です。なぜその三つなのか、何を外したのかは、本文だけでは読み取りにくいものです。そこで今回は、書く前の判断を一段ずつ言葉にします。",
+      "caption": "止まる理由は判断が見えないこと",
+      "visual": {
+        "kind": "points",
+        "heading": "解答例から見えにくい所",
+        "items": [
+          "なぜその三つを選んだか",
+          "何を外したか",
+          "どこで迷ったか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-read",
+      "start": 80,
+      "end": 91.3,
+      "narration": "最初は、問題文を読みます。この段階では、知っている施策を思い出しても、まだ書き始めません。何を聞かれているかを先に固めます。",
+      "caption": "問題文を読む",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1段階",
+        "items": [
+          "問題文を読む",
+          "まだ書き始めない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "background",
+      "start": 91.3,
+      "end": 107.7,
+      "narration": "前半の背景はこうです。令和5年に定められた第三次国土形成計画が、拠点を結ぶ国土の形を目指すと示しました。全国的な連結の強化と、生活圏をつくり直す地域の運営という方向が書かれています。",
+      "caption": "背景は国土形成計画",
+      "visual": {
+        "kind": "sheet",
+        "heading": "背景にある方向",
+        "sheetTitle": "背景にある方向",
+        "rows": [
+          {
+            "label": "計画",
+            "value": "第三次国土形成計画"
+          },
+          {
+            "label": "目指す形",
+            "value": "拠点を結ぶ国土"
+          },
+          {
+            "label": "方向1",
+            "value": "全国的な連結の強化"
+          },
+          {
+            "label": "方向2",
+            "value": "生活圏の再構築"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "subject",
+      "start": 107.7,
+      "end": 124.6,
+      "narration": "設問の1で最初に線を引くのは、何を進めるときの課題か、という部分です。答えは、社会資本整備です。地域が元気になる方法なら何でもよいのではありません。整備を進める技術者の話に絞られています。",
+      "caption": "主語は社会資本整備",
+      "visual": {
+        "kind": "points",
+        "heading": "線を引く所",
+        "items": [
+          "何を進める話か",
+          "社会資本整備",
+          "建設の技術者の立場"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "layers",
+      "start": 124.6,
+      "end": 140.5,
+      "narration": "次に、つなぐ範囲を分けます。全国のネットワーク、地域や拠点の間の連結、そして地域の中のネットワークです。どれか一つの道路の話で終えると、問いの範囲を取りこぼすおそれがあります。",
+      "caption": "つなぐ相手は三つの層",
+      "visual": {
+        "kind": "sheet",
+        "heading": "つなぐ三つの層",
+        "sheetTitle": "つなぐ三つの層",
+        "rows": [
+          {
+            "label": "層1",
+            "value": "全国のネットワーク"
+          },
+          {
+            "label": "層2",
+            "value": "地域・拠点の間"
+          },
+          {
+            "label": "層3",
+            "value": "地域の中"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "q-limit",
+      "start": 140.5,
+      "end": 160.6,
+      "narration": "ここで問いを一つ出します。設問の1には、考え方を大きく左右する前提が一つ添えられています。それは何でしょうか。問題文を思い出すか、止めて読んでみてください。",
+      "caption": "制約の一言を探す",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "設問(1)の前提は何か",
+          "ここで少し考える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "a-limit",
+      "start": 160.6,
+      "end": 176.3,
+      "narration": "答えは、投入できる人員や予算に限りがある、という前提です。人と金が十分にある前提の提案は、この問いの外に出ます。以後の解決策は、限られた中でどう選び、どう続けるかで考えます。",
+      "caption": "人員と予算に限りがある",
+      "visual": {
+        "kind": "points",
+        "heading": "前提",
+        "items": [
+          "人員に限りがある",
+          "予算に限りがある",
+          "何を選ぶかが問われる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "note",
+      "start": 176.3,
+      "end": 192.2,
+      "narration": "もう一つ、末尾の注記があります。必ず観点を述べてから課題を示すように、という指示です。下書きの段階から、観点の欄を先に作ります。後で付け足すと、課題と観点がずれやすくなります。",
+      "caption": "観点を先に述べる注記",
+      "visual": {
+        "kind": "points",
+        "heading": "注記の指示",
+        "items": [
+          "観点を先に述べる",
+          "下書きから欄を作る",
+          "後付けにしない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "four",
+      "start": 192.2,
+      "end": 205.3,
+      "narration": "四つの設問の要求も並べます。1は観点を分けた三つの課題、2は最重要の一つと複数の解決策、3は波及効果と懸念への対応、4は倫理と社会の持続性です。",
+      "caption": "四つの設問の要求",
+      "visual": {
+        "kind": "sheet",
+        "heading": "設問の要求",
+        "sheetTitle": "設問の要求",
+        "rows": [
+          {
+            "label": "(1)",
+            "value": "観点と課題を三つ"
+          },
+          {
+            "label": "(2)",
+            "value": "最重要を一つと解決策"
+          },
+          {
+            "label": "(3)",
+            "value": "波及効果と懸念への対応"
+          },
+          {
+            "label": "(4)",
+            "value": "倫理と持続性"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "third",
+      "start": 205.3,
+      "end": 227.6,
+      "narration": "注意するのは設問の3です。懸念を書くだけの年もありますが、この問いは、すべての解決策を実行して生じる波及効果と、懸念への対応策の両方を求めています。対応策には、専門技術を踏まえる、という条件も付いています。型を覚えていても、問いの文を読み直します。",
+      "caption": "(3)は波及効果も問う",
+      "visual": {
+        "kind": "points",
+        "heading": "設問(3)の言い方",
+        "items": [
+          "すべての解決策を実行",
+          "生じる波及効果",
+          "専門技術を踏まえた対応策"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "memo",
+      "start": 227.6,
+      "end": 242.8,
+      "narration": "読み終えたら、問題用紙の余白に短く残します。主語は社会資本整備、範囲は三つの層、前提は人と予算の限り、注記は観点を先に。この四つが、後で迷ったときに戻る場所になります。",
+      "caption": "読んだ結果を余白に残す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "余白のメモ",
+        "sheetTitle": "余白のメモ",
+        "rows": [
+          {
+            "label": "主語",
+            "value": "社会資本整備"
+          },
+          {
+            "label": "範囲",
+            "value": "全国・拠点間・地域内"
+          },
+          {
+            "label": "前提",
+            "value": "人と予算に限り"
+          },
+          {
+            "label": "注記",
+            "value": "観点を先に述べる"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "t-material",
+      "start": 242.8,
+      "end": 255.5,
+      "narration": "ここからが、白紙を埋める段階です。いきなり三つの課題を決めず、まず思いついた材料を短い言葉で出します。順番も正しさも、ここでは気にしません。",
+      "caption": "材料を出す",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2段階",
+        "items": [
+          "材料を出して分ける",
+          "最初は並べるだけ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "materials",
+      "start": 255.5,
+      "end": 269.6,
+      "narration": "例として、こんな言葉が出たとします。人口減少、橋の老朽化、路線バスの縮小、自治体の技術職員の不足、災害時に道が切れること、駅の周りへの機能の集約、などです。",
+      "caption": "思いついた言葉を並べる",
+      "visual": {
+        "kind": "points",
+        "heading": "出した材料の例",
+        "items": [
+          "橋の老朽化と職員の不足",
+          "路線バスの縮小",
+          "災害で道が切れる",
+          "拠点への機能の集約"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "stuck1",
+      "start": 269.6,
+      "end": 287,
+      "narration": "迷うのはここです。人口減少と書いたので、移住の促進や子育て支援まで書きたくなります。しかし、聞かれているのは社会資本整備を進めるときの課題です。人口減少は背景として扱い、課題の本体にはしません。",
+      "caption": "少子化対策を書きそうになる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "迷った材料の置き場",
+        "sheetTitle": "迷った材料の置き場",
+        "rows": [
+          {
+            "label": "人口減少",
+            "value": "背景に置く"
+          },
+          {
+            "label": "移住や子育て",
+            "value": "今回は扱わない"
+          },
+          {
+            "label": "理由",
+            "value": "社会資本整備の問い"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "q-budget",
+      "start": 287,
+      "end": 303.8,
+      "narration": "次の問いです。三つの課題の一つに、予算が足りないこと、と書くのはどうでしょうか。設問の前提を思い出して考えてください。",
+      "caption": "予算不足は課題になるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "予算が足りない",
+          "これは課題になるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "a-budget",
+      "start": 303.8,
+      "end": 320.7,
+      "narration": "このまま書くと、問題文の前提を言い直すだけになりがちです。限りがあることは、もう与えられています。課題にするなら、限られた予算で、何に先に使うかを決める仕組みがない、という形まで進めます。",
+      "caption": "前提の言い直しになる",
+      "visual": {
+        "kind": "points",
+        "heading": "書き換え",
+        "items": [
+          "不足の指摘で終えない",
+          "何を先にするか",
+          "決める仕組みを問う"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "group",
+      "start": 320.7,
+      "end": 334.6,
+      "narration": "そこで材料を、三つのまとまりにします。どこを先につなぐか選ぶこと、乗り換えや区間の切れ目をなくすこと、少ない人で使い続けられるようにすること、の三つです。",
+      "caption": "材料を三つにまとめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "材料の三つのまとまり",
+        "sheetTitle": "材料の三つのまとまり",
+        "rows": [
+          {
+            "label": "選ぶ",
+            "value": "どこを先につなぐか"
+          },
+          {
+            "label": "つなぐ",
+            "value": "乗り換えや区間の切れ目"
+          },
+          {
+            "label": "保つ",
+            "value": "少ない人で使い続ける"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "check-three",
+      "start": 334.6,
+      "end": 350.6,
+      "narration": "三つを並べたら、同じことを言い換えていないか確かめます。選ぶのは配分の話、つなぐのは利用者が移動する話、保つのは造った後の体制の話です。見ている時と人が違うので、分けて書けます。",
+      "caption": "三つは別の問いか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "重なりの確認",
+        "sheetTitle": "重なりの確認",
+        "rows": [
+          {
+            "label": "選ぶ",
+            "value": "配分の話"
+          },
+          {
+            "label": "つなぐ",
+            "value": "利用者の移動の話"
+          },
+          {
+            "label": "保つ",
+            "value": "造った後の体制の話"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "layer-check",
+      "start": 350.6,
+      "end": 367.8,
+      "narration": "まとまりは、先ほどの三つの層にも当てます。全国の幹線、拠点の間の移動、地域の中の足。どれかの層がまったく出てこないときは、材料を足します。三つの課題と三つの層を、一対一にする必要はありません。",
+      "caption": "三つの層に当てて漏れを見る",
+      "visual": {
+        "kind": "points",
+        "heading": "漏れを見る",
+        "items": [
+          "全国の幹線",
+          "拠点の間の移動",
+          "地域の中の足"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "viewpoint",
+      "start": 367.8,
+      "end": 383.3,
+      "narration": "観点の名前は、まとまりから付けます。選ぶは投資の重点化、つなぐは利用者の連続性、保つは維持管理の体制です。技術、制度、管理と分ける型もありますが、問いに合う言葉を選びます。",
+      "caption": "観点の名前を付ける",
+      "visual": {
+        "kind": "sheet",
+        "heading": "観点と課題の下書き",
+        "sheetTitle": "観点と課題の下書き",
+        "rows": [
+          {
+            "label": "投資の重点化",
+            "value": "つなぐ区間を選ぶ基準づくり"
+          },
+          {
+            "label": "利用者の連続性",
+            "value": "切れ目のない移動の確保"
+          },
+          {
+            "label": "維持管理の体制",
+            "value": "少人数で保つ仕組み"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "disaster",
+      "start": 383.3,
+      "end": 400,
+      "narration": "災害で道が切れる、という材料は、観点を一つ足すか迷う所です。求められるのは三つです。ここでは、複数の経路を持つことを、重点区間を選ぶ基準の一つに入れます。材料は消さず、置き場を変えます。",
+      "caption": "災害の材料はどこへ",
+      "visual": {
+        "kind": "points",
+        "heading": "災害の材料の置き場",
+        "items": [
+          "四つ目にはしない",
+          "重点化の基準に入れる",
+          "複数経路を考える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "form",
+      "start": 400,
+      "end": 416.2,
+      "narration": "最後に文の形を整えます。人が足りない、道が古い、は状態の説明です。何を実現する必要があるかまで書くと課題になります。たとえば、少ない人数でも点検と補修を続けられる体制にする、です。",
+      "caption": "課題は「すること」で書く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "状態を課題に直す",
+        "sheetTitle": "状態を課題に直す",
+        "rows": [
+          {
+            "label": "状態",
+            "value": "職員が少ない"
+          },
+          {
+            "label": "課題",
+            "value": "少人数で点検と補修を続ける"
+          },
+          {
+            "label": "観点",
+            "value": "維持管理の体制"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-choose",
+      "start": 416.2,
+      "end": 427.4,
+      "narration": "三つそろったら、最も重要な一つを選びます。ここは迷いやすい所です。何となく書きやすい、で決めず、選ぶ物差しを先に置きます。",
+      "caption": "最重要を一つ選ぶ",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3段階",
+        "items": [
+          "最重要を選ぶ",
+          "物差しを先に置く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "criteria",
+      "start": 427.4,
+      "end": 442.9,
+      "narration": "物差しは三つにします。ほかの二つの前提になるか。解決策を二つ以上出せるか。設問の3で波及効果と懸念を具体的に書けるか。これは説明用の物差しで、公式の採点基準ではありません。",
+      "caption": "選ぶ物差しは三つ",
+      "visual": {
+        "kind": "points",
+        "heading": "選ぶ物差し",
+        "items": [
+          "他の課題の前提になる",
+          "解決策を複数出せる",
+          "波及効果と懸念が書ける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "hesitate",
+      "start": 442.9,
+      "end": 457.7,
+      "narration": "迷ったのは、利用者の連続性です。問題文の連結という言葉に一番近く、選びたくなります。ただ、どこをつなぐか決まらないと、切れ目をなくす対象も、保つ施設も定まりません。",
+      "caption": "連続性と重点化で迷う",
+      "visual": {
+        "kind": "points",
+        "heading": "迷った候補",
+        "items": [
+          "連続性は問いの言葉に近い",
+          "対象の区間が先に必要",
+          "重点化を検討する"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "q-choose",
+      "start": 457.7,
+      "end": 477,
+      "narration": "ここで、あなたならどれを選ぶか、理由を一文で言えるか考えてください。投資の重点化、利用者の連続性、維持管理の体制の三つです。",
+      "caption": "どれを選ぶか",
+      "visual": {
+        "kind": "sheet",
+        "heading": "三つの候補",
+        "sheetTitle": "三つの候補",
+        "rows": [
+          {
+            "label": "候補1",
+            "value": "投資の重点化"
+          },
+          {
+            "label": "候補2",
+            "value": "利用者の連続性"
+          },
+          {
+            "label": "候補3",
+            "value": "維持管理の体制"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx",
+      "thinkSec": 8
+    },
+    {
+      "sceneId": "chosen",
+      "start": 477,
+      "end": 493.7,
+      "narration": "この例では、投資の重点化を選びます。理由は、限られた人員と予算の下では、どこをつなぐかの判断が、移動の確保と維持の両方の前提になるからです。ほかを選んでも、理由が通れば組み立てられます。",
+      "caption": "この例では重点化を選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "選んだ理由",
+        "sheetTitle": "選んだ理由",
+        "rows": [
+          {
+            "label": "選択",
+            "value": "投資の重点化"
+          },
+          {
+            "label": "理由",
+            "value": "移動と維持の前提になる"
+          },
+          {
+            "label": "注意",
+            "value": "他の選択も成り立つ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "alt",
+      "start": 493.7,
+      "end": 511.5,
+      "narration": "仮に利用者の連続性を選ぶと、解決策は、乗り継ぎ拠点の整備、運行と道路の情報の連携、区間ごとのサービス水準の確保、などに変わります。その場合も、限られた予算でどの区間から進めるかを理由の中で示します。",
+      "caption": "連続性を選んだ場合",
+      "visual": {
+        "kind": "sheet",
+        "heading": "連続性を選んだ場合",
+        "sheetTitle": "連続性を選んだ場合",
+        "rows": [
+          {
+            "label": "策の例",
+            "value": "乗り継ぎ拠点の整備"
+          },
+          {
+            "label": "策の例",
+            "value": "運行と道路の情報連携"
+          },
+          {
+            "label": "忘れない点",
+            "value": "進める区間の順番"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "reason",
+      "start": 511.5,
+      "end": 526.5,
+      "narration": "選んだら、理由を一行にします。重要だから、では理由になりません。何の前提になるのか、決めないと何が止まるのかを書きます。この一行が言えないときは、選び直しを考えます。",
+      "caption": "選んだ理由は一行で言う",
+      "visual": {
+        "kind": "points",
+        "heading": "理由の一行",
+        "items": [
+          "何の前提になるか",
+          "決めないと何が止まるか",
+          "言えないなら選び直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-solve",
+      "start": 526.5,
+      "end": 537,
+      "narration": "設問の2では、選んだ課題に複数の解決策を示します。ここでも、まず思いつきを出してから、問いに合うかを見て直します。",
+      "caption": "解決策を考える",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4段階",
+        "items": [
+          "解決策を組み立てる",
+          "思いつきを直していく"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "vague",
+      "start": 537,
+      "end": 553,
+      "narration": "最初に浮かびやすいのは、DXを推進する、高規格道路を整備する、といった言葉です。このままでは、何を誰がするのかが見えません。限られた人と予算の下で、どう選ぶかにも答えていません。",
+      "caption": "DX推進では中身がない",
+      "visual": {
+        "kind": "points",
+        "heading": "直したい所",
+        "items": [
+          "言葉だけの推進",
+          "誰が何をするか不明",
+          "選び方に答えていない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "s1",
+      "start": 553,
+      "end": 567.3,
+      "narration": "一つ目は、拠点と区間の役割を先に定めることです。自治体や道路管理者が、立地適正化計画などの土地利用の計画と交通の計画を重ね、生活や物流を支える区間を示します。",
+      "caption": "拠点と区間の役割を決める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "解決策1",
+        "sheetTitle": "解決策1",
+        "rows": [
+          {
+            "label": "すること",
+            "value": "拠点と区間の役割を定める"
+          },
+          {
+            "label": "誰が",
+            "value": "自治体と管理者"
+          },
+          {
+            "label": "材料",
+            "value": "土地利用と交通の計画"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "s1-data",
+      "start": 567.3,
+      "end": 582.8,
+      "narration": "データは、ここで手段として使います。人の移動や施設の健全度、災害で切れやすい箇所を重ねて、区間の重要さを比べます。DXという言葉を前に出すより、何の判断に使うかを書きます。",
+      "caption": "データは手段として使う",
+      "visual": {
+        "kind": "points",
+        "heading": "データを使う目的",
+        "items": [
+          "移動の実態を見る",
+          "施設の状態を見る",
+          "災害の弱点を見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "s2",
+      "start": 582.8,
+      "end": 597.8,
+      "narration": "二つ目は、新しく造る前に、今ある道路や施設と、交通のサービスを組み合わせることです。駅や道の駅などを乗り継ぎの場にして、切れ目を小さくし、新設は必要な区間に絞ります。",
+      "caption": "使える施設と交通を組み合わせる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "解決策2",
+        "sheetTitle": "解決策2",
+        "rows": [
+          {
+            "label": "すること",
+            "value": "既存の施設と交通を組み合わせる"
+          },
+          {
+            "label": "例",
+            "value": "駅や道の駅を乗り継ぎ場に"
+          },
+          {
+            "label": "新設",
+            "value": "必要な区間に絞る"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "s3",
+      "start": 597.8,
+      "end": 613.3,
+      "narration": "三つ目は、優先する理由を公開し、定期的に見直すことです。基準を示して地域の意見を聞き、人の動きや施設の状態が変われば順番を組み直します。選んだ理由を説明できる状態にします。",
+      "caption": "優先順位を公開して見直す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "解決策3",
+        "sheetTitle": "解決策3",
+        "rows": [
+          {
+            "label": "すること",
+            "value": "優先順位の基準を公開する"
+          },
+          {
+            "label": "相手",
+            "value": "地域の住民と事業者"
+          },
+          {
+            "label": "続け方",
+            "value": "状態の変化で見直す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "s-check",
+      "start": 613.3,
+      "end": 628.1,
+      "narration": "三つがそろったら、最重要に選んだ重点化に答えているかを見ます。役割を定める、今ある資源を使う、理由を示して見直す。どれも、限られた中でどこに力を向けるかに戻れます。",
+      "caption": "三つが課題に答えるか",
+      "visual": {
+        "kind": "points",
+        "heading": "戻る先は重点化",
+        "items": [
+          "役割を定める",
+          "今ある資源を使う",
+          "理由を示して見直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "actor",
+      "start": 628.1,
+      "end": 644,
+      "narration": "解決策は、主語も確かめます。国、都道府県、市町村、交通の事業者では、できることが違います。自分の立場で提案し、相手の協力が要る部分は、協議や合意の手順として書けるようにします。",
+      "caption": "誰が動くかを確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "動く人を確かめる",
+        "items": [
+          "道路や施設の管理者",
+          "交通の事業者",
+          "住民との合意の手順"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-effect",
+      "start": 644,
+      "end": 655.5,
+      "narration": "設問の3は、三つの解決策を全部実行した後を考えます。一つの策の弱点だけを拾うのではなく、まとめて進めると何が起きるかを見ます。",
+      "caption": "実行した先を考える",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5段階",
+        "items": [
+          "実行した先を考える",
+          "三つをまとめて見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "effect",
+      "start": 655.5,
+      "end": 669.8,
+      "narration": "波及効果は、良い方向に広がる変化です。この例では、拠点の周りに用事が集まり公共交通が使いやすくなること、点検と補修の計画が立てやすくなることの二つを挙げます。",
+      "caption": "波及効果を先に書く",
+      "visual": {
+        "kind": "points",
+        "heading": "波及効果の例",
+        "items": [
+          "拠点で用事がまとまる",
+          "公共交通を使いやすい",
+          "補修の計画が立てやすい"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "q-risk",
+      "start": 669.8,
+      "end": 689.5,
+      "narration": "次の問いです。重点区間を決めて力を寄せると、選ばれなかった地域には何が起こるでしょうか。自分の解決策の裏側を考えてみてください。",
+      "caption": "選ばれない地域はどうなる",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "重点から外れた地域に",
+          "何が起こるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx",
+      "thinkSec": 8
+    },
+    {
+      "sceneId": "risk",
+      "start": 689.5,
+      "end": 704.5,
+      "narration": "考えられるのは、重点から外れた地域で、移動の手段や施設の管理が弱まり、暮らしが不便になることです。これは、解決策を実行したから生まれる懸念なので、設問の3に置けます。",
+      "caption": "外れた地域の移動が弱まる",
+      "visual": {
+        "kind": "points",
+        "heading": "懸念の例",
+        "items": [
+          "移動の手段が弱まる",
+          "施設の管理が薄くなる",
+          "暮らしが不便になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "counter",
+      "start": 704.5,
+      "end": 720,
+      "narration": "対応策は、重点区間とは別に、地域で最低限守る機能を先に決めることです。通院や買物の足、緊急時の経路を示し、予約型の乗り合い交通などに置き換える場合は、移行の期間を設けます。",
+      "caption": "最低限の機能を先に決める",
+      "visual": {
+        "kind": "sheet",
+        "heading": "懸念への対応",
+        "sheetTitle": "懸念への対応",
+        "rows": [
+          {
+            "label": "先に決める",
+            "value": "守る最低限の機能"
+          },
+          {
+            "label": "例",
+            "value": "通院の足と緊急の経路"
+          },
+          {
+            "label": "移行",
+            "value": "代わりの交通と期間を示す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/chiiki-dukuri-ronbun-keyword/article.mdx"
+    },
+    {
+      "sceneId": "counter-check",
+      "start": 720,
+      "end": 737.8,
+      "narration": "ここで、もう一度迷います。最低限の機能を守るにも、人と予算がかかります。全部を手厚く守ると、重点化した意味が薄れます。守るのは通院などの機能で、今の施設や便を全部残すことではない、と分けて考えます。",
+      "caption": "対応策も制約の中で考える",
+      "visual": {
+        "kind": "points",
+        "heading": "もう一度の確認",
+        "items": [
+          "守るのにも費用がかかる",
+          "残すのは必要な機能",
+          "形は置き換えてよい"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "risk2",
+      "start": 737.8,
+      "end": 755.5,
+      "narration": "懸念は一つに限りません。データで区間を比べると、記録がそろわない地域の区間が、低く評価されるおそれがあります。対応は、足りない所を現地の確認で補い、記録の有無で順番が決まらないようにすることです。",
+      "caption": "記録の差が順番をゆがめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "もう一つの懸念",
+        "sheetTitle": "もう一つの懸念",
+        "rows": [
+          {
+            "label": "懸念",
+            "value": "記録が少ない区間の過小評価"
+          },
+          {
+            "label": "対応1",
+            "value": "現地の確認で補う"
+          },
+          {
+            "label": "対応2",
+            "value": "記録の有無で順番を決めない"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "other-risk",
+      "start": 755.5,
+      "end": 770.7,
+      "narration": "なお、大地震で道が切れる、は重大ですが、解決策を実行しなくても起こります。そのまま書くより、重点化で迂回路の維持が後回しになる、と解決策につなげて書けるかを確かめます。",
+      "caption": "地震は新たな懸念になるか",
+      "visual": {
+        "kind": "points",
+        "heading": "つながりの確認",
+        "items": [
+          "地震は元からある危険",
+          "重点化との関係を問う",
+          "迂回路の維持を考える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-ethics",
+      "start": 770.7,
+      "end": 782.4,
+      "narration": "設問の4は、倫理と社会の持続性です。最後だから一般的な言葉で埋める、にしないことを意識します。ここまでで出た懸念と結びつけます。",
+      "caption": "倫理は本文に結びつける",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6段階",
+        "items": [
+          "倫理と持続性",
+          "懸念と結びつける"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "ethics",
+      "start": 782.4,
+      "end": 798.1,
+      "narration": "倫理の観点では、重点化で不利益を受ける人がいることを踏まえ、公益を優先して中立に判断し、根拠を分かる形で説明することを挙げます。特定の事業者や地域の都合で順番を動かしません。",
+      "caption": "公益を優先し根拠を示す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "倫理の要点",
+        "sheetTitle": "倫理の要点",
+        "rows": [
+          {
+            "label": "優先",
+            "value": "公益の確保"
+          },
+          {
+            "label": "判断",
+            "value": "中立で根拠を示す"
+          },
+          {
+            "label": "説明",
+            "value": "不利益を受ける人にも"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "sustain",
+      "start": 798.1,
+      "end": 813.3,
+      "narration": "持続性の観点では、今造ることだけでなく、将来の世代が維持できる量かを見ます。造った後の点検と更新の費用、担う人まで含めて、区間と施設の順番を見直すことを留意点にします。",
+      "caption": "将来世代の負担を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "持続性の要点",
+        "items": [
+          "将来も維持できる量",
+          "点検と更新の費用",
+          "担う人を含める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "t-outline",
+      "start": 813.3,
+      "end": 825.2,
+      "narration": "ここまでを、一枚の骨子にします。骨子は文章ではありません。各欄に短い言葉を置き、矛盾がないかを一目で見られるようにする下書きです。",
+      "caption": "骨子の表にする",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7段階",
+        "items": [
+          "骨子にまとめる",
+          "文章にする前に見る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "o1",
+      "start": 825.2,
+      "end": 838.5,
+      "narration": "設問の1の欄です。観点と課題を組にして三つ置きます。投資の重点化と選ぶ基準、利用者の連続性と切れ目の解消、維持管理の体制と少人数で保つ仕組みです。",
+      "caption": "骨子の設問(1)",
+      "visual": {
+        "kind": "sheet",
+        "heading": "骨子(1) 観点と課題",
+        "sheetTitle": "骨子(1) 観点と課題",
+        "rows": [
+          {
+            "label": "投資の重点化",
+            "value": "区間を選ぶ基準"
+          },
+          {
+            "label": "利用者の連続性",
+            "value": "移動の切れ目をなくす"
+          },
+          {
+            "label": "維持管理の体制",
+            "value": "少人数で保つ仕組み"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "o2",
+      "start": 838.5,
+      "end": 851.6,
+      "narration": "設問の2の欄です。先頭に、重点化を最重要とする理由を一行。次に、役割を定める、今ある資源を組み合わせる、理由を公開して見直す、の三つを置きます。",
+      "caption": "骨子の設問(2)",
+      "visual": {
+        "kind": "sheet",
+        "heading": "骨子(2) 解決策",
+        "sheetTitle": "骨子(2) 解決策",
+        "rows": [
+          {
+            "label": "理由",
+            "value": "移動と維持の前提"
+          },
+          {
+            "label": "策1",
+            "value": "拠点と区間の役割を定める"
+          },
+          {
+            "label": "策2",
+            "value": "既存の施設と交通を組み合わせる"
+          },
+          {
+            "label": "策3",
+            "value": "基準を公開して見直す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "o3",
+      "start": 851.6,
+      "end": 864.2,
+      "narration": "設問の3と4の欄です。3は波及効果と、外れた地域の懸念、最低限の機能を守る対応。4は公益の優先と根拠の説明、将来も維持できる量の確認です。",
+      "caption": "骨子の設問(3)と(4)",
+      "visual": {
+        "kind": "sheet",
+        "heading": "骨子(3)(4)",
+        "sheetTitle": "骨子(3)(4)",
+        "rows": [
+          {
+            "label": "波及効果",
+            "value": "用事と補修計画がまとまる"
+          },
+          {
+            "label": "懸念と対応",
+            "value": "外れた地域の最低限を守る"
+          },
+          {
+            "label": "倫理",
+            "value": "公益と根拠の説明"
+          },
+          {
+            "label": "持続性",
+            "value": "将来も維持できる量"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "volume",
+      "start": 864.2,
+      "end": 879.4,
+      "narration": "書き方ガイドの目安では、設問の1と2がそれぞれ約530字、3が約380字、4が約234字です。公式の指定ではありません。骨子の行が多すぎる欄は、本文にする前に削ります。",
+      "caption": "行の量を字数に合わせる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "字数の目安",
+        "sheetTitle": "字数の目安",
+        "rows": [
+          {
+            "label": "(1)と(2)",
+            "value": "各530字ほど"
+          },
+          {
+            "label": "(3)",
+            "value": "380字ほど"
+          },
+          {
+            "label": "(4)",
+            "value": "234字ほど"
+          },
+          {
+            "label": "位置づけ",
+            "value": "公式の指定ではない"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "trace",
+      "start": 879.4,
+      "end": 894.6,
+      "narration": "書き始める前に、指で縦にたどります。重点化の課題から三つの解決策が出ているか。その実行から懸念が生まれているか。倫理の行がその懸念に触れているか。切れた所だけ直します。",
+      "caption": "縦につながるか指でたどる",
+      "visual": {
+        "kind": "points",
+        "heading": "縦のつながり",
+        "items": [
+          "解決策は課題に答える",
+          "懸念は解決策から出る",
+          "倫理は懸念に触れる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "stuck-exam",
+      "start": 894.6,
+      "end": 911,
+      "narration": "本番で手が止まったら、知っている施策を足すより、余白のメモに戻ります。何の整備の話か、限りがある中で何を選ぶのか。材料がその問いに答えていなければ、背景に回すか、扱わないと決めます。",
+      "caption": "手が止まったら問いに戻る",
+      "visual": {
+        "kind": "points",
+        "heading": "止まったら戻る",
+        "items": [
+          "何の整備の話か",
+          "限りの中で何を選ぶか",
+          "合わない材料は外す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 911,
+      "end": 924.9,
+      "narration": "順番を振り返ります。問題文の条件に線を引く。材料を出して三つに分ける。物差しを置いて一つ選ぶ。実行した先を考える。最後に、骨子で縦のつながりを確かめます。",
+      "caption": "考える順番の振り返り",
+      "visual": {
+        "kind": "sheet",
+        "heading": "考える順番",
+        "sheetTitle": "考える順番",
+        "rows": [
+          {
+            "label": "読む",
+            "value": "条件に線を引く"
+          },
+          {
+            "label": "分ける",
+            "value": "材料を三つに"
+          },
+          {
+            "label": "選ぶ",
+            "value": "物差しで一つ"
+          },
+          {
+            "label": "確かめる",
+            "value": "実行の先と縦の流れ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    },
+    {
+      "sceneId": "practice",
+      "start": 924.9,
+      "end": 939.4,
+      "narration": "次の練習は、同じ年度のⅠ-2です。大規模な災害の後の復旧と復興に、DXを活用する問いです。同じように、前提の一言と、設問の3の言い方から線を引いてみてください。",
+      "caption": "同じ表をⅠ-2で埋める",
+      "visual": {
+        "kind": "points",
+        "heading": "次の練習",
+        "items": [
+          "令和6年度のⅠ-2",
+          "前提の一言を探す",
+          "設問(3)の言い方を読む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 939.4,
+      "end": 952.3,
+      "narration": "骨子を文章にするときの構成と字数配分は、概要欄の解説記事にまとめています。必須科目Ⅰの答案の書き方を、ご自分の骨子と並べて読んでみてください。",
+      "caption": "書き方は解説記事で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "次に読む記事",
+        "items": [
+          "必須科目Ⅰの答案の書き方",
+          "設問構造と字数配分",
+          "概要欄のリンクから"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/guide-required-essay/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
+}

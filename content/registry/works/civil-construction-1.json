@@ -94,6 +94,19 @@
       }
     },
     {
+      "id": "c1-ichiji-sekou-kanri-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/c1-ichiji-sekou-kanri-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "b674234eac2dae480aca9568e9f95906546cd1aa6eee0b50aef1804bb1c7ddde"
+      }
+    },
+    {
       "id": "c1-juken-junjo-2027",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-1/c1-juken-junjo-2027",
@@ -232,6 +245,36 @@
       "id": "c1-kw-entry-w06-first-question",
       "kind": "ig-pack",
       "definition": "content/sns/instagram/civil-1/keyword-packs/entry-w06-first-question"
+    },
+    {
+      "id": "c1-kw-zukai-ashiba-suuji",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-ashiba-suuji"
+    },
+    {
+      "id": "c1-kw-zukai-dakikomi-jikan",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-dakikomi-jikan"
+    },
+    {
+      "id": "c1-kw-zukai-kussaku-koubai",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-kussaku-koubai"
+    },
+    {
+      "id": "c1-kw-zukai-morido-suuji",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-morido-suuji"
+    },
+    {
+      "id": "c1-kw-zukai-nanjaku-taisaku",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-nanjaku-taisaku"
+    },
+    {
+      "id": "c1-kw-zukai-network-yoyuu",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-1/keyword-packs/zukai-network-yoyuu"
     },
     {
       "id": "c1-next-license-after-first",
@@ -376,6 +419,12 @@
       "kind": "x-thread",
       "definition": "content/sns/x/draft/097-civil1-diagram-reuse",
       "legacyKey": "097-civil1-diagram-reuse"
+    },
+    {
+      "id": "civil1-first-diagrams",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/133-civil1-first-diagrams-2027",
+      "legacyKey": "133-civil1-first-diagrams-2027"
     },
     {
       "id": "civil1-gakka",
@@ -547,6 +596,18 @@
         "at": "2026-12-28",
         "by": "Claude Code video-content-qa",
         "inputSha256": "e2c1c12c06f00b7e3db1b640aabf394d24c8800faabc01187ead489ac1debf3f"
+      }
+    },
+    {
+      "id": "owner-seiseki-hyoutei",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-1/owner-seiseki-hyoutei",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "1dcb5ed16ccf0ca186eb1dc6a06dcbd60987e351c0cf94612b7834984c12a36e"
       }
     },
     {

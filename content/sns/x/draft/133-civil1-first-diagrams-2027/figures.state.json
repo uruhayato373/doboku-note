@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "tweet-02-horizontal-joint": {
+      "promptSha256": "0b1a8d3c5f170e2ba4ed563521fc00630b48c24a581105208d5595e97a600dc0",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:33:20.295Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "03156c5aee9d2f45cd974747c33fe98f7295d5e80f3033c94d352b57f7c1f159",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-02-horizontal-joint.03156c5a.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-03-roller-contact-pressure": {
+      "promptSha256": "28efd480d986309a6747924936cb1c6c683058331abee3ae86a67b7e61213eac",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:33:29.097Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5c4392a9899ce2b4f600f4a53e7456703fddbefcf731e534e929f136e81a5041",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-03-roller-contact-pressure.5c4392a9.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-01-heaving-boiling": {
+      "promptSha256": "720eaa07b4050c70d7557cbbcd0bf2fcdb9b37d77e8932e6267a5ce5f8131202",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:33:31.347Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2803c4d6b4cd552b187f3f0dfa583fc37c2c8238410ea5945ac472be1c20d84b",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-01-heaving-boiling.2803c4d6.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-04-revetment-toe": {
+      "promptSha256": "33ddb3fba2b1d10597d3364a7b1171df96e0daf4ab69429ec4f674f1ba6b316d",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:34:19.577Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "92d338fd8e17a816e227c8e5ce611137fe4a44c36078de7720fb65935c6d17f3",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-04-revetment-toe.92d338fd.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-06-pavement-joint-stagger": {
+      "promptSha256": "d36c667dcecba14ef9d85761780b433f0afd4bc973bd667f03b360727482f6f0",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:34:25.574Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "407726f2a9e6014d9b5c9a290cc99c63e9c5999f3c69276eef43032301051ed2",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-06-pavement-joint-stagger.407726f2.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-05-crane-outrigger": {
+      "promptSha256": "e547c07625607250a4e387562f071cd7583c5210d3dacb47e359aa08cd38ea99",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:34:35.966Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "48ac02afc52e3f5cd3ac34ad5b8f63c427328d0ad212ee179f78629478947b6f",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-05-crane-outrigger.48ac02af.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-07-shield-types": {
+      "promptSha256": "7dd5f381f2cb80011f6e3b9e7fdc5c50ca6bc6590233c734463633d132c6efd9",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:35:19.348Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5e4ecb42d60d01d7525dd5da42a312ddd8365f2521b052712fe50c1de0b97af9",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-07-shield-types.5e4ecb42.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-08-natm-right-angle": {
+      "promptSha256": "9d327250cd5dd9c85aaec1042ff77d018e0fa2652314be68100ee1f3a57015fc",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:35:28.016Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "de69d6c2a84f6a63e20b1c6bc3f750473143c29380e01046f5311e9818b90236",
+      "path": ".tmp/media/sns-figures/x--draft--133-civil1-first-diagrams-2027/tweet-08-natm-right-angle.de69d6c2.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

@@ -16,10 +16,28 @@
       }
     },
     {
+      "id": "cem-essay-diagrams",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/136-cem-essay-diagrams-2027",
+      "legacyKey": "136-cem-essay-diagrams-2027"
+    },
+    {
       "id": "cem-existing-figure-diagrams",
       "kind": "x-thread",
       "definition": "content/sns/x/draft/103-cem-existing-figure-diagrams",
       "legacyKey": "103-cem-existing-figure-diagrams"
+    },
+    {
+      "id": "cem-kijutsu-20nen",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cem-kijutsu-20nen",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "5bb614c9659acccb36e0623830417fd99d1a9135b20380bca9bf95c769673285"
+      }
     },
     {
       "id": "cem-restart",
@@ -116,6 +134,18 @@
         "at": "2026-11-11",
         "by": "Claude Code video-content-qa",
         "inputSha256": "fe306d0cc2c2e4362d630e82f69f8438209507c4495d5859c21937de2268749e"
+      }
+    },
+    {
+      "id": "cm-shikenmae-jikan-haibun",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cm-shikenmae-jikan-haibun",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "86f0b39d41322506c3f06f348f3e9661b4f1ca38f4ffe20906bf830e0555fd0d"
       }
     },
     {

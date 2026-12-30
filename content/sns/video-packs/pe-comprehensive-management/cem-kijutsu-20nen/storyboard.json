@@ -1,0 +1,1393 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 8.5,
+      "narration": "過去問は何年分読めばよいか。おすすめは、令和3年度からの6年分を先に読むことです。",
+      "caption": "まず令和3年度からの6年分",
+      "visual": {
+        "kind": "cover",
+        "heading": "総監 記述式のテーマの変遷",
+        "items": [
+          "技術士 総合技術監理部門",
+          "平成21〜令和8年度"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "intro-order",
+      "start": 8.5,
+      "end": 20.4,
+      "narration": "古い年度は捨てる、という意味ではありません。次に平成28年度からの5年分、その前の7年分は弱いところを選んで読みます。",
+      "caption": "古い年度は選んで読む",
+      "visual": {
+        "kind": "points",
+        "heading": "読む順番の結論",
+        "items": [
+          "令和3〜8年度が先",
+          "次に平成28〜令和2",
+          "平成21〜27は選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "intro-range",
+      "start": 20.4,
+      "end": 35.8,
+      "narration": "扱うのは、問題文を確かめられた平成21年度から令和8年度までの18年分です。平成19年度と20年度は、問題文を確認できていないため、この動画では扱いません。",
+      "caption": "平成19・20年度は扱わない",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の範囲",
+        "items": [
+          "平成21〜令和8の18年分",
+          "平成19・20は扱わない",
+          "問題文を確認できた年度"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "intro-view",
+      "start": 35.8,
+      "end": 51.7,
+      "narration": "年度ごとに見るのは3つです。何がテーマだったか、何を書かせたか、そのころ世の中で何が起きていたか。時代の出来事は、問題文の前文と当サイトの記事の整理を使います。",
+      "caption": "テーマ・問われたこと・時代",
+      "visual": {
+        "kind": "points",
+        "heading": "年度ごとに見る3つ",
+        "items": [
+          "テーマ",
+          "答案に求めた作業",
+          "時代の出来事"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "intro-not",
+      "start": 51.7,
+      "end": 60.2,
+      "narration": "出来事とテーマを並べるのは、問い方をつかむためです。次の年度の予想には使いません。",
+      "caption": "予想のためではなく読み方のため",
+      "visual": {
+        "kind": "points",
+        "heading": "この並べ方の使い道",
+        "items": [
+          "問い方をつかむ",
+          "出来事とテーマを並べる",
+          "予想には使わない"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c1-title",
+      "start": 60.2,
+      "end": 70.6,
+      "narration": "まず平成21年度から27年度です。当サイトは、危機や前提の変化への備えが多い時期として整理しています。",
+      "caption": "第1章 平成21〜27年度",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章",
+        "items": [
+          "平成21〜27年度",
+          "前提の変化への備え"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "h21",
+      "start": 70.6,
+      "end": 92.7,
+      "narration": "平成21年度は、不測の事態です。影響が大きくなった例か、対処して抑えられた例を1つ選びます。想定できなかった原因を掘り下げ、5つの管理のうち3つを使った想定方法を書く問いでした。記事の整理では、リーマンショック直後の時期です。",
+      "caption": "平成21年度 不測の事態",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成21年度",
+        "sheetTitle": "平成21年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "不測の事態への対応",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "原因と想定の方法",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "リーマンショック直後",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h21-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h22",
+      "start": 92.7,
+      "end": 111.6,
+      "narration": "平成22年度は、長期の事業の前提が変わるときです。エコカー、超高層ビル、大規模博物館の3つからケースを選びます。社会や市場の重要な変化を挙げ、生じるデメリットを抑えて便益を保つ方策を書きます。",
+      "caption": "平成22年度 前提の変化",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成22年度",
+        "sheetTitle": "平成22年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "事業の前提の変化",
+            "state": "done"
+          },
+          {
+            "label": "題材",
+            "value": "指定の3ケースから選ぶ",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "デメリットを抑える方策",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h22-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h23",
+      "start": 111.6,
+      "end": 131.1,
+      "narration": "平成23年度は、3月の東北地方太平洋沖地震を前文に置いた出題です。製品の製造か大規模構造物の建設を選び、事業を脅かすシナリオを3つ想定します。そのうち2つに、事業を続けるための事前の準備を答えます。",
+      "caption": "平成23年度 事業継続の備え",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成23年度",
+        "sheetTitle": "平成23年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "事業モデルの脅威",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "シナリオと事前の準備",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "東日本大震災",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h23-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h24",
+      "start": 131.1,
+      "end": 150.2,
+      "narration": "平成24年度は、進行中のプロジェクトの見直しです。社会環境や要求の変化にあたる課題を2つの群から1つずつ選び、3つの対応案を比べて最適な案を決めます。記事の整理では、震災復興の時期にあたります。",
+      "caption": "平成24年度 進行中の見直し",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成24年度",
+        "sheetTitle": "平成24年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "要求と環境の変化",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "3案を比べて決める",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "震災復興の時期",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h24-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h25",
+      "start": 150.2,
+      "end": 165.7,
+      "narration": "平成25年度は、メンテナンスです。前文は笹子トンネルの事故などに触れています。計画と設計、施工と製作、運転と維持の3段階に分けて、課題と対策を書かせました。",
+      "caption": "平成25年度 メンテナンス",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成25年度",
+        "sheetTitle": "平成25年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "メンテナンス",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "3段階の課題と対策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "笹子トンネル事故など",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h25-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h26",
+      "start": 165.7,
+      "end": 185,
+      "narration": "平成26年度は、人口減少のもとでの施設の更新です。人口減少が社会と経済に与える影響を2つ選び、更新計画の段階で打つ対応策を書きます。記事は、同じころのインフラ長寿命化基本計画を背景に挙げています。",
+      "caption": "平成26年度 人口減少と更新",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成26年度",
+        "sheetTitle": "平成26年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "人口減少と施設の更新",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "社会影響2つと対応策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "インフラ長寿命化の計画",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h26-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h27",
+      "start": 185,
+      "end": 205.2,
+      "narration": "平成27年度は、国際的なイベントとリスク管理です。前文は2020年の東京オリンピック・パラリンピックに触れています。自分のプロジェクトをイベントに結び付け、リスクを4つ挙げて、影響の大きい2つを分析します。",
+      "caption": "平成27年度 イベントとリスク",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成27年度",
+        "sheetTitle": "平成27年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "国際イベントのリスク",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "4つ挙げて2つ分析",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "東京大会を控えた時期",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h27-secondary/article.mdx"
+    },
+    {
+      "sceneId": "c1-recap1",
+      "start": 205.2,
+      "end": 220.2,
+      "narration": "前半をまとめます。平成21年度から24年度は、不測の事態、前提の変化、事業の脅威、進行中の見直しでした。どれも、当初の前提が崩れる場面を扱っています。",
+      "caption": "平成21〜24年度は前提が崩れる場面",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成21〜24年度",
+        "sheetTitle": "平成21〜24年度",
+        "rows": [
+          {
+            "label": "平成21年度",
+            "value": "不測の事態",
+            "state": "done"
+          },
+          {
+            "label": "平成22年度",
+            "value": "前提の変化",
+            "state": "done"
+          },
+          {
+            "label": "平成23年度",
+            "value": "事業の脅威",
+            "state": "done"
+          },
+          {
+            "label": "平成24年度",
+            "value": "計画の見直し",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c1-recap2",
+      "start": 220.2,
+      "end": 233.1,
+      "narration": "平成25年度から27年度は、メンテナンス、施設の更新、イベントのリスクです。長い期間の事業を、先まで見て考える問いが続きました。",
+      "caption": "平成25〜27年度は先を見る問い",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成25〜27年度",
+        "sheetTitle": "平成25〜27年度",
+        "rows": [
+          {
+            "label": "平成25年度",
+            "value": "メンテナンス",
+            "state": "done"
+          },
+          {
+            "label": "平成26年度",
+            "value": "施設の更新",
+            "state": "done"
+          },
+          {
+            "label": "平成27年度",
+            "value": "イベントのリスク",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c2-title",
+      "start": 233.1,
+      "end": 243,
+      "narration": "次は平成28年度から令和2年度です。社会や技術が変わるとき、事業をどう見直すかが中心になります。",
+      "caption": "第2章 平成28〜令和2年度",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章",
+        "items": [
+          "平成28〜令和2年度",
+          "変化に合わせて見直す"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "h28",
+      "start": 243,
+      "end": 266.3,
+      "narration": "平成28年度は、科学技術の進展です。問いは4つ。事業の概要に続けて、過去に入れた技術の影響、近い将来の新技術、さらに遠い将来の技術へと時間を進めて答えます。記事は、第5期科学技術基本計画のSociety 5.0の提唱を背景に挙げています。",
+      "caption": "平成28年度 科学技術の進展",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成28年度",
+        "sheetTitle": "平成28年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "科学技術の進展",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "過去から遠い将来まで",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "Society 5.0の提唱",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h28-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h29",
+      "start": 266.3,
+      "end": 282,
+      "narration": "平成29年度は、持続可能性です。前文は2015年に採択されたSDGsを含む目標に触れています。経済、社会、環境の課題を、過去、現在、将来に分けて書かせました。",
+      "caption": "平成29年度 持続可能性",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成29年度",
+        "sheetTitle": "平成29年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "事業の持続可能性",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "過去・現在・将来の課題",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "SDGsの採択後",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h29-secondary/article.mdx"
+    },
+    {
+      "sceneId": "h30",
+      "start": 282,
+      "end": 297.9,
+      "narration": "平成30年度は、働き方改革です。前文は平成29年3月の働き方改革実行計画を挙げています。現在の課題を2つ取り上げ、解決の技術や方策と、その障害と影響を答えます。",
+      "caption": "平成30年度 働き方改革",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成30年度",
+        "sheetTitle": "平成30年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "働き方改革",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "課題2つと解決策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "働き方改革実行計画",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/h30-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r01",
+      "start": 297.9,
+      "end": 315.5,
+      "narration": "令和元年度は、ヒューマンエラーです。計画段階と実施段階で実際に起きた例を1つずつ書き、さらに今後起こりうるエラーを1つ考えます。新しい技術や方策と、その実現の壁まで問われました。",
+      "caption": "令和元年度 ヒューマンエラー",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和元年度",
+        "sheetTitle": "令和元年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "ヒューマンエラー",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "過去の例と今後の対策",
+            "state": "done"
+          },
+          {
+            "label": "最後の問い",
+            "value": "新しい方策と実現の壁",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r01-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r02",
+      "start": 315.5,
+      "end": 332.1,
+      "narration": "令和2年度は、自然災害への事前の対策です。前文は前の年の多くの自然災害に触れています。事業場と自然現象を1つずつ選び、被害を3つ挙げて、対策と実施の順番を組み立てます。",
+      "caption": "令和2年度 自然災害への備え",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和2年度",
+        "sheetTitle": "令和2年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "自然災害の事前対策",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "被害3つと実施計画",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "前年の多くの災害",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r02-secondary/article.mdx"
+    },
+    {
+      "sceneId": "c2-recap",
+      "start": 332.1,
+      "end": 349.1,
+      "narration": "この5年は、対象がはっきりした社会の課題です。技術の進展、持続可能性、働き方、エラー、災害と並びます。現状を説明するだけでなく、変化の前後を比べて対応を選ぶ練習になります。",
+      "caption": "変化の前後を比べる練習に使う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "平成28〜令和2年度",
+        "sheetTitle": "平成28〜令和2年度",
+        "rows": [
+          {
+            "label": "平成28・29年度",
+            "value": "技術の進展・持続可能性",
+            "state": "done"
+          },
+          {
+            "label": "平成30・令和元年度",
+            "value": "働き方・ヒューマンエラー",
+            "state": "done"
+          },
+          {
+            "label": "令和2年度",
+            "value": "自然災害",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c3-title",
+      "start": 349.1,
+      "end": 357.4,
+      "narration": "最後は令和3年度から8年度です。データやデジタル、脱炭素、人口の問題が続きます。",
+      "caption": "第3章 令和3〜8年度",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章",
+        "items": [
+          "令和3〜8年度",
+          "直近の6年分"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "r03",
+      "start": 357.4,
+      "end": 370.5,
+      "narration": "令和3年度は、データの利活用です。現在の使い方、今後入れられる方法を2つ、そしておおむね5年から10年後の新しい使い方を書きます。",
+      "caption": "令和3年度 データ利活用",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和3年度",
+        "sheetTitle": "令和3年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "データ利活用",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "現在・今後・将来の使い方",
+            "state": "done"
+          },
+          {
+            "label": "将来の時期",
+            "value": "おおむね5〜10年後",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r03-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r04",
+      "start": 370.5,
+      "end": 386.4,
+      "narration": "令和4年度は、DXです。これまでのデジタル技術の移り変わりを振り返り、5か年の推進計画を考えます。13週で計画を作るタスクフォースの人選と工程まで問われました。",
+      "caption": "令和4年度 DX推進",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和4年度",
+        "sheetTitle": "令和4年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "DXの推進計画",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "13週の工程と体制",
+            "state": "done"
+          },
+          {
+            "label": "振り返り",
+            "value": "デジタル技術の移り変わり",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r04-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r05",
+      "start": 386.4,
+      "end": 404,
+      "narration": "令和5年度は、SWOT分析を使った組織の戦略です。強み、弱み、機会、脅威を掛け合わせ、3つの戦略と、障害の乗り越え方を書きます。前文は感染症の流行などのリスク要因を挙げています。",
+      "caption": "令和5年度 SWOTで戦略を立てる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和5年度",
+        "sheetTitle": "令和5年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "組織の戦略",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "戦略3つと障害の対策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "感染症の流行など",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r05-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r06",
+      "start": 404,
+      "end": 422.5,
+      "narration": "令和6年度は、カーボンニュートラルです。組織で5年以内に入れる施策を2つ書き、さらに2050年に向けた国の施策を2つ考えます。前文は2030年度の46パーセント削減の目標にも触れています。",
+      "caption": "令和6年度 カーボンニュートラル",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和6年度",
+        "sheetTitle": "令和6年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "カーボンニュートラル",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "組織と国の施策",
+            "state": "done"
+          },
+          {
+            "label": "前文の目標",
+            "value": "2030年度46%削減",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r06-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r07",
+      "start": 422.5,
+      "end": 438.2,
+      "narration": "令和7年度は、少子高齢化です。組織の課題と施策を2組、続けて日本全体の課題と施策を2組書きます。前文は、令和6年の出生数が70万人を割ったことを示しています。",
+      "caption": "令和7年度 少子高齢化",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和7年度",
+        "sheetTitle": "令和7年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "少子高齢化",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "組織と国の課題と施策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "出生数が70万人割れ",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r07-secondary/article.mdx"
+    },
+    {
+      "sceneId": "r08",
+      "start": 438.2,
+      "end": 457.9,
+      "narration": "令和8年度は、地方創生です。図の18項目から目指す成果を選び、地域の関係者と連携する取組を2つ書きます。国の施策も2つ求められました。前文は、前年に閣議決定された地方創生2.0基本構想を挙げています。",
+      "caption": "令和8年度 地方創生",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和8年度",
+        "sheetTitle": "令和8年度",
+        "rows": [
+          {
+            "label": "テーマ",
+            "value": "地方創生",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "取組と国の施策",
+            "state": "done"
+          },
+          {
+            "label": "時代",
+            "value": "地方創生2.0基本構想",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r08-secondary/article.mdx"
+    },
+    {
+      "sceneId": "c3-recap1",
+      "start": 457.9,
+      "end": 467.9,
+      "narration": "前半の3年は、データ利活用、DX、組織の戦略でした。組織の中の計画を、具体的に組み立てる問いです。",
+      "caption": "令和3〜5年度は組織の計画",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和3〜5年度",
+        "sheetTitle": "令和3〜5年度",
+        "rows": [
+          {
+            "label": "令和3年度",
+            "value": "データ利活用",
+            "state": "done"
+          },
+          {
+            "label": "令和4年度",
+            "value": "DX推進",
+            "state": "done"
+          },
+          {
+            "label": "令和5年度",
+            "value": "組織の戦略",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c3-recap2",
+      "start": 467.9,
+      "end": 479.8,
+      "narration": "後半の3年は、脱炭素、少子高齢化、地方創生です。3年とも、自分の組織の外に出て、国として取るべき施策まで聞かれました。",
+      "caption": "令和6〜8年度は国の施策も問う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "令和6〜8年度",
+        "sheetTitle": "令和6〜8年度",
+        "rows": [
+          {
+            "label": "令和6年度",
+            "value": "カーボンニュートラル",
+            "state": "done"
+          },
+          {
+            "label": "令和7年度",
+            "value": "少子高齢化",
+            "state": "done"
+          },
+          {
+            "label": "令和8年度",
+            "value": "地方創生",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-title",
+      "start": 479.8,
+      "end": 487.4,
+      "narration": "ここからは18年を横に並べて、変わったところと変わらないところを見ます。",
+      "caption": "第4章 何が変わったか",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章",
+        "items": [
+          "18年を横に並べる",
+          "変化と共通点"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-count",
+      "start": 487.4,
+      "end": 503.9,
+      "narration": "問いの数は、年度によって違いました。平成25年度と令和元年度は2つ、平成28年度と29年度は4つ、ほかの年度は3つです。型を固定せず、問題文の指定に合わせてください。",
+      "caption": "問いの数は2〜4個",
+      "visual": {
+        "kind": "sheet",
+        "heading": "問いの数",
+        "sheetTitle": "問いの数",
+        "rows": [
+          {
+            "label": "2つ",
+            "value": "平成25・令和元年度",
+            "state": "done"
+          },
+          {
+            "label": "4つ",
+            "value": "平成28・29年度",
+            "state": "done"
+          },
+          {
+            "label": "3つ",
+            "value": "そのほかの年度",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-scope",
+      "start": 503.9,
+      "end": 519,
+      "narration": "大きな変化は、問う範囲です。令和3年度から5年度の3つ目の問いは、自分の事業や組織の中の話でした。令和6年度からは、国として取るべき施策が加わりました。",
+      "caption": "令和6年度から国の施策が加わる",
+      "visual": {
+        "kind": "points",
+        "heading": "3つ目の問いの範囲",
+        "items": [
+          "令和3〜5は組織の中",
+          "令和6〜8は国の施策",
+          "問う範囲が広がった"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-five",
+      "start": 519,
+      "end": 531.5,
+      "narration": "変わらないのは軸です。経済性、人的資源、情報、安全、社会環境の5つの管理で考えることが、テーマが何であっても土台になります。",
+      "caption": "5つの管理で考える軸は続く",
+      "visual": {
+        "kind": "points",
+        "heading": "変わらない土台",
+        "items": [
+          "5つの管理で考える",
+          "経済性・安全など",
+          "テーマが変わっても同じ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-echo1",
+      "start": 531.5,
+      "end": 543.8,
+      "narration": "題材が、角度を変えてまた現れた例もあります。平成26年度は人口減少と施設の更新、令和7年度は少子高齢化と組織の施策でした。",
+      "caption": "人口の問題は角度を変えて出た",
+      "visual": {
+        "kind": "sheet",
+        "heading": "近い題材の例",
+        "sheetTitle": "近い題材の例",
+        "rows": [
+          {
+            "label": "平成26年度",
+            "value": "人口減少と施設の更新",
+            "state": "done"
+          },
+          {
+            "label": "令和7年度",
+            "value": "少子高齢化と施策",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-echo2",
+      "start": 543.8,
+      "end": 560.8,
+      "narration": "平成23年度の事業継続の備えと、令和2年度の自然災害の事前対策。平成28年度の技術の進展と、令和3年度と4年度のデータやDX。こちらも、近い材料を別の問い方で扱っています。",
+      "caption": "近い材料を別の問い方で扱う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "近い題材の例",
+        "sheetTitle": "近い題材の例",
+        "rows": [
+          {
+            "label": "平成23・令和2年度",
+            "value": "事業を脅かす事態への備え",
+            "state": "done"
+          },
+          {
+            "label": "平成28・令和3・4年度",
+            "value": "技術の進展とデジタル",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c4-old",
+      "start": 560.8,
+      "end": 578,
+      "narration": "だから古い年度も役に立ちます。テーマは時代に合わせて変わりますが、前提を置き、対策を選び、影響を確かめる考え方は練習できます。同じテーマがまた出る、という意味ではありません。",
+      "caption": "古い年度は考え方の練習になる",
+      "visual": {
+        "kind": "points",
+        "heading": "古い年度の使いどころ",
+        "items": [
+          "考え方の練習に使う",
+          "同じ出題の予告ではない",
+          "影響を確かめる練習"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-title",
+      "start": 578,
+      "end": 586,
+      "narration": "では、どの年度から読むかを決めます。ここからは当サイトのおすすめの順番です。",
+      "caption": "第5章 読む順番を決める",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章",
+        "items": [
+          "どの年度から読むか",
+          "当サイトのおすすめ"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-order",
+      "start": 586,
+      "end": 598.9,
+      "narration": "3段階で進めます。最初に令和3年度から8年度、次に平成28年度から令和2年度、最後に、平成21年度から27年度の中から選びます。",
+      "caption": "3段階で読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "読む順番",
+        "sheetTitle": "読む順番",
+        "rows": [
+          {
+            "label": "1段目",
+            "value": "令和3〜8年度の6年分",
+            "state": "done"
+          },
+          {
+            "label": "2段目",
+            "value": "平成28〜令和2の5年分",
+            "state": "done"
+          },
+          {
+            "label": "3段目",
+            "value": "平成21〜27から選ぶ",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-step1",
+      "start": 598.9,
+      "end": 615.7,
+      "narration": "1段目は、令和8年度から順にさかのぼります。直近ほど、今の問い方に近いからです。時間が取れない人は、国の施策まで問われた令和6年度から8年度の3年分を先に読んでください。",
+      "caption": "時間がなければ令和6〜8年度",
+      "visual": {
+        "kind": "points",
+        "heading": "1段目の読み方",
+        "items": [
+          "令和8年度からさかのぼる",
+          "国の施策まで問う年",
+          "時間がなければ3年分"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-step1b",
+      "start": 615.7,
+      "end": 630.8,
+      "narration": "読むときは、解答を見る前に問題文だけを読みます。指定された数、対象の範囲、時期の指定に印を付けます。テーマ名より、こうした条件のほうが答案を左右します。",
+      "caption": "問題文の条件に印を付ける",
+      "visual": {
+        "kind": "points",
+        "heading": "読むときの作業",
+        "items": [
+          "指定された数",
+          "対象の範囲",
+          "時期の指定"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-step2",
+      "start": 630.8,
+      "end": 645.5,
+      "narration": "2段目の5年分では、いまの状況と、対策した後の姿を1行ずつ書き出します。働き方、自然災害、ヒューマンエラーは、身近な事業に置き換えやすい題材です。",
+      "caption": "いまの状況と対策後を1行で書く",
+      "visual": {
+        "kind": "points",
+        "heading": "2段目の読み方",
+        "items": [
+          "いまの状況を1行",
+          "対策した後を1行",
+          "自分の事業に置く"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-step3",
+      "start": 645.5,
+      "end": 664.8,
+      "narration": "3段目は、全部を通しで読まなくてかまいません。弱いと感じる型で選びます。事前の備えなら21年度と23年度、進行中の見直しなら24年度、維持と更新なら25年度と26年度、リスク分析なら27年度です。",
+      "caption": "弱い型で年度を選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3段目の選び方",
+        "sheetTitle": "3段目の選び方",
+        "rows": [
+          {
+            "label": "事前の備え",
+            "value": "平成21・23年度",
+            "state": "done"
+          },
+          {
+            "label": "途中の見直し",
+            "value": "平成24年度",
+            "state": "done"
+          },
+          {
+            "label": "維持と更新",
+            "value": "平成25・26年度",
+            "state": "done"
+          },
+          {
+            "label": "リスクの分析",
+            "value": "平成27年度",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "c5-next",
+      "start": 664.8,
+      "end": 680.5,
+      "narration": "平成22年度は、条件の変化でデメリットがどう出るかを考える練習に向きます。どの年度も、読んだあとに自分の経験1つを当てはめて、骨子を数行で書いてみてください。",
+      "caption": "読んだら骨子を数行で書く",
+      "visual": {
+        "kind": "points",
+        "heading": "読んだあとの一歩",
+        "items": [
+          "自分の経験を1つ",
+          "骨子を数行で書く",
+          "平成22年度は変化の練習"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "q-title",
+      "start": 680.5,
+      "end": 688.3,
+      "narration": "最後に2問だけ確認します。声に出して答えてから、次の画面に進んでください。",
+      "caption": "通しの確認 2問",
+      "visual": {
+        "kind": "cover",
+        "heading": "通しの確認",
+        "items": [
+          "2つの問い",
+          "声に出して答える"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "q1",
+      "start": 688.3,
+      "end": 701.8,
+      "narration": "1問目です。SWOT分析を使って、組織の戦略を立てる問題が出たのは、令和の何年度でしょうか。",
+      "caption": "1問目 SWOTの年度は",
+      "visual": {
+        "kind": "points",
+        "heading": "1問目",
+        "items": [
+          "SWOT分析の戦略立案",
+          "令和の何年度？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r05-secondary/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "a1",
+      "start": 701.8,
+      "end": 709.6,
+      "narration": "答えは令和5年度です。3つの戦略を、それぞれ1枚以内にまとめる問いでした。",
+      "caption": "答え 令和5年度",
+      "visual": {
+        "kind": "sheet",
+        "heading": "1問目の答え",
+        "sheetTitle": "1問目の答え",
+        "rows": [
+          {
+            "label": "年度",
+            "value": "令和5年度",
+            "state": "done"
+          },
+          {
+            "label": "書くこと",
+            "value": "戦略3つ",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/r05-secondary/article.mdx"
+    },
+    {
+      "sceneId": "q2",
+      "start": 709.6,
+      "end": 721,
+      "narration": "2問目です。国の施策まで答える問いが続いたのは、何年度からでしょうか。",
+      "caption": "2問目 国の施策はいつから",
+      "visual": {
+        "kind": "points",
+        "heading": "2問目",
+        "items": [
+          "国として取るべき施策",
+          "何年度から続いた？"
+        ]
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx",
+      "thinkSec": 4
+    },
+    {
+      "sceneId": "a2",
+      "start": 721,
+      "end": 730.9,
+      "narration": "答えは令和6年度からです。令和7年度、8年度も続きました。次の年度も同じ形になるとは限りません。",
+      "caption": "答え 令和6年度から",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2問目の答え",
+        "sheetTitle": "2問目の答え",
+        "rows": [
+          {
+            "label": "令和6年度",
+            "value": "脱炭素の国の施策",
+            "state": "done"
+          },
+          {
+            "label": "令和7年度",
+            "value": "人口の国の施策",
+            "state": "done"
+          },
+          {
+            "label": "令和8年度",
+            "value": "地方創生の国の施策",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "end-recap",
+      "start": 730.9,
+      "end": 748.7,
+      "narration": "まとめます。先に令和3年度から8年度、次に平成28年度から令和2年度、最後は平成21年度から27年度の中から、弱い型を選んで読みます。平成19年度と20年度は、確認できていません。",
+      "caption": "読む順番のまとめ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "読み順のまとめ",
+        "sheetTitle": "読み順のまとめ",
+        "rows": [
+          {
+            "label": "先に",
+            "value": "令和3〜8年度",
+            "state": "done"
+          },
+          {
+            "label": "次に",
+            "value": "平成28〜令和2年度",
+            "state": "done"
+          },
+          {
+            "label": "選んで",
+            "value": "平成21〜27年度",
+            "state": "done"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "sceneId": "end-cta",
+      "start": 748.7,
+      "end": 764.2,
+      "narration": "年度ごとのテーマの一覧と、問題文の読み方は、概要欄の解説記事にまとめています。まず令和8年度の問題文を開いて、指定の数に印を付けるところから始めてください。",
+      "caption": "概要欄の解説記事へ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "次にやること",
+        "sheetTitle": "次にやること",
+        "rows": [
+          {
+            "label": "まず開く",
+            "value": "令和8年度の問題文"
+          },
+          {
+            "label": "印を付ける",
+            "value": "指定の数"
+          },
+          {
+            "label": "概要欄の記事",
+            "value": "テーマの一覧と読み方"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
+}

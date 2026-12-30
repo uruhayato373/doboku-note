@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "tweet-01-question-four-parts": {
+      "promptSha256": "eeb32a2106635cf617bd700bd50353ee0d2bbb97311b1ac27ce06b14909e6c47",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:37:34.236Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "fbeee0af586ccbe9960b32189d8e76637e1c5f7982c0f59275647018536874ce",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-01-question-four-parts.fbeee0af.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-02-widen-then-narrow": {
+      "promptSha256": "264bfcbdc58700cddf6b358fe355d3a70a4d0065056a09c2afab9f09b67aa3f7",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:37:49.872Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "99397c2bb8bc4f1f7ffd3a3ef469ac3936d57e02d89b566506af11fa5e868d1f",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-02-widen-then-narrow.99397c2b.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-04-evidence-five-questions": {
+      "promptSha256": "2d7cf16856ebef9c9e09a2184e7911f75032edefac236d318bee31fbdc84922e",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:38:26.410Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "6dd1cbffbfeb1c70ff2d5ab7aa64a9a90bb430090779dcaba8ba51ff7dec9e93",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-04-evidence-five-questions.6dd1cbff.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-03-four-blocks": {
+      "promptSha256": "f6f96c0bc031140da3739dcd7e8da67c562401299b43d0afe2624aef8102d1a3",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:38:35.224Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a762985b9e7490d46f3d024082d6f0fb6937caf5601e68026d9f5fb5c9d919cf",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-03-four-blocks.a762985b.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-05-risk-as-side-effect": {
+      "promptSha256": "f1f78037cc3a2c2a81eb3c11b5f3686cd11c49faf25e821d9630b2fb86163f95",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:39:02.143Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "79d58bcd86d3a90e855ef871d32c4c1093baac1d7b66848de78800a601459947",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-05-risk-as-side-effect.79d58bcd.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-06-execution-four-steps": {
+      "promptSha256": "dc714d5788f587cce8193851de01775ffd1139ee57bb4f69c224a6b6cfb58021",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:39:25.843Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2625f42e6096447e13266653745fcf885a7ba6c8ff1b54b9734f45569947ecae",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-06-execution-four-steps.2625f42e.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "tweet-07-page-allocation": {
+      "promptSha256": "ff7cb0faf7e57a7bf038baf56d82d92562058745ac04a85986542c9e6c75b0f3",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:39:31.692Z",
+      "verdict": "ok",
+      "width": 1672,
+      "height": 941,
+      "sha256": "350033d2d2bd24544e9a57ee3dd05c6efbe87302df0b2d8ffab2c0d25702a7c9",
+      "path": ".tmp/media/sns-figures/x--draft--135-pe-essay-diagrams-2027/tweet-07-page-allocation.350033d2.png",
+      "reason": "",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}
