@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T04:57:26.004Z",
+  "checkedAt": "2026-12-30T03:44:06.629Z",
   "channel": "youtube",
-  "targets": 186,
-  "checked": 186,
-  "observed": 186,
-  "advanced": [],
+  "targets": 191,
+  "checked": 191,
+  "observed": 191,
+  "advanced": [
+    "civil-construction-1/owner-zumen-yomikata/youtube.longform"
+  ],
   "goneMarked": [],
   "findings": []
 }

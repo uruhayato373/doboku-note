@@ -4679,7 +4679,7 @@
       "work": "owner-zumen-yomikata",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "civil-construction-1/owner-zumen-yomikata/youtube.longform/cover",
         "scene-001": "civil-construction-1/owner-zumen-yomikata/youtube.longform/scene-001",
@@ -4805,11 +4805,12 @@
       "platform": {
         "id": "FgeazcB_pyQ",
         "url": "https://www.youtube.com/watch?v=FgeazcB_pyQ",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/civil-construction-1/owner-zumen-yomikata/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-30T03:44:06.629Z"
+        },
+        "publishedAt": "2026-12-30T03:15:04.000Z"
       },
       "thumbnail": {
         "status": "set",
