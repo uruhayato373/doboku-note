@@ -28389,10 +28389,30 @@
         "page": "https://gyosei-shiken.or.jp/doc/exam/index.html",
         "windowYears": 6,
         "publishLagDays": null,
-        "policy": "センターが直近の令和2〜7年度の試験問題（PDF）と正解（HTML）を掲載する。文章理解（問題58〜60）など著作権の都合で省かれた問題がある。試験問題の著作権はセンターに帰属し、掲載には許諾が必要（運営者が許諾を取得済み・2026-12-12 回答）。正解の HTML は取得日に PDF に印刷して保存した。令和3〜7年度の 5 回分を取得（令和2年度は未取得）。"
+        "policy": "センターが直近の令和2〜7年度の試験問題（PDF）と正解（HTML）を掲載する。文章理解（問題58〜60）など著作権の都合で省かれた問題がある。試験問題の著作権はセンターに帰属し、掲載には許諾が必要（運営者が許諾を取得済み・2026-12-12 回答）。正解の HTML は取得日に PDF に印刷して保存した。令和2〜7年度の 6 回分を取得（令和2年度は 2026-12-27 に取得）。"
       },
       "otherSources": [],
       "years": [
+        {
+          "year": 2020,
+          "official": "listed",
+          "files": [
+            {
+              "kind": "question",
+              "section": "試験問題",
+              "file": "R02/R02_試験問題.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/pdf/r2_mondai.pdf",
+              "acquiredAt": "2026-12-27"
+            },
+            {
+              "kind": "answer",
+              "section": "試験問題の正解",
+              "file": "R02/R02_試験問題の正解.pdf",
+              "sourceUrl": "https://gyosei-shiken.or.jp/doc/exam/r2ans.html",
+              "acquiredAt": "2026-12-27"
+            }
+          ]
+        },
         {
           "year": 2021,
           "official": "listed",
