@@ -17,8 +17,7 @@ name: ☁️ Cloudflare zone analytics (daily) + config audit (Friday)
 #   rc=2（ドリフトあり）は**是正 or 承認するまで赤が正常**。手動実行の accept_baseline: true で現在値を新しい baseline として
 #   commit すると緑に戻る。
 #
-# 前提 Secrets: CLOUDFLARE_ANALYTICS_API_TOKEN（Zone Settings:Read を含む読み取り専用・無ければ CLOUDFLARE_API_TOKEN に fallback）
-#   / CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID
+# 前提 Secrets: CLOUDFLARE_API_TOKEN（権限の一覧は ci-cd-security-hardening.md「Cloudflare の鍵」）/ CLOUDFLARE_ACCOUNT_ID
 
 on:
   schedule:
@@ -99,7 +98,6 @@ jobs:
         if: steps.plan.outputs.analytics == 'true'
         continue-on-error: true
         env:
-          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
@@ -134,7 +132,6 @@ jobs:
         if: steps.plan.outputs.config == 'true'
         continue-on-error: true
         env:
-          CLOUDFLARE_ANALYTICS_API_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_API_TOKEN }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           ACCEPT_BASELINE: ${{ inputs.accept_baseline }}
