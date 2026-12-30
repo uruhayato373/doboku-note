@@ -101976,6 +101976,45 @@
       "width": 1200,
       "height": 630,
       "srcHash": "657938fe4d5996af"
+    },
+    "content/site/administrative-scrivener/primary-r01-tashi-kijutsu/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/administrative-scrivener/primary-r01-tashi-kijutsu/ogp.png",
+      "sha256": "184f895068f500c0cafac00edf662599e9ff34fec44b5c98a9bc68359c9df065",
+      "bytes": 62966,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-30T23:43:23.452Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "d33ddfe050ac1f4c"
+    },
+    "content/site/administrative-scrivener/primary-r01-kiso/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/administrative-scrivener/primary-r01-kiso/ogp.png",
+      "sha256": "b24d8fbbdf4c9986ac4771f5324e9c1b201f2d9ec566c8057f04314748432c25",
+      "bytes": 62484,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-30T23:43:23.489Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "18547a53f50dd2d8"
+    },
+    "content/site/administrative-scrivener/primary-r01-houreitou/ogp.png": {
+      "bucket": "public",
+      "r2Key": "posts/administrative-scrivener/primary-r01-houreitou/ogp.png",
+      "sha256": "e3c9f7df21b61fb052f54ca4369a4b6b208b9eae0d2cc7b4314343e4de599541",
+      "bytes": 59980,
+      "visibility": "public",
+      "regenerable": false,
+      "group": "site-ogp-png",
+      "verifiedAt": "2026-12-30T23:43:23.515Z",
+      "width": 1200,
+      "height": 630,
+      "srcHash": "01855e85762cee24"
     }
   },
   "note": "DN-0111 Phase 3。秘密値・署名 URL・絶対パスを書かないこと。",
