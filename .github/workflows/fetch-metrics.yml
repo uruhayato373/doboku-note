@@ -261,15 +261,14 @@ jobs:
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: npm run fetch-ga4-cta-clicks -- --by-experiment
 
-      # 1級土木PWA Phase 0: 無料演習→Premium関心の匿名ファネル。
-      # eventName別 totalUsers を成功判定に使い、eventCount の重複を購入希望人数へ足さない。
-      - name: Fetch GA4 (quiz Premium Phase 0 funnel)
+      # 無料演習の利用（開始・完了・復習・note への移動）。人数は eventName 別の totalUsers で数える。
+      - name: Fetch GA4 (free quiz usage)
         env:
           GOOGLE_SERVICE_ACCOUNT_KEY_PATH: ./credentials/gsc-service-account.json
           GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
         run: node scripts/search/fetch-ga4-quiz-funnel.mjs
 
-      - name: Report quiz Premium Phase 0 gate
+      - name: Report free quiz usage
         run: node scripts/reports/report-quiz-premium-funnel.mjs
 
       # アフィリ面改善用: 配置別（cta_placement）の可視 impression / click。

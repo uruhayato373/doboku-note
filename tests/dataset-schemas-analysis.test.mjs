@@ -96,21 +96,28 @@ test('MonetizationCoverage: 実データが通り、導線の判定と集計の�
   assertOk(S, broken(c, (x) => { x.meta.clickWindow = null; x.meta.clickFile = null; for (const r of x.rows) { r.noteClicks = null; r.affClicks = null; } }));
 });
 
-// ---- 演習アプリの有料化ファネル ------------------------------------------------------------
+// ---- 無料演習の利用 ------------------------------------------------------------------------
 
-test('QuizPremiumFunnel: 実データが通り、未計測の形と判定の食い違いが落ちる', () => {
+test('QuizPremiumFunnel: 実データと 2026-12-30 までの記録が通り、未計測の形と判定の食い違いが落ちる', () => {
   const S = SCHEMAS.QuizPremiumFunnel;
   const f = latest('analysis.quiz-premium-funnel');
   assertOk(S, f);
-  assertOk(S, { schemaVersion: 1, measured: false, status: 'not_measured', source: null, metrics: null, gates: null });
-  assertFails(S, { schemaVersion: 1, measured: false, status: 'collecting', source: null, metrics: null, gates: null }, /status/);
+  assertOk(S, { schemaVersion: 1, measured: false, status: 'not_measured', source: null, metrics: null });
+  assertFails(S, { schemaVersion: 1, measured: false, status: 'measured', source: null, metrics: null }, /status/);
   assertFails(S, broken(f, (x) => { delete x.metrics.quizUsers; }), /quizUsers/);
   assertFails(S, broken(f, (x) => { x.status = 'done'; }), /status/);
+  assertFails(S, broken(f, (x) => { x.status = 'collecting'; }), /gates の有無/);
   assertFails(S, broken(f, (x) => { x.source.endDate = '2026/10/01'; }), /endDate/);
-  assertFails(S, broken(f, (x) => { x.gates.quizUsers100 = true; }), /利用者 100 人/);
-  assertFails(S, broken(f, (x) => { x.status = 'ready'; }), /3 条件/);
-  assertFails(S, broken(f, (x) => { x.metrics.premiumIntentRate = 0.3; }), /5%/);
   assertFails(S, broken(f, (x) => { delete x.schemaVersion; }), /schemaVersion/);
+  const old = broken(f, (x) => {
+    x.status = 'collecting';
+    x.metrics = { ...x.metrics, quizUsers: 2, premiumViewUsers: 1, premiumIntentUsers: 0, premiumIntentRate: 0, emailInterestUsers: 0, lineInterestUsers: 0 };
+    x.gates = { quizUsers100: false, premiumIntentRate5Pct: false, premiumIntentUsers10: false };
+  });
+  assertOk(S, old);
+  assertFails(S, broken(old, (x) => { x.gates.quizUsers100 = true; }), /利用者 100 人/);
+  assertFails(S, broken(old, (x) => { x.status = 'ready'; }), /3 条件/);
+  assertFails(S, broken(old, (x) => { x.metrics.premiumIntentRate = 0.3; }), /5%/);
 });
 
 // ---- 転職アフィリエイトのファネル ----------------------------------------------------------

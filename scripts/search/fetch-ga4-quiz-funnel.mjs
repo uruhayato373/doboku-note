@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/** 1級土木 無料演習のPhase 0ファネルをGA4 Data APIから取得する。 */
+/** 1級土木 無料演習の利用をGA4 Data APIから取得する。 */
 import { BetaAnalyticsDataClient } from '@google-analytics/data';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -12,7 +12,7 @@ import { QUIZ_FUNNEL_EVENT_NAMES, quizFunnelRows } from '../lib/quiz-premium-fun
 loadLocalEnv();
 
 const PAGE_PATH = '/tools/kakomon-quiz';
-// 技術士一次の演習。有料化の判定（PAGE_PATH）には混ぜず、復習・2回目の完了・記述への移動を数えるために別の行で取る
+// 技術士一次の演習。1級土木（PAGE_PATH）には混ぜず、復習・2回目の完了・記述への移動を数えるために別の行で取る
 const PE_PAGE_PATH = '/tools/kakomon-quiz/pe-first-stage';
 const argv = process.argv.slice(2);
 const value = (flag, fallback) => {
