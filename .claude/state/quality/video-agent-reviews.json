@@ -1278,6 +1278,14 @@
       "visualDigest": "595d92daa6e093c3d0fae6d8eaaa163e28acf69252c4a4f0707b68910b3c902a",
       "finalDigest": "04729ba910a5fbc6445ac8af2f4d82553a160d2ea17c198281cf0644d383b745",
       "contentDigest": "04729ba910a5fbc6445ac8af2f4d82553a160d2ea17c198281cf0644d383b745"
+    },
+    "civil-construction-2/c2-ichiji-soumatome/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全98場面の一覧画像、題名、概要欄、台本を確認。章の時刻9件はレンダーマニフェスト（動画sha一致）と一致し、場面順は台本と一致。主CTAはnoteの過去問PDF。出題回数の数え直し、音声、動画の再生は未確認",
+      "at": "2026-12-30T11:55:38.822Z",
+      "visualDigest": "48dfba865a02455260f3fd496db5a153c51ba0a3b3b8a81f2a3595322be64819",
+      "finalDigest": "0b939344817fbc05dfd99e24af8e047a915af9a052c4abe785b37de2805bff46",
+      "contentDigest": "0b939344817fbc05dfd99e24af8e047a915af9a052c4abe785b37de2805bff46"
     }
   }
 }
