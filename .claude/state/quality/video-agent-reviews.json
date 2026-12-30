@@ -1302,6 +1302,30 @@
       "visualDigest": "3bb787dc6cd1612f342ed83f319706c7e887991bd5dbcedf0d327e6948fbdf36",
       "finalDigest": "8b4e5bb96a053111643b3ffe42be333d56d55fe9ed508ca1e958d08fa093a5b5",
       "contentDigest": "8b4e5bb96a053111643b3ffe42be333d56d55fe9ed508ca1e958d08fa093a5b5"
+    },
+    "civil-construction-1/c1-ichiji-sekou-kanri-soumatome/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全99場面の一覧画像、題名、概要欄、台本を確認。章の時刻はレンダーマニフェスト（動画sha一致）と一致し、場面順は台本と一致。経路・余裕・管理限界・CpとCpkの計算は検算済み。主CTAはnoteの出る順合格ノート。出題年数の数え直し、音声、動画の再生は未確認",
+      "at": "2026-12-30T12:14:01.680Z",
+      "visualDigest": "1c87310a72bed280218613a027b9383ce2cbe57092643f5ca836bb9e9add9a7d",
+      "finalDigest": "fef3ffcc3b280dbfb5cd6ee492ba2b63279c77dcb6cd961794159133f65d4dd4",
+      "contentDigest": "fef3ffcc3b280dbfb5cd6ee492ba2b63279c77dcb6cd961794159133f65d4dd4"
+    },
+    "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全56場面の一覧画像、題名、概要欄、台本を確認。場面順は台本と一致し、試問事項・配点・20分・60%の基準はサイトの口頭試験の記事と一致。架空と想定の区別あり。CTAはサイトの記事1件。章の時刻は概要欄に無し。音声と動画の再生は未確認",
+      "at": "2026-12-30T12:17:04.885Z",
+      "visualDigest": "82ee2ed9ace048a5e4ca2d43735a24ca94cd03b49dcd4fe3f21adf1d5c797cb6",
+      "finalDigest": "3deea86c1daf3626b3a7c47d6d242376050bb7917bdce2a67b4800614579a27d",
+      "contentDigest": "3deea86c1daf3626b3a7c47d6d242376050bb7917bdce2a67b4800614579a27d"
+    },
+    "pe-comprehensive-management/cem-kijutsu-20nen/youtube.longform": {
+      "verdict": "pass",
+      "note": "表紙と全52場面の一覧画像、題名、概要欄、台本を確認。題名・表紙の18年と平成21〜令和8年度は画面の範囲と一致（10年と8年）。場面順は台本と一致し、リンク先の記事に令和8年度までのテーマ一覧あり。章の時刻は概要欄に無し。音声と動画の再生は未確認",
+      "at": "2026-12-30T12:20:04.169Z",
+      "visualDigest": "dc9c35655cdc0792a623fdac5c4d799aa10f37d6fd7ed734867536776a1cb368",
+      "finalDigest": "4cd1d54676cd83b14c537fecc724cf844bcef80b071790214691eea805490327",
+      "contentDigest": "4cd1d54676cd83b14c537fecc724cf844bcef80b071790214691eea805490327"
     }
   }
 }

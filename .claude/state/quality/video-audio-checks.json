@@ -6486,6 +6486,274 @@
         "expected": 7257,
         "heard": 6846
       }
+    },
+    "civil-construction-1/c1-ichiji-sekou-kanri-soumatome/youtube.longform": {
+      "videoSha256": "ddb2af4b45a32d80695e7fa51dc83825071ef4e37dff08feaa03e2b8b6944894",
+      "at": "2026-12-30T12:13:05.481Z",
+      "similarity": 0.952,
+      "sceneSimilarityMin": 0.602,
+      "sceneSimilarityMinScene": 77,
+      "sceneCount": 99,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "35問",
+          "expected": "サンジュウゴモン"
+        },
+        {
+          "scene": 3,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 20,
+          "token": "3章",
+          "expected": "サンショオ"
+        },
+        {
+          "scene": 33,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 39,
+          "token": "3引",
+          "expected": "サンヒキ"
+        },
+        {
+          "scene": 41,
+          "token": "B",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 50,
+          "token": "5メートル",
+          "expected": "ゴメエトル"
+        },
+        {
+          "scene": 58,
+          "token": "5メートル",
+          "expected": "ゴメエトル"
+        },
+        {
+          "scene": 60,
+          "token": "7日",
+          "expected": "ナノカ"
+        },
+        {
+          "scene": 79,
+          "token": "1未",
+          "expected": "イチヒツジ"
+        },
+        {
+          "scene": 80,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 80,
+          "token": "12センチ",
+          "expected": "ジュウニセンチ"
+        },
+        {
+          "scene": 92,
+          "token": "500立",
+          "expected": "ゴヒャクダテ"
+        },
+        {
+          "scene": 94,
+          "token": "300平",
+          "expected": "サンビャクタイラ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 7157,
+        "heard": 6900
+      }
+    },
+    "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform": {
+      "videoSha256": "9c33ebe902c6e0e164ea714ba3d4974a293435be09d886a771f5c7d94e2f62ff",
+      "at": "2026-12-30T12:16:33.224Z",
+      "similarity": 0.981,
+      "sceneSimilarityMin": 0.915,
+      "sceneSimilarityMinScene": 5,
+      "sceneCount": 56,
+      "tokenMisreads": [
+        {
+          "scene": 13,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 16,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 20,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 24,
+          "token": "A",
+          "expected": "エイ"
+        },
+        {
+          "scene": 31,
+          "token": "A",
+          "expected": "エイ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 5010,
+        "heard": 4815
+      }
+    },
+    "pe-comprehensive-management/cem-kijutsu-20nen/youtube.longform": {
+      "videoSha256": "6662c5fae9f092f68d59606283553e760a24d582618d782bc3d72f1a902495c9",
+      "at": "2026-12-30T12:19:24.212Z",
+      "similarity": 0.982,
+      "sceneSimilarityMin": 0.841,
+      "sceneSimilarityMinScene": 46,
+      "sceneCount": 52,
+      "tokenMisreads": [
+        {
+          "scene": 3,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 6,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 6,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 8,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 9,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 9,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 12,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 16,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 16,
+          "token": "Society",
+          "expected": "ソサエティイ"
+        },
+        {
+          "scene": 17,
+          "token": "SDGs",
+          "expected": "エスディイジイズ"
+        },
+        {
+          "scene": 18,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 20,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 20,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 23,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 25,
+          "token": "SWOT分",
+          "expected": "エスダブリュウオオティイブン"
+        },
+        {
+          "scene": 25,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 28,
+          "token": "18項",
+          "expected": "ジュウハッコオ"
+        },
+        {
+          "scene": 32,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 32,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 34,
+          "token": "5",
+          "expected": "ゴ"
+        },
+        {
+          "scene": 42,
+          "token": "1行",
+          "expected": "イチギョオ"
+        },
+        {
+          "scene": 44,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 46,
+          "token": "SWOT分",
+          "expected": "エスダブリュウオオティイブン"
+        },
+        {
+          "scene": 47,
+          "token": "3",
+          "expected": "サン"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0.1,
+      "chars": {
+        "expected": 3839,
+        "heard": 3750
+      }
     }
   }
 }

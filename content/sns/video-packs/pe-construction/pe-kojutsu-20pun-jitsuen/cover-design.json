@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-kojutsu-20pun-jitsuen/work/cover-pop.e8c5c62a.png",
+        "sha256": "e8c5c62af514ddfaba4f36f8209a5876aeac97149dcf131a1476d96a5c8180a0",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "3fa587f74826fcdbffa90566ad7f0a95773897a5dc983177bc851065114ba7a7"
+      }
     }
   }
 }
