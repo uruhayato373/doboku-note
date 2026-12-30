@@ -1355,6 +1355,8 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **観測（2026-12-31）**　2026-12-31 運営者の承認で、doboku-note と stats47 の最低 TLS を 1.0 から 1.2 へ（サイトと画像配信の両方）、Smart Tiered Cache をオンにした。stats47 の AI のエージェントも許可へ変えた（変更前7日は ChatGPT-User が許可2・失敗733）。監査の基準は最低 TLS だけ更新
 
+**観測（2026-12-31）**　2026-12-31 運営者の承認で doboku-note.com の使っていない NS 6件（email・k8s・ns2 の各 dns1.onamae.com と dns2.onamae.com・TTL 自動）を削除した。2026-03-19（UTC）の登録時の取り込みの残り。残り18件は変わらず、サイト・画像・メールの記録は有効。戻すときは同じ内容で作り直す
+
 
 
 
