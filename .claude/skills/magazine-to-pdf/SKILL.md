@@ -35,9 +35,10 @@ note マガジンの `article.md` を、紙に印刷して読むための A4 PDF
 
 1. 今の `pdf/{out}.pdf` を別の場所へ控え、新しい PDF を同じ名前で置く。`deliveryCopy` がある記事は `sha256` だけを新版に替える（`previousSha256` は記事直下に残る旧版の値なので触らない）。無い記事には足さない
 2. 公開 API（`/api/v3/notes/<noteId>`）の応答を控える。本文に未反映の直しが無いことを `check-note-republish` で確かめる（本文も一緒に貼り直されるため）
-3. `node scripts/note/note-update-body.mjs --article <article.md> --reattach-pdf --commit`。1 本目を確かめてから `--list` で残りを流す
-4. 控えと比べる。本文・題名・価格が同じで、`remained_file_num`（有料側の添付）が前と同じ数なら合格
-5. `drive-vault-sync --group note-delivery-pdf --commit` で登録し、反映の記録・台帳・`magazine-pdf.json` を同じ commit に入れる。push の前に `node --test tests/note-delivery-copy.test.mjs` を通す（pre-commit では回らない）
+3. `node scripts/storage/drive-vault-sync.mjs --group note-delivery-pdf --commit` で新版を Drive へ登録する。貼る前に行う（控えと違う版は `note-update-body` と `note-attach-file` が止める）
+4. `node scripts/note/note-update-body.mjs --article <article.md> --reattach-pdf --commit`。1 本目を確かめてから `--list` で残りを流す
+5. 控えと比べる。本文・題名・価格が同じで、`remained_file_num`（有料側の添付）が前と同じ数なら合格
+6. 反映の記録・台帳・`magazine-pdf.json` を同じ commit に入れる。push の前に `node --test tests/note-delivery-copy.test.mjs` を通す（pre-commit では回らない）
 
 `note-attach-file` は足すだけで古い添付を外さないので、差し替えには使わない。ログイン済みのブラウザを使うほかの処理（土曜の収集など）と重ならなければ、時刻は選ばない。
 
