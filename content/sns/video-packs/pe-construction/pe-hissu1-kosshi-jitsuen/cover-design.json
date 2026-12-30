@@ -20,7 +20,14 @@
         "variant": "explain",
         "authority": "総監が制作"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-hissu1-kosshi-jitsuen/work/cover-pop.4faf6d22.png",
+        "sha256": "4faf6d225490a5c148b679b639c360a476932039675f1b7039bb1b015d422a7f",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "49a21ead5804e8cb3bf9d34e0585c4a13256f7b9a1aba292adaef1f0fee79ab3"
+      }
     }
   }
 }

@@ -6232,6 +6232,138 @@
         "expected": 4250,
         "heard": 4068
       }
+    },
+    "pe-construction/pe-hissu1-kosshi-jitsuen/youtube.longform": {
+      "videoSha256": "a65ec47956cb90ea3d20192d0985d8fe00b2f6dcf5d1fecb24b281a5bc366388",
+      "at": "2026-12-30T11:44:59.830Z",
+      "similarity": 0.976,
+      "sceneSimilarityMin": 0.894,
+      "sceneSimilarityMinScene": 32,
+      "sceneCount": 62,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 3,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 3,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 56,
+          "token": "234字",
+          "expected": "ニヒャクサンジュウヨンジ"
+        },
+        {
+          "scene": 60,
+          "token": "I",
+          "expected": "アイ"
+        },
+        {
+          "scene": 61,
+          "token": "I",
+          "expected": "アイ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 5173,
+        "heard": 5032
+      }
+    },
+    "civil-construction-2/c2-ichiji-soumatome/youtube.longform": {
+      "videoSha256": "099be85dfbbd9db626ba78a3d8f9fc1c58a7aae8afb0722a814191efd046a33a",
+      "at": "2026-12-30T11:51:34.078Z",
+      "similarity": 0.946,
+      "sceneSimilarityMin": 0.8,
+      "sceneSimilarityMinScene": 51,
+      "sceneCount": 98,
+      "tokenMisreads": [
+        {
+          "scene": 0,
+          "token": "2級",
+          "expected": "ニキュウ"
+        },
+        {
+          "scene": 10,
+          "token": "CBR試",
+          "expected": "シイビイアアルタメシ"
+        },
+        {
+          "scene": 11,
+          "token": "N値",
+          "expected": "エヌチ"
+        },
+        {
+          "scene": 18,
+          "token": "600立",
+          "expected": "ロッピャクダテ"
+        },
+        {
+          "scene": 19,
+          "token": "750立",
+          "expected": "ナナヒャクゴジュウダテ"
+        },
+        {
+          "scene": 19,
+          "token": "1.25",
+          "expected": "イッテンニイゴオ"
+        },
+        {
+          "scene": 22,
+          "token": "AE剤",
+          "expected": "エエイイザイ"
+        },
+        {
+          "scene": 23,
+          "token": "1.5メートル",
+          "expected": "イッテンゴメエトル"
+        },
+        {
+          "scene": 34,
+          "token": "30程",
+          "expected": "サンジュウホド"
+        },
+        {
+          "scene": 34,
+          "token": "20程",
+          "expected": "ニジュウホド"
+        },
+        {
+          "scene": 64,
+          "token": "2.5メートル",
+          "expected": "ニイテンゴメエトル"
+        },
+        {
+          "scene": 78,
+          "token": "4日",
+          "expected": "ヨッカ"
+        },
+        {
+          "scene": 87,
+          "token": "1立",
+          "expected": "イチダテ"
+        },
+        {
+          "scene": 97,
+          "token": "PDF",
+          "expected": "ピイディイエフ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 7585,
+        "heard": 7193
+      }
     }
   }
 }
