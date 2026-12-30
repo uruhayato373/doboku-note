@@ -26272,6 +26272,38 @@
       "note": "動画 owner-seiseki-hyoutei は平成25年版の配点で説明している。令和3年の国官技第359号で運用表の一部と評定表の様式が差し替わった（令和3年4月以降の公告から適用）。差し替え後の配点は未照合。公開日を決める前に国の手引き（令和5年12月）の評定表と照合する",
       "verification": null,
       "commit": "38016e9d496f"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-31",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 運営者の判断で鍵は増やさず1本にまとめる。反映用（CLOUDFLARE_API_TOKEN＝shy-violet-f749）に Cache Purge と計測用と同じ読み取り権限を足した。書き戻しなしの確認用 run 52858709926 で、反映用だけを渡して解析 7/7 日・設定の監査はドリフトなし・画像1件の purge 1/1 と照合一致を確認",
+      "verification": null,
+      "commit": "224c8887a4ac"
+    },
+    {
+      "id": "DN-0756",
+      "at": "2026-12-31",
+      "task": "R2画像の更新後も同じURLのCDNキャッシュが旧版を返す",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-10-16",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "残りは計測用トークンの削除だけになった",
+      "verification": null,
+      "commit": "224c8887a4ac",
+      "changes": {
+        "待ち": "承認",
+        "再開": "運営者が計測用トークンの削除を承認したとき（確認 2027-01-15）"
+      }
     }
   ]
 }
