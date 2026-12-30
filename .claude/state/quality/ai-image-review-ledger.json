@@ -14585,6 +14585,366 @@
       "reason": "Codexが全場面シートを目視。「R8 予想50問＋施工14問」の図形・主要文字・数値を台本および場面指定と照合し、誤記や生成崩れを認めない。",
       "reviewedAt": "2026-10-30T23:45:47.597Z"
     },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/cover": {
+      "sha": "ed216e22a6a8362a",
+      "verdict": "ok",
+      "reason": "指定の4か所の文字とヘルメットの表記を照合して一致。手指と顔に破綻なく、文字は欠けていない。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-001": {
+      "sha": "ed216e22a6a8362a",
+      "verdict": "ok",
+      "reason": "指定の4か所の文字とヘルメットの表記を照合して一致。手指と顔に破綻なく、文字は欠けていない。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-002": {
+      "sha": "9e0137fbaffb4157",
+      "verdict": "ok",
+      "reason": "文字は一致。2題から1題への矢印は語りどおりで、他はつなぎ線。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-003": {
+      "sha": "ef411fd78abf7951",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。紙の束、1枠と2枠の変化、鎖の絵が各語に対応し、3項目間に矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-004": {
+      "sha": "cd239b1a649383c5",
+      "verdict": "ok",
+      "reason": "文字は一致。非公開、二次情報で整理、言い換え紹介の流れが語りと合う。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-005": {
+      "sha": "ea85275c377eefcf",
+      "verdict": "ok",
+      "reason": "表の4行の年度と出典の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-006": {
+      "sha": "e292fa4046f9240e",
+      "verdict": "ok",
+      "reason": "文字は一致。3項目は矢印なしの並列。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-007": {
+      "sha": "c014e04fd5e3ceae",
+      "verdict": "ok",
+      "reason": "表の4行の文字と対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-008": {
+      "sha": "be43ba773811935c",
+      "verdict": "ok",
+      "reason": "文字は一致。2題への分岐と問1・問2の対応が正しい。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-009": {
+      "sha": "31c9e47bec477648",
+      "verdict": "ok",
+      "reason": "表の問1・問2の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-010": {
+      "sha": "fa0cc5b73a9c3d9e",
+      "verdict": "ok",
+      "reason": "文字は一致。面接の廃止から文章で示すへの矢印は語りと合う。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-011": {
+      "sha": "ddc1c715f9011c8d",
+      "verdict": "ok",
+      "reason": "表の問1・問2の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-012": {
+      "sha": "78acdc9e59fcdc7e",
+      "verdict": "ok",
+      "reason": "表の問1・問2の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-013": {
+      "sha": "ab2c11b68cd9dad4",
+      "verdict": "ok",
+      "reason": "表の問1・問2の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-014": {
+      "sha": "765ff9e8f69af657",
+      "verdict": "ok",
+      "reason": "文字は一致。問1と問2を矢印なしで別々に並べている。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-015": {
+      "sha": "ef7d9f639b4682cd",
+      "verdict": "ok",
+      "reason": "4つの選択肢の文字と順が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-016": {
+      "sha": "b4a9566d4a4b756f",
+      "verdict": "ok",
+      "reason": "表の3行の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-017": {
+      "sha": "e41f6087cce50303",
+      "verdict": "ok",
+      "reason": "3つの選択肢の文字と順が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-018": {
+      "sha": "678c327c1bcdbd12",
+      "verdict": "ok",
+      "reason": "表の4行の文字と対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-019": {
+      "sha": "deb2aa35d0423333",
+      "verdict": "ok",
+      "reason": "文字は一致。答えの年度や答えが分かる強調はない。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-020": {
+      "sha": "bf215fbd9d5def90",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。紙1枚が1題に対応し、升目と区切った欄の絵が字数と行数指定に合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-021": {
+      "sha": "2488156d3f9657bf",
+      "verdict": "ok",
+      "reason": "表の3行の数字と出典の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-022": {
+      "sha": "3d28a4257511a6ad",
+      "verdict": "ok",
+      "reason": "文字は一致。話題と業務を1つの枠で結び、対策へ進む形が語りと合う。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-023": {
+      "sha": "e2be32c489b61e9a",
+      "verdict": "ok",
+      "reason": "見出しと3項目の文字が一致し、3項目は同じ大きさで読める。背景の行が短い図で語りと合い、矢印はない。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-024": {
+      "sha": "1a7663f16811c023",
+      "verdict": "ok",
+      "reason": "3つの選択肢の文字が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-025": {
+      "sha": "09d5c609eecc5dde",
+      "verdict": "ok",
+      "reason": "表の4欄と行数の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-026": {
+      "sha": "7c8783f916315528",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。環境、協定の文書、錠の絵が対応し、矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-027": {
+      "sha": "4d8d403337cc53a5",
+      "verdict": "ok",
+      "reason": "表の4欄と行数の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-028": {
+      "sha": "773b402087967a7d",
+      "verdict": "ok",
+      "reason": "文字は一致。環の区切りを数えて17個あり、目標の例も語りと合う。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-029": {
+      "sha": "7326546cec0b4ccd",
+      "verdict": "ok",
+      "reason": "表の3欄と行数の対応が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-030": {
+      "sha": "46481027d8016b69",
+      "verdict": "ok",
+      "reason": "2つの選択肢の文字が指示どおりで誤字なし。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-031": {
+      "sha": "52012fffd2dea413",
+      "verdict": "ok",
+      "reason": "見出しと4欄の名称・行数を一字ずつ照合。業務との関係は行数は未確認で、矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-032": {
+      "sha": "a951cee22425bb2d",
+      "verdict": "ok",
+      "reason": "見出しと選択肢1・2の主題を照合。対応が指示と語りに合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-033": {
+      "sha": "620efc7708e991a1",
+      "verdict": "ok",
+      "reason": "見出しと4欄の名称・行数を照合。7〜10行、10〜14行の対応が指示どおり",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-034": {
+      "sha": "9b5ef3bccae324f5",
+      "verdict": "ok",
+      "reason": "文字を照合。『現状とあわせて何を書く？』が語りの問いと合い、答えの語や絵は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-035": {
+      "sha": "7081179df87b66d4",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。原因、業務の課題、行動の順は語りの書く順と合い、矢印の向きも正しい",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-036": {
+      "sha": "9aac8239f1e74c99",
+      "verdict": "ok",
+      "reason": "見出しと選択肢1・2の主題を照合。対応が指示と語りに合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-037": {
+      "sha": "db54d9a582ac4eb5",
+      "verdict": "ok",
+      "reason": "見出しと3欄の名称・行数を照合。1行、15〜20行、10〜15行の対応が合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-038": {
+      "sha": "f45627d75df98acc",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。丸は5個で分類数と合い、3項目間の矢印は無くなった",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-039": {
+      "sha": "a4057c85ff3ad346",
+      "verdict": "ok",
+      "reason": "見出しと3系統の年度数9・6・5を照合。年度の一覧3枚の数とも一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-040": {
+      "sha": "6f7c9036401c10c8",
+      "verdict": "ok",
+      "reason": "見出しと2系統の年度数3・2を照合。後から目立つ話題の表の年度数とも一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-041": {
+      "sha": "5cf258b860d66633",
+      "verdict": "ok",
+      "reason": "見出しと平成・令和の年度を照合。合計9年度で集計の数と一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-042": {
+      "sha": "d803b223313c4b2b",
+      "verdict": "ok",
+      "reason": "見出し、年度、元年度の注意を照合。合計6年度で集計の数と一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-043": {
+      "sha": "5bcc3e1f56a41c9d",
+      "verdict": "ok",
+      "reason": "見出し、年度、元年度の注意を照合。合計5年度で集計の数と一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-044": {
+      "sha": "d1eac23c3cacb898",
+      "verdict": "ok",
+      "reason": "見出しと2行の年度を照合。担い手不足3年度、気候と品質2年度で集計と一致する",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-045": {
+      "sha": "927601a4bc0924ba",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。項目間に矢印は無く、棒は5系統の多い順、分岐は複数の系統を表す",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-046": {
+      "sha": "f85b9dbaf1df1f5a",
+      "verdict": "ok",
+      "reason": "文字を照合。対象が令和2〜7年度と読め、答えの年度の数字や印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-047": {
+      "sha": "877dc42a8ceca862",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。令和6年度の主題2つと残り5年度の区別が語りと合い、葉と下向き矢印は環境負荷低減を示す",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-048": {
+      "sha": "fa6503d96edac857",
+      "verdict": "ok",
+      "reason": "見出しと3行の時期と問い方を照合。対応が語りと合い、行間に矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-049": {
+      "sha": "53524e4a68679419",
+      "verdict": "ok",
+      "reason": "見出しと4行の年度と欄の名前を照合。対応が語りと合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-050": {
+      "sha": "99ff14753335c1d6",
+      "verdict": "ok",
+      "reason": "見出しと番号1〜4の項目名を照合。4項目で数が合い、矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-051": {
+      "sha": "34408aa33a154f24",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。まず項目名と行数を確かめ次に決めるという語りの順と矢印が合い、枠は4つ",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-052": {
+      "sha": "6757db95045e33da",
+      "verdict": "ok",
+      "reason": "見出しと3つのまとめの文字を照合。絵は5個で、2・1・2の区分けが5系統と合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-053": {
+      "sha": "67bb09268fd1aca8",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。判断、確認、残った課題の順は語りの事実の流れと合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-054": {
+      "sha": "977c12e9dcfa7243",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。一文は線1本、対策はチェック3点で合い、矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-055": {
+      "sha": "d5bde4edb03d199f",
+      "verdict": "ok",
+      "reason": "見出しと3項目の文字が一致し、3項目は同じ大きさで読める。旧2題から1本に組み直して書く矢印は語りの手順と合う。",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-056": {
+      "sha": "d526d63826b49848",
+      "verdict": "ok",
+      "reason": "文字を照合。平成25年度の紙2枚から令和2年度の紙1枚への向きが合い、元年度の出典は絵の無い注記になった",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-057": {
+      "sha": "670a72889c890a6a",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。結ぶ線に向きは無く、大きい円は環境負荷低減が中心という語りと合う",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-058": {
+      "sha": "5cc434947ed9b3af",
+      "verdict": "ok",
+      "reason": "見出しと3手順を照合。書く、添える、空欄を確認する順が語りと合い、行は5系統分ある",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
+    "media:concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform/scene-059": {
+      "sha": "ce0c5afaeda137f5",
+      "verdict": "ok",
+      "reason": "見出しと3語を照合。表、確かさの表示、書き方の絵が対応し、項目間に矢印は無い",
+      "reviewedAt": "2026-12-30T11:22:25.936Z"
+    },
     "media:concrete-chief-engineer/shunin-shouronbun-kousei/work/candidate-cover": {
       "sha": "192d62f7eb14c46a",
       "verdict": "ok",
