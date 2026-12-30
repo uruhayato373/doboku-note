@@ -26181,6 +26181,40 @@
         "期日": "2027-01-07",
         "時期": "2026-12..2027-01"
       }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "resumed",
+      "note": "運営者が巻末の note 案内を残すと決めた（2026-12-30）",
+      "verification": null,
+      "commit": "126235abd1cd",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1435",
+      "at": "2026-12-30",
+      "task": "次のKDP提出前に建設部門C系・一次D系のSelect登録とデジタル版の重複を照合する",
+      "kind": "改善",
+      "tier": "high",
+      "filed": "2026-12-15",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "",
+      "verification": "残る判断がすべて決まった。Select は 12/22 に57冊を照合し、販売中の29冊は続ける・販売停止の21冊は自動更新オフ。正誤の印は本を作る処理で ○× に置き換え（PR 2170）、再出版4冊は販売中で未出版の変更なし。A系の巻末の note 案内は残す（運営者の決定 2026-12-30・KDP へは未照会）。入稿版が手元に無い巻の本文の照合は、続ける決定により行わない。g-02 の副題は strategy.md §7 へ移した",
+      "commit": "126235abd1cd",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
