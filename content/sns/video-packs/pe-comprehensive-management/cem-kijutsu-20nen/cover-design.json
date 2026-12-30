@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "pop-pointing",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-comprehensive",
+      "headline": [
+        "総監 記述",
+        "18年の",
+        "テーマ変遷"
+      ],
+      "accentLine": 2,
+      "subtitle": "どの年度から読むか",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-comprehensive-management/cem-kijutsu-20nen/work/cover-pop.ca66fed5.png",
+        "sha256": "ca66fed5e2bc73d3b820fb8c94b605a035a9a53db2889e1c4aba1872eb77dd85",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "880d65a2715e1af33fa43ff5a58fd0796c2fb2e91fa460960d7ec397acfc8c04"
+      }
+    }
+  }
+}

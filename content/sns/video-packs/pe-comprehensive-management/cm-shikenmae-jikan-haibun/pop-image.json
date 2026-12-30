@@ -1,0 +1,919 @@
+{
+  "revisions": {
+    "cover-pop-20261230": {
+      "version": "pop-poster-v3",
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "generation": {
+        "tool": "image_gen",
+        "prompt": "添付の1枚目はdoboku-noteで採用済みの全面POP動画表紙の意匠参照、2枚目は先生キャラクターの同一性参照です。 新規の16:9横長（1920×1080想定）日本語YouTube動画表紙を作る。主色 #16365C と濃色 #0E2645、黄色と白の極太文字、明確な黒い輪郭、少量の赤、斜めの面と勢いのある背景、右側に先生キャラクターを大きく。 先生は同じ顔、黒髪、黒縁眼鏡、軽いひげ、紺の作業服とネクタイ、黄白の反射帯。白ヘルメットの正面に紺色の「doboku-note」を小文字・半角ハイフンで大きく正確に描く。参照画像よりこの表記を優先し、つばと文字全体を画面に収める。 左〜中央に正確に『総監 記述』『試験前の』『時間配分』を大きく配置。上部の黄色帯に小さく『総監が制作』。 『』は描く文字の区切りで、括弧そのものは描かない。 誤字・余計な文字・合格保証・URL・価格・不明な実績を足さない。文字ブロックの黒い縁取りまで含めて左右8%の内側へ収め（画面の左端から8%は背景だけ）、顔は左右5%・上下5%内、下端18%は字幕が重なるので重要な文字や顔を置かず背景が全面に続く。",
+        "references": [
+          {
+            "path": ".tmp/media/pe-comprehensive-management/sanso-kozo/youtube.longform/cover.b87e20c1.png",
+            "sha256": "b87e20c19fda2123d3bac22950472ee7a7427dd2ab11a7cbf63807a6e83c33ad"
+          },
+          {
+            "path": ".tmp/media/pe-first-stage/pe1-zentaizou/youtube.longform/cover.1941cd22.png",
+            "sha256": "1941cd22fa523fcb233e8ab7b8ad756ad7398be8755037b881d8380fb39398f9"
+          }
+        ],
+        "output": {
+          "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-cover.6caa3c00.png",
+          "sha256": "6caa3c00477c0ca38cb9d2e1d9ee2dc6d650ae4d493690c9dbaf1264ff20ee42"
+        },
+        "generatedAt": "2026-12-30T11:58:48.902Z"
+      },
+      "copy": {
+        "exam": "pe-comprehensive-management",
+        "headline": [
+          "総監 記述",
+          "試験前の",
+          "時間配分"
+        ],
+        "authority": "総監が制作"
+      },
+      "output": {
+        "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/cover-pop.db4fab2a.png",
+        "sha256": "db4fab2a53142ca3566c961b3184a4efe7c039996e55489e97d5b6ada4e196f7",
+        "width": 1920,
+        "height": 1080
+      },
+      "normalization": {
+        "mode": "full-frame-v1",
+        "sourceSha256": "6caa3c00477c0ca38cb9d2e1d9ee2dc6d650ae4d493690c9dbaf1264ff20ee42"
+      },
+      "review": {
+        "status": "ai-reviewed",
+        "checkedAt": "2026-12-30T11:58:48.902Z",
+        "by": "ai-image-fidelity-auditor",
+        "reason": "4つの文言とdoboku-noteが正確で先生も同一。大見出しは字幕帯に掛からない",
+        "userImageReview": "pending"
+      },
+      "storage": {
+        "group": "content-media",
+        "sync": "local"
+      }
+    },
+    "body-diagram-20261230": {
+      "layout": {
+        "mode": "diagram-led"
+      },
+      "images": [
+        {
+          "sceneId": "answer",
+          "inputSha256": "7035fa00e7d5ede13ed8a26f2a5a10047fb0cda4ccc4c1cabdcb5772d5412cb2",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答えの骨組み』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『考える』 『60分』、2行目 『書く』 『135分』、3行目 『見直す』 『15分』、4行目 『整合の確認』 『骨子の後・1枚ごと・最後』。 この場面の説明（文字にしない）: 練習用の目安は、考える60分、書く135分、見直す15分です。設問どうしの整合は、骨子の後、1枚書くごと、最後の見直しの3回で確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-answer.87f58b49.png",
+              "sha256": "87f58b49a9060cde484037fce0bcf9f6d3e5b52dce07cda29b522740b05b73b7"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/answer-diagram.416968f1.png",
+            "sha256": "416968f1b17383e645ec00174d6320c7b2b61352b0e5ff6fc63722cf41cefc82",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "87f58b49a9060cde484037fce0bcf9f6d3e5b52dce07cda29b522740b05b73b7"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "60分・135分・15分と確認3回の4行が指定と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "premise",
+          "inputSha256": "831a80b998efc12b65d091ed756f97e75926c1cd9a9a79a72a43e61dc8b0e78a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『先に確かめること』。 図に入れる文字: 『見直しを残す1枚27分の案』 『公式の指定ではない』 『開始時刻と解答枚数』 『受験票と要項で確かめる』。 この場面の説明（文字にしない）: 当サイトの記事の基本は1枚30分です。この動画は、見直しを残すために1枚27分にした案を使います。公式の指定ではありません。開始時刻や解答枚数は、受ける年度の受験票と要項で確かめてください。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-premise.70943eb5.png",
+              "sha256": "70943eb53b6da4e56244caa5a1683a64f849374c7749cd5f1de98e26a6de3d14"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/premise-diagram.2969588d.png",
+            "sha256": "2969588d32610e8854b9c1ca14f4d9e135a6b14f4ef7bacb079b2711ce01a878",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "70943eb53b6da4e56244caa5a1683a64f849374c7749cd5f1de98e26a6de3d14"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "27分の案が非公式である旨と受験票・要項の確認の4文言が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "format",
+          "inputSha256": "05057711571c1e3a67c14ee5a3f3cac0526be700e57ce3af31930e20d2406223",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『記述式の条件』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『時間』 『3時間30分（210分）』、2行目 『解答用紙』 『600字×5枚』、3行目 『合計』 『3,000字』。 この場面の説明（文字にしない）: 試験の大綱では、必須科目の記述式は3時間30分、つまり210分です。解答用紙は600字で5枚、あわせて3,000字です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-format.06a9cbd1.png",
+              "sha256": "06a9cbd191cf9975d08d073d38ab518d0ad376114cc6cb8079cb0f5f169b5636"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/format-diagram.6f416baa.png",
+            "sha256": "6f416baad32414f1987a17c4e143a3333e48bc1b370640ad91ecf52c2bd97534",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "06a9cbd191cf9975d08d073d38ab518d0ad376114cc6cb8079cb0f5f169b5636"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "210分、600字×5枚、3,000字の数字が正しく一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sum",
+          "inputSha256": "a24d0f950617e424a56adea24150a397bb66019a6e396a559c7160b6fc09c4b6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『合計の確かめ』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『考える』 『60分』、2行目 『書く』 『27分×5枚＝135分』、3行目 『見直す』 『15分』、4行目 『合計』 『210分』。 この場面の説明（文字にしない）: 合計を確かめます。考える60分に、1枚27分を5枚で135分、見直しの15分を足すと、ちょうど210分です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-sum.c48ab513.png",
+              "sha256": "c48ab5132cbc2e36c6485ecc8c74cfceaddaeb527ef53011e0671c65698feabd"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/sum-diagram.45b1f5b0.png",
+            "sha256": "45b1f5b07709a6ef113ca5fcaa9da2d8552355f55343cc16624851f9ba0a392f",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "c48ab5132cbc2e36c6485ecc8c74cfceaddaeb527ef53011e0671c65698feabd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "27分×5枚が135分、合計210分の計算と表が正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "think",
+          "inputSha256": "23d996674fe8e44fb2086613750dfc353bad61cfce18b20141c740af3bfe3abe",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『考える60分』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『問題文と指定条件の確認』 『10分』、2行目 『前文の整理』 『25分』、3行目 『骨子の設計』 『20分』、4行目 『セルフチェック』 『5分』。 この場面の説明（文字にしない）: 考える60分の中身は4つです。問題文と指定条件の確認に10分、前文の整理に25分、骨子の設計に20分、セルフチェックに5分です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-think.daf70400.png",
+              "sha256": "daf704009dff5cb81cfb12bcad6afec5893cb62615ab3c0b9c017f8be6e7e9e4"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/think-diagram.3c201b81.png",
+            "sha256": "3c201b8170da9076e9c0daaa2398b0b887314b6529073245d68a604f9a1ceed8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "daf704009dff5cb81cfb12bcad6afec5893cb62615ab3c0b9c017f8be6e7e9e4"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "内訳10分・25分・20分・5分で計60分となり文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "clock",
+          "inputSha256": "8b46d83b7b7acc8048041f20b6de3f366ec795c74895d29c3106eecb4d38ef1b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『時計の例（13時30分開始の想定）』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『考える』 『13:30〜14:30』、2行目 『書く』 『14:30〜16:45』、3行目 『見直す』 『16:45〜17:00』。 この場面の説明（文字にしない）: 13時30分に始まると想定した例では、14時30分まで考え、16時45分まで書き、17時まで見直します。当日は、指定された開始時刻に置き換えます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-clock.d3fe492f.png",
+              "sha256": "d3fe492f8079c705aba2a0cf5e57056ffe789e4db5e624fba06ba5c2b708de53"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/clock-diagram.d147906c.png",
+            "sha256": "d147906cc23cb9ee1ba39811c9ff97889eba0b1bbe80243c6a94ba282e5072ef",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "d3fe492f8079c705aba2a0cf5e57056ffe789e4db5e624fba06ba5c2b708de53"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "13:30開始で60分・135分・15分の時刻区切りが正しい",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "pace",
+          "inputSha256": "a0320a92f74d6d5d9ee41d9f21bb14e8a9e2402f57196640f23740931063e5ba",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1枚の書き方』。 図に入れる文字: 『1枚600字を27分』 『1分あたり約22字』 『骨子に沿って書き進める』。 この場面の説明（文字にしない）: 1枚600字を27分で書くと、1分あたり約22字です。書きながら考えるより、骨子に沿って書き進める練習をします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-pace.34029fd8.png",
+              "sha256": "34029fd8d55c1edda11a441e3eda52de68204b7daa84508ee9d727c46c518ad5"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/pace-diagram.d18427f4.png",
+            "sha256": "d18427f4e18dc617cd9dd821df87b7f790a03fb1d137f17d3c3801d918e4e3ab",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "34029fd8d55c1edda11a441e3eda52de68204b7daa84508ee9d727c46c518ad5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "600字を27分で1分約22字の関係が正しく文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "list",
+          "inputSha256": "14c974db6180951196be37d41a8802f3b88f1b5b2cff30e8cdafe95a00ca2b6b",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『指定の一覧を作る』。 図に入れる文字: 『「記せ」』 『「ただし」「なお」』 『余白に条件の一覧』。 この場面の説明（文字にしない）: 整合の土台は、指定の一覧です。問題文の、記せ、ただし、なお、という指定を拾い、余白に条件の一覧を作ります。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-list.43bdf7c3.png",
+              "sha256": "43bdf7c3ea25076b87ad2e3e6f7a55b3d04b40b8e5408c190b184c03f91a8d33"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/list-diagram.60b07fff.png",
+            "sha256": "60b07fffb3bc6a2669da4e898d3f55803c3a308c8293ee3e30547c6fc76bc0dd",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "43bdf7c3ea25076b87ad2e3e6f7a55b3d04b40b8e5408c190b184c03f91a8d33"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "記せ・ただし・なおから余白の一覧へ集める向きで文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sheets",
+          "inputSha256": "236a1f786f14c7ac63ef15df723b09f30e47e3b41ef61b660dec790a5ed51f6f",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『令和6〜8年度の指定』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『設問1』 『1枚以内』、2行目 『設問2』 『1枚以内×2』、3行目 『設問3』 『1枚以内×2』、4行目 『合計』 『5枚』。 この場面の説明（文字にしない）: 枚数の指定も一覧に入れます。令和6年度から8年度は、設問1が1枚以内、設問2と設問3は2つを1枚ずつ、あわせて5枚でした。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 27.6）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-sheets.385e1686.png",
+              "sha256": "385e1686de72bbf158b0b175b3120262a1b4db7b9cfa51aa29c4bbb766b4528f"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/sheets-diagram.fb0a4457.png",
+            "sha256": "fb0a44576285cfe8f60d046a156957b6ac3f77092d3034cbe940039a56cfca52",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "385e1686de72bbf158b0b175b3120262a1b4db7b9cfa51aa29c4bbb766b4528f"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "設問ごとの枚数と合計5枚の4行が指定と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "sheets-next",
+          "inputSha256": "6ed4f33faed93b7b587ce40cb73902ea65c52ca3ab6223df61f42fc81d354624",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『当日は問題文が優先』。 図に入れる文字: 『令和9年度は同じと限らない』 『問題文の指定を読む』 『用紙を替える指示に従う』。 この場面の説明（文字にしない）: 令和9年度が同じ割り振りとは限りません。当日の問題文の指定を読み、答案用紙を替える指示があれば従います。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-sheets-next.7c25d93c.png",
+              "sha256": "7c25d93c76deb3d20ffb3b1f883669a909e0191bd97d35b285d004c5c76ded25"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/sheets-next-diagram.da1f0231.png",
+            "sha256": "da1f02317decaace71f4a053b96dcd0939eabe602e994f664984e4e69bfb7b2d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7c25d93c76deb3d20ffb3b1f883669a909e0191bd97d35b285d004c5c76ded25"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "問題文の指定を読んで指示に従う順で、3文言と見出しが正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check1",
+          "inputSha256": "d4420b26d96759b0296f77da89d30c66e7a358339a3ca1ff80acf06546bffe8a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『1回目 骨子の後の5分』。 図に入れる文字: 『5つの管理の網羅』 『管理どうしのトレードオフ』 『論文全体の流れ』。 この場面の説明（文字にしない）: 1回目の確認は、骨子の後の5分です。見るのは3つ。5つの管理の網羅、管理どうしのトレードオフ、論文全体の流れです。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check1.6716d06f.png",
+              "sha256": "6716d06fd586957eff19b02f958b9826aaec101cd69d559d1cd56929ef34b2b1"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check1-diagram.d9429c39.png",
+            "sha256": "d9429c39dbd59bed237c5b4a3ee8080260c70be74ea17e19ea303a309212cb7d",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "6716d06fd586957eff19b02f958b9826aaec101cd69d559d1cd56929ef34b2b1"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3観点が矢印なしで並び、管理の点も5つで語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check1-link",
+          "inputSha256": "c1f740693fa4b6c0999645eadb77845a4fe66f800818318c92373583554e468e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『設問をまたぐ線』。 図に入れる文字: 『設問1で置いた条件』 『設問2の施策が使う』 『設問3は問題文の範囲で書く』。 この場面の説明（文字にしない）: 流れは、設問をまたぐ線で見ます。設問1で置いた条件を、設問2の施策が使っているか。設問3は、問題文が指定する範囲に答えているか。自分の事業を問うなら設問2の結果とつなぎ、国の施策を問うなら事業の枠を超えて書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check1-link.aee226e8.png",
+              "sha256": "aee226e851de987441070898828bc390c3dbc9ea5087d7c95a17f579ec333823"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check1-link-diagram.59b6cb56.png",
+            "sha256": "59b6cb565c0e0db34f1d0370d8b336e110506b28c9831dfd815fb585aae92658",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "aee226e851de987441070898828bc390c3dbc9ea5087d7c95a17f579ec333823"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "設問1の条件を設問2が使う向きが正しく、文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check2",
+          "inputSha256": "aea8a1165044242d55de46e411b0f2919a8c566bfa401d7dfe90bd910b0516fa",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『2回目 1枚ごとの約1分』。 図に入れる文字: 『直前の論理を読み返す』 『指定の一覧に戻る』 『答え忘れを見る』。 この場面の説明（文字にしない）: 2回目は、1枚書き終えるごとの約1分です。27分の中で、直前の論理を読み返し、指定の一覧に戻って、答え忘れがないかを見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check2.7cd87184.png",
+              "sha256": "7cd871840062acb36011117b01cb9baea3feebd2b76decf35911a4a1f1f82d2a"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check2-diagram.922934b6.png",
+            "sha256": "922934b64dd02af1f4bcc4c65b5b54c72e0828b09ad7a27d49e7b90e29d890b2",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "7cd871840062acb36011117b01cb9baea3feebd2b76decf35911a4a1f1f82d2a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "読み返して一覧に戻り答え忘れを見る順が語りと一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check3",
+          "inputSha256": "26decca86321cf14cd19a73249e925f56431ece7826863f65ddbffa280704dff",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『3回目 最後の15分』。 図に入れる文字: 『指定の一覧』 『指定の枚数と数』 『設問1の条件の語とのずれ』。 この場面の説明（文字にしない）: 3回目は、最後の15分です。指定の一覧、指定の枚数と数、そして設問1の条件の語が後ろの設問とずれていないかを見ます。 前回の不合格の理由を直す: 「指定の一覧」「指定の枚数と数」「設問1の条件の語とのずれ」は最後の15分に見る並列の3項目なのに、矢印でつないで順番があるように見える。矢印2本を無くして3点を並置する。あわせて中央の紙の画線記号（5本と3本で計8）は語りに無い数なので消し、5枚の紙などの数を誤読させない絵にする。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check3.36cabdcf.png",
+              "sha256": "36cabdcf09ab7b0e793134e1a128ea77fe2474bb12def6ecf3ca7f7c53b25c3e"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check3-diagram.e496838d.png",
+            "sha256": "e496838d4f1ff9bdcd0b8759c19550cd9f9fbb0d022bf6c24abfee1d2acdeec4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "36cabdcf09ab7b0e793134e1a128ea77fe2474bb12def6ecf3ca7f7c53b25c3e"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "3項目が矢印なしで並置され、数を示す記号が消えて、3文言と見出しの数字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "example",
+          "inputSha256": "296cf565b7ea6bfece11bab38f10ed8337656f5578b1c013c4d058f4862fd886",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『仮の例』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『担当』 『自治体の道路の維持』、2行目 『制約』 『人手不足』、3行目 『施策の前提』 『増員』、4行目 『判定』 『条件とずれている』。 この場面の説明（文字にしない）: 仮の例です。設問1で、担当は自治体の道路の維持、制約は人手不足と置いたとします。設問2の施策が、増員を前提にしていたら、条件とずれています。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-example.62508631.png",
+              "sha256": "62508631ebd67fd88d56bf02b16f64d323d068f01636fcd2ec0c10bb14b57179"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/example-diagram.6c31dd73.png",
+            "sha256": "6c31dd7345a23d741ec664d25d34151d02c7bb37b1457456e4221971306789fe",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "62508631ebd67fd88d56bf02b16f64d323d068f01636fcd2ec0c10bb14b57179"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "担当・制約・前提・判定の4行が指定と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "example-fix",
+          "inputSha256": "db24e4874afe259925f8313ee68e571416370e35d360a37370bc52868c2554a6",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『直し方の例』。 図に入れる文字: 『点検の記録の集め方を変える』 『今の人数で回す』 『設問3は指定の範囲で書く』。 この場面の説明（文字にしない）: 直すなら、点検の記録の集め方を変えて、今の人数で回す施策にします。そのうえで設問3は、問題文が指定する範囲を読み直して書きます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-example-fix.533b3261.png",
+              "sha256": "533b3261ee900741815a5bb28151a336bf20d46d8ed5ec7575760992bfc667d8"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/example-fix-diagram.4a180a7f.png",
+            "sha256": "4a180a7f7611da58ceb983d27250949fc9bd6891853c463ade239c3b11cc7631",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "533b3261ee900741815a5bb28151a336bf20d46d8ed5ec7575760992bfc667d8"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "記録の集め方、今の人数、設問3の順が語りと一致し文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check-q1",
+          "inputSha256": "d4b85cd4777b4880dcf33685de6ba940043cbefb93d317b200582c03c1c1216d",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『問い』。 図に入れる文字: 『時間が足りないと分かった』 『考える60分を先に削る？』。 視聴者が答えを考える問いの画面。答えの文字・数字と、答えが分かる絵・印・強調を描かない。 この場面の説明（文字にしない）: ここで1問です。通し練習で、時間が足りないと分かりました。配分を直すとき、考える60分を先に削ってよいでしょうか。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check-q1.e926448f.png",
+              "sha256": "e926448f4a0cf80a3c33edf2d242aac099742c756f18c582dcf0fc18aeb249fd"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check-q1-diagram.5db92ccf.png",
+            "sha256": "5db92ccf95f60421a074dbf04f1273299fe9ff427291b783227964c960deefb9",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "e926448f4a0cf80a3c33edf2d242aac099742c756f18c582dcf0fc18aeb249fd"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "問いの2文言と時計だけで、答えの印や強調は無い",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "check-a1",
+          "inputSha256": "b58d79af67c417b00177941d9de52e4c983d61aa53bc511cbd9633d37726790e",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『答え』。 図に入れる文字: 『削るのは最後の手段』 『設問1の条件があいまいになる』 『後ろの整合が崩れやすい』。 この場面の説明（文字にしない）: 当サイトのおすすめは、削らないことです。考える時間を削って設問1の条件があいまいになると、後ろの整合が崩れやすいので、考える時間を削るのは最後の手段にします。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-check-a1.a2b7d8a1.png",
+              "sha256": "a2b7d8a110b24e3c0721cb20b8cd511dd0b0c7208f91ccff20e434cb2e28481b"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/check-a1-diagram.0793ea86.png",
+            "sha256": "0793ea8625bf80961054c6094256f45cbb6aad6faab7eb951cf385c86677b632",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "a2b7d8a110b24e3c0721cb20b8cd511dd0b0c7208f91ccff20e434cb2e28481b"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "条件があいまいになると整合が崩れる向きで文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "short",
+          "inputSha256": "3383f13eefc66f9b16965a75925f3aea73910a41126acfea2b08e547f31ee0b0",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『書き切れないとき』。 図に入れる文字: 『空白で終えない』 『今後の課題の一文で結ぶ』 『指定の項目を落とさない』。 この場面の説明（文字にしない）: 本番で書き切れないときは、空白で終えず、最後の段落を、今後の課題を示す一文で結びます。指定された項目を落とさないことを先に見ます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-short.14c767f2.png",
+              "sha256": "14c767f2e0feb10e2725864b37bf42bd400e49bf5b7c9df1d12cc23cba189b4a"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/short-diagram.2a070dd6.png",
+            "sha256": "2a070dd611edd35259f2b64a7dc4e43b3165296d9a5ee1a9ed513ef9e13a8471",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "14c767f2e0feb10e2725864b37bf42bd400e49bf5b7c9df1d12cc23cba189b4a"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "指定の項目を先に見て一文で結ぶ流れで3文言が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "rehearsal",
+          "inputSha256": "abe3d16eaf1b90f2af6803e88898601b3485c9e0b171f632db0762addca18d52",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『試験前の練習』。 図に入れる文字: 『210分を通して手で書く』 『考える・書く・見直す』 『どこで遅れたかを記録』。 この場面の説明（文字にしない）: 試験前には、210分を通して手で書く練習をしてください。考える60分、書く135分、見直す15分の、どこで遅れたかを記録します。 前回の不合格の理由を直す: 字幕の帯に絵や文字がある（ばらつき 72.4）",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-rehearsal.9bd5a539.png",
+              "sha256": "9bd5a539850e57dbb7ac19455e00ad19489e5b038b1c25e5559ad5a3507f83c5"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/rehearsal-diagram.2bc6b38f.png",
+            "sha256": "2bc6b38fab1cb149e1bf3d69196044bdd3e00084d8a1095f94af45d653a238f8",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "9bd5a539850e57dbb7ac19455e00ad19489e5b038b1c25e5559ad5a3507f83c5"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "考える・書く・見直すの順と210分の表記が正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "week",
+          "inputSha256": "8271a135654905394f57faebc87bd818706dd7594afc382439fa716a0f87c39a",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『試験前の1週間』。 図に入れる文字: 『新しい論点に手を広げない』 『学んだ範囲を確かめる』 『開始時刻・持ち物・会場』 『受験票と要項で確かめる』。 この場面の説明（文字にしない）: 試験前の1週間は、新しい論点に手を広げず、学んだ範囲を確かめます。受験票と要項で、開始時刻、持ち物、会場を確かめます。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-week.66d35e86.png",
+              "sha256": "66d35e86c507cb1282a1f945f6c6fdfcc737628bcbc140121c08608c746d87db"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/week-diagram.8d4547e1.png",
+            "sha256": "8d4547e10eed15c1fbe73ea652940223696eb634ac5cbde7be81243947d870f4",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "66d35e86c507cb1282a1f945f6c6fdfcc737628bcbc140121c08608c746d87db"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "範囲の確認と当日情報の確認が矢印なしで並び文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "recap",
+          "inputSha256": "5a72bd937868c38682cb2cf7ae6f5fb6a70b2d0eda85b0c3ebefa0a51e3fe6da",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『まとめ』。 構図: 罫線で区切った1枚の表にし、行ごとに欄を分ける構図。行どうしを矢印で結ばない。 行ごとに項目と値を対にし、次の文字を全部入れる: 1行目 『配分』 『60分・135分・15分』、2行目 『整合の確認』 『骨子の後・1枚ごと・最後』、3行目 『指定』 『当日の問題文が優先』。 この場面の説明（文字にしない）: まとめます。練習用の目安は60分、135分、15分。整合の確認は、骨子の後、1枚ごと、最後の3回です。指定は、当日の問題文が優先です。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-recap.f19a9983.png",
+              "sha256": "f19a9983714b505e3207909fdc861e5e44426139beb7f85629151c4e1aae10cc"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/recap-diagram.cb5a0684.png",
+            "sha256": "cb5a0684cb0c821523decac9438b7fdbb59f68852524b10398319857a70c326c",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "f19a9983714b505e3207909fdc861e5e44426139beb7f85629151c4e1aae10cc"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "配分・整合の確認・指定の3行が指定と一致",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        },
+        {
+          "sceneId": "cta",
+          "inputSha256": "b271d4b7653da5f6f3cf15710a737e3900bb622528e3d7649ac45b4a8906a921",
+          "generation": {
+            "tool": "image_gen",
+            "prompt": "参照画像は学習図解の意匠参照のみ。新規の16:9横長（1920×1080想定）教育動画本文の1場面。白〜淡いグレー背景、主色 #16365C と濃色 #0E2645の太い線、補助に小さな黄色。 シンプルで大きな図解を主役にする。広告風POPポスター、人物、白い箇条書きカード、細かい文字は禁止。 すべての意味ある文字・図は左右5%・上5%・下18%の内側に置く。下端は字幕用の無地の背景だけ。 文字は指定した日本語だけを大きく正確に描き、余計な文言・数字を足さない。 『』は描く文字の区切りで、括弧そのものは描かない。 見出し『概要欄の教材案内』。 図に入れる文字: 『立場別の模範論文』 『総監記述式の完全パック』 『有料の教材』。 この場面の説明（文字にしない）: 立場別の模範論文で答案のつながりを確かめたい方は、概要欄の有料の教材、総監記述式の完全パックをご覧ください。ご視聴ありがとうございました。",
+            "references": [
+              {
+                "path": ".tmp/media/pe-first-stage/pe1-kiso-newton-hou/work/answer-diagram.2d6c31ce.png",
+                "sha256": "2d6c31ce6d2c6a12161e8f745335446b5d356744b3f62dff74d98442c3439887"
+              }
+            ],
+            "output": {
+              "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/factory/raw-cta.04192ae1.png",
+              "sha256": "04192ae1a94a12ac96938bb619199116f5d852d507893e31e8700e3dc31ffda0"
+            },
+            "generatedAt": "2026-12-30T11:58:48.902Z"
+          },
+          "output": {
+            "path": ".tmp/media/pe-comprehensive-management/cm-shikenmae-jikan-haibun/work/cta-diagram.18ee8b27.png",
+            "sha256": "18ee8b27b04f57c2eb5683911c5eb4d7a0ef7ab02fd9f177018692b97657ada6",
+            "width": 1920,
+            "height": 1080
+          },
+          "normalization": {
+            "mode": "full-frame-v1",
+            "sourceSha256": "04192ae1a94a12ac96938bb619199116f5d852d507893e31e8700e3dc31ffda0"
+          },
+          "review": {
+            "status": "ai-reviewed",
+            "checkedAt": "2026-12-30T11:58:48.902Z",
+            "by": "ai-image-fidelity-auditor",
+            "reason": "模範論文から有料の完全パックへ案内する図で文字も正確",
+            "userReview": "pending",
+            "continuousListening": "not-performed"
+          }
+        }
+      ]
+    }
+  },
+  "activeCoverRevision": "cover-pop-20261230",
+  "activeBodyRevision": "body-diagram-20261230"
+}

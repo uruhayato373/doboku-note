@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "01-histogram": {
+      "promptSha256": "9015340ad7a20c01cafa77eb21ff180da259b0597a20a10b207da97da8f24f4c",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:39:29.720Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "716dbed2a6426e1eca8c349462805d60f9acadd54fbc6ee8a4a3989a7297f9da",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/01-histogram.716dbed2.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "00-cover": {
+      "promptSha256": "31dde43b755f0a1a636820228e41c55d72f6027be5c17617e0c60686714c007a",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:39:38.625Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "d67755c2c4e89cd24152b2b9c6691c2e5eb96ece8b0003b134f08ee1878c2074",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/00-cover.d67755c2.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "02-kanri": {
+      "promptSha256": "e28172b74027b0b675453b2fdd218648e7a6d1df433ab8836f0502b709f5c554",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:00.646Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "37898a922183aa7d5fe728d49ea48715b839737ec69fceaf4150a6faa820a57e",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/02-kanri.37898a92.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "03-pareto": {
+      "promptSha256": "adb84aea90f4d89eb7a51418e234a9531dbd069bf43c260a03e3ea33de1f0a06",
+      "attempts": 3,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:51:55.722Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "9ef27300650cda514c5ce049a7c658665068148d02612c7834c49f9b66987278",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/03-pareto.9ef27300.png",
+      "reason": "最初の点が1本目の棒の上端にあり、上がり幅は右ほど小さく各棒の高さにほぼ対応する。棒は左から高い順で、指定の文字も正しい。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "04-tokusei": {
+      "promptSha256": "eb67ed38765997eabc66c30560c266da19ccb977bf8348c61667eb75718e1ffe",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:38.310Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "75e5409b6a8f64a1ce2e4bc088f7429afb5a43bbc1ea36ab80e49cf882178e61",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/04-tokusei.75e5409b.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "05-cta": {
+      "promptSha256": "d494809b2619de2004809585338b1b05c2f4ae8bed14bb83f348935b50ba1100",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:40:49.223Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "19160351917a3894b21fe841be166e4343b88821aed4274af1c3b9a676ad695e",
+      "path": ".tmp/media/sns-figures/instagram--civil-2--keyword-packs--zukai-qc-4--carousel/05-cta.19160351.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

@@ -26244,6 +26244,34 @@
       "note": "2026-12-30 の棚卸し: 専用トークンは作らなくてよい。CLOUDFLARE_CACHE_PURGE_TOKEN が空なら purge-r2-changed は反映用の CLOUDFLARE_API_TOKEN を使うので、そのトークンに doboku-note.com のキャッシュ パージ権限を足せば済む（値は変わらず GitHub の再登録も不要）。GitHub の Cloudflare 系の鍵は全部使用中で余りなし。未確認は Cloudflare 側のトークン一覧・反映用トークンの権限と期限。運営者が権限を足したら r2-sync で確かめ、ci-cd-security-hardening.md に鍵ごとの用途・権限・期限を書く（同じ文書の AWS 系4件は削除済みなので表も直す）",
       "verification": null,
       "commit": "a5533b10d800"
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-30",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "Claude Code",
+      "session": "codex-stock",
+      "outcome": "observed",
+      "note": "概要欄の共通文「受検年度」は技術士・主任技士では「受験年度」が正しい（該当59本＝主任技士13・建設部門29・総監17）。scripts/lib/youtube-funnel-description.mjs の既定文を資格別にし、概要欄の次の一括改訂で一緒に直す",
+      "verification": null,
+      "commit": "38016e9d496f"
+    },
+    {
+      "id": "DN-0110",
+      "at": "2026-12-30",
+      "task": "YouTube 動画パックの公開と、概要欄（季節の主商品リンク・保有資格）の同期・6 週間判定",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-21",
+      "executor": "Claude Code",
+      "session": "codex-stock",
+      "outcome": "observed",
+      "note": "動画 owner-seiseki-hyoutei は平成25年版の配点で説明している。令和3年の国官技第359号で運用表の一部と評定表の様式が差し替わった（令和3年4月以降の公告から適用）。差し替え後の配点は未照合。公開日を決める前に国の手引き（令和5年12月）の評定表と照合する",
+      "verification": null,
+      "commit": "38016e9d496f"
     }
   ]
 }

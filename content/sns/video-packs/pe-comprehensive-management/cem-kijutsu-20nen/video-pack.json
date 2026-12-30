@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "packId": "cem-kijutsu-20nen",
+  "exam": "pe-comprehensive-management",
+  "title": "技術士 総監 記述式｜テーマはどう変わったか【平成21〜令和8年度】",
+  "audience": "総合技術監理部門の記述式を受け、過去問を何年分さかのぼればよいか決められない人",
+  "pain": "過去問を何年分さかのぼればよいか、古い年度が今も役に立つか分からない",
+  "promise": "平成21〜令和8年度のテーマを時代の出来事と並べ、どの年度から読むかを決められる",
+  "intent": "roadmap",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h21-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h22-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h23-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h24-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h25-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h26-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h27-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h28-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h29-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/h30-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r01-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r02-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r03-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r04-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r05-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r06-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r07-secondary/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-comprehensive-management/r08-secondary/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-comprehensive-management/essay-exam-strategy/article.mdx",
+    "campaign": "cem-kijutsu-20nen"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 13,
+    "titleCandidates": [
+      "技術士 総監 記述式｜テーマはどう変わったか【平成21〜令和8年度】",
+      "総監 記述式の過去問は何年分読む？18年のテーマの変遷",
+      "技術士 総監｜記述式18年分のテーマと読む順番"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "読む順番の答えと、この動画の範囲"
+      },
+      {
+        "at": "1:00",
+        "title": "平成21〜27年度",
+        "body": "不測の事態、事業の前提の変化、維持と更新"
+      },
+      {
+        "at": "3:53",
+        "title": "平成28〜令和2年度",
+        "body": "科学技術、持続可能性、働き方、ヒューマンエラー、自然災害"
+      },
+      {
+        "at": "5:49",
+        "title": "令和3〜8年度",
+        "body": "データ、DX、組織の戦略、脱炭素、少子高齢化、地方創生"
+      },
+      {
+        "at": "7:59",
+        "title": "変わったところと変わらないところ",
+        "body": "問いの数、問う範囲、5つの管理、近い題材"
+      },
+      {
+        "at": "9:38",
+        "title": "どの年度から読むか",
+        "body": "3段階の読み順と、読むときの作業"
+      },
+      {
+        "at": "11:20",
+        "title": "通しの確認",
+        "body": "2つの問い"
+      },
+      {
+        "at": "12:10",
+        "title": "まとめ",
+        "body": "読み順の確認と次の行動"
+      }
+    ],
+    "free": [
+      "平成21〜令和8年度の記述式のテーマと求められた作業",
+      "どの年度から読むかの3段階の順番"
+    ],
+    "paid": [
+      "立場別の模範論文"
+    ],
+    "beforeScript": [
+      "受ける年度の受験の案内と問題文の指定を確認する"
+    ]
+  }
+}

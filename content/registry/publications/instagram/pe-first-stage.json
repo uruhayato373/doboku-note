@@ -34,6 +34,56 @@
           "ref": "scheduled-id:1169842672396291;planner-content-id:18134632402742739;account:dobokunotecom;observed:2026-11-02T18:33:55.244Z;pin-unavailable-in-web-menu"
         }
       }
+    },
+    {
+      "id": "pe-first-stage/pe1-kw-zukai-chizai/instagram.carousel",
+      "work": "pe1-kw-zukai-chizai",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "pe-first-stage/keyword-packs/zukai-chizai",
+      "copy": "content/sns/instagram/pe-first-stage/keyword-packs/zukai-chizai/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-pe1-2027"
+    },
+    {
+      "id": "pe-first-stage/pe1-kw-zukai-gimu-sekimu/instagram.carousel",
+      "work": "pe1-kw-zukai-gimu-sekimu",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "pe-first-stage/keyword-packs/zukai-gimu-sekimu",
+      "copy": "content/sns/instagram/pe-first-stage/keyword-packs/zukai-gimu-sekimu/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-pe1-2027"
+    },
+    {
+      "id": "pe-first-stage/pe1-kw-zukai-junkan-junban/instagram.carousel",
+      "work": "pe1-kw-zukai-junkan-junban",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "pe-first-stage/keyword-packs/zukai-junkan-junban",
+      "copy": "content/sns/instagram/pe-first-stage/keyword-packs/zukai-junkan-junban/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-pe1-2027"
+    },
+    {
+      "id": "pe-first-stage/pe1-kw-zukai-kesshou/instagram.carousel",
+      "work": "pe1-kw-zukai-kesshou",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "pe-first-stage/keyword-packs/zukai-kesshou",
+      "copy": "content/sns/instagram/pe-first-stage/keyword-packs/zukai-kesshou/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-pe1-2027"
+    },
+    {
+      "id": "pe-first-stage/pe1-kw-zukai-kiso-5gun/instagram.carousel",
+      "work": "pe1-kw-zukai-kiso-5gun",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "pe-first-stage/keyword-packs/zukai-kiso-5gun",
+      "copy": "content/sns/instagram/pe-first-stage/keyword-packs/zukai-kiso-5gun/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-pe1-2027"
     }
   ]
 }

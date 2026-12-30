@@ -14,6 +14,19 @@
       }
     },
     {
+      "id": "c2-ichiji-soumatome",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/civil-construction-2/c2-ichiji-soumatome",
+      "format": "compilation",
+      "qa": {
+        "avg": 2.67,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "30e525be6fcf47321ce9680cfd2870f8918168e06d3dbcbff16b37ae30024188"
+      }
+    },
+    {
       "id": "c2-juken-junjo-2027",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/civil-construction-2/c2-juken-junjo-2027",
@@ -25,6 +38,36 @@
         "by": "Claude Code video-content-qa",
         "inputSha256": "5bc0508ccb5fb9ca3297c30e184912e56a87e3c891ec31ddca0706cc770ebbd5"
       }
+    },
+    {
+      "id": "c2-kw-zukai-doryou-lc",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-doryou-lc"
+    },
+    {
+      "id": "c2-kw-zukai-kiso-erabi",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-kiso-erabi"
+    },
+    {
+      "id": "c2-kw-zukai-kouteihyou",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-kouteihyou"
+    },
+    {
+      "id": "c2-kw-zukai-qc4",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-qc-4"
+    },
+    {
+      "id": "c2-kw-zukai-tsuiraku-boushi",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-tsuiraku-boushi"
+    },
+    {
+      "id": "c2-kw-zukai-ukeire-kensa",
+      "kind": "ig-pack",
+      "definition": "content/sns/instagram/civil-2/keyword-packs/zukai-ukeire-kensa"
     },
     {
       "id": "c2-niji-gakka-mihon",
@@ -85,6 +128,12 @@
       "kind": "x-thread",
       "definition": "content/sns/x/draft/097-civil2-final-2026-10",
       "legacyKey": "097-civil2-final-2026-10"
+    },
+    {
+      "id": "civil2-first-diagrams",
+      "kind": "x-thread",
+      "definition": "content/sns/x/draft/134-civil2-first-diagrams-2027",
+      "legacyKey": "134-civil2-first-diagrams-2027"
     },
     {
       "id": "civil2-keiken-w1",

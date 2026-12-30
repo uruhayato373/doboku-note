@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "packId": "c2-ichiji-soumatome",
+  "exam": "civil-construction-2",
+  "title": "2級土木 第一次検定｜総まとめ【聞き流し】",
+  "audience": "2027年に2級土木の第一次検定を受け、移動中や作業の合間に耳で一周したい人",
+  "pain": "第一次検定は分野が広く、試験の前に耳で一周して選択肢の聞き分けを確かめる手段がほしい",
+  "promise": "名前と目的・数字と向き・誰がするかの三つで、主要分野の誤りの選択肢を聞き分ける順番が分かる",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-concrete-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-construction-plan-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-earthwork-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-exam-overview/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-foundation-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-law-key-points/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-safety-management/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/guide-schedule-management/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r06-kouki/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r06-zenki/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r07-kouki/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r07-zenki/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r08-kouki/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/civil-construction-2/primary-r08-zenki/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "civil-2-takuitsu-pdf",
+    "campaign": "c2-ichiji-soumatome"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 22,
+    "titleCandidates": [
+      "2級土木 第一次検定｜総まとめ【聞き流し】",
+      "【聞き流し】2級土木 一次の総まとめ｜選択肢の聞き分けを分野ごとに"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "答えの骨組みと、この動画の使い方"
+      },
+      {
+        "at": "0:50",
+        "title": "試験の形と解き方",
+        "body": "解答数と、選ぶ前に決めること"
+      },
+      {
+        "at": "1:54",
+        "title": "土工",
+        "body": "土質試験、締固め、盛土、軟弱地盤"
+      },
+      {
+        "at": "5:00",
+        "title": "コンクリート",
+        "body": "配合、打込み、養生、劣化"
+      },
+      {
+        "at": "7:57",
+        "title": "基礎工と構造物",
+        "body": "直接基礎、杭、土留め、鋼材"
+      },
+      {
+        "at": "10:34",
+        "title": "専門土木",
+        "body": "道路・舗装と、河川・砂防・地すべり"
+      },
+      {
+        "at": "12:40",
+        "title": "法規",
+        "body": "労働、建設業、道路・河川、騒音振動、港則"
+      },
+      {
+        "at": "15:55",
+        "title": "施工計画と工程管理",
+        "body": "計画の順序、施工体制台帳、工程表"
+      },
+      {
+        "at": "18:05",
+        "title": "安全・品質・環境",
+        "body": "足場、作業の中止、品質の数値、リサイクル"
+      },
+      {
+        "at": "21:13",
+        "title": "まとめ",
+        "body": "骨組みの振り返りと次の行動"
+      }
+    ],
+    "free": [
+      "分野ごとの要点とひっかけの対比",
+      "令和6〜8年度の過去問ページで確かめた論点",
+      "確認の問い"
+    ],
+    "paid": [
+      "令和3〜8年度の全問と全選択肢の解説"
+    ],
+    "beforeScript": [
+      "2027年度の受検の手引で出題数と解答数を照合する"
+    ]
+  }
+}

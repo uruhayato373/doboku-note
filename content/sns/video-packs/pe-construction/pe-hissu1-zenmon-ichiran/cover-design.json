@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "covers": {
+    "longform": {
+      "character": {
+        "pose": "checklist-pen",
+        "frame": "waist"
+      },
+      "format": "longform",
+      "exam": "pe-construction",
+      "headline": [
+        "必須I 8年分",
+        "全16問を",
+        "並べる"
+      ],
+      "accentLine": 2,
+      "subtitle": "変わった所・変わらない所",
+      "design": "pop-poster-v3",
+      "pop": {
+        "variant": "explain",
+        "authority": "総監が制作"
+      },
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/pe-construction/pe-hissu1-zenmon-ichiran/work/cover-pop.c9cc518e.png",
+        "sha256": "c9cc518e2888f33ab6f115bc4a74aba7b02408ef0b0eeaec158dadcd3cc1e990",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "65ff41c6919007c1644b0c83700fd48aa2c736581c045b237970373de902f370"
+      }
+    }
+  }
+}

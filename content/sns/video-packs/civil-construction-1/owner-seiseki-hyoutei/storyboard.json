@@ -1,0 +1,1449 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 13.3,
+      "narration": "工事成績の評定は、65点を出発点に動きます。上げるのも下げるのも、3人の評定者が、決まった考査項目ごとに付ける点です。国の要領に沿って、順に見ていきます。",
+      "caption": "工事成績評定は65点から何で動くか",
+      "visual": {
+        "kind": "cover",
+        "heading": "工事成績評定",
+        "items": [
+          "65点から何で動くか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "intro-pain",
+      "start": 13.3,
+      "end": 25.8,
+      "narration": "点数を受け取っても、何が効いたのかは通知だけでは見えにくいものです。どの項目を誰が採点するのかを知ると、施工中に何を記録して残すかが決まります。",
+      "caption": "誰が何を採点するかで、残す記録が決まる",
+      "visual": {
+        "kind": "points",
+        "heading": "この動画の問い",
+        "items": [
+          "何で上がるのか",
+          "何で下がるのか",
+          "誰が点を付けるのか"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "intro-scope",
+      "start": 25.8,
+      "end": 42.4,
+      "narration": "数字と様式は、国の地方整備局の要領のうち、平成25年の通知の版をもとにします。自治体は配点も評定者も違うので、国の例として聞いてください。元発注者の立場から、公表されている文書を読み解きます。",
+      "caption": "国の地方整備局の要領を例にする",
+      "visual": {
+        "kind": "points",
+        "heading": "前提",
+        "items": [
+          "国の要領が例",
+          "自治体は自分の要領",
+          "公表文書を読む"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "intro-myth",
+      "start": 42.4,
+      "end": 59.4,
+      "narration": "よくある思い込みは、問題なく工事を終えれば高い点になる、というものです。国の評価では、他の評価に当てはまらないc評価の加点はゼロです。大きな問題がないだけでは、点は65点から増えにくい仕組みです。",
+      "caption": "問題がないだけでは、点は増えにくい",
+      "visual": {
+        "kind": "compare",
+        "heading": "思い込みと仕組み",
+        "ngLabel": "思い込み",
+        "okLabel": "国の様式",
+        "rows": [
+          {
+            "label": "無事に完成",
+            "ng": "高い点になる",
+            "ok": "cなら加点ゼロ"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 59.4,
+      "end": 65.6,
+      "narration": "第1章は、65点と7つの考査項目です。最初に全体の地図を持っておきます。",
+      "caption": "第1章 65点と7つの考査項目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第1章 全体の地図",
+        "items": [
+          "7つの考査項目"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-base",
+      "start": 65.6,
+      "end": 77,
+      "narration": "国の様式では、それぞれの評定者が、65点に自分の加減点の合計を足し引きして、自分の評定点を出します。65点は、採点を始める位置です。",
+      "caption": "65点に、自分の加減点を足し引き",
+      "visual": {
+        "kind": "sheet",
+        "heading": "出発点の式",
+        "sheetTitle": "出発点の式",
+        "rows": [
+          {
+            "label": "出発点",
+            "value": "65点"
+          },
+          {
+            "label": "加減するもの",
+            "value": "考査項目の点"
+          },
+          {
+            "label": "結果",
+            "value": "評定者の評定点",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-three",
+      "start": 77,
+      "end": 89.3,
+      "narration": "考査項目は7つです。初めの3つは、施工体制、施工状況、出来形及び出来ばえです。工事をどう進め、何ができたかを見る項目で、加点も減点もあります。",
+      "caption": "施工体制・施工状況・出来形及び出来ばえ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "加点も減点もある3つ",
+        "sheetTitle": "加点も減点もある3つ",
+        "rows": [
+          {
+            "label": "項目1",
+            "value": "施工体制"
+          },
+          {
+            "label": "項目2",
+            "value": "施工状況"
+          },
+          {
+            "label": "項目3",
+            "value": "出来形及び出来ばえ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-plus",
+      "start": 89.3,
+      "end": 101.1,
+      "narration": "続く3つは、工事特性、創意工夫、社会性等です。工事の難しさや、会社の工夫、地域への貢献を見ます。この3つは加点だけで、減点はありません。",
+      "caption": "工事特性・創意工夫・社会性等は加点だけ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "加点だけの3つ",
+        "sheetTitle": "加点だけの3つ",
+        "rows": [
+          {
+            "label": "項目4",
+            "value": "工事特性"
+          },
+          {
+            "label": "項目5",
+            "value": "創意工夫"
+          },
+          {
+            "label": "項目6",
+            "value": "社会性等"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-minus",
+      "start": 101.1,
+      "end": 111.2,
+      "narration": "7つ目は法令遵守等です。反対に、減点だけの項目です。指名停止や文書注意などの措置があったときに、最後に点を引きます。",
+      "caption": "法令遵守等は減点だけ",
+      "visual": {
+        "kind": "points",
+        "heading": "減点だけの1つ",
+        "items": [
+          "項目7 法令遵守等",
+          "措置があれば減点",
+          "加点はない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c01-sub",
+      "start": 111.2,
+      "end": 126.8,
+      "narration": "初めの3つは、さらに細かい区分に分かれます。施工体制は、体制一般と配置技術者。施工状況は、施工管理、工程管理、安全対策、対外関係。出来形及び出来ばえは、出来形、品質、出来ばえです。",
+      "caption": "3項目はさらに9つの区分に分かれる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "細かい区分",
+        "sheetTitle": "細かい区分",
+        "rows": [
+          {
+            "label": "施工体制",
+            "value": "体制一般・配置技術者"
+          },
+          {
+            "label": "施工状況",
+            "value": "施工・工程・安全・対外"
+          },
+          {
+            "label": "出来形等",
+            "value": "出来形・品質・出来ばえ"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 126.8,
+      "end": 134.1,
+      "narration": "第2章は、誰が点を付けるかです。ここを知ると、同じ1点でも重みが違うことが見えます。",
+      "caption": "第2章 評定者3人と点の重み",
+      "visual": {
+        "kind": "cover",
+        "heading": "第2章 3人の評定者",
+        "items": [
+          "重みの違い"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-who",
+      "start": 134.1,
+      "end": 146.2,
+      "narration": "国の評定者は、主任技術評価官、総括技術評価官、技術検査官の3者です。主任と総括は工事の完成のときに、技術検査官は技術検査のたびに評定します。",
+      "caption": "主任・総括・技術検査官の3者",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3者と評定の時期",
+        "sheetTitle": "3者と評定の時期",
+        "rows": [
+          {
+            "label": "主任技術評価官",
+            "value": "完成のとき"
+          },
+          {
+            "label": "総括技術評価官",
+            "value": "完成のとき"
+          },
+          {
+            "label": "技術検査官",
+            "value": "検査のたび"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-shunin",
+      "start": 146.2,
+      "end": 157.8,
+      "narration": "主任技術評価官は、施工の日常に近い項目を広く見ます。施工体制の2区分、施工管理など施工状況の4区分、出来形と品質、そして創意工夫です。",
+      "caption": "主任は日常の施工を広く見る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "主任が採点する項目",
+        "sheetTitle": "主任が採点する項目",
+        "rows": [
+          {
+            "label": "施工体制",
+            "value": "2つの区分"
+          },
+          {
+            "label": "施工状況",
+            "value": "4つの区分"
+          },
+          {
+            "label": "出来形等",
+            "value": "出来形と品質"
+          },
+          {
+            "label": "加点項目",
+            "value": "創意工夫"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-soukatsu",
+      "start": 157.8,
+      "end": 168,
+      "narration": "総括技術評価官は、工程管理と安全対策に加えて、工事特性と地域への貢献を採点します。法令遵守等の減点も、総括の担当です。",
+      "caption": "総括は難しさ・地域貢献・減点も担当",
+      "visual": {
+        "kind": "sheet",
+        "heading": "総括が採点する項目",
+        "sheetTitle": "総括が採点する項目",
+        "rows": [
+          {
+            "label": "施工状況",
+            "value": "工程管理・安全対策"
+          },
+          {
+            "label": "加点項目",
+            "value": "工事特性"
+          },
+          {
+            "label": "加点項目",
+            "value": "地域への貢献"
+          },
+          {
+            "label": "減点項目",
+            "value": "法令遵守等"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-kensa",
+      "start": 168,
+      "end": 181.9,
+      "narration": "技術検査官は、施工管理、出来形、品質、出来ばえを採点します。様式の上で、出来ばえに点を付けるのは技術検査官だけです。できあがった物を検査で確かめる役どころです。",
+      "caption": "出来ばえを採点するのは技術検査官",
+      "visual": {
+        "kind": "sheet",
+        "heading": "技術検査官が採点する項目",
+        "sheetTitle": "技術検査官が採点する項目",
+        "rows": [
+          {
+            "label": "施工状況",
+            "value": "施工管理"
+          },
+          {
+            "label": "出来形等",
+            "value": "出来形"
+          },
+          {
+            "label": "出来形等",
+            "value": "品質"
+          },
+          {
+            "label": "出来形等",
+            "value": "出来ばえ",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-max",
+      "start": 181.9,
+      "end": 196.5,
+      "narration": "それぞれの加点の上限を足すと、主任も総括も技術検査官も、35点になります。65点と合わせて100点です。上限まで取った場合の計算なので、実際の点はその手前で決まります。",
+      "caption": "3者とも加点の上限の合計は35点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "上限の足し算",
+        "sheetTitle": "上限の足し算",
+        "rows": [
+          {
+            "label": "主任",
+            "value": "65＋35"
+          },
+          {
+            "label": "総括",
+            "value": "65＋35"
+          },
+          {
+            "label": "技術検査官",
+            "value": "65＋35"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-weight",
+      "start": 196.5,
+      "end": 209.3,
+      "narration": "3者の点は、決まった係数で合わせます。中間技術検査がない工事では、主任が0.4、総括が0.2、完成の技術検査官が0.4です。合計すると1になります。",
+      "caption": "中間検査なし：0.4・0.2・0.4",
+      "visual": {
+        "kind": "sheet",
+        "heading": "係数（中間検査なし）",
+        "sheetTitle": "係数（中間検査なし）",
+        "rows": [
+          {
+            "label": "主任",
+            "value": "0.4"
+          },
+          {
+            "label": "総括",
+            "value": "0.2"
+          },
+          {
+            "label": "技術検査官（完成）",
+            "value": "0.4"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-interim",
+      "start": 209.3,
+      "end": 222.5,
+      "narration": "中間技術検査がある工事では、検査官の分を中間0.2と完成0.2に分けます。主任と総括の係数は変わりません。中間が2回以上なら、中間の点は平均を使います。",
+      "caption": "中間検査あり：検査官分を0.2ずつに",
+      "visual": {
+        "kind": "sheet",
+        "heading": "係数（中間検査あり）",
+        "sheetTitle": "係数（中間検査あり）",
+        "rows": [
+          {
+            "label": "主任",
+            "value": "0.4"
+          },
+          {
+            "label": "総括",
+            "value": "0.2"
+          },
+          {
+            "label": "中間の検査官",
+            "value": "0.2"
+          },
+          {
+            "label": "完成の検査官",
+            "value": "0.2"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c02-q",
+      "start": 222.5,
+      "end": 237,
+      "narration": "ここで問いです。総括の持ち点が1点上がると、合計の点はどれだけ動くでしょうか。係数を思い出して考えてください。",
+      "caption": "問い：総括の1点は合計で何点分？",
+      "visual": {
+        "kind": "points",
+        "heading": "問い1",
+        "items": [
+          "総括の点が1点上がる",
+          "合計は何点動く？"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx",
+      "thinkSec": 5
+    },
+    {
+      "sceneId": "c02-a",
+      "start": 237,
+      "end": 249.3,
+      "narration": "答えは0.2点です。主任と技術検査官の1点は0.4点分なので、総括の2倍です。項目の点が同じでも、誰が付ける点かで合計への効き方が変わります。",
+      "caption": "答え：0.2点。主任と検査官の半分",
+      "visual": {
+        "kind": "sheet",
+        "heading": "1点の効き方",
+        "sheetTitle": "1点の効き方",
+        "rows": [
+          {
+            "label": "主任の1点",
+            "value": "0.4点"
+          },
+          {
+            "label": "総括の1点",
+            "value": "0.2点",
+            "state": "focus"
+          },
+          {
+            "label": "検査官の1点",
+            "value": "0.4点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 249.3,
+      "end": 257.3,
+      "narration": "第3章は、上がる幅と下がる幅です。国の採点表を見ると、下がる幅のほうが大きい項目があります。",
+      "caption": "第3章 上がる幅と下がる幅",
+      "visual": {
+        "kind": "cover",
+        "heading": "第3章 点の幅",
+        "items": [
+          "上がる幅と下がる幅"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-scale",
+      "start": 257.3,
+      "end": 268.2,
+      "narration": "細かい区分の評価は、aからeなどの段階で付けます。aが最も高く、cは加点も減点もない位置です。dとeになると、点が引かれます。",
+      "caption": "cはゼロ、dとeは減点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "段階の意味",
+        "sheetTitle": "段階の意味",
+        "rows": [
+          {
+            "label": "a・b",
+            "value": "加点"
+          },
+          {
+            "label": "c",
+            "value": "ゼロ",
+            "state": "focus"
+          },
+          {
+            "label": "d・e",
+            "value": "減点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-shunin",
+      "start": 268.2,
+      "end": 279.8,
+      "narration": "主任の例を見ます。施工体制一般は、aでもプラス1点ですが、eはマイナス10点です。施工管理は、aでプラス4点、eでマイナス10点です。",
+      "caption": "主任：上は小さく、下は大きい",
+      "visual": {
+        "kind": "compare",
+        "heading": "主任の採点の幅",
+        "ngLabel": "下の端",
+        "okLabel": "上の端",
+        "rows": [
+          {
+            "label": "施工体制一般",
+            "ng": "e：−10点",
+            "ok": "a：＋1点"
+          },
+          {
+            "label": "施工管理",
+            "ng": "e：−10点",
+            "ok": "a：＋4点"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-kensa",
+      "start": 279.8,
+      "end": 295.2,
+      "narration": "技術検査官の品質は、上がる幅が最も大きい区分の1つで、aはプラス15点です。下の端はマイナス25点です。係数0.4を掛けると、合計ではプラス6点からマイナス10点の幅になります。",
+      "caption": "検査官の品質は＋15点から−25点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "検査官の品質",
+        "sheetTitle": "検査官の品質",
+        "rows": [
+          {
+            "label": "a",
+            "value": "＋15点"
+          },
+          {
+            "label": "e",
+            "value": "−25点",
+            "state": "focus"
+          },
+          {
+            "label": "合計での幅",
+            "value": "＋6〜−10点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-dekigata",
+      "start": 295.2,
+      "end": 307.3,
+      "narration": "検査官の出来形も、aがプラス10点で、eがマイナス20点です。出来形と品質は、できた物そのものを見る区分で、点の幅が大きく設定されています。",
+      "caption": "出来形は＋10点から−20点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "検査官の出来形",
+        "sheetTitle": "検査官の出来形",
+        "rows": [
+          {
+            "label": "a",
+            "value": "＋10点"
+          },
+          {
+            "label": "c",
+            "value": "0点"
+          },
+          {
+            "label": "e",
+            "value": "−20点",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-bara",
+      "start": 307.3,
+      "end": 320.8,
+      "narration": "出来形の主任の判定では、規格値を満たすだけでなく、ばらつきも見ます。ばらつきが規格値の概ね50パーセント以内ならa、概ね80パーセント以内ならbの水準です。",
+      "caption": "規格値内に加え、ばらつきを見る",
+      "visual": {
+        "kind": "sheet",
+        "heading": "出来形の判定（主任）",
+        "sheetTitle": "出来形の判定（主任）",
+        "rows": [
+          {
+            "label": "a",
+            "value": "ばらつき概ね50%以内"
+          },
+          {
+            "label": "b",
+            "value": "ばらつき概ね80%以内"
+          },
+          {
+            "label": "c",
+            "value": "規格値は満足"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c03-bara-do",
+      "start": 320.8,
+      "end": 335.4,
+      "narration": "規格値に入っていれば終わり、ではありません。測定値をためて、ばらつきをいつでも示せる形にしておくと、上の段階の根拠になります。判断の方法は、要領の別紙に示されています。",
+      "caption": "測定値の一覧でばらつきを示せるように",
+      "visual": {
+        "kind": "points",
+        "heading": "手元に残すもの",
+        "items": [
+          "測定値の一覧",
+          "ばらつきの整理",
+          "別紙の判断方法"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "sceneId": "c03-rate",
+      "start": 335.4,
+      "end": 349.1,
+      "narration": "施工管理などは、評価対象項目のうち当てはまった割合で決まります。90パーセント以上でa、80パーセント以上90パーセント未満でb、80パーセント未満でcです。",
+      "caption": "施工管理は当てはまる割合でa・b・c",
+      "visual": {
+        "kind": "sheet",
+        "heading": "割合と評価",
+        "sheetTitle": "割合と評価",
+        "rows": [
+          {
+            "label": "90%以上",
+            "value": "a"
+          },
+          {
+            "label": "80%以上90%未満",
+            "value": "b"
+          },
+          {
+            "label": "80%未満",
+            "value": "c"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "sceneId": "c03-denom",
+      "start": 349.1,
+      "end": 361.2,
+      "narration": "割合の分母は、その工事に当てはまらない項目を除いて数えます。除いた後の項目が2つ以下なら、cの扱いです。どれを除いたかで、割合は変わります。",
+      "caption": "対象外を除いて分母を数え直す",
+      "visual": {
+        "kind": "points",
+        "heading": "分母の数え方",
+        "items": [
+          "対象外の項目は除く",
+          "残りが分母",
+          "2項目以下はc"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "sceneId": "c03-q",
+      "start": 361.2,
+      "end": 377.9,
+      "narration": "問いです。当てはまらない2項目を除いて、残りが10項目。そのうち8項目が当てはまりました。評価はa、b、cのどれでしょうか。",
+      "caption": "問い：10項目中8項目はa・b・cのどれ？",
+      "visual": {
+        "kind": "points",
+        "heading": "問い2（架空の例）",
+        "items": [
+          "対象は10項目",
+          "該当は8項目",
+          "評価は？"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c03-a",
+      "start": 377.9,
+      "end": 391.5,
+      "narration": "答えはbです。8割で、80パーセント以上の区分に入ります。10項目のうち9項目なら、9割でaです。1項目の根拠が残っているかで、段階が変わることがあります。",
+      "caption": "答え：b。9項目ならa",
+      "visual": {
+        "kind": "sheet",
+        "heading": "割合の当てはめ",
+        "sheetTitle": "割合の当てはめ",
+        "rows": [
+          {
+            "label": "8/10項目",
+            "value": "80% → b",
+            "state": "focus"
+          },
+          {
+            "label": "9/10項目",
+            "value": "90% → a"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 391.5,
+      "end": 399.1,
+      "narration": "第4章は、加点だけの3項目です。何もしなければゼロのまま、根拠を示せれば上がる場所です。",
+      "caption": "第4章 加点だけの3項目",
+      "visual": {
+        "kind": "cover",
+        "heading": "第4章 加点の場所",
+        "items": [
+          "加点だけの項目"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c04-tokusei",
+      "start": 399.1,
+      "end": 411.1,
+      "narration": "工事特性は、最大20点です。構造物の特殊性、都市部などの作業条件、自然や地盤の厳しさ、長期工事の安全確保の4つの区分で、総括が評価します。",
+      "caption": "工事特性は最大20点。総括が評価",
+      "visual": {
+        "kind": "sheet",
+        "heading": "工事特性の上限",
+        "sheetTitle": "工事特性の上限",
+        "rows": [
+          {
+            "label": "構造物の特殊性",
+            "value": "4点"
+          },
+          {
+            "label": "都市部などの条件",
+            "value": "6点"
+          },
+          {
+            "label": "自然・地盤条件",
+            "value": "4点"
+          },
+          {
+            "label": "長期工事の安全",
+            "value": "6点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c04-tokusei-ex",
+      "start": 411.1,
+      "end": 425,
+      "narration": "例として、国の表には、交通量が多い道路で片側交互通行をした工事や、市街地の夜間工事が挙がっています。当日の記憶ではなく、記録と図面で条件を示せることが大切です。",
+      "caption": "例：交通規制を伴う工事、市街地の夜間工事",
+      "visual": {
+        "kind": "sheet",
+        "heading": "国の表にある例",
+        "sheetTitle": "国の表にある例",
+        "rows": [
+          {
+            "label": "交通量が多い道路",
+            "value": "片側交互通行"
+          },
+          {
+            "label": "市街地",
+            "value": "夜間工事"
+          },
+          {
+            "label": "条件の示し方",
+            "value": "記録と図面"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c04-soui",
+      "start": 425,
+      "end": 436.1,
+      "narration": "創意工夫は最大7点で、主任が評価します。難しさを伴わない工事でも、会社の工夫やノウハウで特に便益があったときに評価する項目です。",
+      "caption": "創意工夫は最大7点。主任が評価",
+      "visual": {
+        "kind": "points",
+        "heading": "創意工夫",
+        "items": [
+          "最大7点",
+          "会社の工夫が対象",
+          "難度とは別の見方"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c04-shakai",
+      "start": 436.1,
+      "end": 448.4,
+      "narration": "地域への貢献等は最大10点で、総括が評価します。周辺環境への配慮、景観との調和、見学会や広報、道路清掃、災害時の支援協力などが項目に並びます。",
+      "caption": "地域への貢献は最大10点",
+      "visual": {
+        "kind": "points",
+        "heading": "地域への貢献の例",
+        "items": [
+          "環境や景観への配慮",
+          "見学会や広報",
+          "清掃や災害時の支援"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c04-submit",
+      "start": 448.4,
+      "end": 463.7,
+      "narration": "この工夫や貢献は、受注者が実施状況を提出できます。提出があれば考慮する、という定めです。出さなければ評価の材料がありません。何を、いつ、どんな効果があったかを残して提出します。",
+      "caption": "出せば考慮。出さなければ材料がない",
+      "visual": {
+        "kind": "points",
+        "heading": "提出する中身",
+        "items": [
+          "何をしたか",
+          "いつ実施したか",
+          "どんな効果か"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 463.7,
+      "end": 471.3,
+      "narration": "第5章は、点が下がる場面です。法令遵守等の減点と、文書による改善指示の2つを押さえます。",
+      "caption": "第5章 下がる場面",
+      "visual": {
+        "kind": "cover",
+        "heading": "第5章 点が下がる",
+        "items": [
+          "措置と文書指示"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-law",
+      "start": 471.3,
+      "end": 484.3,
+      "narration": "法令遵守等の減点は、措置の重さで決まります。指名停止は、3か月以上でマイナス20点、2週間以上1か月未満でマイナス10点。間の期間にも段階があります。",
+      "caption": "指名停止の期間で10点から20点の減点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "指名停止の減点",
+        "sheetTitle": "指名停止の減点",
+        "rows": [
+          {
+            "label": "3か月以上",
+            "value": "−20点"
+          },
+          {
+            "label": "2〜3か月未満",
+            "value": "−15点"
+          },
+          {
+            "label": "1〜2か月未満",
+            "value": "−13点"
+          },
+          {
+            "label": "2週間〜1か月未満",
+            "value": "−10点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-light",
+      "start": 484.3,
+      "end": 498,
+      "narration": "措置が軽くても引かれます。文書注意はマイナス8点、口頭注意はマイナス5点です。事故の措置の不適切さが軽いため、口頭注意以上がなかった場合も、マイナス3点です。",
+      "caption": "文書注意8点、口頭注意5点の減点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "軽い措置の減点",
+        "sheetTitle": "軽い措置の減点",
+        "rows": [
+          {
+            "label": "文書注意",
+            "value": "−8点"
+          },
+          {
+            "label": "口頭注意",
+            "value": "−5点"
+          },
+          {
+            "label": "措置の不適切さが軽微",
+            "value": "−3点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-direct",
+      "start": 498,
+      "end": 509.4,
+      "narration": "法令遵守等の減点は、3者の点を係数で合わせた後に、そのまま引きます。係数は掛かりません。文書注意の8点は、合計からそのまま8点です。",
+      "caption": "法令遵守の減点は係数を掛けず引く",
+      "visual": {
+        "kind": "points",
+        "heading": "引く順番",
+        "items": [
+          "3者の点を合わせる",
+          "そこから減点を引く",
+          "減点に係数はない"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-doc",
+      "start": 509.4,
+      "end": 522.6,
+      "narration": "もう1つは、監督職員の文書による改善指示です。施工管理では、指示があるとd、指示に従わないとeになります。口頭の指導だけでは、この基準にはあたりません。",
+      "caption": "文書の改善指示でd、従わないとe",
+      "visual": {
+        "kind": "compare",
+        "heading": "指示の扱い（施工管理）",
+        "ngLabel": "該当しない例",
+        "okLabel": "該当する例",
+        "rows": [
+          {
+            "label": "d評価",
+            "ng": "口頭の指導だけ",
+            "ok": "文書の改善指示"
+          },
+          {
+            "label": "e評価",
+            "ng": "指示に従った",
+            "ok": "指示に従わない"
+          }
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c05-self",
+      "start": 522.6,
+      "end": 538.7,
+      "narration": "国の手引きの解釈では、発注者の指導や助言を受けて水準に届いた項目には、該当の印を付けないとされています。自分から実施していたことを示せるかが効きます。団体の扱いは要領で確かめてください。",
+      "caption": "手引きでは自主的な実施が印の条件",
+      "visual": {
+        "kind": "points",
+        "heading": "手引きの解釈",
+        "items": [
+          "自主的な実施が条件",
+          "指導後の達成は印なし",
+          "団体の扱いは確認"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/performance-rating-reason-records/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 538.7,
+      "end": 545.8,
+      "narration": "第6章は、実際に計算します。ここからの点数は、仕組みを確かめるための架空の例です。",
+      "caption": "第6章 架空の例で計算する",
+      "visual": {
+        "kind": "cover",
+        "heading": "第6章 計算の例",
+        "items": [
+          "架空の数字"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c06-given",
+      "start": 545.8,
+      "end": 558.3,
+      "narration": "中間技術検査がない工事とします。主任の加減点は合計プラス6点で、評定点は71点。総括はプラス5点で70点。技術検査官はプラス10点で75点です。",
+      "caption": "架空の例：71点・70点・75点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3者の点（架空の例）",
+        "sheetTitle": "3者の点（架空の例）",
+        "rows": [
+          {
+            "label": "主任",
+            "value": "65＋6＝71"
+          },
+          {
+            "label": "総括",
+            "value": "65＋5＝70"
+          },
+          {
+            "label": "技術検査官",
+            "value": "65＋10＝75"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c06-q",
+      "start": 558.3,
+      "end": 575.8,
+      "narration": "問いです。係数の0.4、0.2、0.4を掛けて足すと、合計は何点でしょうか。法令遵守の減点はないものとします。",
+      "caption": "問い：0.4・0.2・0.4で合計は？",
+      "visual": {
+        "kind": "points",
+        "heading": "問い3（架空の例）",
+        "items": [
+          "71点 × 0.4",
+          "70点 × 0.2",
+          "75点 × 0.4"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx",
+      "thinkSec": 8
+    },
+    {
+      "sceneId": "c06-a",
+      "start": 575.8,
+      "end": 587.4,
+      "narration": "掛け算の結果は、28.4点、14点、30点です。足すと72.4点になります。最後に四捨五入して整数にするので、評定点合計は72点です。",
+      "caption": "答え：72.4点を四捨五入して72点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答え（架空の例）",
+        "sheetTitle": "答え（架空の例）",
+        "rows": [
+          {
+            "label": "71×0.4",
+            "value": "28.4"
+          },
+          {
+            "label": "70×0.2",
+            "value": "14.0"
+          },
+          {
+            "label": "75×0.4",
+            "value": "30.0"
+          },
+          {
+            "label": "合計",
+            "value": "72点",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c06-law",
+      "start": 587.4,
+      "end": 601.3,
+      "narration": "同じ工事で文書注意があった場合は、72.4点から8点を引いて64.4点、四捨五入で64点です。加点を積んでも、1つの措置で出発点の65点を下回ることがあります。",
+      "caption": "文書注意1件で64点になる例",
+      "visual": {
+        "kind": "sheet",
+        "heading": "減点を引くと（架空の例）",
+        "sheetTitle": "減点を引くと（架空の例）",
+        "rows": [
+          {
+            "label": "引く前",
+            "value": "72.4点"
+          },
+          {
+            "label": "文書注意",
+            "value": "−8点"
+          },
+          {
+            "label": "合計",
+            "value": "64点",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-title",
+      "start": 601.3,
+      "end": 608.1,
+      "narration": "第7章は、点が決まった後です。通知、説明の求め、次の入札での使われ方を見ます。",
+      "caption": "第7章 通知の後と次の入札",
+      "visual": {
+        "kind": "cover",
+        "heading": "第7章 決まった後",
+        "items": [
+          "説明と入札"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-14",
+      "start": 608.1,
+      "end": 622.8,
+      "narration": "通知を受けた者は、通知を受けた日から14日以内に、書面で評定点の説明を求められます。回答に疑問があれば、回答を受けた日から14日以内、休日を含めて、再説明を求められます。",
+      "caption": "説明も再説明も書面で14日以内",
+      "visual": {
+        "kind": "sheet",
+        "heading": "説明の求め方（国）",
+        "sheetTitle": "説明の求め方（国）",
+        "rows": [
+          {
+            "label": "説明の請求",
+            "value": "通知から14日以内"
+          },
+          {
+            "label": "再説明の請求",
+            "value": "回答から14日以内"
+          },
+          {
+            "label": "形式",
+            "value": "どちらも書面"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-public",
+      "start": 622.8,
+      "end": 637.4,
+      "narration": "回答は、申立ての書面とともに閲覧の方法で公表されます。評定者にとっては、後で読まれる前提で理由を書くことになります。受注者は、どの項目かを特定して尋ねると話が進みます。",
+      "caption": "回答は公表される。項目を特定して尋ねる",
+      "visual": {
+        "kind": "points",
+        "heading": "説明の場面",
+        "items": [
+          "回答は公表される",
+          "読まれる前提で書く",
+          "項目を特定して聞く"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-nyusatsu",
+      "start": 637.4,
+      "end": 650.1,
+      "narration": "評定点は次の入札で、会社の実績の点になります。関東地方整備局の令和8年度版ガイドラインでは、過去3年の同じ工事種別の平均点を、7段階で評価します。",
+      "caption": "過去3年の平均点を7段階で評価（関東）",
+      "visual": {
+        "kind": "points",
+        "heading": "次の入札で使う",
+        "items": [
+          "過去3年の評定",
+          "同じ工事種別の平均",
+          "7段階で評価"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-65",
+      "start": 650.1,
+      "end": 664.1,
+      "narration": "区分は、80点以上から70点未満まであります。国の工事では、評定点が65点未満のものは、同種工事の実績から除く扱いもあります。65点は、次の受注にも関わる線です。",
+      "caption": "65点未満は同種の実績から除く扱いも",
+      "visual": {
+        "kind": "sheet",
+        "heading": "評定点の段階（関東）",
+        "sheetTitle": "評定点の段階（関東）",
+        "rows": [
+          {
+            "label": "最上位",
+            "value": "80点以上"
+          },
+          {
+            "label": "最下位",
+            "value": "70点未満"
+          },
+          {
+            "label": "同種実績から除く",
+            "value": "65点未満",
+            "state": "focus"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-proposal",
+      "start": 664.1,
+      "end": 679,
+      "narration": "総合評価で出した技術提案は、契約の内容になります。受注者の責任で履行できなければ、評定の減点や違約金の対象です。施工条件が変わってできないときは、先に監督職員と協議します。",
+      "caption": "技術提案は契約内容。変わるなら先に協議",
+      "visual": {
+        "kind": "points",
+        "heading": "技術提案の扱い",
+        "items": [
+          "提案は契約の内容",
+          "不履行は減点の対象",
+          "変わるなら先に協議"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c07-local",
+      "start": 679,
+      "end": 693.9,
+      "narration": "自治体では対象も評定者も違います。広島県の例では、原則500万円以上の土木工事が対象で、評定者は検査員、総括監督員、立会人の3者です。まず自分の団体の要領を開いてください。",
+      "caption": "広島県の例は検査員・総括監督員・立会人",
+      "visual": {
+        "kind": "sheet",
+        "heading": "広島県の例",
+        "sheetTitle": "広島県の例",
+        "rows": [
+          {
+            "label": "対象",
+            "value": "原則500万円以上の土木"
+          },
+          {
+            "label": "評定者",
+            "value": "検査員・総括監督員・立会人"
+          },
+          {
+            "label": "まず開く",
+            "value": "自分の団体の要領"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c08-title",
+      "start": 693.9,
+      "end": 697,
+      "narration": "最後に、今日の内容を短くまとめます。",
+      "caption": "まとめ",
+      "visual": {
+        "kind": "cover",
+        "heading": "まとめ",
+        "items": [
+          "動かすもの"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c08-sum1",
+      "start": 697,
+      "end": 706.9,
+      "narration": "出発点は65点です。施工と出来形の項目は上下に動き、工事特性、創意工夫、社会性は加点だけ。法令遵守は減点だけです。",
+      "caption": "上下する項目・加点だけ・減点だけ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "何で動くか",
+        "sheetTitle": "何で動くか",
+        "rows": [
+          {
+            "label": "上下に動く",
+            "value": "施工体制・状況・出来形"
+          },
+          {
+            "label": "加点だけ",
+            "value": "特性・工夫・社会性"
+          },
+          {
+            "label": "減点だけ",
+            "value": "法令遵守等"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c08-sum2",
+      "start": 706.9,
+      "end": 720.1,
+      "narration": "点は3者が分担し、主任0.4、総括0.2、検査官0.4で合わせます。下がる幅が大きい区分があるので、文書の指示と措置を避けることが、まず土台になります。",
+      "caption": "3者を係数で合わせ、下げ幅にも注意",
+      "visual": {
+        "kind": "points",
+        "heading": "覚える3つ",
+        "items": [
+          "3者を係数で合算",
+          "下げ幅の大きい区分",
+          "文書の指示と措置を避ける"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "c08-action",
+      "start": 720.1,
+      "end": 731.9,
+      "narration": "次の行動は1つです。担当している工事の入札公告日を調べ、その日に有効な運用表を開いて、自分の工事で証拠を残せる項目に印を付けてください。",
+      "caption": "公告日の版の運用表に、印を付ける",
+      "visual": {
+        "kind": "points",
+        "heading": "次の行動",
+        "items": [
+          "入札公告日を調べる",
+          "当時の運用表を開く",
+          "残せる証拠に印"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 731.9,
+      "end": 745.4,
+      "narration": "評定点の組み立てから、通知と説明、総合評価の技術提案の扱いまでは、サイトの記事に整理してあります。概要欄のリンクから、手元の要領と見比べて確かめてください。",
+      "caption": "詳しくは概要欄の記事へ",
+      "visual": {
+        "kind": "points",
+        "heading": "続きは記事で",
+        "items": [
+          "考査項目と係数",
+          "通知と説明",
+          "概要欄のリンク"
+        ]
+      },
+      "sourceRef": "content/site/civil-practice/construction-performance-rating/article.mdx"
+    }
+  ],
+  "imageDesign": {
+    "mode": "codex-pop",
+    "scope": "all-body",
+    "revision": "body-diagram-20261230",
+    "coverRevision": "cover-pop-20261230",
+    "layout": "diagram-led"
+  }
+}

@@ -5841,6 +5841,7 @@
     {
       "id": "y27-c2-listen-1",
       "exam": "civil-construction-2",
+      "publicationId": "civil-construction-2/c2-ichiji-soumatome/youtube.longform",
       "title": "2級土木 第一次検定｜総まとめ",
       "action": "new",
       "slot": "c2-listen-2027",
@@ -5910,6 +5911,7 @@
     {
       "id": "y27-c1-listen-2",
       "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/c1-ichiji-sekou-kanri-soumatome/youtube.longform",
       "title": "1級土木 第一次検定｜施工管理の総まとめ",
       "action": "new",
       "slot": "c1-listen-2027",
@@ -5929,6 +5931,7 @@
     {
       "id": "y27-pc-long-1",
       "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-kakiwake-2-3/youtube.longform",
       "title": "建設部門｜Ⅱ-1・Ⅱ-2・Ⅲの書き分けを通して見る",
       "action": "new",
       "slot": "pc-long-2027",
@@ -6137,6 +6140,7 @@
     {
       "id": "y27-cm-final-2",
       "exam": "pe-comprehensive-management",
+      "publicationId": "pe-comprehensive-management/cm-shikenmae-jikan-haibun/youtube.longform",
       "title": "総監 記述｜試験前の確認と時間配分",
       "action": "new",
       "slot": "cm-final-2027",
@@ -6499,6 +6503,7 @@
     {
       "id": "y27-owner-seiseki-hyoutei-1",
       "exam": "civil-construction-1",
+      "publicationId": "civil-construction-1/owner-seiseki-hyoutei/youtube.longform",
       "title": "工事成績評定は65点から何で動くか",
       "action": "new",
       "slot": "owner-seiseki-hyoutei-2027",
@@ -6512,20 +6517,23 @@
       "action": "new",
       "slot": "pc-kanban-hissu-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform"
     },
     {
       "id": "y27-cm-kanban-kijutsu-1",
       "exam": "pe-comprehensive-management",
-      "title": "総監 記述式 20年分のテーマはどう変わったか",
+      "title": "技術士 総監 記述式｜テーマはどう変わったか【平成21〜令和8年度】",
       "action": "new",
       "slot": "cm-kanban-kijutsu-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "pe-comprehensive-management/cem-kijutsu-20nen/youtube.longform"
     },
     {
       "id": "y27-pc-mindset-hissu-1",
       "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-hissu1-kosshi-jitsuen/youtube.longform",
       "title": "必須科目Ⅰを1問、問題文から骨子まで考える",
       "action": "new",
       "slot": "pc-mindset-hissu-2027",
@@ -6544,15 +6552,17 @@
     {
       "id": "y27-cc-kanban-essay-1",
       "exam": "concrete-chief-engineer",
-      "title": "主任技士 小論文 14年分のテーマと問われ方",
+      "title": "小論文 14年分のテーマと問われ方",
       "action": "new",
       "slot": "cc-kanban-essay-2027",
       "priority": "P1",
-      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。"
+      "note": "候補（2026-12-26 運営者の「もっと企画できる」を受けて起こした）。採否は 2027-02-05 の見直しまでに決める。",
+      "publicationId": "concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform"
     },
     {
       "id": "y27-pc-mindset-kojutsu-1",
       "exam": "pe-construction",
+      "publicationId": "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform",
       "title": "技術士 口頭試験の20分を最初から最後まで",
       "action": "new",
       "slot": "pc-mindset-kojutsu-2027",

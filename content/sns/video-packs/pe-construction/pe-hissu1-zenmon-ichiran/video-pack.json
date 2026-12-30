@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-hissu1-zenmon-ichiran",
+  "exam": "pe-construction",
+  "title": "必須科目Ⅰ 令和元〜8年度の全問を並べる",
+  "audience": "技術士第二次試験 建設部門の必須科目Ⅰで、何が問われてきたかを一望できていない受験者",
+  "pain": "必須科目Ⅰで何が問われてきたか一望できず、準備するテーマを決められない",
+  "promise": "8年分の問題を一枚に並べ、問われ方の変わった所と変わらない所を示す",
+  "intent": "exam-point",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/required-exam-themes/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r01-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r02-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r03-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r04-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r05-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r06-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r07-required/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r08-required/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "site-article",
+    "targetPath": "content/site/pe-construction/required-exam-themes/article.mdx",
+    "campaign": "pe-hissu1-zenmon-ichiran"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "kanban-survey",
+    "minutes": 16,
+    "titleCandidates": [
+      "技術士 建設部門｜必須科目Ⅰ 令和元〜8年度の全16問を並べる",
+      "必須科目Ⅰ 8年分の問われ方｜変わらない所と変わった所"
+    ],
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに",
+        "body": "全16問を並べると見えること"
+      },
+      {
+        "at": "0:56",
+        "title": "問題の形",
+        "body": "問題の形を確かめる"
+      },
+      {
+        "at": "1:53",
+        "title": "16問の一覧",
+        "body": "16問の主題を一覧にする"
+      },
+      {
+        "at": "2:52",
+        "title": "年度ごとの16問",
+        "body": "年度順に条件を確かめる"
+      },
+      {
+        "at": "7:21",
+        "title": "主題を群に分ける",
+        "body": "主題を群に分ける（この動画の整理）"
+      },
+      {
+        "at": "8:53",
+        "title": "変わらない所",
+        "body": "8年間変わらない所"
+      },
+      {
+        "at": "10:08",
+        "title": "変わった所",
+        "body": "問い方の変わった所"
+      },
+      {
+        "at": "11:59",
+        "title": "小問(3)の聞き方",
+        "body": "小問(3)は聞き方が分かれる"
+      },
+      {
+        "at": "13:30",
+        "title": "一覧の使い方",
+        "body": "一覧の使い方"
+      },
+      {
+        "at": "14:03",
+        "title": "通しの確認",
+        "body": "3問で通しの確認"
+      },
+      {
+        "at": "15:03",
+        "title": "まとめと次の一歩",
+        "body": "骨組みは同じ、指定と聞き方が変わる"
+      }
+    ],
+    "free": [
+      "令和元〜8年度の16問の主題と問い方の違い"
+    ],
+    "paid": [
+      "模範解答の全文"
+    ],
+    "beforeScript": [
+      "受ける年度の答案用紙の指定は公式の案内で照合する"
+    ]
+  }
+}
