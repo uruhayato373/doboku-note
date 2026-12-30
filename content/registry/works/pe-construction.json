@@ -249,6 +249,20 @@
       }
     },
     {
+      "id": "pe-kakiwake-2-3",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-construction/pe-kakiwake-2-3",
+      "format": "compilation",
+      "idException": "imported-before-cutover",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "1ae69f43cab011462c58ac9f7b1466c33e0b062f9bfb0ca2d14ca090958af64c"
+      }
+    },
+    {
       "id": "pe-kojutsu-20pun-jitsuen",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-construction/pe-kojutsu-20pun-jitsuen",

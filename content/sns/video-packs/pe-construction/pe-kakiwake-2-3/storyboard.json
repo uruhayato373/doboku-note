@@ -1,0 +1,2119 @@
+{
+  "format": "longform-16x9",
+  "scenes": [
+    {
+      "sceneId": "cover",
+      "start": 0,
+      "end": 7.8,
+      "narration": "選択科目の書き分けは、Ⅱ-1は説明する、Ⅱ-2は進め方を示す、Ⅲは課題を選んで解く、です。",
+      "caption": "説明する・示す・解く",
+      "visual": {
+        "kind": "cover",
+        "heading": "Ⅱ-1・Ⅱ-2・Ⅲの書き分け",
+        "items": [
+          "説明する",
+          "進め方を示す",
+          "課題を選んで解く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "skeleton",
+      "start": 7.8,
+      "end": 21.2,
+      "narration": "骨組みを先にお見せします。Ⅱ-1は、知っていることを説明する。Ⅱ-2は、業務の進め方を示す。Ⅲは、課題を選んで解き、その先に生じるリスクまで考える、です。",
+      "caption": "答えの骨組み",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答えの骨組み",
+        "sheetTitle": "答えの骨組み",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "知っていることを説明する"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "業務の進め方を示す"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "課題を選んで解く"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "promise",
+      "start": 21.2,
+      "end": 37.9,
+      "narration": "今日は、令和7年度の河川、砂防及び海岸・海洋の紙面を使います。Ⅱ-1、Ⅱ-2、Ⅲの順に一問ずつ読みます。最後の章では、除石の知識を三つの問い方に置き換えます。Ⅱ-2の置き換えは架空の問いです。",
+      "caption": "一つの年度の紙面を通して見る",
+      "visual": {
+        "kind": "points",
+        "heading": "今日の通し方",
+        "items": [
+          "令和7年度の河川の紙面",
+          "Ⅱ-1、Ⅱ-2、Ⅲの順",
+          "最後に除石の知識を置き換え"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "notice",
+      "start": 37.9,
+      "end": 49.4,
+      "narration": "扱うのは、読み方と組み立てまでで、答案の全文は出しません。ほかの科目を受ける方も、問いを数え、立場を確かめる手順はそのまま使えます。",
+      "caption": "答案の全文は出さない",
+      "visual": {
+        "kind": "points",
+        "heading": "先に断ること",
+        "items": [
+          "読み方と組み立てまで",
+          "答案の全文は出さない",
+          "自分の科目にも使える手順"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "mistake",
+      "start": 49.4,
+      "end": 60.7,
+      "narration": "よくある思い込みは、三つの違いは枚数だけ、というものです。実際には問われる力が違います。そのため、同じ知識でも置き方が変わります。",
+      "caption": "量の違いだけではない",
+      "visual": {
+        "kind": "points",
+        "heading": "よくある思い込み",
+        "items": [
+          "違うのは枚数だけ、ではない",
+          "問われる力が違う",
+          "同じ知識でも置き方が変わる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c01-title",
+      "start": 60.7,
+      "end": 68.4,
+      "narration": "はじめの章は、紙面の全体です。解き始める前に、選び方、枚数、評価項目の三つを確かめます。",
+      "caption": "第1章 紙面を通して見る",
+      "visual": {
+        "kind": "cover",
+        "heading": "紙面を通して見る",
+        "items": [
+          "選び方・枚数・評価項目"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "choose",
+      "start": 68.4,
+      "end": 79.7,
+      "narration": "令和7年度の紙面では、Ⅱ-1は4設問から1つを選んで1枚。Ⅱ-2は2設問から1つを選んで2枚。Ⅲは2問題から1つを選んで3枚です。",
+      "caption": "選ぶ数と枚数",
+      "visual": {
+        "kind": "sheet",
+        "heading": "選び方と枚数",
+        "sheetTitle": "選び方と枚数",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "4設問から1つ・1枚"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "2設問から1つ・2枚"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "2問題から1つ・3枚"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "color",
+      "start": 79.7,
+      "end": 92.6,
+      "narration": "答案用紙の色も指定されています。Ⅱ-1は緑色、Ⅱ-2は青色、Ⅲは赤色で、解答する番号を明記します。受検年度の指示は、問題用紙で必ず確かめてください。",
+      "caption": "答案用紙を取り違えない",
+      "visual": {
+        "kind": "sheet",
+        "heading": "答案用紙の色",
+        "sheetTitle": "答案用紙の色",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "緑色"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "青色"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "赤色"
+          },
+          {
+            "label": "明記",
+            "value": "解答する番号"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "points",
+      "start": 92.6,
+      "end": 104.8,
+      "narration": "令和8年度の受験案内では、配点はⅡ-1が10点、Ⅱ-2が20点、Ⅲが30点で、合わせて60点です。小問ごとの採点の配分は公表されていません。",
+      "caption": "配点は10・20・30点",
+      "visual": {
+        "kind": "sheet",
+        "heading": "配点の重み",
+        "sheetTitle": "配点の重み",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "10点"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "20点"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "30点"
+          },
+          {
+            "label": "合計",
+            "value": "60点"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "pass",
+      "start": 104.8,
+      "end": 117.5,
+      "narration": "合格の基準は、60点の60％で36点です。決定基準の書き方から、三つの答案の合計点で判定されると読めます。どれか一つを捨てる組み立ては、危険です。",
+      "caption": "三つの合計で判定と読める",
+      "visual": {
+        "kind": "points",
+        "heading": "合格の基準",
+        "items": [
+          "60点の60％で36点",
+          "三つの答案の合計点と読める",
+          "一つも捨てない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "eval",
+      "start": 117.5,
+      "end": 129.9,
+      "narration": "評価項目も違います。どの設問も専門的学識とコミュニケーションが入り、Ⅱ-2にはマネジメントとリーダーシップ、Ⅲには問題解決と評価が加わります。",
+      "caption": "評価項目は設問で違う",
+      "visual": {
+        "kind": "sheet",
+        "heading": "評価項目",
+        "sheetTitle": "評価項目",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "専門的学識・コミュニケーション"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "＋マネジメント・リーダーシップ"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "＋問題解決・評価"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "year",
+      "start": 129.9,
+      "end": 142.4,
+      "narration": "ここで注意です。これから読む問題は令和7年度、配点と評価項目は令和8年度の案内の内容です。実際の受検では、その年度の公表資料で確かめてください。",
+      "caption": "形式は受検年度で確認",
+      "visual": {
+        "kind": "points",
+        "heading": "年度の注意",
+        "items": [
+          "問題は令和7年度",
+          "配点と評価項目は令和8年度の案内",
+          "受検年度の公表資料で確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "readall",
+      "start": 142.4,
+      "end": 156.3,
+      "narration": "解く前に一手あります。題材の言葉だけで選ばず、選択肢の問いを全部読んで、数の指定に印を付けます。知っている題材でも、聞かれた項目の全部に答えられるかで選びます。",
+      "caption": "先に問いを全部見て選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "解く前の一手",
+        "items": [
+          "選択肢の問いを全部読む",
+          "数の指定に印を付ける",
+          "全部に答えられる問いを選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "c02-title",
+      "start": 156.3,
+      "end": 164.7,
+      "narration": "次の章はⅡ-1です。題材は、Ⅱ-1-3の砂防堰堤の除石です。説明する設問を、どう読むかを見ます。",
+      "caption": "第2章 Ⅱ-1 砂防堰堤の除石",
+      "visual": {
+        "kind": "cover",
+        "heading": "Ⅱ-1 説明する",
+        "items": [
+          "砂防堰堤の除石"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "four",
+      "start": 164.7,
+      "end": 179.3,
+      "narration": "令和7年度の4問は、護岸が留意点を3つ以上、ダムの位置の選定が調査を3つ、除石が検討項目を2つ以上、面的防護方式が効果を3つ以上です。どれも説明に、数の指定が続きます。",
+      "caption": "4問の数の指定を比べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-1の4問",
+        "sheetTitle": "Ⅱ-1の4問",
+        "rows": [
+          {
+            "label": "護岸",
+            "value": "留意点を3つ以上"
+          },
+          {
+            "label": "ダムの位置",
+            "value": "調査を3つ"
+          },
+          {
+            "label": "除石",
+            "value": "検討項目を2つ以上"
+          },
+          {
+            "label": "面的防護",
+            "value": "効果を3つ以上"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "choose1",
+      "start": 179.3,
+      "end": 190.8,
+      "narration": "選ぶ基準は三つです。指定の数を挙げられるか、挙げた中身を理由まで説明できるか、1枚に収まるか。数の足りない問いは、選ぶ前に外せます。",
+      "caption": "数がそろう問いを選ぶ",
+      "visual": {
+        "kind": "points",
+        "heading": "選ぶ基準",
+        "items": [
+          "指定の数を挙げられるか",
+          "挙げた中身を説明できるか",
+          "1枚に収まるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "q1-text",
+      "start": 190.8,
+      "end": 202.6,
+      "narration": "問いを言い換えます。一つ目は除石の目的で、土石流・流木処理計画と関連させます。二つ目は除石計画の検討項目で、2つ以上を挙げて説明します。",
+      "caption": "問いは目的と検討項目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-1-3の問い",
+        "sheetTitle": "Ⅱ-1-3の問い",
+        "rows": [
+          {
+            "label": "問い1",
+            "value": "除石の目的"
+          },
+          {
+            "label": "条件",
+            "value": "土石流・流木処理計画と関連"
+          },
+          {
+            "label": "問い2",
+            "value": "検討項目"
+          },
+          {
+            "label": "数",
+            "value": "2つ以上"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "c02-q1",
+      "start": 202.6,
+      "end": 218.9,
+      "narration": "ここで問いです。この設問には、かっこの中に書かれた指定があります。土砂のほかに、何を答案に入れる必要があるでしょうか。",
+      "caption": "見落としやすい指定は何か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "題材の言葉に付いた条件",
+          "かっこの中も読む"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c02-a1",
+      "start": 218.9,
+      "end": 229.9,
+      "narration": "答えは、流木の除去も含む、です。流木の撤去・運搬・処分を、土砂とは別に一言添えます。土砂だけで終えると、指定に応えきれません。",
+      "caption": "流木の除去も含む",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "流木の除去も含む",
+          "撤去・運搬・処分を一言",
+          "土砂だけで終えない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "purpose",
+      "start": 229.9,
+      "end": 243.3,
+      "narration": "目的は、計画の量に結びつけます。計画捕捉量と計画堆積量は、除石で確保される量と整理されています。除石しないと、計画した量を確保できなくなる、という筋です。",
+      "caption": "目的は計画の量に結びつける",
+      "visual": {
+        "kind": "points",
+        "heading": "目的の書き方",
+        "items": [
+          "計画捕捉量",
+          "計画堆積量",
+          "除石で確保する量"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "capture",
+      "start": 243.3,
+      "end": 256.2,
+      "narration": "土石流で一時的に堆積した土砂は、その後の流水で再侵食されるとは限りません。そのため、計画捕捉量を確保するには、型式によらず除石計画の検討が必要です。",
+      "caption": "捕捉量は除石で確保する",
+      "visual": {
+        "kind": "points",
+        "heading": "除石が必要な理由",
+        "items": [
+          "一時的に堆積した土砂",
+          "再侵食されるとは限らない",
+          "型式によらず検討が必要"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "noplan",
+      "start": 256.2,
+      "end": 268.0,
+      "narration": "もう一歩深い知識もあります。除石計画が困難な場合は、計画捕捉量と計画堆積量を、土石流・流木処理計画に見込みません。施設と除石は一体です。",
+      "caption": "除石が困難なら量に見込まない",
+      "visual": {
+        "kind": "points",
+        "heading": "一歩深い知識",
+        "items": [
+          "除石計画が困難な場合",
+          "捕捉量と堆積量に見込まない",
+          "計画と施設は一体"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "items",
+      "start": 268.0,
+      "end": 280.9,
+      "narration": "検討項目は、性質の違うものを選びます。頻度は計画の規模、方法は施工と安全、処分先は事業の実現性にかかわります。性質を分けると、重なりを避けられます。",
+      "caption": "性質の違う項目を選ぶ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "検討項目の例",
+        "sheetTitle": "検討項目の例",
+        "rows": [
+          {
+            "label": "頻度",
+            "value": "計画の規模にかかわる"
+          },
+          {
+            "label": "方法",
+            "value": "施工と安全にかかわる"
+          },
+          {
+            "label": "処分先",
+            "value": "事業の実現性にかかわる"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "freq",
+      "start": 280.9,
+      "end": 296.9,
+      "narration": "管理除石量に対する除石の頻度は、計画・設計の段階で、おおむね数年〜数10年に1回が目安とされています。多いと、事業費や処分先の確保に支障が出ます。名前だけでなく、この理由まで書きます。",
+      "caption": "頻度の目安",
+      "visual": {
+        "kind": "points",
+        "heading": "頻度",
+        "items": [
+          "数年〜数10年に1回が目安",
+          "事業費に支障",
+          "処分先の確保に支障"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "method",
+      "start": 296.9,
+      "end": 307.3,
+      "narration": "方法は安全から書けます。透過部を閉塞した礫が突発的に流出する危険があるため、直下から行わず、原則として上流から行います。",
+      "caption": "方法は安全から書く",
+      "visual": {
+        "kind": "points",
+        "heading": "方法",
+        "items": [
+          "礫が突発的に流出する危険",
+          "直下から行わない",
+          "原則として上流から"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "slit",
+      "start": 307.3,
+      "end": 321.9,
+      "narration": "型式ごとの注意もあります。部分透過型では、スリット敷高より下の除石は行わないほうがよい、とされています。方法の項目に一言添えると、型式との整合まで見ていると伝わります。",
+      "caption": "部分透過型のスリットに注意",
+      "visual": {
+        "kind": "points",
+        "heading": "型式ごとの注意",
+        "items": [
+          "部分透過型",
+          "スリット敷高より下",
+          "除石は行わないほうがよい"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "urgent",
+      "start": 321.9,
+      "end": 334.4,
+      "narration": "土石流の後の緊急除石と、点検に基づく定期の除石は、分けて考えます。型式との整合、つまり定期の除石を実施できる型式かどうかも、検討項目になります。",
+      "caption": "緊急と定期を分ける",
+      "visual": {
+        "kind": "points",
+        "heading": "二つの除石",
+        "items": [
+          "土石流の後の緊急除石",
+          "点検に基づく定期の除石",
+          "型式との整合も確認"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "wood",
+      "start": 334.4,
+      "end": 348.0,
+      "narration": "流木は、土砂と分けて書きます。撤去、運搬、処分の流れを一言添えると、指定に応えられます。処分先を検討項目にするときは、土砂だけでなく流木の行き先も考えます。",
+      "caption": "流木は撤去から処分まで",
+      "visual": {
+        "kind": "points",
+        "heading": "流木の一言",
+        "items": [
+          "土砂と分けて書く",
+          "撤去・運搬・処分",
+          "検討項目にも入れる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "lead1",
+      "start": 348.0,
+      "end": 361.2,
+      "narration": "書き出しの一例です。これは説明用の文です。除石の目的は、土石流・流木処理計画で計画した量を確保することである。先に言い切って、そのあとに理由を続けます。",
+      "caption": "書き出しは目的を言い切る",
+      "visual": {
+        "kind": "points",
+        "heading": "書き出しの例（架空）",
+        "items": [
+          "除石の目的は",
+          "計画した量を確保すること",
+          "そのあとに理由"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "layout1",
+      "start": 361.2,
+      "end": 373.7,
+      "narration": "1枚の置き方です。過去問ページの目安では、前半の約10行で目的、後半の約14行で検討項目を2つ以上書きます。項目ごとに、内容と理由を組にします。",
+      "caption": "1枚は目的と検討項目",
+      "visual": {
+        "kind": "sheet",
+        "heading": "1枚の置き方",
+        "sheetTitle": "1枚の置き方",
+        "rows": [
+          {
+            "label": "前半 約10行",
+            "value": "除石の目的"
+          },
+          {
+            "label": "後半 約14行",
+            "value": "検討項目2つ以上"
+          },
+          {
+            "label": "書き方",
+            "value": "内容と理由を組にする"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "miss1",
+      "start": 373.7,
+      "end": 387.3,
+      "narration": "避けたいのは二つです。目的が堆砂容量の確保だけで、処理計画との関連がないこと。そして、検討項目が作業手順の説明になり、計画で何を決めるかが見えないことです。",
+      "caption": "名前の列挙で終えない",
+      "visual": {
+        "kind": "compare",
+        "heading": "直したい書き方",
+        "ngLabel": "避けたい",
+        "okLabel": "直した形",
+        "rows": [
+          {
+            "ng": "堆砂容量の確保だけ",
+            "ok": "処理計画の量と関連"
+          },
+          {
+            "ng": "作業手順の説明",
+            "ok": "計画で決める項目"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "end1",
+      "start": 387.3,
+      "end": 399.3,
+      "narration": "Ⅱ-1は、聞かれた項目を正確に説明し、数の指定を満たすことが中心です。社会課題の提案へ広げすぎると、限られた1枚で説明が足りなくなります。",
+      "caption": "Ⅱ-1は聞かれた説明で閉じる",
+      "visual": {
+        "kind": "points",
+        "heading": "Ⅱ-1の型",
+        "items": [
+          "聞かれた項目を説明する",
+          "数の指定を満たす",
+          "提案を広げすぎない"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c03-title",
+      "start": 399.3,
+      "end": 416.2,
+      "narration": "この章はⅡ-2です。題材は、Ⅱ-2-2の多段階の浸水想定図と水害リスクマップです。今度は、知識を並べるのではなく、業務の進め方を示します。除石とは別の題材ですが、進め方の組み立て方を確かめます。",
+      "caption": "第3章 Ⅱ-2 水害リスクマップ",
+      "visual": {
+        "kind": "cover",
+        "heading": "Ⅱ-2 進め方を示す",
+        "items": [
+          "多段階の浸水想定図と水害リスクマップ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "two2",
+      "start": 416.2,
+      "end": 431.2,
+      "narration": "Ⅱ-2の2設問を読み比べます。Ⅱ-2-1は、UAVで被災状況を急ぎ把握する業務の責任者。Ⅱ-2-2は、多段階の浸水想定図などの作成に携わる立場です。立場の言い方も読みます。",
+      "caption": "立場の言い方を読み比べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-2の2つの立場",
+        "sheetTitle": "Ⅱ-2の2つの立場",
+        "rows": [
+          {
+            "label": "Ⅱ-2-1",
+            "value": "被災状況を把握する業務の責任者"
+          },
+          {
+            "label": "Ⅱ-2-2",
+            "value": "浸水想定図などの作成に携わる"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "q2-text",
+      "start": 431.2,
+      "end": 442.5,
+      "narration": "立場は、二つの図の作成に携わる場合です。1は調査、検討すべき事項、2は手順と留意点、工夫を要する点、3は、関係者との調整方策です。",
+      "caption": "三つの小問を読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-2-2の問い",
+        "sheetTitle": "Ⅱ-2-2の問い",
+        "rows": [
+          {
+            "label": "立場",
+            "value": "作成に携わる"
+          },
+          {
+            "label": "(1)",
+            "value": "調査、検討すべき事項"
+          },
+          {
+            "label": "(2)",
+            "value": "手順と留意点、工夫"
+          },
+          {
+            "label": "(3)",
+            "value": "関係者との調整方策"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "c03-q1",
+      "start": 442.5,
+      "end": 460.3,
+      "narration": "ここで問いです。3の調整方策は、図の何を進めるための調整でしょうか。作ることだけでよいかどうかを、問題文の言い方から考えてみてください。",
+      "caption": "(3)は何を進める調整か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "(3)の調整は",
+          "何を進めるためか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c03-a1",
+      "start": 460.3,
+      "end": 472.7,
+      "narration": "答えは、作成と活用の両方です。作成の段階の調整と、活用する主体との調整を、どちらも書きます。作る側の話だけで終わると、問いの半分を落とします。",
+      "caption": "作成と活用の両方",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "作成の段階の調整",
+          "活用する主体との調整",
+          "両方を書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "why",
+      "start": 472.7,
+      "end": 489.1,
+      "narration": "背景も押さえます。これまでの洪水浸水想定区域図は避難の判断に有効ですが、浸水の生じやすさや発生頻度が分かりません。そこで、まちづくりや立地選択に使える、頻度の分かる情報が求められています。",
+      "caption": "なぜ多段階の情報が要るか",
+      "visual": {
+        "kind": "points",
+        "heading": "背景",
+        "items": [
+          "浸水の生じやすさ",
+          "浸水の発生頻度",
+          "まちづくりや立地選択に使う"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "terms",
+      "start": 489.1,
+      "end": 502.5,
+      "narration": "二つの図を取り違えないようにします。多段階の浸水想定図は確率規模別の図です。水害リスクマップは、それを重ねて、所与の浸水深となる範囲の浸水頻度を示します。",
+      "caption": "二つの図を取り違えない",
+      "visual": {
+        "kind": "points",
+        "heading": "二つの図",
+        "items": [
+          "多段階の浸水想定図：確率規模別",
+          "水害リスクマップ：浸水頻度",
+          "重ねて頻度を示す"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "survey",
+      "start": 502.5,
+      "end": 515.2,
+      "narration": "1の調査は、作る前にそろえる材料です。地形の数値標高モデル、河川の断面測量と堤防の諸元、降雨・水位・流量の記録、水門やポンプの諸元などを集めます。",
+      "caption": "(1)は作る前にそろえる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "(1)調査する材料",
+        "sheetTitle": "(1)調査する材料",
+        "rows": [
+          {
+            "label": "地形",
+            "value": "数値標高モデル"
+          },
+          {
+            "label": "河川",
+            "value": "断面測量と堤防の諸元"
+          },
+          {
+            "label": "記録",
+            "value": "降雨・水位・流量"
+          },
+          {
+            "label": "施設",
+            "value": "水門やポンプの諸元"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "decide",
+      "start": 515.2,
+      "end": 527.6,
+      "narration": "集めるだけでなく、決めておくことも書きます。対象にする確率規模、規模ごとの氾濫の主役、そして図を活用する相手です。調査と検討の両方に答えます。",
+      "caption": "決めておくことも書く",
+      "visual": {
+        "kind": "points",
+        "heading": "検討する事項",
+        "items": [
+          "対象にする確率規模",
+          "氾濫の主役",
+          "活用の相手"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "steps",
+      "start": 527.6,
+      "end": 540.0,
+      "narration": "2は手順を列挙します。過去問ページでは、資料収集、降雨シナリオの設定、氾濫解析、図化、検証・公表の順に並べると、抜けが見えやすいとしています。",
+      "caption": "手順は五つの見出しで",
+      "visual": {
+        "kind": "sheet",
+        "heading": "(2)手順の見出し",
+        "sheetTitle": "(2)手順の見出し",
+        "rows": [
+          {
+            "label": "1",
+            "value": "資料収集"
+          },
+          {
+            "label": "2",
+            "value": "降雨シナリオの設定"
+          },
+          {
+            "label": "3",
+            "value": "氾濫解析"
+          },
+          {
+            "label": "4",
+            "value": "図化"
+          },
+          {
+            "label": "5",
+            "value": "検証・公表"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "prob",
+      "start": 540.0,
+      "end": 554.3,
+      "narration": "降雨の確率規模は、年超過確率で示します。1/10、1/30、1/50などを設定し、比較的発生頻度が高い降雨も含めます。想定しうる最大規模だけでは、頻度が見えません。",
+      "caption": "確率規模は複数を設定する",
+      "visual": {
+        "kind": "points",
+        "heading": "降雨の確率規模",
+        "items": [
+          "年超過確率で示す",
+          "1/10、1/30、1/50など",
+          "頻度の高い降雨も含める"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "scenario",
+      "start": 554.3,
+      "end": 567.3,
+      "narration": "降雨シナリオの留意点です。主要河川の氾濫が卓越するもの、その他河川が卓越するもの、下水道等が卓越するもの、の三つを考えます。本川だけの前提にしません。",
+      "caption": "降雨シナリオは三つ",
+      "visual": {
+        "kind": "sheet",
+        "heading": "氾濫が卓越するもの",
+        "sheetTitle": "氾濫が卓越するもの",
+        "rows": [
+          {
+            "label": "1",
+            "value": "主要河川"
+          },
+          {
+            "label": "2",
+            "value": "その他河川"
+          },
+          {
+            "label": "3",
+            "value": "下水道等"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "depth",
+      "start": 567.3,
+      "end": 579.7,
+      "narration": "図化では、浸水深のランクを示します。0.5m未満、0.5m以上3.0m未満、3.0m以上の3段階が標準です。読む人が区別できる示し方にします。",
+      "caption": "浸水深は3段階が標準",
+      "visual": {
+        "kind": "points",
+        "heading": "図化の留意点",
+        "items": [
+          "0.5m未満",
+          "0.5m以上3.0m未満",
+          "3.0m以上"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "verify",
+      "start": 579.7,
+      "end": 592.1,
+      "narration": "検証を抜かさないでください。既往水害の浸水範囲が氾濫解析で再現されるかを確かめ、モデルの信頼性を確保します。これが工夫を要する点にもなります。",
+      "caption": "検証を手順に入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "検証",
+        "items": [
+          "既往水害の浸水範囲",
+          "氾濫解析で再現する",
+          "モデルの信頼性を確かめる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "steps-ex",
+      "start": 592.1,
+      "end": 603.8,
+      "narration": "手順は名前だけで終えません。氾濫解析には、既往水害で再現を確認する、を添えます。図を作成するには、浸水深の区分を明示する、を添えます。",
+      "caption": "手順に留意点を添える",
+      "visual": {
+        "kind": "compare",
+        "heading": "手順の書き方",
+        "ngLabel": "名前だけ",
+        "okLabel": "留意点まで",
+        "rows": [
+          {
+            "ng": "氾濫解析を行う",
+            "ok": "既往水害で再現を確認"
+          },
+          {
+            "ng": "図を作成する",
+            "ok": "浸水深の区分を明示"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "adjust",
+      "start": 603.8,
+      "end": 616.2,
+      "narration": "3の作成の調整は、相手と内容を書きます。河川管理者や下水道・農業部局と、解析の条件と資料をそろえます。一般的な連携、だけでは中身が見えません。",
+      "caption": "調整は相手と内容を書く",
+      "visual": {
+        "kind": "points",
+        "heading": "(3)作成の調整",
+        "items": [
+          "河川管理者",
+          "下水道・農業部局",
+          "解析の条件と資料をそろえる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "use",
+      "start": 616.2,
+      "end": 630.3,
+      "narration": "活用の調整では、市町村や企業へ、解析の与条件をわかりやすく示します。図は一定の条件での結果で、実際の浸水と違うことがあるので、リスクコミュニケーションを行います。",
+      "caption": "活用の調整は条件の共有",
+      "visual": {
+        "kind": "points",
+        "heading": "(3)活用の調整",
+        "items": [
+          "市町村や企業",
+          "解析の与条件を示す",
+          "リスクコミュニケーション"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "cond1",
+      "start": 630.3,
+      "end": 643.9,
+      "narration": "問題文の条件から、書くことを引き出します。複数の確率規模、という条件からは、規模ごとに降雨を設定する手順と、規模で氾濫の主役が変わる、という留意点が出ます。",
+      "caption": "条件から調べることを出す",
+      "visual": {
+        "kind": "points",
+        "heading": "複数の確率規模",
+        "items": [
+          "確率規模ごとに降雨を設定",
+          "規模で氾濫の主役が変わる",
+          "手順の留意点になる"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "cond2",
+      "start": 643.9,
+      "end": 657.3,
+      "narration": "浸水の生じやすさと頻度、という条件からは、頻度の高い降雨でも浸水する所を、既往水害の再現で確かめることが出ます。モデルの信頼性をどう確保するかが工夫です。",
+      "caption": "頻度の条件は再現の確認へ",
+      "visual": {
+        "kind": "points",
+        "heading": "生じやすさと頻度",
+        "items": [
+          "頻度の高い降雨でも浸水する所",
+          "既往水害の再現で確かめる",
+          "モデルの信頼性"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "cond3",
+      "start": 657.3,
+      "end": 670.5,
+      "narration": "活用を進める、という条件からは、作って終わりにせず、解析の条件を説明して、使う側と認識を共有することが出ます。条件に戻ると、一般論になりにくくなります。",
+      "caption": "活用の条件は使える形へ",
+      "visual": {
+        "kind": "points",
+        "heading": "活用を進める",
+        "items": [
+          "作って終わりにしない",
+          "解析の条件を説明する",
+          "使う側と認識を共有する"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "uses",
+      "start": 670.5,
+      "end": 683.7,
+      "narration": "活用の例も持っておきます。立地適正化計画の防災指針、企業の立地選択や事業継続計画、詳細な避難計画の検討などです。活用の相手ごとに、何に使うかを書けます。",
+      "caption": "活用の例を挙げる",
+      "visual": {
+        "kind": "points",
+        "heading": "活用の例",
+        "items": [
+          "立地適正化計画の防災指針",
+          "企業の立地選択や事業継続計画",
+          "避難計画の検討"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "miss2",
+      "start": 683.7,
+      "end": 698.0,
+      "narration": "抜けやすいのは三つです。手順が解析の説明だけ。解析結果をそのまま公表する流れ。そして調整が、国と市町村の一般的な連携で終わること。資料収集、検証、活用まで直します。",
+      "caption": "抜けやすい所を直す",
+      "visual": {
+        "kind": "compare",
+        "heading": "Ⅱ-2の直し方",
+        "ngLabel": "避けたい",
+        "okLabel": "直した形",
+        "rows": [
+          {
+            "ng": "解析の説明だけ",
+            "ok": "資料収集と検証も"
+          },
+          {
+            "ng": "解析結果をそのまま公表",
+            "ok": "精度を確かめて公表"
+          },
+          {
+            "ng": "国と市町村の連携",
+            "ok": "作成と活用の調整"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "layout2",
+      "start": 698.0,
+      "end": 711.4,
+      "narration": "2枚の置き方です。目安では、1を約16行。2は1枚目で手順の見出しを始め、2枚目の約14行で留意点と工夫を書きます。3は約10行で、手順に最も厚くします。",
+      "caption": "2枚は手順を厚く",
+      "visual": {
+        "kind": "sheet",
+        "heading": "2枚の置き方",
+        "sheetTitle": "2枚の置き方",
+        "rows": [
+          {
+            "label": "(1) 約16行",
+            "value": "調査、検討"
+          },
+          {
+            "label": "(2) 厚く",
+            "value": "手順と留意点、工夫"
+          },
+          {
+            "label": "(3) 約10行",
+            "value": "作成と活用の調整"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "sceneId": "end2",
+      "start": 711.4,
+      "end": 723.9,
+      "narration": "Ⅱ-2の型は、何を調べるか、どの順で進めるか、誰と調整するか、です。知っている用語を並べても、この三つがつながらなければ、進め方にはなりません。",
+      "caption": "Ⅱ-2は担当者の段取り",
+      "visual": {
+        "kind": "points",
+        "heading": "Ⅱ-2の型",
+        "items": [
+          "何を調べるか",
+          "どの順で進めるか",
+          "誰と調整するか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c04-title",
+      "start": 723.9,
+      "end": 733.7,
+      "narration": "ここからはⅢです。題材は、Ⅲ-2の総合土砂管理です。3枚を使って、課題を選び、解き、その先のリスクまで考えます。",
+      "caption": "第4章 Ⅲ 総合土砂管理",
+      "visual": {
+        "kind": "cover",
+        "heading": "Ⅲ 課題を選んで解く",
+        "items": [
+          "流砂系の総合土砂管理"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "basin",
+      "start": 733.7,
+      "end": 748.0,
+      "narration": "前提はこうです。山地から河川を経て海岸まで、土砂が移動する場を流砂系と捉えます。問題は複数の領域にまたがるため、個別領域の対策だけでは解決しにくい、とされています。",
+      "caption": "流砂系という見方",
+      "visual": {
+        "kind": "points",
+        "heading": "前提",
+        "items": [
+          "山地から河川を経て海岸まで",
+          "土砂が移動する場が流砂系",
+          "個別領域だけでは解決しにくい"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "two3",
+      "start": 748.0,
+      "end": 761.6,
+      "narration": "Ⅲの2問題は、Ⅲ-1が持続可能なインフラメンテナンス、Ⅲ-2が総合土砂管理です。どちらも3つの課題から、リスクと対策まで問う形です。今日はⅢ-2を読みます。",
+      "caption": "Ⅲは2問題の題材を比べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅲの2問題",
+        "sheetTitle": "Ⅲの2問題",
+        "rows": [
+          {
+            "label": "Ⅲ-1",
+            "value": "インフラメンテナンス"
+          },
+          {
+            "label": "Ⅲ-2",
+            "value": "総合土砂管理"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "goals",
+      "start": 761.6,
+      "end": 775.2,
+      "narration": "何のための管理かも押さえます。土砂による災害の防止、海岸侵食の抑制、生態系や景観の保全、河川と海岸の適正な利活用などです。機能の観点を立てる材料になります。",
+      "caption": "目標は土砂だけではない",
+      "visual": {
+        "kind": "points",
+        "heading": "何のための管理か",
+        "items": [
+          "土砂の災害の防止",
+          "海岸侵食の抑制",
+          "生態系や景観の保全"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "force",
+      "start": 775.2,
+      "end": 787.2,
+      "narration": "土砂を動かす外力は水です。降雨や洪水、波浪と一体で考えます。あわせて、施設整備や砂利採取、河道掘削といった、人の手による影響も考慮します。",
+      "caption": "水と人の手の両方を見る",
+      "visual": {
+        "kind": "points",
+        "heading": "土砂を動かすもの",
+        "items": [
+          "外力は水",
+          "降雨・洪水・波浪",
+          "施設整備や河道掘削の影響"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "q3-text",
+      "start": 787.2,
+      "end": 806.8,
+      "narration": "1は、多面的な観点から課題を3つ抽出し、観点を明記します。2は、最重要の一つに解決策を2つ以上。総合土砂管理の視点と、専門技術を踏まえる条件が付きます。3は、すべて実行しても新たに生じうるリスクと、専門技術を踏まえた対策です。",
+      "caption": "三つの小問を読む",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅲ-2の問い",
+        "sheetTitle": "Ⅲ-2の問い",
+        "rows": [
+          {
+            "label": "(1)",
+            "value": "課題を3つ・観点を明記"
+          },
+          {
+            "label": "(2)",
+            "value": "解決策2つ以上・総合土砂管理の視点"
+          },
+          {
+            "label": "(3)",
+            "value": "新たに生じうるリスクと対策"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "c04-q1",
+      "start": 806.8,
+      "end": 823.9,
+      "narration": "ここで問いです。課題を、ダムの堆砂、とだけ書くと、この設問の課題として足りるでしょうか。問題文の前提を思い出して考えてください。",
+      "caption": "流砂系の課題になっているか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "ダムの堆砂だけの話は",
+          "課題として足りるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c04-a1",
+      "start": 823.9,
+      "end": 834.0,
+      "narration": "答えは、それだけでは足りません。一つの領域に閉じないように、上流と下流への影響まで書き、流砂系全体の視点を残します。",
+      "caption": "流砂系全体の視点を残す",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "個別領域に閉じない",
+          "上流と下流への影響",
+          "流砂系全体の視点"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "cuts",
+      "start": 834.0,
+      "end": 845.8,
+      "narration": "観点は、切り口を一つ決めて三つに分けます。領域なら山地・河道・海岸。機能なら治水・環境・利用。管理の仕組みなら実態把握・目標・連携です。",
+      "caption": "切り口を一つ決めて三つに",
+      "visual": {
+        "kind": "sheet",
+        "heading": "観点の切り口",
+        "sheetTitle": "観点の切り口",
+        "rows": [
+          {
+            "label": "領域",
+            "value": "山地・河道・海岸"
+          },
+          {
+            "label": "機能",
+            "value": "治水・環境・利用"
+          },
+          {
+            "label": "仕組み",
+            "value": "実態把握・目標・連携"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "form3",
+      "start": 845.8,
+      "end": 857.8,
+      "narration": "一つの課題は、観点の名前、どの領域でどんな土砂の問題が起きているか、なぜ課題か、の順で書きます。三つを同じ順にすると、比べやすくなります。",
+      "caption": "課題は三つの順で書く",
+      "visual": {
+        "kind": "points",
+        "heading": "一つの課題の書き方",
+        "items": [
+          "観点の名前",
+          "どこで何が起きるか",
+          "なぜ課題か"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "plan3",
+      "start": 857.8,
+      "end": 871.9,
+      "narration": "説明用に、仕組みの切り口で組んでみます。実態把握は土砂の動きをつかむ、目標と計画は流砂系で共通の目標、連携は領域をまたぐ進め方です。正解はこれ一つではありません。",
+      "caption": "仕組みで分けた説明用の例",
+      "visual": {
+        "kind": "sheet",
+        "heading": "課題の組み方の例",
+        "sheetTitle": "課題の組み方の例",
+        "rows": [
+          {
+            "label": "実態把握",
+            "value": "土砂の動きをつかむ"
+          },
+          {
+            "label": "目標と計画",
+            "value": "流砂系で共通の目標"
+          },
+          {
+            "label": "連携",
+            "value": "領域をまたぐ進め方"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "pick",
+      "start": 871.9,
+      "end": 883.7,
+      "narration": "この例では、目標と計画を選びます。理由は、領域ごとの対策を同じ方向に揃える土台になるからです。最重要に選んだ理由は、2〜3行で示します。",
+      "caption": "最重要は理由を添えて",
+      "visual": {
+        "kind": "points",
+        "heading": "最重要を選ぶ",
+        "items": [
+          "例では目標と計画",
+          "領域ごとの対策を揃える土台",
+          "選んだ理由を2〜3行"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "target",
+      "start": 883.7,
+      "end": 897.3,
+      "narration": "解決策の一つ目は、目標の置き方です。流砂系共通の指標である通過土砂量の数値目標が望ましく、難しければ、河床高や堆砂量、汀線位置など、管理できる指標にします。",
+      "caption": "共通の指標で目標を置く",
+      "visual": {
+        "kind": "points",
+        "heading": "解決策1",
+        "items": [
+          "通過土砂量の数値目標",
+          "難しければ河床高や汀線位置",
+          "管理できる指標にする"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "menu",
+      "start": 897.3,
+      "end": 910.9,
+      "narration": "二つ目は、領域のメニューの組合せです。砂防の透過型砂防堰堤、ダムの置き土や土砂バイパス、河川の掘削土砂の活用、海岸の養浜などを、目標に向けて組み合わせます。",
+      "caption": "領域のメニューを組み合わせる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "解決策2の材料",
+        "sheetTitle": "解決策2の材料",
+        "rows": [
+          {
+            "label": "砂防",
+            "value": "透過型砂防堰堤"
+          },
+          {
+            "label": "ダム",
+            "value": "置き土・土砂バイパス"
+          },
+          {
+            "label": "河川",
+            "value": "掘削土砂の活用"
+          },
+          {
+            "label": "海岸",
+            "value": "養浜"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "across",
+      "start": 910.9,
+      "end": 924.3,
+      "narration": "解決策には、領域をまたぐ一文を入れます。どの領域の土砂を、どの領域へ、誰と連携して動かすのか。施設の名前を並べるだけでは、総合土砂管理の視点が見えません。",
+      "caption": "領域をまたぐ一文を入れる",
+      "visual": {
+        "kind": "points",
+        "heading": "解決策の確認",
+        "items": [
+          "どの領域の土砂を",
+          "どの領域へ",
+          "誰と連携するか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "consist",
+      "start": 924.3,
+      "end": 938.4,
+      "narration": "解決策は、各領域の計画との整合が前提です。河川整備基本方針や整備計画、海岸保全基本計画、砂防基本計画などです。流砂系の計画だけが、独りで決まるわけではありません。",
+      "caption": "各領域の計画と整合させる",
+      "visual": {
+        "kind": "points",
+        "heading": "忘れやすい確認",
+        "items": [
+          "河川整備の方針と計画",
+          "海岸保全基本計画",
+          "砂防基本計画"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "c04-q2",
+      "start": 938.4,
+      "end": 956.4,
+      "narration": "ここで問いです。3のリスクとして、対策の予算が足りなくなる、と書くのはどうでしょうか。解決策を実行した後に、何が起こるかを考えてください。",
+      "caption": "予算不足はリスクになるか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "予算が足りなくなる",
+          "(3)に書けるか"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c04-a2",
+      "start": 956.4,
+      "end": 969.1,
+      "narration": "予算の不足は、実行上の障害です。3で問われるのは、解決策をすべて実行しても新たに生じうるリスクです。実行したから起きる、解決策の副作用を書きます。",
+      "caption": "副作用を書く",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "実行上の障害とは分ける",
+          "解決策を実行して生じること",
+          "解決策の副作用を書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "risk",
+      "start": 969.1,
+      "end": 982.1,
+      "narration": "説明用の例です。下流へ土砂を供給すると、局所にたまるかもしれません。対策は、監視して、供給の量と場所を直すことです。リスクと対策は、対にして書きます。",
+      "caption": "リスクと対策を対で",
+      "visual": {
+        "kind": "sheet",
+        "heading": "説明用の例",
+        "sheetTitle": "説明用の例",
+        "rows": [
+          {
+            "label": "解決策",
+            "value": "下流へ土砂を供給する"
+          },
+          {
+            "label": "リスク",
+            "value": "局所にたまる"
+          },
+          {
+            "label": "対策",
+            "value": "監視して量と場所を直す"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "monitor",
+      "start": 982.1,
+      "end": 995.1,
+      "narration": "将来の土砂動態の変化は、予測が困難とされています。そこで、モニタリングで対策を評価し、計画を順応的に更新する、という考え方を、余った行で一言添えます。",
+      "caption": "見直しの仕組みで締める",
+      "visual": {
+        "kind": "points",
+        "heading": "締め方",
+        "items": [
+          "将来の土砂動態は予測が困難",
+          "モニタリングで評価",
+          "順応的に更新する"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "miss3",
+      "start": 995.1,
+      "end": 1009.0,
+      "narration": "落としやすいのは三つです。課題が同じ領域に寄る。解決策が単一の施設整備で終わる。リスクが一般論になる。切り口で分け、目標と連携を示し、解決策の副作用を書きます。",
+      "caption": "Ⅲで落としやすい所",
+      "visual": {
+        "kind": "compare",
+        "heading": "Ⅲの直し方",
+        "ngLabel": "避けたい",
+        "okLabel": "直した形",
+        "rows": [
+          {
+            "ng": "課題が同じ領域に寄る",
+            "ok": "切り口で分ける"
+          },
+          {
+            "ng": "単一の施設整備",
+            "ok": "目標と連携も"
+          },
+          {
+            "ng": "一般論のリスク",
+            "ok": "解決策の副作用"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "effect",
+      "start": 1009.0,
+      "end": 1023.6,
+      "narration": "解決策は、手段と効果を組にします。何をして、土砂の動きがどう変わるのか。そして、選んだ最重要の課題に答えているかへ戻ります。手段の名前だけでは、解けたことになりません。",
+      "caption": "解決策は手段と効果の組",
+      "visual": {
+        "kind": "points",
+        "heading": "解決策の書き方",
+        "items": [
+          "手段を書く",
+          "効果を書く",
+          "最重要の課題に戻る"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "layout3",
+      "start": 1023.6,
+      "end": 1036.1,
+      "narration": "3枚の置き方は、過去問ページの目安では、1枚目に課題3つ、2枚目に最重要の課題と解決策、3枚目にリスクと対策です。三つの課題の分量はそろえます。",
+      "caption": "3枚は小問ごとに1枚",
+      "visual": {
+        "kind": "sheet",
+        "heading": "3枚の置き方",
+        "sheetTitle": "3枚の置き方",
+        "rows": [
+          {
+            "label": "1枚目",
+            "value": "課題3つ"
+          },
+          {
+            "label": "2枚目",
+            "value": "最重要と解決策"
+          },
+          {
+            "label": "3枚目",
+            "value": "リスクと対策"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "end3",
+      "start": 1036.1,
+      "end": 1047.6,
+      "narration": "Ⅲの型は、課題を観点で分け、一つを理由で選び、解決策の先を考える、です。三つの小問が切れずにつながっているかを、書く前に確かめます。",
+      "caption": "Ⅲは選んだ理由でつなぐ",
+      "visual": {
+        "kind": "points",
+        "heading": "Ⅲの型",
+        "items": [
+          "課題を観点で分ける",
+          "一つを理由で選ぶ",
+          "解決策の先を考える"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c05-title",
+      "start": 1047.6,
+      "end": 1059.1,
+      "narration": "この章は置き換えの練習です。除石という一つの知識を、三つの問い方に置いてみます。Ⅱ-2の形は架空の問いで、実際の出題ではありません。",
+      "caption": "第5章 同じ知識を三つに置く",
+      "visual": {
+        "kind": "cover",
+        "heading": "同じ知識、三つの置き方",
+        "items": [
+          "除石を使った架空の置き換え"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "same1",
+      "start": 1059.1,
+      "end": 1069.7,
+      "narration": "Ⅱ-1に置くと、除石の知識は、そのまま説明の中身です。目的と検討項目を聞かれた順に答え、計画捕捉量との関係を中心にします。",
+      "caption": "Ⅱ-1では説明する",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-1に置く",
+        "sheetTitle": "Ⅱ-1に置く",
+        "rows": [
+          {
+            "label": "聞かれること",
+            "value": "目的と検討項目"
+          },
+          {
+            "label": "使い方",
+            "value": "そのまま説明する"
+          },
+          {
+            "label": "中心",
+            "value": "計画捕捉量との関係"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "c05-q1",
+      "start": 1069.7,
+      "end": 1089.9,
+      "narration": "ここで問いです。架空のⅡ-2として、砂防堰堤の除石計画を担当することになった、と聞かれたら、説明の知識に何を足しますか。三つ考えてください。",
+      "caption": "進め方の問いなら何を足すか",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "架空のⅡ-2",
+          "除石計画を担当する"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx",
+      "thinkSec": 8
+    },
+    {
+      "sceneId": "c05-a1",
+      "start": 1089.9,
+      "end": 1102.3,
+      "narration": "足すのは、調査、手順、調整です。調査は堆砂の状況と搬出路、手順は点検から処分まで、調整は搬出先や関係する管理者です。知識に、段取りが付きます。",
+      "caption": "調査・手順・調整を足す",
+      "visual": {
+        "kind": "sheet",
+        "heading": "足すもの",
+        "sheetTitle": "足すもの",
+        "rows": [
+          {
+            "label": "調査",
+            "value": "堆砂の状況と搬出路"
+          },
+          {
+            "label": "手順",
+            "value": "点検から処分まで"
+          },
+          {
+            "label": "調整",
+            "value": "搬出先や関係する管理者"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "same2",
+      "start": 1102.3,
+      "end": 1115.0,
+      "narration": "同じ三項目も形が変わります。頻度は、いつ点検し除石するか。方法は、上流から安全に進める順。処分先は、誰と事前に調整するか、という段取りになります。",
+      "caption": "Ⅱ-2では段取りになる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅱ-2に置く（架空）",
+        "sheetTitle": "Ⅱ-2に置く（架空）",
+        "rows": [
+          {
+            "label": "頻度",
+            "value": "いつ点検し除石するか"
+          },
+          {
+            "label": "方法",
+            "value": "上流から安全に進める順"
+          },
+          {
+            "label": "処分先",
+            "value": "誰と事前に調整するか"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "sceneId": "same3",
+      "start": 1115.0,
+      "end": 1127.7,
+      "narration": "Ⅲに置くと、除石は流砂系の土砂の扱いの一部になります。除石した土砂をどこへ動かすか。下流の供給や養浜は候補ですが、粒の大きさや質の確認が要ります。",
+      "caption": "Ⅲでは解決策の一部になる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "Ⅲに置く",
+        "sheetTitle": "Ⅲに置く",
+        "rows": [
+          {
+            "label": "位置づけ",
+            "value": "流砂系の土砂の扱い"
+          },
+          {
+            "label": "問い",
+            "value": "除石した土砂をどこへ"
+          },
+          {
+            "label": "候補",
+            "value": "下流の供給や養浜"
+          },
+          {
+            "label": "確認",
+            "value": "粒の大きさや質"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "sceneId": "lead3",
+      "start": 1127.7,
+      "end": 1141.4,
+      "narration": "書き出しの一文で比べます。どれも説明用の例です。Ⅱ-1は、目的は量の確保。Ⅱ-2は、まず堆砂の状況を調べる。Ⅲは、除石した土砂の下流への供給も検討する、です。",
+      "caption": "書き出し一文を比べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "書き出しの例（架空）",
+        "sheetTitle": "書き出しの例（架空）",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "目的は量の確保"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "まず堆砂を調べる"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "下流への供給も検討"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "test",
+      "start": 1141.4,
+      "end": 1154.8,
+      "narration": "型は、文末で確かめられます。何である、と説明しているか。誰が何を進めるかを示しているか。なぜその解決策を選ぶかを述べているか。問いと合わなければ直します。",
+      "caption": "文末で型を確かめる",
+      "visual": {
+        "kind": "points",
+        "heading": "型の確かめ方",
+        "items": [
+          "何である、と説明する",
+          "誰が何を進める",
+          "なぜその解決策を選ぶ"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c05-q2",
+      "start": 1154.8,
+      "end": 1173.0,
+      "narration": "ここで問いです。点検の結果をもとに除石の時期を決め、処分先の管理者と事前に協議する。この一文は、Ⅱ-1、Ⅱ-2、Ⅲのどの型に近いでしょうか。",
+      "caption": "この一文はどの型か",
+      "visual": {
+        "kind": "points",
+        "heading": "問い",
+        "items": [
+          "点検結果で除石時期を決め",
+          "処分先の管理者と事前に協議"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx",
+      "thinkSec": 6
+    },
+    {
+      "sceneId": "c05-a2",
+      "start": 1173.0,
+      "end": 1186.7,
+      "narration": "答えは、Ⅱ-2の型に近いです。時期を決めるのは手順、管理者と協議するのは調整で、担当者の段取りが書かれています。Ⅱ-1なら、除石の目的を説明する文になります。",
+      "caption": "段取りの文はⅡ-2の型",
+      "visual": {
+        "kind": "points",
+        "heading": "答え",
+        "items": [
+          "Ⅱ-2の型に近い",
+          "時期を決める手順",
+          "協議する調整"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "drift",
+      "start": 1186.7,
+      "end": 1201.3,
+      "narration": "ずれは三つです。Ⅱ-1で政策提言を始めたら、聞かれた項目の説明へ戻る。Ⅱ-2で用語を列挙していたら、手順と調整へ。Ⅲで施設の説明だけなら、課題を選んで解く形へ直します。",
+      "caption": "問いの形に合わせて直す",
+      "visual": {
+        "kind": "compare",
+        "heading": "ずれた答え方",
+        "ngLabel": "ずれ",
+        "okLabel": "直し",
+        "rows": [
+          {
+            "ng": "Ⅱ-1で政策提言",
+            "ok": "聞かれた項目を説明"
+          },
+          {
+            "ng": "Ⅱ-2で用語の列挙",
+            "ok": "手順と調整を示す"
+          },
+          {
+            "ng": "Ⅲで施設の説明",
+            "ok": "課題を選んで解く"
+          }
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "order",
+      "start": 1201.3,
+      "end": 1213.5,
+      "narration": "練習の順番もここから決まります。Ⅱ-1の知識を固め、それをⅡ-2の手順と、Ⅲの解決策の中で使います。三つを別々の暗記にしないことが近道です。",
+      "caption": "知識は下から積み上がる",
+      "visual": {
+        "kind": "points",
+        "heading": "練習の順番",
+        "items": [
+          "Ⅱ-1の知識を固める",
+          "Ⅱ-2の手順で使う",
+          "Ⅲの解決策で使う"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "c06-title",
+      "start": 1213.5,
+      "end": 1220.1,
+      "narration": "最後の章は、まとめと練習です。自分の科目で、今日の読み方を使う手順にします。",
+      "caption": "第6章 まとめと次の練習",
+      "visual": {
+        "kind": "cover",
+        "heading": "まとめ",
+        "items": [
+          "設問を開いたら確かめること"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "check",
+      "start": 1220.1,
+      "end": 1231.4,
+      "narration": "設問を開いたら、四つを確かめます。挙げる数と選ぶ数、誰として書くか、かっこや限定の言葉、そして、説明、進め方、解決のどの形かです。",
+      "caption": "開いたら四つ確かめる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "四つの確認",
+        "sheetTitle": "四つの確認",
+        "rows": [
+          {
+            "label": "数",
+            "value": "挙げる数と選ぶ数"
+          },
+          {
+            "label": "立場",
+            "value": "誰として書くか"
+          },
+          {
+            "label": "条件",
+            "value": "かっこや限定の言葉"
+          },
+          {
+            "label": "形",
+            "value": "説明・進め方・解決"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "summary",
+      "start": 1231.4,
+      "end": 1245.3,
+      "narration": "まとめます。Ⅱ-1は、項目を正確に説明する。Ⅱ-2は、調査、手順、調整を示す。Ⅲは、課題、解決策、リスクをつなぐ。同じ知識でも、問いに合わせて置き方を変えます。",
+      "caption": "三つの型を並べる",
+      "visual": {
+        "kind": "sheet",
+        "heading": "三つの型",
+        "sheetTitle": "三つの型",
+        "rows": [
+          {
+            "label": "Ⅱ-1",
+            "value": "項目を正確に説明する"
+          },
+          {
+            "label": "Ⅱ-2",
+            "value": "調査・手順・調整"
+          },
+          {
+            "label": "Ⅲ",
+            "value": "課題・解決策・リスク"
+          }
+        ],
+        "art": {
+          "type": "sheet"
+        }
+      },
+      "sourceRef": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "sceneId": "memo",
+      "start": 1245.3,
+      "end": 1258.0,
+      "narration": "書き始める前に、問題用紙の余白へ、小問ごとに、何を、いくつ、どの立場で答えるかを書き出します。答案の見出しと一つずつ対応させると、抜けを防げます。",
+      "caption": "余白に問いを写す",
+      "visual": {
+        "kind": "points",
+        "heading": "書く前のメモ",
+        "items": [
+          "小問ごとに書き出す",
+          "何を・いくつ・どの立場",
+          "答案の見出しと対応"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    },
+    {
+      "sceneId": "practice",
+      "start": 1258.0,
+      "end": 1271.2,
+      "narration": "次の練習は、自分の科目の1年分です。Ⅱ-1、Ⅱ-2、Ⅲから一問ずつ選び、問いに線を引いて、型を一言で書いてみてください。答案を書く前の10分で試せます。",
+      "caption": "自分の科目の1年分で試す",
+      "visual": {
+        "kind": "points",
+        "heading": "次の練習",
+        "items": [
+          "自分の科目の1年分",
+          "問いに線を引く",
+          "型を一言で書く"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "sceneId": "cta",
+      "start": 1271.2,
+      "end": 1284.1,
+      "narration": "実際の答案の形を確かめたい方へ。河川、砂防及び海岸・海洋の選択科目の模範解答集がnoteにあります。収録内容は、概要欄のリンクから確認してください。",
+      "caption": "河川砂防の模範解答集はnoteへ",
+      "visual": {
+        "kind": "points",
+        "heading": "次の教材",
+        "items": [
+          "河川、砂防及び海岸・海洋",
+          "選択科目の模範解答集",
+          "概要欄のリンクから"
+        ]
+      },
+      "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
+    }
+  ]
+}

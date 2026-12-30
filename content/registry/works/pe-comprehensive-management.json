@@ -131,6 +131,18 @@
       }
     },
     {
+      "id": "cm-shikenmae-jikan-haibun",
+      "kind": "video-pack",
+      "definition": "content/sns/video-packs/pe-comprehensive-management/cm-shikenmae-jikan-haibun",
+      "qa": {
+        "avg": 2.83,
+        "blocks": 0,
+        "at": "2026-12-30",
+        "by": "Claude Code video-content-qa",
+        "inputSha256": "86f0b39d41322506c3f06f348f3e9661b4f1ca38f4ffe20906bf830e0555fd0d"
+      }
+    },
+    {
       "id": "gyoumu-keireki-kakikata",
       "kind": "video-pack",
       "definition": "content/sns/video-packs/pe-comprehensive-management/gyoumu-keireki-kakikata",

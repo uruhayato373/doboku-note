@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "packId": "pe-kakiwake-2-3",
+  "exam": "pe-construction",
+  "title": "建設部門｜Ⅱ-1・Ⅱ-2・Ⅲの書き分けを通して見る",
+  "audience": "技術士第二次試験 建設部門の選択科目で、Ⅱ-1・Ⅱ-2・Ⅲを別々には勉強したが、同じ知識の使い分けが定まらない受験者",
+  "pain": "Ⅱ-1・Ⅱ-2・Ⅲのどれも知識を並べる答案になり、問いごとに置き方を変えられない",
+  "promise": "一つの年度の紙面を通して読み、同じ土砂の知識を説明・進め方・解決の三つに置き換える手順が分かる",
+  "intent": "howto",
+  "sourceRefs": [
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r07-river-coast/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r07-river-coast-ii-1-3/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r07-river-coast-ii-2-2/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/r07-river-coast-iii-2/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/sentaku-kamoku-kakiwake/article.mdx"
+    },
+    {
+      "type": "site",
+      "path": "content/site/pe-construction/pe-secondary-essay-guide/article.mdx"
+    }
+  ],
+  "primaryCta": {
+    "kind": "note-magazine",
+    "targetId": "pe-construction-river-coast-magazine",
+    "campaign": "pe-kakiwake-2-3"
+  },
+  "outputs": {
+    "longform": true,
+    "shorts": 0,
+    "instagramCarousel": false,
+    "instagramReel": false,
+    "xThread": false,
+    "threadsBrief": false
+  },
+  "outline": {
+    "format": "compilation",
+    "minutes": 21,
+    "chapters": [
+      {
+        "at": "0:00",
+        "title": "はじめに 答えの骨組み",
+        "body": "答えの骨組み（説明する・進め方を示す・課題を選んで解く）と、今日の通し方"
+      },
+      {
+        "at": "1:00",
+        "title": "第1章 紙面を通して見る",
+        "body": "令和7年度の紙面の選び方・枚数と、令和8年度の案内の配点・評価項目"
+      },
+      {
+        "at": "2:36",
+        "title": "第2章 Ⅱ-1 砂防堰堤の除石",
+        "body": "Ⅱ-1-3 砂防堰堤の除石。目的を計画の量に結びつけ、性質の違う検討項目を選ぶ"
+      },
+      {
+        "at": "6:39",
+        "title": "第3章 Ⅱ-2 水害リスクマップ",
+        "body": "Ⅱ-2-2 多段階の浸水想定図と水害リスクマップ。調査・手順・作成と活用の調整"
+      },
+      {
+        "at": "12:03",
+        "title": "第4章 Ⅲ 総合土砂管理",
+        "body": "Ⅲ-2 総合土砂管理。観点の切り口、最重要の選び方、解決策の副作用"
+      },
+      {
+        "at": "17:27",
+        "title": "第5章 同じ知識を三つに置く",
+        "body": "除石の知識を三つの問い方に置き換える（Ⅱ-2の形は架空）"
+      },
+      {
+        "at": "20:13",
+        "title": "第6章 まとめと次の練習",
+        "body": "設問を開いたら確かめる四つと、自分の科目での練習"
+      }
+    ]
+  }
+}
