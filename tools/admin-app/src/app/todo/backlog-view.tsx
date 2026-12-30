@@ -6,7 +6,6 @@ import { Input } from '@/components/ui/input';
 import BacklogOperation from '@/components/BacklogOperation';
 import { jstDateTime } from '@/lib/format';
 import { repoPath } from '@/lib/repo-root';
-import { splitTodoBody } from '@/lib/todo-body';
 import type { LedgerEvent, OpenCard, Snapshot } from '@/lib/todo-snapshot';
 import { BodySections, DocRefs, planHref, vscodeLink } from './parts';
 import { historyOf } from '../../../../../scripts/lib/backlog-board.mjs';
@@ -20,7 +19,7 @@ import { LANES } from '../../../../../scripts/lib/backlog-lanes.mjs';
  * ここは並べることと絞り込むことだけを行う。タブと絞り込みはすべて URL で再現できる。
  */
 export type BacklogQuery = {
-  l?: string; v?: string; t?: string; k?: string; s?: string; d?: string; o?: string; w?: string; due?: string; wk?: string; q?: string; id?: string;
+  l?: string; t?: string; k?: string; s?: string; d?: string; o?: string; w?: string; due?: string; wk?: string; q?: string; id?: string;
 };
 type Ok = Extract<Snapshot, { ok: true }>;
 type Rank = Ok['board']['rank'][number];
@@ -39,7 +38,6 @@ const OUTCOME: Record<string, string> = {
   updated: '変更', resumed: '再開', released: '担当を解除', blocked: '保留', claimed: '担当を登録',
 };
 const PRIORITY_LANE = ['緊急不具合', '期限', '通常'];
-const NONE = <span className="text-muted-foreground">—</span>;
 
 function href(q: BacklogQuery, patch: Partial<BacklogQuery>): string {
   const params = new URLSearchParams();
@@ -304,33 +302,6 @@ function RankTable({ lane, rows, snap, access, token, docRefs, planPaths }: {
   return <DataTable key={lane} columns={columns} rows={data} emptyText="条件に合うカードはありません。絞り込みを解除してください。" />;
 }
 
-function ClosedTable({ snap, q }: { snap: Ok; q: string }) {
-  const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-  const closed = snap.board.closed.filter((c) => words.every((w) => [c.id, c.title, c.into, ...c.reopenedAs].join(' ').toLowerCase().includes(w)));
-  const columns: UpTo5<DataTableColumn> = [
-    { key: 'at', label: '終了日' }, { key: 'title', label: 'タスク', wrap: true },
-    { key: 'outcome', label: '結果' }, { key: 'next', label: '行き先', sortable: false }, { key: 'effect', label: '効果判定' },
-  ];
-  const rows: DataTableRow[] = closed.map((c) => {
-    const next = [c.into && '統合先 ' + c.into, ...c.reopenedAs.map((r: string) => '再発 ' + r)].filter(Boolean) as string[];
-    const effect = c.reviewedAt ? '判定済み ' + c.reviewedAt : c.effectDue ? '未判定（判定日 ' + c.effectDue + '）' : c.outcome === 'done' ? '未確認' : null;
-    return {
-      id: c.id,
-      values: { at: c.at, title: c.title ?? '（題名の記録なし）', outcome: OUTCOME[c.outcome] ?? c.outcome, next: next.join(' '), effect },
-      cells: {
-        title: (
-          <span className="flex flex-wrap items-baseline gap-2">
-            {c.title ?? '（題名の記録なし）'}
-            <Link className="todo-id underline" href={href({ v: 'closed', q }, { id: c.id })}>{c.id}</Link>
-          </span>
-        ),
-        next: next.length ? <>{next.map((n) => <Link key={n} className="mr-2 underline" href={idHref(n.split(' ')[1]!)}>{n}</Link>)}</> : NONE,
-      },
-    };
-  });
-  return <DataTable key={q} columns={columns} rows={rows} emptyText="条件に合う終了済みの案件はありません" />;
-}
-
 /** ID を指定したときの履歴。台帳に残っていない番号もここで引ける。 */
 function IdPanel({ id, snap, detail }: { id: string; snap: Ok; detail: React.ReactNode }) {
   const card = snap.cards.find((c) => c.id === id);
@@ -383,7 +354,6 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
     (a.rank.position ?? 1e9) - (b.rank.position ?? 1e9) || order.indexOf(a.state) - order.indexOf(b.state) ||
     (a.rank.check ?? a.card.when ?? '9').localeCompare(b.rank.check ?? b.card.when ?? '9') || a.card.id.localeCompare(b.card.id));
 
-  const view = query.v === 'closed' ? 'closed' : 'rank';
   const q = (query.q ?? '').trim().slice(0, 100);
   // タブの指定が無いとき、条件つきのリンクは全件から探し、素の /todo は「今やる」を開く
   const asked = [query.t, query.k, query.s, query.d, query.o, query.w, query.due, query.wk, q].some(Boolean);
@@ -405,8 +375,8 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
   };
   const scope = (except?: string) => all.filter((r) => Object.entries(tests).every(([key, test]) => key === except || test(r)));
   const visible = scope();
-  const now: BacklogQuery = { l: lane, v: query.v, t: query.t, k: query.k, s: query.s, d: query.d, o: query.o, w: query.w, due: query.due, wk: query.wk, q: q || undefined };
-  const filtered = Object.entries(now).some(([key, value]) => key !== 'v' && key !== 'l' && value);
+  const now: BacklogQuery = { l: lane, t: query.t, k: query.k, s: query.s, d: query.d, o: query.o, w: query.w, due: query.due, wk: query.wk, q: q || undefined };
+  const filtered = Object.entries(now).some(([key, value]) => key !== 'l' && value);
 
   const select = (param: keyof BacklogQuery, label: string, labels: Record<string, string> | null, match: (r: Row, key: string) => boolean, keys: string[]) => {
     const rows = scope(param);
@@ -428,7 +398,7 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
   const focus = query.id && /^DN-\d{4}$/.test(query.id) ? query.id : null;
   const focusRow = focus ? all.find((r) => r.card.id === focus) : undefined;
 
-  const selects = view === 'rank' ? [
+  const selects = [
     lane === 'all' ? select('s', '状態', Object.fromEntries(order.map((k) => [k, STATE[k].label])), (r, k) => r.state === k, order) : null,
     select('t', '優先度', TIER_LABEL, (r, k) => r.card.tier === k, ['high', 'mid', 'low', 'hold']),
     select('k', '種類', null, (r, k) => r.card.kind === k, uniq(all.map((r) => r.card.kind))),
@@ -437,26 +407,25 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
     select('d', '領域', null, (r, k) => r.card.domain === k, domains),
     select('o', '担当', { none: '担当なし' }, (r, k) => (k === 'none' ? !r.owner : r.owner === k), ['none', ...owners]),
     select('w', '時期', null, (r, k) => Boolean(whenCovers(r.card.when, k)), months),
-  ] : null;
+  ];
 
   return (
     <>
-      <PageHead title="バックログ" sub={view === 'rank' ? `今やる ${laneCount('now')}件・進行枠の空き ${board.capacity}` : `終了済み ${board.closed.length}件`} />
+      <PageHead title="バックログ" sub={`今やる ${laneCount('now')}件・進行枠の空き ${board.capacity}`} />
       <div className="flex flex-col gap-3">
         <FilterBar className="mb-0!">
           {(Object.keys(LANES) as Lane[]).map((key) => (
-            <FilterChip key={key} href={href({}, { l: key })} active={view === 'rank' && lane === key}>{LANES[key]} {laneCount(key)}</FilterChip>
+            <FilterChip key={key} href={href({}, { l: key })} active={lane === key}>{LANES[key]} {laneCount(key)}</FilterChip>
           ))}
-          <FilterChip href={href({}, { l: 'all' })} active={view === 'rank' && lane === 'all'}>すべて {all.length}</FilterChip>
-          <FilterChip href={href({}, { v: 'closed' })} active={view === 'closed'}>終了済み {board.closed.length}</FilterChip>
+          <FilterChip href={href({}, { l: 'all' })} active={lane === 'all'}>すべて {all.length}</FilterChip>
         </FilterBar>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           {selects}
           <form method="get" action="/todo" className="flex items-center gap-2">
-            {(['l', 'v', 't', 'k', 's', 'd', 'o', 'w', 'due', 'wk'] as const).map((key) => now[key] ? <input key={key} type="hidden" name={key} value={now[key]} /> : null)}
+            {(['l', 't', 'k', 's', 'd', 'o', 'w', 'due', 'wk'] as const).map((key) => now[key] ? <input key={key} type="hidden" name={key} value={now[key]} /> : null)}
             <Input name="q" defaultValue={q} maxLength={100} aria-label="ID・キーワードで探す" placeholder="ID・キーワードで探す（Enter）" className="h-7 w-56 text-xs" />
           </form>
-          {filtered ? <Link className="text-xs underline" href={href({ l: lane, v: query.v }, {})}>絞り込みを解除</Link> : null}
+          {filtered ? <Link className="text-xs underline" href={href({ l: lane }, {})}>絞り込みを解除</Link> : null}
         </div>
 
         {focus ? (
@@ -464,13 +433,9 @@ export function BacklogView({ query, snapshot, access, token, docRefs, planPaths
             <CardDetail row={focusRow} snap={snap} access={access} token={token} docRefs={docRefs.get(focus)} planPath={planPaths.get(focus)} />
           ) : null} />
         ) : null}
-        {view === 'closed' ? <ClosedTable snap={snap} q={q} /> : (
-          <>
-            {lane === 'now' ? <TodayPanel snap={snap} /> : lane === 'scheduled' ? <UpcomingEffects snap={snap} /> : null}
-            <RankTable lane={lane} rows={visible} snap={snap} access={access} token={token} docRefs={docRefs} planPaths={planPaths} />
-            <LedgerCheck snap={snap} access={access} />
-          </>
-        )}
+        {lane === 'now' ? <TodayPanel snap={snap} /> : lane === 'scheduled' ? <UpcomingEffects snap={snap} /> : null}
+        <RankTable lane={lane} rows={visible} snap={snap} access={access} token={token} docRefs={docRefs} planPaths={planPaths} />
+        <LedgerCheck snap={snap} access={access} />
       </div>
     </>
   );
