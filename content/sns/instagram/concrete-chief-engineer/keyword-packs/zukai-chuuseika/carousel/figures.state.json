@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "images": {
+    "01-sokutei": {
+      "promptSha256": "e1427e114d21506edd238817019e22062f8caaa789e31f0ea0942882966c45ee",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:47:15.321Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "6e88cac662003aea3cb498a8af11eb49abb1d66a105984b4995e1dbe037c252e",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/01-sokutei.6e88cac6.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "00-cover": {
+      "promptSha256": "354849cc395c5c38916cf913422300226c148163948253761b021513e55766d3",
+      "attempts": 2,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:57:03.421Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "24cc32e9adc233eb329180b1b5241bb4dd352b64025059aaf424af07e2af62e6",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/00-cover.24cc32e9.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "02-shiki": {
+      "promptSha256": "54ade4b425e8a836bcc6a919f58421273594f7b8d016080a16be7202e3798318",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:47:47.155Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "48772b5f3d35a952a361b8c46ed8e890ac8ad838c56ed27cd5db76bfb08aef2c",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/02-shiki.48772b5f.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "03-rei": {
+      "promptSha256": "c61b15bb4f7e6d79983b3b990ecfba09ea873e9ac522da880132cbcb5a85d2be",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:47:52.842Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "ad0a08ae3708323d739d25922716d89bf6150f24cf0152857561ef73bd323d43",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/03-rei.ad0a08ae.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "04-nokori": {
+      "promptSha256": "06d82191623745e90f6046efa576e7637248c859449e3ccb8b99bc17a1f34e32",
+      "attempts": 3,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:58:56.655Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "f152ea250c17af2eb250d0bf72bb96997c9941ef6981edcf208487083192b573",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/04-nokori.f152ea25.png",
+      "reason": "節のある鉄筋と札「鉄筋」が分かり、寸法線は灰色との境目から鉄筋の表面まで、幅の比は25対15にほぼ一致し、文字も指定どおり。",
+      "by": "ai-image-fidelity-auditor"
+    },
+    "05-cta": {
+      "promptSha256": "3f0fda3661898aae02efcc2da9eac7bc064894919789b0c17e6651c7cb5468a7",
+      "attempts": 1,
+      "model": "gpt-6.2-sol",
+      "generatedAt": "2026-12-30T10:48:42.422Z",
+      "verdict": "ok",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "7468c5dfc9ad184bfa4f81b049a3e5c4192b0b64c59a4f733b7438d07034ed59",
+      "path": ".tmp/media/sns-figures/instagram--concrete-chief-engineer--keyword-packs--zukai-chuuseika--carousel/05-cta.7468c5df.png",
+      "reason": "指定の文字が過不足なく正しく、図の位置関係と数値が出典と合い、隠れや崩れがないことを確認した。",
+      "by": "ai-image-fidelity-auditor"
+    }
+  }
+}

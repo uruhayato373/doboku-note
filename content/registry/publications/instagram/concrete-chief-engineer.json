@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "channel": "instagram",
+  "exam": "concrete-chief-engineer",
+  "publications": [
+    {
+      "id": "concrete-chief-engineer/cc-kw-zukai-asr-3houshiki/instagram.carousel",
+      "work": "cc-kw-zukai-asr-3houshiki",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "concrete-chief-engineer/keyword-packs/zukai-asr-3houshiki",
+      "copy": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-asr-3houshiki/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-cc-2027"
+    },
+    {
+      "id": "concrete-chief-engineer/cc-kw-zukai-chuuseika/instagram.carousel",
+      "work": "cc-kw-zukai-chuuseika",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "concrete-chief-engineer/keyword-packs/zukai-chuuseika",
+      "copy": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-chuuseika/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-cc-2027"
+    },
+    {
+      "id": "concrete-chief-engineer/cc-kw-zukai-keiken-5gyou/instagram.carousel",
+      "work": "cc-kw-zukai-keiken-5gyou",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "concrete-chief-engineer/keyword-packs/zukai-keiken-5gyou",
+      "copy": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-keiken-5gyou/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-cc-2027"
+    },
+    {
+      "id": "concrete-chief-engineer/cc-kw-zukai-shouronbun-4koumoku/instagram.carousel",
+      "work": "cc-kw-zukai-shouronbun-4koumoku",
+      "account": "instagram:main",
+      "format": "carousel",
+      "legacyKey": "concrete-chief-engineer/keyword-packs/zukai-shouronbun-4koumoku",
+      "copy": "content/sns/instagram/concrete-chief-engineer/keyword-packs/zukai-shouronbun-4koumoku/carousel/caption.txt",
+      "status": "draft",
+      "planSlot": "ig-cc-2027"
+    }
+  ]
+}
