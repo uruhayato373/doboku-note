@@ -1420,14 +1420,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 **観測（2026-12-25）**　舗装の過年度4年分の択一を演習へ収録し、原典と照合した。残る保留は1級R5問31・R8問47・52
 
-### [DN-0441] develop に「build 必須」のルールセットを作り、PR の自動マージが CI を待つようにする
-タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-09-29] [待ち:外部作業] [再開:運営者がdevelopのルールセットを設定したとき（確認 2027-01-15）]
-
-**起点**: 2026-09-29 にリポジトリの「Allow auto-merge」をオンにした。だが develop には合格必須の検査が無く、自動マージを予約すると CI を待たずに即マージされる。従来のブランチ保護で必須検査を足すと、develop へ直接 push するワークフロー 16 本（fetch-metrics・ogp-supply・competitor-scan ほか）が止まるので、ルールセットで PR のマージだけに build を求める。ルールセットはセキュリティ設定なので運営者が設定する（同日に設定したつもりが API では 0 件だった）。
-
-**やること**: Settings → Rules → Rulesets → New branch ruleset で、name `develop-build-required`・Enforcement Active・Bypass に Repository admin と GitHub Actions（Always allow）・Target に `develop`・Rules の Require status checks に `build` と `audit`（Pre-merge check の 2 ジョブ。`.github/workflows/ci.yml` の `audit:` と `build:`）を入れて保存する。`build` だけを必須にすると、quality-audit の ci:true（ラチェットを含む）はすべて `audit` ジョブで走るので、落ちても自動マージが止まらない（2026-10-20 の拡張性の棚卸しで確認）。保存後、`gh api repos/uruhayato373/doboku-note/rules/branches/develop` で内容を照合する。
-
-**完了条件**: 上の API が `required_status_checks`（context `build` と `audit`）を返し、次の PR で自動マージを予約すると build 完了まで待ってからマージされ、develop へ直接 push するワークフローが止まっていない。
 
 
 

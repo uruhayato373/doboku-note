@@ -26215,6 +26215,21 @@
       "commit": "126235abd1cd",
       "delivery": "implemented",
       "plan": null
+    },
+    {
+      "id": "DN-0441",
+      "at": "2026-12-30",
+      "task": "develop に「build 必須」のルールセットを作り、PR の自動マージが CI を待つようにする",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-29",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "dropped",
+      "note": "運営者の決定（2026-12-30）: 規則は作らない。個人のリポジトリではルールセットの対象外に GitHub Actions を指定できず（API が 422・2026-10-06 と 12-30 に確認）、対象外なしで作ると develop へ直接 push する自動処理が止まる。目的は automerge.yml（ラベル付きの PR を全検査の合格後にマージ）と、gh pr merge --auto を止めるフックで果たしている",
+      "verification": null,
+      "commit": "ac53d620bb4b",
+      "reopenWhen": "リポジトリを Organization へ移すか、GitHub が個人のリポジトリで GitHub Actions を対象外にできるようにしたとき"
     }
   ]
 }
