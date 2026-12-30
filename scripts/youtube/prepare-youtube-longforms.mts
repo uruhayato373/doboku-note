@@ -26,7 +26,7 @@ import { setUtmParams } from '../lib/utm-contract.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { parseJson } from '../lib/json-io.mjs';
 import { voicevoxCredit } from '../lib/voicevox-credit.mjs';
-import { buildYoutubeFunnelDescription, reviseYoutubeFunnelDescription } from '../lib/youtube-funnel-description.mjs';
+import { buildYoutubeFunnelDescription, jukenWord, reviseYoutubeFunnelDescription } from '../lib/youtube-funnel-description.mjs';
 import { loadVideoState, saveVideoState } from '../lib/registry-video-state.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { longformExamMeta, longformTitle } from '../lib/youtube-longform-exam.mjs';
@@ -358,13 +358,14 @@ function makeYoutube(dir: string, manifest: Manifest, publishAt: string, existin
     site: supportingSite(manifest),
     chapters: compilation ? compilationChapters(dir, artifact.rendered) : [],
     disclosure: AUTHORITY_NOTICE,
+    exam: manifest.exam,
     credit: `音声：${credit}`,
     hashtags: exam.hashtags,
   });
   const intentTags: Record<string, string[]> = {
     // 区分は資格と題材をまたぐ（howto は計算・科目選び、diagnosis は診断士の劣化にも付く）。特定の題材の語を固定で付けない
     'exam-point': ['試験対策', '頻出論点'], howto: ['勉強法', '試験対策'],
-    roadmap: ['勉強計画', '受検対策'], career: ['施工管理', 'キャリア'],
+    roadmap: ['勉強計画', `${jukenWord(manifest.exam)}対策`], career: ['施工管理', 'キャリア'],
   };
   return {
     schemaVersion: 1,
