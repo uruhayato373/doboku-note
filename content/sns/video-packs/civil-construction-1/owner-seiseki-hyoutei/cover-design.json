@@ -19,7 +19,14 @@
         "variant": "explain",
         "authority": "発注者の経験で解説"
       },
-      "layout": "diagram-led"
+      "layout": "diagram-led",
+      "approvedImage": {
+        "path": ".tmp/media/civil-construction-1/owner-seiseki-hyoutei/work/cover-pop.6fb0c8a5.png",
+        "sha256": "6fb0c8a5fb611fc92ebbfccc380e95f659d22fb7dd5de8a0450c2da0f2e3dc0e",
+        "width": 1920,
+        "height": 1080,
+        "specSha256": "66631f89f8404c442743d26bd7db942ef217246d9e1b88f9b5e136b5d8bc68ea"
+      }
     }
   }
 }

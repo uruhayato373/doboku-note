@@ -6076,6 +6076,162 @@
         "expected": 4769,
         "heard": 4562
       }
+    },
+    "civil-construction-1/owner-seiseki-hyoutei/youtube.longform": {
+      "videoSha256": "b2ebd72c8379ddf18e2cc93e865188b96b8694d8ac4510b0ba5f9928ef5ff2b5",
+      "at": "2026-12-30T11:31:30.180Z",
+      "similarity": 0.955,
+      "sceneSimilarityMin": 0.83,
+      "sceneSimilarityMinScene": 14,
+      "sceneCount": 60,
+      "tokenMisreads": [
+        {
+          "scene": 6,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 7,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 9,
+          "token": "3",
+          "expected": "サン"
+        },
+        {
+          "scene": 11,
+          "token": "3者",
+          "expected": "サンシャ"
+        },
+        {
+          "scene": 23,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 23,
+          "token": "25点",
+          "expected": "ニジュウゴテン"
+        },
+        {
+          "scene": 25,
+          "token": "a",
+          "expected": "エイ"
+        },
+        {
+          "scene": 27,
+          "token": "a",
+          "expected": "エイ"
+        },
+        {
+          "scene": 27,
+          "token": "b",
+          "expected": "ビイ"
+        },
+        {
+          "scene": 28,
+          "token": "2",
+          "expected": "ニ"
+        },
+        {
+          "scene": 29,
+          "token": "10項",
+          "expected": "ジュッコオ"
+        },
+        {
+          "scene": 29,
+          "token": "8項",
+          "expected": "ハッコオ"
+        },
+        {
+          "scene": 29,
+          "token": "a",
+          "expected": "エイ"
+        },
+        {
+          "scene": 29,
+          "token": "c",
+          "expected": "シイ"
+        },
+        {
+          "scene": 30,
+          "token": "10項",
+          "expected": "ジュッコオ"
+        },
+        {
+          "scene": 30,
+          "token": "1項",
+          "expected": "イッコオ"
+        },
+        {
+          "scene": 32,
+          "token": "4",
+          "expected": "ヨン"
+        },
+        {
+          "scene": 38,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 41,
+          "token": "d",
+          "expected": "ディイ"
+        },
+        {
+          "scene": 44,
+          "token": "70点",
+          "expected": "ナナジュッテン"
+        },
+        {
+          "scene": 45,
+          "token": "0.2",
+          "expected": "レエテンニ"
+        },
+        {
+          "scene": 46,
+          "token": "28.4点",
+          "expected": "ニジュウハッテンヨンテン"
+        },
+        {
+          "scene": 46,
+          "token": "14点",
+          "expected": "ジュウヨンテン"
+        },
+        {
+          "scene": 46,
+          "token": "30点",
+          "expected": "サンジュッテン"
+        },
+        {
+          "scene": 47,
+          "token": "72.4点",
+          "expected": "ナナジュウニイテンヨンテン"
+        },
+        {
+          "scene": 47,
+          "token": "1",
+          "expected": "イチ"
+        },
+        {
+          "scene": 58,
+          "token": "1",
+          "expected": "イチ"
+        }
+      ],
+      "maxVolumeDb": -1.4,
+      "durationGapSec": 0,
+      "chars": {
+        "expected": 4250,
+        "heard": 4068
+      }
     }
   }
 }
