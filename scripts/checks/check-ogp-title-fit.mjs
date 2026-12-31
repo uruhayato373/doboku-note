@@ -23,9 +23,8 @@ import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { wrapTitle, pickFontSize } from '../ogp-create/lib/ogp-text.mjs';
-import { MAIN_FONT_TABLE, SAFE_W, EXPLICIT_WRAP, resolveContentType, deriveTitleParts, wrapAutoMain } from '../ogp-create/lib/ogp-title.mjs';
+import { MAIN_FONT_TABLE, EXPLICIT_WRAP, resolveContentType, deriveTitleParts, wrapAutoMain } from '../ogp-create/lib/ogp-title.mjs';
 import { PHOTO_TITLE_WIDTH } from '../ogp-create/lib/ogp-templates.mjs';
-import { availablePhotoVersion } from '../lib/site-photo.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 import { REPO_ROOT, SITE_CONTENT_ROOT as ROOT } from '../lib/repository-paths.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
@@ -48,16 +47,15 @@ const catLabel = new Map(categories.map((c) => [c.slug, c.label]));
 
 // 主題の分割・折返し・フォント表は生成（ogp-create.mjs）と同じ lib/ogp-title.mjs を使う（DN-1371）
 
-// 写真のあるページは photo-scrim（文字は左 PHOTO_TITLE_WIDTH に収める）、無いページは mono-tag の幅
-async function mainFontOf(data, cat, local) {
-  const width = availablePhotoVersion(cat, local) ? PHOTO_TITLE_WIDTH : SAFE_W;
+// 全ページが photo-scrim（文字は左 PHOTO_TITLE_WIDTH に収める・DN-1576）
+async function mainFontOf(data, cat) {
   let lines;
   if (data.ogp?.title) lines = await wrapTitle(data.ogp.title, EXPLICIT_WRAP);
   else {
     const { main } = deriveTitleParts(data.title || '', catLabel.get(cat) || '', resolveContentType(data.group, data.category)?.label);
     lines = await wrapAutoMain(main, textConfig);
   }
-  return { font: pickFontSize(lines, { fontSizeTable: MAIN_FONT_TABLE, safetyWidth: width }), lines };
+  return { font: pickFontSize(lines, { fontSizeTable: MAIN_FONT_TABLE, safetyWidth: PHOTO_TITLE_WIDTH }), lines };
 }
 
 function stagedMdx() {
@@ -74,7 +72,7 @@ for (const fp of files) {
   const rel = relative(ROOT, fp).split('\\').join('/');
   const slug = rel.replace(/\/article\.mdx$/, '').replace(/\.mdx$/, '');
   const cat = rel.split('/')[0];
-  const { font, lines } = await mainFontOf(data, cat, rel.split('/')[1]);
+  const { font, lines } = await mainFontOf(data, cat);
   rows.push({ slug, font, manual: !!data.ogp?.title, preview: lines.join(' / ') });
 }
 const ng = rows.filter((r) => r.font < FLOOR).sort((a, b) => a.font - b.font);

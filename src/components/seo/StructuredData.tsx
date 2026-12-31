@@ -11,6 +11,7 @@ import { handbookOfDoc, handbookPath } from '@/lib/practice-handbook';
 import { normalizeFaqs, type DocFaq } from '@/lib/doc-faqs';
 import { docLatestAt, docPublishedAt } from '@/lib/doc-dates';
 import { getOgpImageUrl } from '@/lib/r2-image-loader';
+import { getSitePhotoUrl } from '@/lib/site-thumbnail';
 import { qualificationLabel } from "@/lib/qualification-names";
 
 // キーワード集を持つ資格。名前は registry の正式名から作る（総監だけ版の年を付ける）
@@ -157,6 +158,7 @@ export default function StructuredData({ type, docMeta }: StructuredDataProps) {
     switch (type) {
       case "article":
         if (docMeta) {
+          const photo = getSitePhotoUrl(docMeta.category, docMeta.slug);
           return {
             "@context": "https://schema.org",
             "@type": "TechArticle",
@@ -184,7 +186,8 @@ export default function StructuredData({ type, docMeta }: StructuredDataProps) {
             articleSection: docMeta.category,
             keywords: docMeta.tags?.join(", "),
             // og:image と同じ記事の ogp.png（公開記事は CI が実在を保証）。check-seo-build の jsonld_recommended_missing（1389 件）を解消する
-            image: getOgpImageUrl(docMeta.slug),
+            // 検索結果は画像を正方形に切るので、文字の無い写真も候補に渡す（題が途中で切れた画像を避ける・DN-1576）
+            image: photo ? [getOgpImageUrl(docMeta.slug), photo] : getOgpImageUrl(docMeta.slug),
             inLanguage: "ja-JP",
           };
         }

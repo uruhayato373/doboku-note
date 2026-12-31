@@ -12,8 +12,8 @@ export function canonicalStringify(value) {
 
 /**
  * OGP 描画に使われる入力から srcHash（16 桁）を計算する。入力は frontmatter と、背景に敷くページ写真の版。
- * 写真 OGP（photo-scrim・2026-11-13）: 背景に敷く写真がある（版があり、実体が手元か R2 にある）ページだけ、写真の版を
- * 入力に足す。写真の無いページは従来と同じ値になるので、写真が届いたページだけが作り直しの対象になる。
+ * 写真 OGP（photo-scrim）: 背景に敷く写真の版を入力に足す。自分の写真が無い記事は共通写真の版（<資格>/<記事>@<版>）になる
+ * （site-photo.mjs の ogpPhotoFor・DN-1576）。写真や共通写真の割り当てが変わった記事だけが作り直しの対象になる。
  */
 export function computeOgpSrcHash(data, { photoVersion = null } = {}) {
   const ogpTitle = data.ogp?.title ?? null;

@@ -208,8 +208,17 @@ jobs:
 
       # 写真 OGP（photo-scrim）の背景は、ページ別の写真 site-photo.webp（public R2・素材の group site-photos）。
       # 写真の版が台帳にあるのに手元に無いと ogp-create の requireLocalAsset が止めるので、生成の前に取り戻す。
+      # 章と入口（build-standards-ogp）も同じ写真を敷くので、そちらに作り直しがあるときも取り戻す。
+      - name: Count pending chapter and hub OGP
+        id: pending
+        run: |
+          set -eu
+          n=$(node scripts/build/build-standards-ogp.mjs --pending)
+          echo "章・入口の作り直し ${n} 件"
+          echo "chapters=${n}" >> "$GITHUB_OUTPUT"
+
       - name: Hydrate page photos (public R2)
-        if: steps.detect.outputs.count != '0'
+        if: steps.detect.outputs.count != '0' || steps.pending.outputs.chapters != '0'
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_R2_ACCESS_KEY_ID: ${{ secrets.CLOUDFLARE_R2_ACCESS_KEY_ID }}
@@ -234,7 +243,7 @@ jobs:
         run: |
           set -u
           : > /tmp/ogp-generated-slugs.txt
-          out=$(node scripts/build/build-standards-ogp.mjs)
+          out=$(node scripts/build/build-standards-ogp.mjs --limit 300)
           echo "${out}"
           made=$(echo "${out}" | sed -n 's/.*\/ 生成 \([0-9]*\) \/.*/\1/p')
           echo "chapters_generated=${made:-0}" >> "$GITHUB_OUTPUT"
