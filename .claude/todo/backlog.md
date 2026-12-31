@@ -345,6 +345,22 @@
 
 ## 🟡 中 — 重要度が中くらい
 
+### [DN-1575] 基準書の章データを noindex で検索から外す（storage に noindex を付けてから robots.txt の Disallow を外す）
+タグ: [領域:サイト] [時期:2026-12] [種類:不具合] [起票:2026-12-31]
+
+**起点**: 2026-12-31 のサーチコンソールで「robots.txt によりブロックされましたが、インデックスに登録しました」が 387 件。`/standards-data/` の章データで、noindex のヘッダーは付いているが robots.txt で止めているため Google が読めない。
+
+**順番（入れ替えない）**:
+1. 運営者の承認を得て、Cloudflare の応答ヘッダーの変換ルールで storage.doboku-note.com の `/standards-data/` に `X-Robots-Tag: noindex` を付ける
+2. curl で storage の `.md` と `.jsonld` に noindex が出ることを確かめる
+3. `scripts/lib/robots-txt.mjs` の MACHINE_DATA_RULES と tests/robots-txt.test.mjs を直して、`/standards-data/` の Disallow を外す。docs/operations/robots-ai-crawler-decision.md も同じコミットで直す
+4. 本番へ出した後、サーチコンソールの該当の理由で「修正を検証」を押す
+
+1 を飛ばして 3 を入れると、301 の先の storage 側が登録されうる。
+
+**完了条件**: 本番反映の 6 週後に、該当の件数が 387 から減っている。
+
+
 
 
 ### [DN-1573] 行政書士の令和8年度の過去問を、公表を確かめて追加する
