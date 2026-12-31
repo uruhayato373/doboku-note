@@ -40,6 +40,8 @@ PC ごとに独立保持し、Windows と Mac の間でコピー・Git・OneDriv
 | `moshimo` | `playwright-moshimo-profile` | profile-plus-state | `config/affiliate-asp.json` | auth・moshimo（2026-11-14〜） |
 
 A8 は揮発性 Cookie のため `states/playwright-a8-state.json` の再注入を併用する。
+A8 は 2026-12-08 にログイン方法が変わり、`auth.a8.net` でメールアドレスとパスワードを入れる。保存してある ID がメールアドレスでなければ、自動ログインは送らずに止まる。
+確認コードは人が通す（「このデバイスを30日間信頼する」で 30 日省略できる）。資格情報を更新するときは古い項目を消す（同じ名前が 2 つあると、どちらが読まれるか決まらない）。
 A8 のヘッダーに表示される代表サイト名はサイト切替ではない。口座をメディア ID で assert し、
 doboku-note への帰属はレポート単位で分ける。
 

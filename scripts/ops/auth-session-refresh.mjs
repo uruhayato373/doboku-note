@@ -54,7 +54,8 @@ import {
   undeterminedCountPath,
   UNDETERMINED_LIMIT,
   importSharedState,
-  detectChallenge,
+  needsHuman,
+  rejectedUserReason,
   keychainServiceNames,
   maskLoginText,
   sharedStatePath,
@@ -115,7 +116,7 @@ function notify(message) {
   } catch { /* 通知は補助 */ }
 }
 
-async function pageSignals(page) {
+async function pageSignals(page, service) {
   const raw = await page.evaluate(() => {
     const visible = (el) => !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
     const hasPassword = [...document.querySelectorAll('input[type=password]')].some(visible);
@@ -127,7 +128,9 @@ async function pageSignals(page) {
     return { hasPassword, text, frames, errorText };
   }).catch(() => null);
   if (!raw) return { hasPassword: true, hasChallenge: false, errorText: '' };
-  return { hasPassword: raw.hasPassword, hasChallenge: detectChallenge(raw), errorText: maskLoginText(raw.errorText) };
+  const codeField = AUTO_LOGIN[service].challengeSelector;
+  const hasCodeField = codeField ? await page.locator(codeField).first().isVisible().catch(() => false) : false;
+  return { hasPassword: raw.hasPassword, hasChallenge: needsHuman(service, { ...raw, hasCodeField }), errorText: maskLoginText(raw.errorText) };
 }
 
 /**
@@ -157,15 +160,15 @@ async function autoLogin(service, cred, checkUrl) {
       const page = context.pages()[0] ?? (await context.newPage());
       await page.goto(spec.loginUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await submitCredential(page, spec, cred);
-      let signals = await pageSignals(page);
+      let signals = await pageSignals(page, service);
       let status = classifyLoginOutcome(service, { url: page.url(), ...signals });
       if (status === 'ok' && checkUrl) {
         // 確認先（KDP は Reports）で別途パスワードを求められたら、同じ資格情報で 1 回だけ送る
         await page.goto(checkUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
         await page.waitForTimeout(3000);
-        if ((await pageSignals(page)).hasPassword) {
+        if ((await pageSignals(page, service)).hasPassword) {
           await submitCredential(page, spec, cred);
-          signals = await pageSignals(page);
+          signals = await pageSignals(page, service);
           status = classifyLoginOutcome(service, { url: page.url(), ...signals });
         }
       }
@@ -211,6 +214,8 @@ async function refresh(service) {
     if (!cred) {
       return { ...result, status: 'no_credential', reason: `資格情報ストアに ${keychainServiceNames(service).join(' / ')} が無い` };
     }
+    const rejected = rejectedUserReason(service, cred.user);
+    if (rejected) return { ...result, status: 'no_credential', reason: `${cred.source}: ${rejected}` };
     const checkUrl = service === 'kdp' ? loadAuthRegistry({ cwd: REPO_ROOT }).services.kdp.checkUrl : null;
     const login = await autoLogin(service, cred, checkUrl).catch((e) => ({ status: 'error', reason: String(e.message).slice(0, 160) }));
     result.loggedInWith = cred.source;

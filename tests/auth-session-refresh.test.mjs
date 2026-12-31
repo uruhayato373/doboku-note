@@ -8,7 +8,9 @@ import {
   detectChallenge,
   keychainServiceNames,
   maskLoginText,
+  needsHuman,
   parseKeychainAccount,
+  rejectedUserReason,
   sharedStatePath,
   submitLoginForm,
 } from '../scripts/lib/auth-session-refresh.mjs';
@@ -41,6 +43,35 @@ test('キーチェーン属性からアカウント名だけを取り出す', ()
   assert.equal(parseKeychainAccount('keychain: "x"\n    "acct"<blob>="user@example.com"\n    "svce"<blob>="s"'), 'user@example.com');
   assert.equal(parseKeychainAccount('no account'), null);
   assert.equal(parseKeychainAccount(undefined), null);
+});
+
+test('A8: 切り替え前の ID は送らず、切り替えの案内と戻りの途中を「入れた」と数えない（2026-12-08 のログイン方法の変更）', () => {
+  assert.match(rejectedUserReason('a8', 'a00000000000'), /メールアドレスではない/);
+  assert.equal(rejectedUserReason('a8', 'user@example.com'), null);
+  assert.equal(rejectedUserReason('moshimo', 'someone'), null);
+  for (const url of ['https://media-console.a8.net/sso-migration', 'https://media-console.a8.net/sso/callback?code=x', 'https://auth.a8.net/realms/a8/login-actions/authenticate']) {
+    assert.equal(classifyLoginOutcome('a8', { url, hasPassword: false, hasChallenge: false }), 'login_failed', url);
+  }
+});
+
+test('A8: ログイン画面に常にある「確認コード」の文言を、確認コード待ちと取り違えない', () => {
+  const text = 'このデバイスを30日間信頼する 確認コードの入力を省略できます';
+  assert.equal(needsHuman('a8', { text, hasPassword: true }), false);
+  assert.equal(needsHuman('a8', { text: '確認コードを入力してください', hasPassword: false }), true);
+  assert.equal(needsHuman('a8', { hasPassword: false, hasCodeField: true }), true);
+  assert.equal(needsHuman('coconala', { text: '認証コード', hasPassword: true }), true);
+});
+
+test('A8: 新しいログイン欄に 1 回だけ入れて送る', async () => {
+  const calls = [];
+  const page = {
+    locator: (sel) => ({ first: () => ({ isVisible: async () => true, click: async () => { calls.push(['click', sel]); }, fill: async (v) => { calls.push(['fill', sel, v]); } }) }),
+    waitForLoadState: async () => {},
+    waitForTimeout: async () => {},
+  };
+  await submitLoginForm(page, AUTO_LOGIN.a8, { user: 'user@example.com', password: 'fixture' });
+  assert.deepEqual(calls.filter(([k]) => k === 'fill'), [['fill', '#kc-form-login input[name=username]', 'user@example.com'], ['fill', '#kc-form-login input[name=password]', 'fixture']]);
+  assert.equal(calls.filter(([k, s]) => k === 'click' && s === '#kc-login').length, 1);
 });
 
 test('ログイン後の画面を ok / human_required / login_failed に分ける', () => {
