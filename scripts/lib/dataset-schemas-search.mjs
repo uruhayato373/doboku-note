@@ -541,17 +541,6 @@ const uiLastRun = (channel, extra, title) =>
     })
     .meta({ title });
 
-/** GA4 の画面取得の実行マーカー（一次経路は Data API で、画面は照合用のバックアップ） */
-export const Ga4UiLastRun = uiLastRun(
-  'ga4-ui',
-  {
-    propertyId: z.string().regex(/^\d+$/).optional().describe('GA4 プロパティ id'),
-    window: z.looseObject({ startDate: jstDate('開始日'), endDate: jstDate('終了日'), timezone: z.string() }).optional().describe('取得した期間'),
-    apiPreferred: z.boolean().optional().describe('Data API が一次経路か'),
-  },
-  'GA4 画面取得の実行マーカー',
-);
-
 /** GSC の画面取得の実行マーカー（check-gsc-ui-due が読む） */
 export const GscUiLastRun = uiLastRun('gsc-ui', { property: z.string().min(1).describe('GSC のプロパティ') }, 'GSC 画面取得の実行マーカー');
 

@@ -464,7 +464,6 @@
     "fix-bold-rendering": "node scripts/maint/fix-bold-rendering.mjs",
     "ga4-admin:apply": "node scripts/search/ga4-admin-setup.mjs --commit",
     "ga4-admin:check": "node scripts/search/ga4-admin-setup.mjs",
-    "ga4-ui:fetch": "node scripts/search/fetch-ga4-ui-csv.mjs",
     "gen-kdp-memo": "node scripts/build/gen-kdp-memo.mjs",
     "gen-pdf-specs-civil-keiken": "node scripts/build/gen-pdf-specs-civil-keiken.mjs",
     "generate-anki-pdf": "node scripts/build/generate-anki-pdf.mjs",

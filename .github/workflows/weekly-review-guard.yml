@@ -59,7 +59,7 @@ jobs:
             echo '```'
             node scripts/checks/check-experiment-due.mjs || true
             echo '```'
-            echo '### GSC/GA4 UI 取得の期限と完全性（check-gsc-ui-due）'
+            echo '### GSC UI 取得の期限と完全性（check-gsc-ui-due）'
             echo '```'
             node scripts/checks/check-gsc-ui-due.mjs || true
             echo '```'

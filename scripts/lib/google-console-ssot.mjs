@@ -1,5 +1,5 @@
 /**
- * google-console-ssot.mjs — GSC/GA4 UI CSV から得た情報の **追跡される SSOT**
+ * google-console-ssot.mjs — GSC UI CSV から得た情報の **追跡される SSOT**
  * ---------------------------------------------------------------------------
  * なぜ必要か（2026-07-30 新設）: これまで正規化結果は run ディレクトリ配下
  * （当時の GSC 画面取得フォルダの `<runId>/normalized/`）にだけ書かれ、そこは gitignore だった。
@@ -7,7 +7,7 @@
  * 消え**、`report-search-growth` も「前回比」を出せず、別マシンでは診断そのものが再現できなかった。
  * 実際 2026-07-23 の run（1,952 行）は run ディレクトリごと消えて last-run.json だけが残っていた。
  *
- * そこで「CSV から得た情報」を追跡される SSOT として commit する（<取得元> は gsc-ui → gsc、ga4-ui → ga4）:
+ * そこで「CSV から得た情報」を追跡される SSOT として commit する（<取得元> は gsc-ui → gsc）:
  *
  *   data/<取得元>/
  *     ui-last-run.json                  # 取得マーカー（完全性つき）
@@ -29,7 +29,7 @@ import { toComparisonKey } from "./url-normalization.mjs";
 // 既定は追跡される記録のルート（data）。テスト時のみ差し替える（本番パスを汚さずに配線を検証するため）。
 const ROOT_DIR = process.env.GOOGLE_CONSOLE_SSOT_ROOT || "data";
 
-/** チャネル（gsc-ui・ga4-ui）→ 取得元のフォルダ（data/gsc・data/ga4） */
+/** チャネル（gsc-ui）→ 取得元のフォルダ（data/gsc） */
 export function ssotDir(channel) {
   return join(ROOT_DIR, channel.replace(/-ui$/, ""));
 }

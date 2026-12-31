@@ -795,7 +795,7 @@ guard は「先週分のファイルが今あるか」だけを見ていたた�
 
 `check-gsc-ui-due` が「OK: 前回 2026-07-23（2日前）」と緑を返していた。実際のマーカーは
 `downloadedUnits 7 / totalUnits 10` で **3 ユニット分が取れていない**のに `status: "ok"` と記録されていた。
-さらに GA4 UI 経路（`ga4-ui:fetch`）は **一度も走っていない**のに、それを surface する仕組みが無かった
+さらに GA4 UI 経路（2026-12-31 に廃止）は **一度も走っていない**のに、それを surface する仕組みが無かった
 （`data/metrics/ga4-ui/` が存在しないだけ＝誰も気づけない）。
 
 同時に判明した実害:
@@ -839,8 +839,8 @@ guard は「先週分のファイルが今あるか」だけを見ていたた�
 | 対策 | 実体 |
 |---|---|
 | 完全性判定の単一実装 | `scripts/lib/google-console-units.mjs`（`judgeRun` / `buildMarker` / `exitCodeFor`） |
-| 取得の status を完全性で決定 | `fetch-gsc-ui-csv.mjs` / `fetch-ga4-ui-csv.mjs`（`bail()` で中断時もマーカーを complete:false で記録） |
-| due 判定に完全性を導入 | `check-gsc-ui-due.mjs`（gsc-ui 必須 / ga4-ui 任意の 2 チャネル） |
+| 取得の status を完全性で決定 | `fetch-gsc-ui-csv.mjs`（`bail()` で中断時もマーカーを complete:false で記録） |
+| due 判定に完全性を導入 | `check-gsc-ui-due.mjs`（GA4 の画面取得は 2026-12-31 に廃止・DN-0135） |
 | CSV 情報の追跡 SSOT | `scripts/lib/google-console-ssot.mjs` ＋ `normalize-google-console-csv.mjs` ＋ `.gitignore` の `!.../ssot/` 例外 |
 | SSOT 整合ゲート | `scripts/checks/check-google-ui-ssot.mjs`（検査ゼロ・runId 不整合・不完全 run を FAIL） |
 | レポートの再現性 | `report-search-growth.mjs` が SSOT を優先読込（`gscUiSource` を md に明記） |
@@ -1248,17 +1248,21 @@ lab が恒常的に悪い理由自体は本物だった。Playwright + `Performa
 
 `ga4-source`（5/17・japanOnly＋スパム除外済）で **bing 252 users > google 77（3.3x）** が残存。フィルタで 1,293→252 に激減済みだが、**日本語土木試験サイトで bing>google の逆転は本 incident の署名のまま**。ただし残 252 は 5.36 ページ/session・493 秒・engagement 65% と **human 的挙動**で、単純 bot 署名（1ページ・0秒・直帰100%）ではない＝**「疑わしいが未確定」**。教訓#1 のとおり source 単独では判定不能。**次の CI/CD GA4 取得で bing × device × landing × 新規/再訪 を交差**して確定する（会社PC はプロキシで外部 API 不可＝CI/CD 供給待ち）。
 
-**運用ルール（2026-07-01 確定）**: **GSC を Google 人間検索の真実源（下限）として扱う**。GA4-google（77/2週）≒ GSC(~5クリック/日×14) で両者は一致しており、GSC は汚染されない。GA4 の「organic 84%・低アクセスではない」は **bing 水増し込み**として割り引く。
+**運用ルール（2026-07-01 確定）**: **GSC を Google 人間検索の真実源（下限）として扱う**。GA4-google（77/2週）≒ GSC(~5クリック/日×14) で両者は一致しており、GSC は汚染されない。GA4 の「organic 84%・低アクセスではない」は **bing 水増し込み**として割り引く（割り引きは 2026-12-31 の判定で終了）。
 
 ### 2026-09-05 フォローアップ（自動監査ではbot判定せず）
 
-最新14日（2026-08-21〜09-03）のbot監査でbingは2,683 users、googleは82 users。ただしbingは日本比率99.4%、engagement 71.3%で、実装済みのbot署名には該当せず`flagged:false`だった。したがって、件数の逆転だけでbotとして除外しない。Bing Webmasterとの突合と、device・landing・新規/再訪の実査ができるまで「疑わしいが未確定」を維持する。残務はDN-0135へ集約した。
+最新14日（2026-08-21〜09-03）のbot監査でbingは2,683 users、googleは82 users。ただしbingは日本比率99.4%、engagement 71.3%で、実装済みのbot署名には該当せず`flagged:false`だった。したがって、件数の逆転だけでbotとして除外しない。Bing Webmasterとの突合と、device・landing・新規/再訪の実査ができるまで「疑わしいが未確定」を維持する（この扱いは 2026-12-31 の判定で終えた）。
 
 ### 2026-12-06 フォローアップ（Bing Webmaster との突合は 0.7 倍・クリック率は Bing の記録で読む）
 
 W48（2026-11-23〜29）の成長ダイジェストで、GA4 の bing 自然検索 3,168 セッションに対し Bing Webmaster のクリックは 4,564（0.7 倍）。GA4 の方が少ないので、bing のセッションが bot で水増しされているという読みはこの週の数字では支持されない（`bingSessionsPerClickMax` の 3 倍も超えていない）。Bing の改善は Bing Webmaster の記録（`data/bing/snapshots`）で読む。
 
 読むときの罠: Bing Webmaster の検索語別・ページ別は**週ごとにクリックの多い上位 100 行だけ**を返す。行の無い週は 0 ではなく欠測で、クリック 0 のページは記録に出ない。検索語別の合計は日次合計のクリックの 1〜3 割、ページ別は 6〜8 割しかない。`report-search-opportunities` の `[Bing]` と実験の `bing.ctr` は、見た行数と週の数を一緒に出す。
+
+### 2026-12-31 判定（bing 流入は水増しとみなさない・DN-0135）
+
+成長ダイジェストの `bingReconciliation`（GA4 の bing 自然検索セッション ÷ Bing Webmaster のクリック）は、W47〜W51 で 1.3・0.7・1.3・1.0・1.1 倍。注意とみなす 3 倍（`config/growth-cycle.json` の `bingSessionsPerClickMax`）を 5 週とも下回り、engagement も 74〜80% だった。GA4 の bing の件数は、bot の水増しとして割り引かずに読む（2026-07-01 の「bing 水増し込みとして割り引く」はここで終える）。3 倍を超えた週は計測の機会として出るので、そのときに調べ直す。端末・landing・新規/再訪別の突合は行っていない（運営者の決定）。
 
 ## 2026-04-25: Cloudflare Bot 保護で外部 RSS/Atom Validator が 403
 

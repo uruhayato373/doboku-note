@@ -259,8 +259,6 @@ export const WRITERS = {
   'x.reply-log': ['script:x-reply-log'],
   'instagram.insights': ['script:fetch-ig-insights'],
   'ga4.admin-history': { writer: ['script:ga4-admin:check', 'script:ga4-admin:apply'], note: '同じスクリプトの点検（check）と反映（apply）がどちらも 1 行足す' },
-  'ga4.ui-last-run': ['script:ga4-ui:fetch'],
-  'ga4.ui-raw': ['script:ga4-ui:fetch'],
   'gsc.url-inspection-single': ['script:inspect-url'],
   'gsc.ui-last-run': ['script:gsc-ui:fetch', 'automation:weekly-review'],
   'gsc.ui-history': ['script:google-console:normalize', 'automation:weekly-review'],

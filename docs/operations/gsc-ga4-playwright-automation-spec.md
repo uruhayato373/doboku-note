@@ -1,6 +1,6 @@
 ---
 title: GSC・GA4 Playwright 自動取得システム実装指示書
-description: Claude CodeでGSC/GA4のブラウザCSV取得、API取得、正規化、診断、サブエージェント連携を実装するための仕様と実行プロンプト。
+description: Claude CodeでGSCのブラウザCSV取得、GSC/GA4のAPI取得、正規化、診断、サブエージェント連携を実装するための仕様と実行プロンプト。
 ---
 
 # GSC・GA4 Playwright 自動取得システム実装指示書
@@ -11,7 +11,7 @@ Claude Codeに、次の処理を安全かつ再実行可能な形で実装させ
 
 1. ログイン済みChromeプロファイルでGoogle Search Consoleを開く。
 2. Page indexingの理由別詳細画面からCSVをダウンロードする。
-3. GA4のランディングページ等も必要に応じてCSV取得する。
+3. GA4の数値はData APIだけで取る（画面からのCSV取得は2026-12-31に廃止）。
 4. CSVを共通JSONへ正規化する。
 5. 既存GSC API、GA4 Data API、URL Inspection、sitemap、redirect、生成HTMLと突合する。
 6. URLごとに「修正・統合候補・監視・正常除外」を分類する。
@@ -48,12 +48,10 @@ Claude Codeに、次の処理を安全かつ再実行可能な形で実装させ
 │               └── recovery.md
 └── state/
     └── metrics/
-        ├── gsc-ui/
-        └── ga4-ui/
+        └── gsc-ui/
 scripts/
 ├── google-console-login.mjs
 ├── fetch-gsc-ui-csv.mjs
-├── fetch-ga4-ui-csv.mjs
 ├── normalize-google-console-csv.mjs
 └── report-search-growth.mjs
 ```
@@ -64,7 +62,6 @@ scripts/
 .local/playwright-google-profile/       # 認証済みプロファイル・gitignore
 .local/playwright-google-debug/         # 失敗時スクリーンショット・HTML
 data/gsc/ui/<run-id>/  # raw CSV + manifest + normalized JSON
-data/ga4/ui/<run-id>/  # raw CSV + manifest + normalized JSON
 .claude/state/improvements/search-growth-latest.md
 ```
 
@@ -166,21 +163,9 @@ const exportButton = page
 
 候補が複数なら、画面上部のtoolbar内へ絞る。0件または複数件のままならクリックせずdebug dumpして停止する。
 
-### 5.3 GA4 CSV取得
+### 5.3 GA4
 
-GA4はData APIを主経路とし、UI CSVは次に限定する。
-
-- APIで再現できない探索レポート
-- UI設定検証
-- 管理画面上の数値との照合
-
-最低限の取得対象:
-
-- Reports > Acquisition > Traffic acquisition
-- Reports > Engagement > Landing page
-- Reports > Engagement > Events
-
-すべて既存期間と比較できる28日窓を使用し、Asia/Tokyo基準の日付をmanifestへ記録する。UIの言語差に備えて日本語・英語ラベルを持つ。
+画面からのCSV取得は行わない。Data API（`npm run fetch-ga4-data`）で取る。
 
 ### 5.4 UI変更時の復旧情報
 
@@ -317,7 +302,7 @@ URLごとの出力:
 ```yaml
 ---
 name: google-search-growth
-description: GSC/GA4のPlaywright CSV取得、APIデータ突合、index coverage・検索performance・技術SEOの統合診断を実行する。
+description: GSCのPlaywright CSV取得、GSC/GA4のAPIデータ突合、index coverage・検索performance・技術SEOの統合診断を実行する。
 user-invocable: true
 disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Bash, Task
@@ -343,7 +328,6 @@ allowed-tools: Read, Glob, Grep, Bash, Task
 {
   "google-console:login": "node scripts/search/google-console-login.mjs",
   "gsc-ui:fetch": "node scripts/search/fetch-gsc-ui-csv.mjs",
-  "ga4-ui:fetch": "node scripts/search/fetch-ga4-ui-csv.mjs",
   "google-console:normalize": "node scripts/search/normalize-google-console-csv.mjs",
   "search-growth:report": "node scripts/reports/report-search-growth.mjs",
   "search-growth:audit": "node scripts/search/run-search-growth-audit.mjs",
@@ -387,7 +371,7 @@ allowed-tools: Read, Glob, Grep, Bash, Task
 | `suspiciousScopes` | ある面で `okUnits === 0` かつ `zeroUnits > 0`＝UI 変更で理由行を取り違えている疑い |
 | status | `ok`（失敗ゼロかつ取得あり）/ `partial` / `empty` / `error` / `no-units` / 致命状態 |
 
-マーカー（`{gsc-ui,ga4-ui}/last-run.json`・schemaVersion 3）は **`lastAttempt`（毎回更新）と
+マーカー（`data/gsc/ui-last-run.json`・schemaVersion 3）は **`lastAttempt`（毎回更新）と
 `lastComplete`（完全な run のみ更新）を分けて持つ**。失敗 run が直前の成功記録を消さないため。
 `legacy` には旧スキーマの記録を畳み込んで残す。
 
@@ -403,7 +387,7 @@ data/gsc/
   <runId>/               # gitignore（raw CSV / ZIP / manifest / normalized）
 ```
 
-`.gitignore` は `data/{gsc,ga4}/ui/` を無視しつつ `!.../ssot/` で例外化する。
+`.gitignore` は `data/gsc/ui/` を無視しつつ `!.../ssot/` で例外化する。
 `report-search-growth.mjs` は **SSOT を優先**して読み（`gscUiSource: "ssot"`）、無ければ run ローカルへ
 フォールバックする。整合は `scripts/checks/check-google-ui-ssot.mjs` が検査する。
 
@@ -484,7 +468,7 @@ desired の 2 件（`event_label`・`cta_placement`）は**いずれも登録済
 以下をClaude CodeのPlan Modeでそのまま渡す。
 
 ```text
-このリポジトリに、GSC・GA4のPlaywright CSV取得と既存APIデータを統合する
+このリポジトリに、GSCのPlaywright CSV取得と既存のGSC/GA4 APIデータを統合する
 「Google Search Growth Automation」を実装してください。
 
 最初に必ず次を全文で読んでください。
@@ -511,7 +495,6 @@ desired の 2 件（`event_label`・`cta_placement`）は**いずれも登録済
 実装対象:
 - scripts/search/google-console-login.mjs
 - scripts/search/fetch-gsc-ui-csv.mjs
-- scripts/search/fetch-ga4-ui-csv.mjs
 - scripts/search/normalize-google-console-csv.mjs
 - scripts/reports/report-search-growth.mjs
 - config/google-console-automation.json

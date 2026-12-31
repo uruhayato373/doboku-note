@@ -52,7 +52,7 @@ test('isAllowed: 文字列の理由は全ての検出の型を、{ kinds, reason
 });
 
 test('allowlist: 全件に理由があり、検出の型は既知で、実在するファイルだけ（古い登録を残さない）', () => {
-  assert.ok(ALLOW.size >= 10);
+  assert.ok(ALLOW.size >= 9);
   for (const [file, entry] of ALLOW) {
     const reason = typeof entry === 'string' ? entry : entry.reason;
     assert.ok(reason && reason.length >= 10, `${file}: 理由が要る`);

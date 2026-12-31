@@ -26795,6 +26795,44 @@
       "changes": {
         "時期": "2026-11..2027-01"
       }
+    },
+    {
+      "id": "DN-0135",
+      "at": "2026-12-31",
+      "task": "GA4 の画面からの書き出し（バックアップ経路）を成立させ、bing 流入を Bing Webmaster と突き合わせる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-25",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "resumed",
+      "note": "運営者の決定（2026-12-31）: 画面からの書き出しをやめて閉じる。ログインは不要になった",
+      "verification": null,
+      "commit": "310e89ee84d7",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-0135",
+      "at": "2026-12-31",
+      "task": "GA4 の画面からの書き出し（バックアップ経路）を成立させ、bing 流入を Bing Webmaster と突き合わせる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-08-25",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "運営者の決定（2026-12-31）: 画面からの書き出しは廃止し、bing 流入は水増しとみなさないと判定して閉じる",
+      "verification": "check-datasets・check-command-guidance・関係テスト443件が合格。判定は計測基盤強化ロードマップに記録",
+      "commit": "310e89ee84d7",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "doc",
+        "ref": "docs/operations/計測基盤強化ロードマップ.md"
+      },
+      "plan": null
     }
   ]
 }

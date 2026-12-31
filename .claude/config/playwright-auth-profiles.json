@@ -186,8 +186,7 @@
       "interactiveLoginRequired": true,
       "notes": "共通 DOBOKU_AUTH_ROOT を使用。旧 DOBOKU_PROFILE_ROOT（repository root の意味）は Phase 05 完了まで config の legacy path と組み合わせる明示 fallback のみ。Google は datacenter IP からのセッションを全面失効させた（2026-09-21）ため、画面 CSV の取得は運営者の Mac だけで行う。検索の数値と URL 検査は公式 API で CI 取得済み（DN-0318）。",
       "collectors": [
-        "scripts/search/fetch-gsc-ui-csv.mjs",
-        "scripts/search/fetch-ga4-ui-csv.mjs"
+        "scripts/search/fetch-gsc-ui-csv.mjs"
       ],
       "writers": [],
       "session": {

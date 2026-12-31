@@ -3,9 +3,8 @@
  * check-gsc-ui-due.mjs
  * ---------------------------------------------------------------------------
  * Google コンソール UI 取得（Playwright・ローカル専用）の月次サイクルが期限切れかを機械判定する surfacer。
- * 対象は 2 チャネル:
+ * 対象:
  *   - gsc-ui  … GSC「ページのインデックス登録」理由別 CSV（必須・既定 30 日）
- *   - ga4-ui  … GA4 標準レポート CSV（**任意**＝一次経路は Data API。年齢では DUE にしない）
  *
  * なぜ surfacer か: 本取得は Playwright + Google ログイン必須の **ローカル専用・人間 in the loop**
  * ＝CI cron 化できない（`.claude/knowledge/reference/gsc-management.md` の CI 例外）。よって「自動で回る」のでは
@@ -41,17 +40,7 @@ const CHANNELS = [
     key: "gsc-ui",
     label: "GSC UI 取得",
     marker: datasetPath("gsc.ui-last-run"),
-    // 年齢でも DUE にする（月次の本体）
-    ageDriven: true,
     command: "npm run search-growth:audit",
-  },
-  {
-    key: "ga4-ui",
-    label: "GA4 UI 取得",
-    marker: datasetPath("ga4.ui-last-run"),
-    // 一次経路は Data API なので「古い」だけでは DUE にしない。未実施/不完全のときだけ surface する。
-    ageDriven: false,
-    command: "npm run ga4-ui:fetch",
   },
 ];
 
@@ -136,7 +125,7 @@ function evaluate(ch) {
 
   const never = attempt == null;
   const neverComplete = complete == null;
-  const stale = ch.ageDriven && (daysSinceComplete == null || daysSinceComplete >= THRESHOLD);
+  const stale = daysSinceComplete == null || daysSinceComplete >= THRESHOLD;
   const lastFailed = attempt != null && attempt.complete !== true;
   const due = never || neverComplete || stale || lastFailed;
 
@@ -158,7 +147,6 @@ function evaluate(ch) {
   return {
     channel: ch.key,
     label: ch.label,
-    ageDriven: ch.ageDriven,
     due,
     reasons,
     // 最後の実行
@@ -215,9 +203,7 @@ if (WANT_JSON) {
       for (const f of c.failedDetail ?? []) console.log(`  [failed] ${f.unit} status=${f.status} ${f.error ?? ""}`);
     } else {
       console.log(
-        `[${c.label}] OK: 最後の完全取得 ${c.collectedAt}（${c.daysSince}日前${
-          c.ageDriven ? `・次回まで${Math.max(0, THRESHOLD - (c.daysSince ?? 0))}日` : "・年齢では DUE にしない"
-        }）— ${counts}`,
+        `[${c.label}] OK: 最後の完全取得 ${c.collectedAt}（${c.daysSince}日前・次回まで${Math.max(0, THRESHOLD - (c.daysSince ?? 0))}日）— ${counts}`,
       );
     }
   }
