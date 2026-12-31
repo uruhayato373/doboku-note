@@ -1,10 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { setAsideStalePdfs, staleProblem, vaultPdfs } from '../scripts/lib/note-pdf-freshness.mjs';
+import { resolveLocalFiles } from '../scripts/lib/note-attach.mjs';
+import { pickRegisteredCopy, setAsideStalePdfs, staleProblem, vaultPdfs } from '../scripts/lib/note-pdf-freshness.mjs';
 import { vaultPdfMissing } from '../scripts/lib/note-sync-plan.mjs';
 
 const hash = (s) => createHash('sha256').update(s).digest('hex');
@@ -53,4 +54,23 @@ test('同じ dir に別の記事の PDF が残っていても、よけた PDF �
   assert.equal(vaultPdfMissing(root, 'content/note/試験/R08', ALL), true);
   put(A, 'A新');
   assert.equal(vaultPdfMissing(root, 'content/note/試験/R08', ALL), false);
+});
+
+test('直下の旧版と pdf/ の新版が両方そろっても、控えで確かめた新版だけを貼る。確かめられなければ止める', (t) => {
+  const old = 'content/note/試験/R06/答案II2.pdf', cur = 'content/note/試験/R06/pdf/答案II2.pdf';
+  const at = (o, c) => ({ [old]: { sha256: hash('旧'), syncedAt: o }, [cur]: { sha256: hash('新'), syncedAt: c } });
+  const { root, put } = fixture(t, at('2026-09-05T00:00:00Z', '2026-12-26T00:00:00Z'));
+  const dir = join(root, 'content/note/試験/R06');
+  const resolve = (pickDuplicate) => resolveLocalFiles(['答案II2.pdf'], dir, { existsSync, readdirSync, join, pickDuplicate });
+  const pick = (files) => pickRegisteredCopy(files, dir, root);
+  put(old, '旧'); put(cur, '新');
+  assert.deepEqual(resolve(pick).resolved.map((r) => r.abs), [join(root, cur)]);
+  assert.deepEqual(resolve().missing, ['答案II2.pdf'], '照合の手段を渡さなければ今までどおり止まる');
+  put(cur, '書きかけ');
+  assert.deepEqual(resolve(pick).missing, ['答案II2.pdf'], 'pdf/ の中身が控えと違う');
+  put(cur, '新'); put(old, '別物');
+  assert.deepEqual(resolve(pick).missing, ['答案II2.pdf'], '直下の中身が控えと違う');
+  put(old, '旧');
+  put('.claude/state/assets/drive-manifest.json', JSON.stringify({ entries: at('2026-12-27T00:00:00Z', '2026-12-26T00:00:00Z') }));
+  assert.deepEqual(resolve(pick).missing, ['答案II2.pdf'], '直下のほうが後に登録されている');
 });
