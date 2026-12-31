@@ -26428,6 +26428,52 @@
       "note": "2026-12-31 運営者の承認で doboku-note.com の使っていない NS 6件（email・k8s・ns2 の各 dns1.onamae.com と dns2.onamae.com・TTL 自動）を削除した。2026-03-19（UTC）の登録時の取り込みの残り。残り18件は変わらず、サイト・画像・メールの記録は有効。戻すときは同じ内容で作り直す",
       "verification": null,
       "commit": "ec21bea7e7aa"
+    },
+    {
+      "id": "DN-0220",
+      "at": "2026-12-31",
+      "task": "図解整備を公開・配信し資格別KPIの初回実測を閉じる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-13",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 X の画面で確認。側圧の訂正は 11/28 07:40 に予約どおり公開済み（投稿 2126445965393777076・元の 9/3 の投稿を引用）。図解の投稿の再開も 2026-12-27 に運営者が決定済み（1日2本）で、図解は 2027-01-23 からの日程に入っている。運営者の判断は残っていない",
+      "verification": null,
+      "commit": "85365db34ef0"
+    },
+    {
+      "id": "DN-0220",
+      "at": "2026-12-31",
+      "task": "図解整備を公開・配信し資格別KPIの初回実測を閉じる",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-09-13",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "訂正の公開と再開の決定を確認し、残りは公開後の実測だけ",
+      "verification": null,
+      "commit": "85365db34ef0",
+      "changes": {
+        "待ち": "観測",
+        "再開": "図解の X の投稿が 2027-01-23 から始まり、最初の投稿の7日後の実測を読めるとき（確認 2027-02-01）"
+      }
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-31",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 11/21〜11/30 に予約した27本は、X の画面の検索で全部の公開を確認した（投稿時刻が予約と一致）。台帳は scheduled のまま。取得が通ったあと reconcile-x で直す。取得は直近200件なので、11月分まで届かないときは期間を指定して読む",
+      "verification": null,
+      "commit": "85365db34ef0"
     }
   ]
 }
