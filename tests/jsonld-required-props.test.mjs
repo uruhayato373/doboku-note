@@ -150,6 +150,7 @@ function pageHtml(jsonLdObjects) {
 <meta name="description" content="check-seo-build の JSON-LD 必須キー検査を確かめるためのテスト用ページの説明文です。">
 <link rel="canonical" href="https://doboku-note.com"/>
 <meta property="og:url" content="https://doboku-note.com"/>
+<meta property="og:image" content="https://doboku-note.com/images/og-default.png"/>
 ${ld}
 </head><body><main><h1>テスト記事</h1>
 <p>${'土木施工管理技士と技術士の試験対策に関する本文。'.repeat(12)}</p>

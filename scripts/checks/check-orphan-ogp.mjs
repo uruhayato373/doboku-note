@@ -38,6 +38,7 @@ import path from 'node:path';
 import { REPO_ROOT as root, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
 import { loadManifest } from '../lib/asset-storage.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
+import { datasetPath } from '../lib/datasets.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 
 const POSTS_DIR = SITE_CONTENT_ROOT;
@@ -132,6 +133,10 @@ const resolvedOgpDirs = new Set(
 
 // シグナル3: 章記事（manifest 駆動・MDX を持たない）が指す OGP ディレクトリ。
 const standardsChapterDirs = standardsChapterOgpDirs();
+
+// シグナル4: 入口ページ（config/ogp/settings.json の hubs）の OGP。
+const { hubs } = JSON.parse(fs.readFileSync(path.join(root, datasetPath('config.ogp-settings')), 'utf8'));
+for (const hub of hubs.pages) standardsChapterDirs.add(path.join(POSTS_DIR, 'hubs', hub.id));
 
 const ogpFiles = findOgp(POSTS_DIR);
 const orphans = ogpFiles.filter((f) => {

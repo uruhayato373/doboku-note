@@ -186,8 +186,7 @@
       "interactiveLoginRequired": true,
       "notes": "共通 DOBOKU_AUTH_ROOT を使用。旧 DOBOKU_PROFILE_ROOT（repository root の意味）は Phase 05 完了まで config の legacy path と組み合わせる明示 fallback のみ。Google は datacenter IP からのセッションを全面失効させた（2026-09-21）ため、画面 CSV の取得は運営者の Mac だけで行う。検索の数値と URL 検査は公式 API で CI 取得済み（DN-0318）。",
       "collectors": [
-        "scripts/search/fetch-gsc-ui-csv.mjs",
-        "scripts/search/fetch-ga4-ui-csv.mjs"
+        "scripts/search/fetch-gsc-ui-csv.mjs"
       ],
       "writers": [],
       "session": {
@@ -245,7 +244,7 @@
           "windows",
           "mac"
         ],
-        "policyNote": "stats47 と同じ口座。手元は stats47 の state を先に取り込み、無ければ自分の項目、それも無ければ stats47 の項目でログインする"
+        "policyNote": "共用口座。Mac に Stats47 がある場合はそちらで入り直し、土木ノートで口座を照合する"
       }
     },
     "moshimo": {
@@ -279,7 +278,7 @@
           "windows",
           "mac"
         ],
-        "policyNote": "stats47 と同じ口座（A8 と同じ扱い）。state が切れていれば土曜の Mac 収集（auth 段）が資格情報ストアの ID/PW で 1 回だけ入り直す"
+        "policyNote": "A8 と同様に Stats47 に入り直しを集約。本人確認が必要な場合は停止する"
       }
     }
   },

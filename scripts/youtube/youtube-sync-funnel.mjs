@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /** Sync approved metadata repairs with exact before/after hashes and live state checks. */
-// node scripts/youtube/youtube-sync-funnel.mjs --plan <content/sns/youtube/metadata-plans/計画.json> — 既存動画の概要欄同期のdry-run。--commit は変更版の最終承認（運営者か、description-reorder は方針）を記録した後、youtube-single-publish.yml の mode=sync-funnel から実行。旧/新SHA・公開範囲・動画IDを照合し、API更新後に読み戻す
+// node scripts/youtube/youtube-sync-funnel.mjs --plan <content/sns/youtube/metadata-plans/計画.json> — 既存動画の概要欄同期のdry-run。--commit は変更版の最終承認（運営者か、description-reorder は方針）を記録した後、youtube-single-publish.yml の mode=sync-funnel から実行。旧/新SHA・公開範囲・動画IDを照合し、API更新後に読み戻す。wording（概要欄とタグの語の訂正）は、全件の今の文面を確かめてから1本目を書く
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -9,7 +9,7 @@ import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { approvalParts, loadRegistry, resolveCopy } from '../lib/content-registry.mjs';
 import { approvalState } from '../lib/media-review.mjs';
 import { readPolicy } from '../lib/video-publish-gate.mjs';
-import { METADATA_REPAIR_KIND, metadataRepairProblems } from '../lib/youtube-metadata-repair.mjs';
+import { METADATA_REPAIR_KIND, metadataRepairProblems, WORDING_KIND, wordingPlanProblems, wordingUpdate } from '../lib/youtube-metadata-repair.mjs';
 import { writableSnippet } from '../lib/youtube-migration.mjs';
 import { sleep } from '../lib/sleep.mjs';
 
@@ -33,6 +33,12 @@ const now = Date.now();
 const policy = readPolicy(REPO_ROOT);
 const targets = plan.items.map((item) => {
   const pub = publications.get(item.publicationId);
+  if (item.repairKind === WORDING_KIND) {
+    const copy = pub && resolveCopy(REPO_ROOT, pub.copy);
+    const problems = wordingPlanProblems({ item, pub, copy, now });
+    if (problems.length) throw new Error(`語の訂正の計画と合わない: ${item.publicationId}（${problems.join(' / ')}）`);
+    return { item, pub, copy, approval: approvalState(REPO_ROOT, pub, media) };
+  }
   const creditRepair = item.repairKind === 'voicevox-credit';
   const legacyFunnel = item.repairKind === 'legacy-funnel';
   const reorder = item.repairKind === METADATA_REPAIR_KIND;
@@ -59,7 +65,7 @@ const targets = plan.items.map((item) => {
 });
 function finalApprovalReady(item, approval) {
   return ['user', 'policy'].includes(approval.final.by) && approval.final.valid &&
-    (!['legacy-funnel', METADATA_REPAIR_KIND].includes(item.repairKind) || (!approval.final.grandfathered && approval.final.contentSha256 === approval.final.current));
+    (!['legacy-funnel', METADATA_REPAIR_KIND, WORDING_KIND].includes(item.repairKind) || (!approval.final.grandfathered && approval.final.contentSha256 === approval.final.current));
 }
 console.log(`[youtube-funnel] 既存動画 ${targets.length} 本 / ${args.includes('--commit') ? 'API更新' : 'dry-run'}`);
 for (const { item, approval } of targets) console.log(`  ${item.publicationId} 承認=${finalApprovalReady(item, approval) ? '有効' : '要更新'}`);
@@ -104,7 +110,22 @@ function checkStatus(video, item) {
     throw new Error(`予約状態が計画と違う: ${item.publicationId}`);
   }
 }
+const wording = targets.filter(({ item }) => item.repairKind === WORDING_KIND);
+for (const { item, copy } of wording) wordingUpdate({ item, copy, video: await readVideo(item.videoId) });
+if (wording.length) console.log(`[youtube-funnel] 今の文面の確認 ${wording.length} 本`);
+for (const { item, copy } of wording) {
+  const snippet = wordingUpdate({ item, copy, video: await readVideo(item.videoId) });
+  if (snippet) await youtube.videos.update({ part: 'snippet', requestBody: { id: item.videoId, snippet } }, { retry: false });
+  let matched = false;
+  for (let attempt = 0; attempt < 8 && !matched; attempt += 1) {
+    matched = wordingUpdate({ item, copy, video: await readVideo(item.videoId) }) === null;
+    if (!matched) await sleep(1500);
+  }
+  if (!matched) throw new Error(`更新後の読み戻しが一致しない: ${item.publicationId}`);
+  console.log(`  読み戻し一致 ${item.videoId} ${item.toSha256}`);
+}
 for (const { item, copy } of targets) {
+  if (item.repairKind === WORDING_KIND) continue;
   if (!item.repairKind && Date.parse(item.publishAt) <= Date.now() + 5 * 60_000) throw new Error(`公開直前になったため停止: ${item.publicationId}`);
   const before = await readVideo(item.videoId);
   checkStatus(before, item);

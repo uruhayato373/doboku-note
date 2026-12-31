@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "_note": "OGP（とサイト・note カバー共通のテンプレート）の設定。rules＝テンプレートの自動選定、templates＝テンプレートの定義、text＝タイトルの改行と字の大きさ。読み手は ogp-create.mjs・check-ogp-title-fit.mjs。",
+  "_note": "OGP（とサイト・note カバー共通のテンプレート）の設定。rules＝テンプレートの自動選定、templates＝テンプレートの定義、text＝タイトルの改行と字の大きさ、sharedPhotos＝写真の無いページに敷く共通写真、hubs＝入口ページの OGP。読み手は ogp-create.mjs・check-ogp-title-fit.mjs。",
   "rules": {
     "version": 3,
-    "description": "OGP テンプレートの自動選定ルール。2026-11-13 から既定は photo-scrim（ページ別の写真＋暗いグラデーション＋白文字）。写真がまだ無いページは ogp-create が mono-tag へ戻す。カテゴリ別出し分けが必要になったら rules 配列に上から順に評価するルールを追加する。",
+    "description": "OGP テンプレートの自動選定ルール。2026-11-13 から既定は photo-scrim（ページ別の写真＋暗いグラデーション＋白文字）。写真の無いページは sharedPhotos の共通写真を敷く。カテゴリ別出し分けが必要になったら rules 配列に上から順に評価するルールを追加する。",
     "default": "photo-scrim",
     "rules": []
   },
@@ -81,5 +81,550 @@
       "enabled": true,
       "_comment": "Layer 3 で budoux を使い semantic な日本語改行を行う。`npm i budoux` 済み（package.json で管理）。未インストール時は自動で Layer 4 (charCountFallback) にフォールバック。"
     }
+  },
+  "sharedPhotos": {
+    "description": "写真（site-photo.webp）を持たないページの OGP に敷く共通写真（DN-1576・2026-12-31 運営者の決定で全ページを photo-scrim にそろえる）。値は <資格>/<記事> で、その記事の審査済みの写真を借りる（新しく作らない）。並びの中のどれを使うかは記事のスラッグから決まる。byTag は上から順に、記事のタグ（章は章名と編名）に match のどれかが含まれる最初の組を使い、無ければ photos、資格が無ければ default。",
+    "default": [
+      "civil-construction-1/secondary-construction-plan-basics",
+      "rccm/guide-overview"
+    ],
+    "categories": {
+      "pe-comprehensive-management": {
+        "photos": [
+          "civil-construction-1/guide-vs-pe",
+          "civil-construction-1/secondary-construction-plan-basics",
+          "rccm/guide-overview"
+        ],
+        "byTag": [
+          {
+            "match": [
+              "経済性管理"
+            ],
+            "photos": [
+              "pe-construction/construction-planning-ronbun-keyword",
+              "civil-practice/budget-and-funding-sources",
+              "civil-construction-1/guide-four-management"
+            ]
+          },
+          {
+            "match": [
+              "人的資源管理"
+            ],
+            "photos": [
+              "civil-practice/construction-industry-structure",
+              "pe-construction/ninaite-kakuho-seisansei"
+            ]
+          },
+          {
+            "match": [
+              "情報管理"
+            ],
+            "photos": [
+              "civil-practice/bim-cim-site-practice",
+              "civil-practice/information-system-procurement",
+              "civil-practice/ai-document-verification"
+            ]
+          },
+          {
+            "match": [
+              "安全管理"
+            ],
+            "photos": [
+              "laws/labor-safety-act",
+              "civil-practice/checklist-shoring-buoyancy"
+            ]
+          },
+          {
+            "match": [
+              "社会環境管理"
+            ],
+            "photos": [
+              "civil-practice/environmental-impact-assessment-flow",
+              "civil-practice/nature-oriented-river-works",
+              "laws/environment-basic-act"
+            ]
+          }
+        ]
+      },
+      "civil-practice": {
+        "photos": [
+          "civil-construction-1/secondary-construction-plan-basics",
+          "civil-practice/explaining-to-residents-and-council",
+          "civil-practice/budget-and-funding-sources",
+          "civil-practice/construction-industry-structure"
+        ],
+        "byTag": [
+          {
+            "match": [
+              "砂防"
+            ],
+            "photos": [
+              "civil-practice/sediment-disaster-erosion-control",
+              "civil-practice/river-park-erosion-control"
+            ]
+          },
+          {
+            "match": [
+              "河川",
+              "河川構造物"
+            ],
+            "photos": [
+              "civil-practice/river-act-framework",
+              "pe-construction/r01-river-coast",
+              "pe-construction/bousai-genseigai-ronbun-keyword"
+            ]
+          },
+          {
+            "match": [
+              "橋梁"
+            ],
+            "photos": [
+              "civil-practice/river-crossing-structure-review",
+              "civil-practice/national-prefecture-municipal-roles"
+            ]
+          },
+          {
+            "match": [
+              "上下水道"
+            ],
+            "photos": [
+              "pe-water-supply/guide-overview",
+              "civil-practice/checklist-shoring-buoyancy"
+            ]
+          },
+          {
+            "match": [
+              "道路"
+            ],
+            "photos": [
+              "pe-construction/r01-road",
+              "civil-practice/land-readjustment-project",
+              "pe-construction/r01-urban-planning"
+            ]
+          },
+          {
+            "match": [
+              "測量"
+            ],
+            "photos": [
+              "surveyor/guide-overview",
+              "laws/city-planning-act"
+            ]
+          },
+          {
+            "match": [
+              "コンクリート"
+            ],
+            "photos": [
+              "civil-practice/construction-inspection-types",
+              "civil-practice/bim-cim-site-practice"
+            ]
+          },
+          {
+            "match": [
+              "土工"
+            ],
+            "photos": [
+              "pe-construction/r02-river-coast",
+              "civil-construction-1/guide-four-management"
+            ]
+          },
+          {
+            "match": [
+              "安全管理"
+            ],
+            "photos": [
+              "laws/labor-safety-act"
+            ]
+          }
+        ]
+      },
+      "pe-first-stage": {
+        "photos": [
+          "pe-first-stage/guide-basic-subject",
+          "pe-first-stage/h25-basic",
+          "pe-first-stage/guide-overview"
+        ]
+      },
+      "pe-construction": {
+        "photos": [
+          "pe-construction/construction-planning-ronbun-keyword"
+        ]
+      },
+      "civil-construction-1": {
+        "photos": [
+          "civil-construction-1/guide-vs-pe"
+        ]
+      },
+      "civil-construction-2": {
+        "photos": [
+          "civil-construction-1/guide-four-management"
+        ]
+      },
+      "building-construction": {
+        "photos": [
+          "building-construction/guide-1kyu-keiken-kijutsu",
+          "laws/construction-business-act"
+        ]
+      },
+      "pavement": {
+        "photos": [
+          "pavement/guide-overview",
+          "pavement/guide-sentaku-hinshutsu"
+        ]
+      },
+      "pipe-work": {
+        "photos": [
+          "pipe-work/guide-overview",
+          "pipe-work/guide-kotei-hyo"
+        ]
+      },
+      "surveyor": {
+        "photos": [
+          "surveyor/guide-overview",
+          "surveyor/gozen-r06"
+        ]
+      },
+      "concrete-diagnostician": {
+        "photos": [
+          "concrete-diagnostician/guide-overview"
+        ]
+      },
+      "laws": {
+        "photos": [
+          "laws/construction-business-act"
+        ]
+      },
+      "it-passport": {
+        "photos": [
+          "rccm/guide-study-plan",
+          "civil-construction-1/secondary-r07"
+        ]
+      },
+      "fundamental-information-engineer": {
+        "photos": [
+          "rccm/guide-study-plan",
+          "civil-construction-1/secondary-r07"
+        ]
+      },
+      "applied-information-engineer": {
+        "photos": [
+          "rccm/guide-study-plan",
+          "civil-construction-1/secondary-r07"
+        ]
+      },
+      "administrative-scrivener": {
+        "photos": [
+          "pe-first-stage/guide-r08-answers",
+          "civil-construction-1/secondary-r07"
+        ]
+      },
+      "standards-articles": {
+        "photos": [
+          "civil-construction-1/guide-four-management",
+          "civil-practice/construction-inspection-types",
+          "pe-construction/construction-planning-ronbun-keyword"
+        ],
+        "byTag": [
+          {
+            "match": [
+              "トンネル"
+            ],
+            "photos": [
+              "pe-construction/r02-tunnel"
+            ]
+          },
+          {
+            "match": [
+              "橋"
+            ],
+            "photos": [
+              "civil-practice/river-crossing-structure-review",
+              "pe-construction/construction-planning-ronbun-keyword"
+            ]
+          },
+          {
+            "match": [
+              "道路",
+              "アスファルト",
+              "区画線",
+              "保安施設"
+            ],
+            "photos": [
+              "pe-construction/r01-road",
+              "civil-practice/land-readjustment-project"
+            ]
+          },
+          {
+            "match": [
+              "砂防"
+            ],
+            "photos": [
+              "civil-practice/sediment-disaster-erosion-control"
+            ]
+          },
+          {
+            "match": [
+              "ダム"
+            ],
+            "photos": [
+              "pe-construction/power-civil-exam-themes"
+            ]
+          },
+          {
+            "match": [
+              "河川",
+              "仮締切",
+              "樋門"
+            ],
+            "photos": [
+              "pe-construction/r01-river-coast",
+              "pe-construction/r02-river-coast"
+            ]
+          },
+          {
+            "match": [
+              "安全",
+              "建築工事等編",
+              "土木工事編"
+            ],
+            "photos": [
+              "laws/labor-safety-act",
+              "civil-practice/checklist-shoring-buoyancy"
+            ]
+          },
+          {
+            "match": [
+              "材料",
+              "コンクリート",
+              "セメント"
+            ],
+            "photos": [
+              "civil-practice/construction-materials-overview",
+              "civil-practice/construction-inspection-types"
+            ]
+          },
+          {
+            "match": [
+              "書類"
+            ],
+            "photos": [
+              "civil-construction-1/secondary-construction-plan-basics"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "hubs": {
+    "description": "記事でないページ（資格の入口・領域の入口・サイト既定）の OGP。生成は build-standards-ogp.mjs、画像は R2 の posts/hubs/<id>/ogp.png、表示側は src/lib/hub-og-image.ts。path は完全一致が先、次に /exam 以外の領域の前方一致、どれにも当たらなければ default。 title を省いた入口は、categories.json の資格名を主題にする。",
+    "pages": [
+      {
+        "id": "default",
+        "path": "",
+        "kicker": "doboku-note",
+        "title": "土木・建設資格の\n学習ノート",
+        "subtitle": "合格に必要な知識を、わかりやすく。",
+        "photo": "rccm/guide-overview",
+        "category": null
+      },
+      {
+        "id": "civil-construction-1",
+        "path": "/exam/civil-construction-1",
+        "kicker": "試験対策",
+        "subtitle": "過去問・解説・経験記述",
+        "photo": "civil-construction-1/guide-vs-pe",
+        "category": "civil-construction-1"
+      },
+      {
+        "id": "civil-construction-2",
+        "path": "/exam/civil-construction-2",
+        "kicker": "試験対策",
+        "subtitle": "過去問・解説・経験記述",
+        "photo": "civil-construction-1/guide-four-management",
+        "category": "civil-construction-2"
+      },
+      {
+        "id": "pe-comprehensive-management",
+        "path": "/exam/pe-comprehensive-management",
+        "kicker": "試験対策",
+        "subtitle": "キーワード・択一式・記述式",
+        "photo": "civil-construction-1/secondary-construction-plan-basics",
+        "category": "pe-comprehensive-management"
+      },
+      {
+        "id": "pe-first-stage",
+        "path": "/exam/pe-first-stage",
+        "kicker": "試験対策",
+        "subtitle": "基礎・適性・専門8部門の過去問解説",
+        "photo": "pe-first-stage/guide-basic-subject",
+        "category": "pe-first-stage"
+      },
+      {
+        "id": "pe-construction",
+        "path": "/exam/pe-construction",
+        "kicker": "試験対策",
+        "subtitle": "必須・選択科目の過去問と論文",
+        "photo": "pe-construction/construction-planning-ronbun-keyword",
+        "category": "pe-construction"
+      },
+      {
+        "id": "concrete-engineer",
+        "path": "/exam/concrete-engineer",
+        "kicker": "試験対策",
+        "subtitle": "四肢択一の分野別対策",
+        "photo": "civil-practice/construction-inspection-types",
+        "category": "concrete-engineer"
+      },
+      {
+        "id": "concrete-chief-engineer",
+        "path": "/exam/concrete-chief-engineer",
+        "kicker": "試験対策",
+        "subtitle": "過去問・テキスト・小論文",
+        "photo": "civil-practice/bim-cim-site-practice",
+        "category": "concrete-chief-engineer"
+      },
+      {
+        "id": "concrete-diagnostician",
+        "path": "/exam/concrete-diagnostician",
+        "kicker": "試験対策",
+        "subtitle": "四肢択一と記述式の対策",
+        "photo": "concrete-diagnostician/guide-overview",
+        "category": "concrete-diagnostician"
+      },
+      {
+        "id": "rccm",
+        "path": "/exam/rccm",
+        "kicker": "試験対策",
+        "subtitle": "試験A・試験Bの対策",
+        "photo": "rccm/guide-overview",
+        "category": "rccm"
+      },
+      {
+        "id": "surveyor",
+        "path": "/exam/surveyor",
+        "kicker": "試験対策",
+        "subtitle": "択一と記述の出題と解き方",
+        "photo": "surveyor/guide-overview",
+        "category": "surveyor"
+      },
+      {
+        "id": "pavement",
+        "path": "/exam/pavement",
+        "kicker": "試験対策",
+        "subtitle": "一般試験・応用試験の対策",
+        "photo": "pavement/guide-overview",
+        "category": "pavement"
+      },
+      {
+        "id": "building-construction",
+        "path": "/exam/building-construction",
+        "kicker": "試験対策",
+        "subtitle": "1級・2級の過去問と経験記述",
+        "photo": "building-construction/guide-1kyu-keiken-kijutsu",
+        "category": "building-construction"
+      },
+      {
+        "id": "pipe-work",
+        "path": "/exam/pipe-work",
+        "kicker": "試験対策",
+        "subtitle": "1級・2級の過去問と記述",
+        "photo": "pipe-work/guide-overview",
+        "category": "pipe-work"
+      },
+      {
+        "id": "pe-water-supply",
+        "path": "/exam/pe-water-supply",
+        "kicker": "試験対策",
+        "subtitle": "必須科目・選択科目の対策",
+        "photo": "pe-water-supply/guide-overview",
+        "category": "pe-water-supply"
+      },
+      {
+        "id": "pe-fisheries",
+        "path": "/exam/pe-fisheries",
+        "kicker": "試験対策",
+        "subtitle": "必須科目・選択科目の対策",
+        "photo": "pe-fisheries/guide-overview",
+        "category": "pe-fisheries"
+      },
+      {
+        "id": "it-passport",
+        "path": "/exam/it-passport",
+        "kicker": "試験対策",
+        "subtitle": "公開問題の解説と分野別の対策",
+        "photo": "rccm/guide-study-plan",
+        "category": "it-passport"
+      },
+      {
+        "id": "fundamental-information-engineer",
+        "path": "/exam/fundamental-information-engineer",
+        "kicker": "試験対策",
+        "subtitle": "科目A・科目Bの解説と学習計画",
+        "photo": "rccm/guide-study-plan",
+        "category": "fundamental-information-engineer"
+      },
+      {
+        "id": "applied-information-engineer",
+        "path": "/exam/applied-information-engineer",
+        "kicker": "試験対策",
+        "subtitle": "午前の解説と午後の組み立て方",
+        "photo": "rccm/guide-study-plan",
+        "category": "applied-information-engineer"
+      },
+      {
+        "id": "administrative-scrivener",
+        "path": "/exam/administrative-scrivener",
+        "kicker": "試験対策",
+        "subtitle": "科目別テキストと過去問",
+        "photo": "pe-first-stage/guide-r08-answers",
+        "category": "administrative-scrivener"
+      },
+      {
+        "id": "exam",
+        "path": "/exam",
+        "kicker": "doboku-note",
+        "title": "資格試験の対策",
+        "subtitle": "過去問・解説・勉強法",
+        "photo": "civil-construction-1/secondary-r07",
+        "category": null
+      },
+      {
+        "id": "practice",
+        "path": "/practice",
+        "kicker": "doboku-note",
+        "title": "土木施工の実務",
+        "subtitle": "施工計画から検査・維持管理まで",
+        "photo": "civil-practice/construction-industry-structure",
+        "category": "civil-practice"
+      },
+      {
+        "id": "laws",
+        "path": "/laws",
+        "kicker": "doboku-note",
+        "title": "土木・建設の法令",
+        "subtitle": "目的と体系・よく引かれる条文",
+        "photo": "laws/construction-business-act",
+        "category": "laws"
+      },
+      {
+        "id": "standards",
+        "path": "/standards",
+        "kicker": "doboku-note",
+        "title": "共通仕様書・基準書",
+        "subtitle": "地方整備局ごとの本文と比較",
+        "photo": "pe-construction/r02-river-coast",
+        "category": "civil-practice"
+      },
+      {
+        "id": "topics",
+        "path": "/topics",
+        "kicker": "doboku-note",
+        "title": "テーマから探す",
+        "subtitle": "資格をまたいで学ぶ",
+        "photo": "civil-practice/river-crossing-structure-review",
+        "category": null
+      }
+    ]
   }
 }

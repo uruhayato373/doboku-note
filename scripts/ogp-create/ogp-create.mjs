@@ -59,7 +59,7 @@ import { MAIN_FONT_TABLE, SAFE_W, EXPLICIT_WRAP, resolveContentType, deriveTitle
 import { REPO_ROOT as PROJECT_ROOT, SITE_CONTENT_ROOT, FONTS_ROOT, DESIGN_TOKENS_ROOT } from '../lib/repository-paths.mjs';
 import { datasetDir, datasetPath } from '../lib/datasets.mjs';
 import { requireLocalAsset } from '../lib/asset-storage.mjs';
-import { availablePhotoVersion, pagePhotoPath } from '../lib/site-photo.mjs';
+import { ogpPhotoFor, photoDataUrl } from '../lib/site-photo.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 import { parseCliArgs } from '../lib/cli-args.mjs';
 import { siteSlugFromParts } from '../../src/lib/site-slug.mjs';
@@ -193,15 +193,10 @@ function resolveBackgroundImage(category) {
   return null;
 }
 
-// ページ別の写真（site-photo.webp）を JPEG の data URL にする（satori は webp を読めない）。
-// 写真の版が台帳に無いページは null＝photo-scrim を使わず mono-tag へ戻す。版があるのに手元に無ければ
-// requireLocalAsset が止める（CI は ogp-supply.yml が asset-hydrate で取り戻す）。
-async function resolvePagePhoto(category, localSlug) {
-  if (!category || !localSlug || !availablePhotoVersion(category, localSlug)) return null;
-  const abs = requireLocalAsset(pagePhotoPath(category, localSlug));
-  if (!abs) return null;
-  const jpeg = await sharp(abs).resize(1200, 630, { fit: 'cover' }).jpeg({ quality: 86 }).toBuffer();
-  return `data:image/jpeg;base64,${jpeg.toString('base64')}`;
+// 背景の写真。自分の写真（site-photo.webp）が無い記事は、資格とタグで決まる共通写真を敷く（site-photo.mjs）。
+// 写真の実体が手元に無ければ止まる（CI は ogp-supply.yml が asset-hydrate で取り戻す）。
+async function resolvePagePhoto(category, localSlug, tags) {
+  return photoDataUrl(ogpPhotoFor(category, localSlug, tags).path);
 }
 
 // ---- 単一ページの生成処理 ----
@@ -219,10 +214,9 @@ async function generateOne({ fullPath, fullSlug, fonts, args, stats }) {
     return;
   }
 
-  let templateId = resolveTemplate(data, args.template);
+  const templateId = resolveTemplate(data, args.template);
   const localSlug = data.category && fullSlug.startsWith(`${data.category}-`) ? fullSlug.slice(data.category.length + 1) : null;
-  const photoImage = templateId === 'photo-scrim' && !args.debugWrap && !args.dryRun ? await resolvePagePhoto(data.category, localSlug) : null;
-  if (templateId === 'photo-scrim' && !args.debugWrap && !args.dryRun && !photoImage) templateId = 'mono-tag';
+  const photoImage = templateId === 'photo-scrim' && !args.debugWrap && !args.dryRun ? await resolvePagePhoto(data.category, localSlug ?? fullSlug, data.tags) : null;
   const templateDef = templatesConfig.templates[templateId];
   if (!templateDef) {
     console.error(`[error] 未知のテンプレ ${templateId} (${fullSlug})`);

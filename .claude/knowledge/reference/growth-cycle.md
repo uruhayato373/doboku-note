@@ -32,7 +32,7 @@ title: 成長サイクル（GA4 起点の計測→記録→改善）
 | 収益導線 | `revenue-page-cta-rate` / `revenue-placement-ctr` / `revenue-no-cta` / `revenue-quiz-funnel-drop` | CTA クリック/週・演習完了/週 | 3 |
 
 - 閾値は `growth-cycle.json` の `digest`。期待効果は単位が違うので**カテゴリ内でだけ**並べる
-- 自然検索の分母は google（GSC と突合できる）。GA4 の bing は bot 疑いがあるため Bing Webmaster と別照合し、比が `bingSessionsPerClickMax` を超えたら計測の機会にする
+- 自然検索の分母は google（GSC と突合できる）。GA4 の bing は Bing Webmaster のクリックと別照合し（水増しとはみなさない・2026-12-31 判定）、比が `bingSessionsPerClickMax` を超えたら計測の機会にする
 - AI アシスタントは GA4 の区分ではなく参照元の名前（`growth-cycle.json` の `aiSources`）で `ai-assistant` に寄せる。区分は参照元ごとに揺れる（measurement-incidents 2026-12-06）。月ごとの推移と AI クローラー許可の見直し条件は `npm run report-ai-referrals`
 - Bing の改善候補は `npm run report-search-opportunities` の `[Bing]` で読む。順位は 4〜9 位に集まるので、検索語の帯は `config/search-strategy.json` の `bing.striking`（GSC の帯とは別）、ページは「表示が多いのにクリック率が低い」（`bing.lowCtr`）で出す。直したら実験台帳の `measure.metric: bing.ctr`（ページ別のクリック率の前後比較）で測る
 - 旧 `/docs/` URL は `_redirects` で正規 URL へ寄せて合算する（移行を「急落」「共食い」と誤検出しない）

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { SITE_ORIGIN } from "@/config/site-identity.mjs";
+import { DEFAULT_OG_IMAGE, hubOgImage } from "@/lib/hub-og-image";
 import seoMeta from "../../config/seo-meta-config.json";
 import pageSeoOverrides from "@/config/page-seo-overrides.json";
 
-/** ページ個別の og:image を持たないページの既定画像（絶対 URL） */
-export const DEFAULT_OG_IMAGE = `${SITE_ORIGIN}/images/og-default.png`;
+export { DEFAULT_OG_IMAGE };
 /** サイトの既定の題（トップ・運営ページの og:image の代替テキストも同じ） */
 export const SITE_TITLE = "doboku-note - 土木系資格試験 専門技術ノート";
 /** 見つからないページの題（not-found と、記事・法令・実務の動的ルートの metadata が共有する） */
@@ -56,6 +56,7 @@ export function buildPageMetadata({
   const title = override?.title ?? baseTitle;
   const description = override?.description ?? baseDescription;
   const normalizedDescription = description !== undefined ? normalizeMetaDescription(description) : undefined;
+  const ogImage = hubOgImage(path);
   return {
     title: absoluteTitle ? { absolute: title } : title,
     ...(normalizedDescription !== undefined ? { description: normalizedDescription } : {}),
@@ -66,8 +67,15 @@ export function buildPageMetadata({
       title,
       ...(normalizedDescription !== undefined ? { description: normalizedDescription } : {}),
       images: [
-        { url: DEFAULT_OG_IMAGE, width: 1200, height: 630, alt: DEFAULT_OG_ALT },
+        { url: ogImage, width: 1200, height: 630, alt: ogImage === DEFAULT_OG_IMAGE ? DEFAULT_OG_ALT : title },
       ],
+    },
+    // 省くと root の twitter（サイト既定の画像）を継承し、X だけ別の画像になる
+    twitter: {
+      card: "summary_large_image",
+      title,
+      ...(normalizedDescription !== undefined ? { description: normalizedDescription } : {}),
+      images: [ogImage],
     },
   };
 }

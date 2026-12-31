@@ -1249,19 +1249,19 @@
     },
     "pe-construction/pe-hissu1-zenmon-ichiran/youtube.longform": {
       "verdict": "pass",
-      "note": "動画は前回確認と同一(sha 84a884c8)。youtube.json の題名・概要欄を台本と照合し一致。CTAはサイトの出題テーマ分析1件。試験日・合格の約束の記述なし。概要欄にチャプターは無い(総まとめ以外は入れない実装)。定型文の「受検年度」は技術士では「受験」が適切(全動画共通のテンプレ)。音声は未確認",
-      "at": "2026-12-30T11:01:31.819Z",
+      "note": "表紙と全65場面の一覧、題名を開き直し、場面順を絵コンテと照合。画面に問題なし。前回記録と画面素材のdigestが同一、概要欄を受検に戻すと前回のcontentDigestと一致するため、動画と文面の差分は概要欄の受験年度の1語だけ（video 84a884c8、前回と同じ）。音声と動画の再生は未確認",
+      "at": "2026-12-30T23:20:29.293Z",
       "visualDigest": "654544f37df9c8aebde9befbe31c5cedebc4632bb02919663d4ff57e72d2f9cc",
-      "finalDigest": "7702126b7675d65e4ebf5d5a97c43410d62ca4ae60f4ebec7137a22b9119fe58",
-      "contentDigest": "7702126b7675d65e4ebf5d5a97c43410d62ca4ae60f4ebec7137a22b9119fe58"
+      "finalDigest": "2ca0de4de6b222dd65f3bcac8a194413c6ee4a21c9de77d79556d3bf3ba8384d",
+      "contentDigest": "2ca0de4de6b222dd65f3bcac8a194413c6ee4a21c9de77d79556d3bf3ba8384d"
     },
     "concrete-chief-engineer/shunin-shouronbun-14nen/youtube.longform": {
       "verdict": "pass",
-      "note": "描画し直し後(video 271d2a10)を確認。場面23・55の修正を動画の画面で確認、題名の重複も解消。59場面・表紙・題名・概要欄に他の問題なし。概要欄の定型文「受検年度」は「受験」が適切(全動画共通テンプレ)。音声は未確認",
-      "at": "2026-12-30T11:24:25.196Z",
+      "note": "表紙と全59場面の一覧、題名を開き直し、場面順を絵コンテと照合。文字の切れ・重なり・誤字なし。前回記録と画面素材のdigestが同一、概要欄を受検に戻すと前回のcontentDigestと一致するため、動画と文面の差分は概要欄の受験年度の1語だけ（video 271d2a10、前回と同じ）。音声と動画の再生は未確認",
+      "at": "2026-12-30T23:20:28.850Z",
       "visualDigest": "88503435d2d5c72c73a188a304952d5187c8728f402bf2b95285d2a97f8f2c97",
-      "finalDigest": "93e9c7670f04a7503af0b6bf7e20bbbddac992ac4091d2d3be4d9025cb194489",
-      "contentDigest": "93e9c7670f04a7503af0b6bf7e20bbbddac992ac4091d2d3be4d9025cb194489"
+      "finalDigest": "5f07d69152dcbf32ab1d5e3bf7f46b74c4ca51c337db46e3f4396684174c4d6f",
+      "contentDigest": "5f07d69152dcbf32ab1d5e3bf7f46b74c4ca51c337db46e3f4396684174c4d6f"
     },
     "civil-construction-1/owner-seiseki-hyoutei/youtube.longform": {
       "verdict": "pass",
@@ -1273,11 +1273,11 @@
     },
     "pe-construction/pe-hissu1-kosshi-jitsuen/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全62場面の一覧画像、題名、概要欄、台本を確認。場面順は台本と一致し、Ⅰ-1の設問の要約と字数目安はサイトの過去問・書き方ガイドと一致。CTAは解説記事の1件。音声と動画の再生は未確認",
-      "at": "2026-12-30T11:45:54.298Z",
+      "note": "表紙と全62場面の一覧、題名を開き直し、場面順を絵コンテと照合。画面に問題なし。前回記録と画面素材のdigestが同一、概要欄を受検に戻すと前回のcontentDigestと一致するため、動画と文面の差分は概要欄の受験年度の1語だけ（video a65ec479、前回と同じ）。音声と動画の再生は未確認",
+      "at": "2026-12-30T23:20:29.183Z",
       "visualDigest": "595d92daa6e093c3d0fae6d8eaaa163e28acf69252c4a4f0707b68910b3c902a",
-      "finalDigest": "04729ba910a5fbc6445ac8af2f4d82553a160d2ea17c198281cf0644d383b745",
-      "contentDigest": "04729ba910a5fbc6445ac8af2f4d82553a160d2ea17c198281cf0644d383b745"
+      "finalDigest": "9cc076ba4852ff0397d03fb1375b3970cc335451002c5135b23b98c13d25931f",
+      "contentDigest": "9cc076ba4852ff0397d03fb1375b3970cc335451002c5135b23b98c13d25931f"
     },
     "civil-construction-2/c2-ichiji-soumatome/youtube.longform": {
       "verdict": "pass",
@@ -1289,19 +1289,19 @@
     },
     "pe-comprehensive-management/cm-shikenmae-jikan-haibun/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全24場面の一覧画像、題名、概要欄、台本を確認。場面順は台本と一致し、210分の配分と令和6〜8年度の枚数の指定はサイトの記事・過去問と一致。主CTAはnoteの記述式完全パック。音声と動画の再生は未確認",
-      "at": "2026-12-30T12:00:31.470Z",
+      "note": "表紙と全24場面の一覧、題名を開き直し、場面順を絵コンテと照合。210分の配分の計算に矛盾なし。前回記録と画面素材のdigestが同一、概要欄を受検に戻すと前回のcontentDigestと一致するため、動画と文面の差分は概要欄の受験年度の1語だけ（video 165e1e8b、前回と同じ）。音声と動画の再生は未確認",
+      "at": "2026-12-30T23:20:29.073Z",
       "visualDigest": "99d0e6fa2d05f232f0d45651dea9c7a968273ccd6d76dfe8b6cd0318a17dd69b",
-      "finalDigest": "6b1c6b4dceac2749d6a26227d1962f5d9ffe83f3a771599995330e34d625ee3d",
-      "contentDigest": "6b1c6b4dceac2749d6a26227d1962f5d9ffe83f3a771599995330e34d625ee3d"
+      "finalDigest": "1005e4224556eabb821e3e6600be30a0b52fbd4b8caa1b161d9313e37075f3aa",
+      "contentDigest": "1005e4224556eabb821e3e6600be30a0b52fbd4b8caa1b161d9313e37075f3aa"
     },
     "pe-construction/pe-kakiwake-2-3/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全98場面の一覧画像、題名、概要欄、台本を確認。章の時刻7件はレンダーマニフェスト（動画sha一致）と一致し、場面順は台本と一致。令和7年度の設問の指定はサイトの過去問と一致。主CTAはnoteの河川砂防の模範解答集。音声と動画の再生は未確認",
-      "at": "2026-12-30T12:07:29.420Z",
-      "visualDigest": "3bb787dc6cd1612f342ed83f319706c7e887991bd5dbcedf0d327e6948fbdf36",
-      "finalDigest": "8b4e5bb96a053111643b3ffe42be333d56d55fe9ed508ca1e958d08fa093a5b5",
-      "contentDigest": "8b4e5bb96a053111643b3ffe42be333d56d55fe9ed508ca1e958d08fa093a5b5"
+      "note": "表紙・場面一覧98枚・概要欄・タグを確認。年度の注意と答案用紙の色は完成動画2b8a732dの静止画を原寸で確認し受験年度に修正済み。字幕ass・概要欄・タグに受検なし。音声は未確認（語りの原稿は受験）",
+      "at": "2026-12-30T23:29:36.058Z",
+      "visualDigest": "c38d6f2a5f8b6ccfe39217b54f955f9aa3dee4a3b51e7a34739b5dad10fdca48",
+      "finalDigest": "cc0adfd887a752f275f015994e8bda821f322681ffc95e02d1d256fdaa7b637b",
+      "contentDigest": "cc0adfd887a752f275f015994e8bda821f322681ffc95e02d1d256fdaa7b637b"
     },
     "civil-construction-1/c1-ichiji-sekou-kanri-soumatome/youtube.longform": {
       "verdict": "pass",
@@ -1313,19 +1313,19 @@
     },
     "pe-construction/pe-kojutsu-20pun-jitsuen/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全56場面の一覧画像、題名、概要欄、台本を確認。場面順は台本と一致し、試問事項・配点・20分・60%の基準はサイトの口頭試験の記事と一致。架空と想定の区別あり。CTAはサイトの記事1件。章の時刻は概要欄に無し。音声と動画の再生は未確認",
-      "at": "2026-12-30T12:17:04.885Z",
+      "note": "表紙と全56場面の一覧、題名を開き直し、場面順を絵コンテと照合。架空と想定の区別あり、画面に問題なし。前回記録と画面素材のdigestが同一、概要欄を受検に戻すと前回のcontentDigestと一致するため、動画と文面の差分は概要欄の受験年度の1語だけ（video 9c33ebe9、前回と同じ）。音声と動画の再生は未確認",
+      "at": "2026-12-30T23:20:29.517Z",
       "visualDigest": "82ee2ed9ace048a5e4ca2d43735a24ca94cd03b49dcd4fe3f21adf1d5c797cb6",
-      "finalDigest": "3deea86c1daf3626b3a7c47d6d242376050bb7917bdce2a67b4800614579a27d",
-      "contentDigest": "3deea86c1daf3626b3a7c47d6d242376050bb7917bdce2a67b4800614579a27d"
+      "finalDigest": "c46504b39c78a5a5caf16abf6dd31bf8213700519fc8f9866f5b6e218085a124",
+      "contentDigest": "c46504b39c78a5a5caf16abf6dd31bf8213700519fc8f9866f5b6e218085a124"
     },
     "pe-comprehensive-management/cem-kijutsu-20nen/youtube.longform": {
       "verdict": "pass",
-      "note": "表紙と全52場面の一覧画像、題名、概要欄、台本を確認。題名・表紙の18年と平成21〜令和8年度は画面の範囲と一致（10年と8年）。場面順は台本と一致し、リンク先の記事に令和8年度までのテーマ一覧あり。章の時刻は概要欄に無し。音声と動画の再生は未確認",
-      "at": "2026-12-30T12:20:04.169Z",
+      "note": "表紙・場面一覧52枚・文面を確認。タグは受験対策に修正され受検なし。動画はハッシュ一致で変更なし。音声は未確認",
+      "at": "2026-12-30T23:29:36.250Z",
       "visualDigest": "dc9c35655cdc0792a623fdac5c4d799aa10f37d6fd7ed734867536776a1cb368",
-      "finalDigest": "4cd1d54676cd83b14c537fecc724cf844bcef80b071790214691eea805490327",
-      "contentDigest": "4cd1d54676cd83b14c537fecc724cf844bcef80b071790214691eea805490327"
+      "finalDigest": "5b77360cba39df4b25f76c11e18aa9e8ff439fb5c399c778a770f991e3863c50",
+      "contentDigest": "5b77360cba39df4b25f76c11e18aa9e8ff439fb5c399c778a770f991e3863c50"
     }
   }
 }

@@ -11,6 +11,7 @@
  *   - ensureTargetSite              : **サイト帰属の確定。失敗は例外**（asp-site-guard に判定を委譲）
  */
 import { readFileSync, existsSync } from "node:fs";
+import { WEEKLY_COLLECT_ENV } from "./playwright-auth-profile.mjs";
 import { datasetPath } from "./datasets.mjs";
 
 import {
@@ -28,6 +29,7 @@ import {
 } from "./google-console-browser.mjs";
 import { assertSiteOrThrow, extractSiteId, SiteAttributionError } from "./asp-site-guard.mjs";
 import { withSharedConnection } from "./asp-config.mjs";
+import { canLeaveLoginPage, hostsOf } from "./login-wait.mjs";
 
 export {
   launchContext,
@@ -88,6 +90,62 @@ async function restoreSession(ctx, asp) {
   }
 }
 
+const onLoginPage = (page, asp) => new RegExp(asp.reAuthPattern, "i").test(page.url());
+
+/** 口座 ID が描画される（かログイン画面へ移される）まで待つ。A8 は開いたあとで中身を描画し、ログイン画面へも遅れて移る。 */
+async function waitForAccountId(page, asp) {
+  await page
+    .waitForFunction(
+      ({ id, reAuth }) => new RegExp(reAuth, "i").test(location.href) || new RegExp(id).test(document.body?.innerText ?? ""),
+      { id: asp.accountIdPattern, reAuth: asp.reAuthPattern },
+      { timeout: asp.browser.timeoutMs, polling: 500 },
+    )
+    .catch(() => {});
+}
+
+/** ページを開き、判定できる状態になるまで待つ */
+async function openAndSettle(page, asp, url) {
+  await page.goto(url, { waitUntil: "domcontentloaded", timeout: asp.browser.timeoutMs }).catch(() => {});
+  if (asp.siteSeparation === "none") await waitForAccountId(page, asp);
+  else await page.waitForTimeout(3000);
+}
+
+/**
+ * ログイン済みか。口座 ID を画面に出す ASP（A8）は、それが見えるまでログイン済みと見なさない。
+ * URL だけで決めると、外部のログインページや、ログイン画面へ移される直前の画面を通してしまう（2026-12-31）。
+ */
+export async function isAspLoggedIn(page, asp) {
+  if (onLoginPage(page, asp)) return false;
+  return asp.siteSeparation !== "none" || extractSiteId(await visibleText(page, 400000), asp.accountIdPattern) !== null;
+}
+
+/**
+ * 人のログインを待つ。ログイン後に別ページへ着くと、その場で待っても判定が通らないので判定ページへ移す。
+ * 動かすのは ASP のホストに落ち着いたときだけ（一定時間ごとに戻すと、入力中の画面を奪う）。
+ */
+export async function waitForAspLogin(page, asp, { ready, readyUrl, label }) {
+  const stop = startStatusTicker(`${label} ログイン待ち`, 60000);
+  const deadline = Date.now() + (asp.browser.loginMaxWaitMs || 600000);
+  const loginPattern = new RegExp(asp.reAuthPattern, "i");
+  const settledHosts = hostsOf(readyUrl);
+  let previousUrl = null;
+  try {
+    while (Date.now() < deadline) {
+      if (await ready(page).catch(() => false)) return;
+      await page.waitForTimeout(3000);
+      const url = page.url();
+      const hasPasswordField = (await page.locator("input[type=password]").count().catch(() => 1)) > 0;
+      if (canLeaveLoginPage({ url, previousUrl, hasPasswordField, settledHosts, loginPattern })) {
+        console.log(`  [${label}] ログイン後の画面を検知 → 判定ページで再確認`);
+        await openAndSettle(page, asp, readyUrl);
+      }
+      previousUrl = url;
+    }
+  } finally {
+    stop();
+  }
+}
+
 /**
  * ASP を開き、ログイン済みの page を返す。ログインは人間（自動入力しない）。
  *
@@ -109,17 +167,33 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
   // ready 判定に使うページ。ASP によっては判定用 DOM がホームに無い（afb のサイト切替ウィジェットは
   // 一覧ページにしか出ず、ホームで判定するとログイン済みでも永久に検知できない）。
   const readyUrl = asp.baseUrl + (asp.readyPath ?? asp.homePath);
-  await page.goto(readyUrl, { waitUntil: "domcontentloaded", timeout: asp.browser.timeoutMs }).catch(() => {});
-  await page.waitForTimeout(3000);
+  const openReadyPage = () => openAndSettle(page, asp, readyUrl);
+  await openReadyPage();
 
-  const ready = isReady ?? (async (p) => !new RegExp(asp.reAuthPattern, "i").test(p.url()));
+  const ready = isReady ?? ((p) => isAspLoggedIn(p, asp));
   if (!(await ready(page).catch(() => false))) {
     // 資格情報（手元は資格情報ストア、CI は Secrets）があれば、同じプロセスの中で 1 回だけログインする。
     // afb は state を別プロセスへ持ち出せないので、これが唯一の自動ログイン経路（DN-0484）。
-    const auto = await loginInPage(page, asp.browser.authService);
+    const { managedByStats, refreshShared } = await import("./shared-asp-login.mjs");
+    const service = asp.browser.authService;
+    const shared = managedByStats(service);
+    if (shared) {
+      // 定期収集は冒頭の auth 段で確認済み。同じ回にパスワードを再送しない。
+      const { credentialsBlocked } = await import("./credential-store.mjs");
+      if (!credentialsBlocked() && !process.env.CI && !process.env.GITHUB_ACTIONS && process.env[WEEKLY_COLLECT_ENV] !== "1") {
+        const status = refreshShared(service, {});
+        if (status === "ok") {
+          await restoreSession(ctx, asp);
+          await openReadyPage();
+          if (await ready(page).catch(() => false)) return { ctx, page, session };
+        }
+      }
+      await ctx.close();
+      throw new Error(asp.label + ": 共用ログイン切れ。npm run auth:login -- --service " + service);
+    }
+    const auto = await loginInPage(page, service);
     if (auto.tried) {
-      await page.goto(readyUrl, { waitUntil: "domcontentloaded", timeout: asp.browser.timeoutMs }).catch(() => {});
-      await page.waitForTimeout(3000);
+      await openReadyPage();
       if (await ready(page).catch(() => false)) {
         console.log(`  [${label}] 資格情報でログインした`);
         await ctx.storageState({ path: statePath(asp) }).catch(() => {});
@@ -131,25 +205,9 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
       await ctx.close();
       throw new Error(`${asp.label}: CI で未ログイン（${auto.tried ? "資格情報で入れなかった" : auto.reason}）`);
     }
+    if (!auto.tried) console.log(`  [${label}] 自動ログインしない: ${auto.reason}`);
     console.log(`\n■ ブラウザで ${asp.label} にログインしてください（自動入力しません）\n`);
-    const stop = startStatusTicker(`${label} ログイン待ち`, 60000);
-    const deadline = Date.now() + (asp.browser.loginMaxWaitMs || 600000);
-    let tick = 0;
-    try {
-      while (Date.now() < deadline) {
-        if (await ready(page).catch(() => false)) break;
-        await page.waitForTimeout(3000);
-        // ★ ログイン後に別ページへ遷移していると、その場で待ち続けても判定が通らない。
-        //   定期的にホームへ戻して再判定する（これが無くログイン済みなのに待ち続けた）。
-        if (++tick % 10 === 0) {
-          console.log(`  [${label}] 待機 ${tick * 3}s / 現在 ${page.url()} → 判定ページで再確認`);
-          await page.goto(readyUrl, { waitUntil: "domcontentloaded", timeout: asp.browser.timeoutMs }).catch(() => {});
-          await page.waitForTimeout(2500);
-        }
-      }
-    } finally {
-      stop();
-    }
+    await waitForAspLogin(page, asp, { ready, readyUrl, label });
     if (!(await ready(page).catch(() => false))) {
       await ctx.close();
       throw new Error(`${asp.label}: ログインを検知できずタイムアウト`);
@@ -165,7 +223,7 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
  * @returns {Promise<{ tried: boolean, reason?: string }>}
  */
 async function loginInPage(page, service) {
-  const { AUTO_LOGIN, keychainServiceNames, submitLoginForm } = await import("./auth-session-refresh.mjs");
+  const { AUTO_LOGIN, keychainServiceNames, rejectedUserReason, submitLoginForm } = await import("./auth-session-refresh.mjs");
   const { credentialsBlocked, readFirstCredential } = await import("./credential-store.mjs");
   const spec = AUTO_LOGIN[service];
   if (!spec) return { tried: false, reason: "自動ログイン非対応" };
@@ -173,6 +231,8 @@ async function loginInPage(page, service) {
   // stats47 と同じ口座の ASP は stats47 の項目も読む（auth-session-refresh と同じ優先順。2026-10-30 まで doboku-note の項目だけを見ていた）
   const cred = readFirstCredential(keychainServiceNames(service));
   if (!cred) return { tried: false, reason: `資格情報が無い（${keychainServiceNames(service).join(" / ")}）` };
+  const rejected = rejectedUserReason(service, cred.user);
+  if (rejected) return { tried: false, reason: rejected };
   if (!spec.loggedIn(page.url())) {
     // ログイン画面にいなければログイン URL へ（afb は /pa/ → requiredlogin に転送される）
     if (!(await page.locator(spec.password).first().isVisible().catch(() => false))) {
@@ -274,9 +334,21 @@ async function switchChosenSite(page, asp, targetName, expectedSiteId, attempts 
  *   url-param     … URL に site パラメータ（もしも）
  *   chosen-widget … Chosen の実 UI クリック（afb）。URL も JS の change も効かない
  *
+ * 失敗したときは画面を debugDir に残す（描画の遅れ・ログイン切れ・画面の改修を後から見分けるため）。
+ *
  * @throws {SiteAttributionError} 想定サイトを確定できないとき
+ * @throws {Error} 開いたあとでログイン画面へ移されたとき
  */
-export async function ensureTargetSite(page, asp, rootCfg, { navigateTo = null } = {}) {
+export async function ensureTargetSite(page, asp, rootCfg, opts = {}) {
+  try {
+    return await confirmTargetSite(page, asp, rootCfg, opts);
+  } catch (e) {
+    await dumpFailure(page, aspBrowserCfg(asp), `site-${makeRunId()}`, { step: "ensure-target-site", message: e.message }).catch(() => {});
+    throw e;
+  }
+}
+
+async function confirmTargetSite(page, asp, rootCfg, { navigateTo = null } = {}) {
   const targetName = rootCfg.targetSiteName;
   const forbidden = rootCfg.forbiddenSiteText || [];
   const expectedSiteId = asp.sites ? asp.sites[targetName] : null;
@@ -297,7 +369,12 @@ export async function ensureTargetSite(page, asp, rootCfg, { navigateTo = null }
     await switchChosenSite(page, asp, targetName, expectedSiteId);
   }
 
-  const text = await visibleText(page);
+  if (asp.siteSeparation === "none") await waitForAccountId(page, asp);
+  if (onLoginPage(page, asp)) {
+    throw new Error(`${asp.label}: ログインが必要（ログイン画面へ移された）。npm run auth:refresh -- --service ${asp.browser.authService} で入り直す`);
+  }
+
+  const text = await visibleText(page, asp.siteSeparation === "none" ? 400000 : undefined);
   const actualSiteId =
     asp.siteSeparation === "url-param"
       ? new URL(page.url()).searchParams.get(asp.siteParam)

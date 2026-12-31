@@ -108,8 +108,8 @@ test('Ga4AdminInventory: 実データが通り、欠け・語彙・時刻・一�
   assert.deepEqual(issues(S, broken(inv, (i) => { i.inventory = null; i.status = 'not-signed-in'; delete i.keyEvents; })), []);
 });
 
-test('GscUiLastRun・Ga4UiLastRun: 実データが通り、複製のずれ・件数・判定・版が落ちる', () => {
-  for (const [name, id] of [['GscUiLastRun', 'gsc.ui-last-run'], ['Ga4UiLastRun', 'ga4.ui-last-run']]) {
+test('GscUiLastRun: 実データが通り、複製のずれ・件数・判定・版が落ちる', () => {
+  for (const [name, id] of [['GscUiLastRun', 'gsc.ui-last-run']]) {
     const S = SCHEMAS[name];
     assertAllOk(S, id);
     const m = latest(id);
@@ -127,8 +127,6 @@ test('GscUiLastRun・Ga4UiLastRun: 実データが通り、複製のずれ・件
   const g = latest('gsc.ui-last-run');
   assertFails(SCHEMAS.GscUiLastRun, broken(g, (x) => { x.lastComplete = null; }), /lastComplete/);
   assertFails(SCHEMAS.GscUiLastRun, broken(g, (x) => { delete x.property; }), /property/);
-  const a = latest('ga4.ui-last-run');
-  assertFails(SCHEMAS.Ga4UiLastRun, broken(a, (x) => { x.window.startDate = '7/2'; }), /window\.startDate/);
 });
 
 // ---- サイトマップ・URL 検査・登録申請 -----------------------------------------------------------------

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildYoutubeFunnelDescription, coconalaCtaProblems, reviseYoutubeFunnelDescription, siteArticleCtaProblems } from '../scripts/lib/youtube-funnel-description.mjs';
+import { examNotice, buildYoutubeFunnelDescription, coconalaCtaProblems, reviseYoutubeFunnelDescription, siteArticleCtaProblems } from '../scripts/lib/youtube-funnel-description.mjs';
 
 test('予約済み概要欄の制作開示を保ち、noteを主CTA、無料サイト記事を補助CTAにする', () => {
   const old = [
@@ -20,7 +20,7 @@ test('予約済み概要欄の制作開示を保ち、noteを主CTA、無料サ�
 });
 
 test('概要欄生成は主CTAを一つにし、追加リンクが無い動画も扱う', () => {
-  const text = buildYoutubeFunnelDescription({ intro: '説明', promise: '学べる', primary: { label: '商品を見る', url: 'https://note.com/example' }, disclosure: '開示', credit: '音声：VOICEVOX:青山龍星', hashtags: '#試験対策' });
+  const text = buildYoutubeFunnelDescription({ intro: '説明', promise: '学べる', primary: { label: '商品を見る', url: 'https://note.com/example' }, disclosure: '開示', exam: 'civil-construction-1', credit: '音声：VOICEVOX:青山龍星', hashtags: '#試験対策' });
   assert.equal((text.match(/https?:\/\//g) ?? []).length, 1);
   assert.ok(text.indexOf('商品を見る') < text.indexOf('学べる'));
   assert.deepEqual(text.split('\n').slice(0, 3), ['説明', '▼ 商品を見る', 'https://note.com/example']);
@@ -28,7 +28,7 @@ test('概要欄生成は主CTAを一つにし、追加リンクが無い動画�
 
 test("主CTAがサイト記事の概要欄は、先頭のリンクがその記事であれば通す（DN-1004）", () => {
   const target = "https://doboku-note.com/practice/construction-inspection-types";
-  const text = buildYoutubeFunnelDescription({ intro: "説明", promise: "学べる", primary: { label: "サイトの詳しい解説を読む", url: target + "?utm_campaign=pack" }, disclosure: "開示", credit: "音声：VOICEVOX:青山龍星", hashtags: "#土木" });
+  const text = buildYoutubeFunnelDescription({ intro: "説明", promise: "学べる", primary: { label: "サイトの詳しい解説を読む", url: target + "?utm_campaign=pack" }, disclosure: "開示", exam: "civil-construction-1", credit: "音声：VOICEVOX:青山龍星", hashtags: "#土木" });
   const links = text.split('\n').filter((l) => l.startsWith("https://doboku-note.com/"));
   assert.deepEqual(siteArticleCtaProblems(links, target), []);
   assert.match(siteArticleCtaProblems([], target)[0], /リンクが無い/);
@@ -42,4 +42,10 @@ test('主CTAがココナラの概要欄は、出品中の商品のURLが先頭�
   assert.match(coconalaCtaProblems('リンクなし', service)[0], /先頭に無い/);
   assert.match(coconalaCtaProblems('https://coconala.com/services/1', { ...service, status: 'suspended' })[0], /出品中でない/);
   assert.match(coconalaCtaProblems('https://coconala.com/services/1', undefined)[0], /出品中でない/);
+});
+
+test('受検と書くのは施工管理技士だけで、ほかの資格は受験と書く（DN-0110）', () => {
+  assert.match(examNotice('civil-construction-1'), /受検年度/);
+  for (const exam of ['pe-construction', 'pe-comprehensive-management', 'concrete-chief-engineer']) assert.match(examNotice(exam), /受験年度/);
+  assert.throws(() => examNotice(undefined), /資格 id/);
 });

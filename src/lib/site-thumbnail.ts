@@ -2,7 +2,7 @@ import config from '../../config/site-thumbnails.json';
 import tokens from '../../scripts/assets/design-tokens/note-cover-tokens.json';
 import categories from '@/config/categories.json';
 import { thumbTileOf, type ThumbTile, type TileDoc } from '@/lib/thumb-tile';
-import { getOgpDisplayUrl, getPostAssetDisplayUrl } from '@/lib/r2-image-loader';
+import { getOgpDisplayUrl, getPostAssetDisplayUrl, getSiteAssetR2Url } from '@/lib/r2-image-loader';
 
 interface SiteThumbnail {
   readonly src: string;
@@ -40,6 +40,13 @@ function getSiteThumbnail(doc: ThumbnailDoc): SiteThumbnail | null {
   const color = bandColor(category);
   if (!page?.version || !color) return null;
   return { src: `${getPostAssetDisplayUrl(`${category}/${key}/${config.imageFile}`)}?v=${page.version}`, text: page.text, ...(page.short ? { short: page.short } : {}), color };
+}
+
+/** 記事の写真（文字の無い 1200×630）の公開 URL。写真が無ければ null。検索向けの構造化データが使う */
+export function getSitePhotoUrl(category: string | undefined, slug: string): string | null {
+  if (!category) return null;
+  const key = slug.startsWith(`${category}-`) ? slug.slice(category.length + 1) : slug;
+  return pages[category]?.[key]?.version ? getSiteAssetR2Url(`${category}/${key}/${config.photoFile}`) : null;
 }
 
 /**

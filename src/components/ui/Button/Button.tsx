@@ -33,13 +33,15 @@ interface CommonProps {
 }
 
 /** リンクのボタン。外部 URL は新しいタブで開く。download を付けるとファイルを保存させる。計測の属性は data で渡す */
-export function ButtonLink({ href, variant = 'primary', size = 'sm', block = false, className = '', data, download = false, children }: CommonProps & {
+export function ButtonLink({ href, variant = 'primary', size = 'sm', block = false, className = '', data, download = false, rel, children }: CommonProps & {
   readonly href: string;
   readonly data?: Readonly<Record<`data-${string}`, string>>;
   readonly download?: boolean;
+  /** download のリンクだけに付く（検索エンジンにたどらせないデータファイルは nofollow） */
+  readonly rel?: string;
 }) {
   const cls = classOf(variant, size, block, className);
-  if (download) return <a href={href} download {...data} className={cls}>{children}</a>;
+  if (download) return <a href={href} download rel={rel} {...data} className={cls}>{children}</a>;
   if (/^https?:\/\//.test(href)) return <a href={href} target="_blank" rel="noopener noreferrer" {...data} className={cls}>{children}</a>;
   return <Link href={href} {...data} className={cls}>{children}</Link>;
 }

@@ -4,7 +4,7 @@
   "a8": {
     "baseUrl": "https://media-console.a8.net",
     "homePath": "/home",
-    "reAuthPattern": "re-authentication|/login",
+    "reAuthPattern": "re-authentication|/login|/sso-migration|auth\\.a8\\.net",
 
     "targetSite": "doboku-note",
     "relatedSites": ["doboku-note（note）"],

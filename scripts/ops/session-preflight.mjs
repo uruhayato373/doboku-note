@@ -23,6 +23,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseCliArgs } from '../lib/cli-args.mjs';
+import { resumeAfterLogin } from '../lib/auth-resume.mjs';
 import { resolveMetadataPath } from '../lib/playwright-auth-profile.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { DEFAULT_WARN_DAYS, formatPreflight, notificationText, preflightAlerts, reloginTargets, runPreflight } from '../lib/session-preflight.mjs';
@@ -45,11 +46,24 @@ function notify(message) {
 
 let result = runPreflight({ options, warnDays });
 const reloginRuns = [];
+let resumed = true;
 if (args.relogin) {
   const targets = reloginTargets(result).map((s) => s.service);
   if (targets.length) {
     console.error(`${TAG} 自動で入り直す: ${targets.join(', ')}`);
-    const r = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/ops/auth-session-refresh.mjs'), '--service', targets.join(',')], { cwd: REPO_ROOT, stdio: ['ignore', 'inherit', 'inherit'] });
+    const r = spawnSync(process.execPath, [join(REPO_ROOT, 'scripts/ops/auth-session-refresh.mjs'), '--service', targets.join(','), '--json', '--quiet', '--no-resume'], { cwd: REPO_ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] });
+    let rows = [];
+    try {
+      const data = JSON.parse(r.stdout);
+      if (!Array.isArray(data.results) || !data.checked) throw new Error('対象なし');
+      rows = data.results;
+    } catch { resumed = false; }
+    const recovered = rows.filter(row => row.status === 'ok' && targets.includes(row.service)).map(row => row.service);
+    resumed = resumed && resumeAfterLogin(recovered);
+    if (args.notify) {
+      const human = rows.filter(row => ['blocked', 'human_required', 'login_failed', 'no_credential'].includes(row.status));
+      if (human.length) notify('本人の確認が必要です ' + human.map(row => row.service).join('・'));
+    }
     reloginRuns.push({ services: targets, exit: r.status });
     result = runPreflight({ options, warnDays });
   } else {
@@ -67,6 +81,7 @@ if (args.write) {
 console.log(args.json ? JSON.stringify(result, null, 2) : formatPreflight(result));
 const alerts = preflightAlerts(result);
 console.error(`${TAG} サービス ${result.services.length} 件を確認・判定できた ${known} 件・要対応 ${alerts.length} 件`);
-const text = notificationText(alerts);
+const text = notificationText(alerts.filter(a => !reloginRuns.some(r => r.services.includes(a.service)) &&
+  (a.state === 'autologin_failed' || (!a.autoLogin && a.state === 'expired'))));
 if (args.notify && text) notify(text);
-process.exitCode = known === 0 ? 2 : alerts.length ? 1 : 0;
+process.exitCode = known === 0 ? 2 : !resumed || alerts.length || reloginRuns.some(r => r.exit !== 0) ? 1 : 0;

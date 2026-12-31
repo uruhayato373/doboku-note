@@ -21,14 +21,8 @@ function parse(txt) {
 const txt = buildRobotsTxt({ sitemaps: ['https://doboku-note.com/sitemap.xml', 'https://doboku-note.com/sitemap-legacy.xml'] });
 const rules = parse(txt);
 
-test('検索エンジン（*）は許可し、学習は不可の Content-Signal を付ける', () => {
-  assert.deepEqual(rules.get('*'), [
-    'Content-Signal: search=yes, ai-input=yes, ai-train=no',
-    'Allow: /',
-    'Allow: /standards-data/catalog.json',
-    'Allow: /standards-data/comparison.json',
-    'Disallow: /standards-data/',
-  ]);
+test('検索エンジン（*）は全部許可し（noindex を読ませるため章データも止めない）、学習は不可の Content-Signal を付ける', () => {
+  assert.deepEqual(rules.get('*'), ['Content-Signal: search=yes, ai-input=yes, ai-train=no', 'Allow: /']);
 });
 
 test('AI 検索と利用者の指示で読みに来るエージェントは許可する（ChatGPT 検索・Perplexity・Claude）', () => {

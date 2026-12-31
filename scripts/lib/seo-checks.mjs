@@ -235,6 +235,11 @@ export function checkOgUrl(seo, expectedPath) {
   return out;
 }
 
+/** og:image があるか。Next は子の openGraph で root の値を丸ごと置き換えるため、images を書き忘れると画像が黙って消える。 */
+export function checkOgImage(seo) {
+  return seo.ogImage ? [] : [{ level: 'error', code: 'og_image_missing', message: 'og:image が無い（共有カードと検索のサムネイルに画像が出ない）' }];
+}
+
 /** robots meta が noindex を含むか判定（sitemap 掲載ページで noindex は矛盾）。 */
 export function isNoindex(seo) {
   return Boolean(seo.robots && /noindex/i.test(seo.robots));
@@ -362,6 +367,7 @@ export function runIndexablePageChecks(seo, expectedPath, opts = {}) {
     ...checkDescription(seo),
     ...checkSelfCanonical(seo, expectedPath),
     ...checkOgUrl(seo, expectedPath),
+    ...checkOgImage(seo),
     ...checkRobots(seo, { expectIndexable }),
     ...checkJsonLd(seo),
     ...checkSsr(seo),

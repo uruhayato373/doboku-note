@@ -717,9 +717,6 @@ export const ConfigGoogleConsoleAutomation = z
       .object({
         propertyId: z.string().regex(/^\d+$/),
         baseUrl: z.url(),
-        windowDays: posInt,
-        timezone: text,
-        reports: z.object({ trafficAcquisition: nonEmptyStrings, landingPage: nonEmptyStrings, events: nonEmptyStrings }).strict().describe('レポート id → 画面のラベル候補'),
       })
       .strict(),
     browser: browserConfig,

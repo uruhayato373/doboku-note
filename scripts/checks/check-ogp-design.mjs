@@ -1,9 +1,8 @@
 /**
- * check-ogp-design.mjs — 写真 OGP（photo-scrim）にすべきページの ogp.png が、旧い意匠のまま残っていないかを輝度で検知する。
+ * check-ogp-design.mjs — ogp.png が、旧い意匠のまま残っていないかを輝度で検知する。
  *
- * 2026-11-13 から、ページ写真（config/site-thumbnails.json に版がある）のあるページの OGP は photo-scrim
- * （写真の上に暗いグラデーション＋白文字）にする。文字の載る左側の帯（SAMPLE）の平均輝度が閾値を超えていれば、
- * 淡い背景の旧い意匠（mono-tag）のままと判定する。写真の無いページは mono-tag が正しいので見ない。
+ * OGP は全ページ photo-scrim（写真の上に暗いグラデーション＋白文字）にする（写真の無いページは共通写真・DN-1576）。文字の載る左側の帯（SAMPLE）の平均輝度が閾値を超えていれば、
+ * 淡い背景の旧い意匠（mono-tag）のままと判定する。
  * ogp.png は R2 に退避していて手元に無いことが多い。手元にある分だけを見て、検査対象数と実検査数を出す。
  *
  * Usage:
@@ -15,7 +14,6 @@ import fs from 'fs';
 import path from 'path';
 import sharp from 'sharp';
 import { REPO_ROOT as PROJECT_ROOT, SITE_CONTENT_ROOT } from '../lib/repository-paths.mjs';
-import { availablePhotoVersion } from '../lib/site-photo.mjs';
 import { listFiles } from '../lib/fs-walk.mjs';
 
 // 文字の載る左側の帯。photo-scrim はここに濃い暗色のグラデーションを敷くので暗い
@@ -32,15 +30,10 @@ async function avgBrightness(filePath) {
 
 const files = listFiles(SITE_CONTENT_ROOT, { skipDir: (_p, name) => name === 'img' })
   .filter((f) => path.basename(f) === 'ogp.png');
-const photoPages = files.filter((f) => {
-  const [category, local] = path.relative(SITE_CONTENT_ROOT, f).split(path.sep);
-  return local && local !== 'ogp.png' && availablePhotoVersion(category, local);
-});
-
 const stale = [];
 let checked = 0;
 let unreadable = 0;
-for (const f of photoPages) {
+for (const f of files) {
   try {
     const brightness = await avgBrightness(f);
     checked++;
@@ -50,16 +43,16 @@ for (const f of photoPages) {
   }
 }
 
-console.log(`[check-ogp-design] 手元の ogp.png ${files.length} 件 / 写真のあるページ ${photoPages.length} 件 / 検査 ${checked} 件 / 読めない ${unreadable} 件`);
-if (photoPages.length && !checked) {
-  console.log('[check-ogp-design] 検査不成立（写真のあるページの ogp.png を 1 件も読めなかった）');
+console.log(`[check-ogp-design] 手元の ogp.png ${files.length} 件 / 検査 ${checked} 件 / 読めない ${unreadable} 件`);
+if (files.length && !checked) {
+  console.log('[check-ogp-design] 検査不成立（ogp.png を 1 件も読めなかった）');
   process.exit(2);
 }
 if (!stale.length) {
-  console.log(`[check-ogp-design] ✓ 写真のあるページで旧い意匠の OGP は ${checked} 件中 0 件`);
+  console.log(`[check-ogp-design] ✓ 旧い意匠の OGP は ${checked} 件中 0 件`);
   process.exit(0);
 }
-console.log(`[check-ogp-design] ✗ 写真があるのに旧い意匠の OGP が ${stale.length} 件:\n`);
+console.log(`[check-ogp-design] ✗ 旧い意匠の OGP が ${stale.length} 件:\n`);
 for (const s of stale) console.log(`  輝度 ${s.brightness}  ${s.file}`);
 console.log('\n修正: npm run ogp -- <slug> --force（CI では OGP Supply が srcHash の食い違いとして作り直す）');
 if (CI_MODE) process.exit(1);

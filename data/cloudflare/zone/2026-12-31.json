@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-30T23:13:21.228Z",
+  "fetchedAt": "2026-12-31T01:09:02.910Z",
   "zone": {
     "name": "doboku-note.com",
     "plan": "Free Website"
@@ -282,42 +282,42 @@
     },
     {
       "date": "2026-12-30",
-      "requests": 125405,
-      "pageViews": 36214,
-      "uniques": 9092,
-      "bytes": 4555444322,
-      "cachedRequests": 24115,
-      "threats": 149,
+      "requests": 136428,
+      "pageViews": 40630,
+      "uniques": 9488,
+      "bytes": 5886598419,
+      "cachedRequests": 25422,
+      "threats": 183,
       "status": {
-        "2xx": 105313,
-        "3xx": 17516,
-        "4xx": 2291,
-        "5xx": 285
+        "2xx": 115150,
+        "3xx": 18434,
+        "4xx": 2551,
+        "5xx": 293
       },
       "jp": {
-        "requests": 41070,
-        "bytes": 444548996
+        "requests": 43861,
+        "bytes": 534802315
       },
       "other": {
-        "requests": 84335,
-        "bytes": 4110895326
+        "requests": 92567,
+        "bytes": 5351796104
       },
       "topOther": [
         {
           "country": "US",
-          "requests": 65330
+          "requests": 72477
         },
         {
           "country": "CN",
-          "requests": 6553
+          "requests": 6705
         },
         {
           "country": "KR",
-          "requests": 3035
+          "requests": 3521
         },
         {
           "country": "SG",
-          "requests": 2589
+          "requests": 2639
         },
         {
           "country": "AT",
@@ -345,18 +345,18 @@
     "pricingAsOf": "2026-10",
     "buckets": {
       "stats47": {
-        "objects": 328597,
-        "gb": 121.1,
-        "classA": 872522,
-        "classB": 39506653,
+        "objects": 328862,
+        "gb": 121.17,
+        "classA": 874057,
+        "classB": 39600826,
         "free": 44585,
-        "unknown": 380,
+        "unknown": 383,
         "topOperations": {
-          "GetObject": 36883911,
-          "HeadObject": 2622306,
-          "PutObject": 843705,
+          "GetObject": 36977671,
+          "HeadObject": 2622714,
+          "PutObject": 845020,
           "DeleteObject": 44585,
-          "ListObjects": 28817
+          "ListObjects": 29035
         }
       },
       "stats47-private": {
@@ -375,17 +375,18 @@
         }
       },
       "doboku-note": {
-        "objects": 20232,
+        "objects": 20244,
         "gb": 2.12,
-        "classA": 8091,
-        "classB": 601412,
+        "classA": 8128,
+        "classB": 605339,
         "free": 0,
-        "unknown": 0,
+        "unknown": 3,
         "topOperations": {
-          "GetObject": 325520,
-          "HeadObject": 275892,
-          "PutObject": 6913,
-          "ListObjects": 1178
+          "GetObject": 326793,
+          "HeadObject": 278541,
+          "PutObject": 6925,
+          "ListObjects": 1201,
+          "HeadBucket": 3
         }
       },
       "stats47-cache": {
@@ -401,11 +402,11 @@
         "objects": 5031,
         "gb": 9.73,
         "classA": 1996,
-        "classB": 444560,
+        "classB": 449139,
         "free": 90,
         "unknown": 0,
         "topOperations": {
-          "GetObject": 443266,
+          "GetObject": 447845,
           "PutObject": 1978,
           "HeadObject": 1294,
           "DeleteObject": 90,
@@ -415,19 +416,19 @@
       "(none)": {
         "objects": 0,
         "gb": 0,
-        "classA": 2,
+        "classA": 3,
         "classB": 0,
         "free": 0,
         "unknown": 0,
         "topOperations": {
-          "ListBuckets": 2
+          "ListBuckets": 3
         }
       }
     },
     "workers": {
       "stats47": {
-        "requests": 5388560,
-        "cpuMs": 1880454798
+        "requests": 5397740,
+        "cpuMs": 1882578474
       },
       "__unknown__": {
         "requests": 4240,
@@ -435,20 +436,20 @@
       }
     },
     "totals": {
-      "r2Gb": 142.14,
-      "r2ClassA": 892045,
-      "r2ClassB": 40678333,
-      "workersRequests": 5392800,
-      "workersCpuMs": 1880457626
+      "r2Gb": 142.21,
+      "r2ClassA": 893618,
+      "r2ClassB": 40781012,
+      "workersRequests": 5401980,
+      "workersCpuMs": 1882581302
     },
     "estimateUsd": {
       "r2Storage": 1.98,
       "r2ClassA": 0,
-      "r2ClassB": 11.04,
+      "r2ClassB": 11.08,
       "workersBase": 5,
       "workersRequests": 0,
-      "workersCpu": 37.01,
-      "total": 55.04
+      "workersCpu": 37.05,
+      "total": 55.12
     }
   },
   "fieldsUnavailable": [],
@@ -459,7 +460,7 @@
   "anomaly": {
     "flagged": true,
     "reason": "other-over-jp",
-    "yesterdayJp": 41070,
+    "yesterdayJp": 43861,
     "median6Jp": 100793,
     "otherOverJp": true
   }

@@ -198,7 +198,7 @@ PNGのコピーだけでは旧描画台帳の原稿hashが残る。採用後は�
 ### 9.1 予定日を過ぎた予約（台帳が scheduled のまま）
 
 - **判断者**: X の照合ができる回を持つ担当（親のセッション）。X の画面や投稿の一覧が読めない回は判断せず「台帳のみ確認・予定日超過」と書くだけにする。取りやめ・再予約は運営者が決める。
-- **解消手順**: (1) `npm run x-own-metrics` で自分の投稿の一覧を採る → (2) `npm run registry -- reconcile-x`（確認のみ）→ `--commit` で、本文と時刻が一致した行が published になる → (3) 残った行は X の予約キューと投稿一覧を人が見る。投稿されていれば一覧を採り直して照合する。キューに残るか消えているかを運営者に返し、出さないと決まった行だけ `npm run registry -- stop --pub <公開 ID> --reason user-decision`（消えた投稿は `gone`）。
+- **解消手順**: (1) X の画面で @doboku373 の投稿を期間を指定して検索し、投稿の URL と本文を `[{ "url": "https://x.com/doboku373/status/…", "text": "…" }]` の JSON（`.tmp/`）に写す（自動取得は 2026-12-31 からしない・§11.7。引用つきの投稿は引用元やリンクカードの文を本文と取り違えない）→ (2) `npm run registry -- record-x-posts --from <JSON> --commit` で `data/x/own-posts/` に記録する（投稿時刻は投稿 ID から求める。いいね・リポストは欠測）→ `npm run registry -- reconcile-x`（確認のみ）→ `--commit` で、本文と時刻が一致した行が published になる → (3) 残った行は X の予約キューと投稿一覧を人が見る。投稿されていれば一覧を採り直して照合する。キューに残るか消えているかを運営者に返し、出さないと決まった行だけ `npm run registry -- stop --pub <公開 ID> --reason user-decision`（消えた投稿は `gone`）。
 - 投稿の有無を確かめるまで再予約しない（二重投稿になる）。
 
 ### 9.2 プロフィールのリンクと流入の見方
@@ -309,7 +309,7 @@ PNGのコピーだけでは旧描画台帳の原稿hashが残る。採用後は�
 > **背景（2026-07-20）**: 多チャネル競合パイプライン（[[note-competitor-intel-pipeline]]・`/competitor-review --platform x`）で X 競合のフォロワー/投稿/エンゲージを機械取得する。凍結復帰中の **@doboku373 に read 自動化の足跡を足さない**ことを構造で担保する。
 
 - **取得アカウント＝運営者個人 `uruhayato373`**（agent-reach の twitter CLI が認証済み）。**投稿アカウント @doboku373 の Playwright プロファイル（`.local/playwright-x-profile`）は競合 read に使わない**。当初方針 backlog「X は未ログイン公開読取に留める」は、X が 2023 以降ログアウト閲覧を 404 で遮断するため実行不能＝**個人アカ CLI 経由の read がその代替（投稿アカを守る目的は同じ）**。
-- **入口で認証先を確かめる（2026-12-08・DN-1034）**: `scout-x-competitors.mjs` は最初に `twitter whoami` を呼び、出力に `uruhayato373` が無ければ（@doboku373 のとき・CLI が無いときを含む）exit 2 で止まる。2026-12-08 時点で Mac mini に twitter CLI は入っていない。X の読み取りはアカウントを使わない Yahoo!リアルタイム検索（§ の候補の取り先と同じ）で足りる範囲はそちらで行い、CLI を入れるときは個人アカウントで認証する（運営者の判断・2026-12-08）。
+- **入口で認証先を確かめる（2026-12-08・DN-1034）**: `scout-x-competitors.mjs` は最初に `twitter whoami` を呼び、出力に `uruhayato373` が無ければ（@doboku373 のとき・CLI が無いときを含む）exit 2 で止まる。2026-12-08 時点で Mac mini に twitter CLI は入っていない。X の読み取りはアカウントを使わない Yahoo!リアルタイム検索（§ の候補の取り先と同じ）で足りる範囲はそちらで行い、CLI を入れるときは個人アカウントで認証する（運営者の判断・2026-12-08）。**2026-12-31 運営者の決定: Mac mini に twitter CLI は入れない**（Chrome の X のログイン情報を読み、通信を本物の Chrome に似せる作りのため）。自分の投稿の公開は X の画面で確かめ、いいね・リポストの自動集計（`x-own-metrics`）は止める。
 - **read 専用**: `scout-x-competitors.mjs` は `twitter user` / `twitter user-posts` のみ呼ぶ（コード内 allowlist で二重ガード）。**post/like/follow/retweet/reply は関数として持たない**（§11.3 の自動フォロー/いいね禁止と整合）。
 - **低頻度・少数・jitter**: 四半期（`check-competitor-scan-due` 90日）・1回 ≤15 プロフィール・呼び出し間 1.5〜3.0s の jitter。投稿スケジュール（`x-schedule-guard` 管理）と実行タイミングを重ねない。
 - **エラー時は縮退**: CLI が not_found/認証切れを返したら該当社を failed 記録して続行（自動リトライしない）。取得結果は `data/x/competitors/`（価格/品揃え軸は 06 §B、コンテンツ型/エンゲージ軸は 07 SNS競合節）。

@@ -1,4 +1,4 @@
-# GSC/GA4 UI CSV 正規化 schema（真実源）
+# GSC UI CSV 正規化 schema（真実源）
 
 `scripts/lib/google-console-csv.mjs` と `scripts/search/normalize-google-console-csv.mjs` が生成する
 共通 JSON の仕様。CSV を直接分析せず、必ずこの共通形式へ正規化してから突合する。
@@ -96,9 +96,3 @@ data/gsc/
 
 `report-search-growth.mjs` は **SSOT を優先**して読む（md に `gscUiSource: ssot` と出る）。
 整合は `npm run check-google-ui-ssot`。真実源の実装は `scripts/lib/google-console-ssot.mjs`。
-
-## GA4 UI CSV
-
-一次経路は Data API（`npm run fetch-ga4-data`）。UI CSV は API で再現できない探索/照合用の
-バックアップとして `data/ga4/ui/<run-id>/` に raw + manifest を保存する
-（28 日窓・Asia/Tokyo を manifest.window に記録・`apiPreferred: true`）。

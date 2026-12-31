@@ -414,14 +414,14 @@ export const CoconalaBlogCompetitors = z
 
 // ---- 自分の X 投稿 ------------------------------------------------------------------------------
 
-/** 自分の X 投稿の反応（data/x/own-posts/<日付>.json）。取得は scripts/x/x-own-metrics.mjs */
+/** 自分の X 投稿の反応（data/x/own-posts/<日付>.json）。画面で見た一覧の記録は registry の record-x-posts、過去の自動取得は scripts/x/x-own-metrics.mjs */
 export const XOwnPosts = z
   .object({
     schemaVersion: z.literal(1),
     handle: z.string().min(1).describe('投稿アカウントのハンドル'),
     fetchedAt: offsetTime('取得時刻（JST の +09:00 で書く。ファイル名の日付はこの日付）'),
     followers: count('フォロワー数').nullable().describe('フォロワー数。取れなければ null'),
-    unavailableMetrics: z.array(z.enum(['impressions', 'replies', 'profileClicks'])).describe('取れない指標（取れないことを「反応なし」と読まないための明記）'),
+    unavailableMetrics: z.array(z.enum(['impressions', 'replies', 'profileClicks', 'likes', 'rts'])).describe('取れない指標（取れないことを「反応なし」と読まないための明記）'),
     source: z.string().describe('取得元'),
     posts: z
       .array(
@@ -429,8 +429,8 @@ export const XOwnPosts = z
           .object({
             id: z.string().min(1).describe('投稿 id'),
             text: z.string(),
-            likes: count('いいね数'),
-            rts: count('リポスト数'),
+            likes: count('いいね数').nullable().describe('いいね数。取っていなければ null（0 と書かない）'),
+            rts: count('リポスト数').nullable().describe('リポスト数。取っていなければ null（0 と書かない）'),
             postedAtJst: offsetTime('投稿日時（JST の +09:00）').nullable().describe('投稿日時（JST の +09:00）。時刻を読めなければ null'),
             date: z.iso.date().nullable().describe('投稿日（JST の YYYY-MM-DD）。時刻を読めなければ null'),
             hour: z.number().int().min(0).max(23).nullable().describe('投稿の時（JST）。時刻を読めなければ null'),

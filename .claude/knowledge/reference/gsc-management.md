@@ -30,7 +30,7 @@ Google Search Console の継続管理（インデックス被覆・検索パフ�
 | `/gsc-review` | Skill（月次・**手動**） | 土曜の GSC の記録層の応急・深掘り・上書き用。CI データ確認 → gsc-index-auditor 起動 → 観測ログ追記。＋月 1 回の画面の実査 4 項目（メッセージ・生成 AI 機能の表示・外部リンク・クロールの統計情報） | — |
 | `/weekly-improve` | Skill（週次・**手動**） | 同上（performance 側）。metrics-analyzer 起動 | — |
 | `/google-search-growth` | Skill（月次。**取得と正規化は土曜の Mac 収集（`weekly-collect` の gsc 段）が `check-gsc-ui-due` の DUE で自動実行**・評価と承認はセッション） | GSC 理由別 **UI CSV**（API で取れない例 URL）を Playwright 取得 → 正規化 → URL Inspection/GSC page×query/GA4/sitemap/_redirects/生成HTML と突合 → 修正アクション分類（gsc-csv-auditor/seo-fix-planner）→ approval gate | ブラウザ → `gsc-ui/<run>/`（raw・gitignore）＋ **`gsc-ui/ssot/`（追跡 SSOT）** ＋ `improvements/search-growth-latest.md` |
-| `check-gsc-ui-due` | Script（surfacer） | 月次 UI 取得の期限催促。**日数だけでなく完全性も見る**＝`lastComplete` の年齢（30日）／`lastAttempt.complete !== true` のいずれかで DUE。gsc-ui（必須）と ga4-ui（任意）の 2 チャネル | committed `{gsc-ui,ga4-ui}/last-run.json` → weekly-review が DUE を surface |
+| `check-gsc-ui-due` | Script（surfacer） | 月次 UI 取得の期限催促。**日数だけでなく完全性も見る**＝`lastComplete` の年齢（30日）／`lastAttempt.complete !== true` のいずれかで DUE。対象は gsc-ui | committed `data/gsc/ui-last-run.json` → weekly-review が DUE を surface |
 | `check-gsc-auto-review` | Script（surfacer・オフライン） | **記録層の沈黙検知**。観測ログの見出しを走査し「週次エントリが 8 日超前」「最新 inspection-batch が 8 日超未記録」を DUE 判定。走査 0 件は OK でなく「検査不能」。weekly-review-guard が実行し DUE なら Issue 起票 | `gsc-management.md` 見出し + batch 日付 → DUE 一覧 |
 | `check-coverage-thresholds` | Script（ゲート・CI） | 月次データ publish 直後の機械ゲート。**赤=無条件異常のみ**（inspected 0 / 未検査の残る行＝inspected < sitemap_urls / ratio < 60%）。前月比 −5pt・discovered > 20%・hygiene > 0 は warning に留め土曜の GSC の記録層（`weekly-review.sh` の run_gsc_record）の判断へ回す | `data/gsc/index-coverage.json` → exit 0/1 |
 | `check-google-ui-ssot` | Script（ゲート） | 追跡 SSOT の整合（marker ↔ history ↔ urls の runId・スキーマ・truncated・**検査ゼロ**）。SSOT が空／直近実行が不完全なら exit 1 | `gsc-ui/ssot/**` → exit 0/1 |
@@ -109,7 +109,7 @@ Google の「Move a site with URL changes」（2026-08-20 更新）の手順ど�
 > どちらも repo 側から沈黙を検知し `automation-failure` Issue になる。
 >
 > **自動で回っていないもの**:
-> 1. **Playwright 経路のうち取得（`fetch-gsc-ui-csv` / `fetch-ga4-ui-csv`）は土曜の Mac 収集（gsc 段）が担う**（CI はログインしない）。
+> 1. **Playwright 経路のうち取得（`fetch-gsc-ui-csv`）は土曜の Mac 収集（gsc 段）が担う**（CI はログインしない）。
 >    管理操作系（`ga4-admin:check` / `gsc-indexing:request`）は本人セッション必須のまま月次の手動儀式。放置検知は上の surfacer が担う。
 > 2. **`/nsm-experiment measure` の実行も手動**。期限の surface は自動、判断と記録は人（セッション）。
 >    実験の start（`running` 遷移）も人の判断＝ルーティンは**推奨までで登録しない**。
@@ -189,7 +189,6 @@ crawled-not-indexed 母集合を `KEEP / IMPROVE / CONSOLIDATE / NOINDEX_REVIEW 
 | GSC UI 理由別 CSV（生・**gitignore**・再取得のみ） | `data/gsc/ui/<run>/`（raw ZIP + manifest + `normalized/*.json`） |
 | **GSC UI 情報の SSOT（committed）** | `data/gsc/ui-urls.json（units[<issue>--<scope>]）`（最新 URL 一覧）＋ `ui-history.json`（run 別件数）＋ `ssot/diff/<runId>.json`（URL 増減） |
 | GSC UI 取得マーカー（committed） | `data/gsc/ui-last-run.json`（schemaVersion 3＝`lastAttempt`／`lastComplete`／`legacy`。`check-gsc-ui-due` が参照） |
-| GA4 UI 取得マーカー（committed） | `data/ga4/ui-last-run.json`（任意チャネル・一次経路は Data API） |
 | GA4 管理画面 設定の期待値 | `config/ga4-admin-desired-state.json` |
 | GA4 管理画面 設定の観測（committed） | `data/ga4/admin-inventory.json` ＋ `history.json` |
 | インデックス登録リクエストの記録（committed・**SSOT**） | `data/gsc/indexing-requests.json` ＋ `history.json`（診断 state / reason / crawl・index 許可 / 送信結果）|
@@ -1060,3 +1059,11 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
   - canonical 不一致: 前週から 2 週続く kinki hikkei の `/hikkei/12-xx` と `/hikkei/chapters/12-xx` の二重を現物（sitemap・ルーティング）で確認し、意図外なら sitemap 掲載 URL を正規側へ揃える修正を backlog に起票
 - **異常フラグ**: なし（ratio 92.1% ≥ 60%・前回比 +0.3pt・discovered 2.1% ≤ 20%・hygiene 0・inspected = sitemap・results +5.5%）
 - **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は git（df7d29b4a）から取り出して URL 単位で比較。脱落 78 件が実際の脱落か状態更新の遅れか、連続 crawled 6 件の残り 2 件・今回 crawled の textbook 7 件の URL、canonical 不一致のうち hikkei 12 件と kinki 8 件の差は未確認
+
+### 2026-12-31（サーチコンソールの全レポートと OGP の点検）
+
+- **観測**（画面の値・最終更新 12/28）: 登録 3,110・未登録 3,980（リダイレクト 1,529・クロール済み未登録 855・noindex 752・robots ブロック 495・404 142・canonical 代替 97・検出未登録 78・重複 31）。手動による対策・セキュリティ・HTTPS・パンくず・データセットの問題は 0
+- **「robots.txt によりブロックされましたが、インデックスに登録しました」387 件**: 画面の上位 10 件はすべて `/standards-data/` の章データ。noindex のヘッダーは付いているが、11/04 に robots.txt で止めたので Google が読めず、章ページからのリンク（854 本）だけで登録される。12/17 の「0 にする作業はしない」はこの副作用を見ていなかった
+- **対応**: 章データへのリンクに `rel="nofollow"` を付けた。robots.txt の Disallow はまだ外さない。外すと 301 の先の storage 側（noindex なし）が登録されうるので、先に storage の `/standards-data/` へ `X-Robots-Tag: noindex` を付ける（DN-1575）。同日に運営者の承認でルールを足し、`.md` と `.jsonld` に noindex が出ることを確かめてから Disallow を外した
+- **404**: 12/01 の書き出し 240 件のうち 151 件は転送済み。親が一意に決まる 30 本を `_redirects` に足した。残りは外部の不正な URL と、対応する記事の無い旧 URL なので 404 のままにする
+- **OGP**: 公開 2,794 ページを全数確認。og:image が無いのは `/` と `/sitemap-keywords` の 2 ページ（ページ側の openGraph が root の値を置き換えていた）。直して、`check-seo-build` に `og_image_missing` を足した。画像 2,637 枚はすべて 200。既定画像の共用は 102 ページ

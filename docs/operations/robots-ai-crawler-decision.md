@@ -18,6 +18,8 @@ Cloudflare のエッジでは、学習用の GPTBot だけが 403 で、AI 検�
 
 **2026-12-17 の実測（食い違いあり）**: User-Agent を変えた取得で、`OAI-SearchBot`・`ChatGPT-User`・`Claude-SearchBot`・`Claude-User` は 200、許可しているはずの `PerplexityBot`・`Perplexity-User` は 403 になった。学習用の `GPTBot`・`ClaudeBot`・`CCBot` は 403。Cloudflare の `ai_bots_protection` と `crawler_protection` はどちらも disabled なので、止めているのは別の規則とみられる。名乗りだけを変えた取得なので、本物の Perplexity も止まっているかは Cloudflare の画面（Security の Events）で確かめないと分からない。あわせて、配信中の robots.txt の先頭には Cloudflare の管理ブロックが付いている（`is_robots_txt_managed` が true）。`User-agent: *` の Content-Signal が 2 つ並び、管理側には `ai-input` の指定が無い。AI 検索のエージェントは個別の許可が効くので、読み取りの可否は変わらない。対応は DN-0756。
 
+**2026-12-31 に原因が確定**: Cloudflare の画面で、Security → 設定 →「AI クローラーとエージェントのアクセス ポリシー」の「エージェント」が「広告があるページでブロック」になっていた。止めた規則は `Block AI user-agent bots (AI Assistant) on ad pages` で、利用者の指示で読みに来る `ChatGPT-User`・`Claude-User`・`Perplexity-User`・`DuckAssistBot` がまとめて対象になる。直近 7 日の画面の集計は `ChatGPT-User` が許可 60・失敗 505、`PerplexityBot` が許可約 3,090・失敗 0、`Perplexity-User` は 0 件。案B の決定に合わせ、同日に運営者の承認で「エージェント」を「許可（ブロックしない）」へ変えた（変更前の値は「広告があるページでブロック」。変更後は `Perplexity-User` の名乗りで 30 回中 30 回 200、`GPTBot`・`ClaudeBot` は 403 のまま）。「検索」は許可、「トレーニング」は許可しない、のままでよい。User-Agent を変えただけの取得では `ChatGPT-User` が 200 で通るので、可否は Security のイベントか AI Crawl Control の集計で読む。設定の監査（`ai_bots_protection`）にもこの設定は出ない。
+
 ## 当初の状況（2026-08-28 実測・2026-10-11 時点では robots.txt はリポジトリ側で生成）
 
 `curl --ssl-no-revoke https://doboku-note.com/robots.txt` で確認したところ、**このリポジトリに robots.txt の実体は無い**（`public/robots.txt` 不在・`src/app/robots.ts` 等の動的生成も不在）。配信されている robots.txt は **Cloudflare Managed Content**（`# BEGIN Cloudflare Managed content` マーカーつき）で、Cloudflare ダッシュボード側の設定がそのまま出力されている。
@@ -74,3 +76,12 @@ robots.txt は `scripts/lib/robots-txt.mjs` の一覧（AI_SEARCH_AGENTS・AI_TR
 ## 追記（2026-11-04）: 機械可読データの扱い
 
 `/standards-data/` は検索エンジン（`User-agent: *`）のクロールを止めた。全文は noindex なのに、2026-11-01 の GSC で 446 件がクロールされ、未クロールの章ページが残っていたため。一覧の `catalog.json`・`comparison.json` は `/standards/compare` の Dataset が指すので許可のまま。AI 検索のエージェントは別の群で許可しているので変わらない。
+
+## 追記（2026-12-31）: 機械可読データのブロックを外す
+
+11/04 の扱いを改め、`/standards-data/` の `Disallow` を外した（DN-1575）。止めると Google が noindex を読めず、章ページからのリンクだけで 387 件が登録されたため。検索から外すのは noindex の役目とし、次の 2 か所で付ける。
+
+- サイト側: `public/_headers` の `/standards-data/*`
+- 転送先の storage 側: Cloudflare の応答ヘッダー変換ルール「noindex storage standards-data」（`https://storage.doboku-note.com/standards-data/*` に `X-Robots-Tag: noindex`）。管理画面だけにある設定で、`fetch-cloudflare-zone-config` の監視の対象外
+
+storage 側のルールを消すときは、先に `Disallow` を戻す。

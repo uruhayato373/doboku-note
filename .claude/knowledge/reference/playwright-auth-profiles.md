@@ -4,6 +4,12 @@ SNS・販売・計測サービスの Playwright ログインを、worktree や O
 保存先の計算は `scripts/lib/playwright-auth-profile.mjs`、サービス一覧は
 `.claude/config/playwright-auth-profiles.json`、人が使う入口は `/playwright-auth` と `auth:*` CLI が担う。
 
+## Mac で両方の状態を確認する
+
+- `npm run auth:overview` で土木ノートと Stats47 の登録有無・自動化の対象・保存状態・次の操作を表示する。入力や通信は行わない。直近24時間の画面確認を反映し、表示できないプロジェクトがあれば終了コード2を返す。
+- 登録は各本体の `npm run auth:setup -- --register-login note`、API は `npm run auth:setup -- --register CLOUDFLARE_API_TOKEN` の形式で行う。A8・もしもだけは共用の項目に登録する。Mac に Stats47 がある場合は共用口座のログインを同じ処理に集約し、土木ノート側では結果を照合する。本人確認が必要なら停止する。
+- 日次、手動ログイン、明示した再ログインで復旧すると、直近7日以内にログインが原因で失敗した未復旧の取得を、週次収集用の作業場所で1回だけ再開する。対象は A8、もしも、KDP、note のアクセスと売上、ココナラの読み取り。通常と同じく取得記録を反映する。公開、同期、申請、出品は含めない。確認のみは `npm run auth:refresh -- --service note --no-login`、取得を再開しない場合は `--no-resume` を付ける。
+
 ## 保存先
 
 すべてのサービスは `DOBOKU_AUTH_ROOT` があればその絶対パス、なければ次の OS 標準ローカル領域を使う。
@@ -40,6 +46,8 @@ PC ごとに独立保持し、Windows と Mac の間でコピー・Git・OneDriv
 | `moshimo` | `playwright-moshimo-profile` | profile-plus-state | `config/affiliate-asp.json` | auth・moshimo（2026-11-14〜） |
 
 A8 は揮発性 Cookie のため `states/playwright-a8-state.json` の再注入を併用する。
+A8 は 2026-12-08 にログイン方法が変わり、`auth.a8.net` でメールアドレスとパスワードを入れる。保存してある ID がメールアドレスでなければ、自動ログインは送らずに止まる。
+確認コードは人が通す（「このデバイスを30日間信頼する」で 30 日省略できる）。資格情報を更新するときは古い項目を消す（同じ名前が 2 つあると、どちらが読まれるか決まらない）。
 A8 のヘッダーに表示される代表サイト名はサイト切替ではない。口座をメディア ID で assert し、
 doboku-note への帰属はレポート単位で分ける。
 
@@ -79,7 +87,8 @@ npm run auth:migrate -- --service note --commit
 `authenticated` とする。profile ディレクトリの存在だけでは認証済みと判定しない。
 
 対話用の `auth:login` は、本人確認画面を検出してもブラウザを閉じず、待機期限まで人の操作を待つ。
-本人確認中に自動で入力・クリック・別ページへの移動は行わない。確認が完了しなければ
+本人確認中と外部のログインページの表示中は、自動で入力・クリック・別ページへの移動は行わない
+（移すのは、ログイン後に着くホストに落ち着いたときだけ＝`scripts/lib/login-wait.mjs`）。確認が完了しなければ
 `blocked` のまま終了し、認証成功として扱わない。read-only の `auth:status` は従来どおり
 `blocked` を即時に返す。
 
@@ -210,14 +219,14 @@ Mac を替えたら `npm run auth:setup` で不足を一覧にし、表示され
 
 ## ログイン維持（`auth-session-refresh`・土曜の auth 段）
 
-`scripts/ops/auth-session-refresh.mjs` が、A8・もしも・KDP・note・ココナラのログインを取り直す。毎日の launchd・Windows のタスクは 2026-10-24 に廃止し、土曜の `weekly-collect` の auth 段（`--service a8,moshimo,kdp,note,coconala`）だけが呼ぶ。
+`scripts/ops/auth-session-refresh.mjs` が、A8・もしも・KDP・note・ココナラのログインを取り直す。日次確認と土曜の `weekly-collect` の auth 段（`--service a8,moshimo,kdp,note,coconala`）が呼ぶ。
 ID/PW の読み口は `scripts/lib/credential-store.mjs` だけ（Mac キーチェーン／Windows 資格情報マネージャー）。
 
 | 段 | 内容 |
 |---|---|
 | 共用 state の取り込み | A8・もしもは stats47 と同じ口座。stats47 が保存する `~/.local/share/asp-sessions/<service>-state.json` が auth root の state より新しければ写す。同じ口座へ両方からログインしないため、ここで通ればログインしない |
 | 確認 | `auth:status` と同じ判定（口座 assert 付き） |
-| 資格情報でログイン | 切れていれば 1 回だけ。項目は `doboku-note-auth-<service>`、A8・もしもは無ければ `stats47-measurement-<service>`。KDP・note・ココナラは doboku-note 専用の項目だけ（別口座の資格情報で入らない） |
+| 資格情報でログイン | 切れていれば 1 回だけ。両本体がある Mac では A8・もしもを Stats47 の認証処理に任せ、結果を再確認する。KDP・note・ココナラは doboku-note 専用の項目だけ（別口座の資格情報で入らない） |
 
 2FA・CAPTCHA・ID/PW 不通・口座不一致では突破せず、auth root の `metadata/<service>.autologin-failed` を残して通知する。印には送信後の場所とログイン画面に出た文言（メールアドレスは伏せる）を書き、画面の写しを `metadata/<service>.autologin-failed.png` に残す。不可視の reCAPTCHA（`size=invisible`・v3 の印）はログイン画面に常にあるので「人の確認」に数えない（2026-10-01: ココナラの送信がログイン画面へ戻されただけで human_required と判定し、拒否の理由を隠した）。
 `auth:login` または `auth:status` が認証成功を確認すると印と画面写真を自動で消す。画面側の `error` だけは 7 日後に再試行し、それ以外は人のログインまで停止する。KDP が再び本人確認を求めた回は、運営者が正規のログイン窓で入り直す。

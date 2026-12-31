@@ -1,5 +1,13 @@
+/** 「受検」と書くのは施工管理技士だけ。ほかの資格は「受験」（DN-0110） */
+const JUKEN_KANRI_EXAMS = new Set(['civil-construction-1', 'civil-construction-2', 'building-construction-1', 'pipe-work-1']);
+export const jukenWord = (exam) => {
+  if (!exam) throw new Error('資格 id が無いので、受検・受験を決められません');
+  return JUKEN_KANRI_EXAMS.has(exam) ? '受検' : '受験';
+};
+export const examNotice = (exam) => `※制度・日程は変更される場合があります。${jukenWord(exam)}年度の公式情報も確認してください。`;
+
 /** Keep one paid primary CTA and a clearly secondary, relevant free article. */
-export function buildYoutubeFunnelDescription({ intro, promise, primary, site, chapters = [], disclosure, notice = '※制度・日程は変更される場合があります。受検年度の公式情報も確認してください。', credit, hashtags }) {
+export function buildYoutubeFunnelDescription({ intro, promise, primary, site, chapters = [], disclosure, exam, notice = examNotice(exam), credit, hashtags }) {
   if (!primary?.label || !primary?.url) throw new Error('YouTube の主 CTA がありません');
   // 冒頭 3 行は要約・主 CTA の見出し・URL（折りたたみの上に出る・DN-0110）
   const lines = [

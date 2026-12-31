@@ -24,11 +24,17 @@ import { dirname, join } from 'node:path';
 export const AUTO_LOGIN = Object.freeze({
   a8: {
     shared: true,
-    loginUrl: 'https://www.a8.net/',
-    user: 'form[name=asLogin] input[name=login]',
-    password: 'form[name=asLogin] input[name=passwd]',
-    submit: 'form[name=asLogin] input[name=login_as_btn]',
-    loggedIn: (url) => /media-console\.a8\.net/.test(url) && !/re-authentication|\/login/i.test(url),
+    // 2026-12-08 にログイン方法が変わり、トップの ID 欄は無くなった。auth.a8.net の画面でメールアドレスとパスワードを入れる
+    // （2026-12-31 に公開のログイン画面で確認。stats47 の LOGIN.a8 と同じ）。信頼した端末でなければ確認コードを求められ、そこは人が通す
+    loginUrl: 'https://media-console.a8.net/login',
+    user: '#kc-form-login input[name=username]',
+    password: '#kc-form-login input[name=password]',
+    submit: '#kc-login',
+    challengeSelector: 'input[autocomplete="one-time-code"], input[name=otp], #otp',
+    // 切り替え前の ID（メディア ID など）は必ず失敗するので送らない
+    acceptsUser: (user) => user.includes('@'),
+    // /sso-migration（切り替えの案内）と /sso/callback（戻りの途中）は、入れた状態ではない
+    loggedIn: (url) => /^https:\/\/media-console\.a8\.net\//.test(url) && !/re-authentication|\/login|\/sso/i.test(url),
   },
   moshimo: {
     shared: true,
@@ -113,6 +119,23 @@ export function detectChallenge({ frames = [], text = '' } = {}) {
   return challengeFrame || CHALLENGE_TEXT.test(text);
 }
 
+/**
+ * 送信後の画面に人の確認が出ているか。確認コードの欄が分かっているサービス（A8）は、パスワード欄が残る画面の文言では判定しない
+ * （A8 のログイン画面は「確認コードの入力を省略できます」を常に出すので、ID/PW の誤りを確認コード待ちと取り違える）。
+ */
+export function needsHuman(service, { frames = [], text = '', hasPassword = false, hasCodeField = false } = {}) {
+  if (hasCodeField) return true;
+  const ignoreText = hasPassword && !!AUTO_LOGIN[service]?.challengeSelector;
+  return detectChallenge({ frames, text: ignoreText ? '' : text });
+}
+
+/** 保存してある ID が、いまのログイン画面で使える形か（使えなければ送らない理由を返す） */
+export function rejectedUserReason(service, user) {
+  const accepts = AUTO_LOGIN[service]?.acceptsUser;
+  if (!accepts || accepts(String(user ?? ''))) return null;
+  return `保存してある ID がメールアドレスではない。${service} の新しいログイン方法のメールアドレスとパスワードに更新する（ID/PW は送っていない）`;
+}
+
 /** ログイン画面に出た文言を記録用に整える（メールアドレスは伏せる・200 字まで）。 */
 export function maskLoginText(text) {
   return String(text ?? '').replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '<メール>').replace(/\s+/g, ' ').trim().slice(0, 200);
@@ -142,10 +165,19 @@ export function decideSharedImport({ sharedMtimeMs, localMtimeMs, sharedCookieCo
  * 呼び出し側は 1 回だけ呼ぶ（失敗しても繰り返さない）。cred をログへ出さない。
  */
 export async function submitLoginForm(page, spec, cred) {
+  const allowed = spec === AUTO_LOGIN.a8 ? ['https://auth.a8.net']
+    : spec === AUTO_LOGIN.kdp ? ['https://www.amazon.co.jp', 'https://kdp.amazon.co.jp', 'https://kdpreports.amazon.co.jp']
+    : [new URL(spec.loginUrl).origin];
+  const check = () => {
+    const url = new URL(page.url());
+    if (!allowed.includes(url.origin) || spec.challengeUrl?.test(url.href)) throw new Error('本人確認または想定外の入力先のため停止');
+  };
+  check();
   const visible = (sel) => page.locator(sel).first().isVisible().catch(() => false);
   // readonly で描いて、クリックで外す欄がある（note）。fill は書ける状態を待って止まるので先にクリックする。
   if (await visible(spec.user)) {
     await page.locator(spec.user).first().click();
+    check();
     await page.locator(spec.user).first().fill(cred.user);
     if (spec.next && await visible(spec.next)) {
       await page.locator(spec.next).first().click();
@@ -154,8 +186,10 @@ export async function submitLoginForm(page, spec, cred) {
   }
   if (!(await visible(spec.password))) return;
   await page.locator(spec.password).first().click();
+  check();
   await page.locator(spec.password).first().fill(cred.password);
   if (spec.remember && await visible(spec.remember)) await page.locator(spec.remember).first().check().catch(() => {});
+  check();
   await page.locator(spec.submit).first().click();
   await page.waitForLoadState('domcontentloaded', { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(5000);
