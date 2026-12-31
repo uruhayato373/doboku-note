@@ -569,6 +569,98 @@
           "removed": 174
         }
       ]
+    },
+    {
+      "runId": "2026-12-31T23-45-46Z",
+      "collectedAt": "2026-12-31T23:45:46.307Z",
+      "property": "sc-domain:doboku-note.com",
+      "status": "ok",
+      "complete": true,
+      "manifestUnits": 16,
+      "downloadedUnits": 13,
+      "normalizedUnits": 13,
+      "skippedUnits": 0,
+      "totalRows": 3587,
+      "units": [
+        {
+          "unit": "crawledNotIndexed--allKnownPages",
+          "rows": 855,
+          "added": 154,
+          "removed": 191
+        },
+        {
+          "unit": "redirect--allKnownPages",
+          "rows": 1000,
+          "added": 465,
+          "removed": 465
+        },
+        {
+          "unit": "notFound--allKnownPages",
+          "rows": 142,
+          "added": 41,
+          "removed": 139
+        },
+        {
+          "unit": "alternateCanonical--allKnownPages",
+          "rows": 97,
+          "added": 12,
+          "removed": 34
+        },
+        {
+          "unit": "forbidden--allKnownPages",
+          "rows": 0,
+          "added": 0,
+          "removed": 5
+        },
+        {
+          "unit": "discoveredNotIndexed--allKnownPages",
+          "rows": 78,
+          "added": 78,
+          "removed": 29
+        },
+        {
+          "unit": "noindex--allKnownPages",
+          "rows": 752,
+          "added": 234,
+          "removed": 32
+        },
+        {
+          "unit": "blockedByRobots--allKnownPages",
+          "rows": 495,
+          "added": 397,
+          "removed": 1
+        },
+        {
+          "unit": "crawledNotIndexed--allSubmittedPages",
+          "rows": 90,
+          "added": 90,
+          "removed": 14
+        },
+        {
+          "unit": "redirect--allSubmittedPages",
+          "rows": 0,
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "unit": "notFound--allSubmittedPages",
+          "rows": 0,
+          "added": 0,
+          "removed": 0
+        },
+        {
+          "unit": "discoveredNotIndexed--allSubmittedPages",
+          "rows": 78,
+          "added": 78,
+          "removed": 29
+        },
+        {
+          "unit": "noindex--allSubmittedPages",
+          "rows": 0,
+          "added": 0,
+          "removed": 0
+        }
+      ]
     }
   ]
 }

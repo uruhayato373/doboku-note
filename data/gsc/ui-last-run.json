@@ -3,13 +3,13 @@
   "channel": "gsc-ui",
   "property": "sc-domain:doboku-note.com",
   "lastAttempt": {
-    "runId": "2026-12-01T12-58-44Z",
-    "collectedAt": "2026-12-01T12:58:44.099Z",
+    "runId": "2026-12-31T23-45-46Z",
+    "collectedAt": "2026-12-31T23:45:46.307Z",
     "status": "ok",
     "complete": true,
     "totalUnits": 16,
-    "downloadedUnits": 12,
-    "zeroUnits": 4,
+    "downloadedUnits": 13,
+    "zeroUnits": 3,
     "failedUnits": 0,
     "failedDetail": [],
     "suspiciousScopes": [],
@@ -22,18 +22,18 @@
       },
       "allSubmittedPages": {
         "total": 8,
-        "ok": 4,
-        "zero": 4,
+        "ok": 5,
+        "zero": 3,
         "failed": 0
       }
     }
   },
   "lastComplete": {
-    "runId": "2026-12-01T12-58-44Z",
-    "collectedAt": "2026-12-01T12:58:44.099Z",
+    "runId": "2026-12-31T23-45-46Z",
+    "collectedAt": "2026-12-31T23:45:46.307Z",
     "totalUnits": 16,
-    "downloadedUnits": 12,
-    "zeroUnits": 4
+    "downloadedUnits": 13,
+    "zeroUnits": 3
   },
   "legacy": {
     "schemaVersion": 1,
@@ -45,11 +45,11 @@
     "totalUnits": 10,
     "note": "旧スキーマで記録された取得。zero と failed が分離されていないため完全性は確定できない（allSubmittedPages の notFound/redirect/forbidden は正常なゼロの可能性が高い）。"
   },
-  "lastRun": "2026-12-01T12-58-44Z",
-  "collectedAt": "2026-12-01T12:58:44.099Z",
+  "lastRun": "2026-12-31T23-45-46Z",
+  "collectedAt": "2026-12-31T23:45:46.307Z",
   "status": "ok",
   "complete": true,
   "totalUnits": 16,
-  "downloadedUnits": 12,
+  "downloadedUnits": 13,
   "note": "GSC UI CSV 取得の実行マーカー（URL データは含めない）。lastAttempt=最後の実行 / lastComplete=最後に完全だった実行。check-gsc-ui-due が参照。lastAttempt.complete=false は「再取得が必要」。"
 }

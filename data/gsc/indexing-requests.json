@@ -1,92 +1,24 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-30T23-45-12Z",
-  "collectedAt": "2026-12-30T23:45:12.156Z",
+  "runId": "2026-12-31T23-45-07Z",
+  "collectedAt": "2026-12-31T23:45:07.841Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "fb05ee24f",
+  "scriptVersion": "055335ca4",
   "filter": {
     "category": null,
     "group": null
   },
   "limit": 10,
-  "targetCount": 168,
+  "targetCount": 191,
   "items": [
     {
-      "slug": "/exam/pe-comprehensive-management/keywords/hr-systems",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/hr-systems",
-      "inspected": {
-        "state": "indexed",
-        "reason": null,
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": false,
-        "status": "already-indexed"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-first-stage/primary/r02-management-engineering",
-      "url": "https://doboku-note.com/exam/pe-first-stage/primary/r02-management-engineering",
-      "inspected": {
-        "state": "indexed",
-        "reason": null,
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": false,
-        "status": "already-indexed"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/civil-construction-2/guide/quit-or-stay",
-      "url": "https://doboku-note.com/exam/civil-construction-2/guide/quit-or-stay",
-      "inspected": {
-        "state": "indexed",
-        "reason": null,
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": false,
-        "status": "already-indexed"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-comprehensive-management/past-exams/h21-primary",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/past-exams/h21-primary",
-      "inspected": {
-        "state": "indexed",
-        "reason": null,
-        "lastCrawl": null,
-        "discoveredVia": "sitemap",
-        "crawlAllowed": null,
-        "indexingAllowed": null
-      },
-      "request": {
-        "requested": false,
-        "status": "already-indexed"
-      },
-      "reachedVerdict": true
-    },
-    {
-      "slug": "/exam/pe-comprehensive-management/keywords/location-limited-employee",
-      "url": "https://doboku-note.com/exam/pe-comprehensive-management/keywords/location-limited-employee",
+      "slug": "/practice/sediment-disaster-erosion-control",
+      "url": "https://doboku-note.com/practice/sediment-disaster-erosion-control",
       "inspected": {
         "state": "not-indexed",
         "reason": "クロール済み - インデックス未登録",
-        "lastCrawl": "2026/12/04 19:06:03",
+        "lastCrawl": "2026/12/09 11:44:24",
         "discoveredVia": "sitemap",
         "crawlAllowed": true,
         "indexingAllowed": true
@@ -100,9 +32,9 @@
   ],
   "status": "no-requests",
   "summary": {
-    "inspected": 5,
+    "inspected": 1,
     "accepted": 0,
-    "alreadyIndexed": 4,
+    "alreadyIndexed": 0,
     "unreadable": 0
   }
 }
