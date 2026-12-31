@@ -97,6 +97,8 @@
 
 **統合**　DN-1295　残りの2点は、どちらも X の予約と照合の作業の中で決着する。DN-1295 から: (1) 予約した投稿が公開されたら reconcile-x で実URLが台帳に入り、二重公開が無いことを確かめる。11/20〜21 の公開分までは実URLと一致済み。(2) X カードの画像は .gitignore の決まりどおり新しい分は Git に入れず Drive に置く。検査 check-x-card-render は追跡済みの50枚だけを見るので、画像つきの本を入れる前に新しい画像も検査できる形にするかを決める
 
+**観測（2026-12-31）**　2026-12-31 運営者の決定で X の自動取得はしない。再開後の公開は X の画面で確かめる。台帳を published に進める入口は DN-1574 で 1/22 までに用意する
+
 
 ### [DN-1559] 常設と質問の投稿8本をXに予約する（1/15〜1/22）
 タグ: [領域:SNS] [時期:2027-01] [種類:制作] [起票:2026-12-26] [期日:2027-01-14]
@@ -897,23 +899,6 @@ EXP-065・EXP-064 の判定（2026-12-13・data/business/experiments.json）を�
 
 
 
-### [DN-1359] Mac mini への移行を完走する（ログイン・launchd・予定タスク）
-タグ: [インフラ・計測] [領域:管理] [時期:2026-12] [種類:改善] [起票:2026-12-02] [待ち:外部作業] [再開:運営者が MacBook 側の予定タスクと launchd を止めたと分かり、Mac mini に X の CLI を入れたとき（確認 2027-01-15）]
-
-- **起点 (2026-12-02)**: 新しい Mac mini（hostname `daisukenomac-mini`）へ移行中。clone・`npm ci`・`.env.local` は済み。経緯と全体の残りは obsidian vault の `dairy/2026-W49.md`「Mac mini の移行の残り」。
-- **やること**: (1) `npm run auth:login -- --service <名>` で note・coconala・kdp・x・youtube などに入り直す（今は全サービス `profile未作成`）。(2) `~/Library/Application Support/doboku-note/weekly-review.sh` の出どころを MacBook で確かめ、`npm run weekly-review:install` で足りるか見る。(3) `credentials/`（サービスアカウントキー）が要るか確かめ、要れば MacBook から渡して `.env.local` のパスを直す。(4) launchd の `com.doboku-note.gsc-indexing` を `~/Library/LaunchAgents.staged/` から有効にする（`disk-hygiene` は有効済み）。(5) 予定タスク `doboku-daily`・`doboku-weekly-collect` と手順書 2 件（`x-reply-morning-list-2`・`doboku-youtube-daily-release`）の権限モードを画面で直し、MacBook 側を止めてから有効にする。`codex` / `claude` の CLI も要るか決める。
-- **注意**: `login-check.sh`（Application Support）は誤って「全て有効」を出す（JSON のキーが `services` でなく `results`）。直すまで当てにしない。
-- **完了条件**: `npm run auth:status -- --all` が全サービス authenticated。二重実行を避けるため MacBook 側の予定タスク・launchd を止めたことを確かめる。
-
-**統合**　DN-1265　残りが収集する端末（Mac mini）への X の CLI の導入だけで、端末の移行と同じ作業。Mac mini に X の CLI（twitter）を入れ、土曜の収集で x-own-metrics と x-reconcile が skip でなく実行され、x-sync-status の公開未確認が前週分0件になることを確かめる
-
-**観測（2026-12-22）**　2026-12-22 の実測: note・google は認証あり、coconala は同日に出品の更新ができ、KDP も同日に運営者のログインで操作できた。launchd は weekly-review・gsc-indexing・disk-hygiene の 3 本とも登録済み。A8・もしもは切れているが、資格情報が登録済みで土曜の収集が自動で入り直す（12/19 は両方とも取得まで動いた）。残りは X の CLI（12/19 も x-own-metrics・x-reconcile は skip）と、MacBook 側の予定タスク・launchd を止めた確認
-
-**観測（2026-12-30）**　2026-12-30: X の CLI が無いので自分の投稿の取得が 11/21 で止まり、11/21〜11/30 に予約した27本の公開を台帳で照合できていない
-
-**観測（2026-12-31）**　2026-12-31 11/21〜11/30 に予約した27本は、X の画面の検索で全部の公開を確認した（投稿時刻が予約と一致）。台帳は scheduled のまま。取得が通ったあと reconcile-x で直す。取得は直近200件なので、11月分まで届かないときは期間を指定して読む
-
-**観測（2026-12-31）**　2026-12-31 MacBook 側の停止を記録で確認: 予定タスクは 12/6 に退避済み（DN-1400）。12/12・12/19・12/26 の土曜の収集はすべて Mac mini からの commit で、MacBook からの収集の commit は 12/5 が最後。二重実行の形跡なし（MacBook の launchd の設定そのものは見ていない）。残りは X の CLI の導入だけ
 
 
 

@@ -26594,6 +26594,58 @@
       "note": "2026-12-31 MacBook 側の停止を記録で確認: 予定タスクは 12/6 に退避済み（DN-1400）。12/12・12/19・12/26 の土曜の収集はすべて Mac mini からの commit で、MacBook からの収集の commit は 12/5 が最後。二重実行の形跡なし（MacBook の launchd の設定そのものは見ていない）。残りは X の CLI の導入だけ",
       "verification": null,
       "commit": "dae08194ea94"
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-31",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "resumed",
+      "note": "運営者の決定で完了にする",
+      "verification": null,
+      "commit": "67a9e79ded32",
+      "changes": {
+        "再開": null,
+        "待ち": null
+      }
+    },
+    {
+      "id": "DN-1359",
+      "at": "2026-12-31",
+      "task": "Mac mini への移行を完走する（ログイン・launchd・予定タスク）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-12-02",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "done",
+      "note": "移行は完了。X の CLI は入れず、公開は画面で確かめる（運営者の決定）",
+      "verification": "2026-12-31 MacBook の予定タスクは 12/6 に退避済み・12/12 以降の土曜の収集は Mac mini からだけで二重実行なし・launchd 3本は Mac mini に登録済み。もしもは今は期限切れだが収集時に自動で入り直す設定。X の CLI は入れない決定（x-post-policy.md 11.7）。残るコード変更は DN-1574",
+      "commit": "67a9e79ded32",
+      "delivery": "implemented",
+      "prevention": {
+        "type": "none",
+        "ref": "決定の記録で不具合ではない"
+      },
+      "plan": null
+    },
+    {
+      "id": "DN-1561",
+      "at": "2026-12-31",
+      "task": "X の1日2本（1/23〜3/31・136本）を1週間分ずつ予約する",
+      "kind": "制作",
+      "tier": "high",
+      "filed": "2026-12-27",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 運営者の決定で X の自動取得はしない。再開後の公開は X の画面で確かめる。台帳を published に進める入口は DN-1574 で 1/22 までに用意する",
+      "verification": null,
+      "commit": "67a9e79ded32"
     }
   ]
 }
