@@ -388,7 +388,7 @@
       "work": "ce-kiso-ippon",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "concrete-engineer/ce-kiso-ippon/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-kiso-ippon/youtube.longform/scene-001",
@@ -586,11 +586,12 @@
       "platform": {
         "id": "X1xZC-W9CKM",
         "url": "https://www.youtube.com/watch?v=X1xZC-W9CKM",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-engineer/ce-kiso-ippon/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-31T03:53:15.044Z"
+        },
+        "publishedAt": "2026-12-30T11:30:39.000Z"
       },
       "thumbnail": {
         "status": "set",
@@ -687,7 +688,7 @@
       "work": "ce-uchikomi-zenjitsu-dakkei",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/cover",
         "scene-001": "concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.longform/scene-001",
@@ -826,11 +827,12 @@
       "platform": {
         "id": "eOPntRPU088",
         "url": "https://www.youtube.com/watch?v=eOPntRPU088",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/concrete-engineer/ce-uchikomi-zenjitsu-dakkei/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2026-12-31T03:53:15.044Z"
+        },
+        "publishedAt": "2026-12-31T03:15:32.000Z"
       },
       "thumbnail": {
         "status": "set",
