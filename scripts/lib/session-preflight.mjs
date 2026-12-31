@@ -14,6 +14,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadAuthRegistry, resolveProfileDir, resolveStatePath } from './playwright-auth-profile.mjs';
+import { describeLastStatus } from './auth-status-view.mjs';
 import { failMarkPath } from './auth-session-refresh.mjs';
 import { jstLabel } from './jst-date.mjs';
 
@@ -136,6 +137,13 @@ export function runPreflight({ options = {}, now = Date.now(), warnDays = DEFAUL
     const result = readError && !failMark
       ? { state: 'unknown', reason: `cookie を読めなかった（${readError}）`, expiresAt: null, failedAt: null }
       : classifySession({ session, cookies, failMark, now, warnDays });
+    const last = describeLastStatus(service, options);
+    const age = now - Date.parse(last.checkedAt);
+    if (!failMark && age >= 0 && age < DAY_MS) {
+      if (last.status === 'expired') Object.assign(result, { state: 'expired', reason: '直近の画面確認でログイン切れ' });
+      if (last.status === 'authenticated' && result.state === 'unknown') Object.assign(result, { state: 'valid', reason: '24時間以内に対象口座でのログインを確認' });
+      if (last.status === 'blocked') Object.assign(result, { state: 'unknown', reason: '直近の画面確認が中断。自動送信しない' });
+    }
     return { service, label: entry.credential?.label ?? service, autoLogin, ...result, recovery: recoveryFor(service, { autoLogin, state: result.state }) };
   });
   return { schemaVersion: 1, generatedAt: new Date(now).toISOString(), warnDays, services };

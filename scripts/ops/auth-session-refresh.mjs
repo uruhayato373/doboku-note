@@ -10,7 +10,7 @@
  *   土曜の収集の最初にこれを回し、切れていれば資格情報ストアの ID/PW で 1 回だけ入り直してから各取得へ進む。
  *
  * 流れ（サービスごと）:
- *   1. 共用 state の取り込み: A8・もしもは stats47 と同じ口座。stats47 が毎日 17:30 に
+ *   1. 共用 state の取り込み: A8・もしもは stats47 と同じ口座。stats47 が復旧時に
  *      `~/.local/share/asp-sessions/<service>-state.json` へ保存する state の方が新しければ auth root へ写す。
  *      同じ口座へ両プロジェクトから毎日ログインしないため、ここで通れば 2 には進まない
  *   2. 確認: `auth:status` と同じ判定（口座 assert 付き）
@@ -62,6 +62,8 @@ import {
   submitLoginForm,
 } from '../lib/auth-session-refresh.mjs';
 import { credentialsBlocked, credentialStoreSupported, hasSecret, readFirstCredential } from '../lib/credential-store.mjs';
+import { resumeAfterLogin } from '../lib/auth-resume.mjs';
+import { managedByStats, refreshShared } from '../lib/shared-asp-login.mjs';
 import { withAuthLock } from '../lib/playwright-auth-lock.mjs';
 import {
   ensureAuthDirectories,
@@ -127,7 +129,7 @@ async function pageSignals(page, service) {
       .filter(visible).map((el) => el.innerText.trim()).filter(Boolean).join(' / ');
     return { hasPassword, text, frames, errorText };
   }).catch(() => null);
-  if (!raw) return { hasPassword: true, hasChallenge: false, errorText: '' };
+  if (!raw) return { hasPassword: true, hasChallenge: true, errorText: '' };
   const codeField = AUTO_LOGIN[service].challengeSelector;
   const hasCodeField = codeField ? await page.locator(codeField).first().isVisible().catch(() => false) : false;
   return { hasPassword: raw.hasPassword, hasChallenge: needsHuman(service, { ...raw, hasCodeField }), errorText: maskLoginText(raw.errorText) };
@@ -159,6 +161,9 @@ async function autoLogin(service, cred, checkUrl) {
     try {
       const page = context.pages()[0] ?? (await context.newPage());
       await page.goto(spec.loginUrl, { waitUntil: 'domcontentloaded', timeout: 60000 });
+      if ((await pageSignals(page, service)).hasChallenge || spec.challengeUrl?.test(page.url())) {
+        return { status: 'human_required', reason: '本人確認画面では入力しない' };
+      }
       await submitCredential(page, spec, cred);
       let signals = await pageSignals(page, service);
       let status = classifyLoginOutcome(service, { url: page.url(), ...signals });
@@ -166,7 +171,9 @@ async function autoLogin(service, cred, checkUrl) {
         // 確認先（KDP は Reports）で別途パスワードを求められたら、同じ資格情報で 1 回だけ送る
         await page.goto(checkUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
         await page.waitForTimeout(3000);
-        if ((await pageSignals(page, service)).hasPassword) {
+        const next = await pageSignals(page, service);
+        if (next.hasChallenge || spec.challengeUrl?.test(page.url())) return { status: 'human_required', reason: '本人確認が必要' };
+        if (next.hasPassword) {
           await submitCredential(page, spec, cred);
           signals = await pageSignals(page, service);
           status = classifyLoginOutcome(service, { url: page.url(), ...signals });
@@ -210,6 +217,14 @@ async function refresh(service) {
     if (CREDENTIALS_BLOCKED) {
       return { ...result, status: 'agent_skipped', reason: 'DOBOKU_BLOCK_CREDENTIALS=1 のため資格情報でログインしない' };
     }
+    // 画面不明・利用制限・口座不一致を期限切れとみなして再送しない。
+    if (status.status !== 'expired') return { ...result, status: status.status, reason: status.reason };
+    if (managedByStats(service)) {
+      const shared = refreshShared(service, authOptions);
+      if (shared !== 'ok') return { ...result, status: shared, reason: '共用口座の復旧はStats47で停止。重複送信しない' };
+      const verified = await statusAuthService({ repoRoot: REPO_ROOT, skipSharedImport: true }, service);
+      return { ...result, status: verified.ok ? 'ok' : verified.status, reason: verified.reason };
+    }
     const cred = storedCredential(service);
     if (!cred) {
       return { ...result, status: 'no_credential', reason: `資格情報ストアに ${keychainServiceNames(service).join(' / ')} が無い` };
@@ -251,11 +266,11 @@ async function main() {
   }
   const registry = loadAuthRegistry({ cwd: REPO_ROOT });
   const requested = opt('--service')?.split(',').map((s) => s.trim()).filter(Boolean);
-  const candidates = requested ?? Object.keys(AUTO_LOGIN);
+  const candidates = new Set(requested ?? Object.keys(AUTO_LOGIN));
   const targets = [];
   const skipped = [];
   for (const service of candidates) {
-    if (!AUTO_LOGIN[service] || !registry.services[service]) throw new Error(`自動ログイン非対応の service: ${service}`);
+    if (!Object.hasOwn(AUTO_LOGIN, service) || !registry.services[service]?.credential?.autoLogin) throw new Error(`自動ログイン非対応の service: ${service}`);
     const shared = sharedStatePath(service);
     if (!requested && !(shared && existsSync(shared)) && !hasStoredCredential(service)) {
       skipped.push({ service, status: 'skipped', reason: `共用 state も資格情報（${keychainServiceNames(service).join(' / ')}）も無い` });
@@ -273,13 +288,17 @@ async function main() {
     const r = await refresh(service)
       .catch((e) => ({ service, status: 'error', reason: String(e.message).slice(0, 160) }));
     results.push(r);
-    if (r.status !== 'ok' && r.status !== 'agent_skipped' && !NO_LOGIN) notify(`${service}: ${r.status} — ${r.reason ?? ''}`);
+    if (!NO_LOGIN && !argv.includes('--quiet') && ['human_required', 'login_failed', 'no_credential', 'blocked'].includes(r.status)) {
+      notify(service + ' のログインに本人の確認が必要です（' + r.status + '）');
+    }
   }
+  const recovered = results.filter(r => r.status === 'ok' && r.statusBefore === 'expired').map(r => r.service);
+  const resumed = NO_LOGIN || argv.includes('--no-resume') || resumeAfterLogin(recovered);
   const all = [...results, ...skipped];
   if (AS_JSON) console.log(JSON.stringify({ dryRun: DRY_RUN, checked: results.length, results: all }, null, 2));
   else for (const r of all) console.log(`${TAG} ${JSON.stringify(r)}`);
   console.error(`${TAG} 対象 ${targets.length} 件を実検査 / ok ${results.filter((r) => r.status === 'ok').length} / 対象外 ${skipped.length}`);
-  return results.every((r) => r.status === 'ok') ? 0 : 1;
+  return resumed && results.every((r) => r.status === 'ok') ? 0 : 1;
 }
 
 if (isCliEntry(import.meta.url)) {

@@ -40,6 +40,7 @@ import { dirname, join } from 'node:path';
 import { datasetDir, datasetPath, freshnessDays, latestFileDate } from '../lib/datasets.mjs';
 import { listRunIds } from '../lib/run-audit.mjs';
 import { readJsonIf, writeJson } from '../lib/json-io.mjs';
+import { interruptedStages } from '../lib/auth-resume.mjs';
 import { guardBrowserLaunch, LaunchGuardError } from '../lib/playwright-launch.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { commitAndPush, onBranch, pushToDevelop } from '../lib/routine-commit.mjs';
@@ -72,6 +73,7 @@ const args = parseCliArgs({
   only: { type: 'string' },
   'verify-last': { type: 'boolean' },
   'resume-plan': { type: 'boolean' },
+  'after-login': { type: 'string' },
   alive: { type: 'boolean' },
   'no-push': { type: 'boolean' },
 });
@@ -333,8 +335,13 @@ async function main() {
   }
   if (onBranch()) { console.error(`${TAG} ブランチに乗った checkout では本番を回さない（収集用 worktree で回す）。計画だけなら --plan`); process.exit(2); }
 
+  if (args.afterLogin) {
+    const ids = interruptedStages(readRuns().runs, args.afterLogin.split(','));
+    if (!ids.length) { console.log('再開対象 0 件'); return; }
+    args.only = ids.join(',');
+  }
   const selected = selectStages(stages);
-  const run = { phase: args.only ? 'only' : args.phase, only: args.only ?? null, host: hostname(), startedAt: nowIso(), finishedAt: null, stages: [], commit: {}, leftover: [] };
+  const run = { ...(args.afterLogin ? { afterLogin: true } : {}), phase: args.only ? 'only' : args.phase, only: args.only ?? null, host: hostname(), startedAt: nowIso(), finishedAt: null, stages: [], commit: {}, leftover: [] };
   if (kdp.problem && selected.some((s) => s.id === 'kdp')) console.log(`${TAG} ${kdp.problem}`);
   console.log(`${TAG} 段 ${selected.length} 本: ${selected.map((s) => s.id).join(' → ')}`);
 

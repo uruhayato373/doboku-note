@@ -23,6 +23,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
 import { parseCliArgs } from '../lib/cli-args.mjs';
+import { managedByStats } from '../lib/shared-asp-login.mjs';
 import { credentialStoreSupported, envSecretName, hasSecret, loadCredentialRegistry } from '../lib/credential-store.mjs';
 import { ENV_SECRET_GROUPS, KEYCHAIN_ENV_VARS, parseEnvFile } from '../lib/local-env.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
@@ -48,8 +49,8 @@ export function inventory({ has = (name) => hasSecret(name), fileEnv = envLocal(
     return { kind: 'secret', group, label: g.label, name: v, item: envSecretName(v), where };
   }));
   const logins = loadCredentialRegistry().map((c) => {
-    const own = c.storeItem && has(c.storeItem);
-    const shared = !own && c.sharedStoreItem && has(c.sharedStoreItem);
+    const shared = c.sharedStoreItem && has(c.sharedStoreItem);
+    const own = !shared && c.storeItem && has(c.storeItem);
     return { kind: 'login', name: c.id, label: c.label, item: c.storeItem, where: own ? 'keychain' : shared ? `keychain（共用 ${c.sharedStoreItem}）` : null, autoLogin: c.autoLogin === true };
   });
   return [...secrets, ...logins];
@@ -113,8 +114,10 @@ async function main() {
     const id = await ask(`${svc.label} のログイン ID（メールアドレス等）: `);
     if (!id) { console.error('[auth-setup] ID が空'); process.exit(2); }
     console.log('続けてパスワードを伏せ字で入力する（security が 2 回聞く）');
-    addGeneric(svc.storeItem, id, null);
-    console.log(`[auth-setup] ${svc.storeItem} を登録した。次は npm run auth:refresh -- --service ${svc.id} か npm run auth:login -- --service ${svc.id}`);
+    if (svc.id === 'a8' && !id.includes('@')) { console.error('A8 はメールアドレスで登録してください'); process.exit(2); }
+    const item = managedByStats(svc.id) ? svc.sharedStoreItem : svc.storeItem;
+    addGeneric(item, id, null);
+    console.log(`[auth-setup] ${item} を登録した。次は npm run auth:refresh -- --service ${svc.id} か npm run auth:login -- --service ${svc.id}`);
     return;
   }
   if (args.importEnvLocal) {

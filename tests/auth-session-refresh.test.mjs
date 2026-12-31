@@ -62,9 +62,16 @@ test('A8: ログイン画面に常にある「確認コード」の文言を、�
   assert.equal(needsHuman('coconala', { text: '認証コード', hasPassword: true }), true);
 });
 
+test('想定外の入力先と本人確認ページには入力しない', async () => {
+  for (const url of ['https://www.amazon.co.jp/ap/mfa', 'https://example.org/', 'http://www.amazon.co.jp/ap/signin']) {
+    await assert.rejects(submitLoginForm({ url: () => url }, AUTO_LOGIN.kdp, {}), /想定外/);
+  }
+});
+
 test('A8: 新しいログイン欄に 1 回だけ入れて送る', async () => {
   const calls = [];
   const page = {
+    url: () => 'https://auth.a8.net/realms/a8/login',
     locator: (sel) => ({ first: () => ({ isVisible: async () => true, click: async () => { calls.push(['click', sel]); }, fill: async (v) => { calls.push(['fill', sel, v]); } }) }),
     waitForLoadState: async () => {},
     waitForTimeout: async () => {},
@@ -133,6 +140,7 @@ test('note の自動ログイン: ラベルに結んだ欄を指し、書く前�
   assert.notEqual(spec.user, spec.password);
   const calls = [];
   const page = {
+    url: () => 'https://note.com/login',
     locator: (sel) => ({
       first: () => ({
         isVisible: async () => true,
