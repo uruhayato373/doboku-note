@@ -187,6 +187,7 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
       await ctx.close();
       throw new Error(`${asp.label}: CI で未ログイン（${auto.tried ? "資格情報で入れなかった" : auto.reason}）`);
     }
+    if (!auto.tried) console.log(`  [${label}] 自動ログインしない: ${auto.reason}`);
     console.log(`\n■ ブラウザで ${asp.label} にログインしてください（自動入力しません）\n`);
     await waitForAspLogin(page, asp, { ready, readyUrl, label });
     if (!(await ready(page).catch(() => false))) {
@@ -204,7 +205,7 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
  * @returns {Promise<{ tried: boolean, reason?: string }>}
  */
 async function loginInPage(page, service) {
-  const { AUTO_LOGIN, keychainServiceNames, submitLoginForm } = await import("./auth-session-refresh.mjs");
+  const { AUTO_LOGIN, keychainServiceNames, rejectedUserReason, submitLoginForm } = await import("./auth-session-refresh.mjs");
   const { credentialsBlocked, readFirstCredential } = await import("./credential-store.mjs");
   const spec = AUTO_LOGIN[service];
   if (!spec) return { tried: false, reason: "自動ログイン非対応" };
@@ -212,6 +213,8 @@ async function loginInPage(page, service) {
   // stats47 と同じ口座の ASP は stats47 の項目も読む（auth-session-refresh と同じ優先順。2026-10-30 まで doboku-note の項目だけを見ていた）
   const cred = readFirstCredential(keychainServiceNames(service));
   if (!cred) return { tried: false, reason: `資格情報が無い（${keychainServiceNames(service).join(" / ")}）` };
+  const rejected = rejectedUserReason(service, cred.user);
+  if (rejected) return { tried: false, reason: rejected };
   if (!spec.loggedIn(page.url())) {
     // ログイン画面にいなければログイン URL へ（afb は /pa/ → requiredlogin に転送される）
     if (!(await page.locator(spec.password).first().isVisible().catch(() => false))) {
