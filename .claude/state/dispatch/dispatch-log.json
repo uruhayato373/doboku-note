@@ -27005,6 +27005,41 @@
         "待ち": "観測",
         "再開": "該当の件数が 387 から減ったかを見る（確認 2027-02-11）"
       }
+    },
+    {
+      "id": "DN-1576",
+      "at": "2026-12-31",
+      "task": "サイトの OGP 画像の意匠を 1 系統にそろえる",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-31",
+      "executor": "Claude",
+      "session": "5e65506bb36aa5712c985896",
+      "outcome": "updated",
+      "note": "運営者が 2026-12-31 に『写真つきにそろえる』と決定した",
+      "verification": null,
+      "commit": "8e9f2e18b473",
+      "changes": {
+        "期日": "2026-12-31",
+        "時期": "2026-12"
+      },
+      "newTier": "中"
+    },
+    {
+      "id": "DN-1576",
+      "at": "2026-12-31",
+      "task": "サイトの OGP 画像の意匠を 1 系統にそろえる",
+      "kind": "意思決定",
+      "tier": "mid",
+      "filed": "2026-12-31",
+      "executor": "Claude",
+      "session": "5e65506bb36aa5712c985896",
+      "outcome": "done",
+      "note": "",
+      "verification": "PR 2184（bf05411ec）と本番反映 da4e8534f。公開記事2,209件と章・入口905件の作り直しの残りは0件。配信中の60件の照合は58件一致、2件は古いキャッシュで元の画像は新しい。写真の無い記事が白地に戻らないことは tests/ogp-shared-photos.test.mjs（5件成功）",
+      "commit": "8e9f2e18b473",
+      "delivery": "implemented",
+      "plan": null
     }
   ]
 }
