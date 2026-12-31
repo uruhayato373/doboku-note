@@ -1516,7 +1516,9 @@ function renderPhotoScrim({ examLabel, mainLines, subLines, mainFont, contentTyp
   const lines = mainLines && mainLines.length ? mainLines : [''];
   const subs = subLines || [];
   let mFont = mainFont || 72;
-  const subFont = Math.max(26, Math.round(mFont * 0.44));
+  // 副題の最長行が文字の幅に収まる大きさまで下げる（折り返しで 1 文字だけ次の行に落ちるのを防ぐ）。半角は半分に数える
+  const subLongest = Math.max(1, ...subs.map((l) => [...l].reduce((n, c) => n + (c.charCodeAt(0) < 0x100 ? 0.6 : 1), 0)));
+  const subFont = Math.max(24, Math.min(Math.max(26, Math.round(mFont * 0.44)), Math.floor(innerW / subLongest)));
   const KICKER = 60;
   const subBlockH = subs.length ? 12 + subs.length * subFont * 1.3 : 0;
   const fitsV = (mf) => KICKER + lines.length * mf * LH + subBlockH;

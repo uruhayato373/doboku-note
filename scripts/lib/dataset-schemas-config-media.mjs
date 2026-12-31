@@ -510,6 +510,9 @@ export const ConfigStandardsStructure = z
 
 // ---- OGP の設定（config/ogp/settings.json） -----------------------------------------------------------------
 
+const photoRef = z.string().regex(/^[a-z0-9-]+\/[a-z0-9-]+$/).describe('写真を借りる記事（<資格>/<記事>）。site-thumbnails.json に写真の版があるもの');
+const photoRefs = z.array(photoRef).min(1);
+
 export const ConfigOgpSettings = z
   .object({
     schemaVersion: schemaVersion1,
@@ -576,6 +579,48 @@ export const ConfigOgpSettings = z
       .strict()
       .superRefine((t, ctx) => {
         if (t.fontSizeTable.some((n, i) => i > 0 && n >= t.fontSizeTable[i - 1])) flag(ctx, ['fontSizeTable'], '文字の大きさが大きい順（重複なし）でない');
+      }),
+    sharedPhotos: z
+      .object({
+        description: doc(),
+        default: photoRefs.describe('資格の指定が無いときの候補'),
+        categories: z.record(
+          z.string().min(1),
+          z
+            .object({
+              photos: photoRefs,
+              byTag: z.array(z.object({ match: z.array(z.string().min(1)).min(1), photos: photoRefs }).strict()).optional().describe('上から順に、タグ（章は編名）が当たった最初の組を使う'),
+            })
+            .strict(),
+        ),
+      })
+      .strict(),
+    hubs: z
+      .object({
+        description: doc(),
+        pages: z.array(
+          z
+            .object({
+              id: z.string().regex(/^[a-z0-9-]+$/).describe('画像の置き場（content/site/hubs/<id>/ogp.png）'),
+              path: z.string().regex(/^(\/[a-z0-9-]+)*$/).describe('ページのパス。default は空'),
+              kicker: z.string().min(1),
+              title: z.string().min(1).optional().describe('主題。改行は \\n で明示する。省くと categories.json の category の資格名を使う'),
+              subtitle: z.string().min(1),
+              photo: photoRef,
+              category: z.string().min(1).nullable().describe('色を借りるカテゴリ。null なら共通の色'),
+            })
+            .strict(),
+        ),
+      })
+      .strict()
+      .superRefine((h, ctx) => {
+        for (const key of ['id', 'path']) {
+          if (new Set(h.pages.map((p) => p[key])).size !== h.pages.length) flag(ctx, ['pages'], `${key} が重複している`);
+        }
+        h.pages.forEach((p, i) => {
+          if (!p.title && !p.category) flag(ctx, ['pages', i, 'title'], 'title か category のどちらかが要る');
+        });
+        if (!h.pages.some((p) => p.id === 'default')) flag(ctx, ['pages'], 'default（サイト既定）が無い');
       }),
   })
   .strict()

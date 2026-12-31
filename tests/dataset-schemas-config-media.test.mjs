@@ -113,6 +113,8 @@ test('ConfigOgpSettings: 実データが通り、テンプレート参照・文�
   assertFails(S, broken(v, (d) => { d.text.maxLines = '4'; }), /text\.maxLines/);
   assertFails(S, broken(v, (d) => { delete d.text.budouX.enabled; }), /text\.budouX\.enabled/);
   assertFails(S, broken(v, (d) => { d.templates.templates['mono-tag'].backgroundImage = undefined; }), /backgroundImage/);
+  assertFails(S, broken(v, (d) => { d.hubs.pages[1].id = d.hubs.pages[2].id; }), /id が重複/);
+  assertFails(S, broken(v, (d) => { d.sharedPhotos.default = []; }), /sharedPhotos\.default/);
 });
 
 test('ConfigXAccount: 実データが通り、ハンドル・字数・投稿時刻の誤りが落ちる', () => {
