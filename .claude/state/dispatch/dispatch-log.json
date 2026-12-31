@@ -26931,6 +26931,20 @@
       "note": "PR 2181 を CI 全合格のうえ develop にマージ（e36dee1fa）。A8 の自動の入り直しは、次にログインが切れたときの auth:refresh で実際の動きを確かめる。本番反映なし",
       "verification": null,
       "commit": "e36dee1fa489"
+    },
+    {
+      "id": "DN-0632",
+      "at": "2026-12-31",
+      "task": "サイトにメールの登録ページを作り、配信サービスを選ぶ（iOS アプリと記事から案内して note・ココナラへつなぐ）",
+      "kind": "制作",
+      "tier": "mid",
+      "filed": "2026-10-10",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "決定（2026-12-31・運営者）: EXP-063 の判定（2027-02-28）を待たず、汎用のメール登録ページを今作る。運営者が Brevo に汎用のリストとフォーム（確認メールあり）を1手順ずつ作り、埋め込み URL を受け取ってから登録ページの PR を作る",
+      "verification": null,
+      "commit": "486bdb691a41"
     }
   ]
 }
