@@ -27,7 +27,7 @@ export default function StandardDataLinks({ document, chapter }: Props) {
     <nav aria-label="機械可読データ" className="mt-6 flex flex-wrap items-center gap-x-5 border-t border-(--rule-soft)">
       <span className="text-px-13 text-(--ink-muted)">データ</span>
       {downloads.map((download) => (
-        <ButtonLink key={download.href} href={download.href} download variant="text" className="text-px-13" data={{ 'data-cta': 'standards-data', 'data-cta-label': download.key, 'data-cta-placement': chapter ? 'standards-chapter' : 'standards-document' }}>
+        <ButtonLink key={download.href} href={download.href} download rel="nofollow" variant="text" className="text-px-13" data={{ 'data-cta': 'standards-data', 'data-cta-label': download.key, 'data-cta-placement': chapter ? 'standards-chapter' : 'standards-document' }}>
           {download.label}
         </ButtonLink>
       ))}

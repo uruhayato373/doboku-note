@@ -10,6 +10,7 @@ import {
   runIndexablePageChecks,
   checkSelfCanonical,
   checkOgUrl,
+  checkOgImage,
   checkJsonLd,
   checkSsr,
   checkSiteNameDup,
@@ -47,6 +48,13 @@ test('canonical-mismatch.html は canonical_mismatch と og_url_mismatch を err
     checkOgUrl(seo, '/docs/canonical-mismatch').map((f) => f.code),
     ['og_url_mismatch'],
   );
+});
+
+test('og:image が無いページは og_image_missing を error で出す（トップページで実際に消えていた・2026-12-31）', () => {
+  const seo = parseHtmlFile(join(FIX, 'valid.html'));
+  assert.deepEqual(checkOgImage(seo), []);
+  const findings = runIndexablePageChecks({ ...seo, ogImage: null }, '/docs/test-article');
+  assert.deepEqual(errorCodesOf(findings), ['og_image_missing']);
 });
 
 test('noindex.html は isNoindex=true・indexable 期待だと unexpected_noindex を出す', () => {

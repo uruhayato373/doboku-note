@@ -19,6 +19,7 @@ import AffiliateSlot from '@/components/ui/AffiliateSlot/AffiliateSlot';
 import AdSlot from '@/components/ads/AdSlot';
 import { getStandardsCatalog } from '@/lib/standards';
 import { docLatestAt } from '@/lib/doc-dates';
+import { getCommonSeoData } from '@/lib/metadata';
 
 const categories = categoriesData as CategoryDef[];
 const standardsTotals = getStandardsCatalog().totals;
@@ -28,7 +29,8 @@ const standardsTotals = getStandardsCatalog().totals;
 // title/description は root の default をそのまま継承する。
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
-  openGraph: { url: "/" },
+  // Next は openGraph を丸ごと置き換えるので、root の値（og:image・og:title など）を展開してから url を足す
+  openGraph: { ...getCommonSeoData().openGraph, url: "/" },
 };
 
 // 2026-04-26 #84 LCP 追加改善（Task B-2 revert）:
