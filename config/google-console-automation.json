@@ -71,24 +71,7 @@
   },
   "ga4": {
     "propertyId": "419382901",
-    "baseUrl": "https://analytics.google.com/",
-    "windowDays": 28,
-    "timezone": "Asia/Tokyo",
-    "reports": {
-      "trafficAcquisition": [
-        "トラフィック獲得",
-        "Traffic acquisition"
-      ],
-      "landingPage": [
-        "ランディング ページ",
-        "ランディングページ",
-        "Landing page"
-      ],
-      "events": [
-        "イベント",
-        "Events"
-      ]
-    }
+    "baseUrl": "https://analytics.google.com/"
   },
   "browser": {
     "channel": "chrome",

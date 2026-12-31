@@ -4,7 +4,7 @@
  * 人間がログイン・2FA・CAPTCHA を完了するのを待つ（ローカル専用）。
  *
  * 一度ログインすれば共通 auth resolver 配下の Google 専用領域に保持され、以降の
- * fetch-gsc-ui-csv.mjs / fetch-ga4-ui-csv.mjs は再ログイン不要。
+ * fetch-gsc-ui-csv.mjs は再ログイン不要。
  *
  * 使い方:
  *   npm run google-console:login
@@ -62,7 +62,7 @@ async function main() {
     if (!HEADLESS) await page.waitForTimeout(1500);
     await ctx.close();
   }
-  console.log("完了。以降 fetch-gsc-ui-csv / fetch-ga4-ui-csv は再ログイン不要です。");
+  console.log("完了。以降 fetch-gsc-ui-csv は再ログイン不要です。");
 }
 
 main().catch(async (e) => {

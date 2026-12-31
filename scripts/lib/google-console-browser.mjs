@@ -240,7 +240,7 @@ export async function assertGscProperty(page) {
  * GA4 の hash ルートは **アカウント ID で正規化される**。
  * `#/p419382901/...` で開いても GA4 自身が `#/a121193537p419382901/...` へ書き換えるため、
  * `url.includes("/p" + propertyId)` は必ず false になる（2026-07-30 実機で判明・
- * これが `fetch-ga4-ui-csv` と `ga4-admin-setup` が property-mismatch で止まっていた原因）。
+ * これが `ga4-admin-setup` が property-mismatch で止まっていた原因）。
  * 照合は「アカウント接頭辞の有無に依存しない」形で行う。
  */
 export function ga4PropertyInUrl(url, propertyId) {
