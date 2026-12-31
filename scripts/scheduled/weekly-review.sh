@@ -64,7 +64,11 @@ mkdir -p "$LOG_DIR"
 # 今週の収集が済んでいても最初から回す。
 FORCE_FILE="$LOG_DIR/weekly-review.force"
 force="${DOBOKU_WEEKLY_FORCE:-0}"
-if [ -f "$FORCE_FILE" ]; then force=1; rm -f "$FORCE_FILE"; fi
+after_login=""
+if [ "${1:-}" = "--after-login" ]; then
+  after_login="${2:?service required}"
+  force=1
+elif [ -f "$FORCE_FILE" ]; then force=1; rm -f "$FORCE_FILE"; fi
 if [ "$force" != "1" ] && [ "${DOBOKU_WEEKLY_SKIP_DAY_GATE:-0}" != "1" ]; then
   dow="$(date +%u)"
   if [ "$dow" != "6" ] && [ "$dow" != "7" ]; then exit 0; fi
@@ -88,6 +92,7 @@ MAX_ATTEMPTS=3
 LOCK="$LOG_DIR/weekly-review.lock"
 if ! mkdir "$LOCK" 2>/dev/null; then
   if [ -f "$LOCK/pid" ] && kill -0 "$(cat "$LOCK/pid")" 2>/dev/null; then
+    if [ -n "$after_login" ]; then exit 75; fi
     echo "[weekly-review] already running pid=$(cat "$LOCK/pid")" >> "$LOG_FILE"
     if [ -n "$(find "$LOCK" -maxdepth 0 -mmin +"$STUCK_MINUTES" 2>/dev/null)" ]; then
       (cd "$REPO" && node "$REPORT_FAILURE" --channel weekly-collect --key saturday-mac-run --title "土曜の収集が ${STUCK_MINUTES} 分を超えて動き続けている" --body "前の回（pid $(cat "$LOCK/pid")）が終わらず、この回は始められなかった。ログ: ~/Library/Logs/doboku-note/weekly-review.log") >> "$LOG_FILE" 2>&1 || true
@@ -234,6 +239,20 @@ run_gsc_record() {
   fi
   return "$rc"
 }
+
+# 復旧時は既存の収集専用ツリーに未保存の変更があれば触らない。全段のやり直しへは進まない。
+if [ -n "$after_login" ]; then
+  quiet_exit=1
+  [ -f "$CWT/.git" ] || exit 75
+  [ "$(git -C "$CWT" rev-parse --abbrev-ref HEAD)" = HEAD ] || exit 75
+  [ -z "$(git -C "$CWT" status --porcelain)" ] || exit 75
+  git -C "$REPO" fetch -q origin develop || exit 75
+  git -C "$CWT" merge-base --is-ancestor HEAD origin/develop || exit 75
+  git -C "$CWT" merge --ff-only origin/develop || exit 75
+  link_deps "$CWT"
+  (cd "$CWT" && node scripts/ops/weekly-collect.mjs --after-login "$after_login")
+  exit $?
+fi
 
 # いま回す範囲（all・post・none）を、収集の記録（runs.json）から決める
 prepare_collect_worktree || { echo "[weekly-collect] worktree を用意できない"; collect_rc=1; exit 1; }

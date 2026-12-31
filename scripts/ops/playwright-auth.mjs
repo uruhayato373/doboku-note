@@ -39,8 +39,10 @@ import { canLeaveLoginPage, hostsOf } from '../lib/login-wait.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 
+import { managedByStats, refreshShared } from '../lib/shared-asp-login.mjs';
 import { importSharedState, recordAuthStatus } from '../lib/auth-session-refresh.mjs';
 import { isCliEntry } from '../lib/cli-run.mjs';
+import { resumeAfterLogin } from '../lib/auth-resume.mjs';
 import { authStatusExtras } from '../lib/auth-status-view.mjs';
 
 export { REPO_ROOT };
@@ -479,7 +481,16 @@ export async function executeAuthCommand(argv, context = {}) {
   if (args.command === 'paths') return inspectPaths(context, args.service);
   if (args.command === 'doctor') return inspectDoctor(context, args.service);
   if (args.command === 'migrate') return migrateAuthProfile(context, args.service, args.commit);
-  if (args.command === 'login') return loginAuthService({ ...context, timeoutMs: args.timeoutMs }, args.service);
+  if (args.command === 'login') {
+    if (managedByStats(args.service)) {
+      const options = authOptions(context);
+      resolveProfileDir(args.service, options); // CI・利用制限の検査を先に通す
+      const status = refreshShared(args.service, options, { human: true });
+      if (status !== 'ok') return { ok: false, service: args.service, status };
+      return statusAuthService(context, args.service);
+    }
+    return loginAuthService({ ...context, timeoutMs: args.timeoutMs }, args.service);
+  }
   if (args.command === 'status') {
     const ids = args.all ? serviceIds(context) : serviceIds(context, args.service);
     const results = [];
@@ -509,6 +520,7 @@ async function main() {
   const parsed = parseAuthArgs(process.argv.slice(2));
   try {
     const result = redactAuthDiagnostic(await executeAuthCommand(process.argv.slice(2)));
+    if (parsed.command === 'login' && result.ok && !resumeAfterLogin([parsed.service])) result.ok = false;
     console.log(parsed.json ? JSON.stringify(result, null, 2) : printHuman(result));
     process.exitCode = typeof result.exitCode === 'number' ? result.exitCode : (result.ok ? 0 : 2);
   } catch (error) {

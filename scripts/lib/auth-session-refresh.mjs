@@ -165,10 +165,19 @@ export function decideSharedImport({ sharedMtimeMs, localMtimeMs, sharedCookieCo
  * 呼び出し側は 1 回だけ呼ぶ（失敗しても繰り返さない）。cred をログへ出さない。
  */
 export async function submitLoginForm(page, spec, cred) {
+  const allowed = spec === AUTO_LOGIN.a8 ? ['https://auth.a8.net']
+    : spec === AUTO_LOGIN.kdp ? ['https://www.amazon.co.jp', 'https://kdp.amazon.co.jp', 'https://kdpreports.amazon.co.jp']
+    : [new URL(spec.loginUrl).origin];
+  const check = () => {
+    const url = new URL(page.url());
+    if (!allowed.includes(url.origin) || spec.challengeUrl?.test(url.href)) throw new Error('本人確認または想定外の入力先のため停止');
+  };
+  check();
   const visible = (sel) => page.locator(sel).first().isVisible().catch(() => false);
   // readonly で描いて、クリックで外す欄がある（note）。fill は書ける状態を待って止まるので先にクリックする。
   if (await visible(spec.user)) {
     await page.locator(spec.user).first().click();
+    check();
     await page.locator(spec.user).first().fill(cred.user);
     if (spec.next && await visible(spec.next)) {
       await page.locator(spec.next).first().click();
@@ -177,8 +186,10 @@ export async function submitLoginForm(page, spec, cred) {
   }
   if (!(await visible(spec.password))) return;
   await page.locator(spec.password).first().click();
+  check();
   await page.locator(spec.password).first().fill(cred.password);
   if (spec.remember && await visible(spec.remember)) await page.locator(spec.remember).first().check().catch(() => {});
+  check();
   await page.locator(spec.submit).first().click();
   await page.waitForLoadState('domcontentloaded', { timeout: 60000 }).catch(() => {});
   await page.waitForTimeout(5000);

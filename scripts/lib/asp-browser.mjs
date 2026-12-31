@@ -11,6 +11,7 @@
  *   - ensureTargetSite              : **サイト帰属の確定。失敗は例外**（asp-site-guard に判定を委譲）
  */
 import { readFileSync, existsSync } from "node:fs";
+import { WEEKLY_COLLECT_ENV } from "./playwright-auth-profile.mjs";
 import { datasetPath } from "./datasets.mjs";
 
 import {
@@ -173,7 +174,24 @@ export async function openAsp(asp, { isReady, label = "ASP" } = {}) {
   if (!(await ready(page).catch(() => false))) {
     // 資格情報（手元は資格情報ストア、CI は Secrets）があれば、同じプロセスの中で 1 回だけログインする。
     // afb は state を別プロセスへ持ち出せないので、これが唯一の自動ログイン経路（DN-0484）。
-    const auto = await loginInPage(page, asp.browser.authService);
+    const { managedByStats, refreshShared } = await import("./shared-asp-login.mjs");
+    const service = asp.browser.authService;
+    const shared = managedByStats(service);
+    if (shared) {
+      // 定期収集は冒頭の auth 段で確認済み。同じ回にパスワードを再送しない。
+      const { credentialsBlocked } = await import("./credential-store.mjs");
+      if (!credentialsBlocked() && !process.env.CI && !process.env.GITHUB_ACTIONS && process.env[WEEKLY_COLLECT_ENV] !== "1") {
+        const status = refreshShared(service, {});
+        if (status === "ok") {
+          await restoreSession(ctx, asp);
+          await openReadyPage();
+          if (await ready(page).catch(() => false)) return { ctx, page, session };
+        }
+      }
+      await ctx.close();
+      throw new Error(asp.label + ": 共用ログイン切れ。npm run auth:login -- --service " + service);
+    }
+    const auto = await loginInPage(page, service);
     if (auto.tried) {
       await openReadyPage();
       if (await ready(page).catch(() => false)) {
