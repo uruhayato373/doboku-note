@@ -1059,3 +1059,11 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
   - canonical 不一致: 前週から 2 週続く kinki hikkei の `/hikkei/12-xx` と `/hikkei/chapters/12-xx` の二重を現物（sitemap・ルーティング）で確認し、意図外なら sitemap 掲載 URL を正規側へ揃える修正を backlog に起票
 - **異常フラグ**: なし（ratio 92.1% ≥ 60%・前回比 +0.3pt・discovered 2.1% ≤ 20%・hygiene 0・inspected = sitemap・results +5.5%）
 - **注記**: 自動生成（gsc-index-auditor の診断）・最終決定は人間。前回 batch は git（df7d29b4a）から取り出して URL 単位で比較。脱落 78 件が実際の脱落か状態更新の遅れか、連続 crawled 6 件の残り 2 件・今回 crawled の textbook 7 件の URL、canonical 不一致のうち hikkei 12 件と kinki 8 件の差は未確認
+
+### 2026-12-31（サーチコンソールの全レポートと OGP の点検）
+
+- **観測**（画面の値・最終更新 12/28）: 登録 3,110・未登録 3,980（リダイレクト 1,529・クロール済み未登録 855・noindex 752・robots ブロック 495・404 142・canonical 代替 97・検出未登録 78・重複 31）。手動による対策・セキュリティ・HTTPS・パンくず・データセットの問題は 0
+- **「robots.txt によりブロックされましたが、インデックスに登録しました」387 件**: 画面の上位 10 件はすべて `/standards-data/` の章データ。noindex のヘッダーは付いているが、11/04 に robots.txt で止めたので Google が読めず、章ページからのリンク（854 本）だけで登録される。12/17 の「0 にする作業はしない」はこの副作用を見ていなかった
+- **対応**: 章データへのリンクに `rel="nofollow"` を付けた。robots.txt の Disallow はまだ外さない。外すと 301 の先の storage 側（noindex なし）が登録されうるので、先に storage の `/standards-data/` へ `X-Robots-Tag: noindex` を付ける（Cloudflare の設定・運営者の判断待ち・DN-1575）
+- **404**: 12/01 の書き出し 240 件のうち 151 件は転送済み。親が一意に決まる 30 本を `_redirects` に足した。残りは外部の不正な URL と、対応する記事の無い旧 URL なので 404 のままにする
+- **OGP**: 公開 2,794 ページを全数確認。og:image が無いのは `/` と `/sitemap-keywords` の 2 ページ（ページ側の openGraph が root の値を置き換えていた）。直して、`check-seo-build` に `og_image_missing` を足した。画像 2,637 枚はすべて 200。既定画像の共用は 102 ページ

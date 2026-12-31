@@ -8,6 +8,7 @@ import peChaptersData from '@/config/pe-chapters.json';
 import type { PeChapter } from '@/config/pe-chapters';
 import { getPublicDocPath } from '@/lib/content-routes';
 import { getCategoryHubPath } from '@/lib/categories';
+import { getCommonSeoData } from '@/lib/metadata';
 import { SITE_ORIGIN } from '@/config/site-identity.mjs';
 import { CEM_KEYWORD_SET } from '@/config/cem-keyword-set.mjs';
 
@@ -23,6 +24,7 @@ export const metadata: Metadata = {
   },
   // og:url を明示（未設定だと root の homepage og:url を継承してしまう）。
   openGraph: {
+    ...getCommonSeoData().openGraph,
     url: `${SITE_ORIGIN}/sitemap-keywords`,
     title: '総合技術監理 キーワード索引',
     description: `技術士・総合技術監理部門のキーワード集 ${CEM_KEYWORD_SET.year} の全キーワード索引。`,
