@@ -26833,6 +26833,20 @@
         "ref": "docs/operations/計測基盤強化ロードマップ.md"
       },
       "plan": null
+    },
+    {
+      "id": "DN-1169",
+      "at": "2026-12-31",
+      "task": "申請中の転職案件（もしも 11 件・A8 6 件）の承認を取り直し、承認分の素材を入れて 20代・第二新卒向けの配置を見直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-13",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 運営者が affiliate:status を実行。もしもは25件すべて読め、申請中7件は台帳どおりで新しい承認なし。リクルートエージェントは画面では申請中だが 12/31 で募集終了のため台帳は unavailable のまま。A8 はログインできずサイトを確認できなかった（判定不能）。残りは npm run affiliate:status -- --asp a8 だけ",
+      "verification": null,
+      "commit": "26261c6e160b"
     }
   ]
 }
