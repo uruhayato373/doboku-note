@@ -148,7 +148,7 @@
       "sceneId": "color",
       "start": 79.7,
       "end": 92.6,
-      "narration": "答案用紙の色も指定されています。Ⅱ-1は緑色、Ⅱ-2は青色、Ⅲは赤色で、解答する番号を明記します。受検年度の指示は、問題用紙で必ず確かめてください。",
+      "narration": "答案用紙の色も指定されています。Ⅱ-1は緑色、Ⅱ-2は青色、Ⅲは赤色で、解答する番号を明記します。受験年度の指示は、問題用紙で必ず確かめてください。",
       "caption": "答案用紙を取り違えない",
       "visual": {
         "kind": "sheet",
@@ -263,15 +263,15 @@
       "sceneId": "year",
       "start": 129.9,
       "end": 142.4,
-      "narration": "ここで注意です。これから読む問題は令和7年度、配点と評価項目は令和8年度の案内の内容です。実際の受検では、その年度の公表資料で確かめてください。",
-      "caption": "形式は受検年度で確認",
+      "narration": "ここで注意です。これから読む問題は令和7年度、配点と評価項目は令和8年度の案内の内容です。実際の受験では、その年度の公表資料で確かめてください。",
+      "caption": "形式は受験年度で確認",
       "visual": {
         "kind": "points",
         "heading": "年度の注意",
         "items": [
           "問題は令和7年度",
           "配点と評価項目は令和8年度の案内",
-          "受検年度の公表資料で確認"
+          "受験年度の公表資料で確認"
         ]
       },
       "sourceRef": "content/site/pe-construction/r07-river-coast/article.mdx"
@@ -2132,8 +2132,8 @@
   "imageDesign": {
     "mode": "codex-pop",
     "scope": "all-body",
-    "revision": "body-diagram-20261230",
-    "coverRevision": "cover-pop-20261230",
+    "revision": "body-diagram-20261231",
+    "coverRevision": "cover-pop-20261231",
     "layout": "diagram-led"
   }
 }
