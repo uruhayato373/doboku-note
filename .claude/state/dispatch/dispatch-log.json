@@ -26697,6 +26697,69 @@
       "note": "受験が正しい資格の残り45本（公開済み20・予約済み25）で、概要欄の受検年度33本とタグの受検対策24本を受験に直し、YouTube に反映した。45本とも読み戻しが一致。受検と受験の訂正はこれで完了し、残るのは停止した版の文面だけ",
       "verification": null,
       "commit": "728cff370daa"
+    },
+    {
+      "id": "DN-1050",
+      "at": "2026-12-31",
+      "task": "Threads で X と同じ返信の運用を始める（運営者のアカウント開設・候補集めと記録の用意・規約の確認）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "blocked",
+      "note": "2026-12-31 運営者の決定: Threads の開始は 2/5 の見直しまで待つ",
+      "verification": null,
+      "commit": "fa566cdaf7fd",
+      "changes": {
+        "待ち": "承認",
+        "再開": "2/5 の SNS の見直し（DN-1006）で、X の返信の効果と Instagram のフォロワー数を見て、始めるかを決めるとき（確認 2027-02-05）"
+      }
+    },
+    {
+      "id": "DN-1050",
+      "at": "2026-12-31",
+      "task": "Threads で X と同じ返信の運用を始める（運営者のアカウント開設・候補集めと記録の用意・規約の確認）",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-09",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "updated",
+      "note": "確認日に合わせる",
+      "verification": null,
+      "commit": "fa566cdaf7fd",
+      "changes": {
+        "時期": "2027-02"
+      }
+    },
+    {
+      "id": "DN-1006",
+      "at": "2026-12-31",
+      "task": "YouTube・X・Instagram の年間計画を 3 か月の実測で見直す",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-11-06",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 Threads を始めるか（DN-1050）も 2/5 の見直しで決める。見るのは X の返信の効果・Instagram のフォロワー数（戦略文書の目安は500人以上）・承認の手間",
+      "verification": null,
+      "commit": "fa566cdaf7fd"
+    },
+    {
+      "id": "DN-1169",
+      "at": "2026-12-31",
+      "task": "申請中の転職案件（もしも 11 件・A8 6 件）の承認を取り直し、承認分の素材を入れて 20代・第二新卒向けの配置を見直す",
+      "kind": "改善",
+      "tier": "mid",
+      "filed": "2026-11-13",
+      "executor": "Claude Code",
+      "session": "64bcd76aaef8f3eda2767c01",
+      "outcome": "observed",
+      "note": "2026-12-31 通知メールで照合: 就職カレッジは 12/24 に否認（台帳を none に）。もしもの残り7件（ビズケン・建設キャリアプラス・アメキャリ・イーチキャリア・ツナグバ・Re:WORK・ミラキャリJob）は承認・否認の通知が見つからず、申請中のままとみられる。A8 は結果の通知メールが来ないので画面で見る",
+      "verification": null,
+      "commit": "fa566cdaf7fd"
     }
   ]
 }
