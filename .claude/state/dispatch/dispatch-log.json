@@ -26987,6 +26987,24 @@
       "note": "2026-12-31 に PR 2184 をマージ（bf05411ec）。OGP Supply の1回目で記事200件と章・入口300件を供給し、入口25枚は R2 で 200 を確認。残りの記事と章は手動の再実行で進行中",
       "verification": null,
       "commit": "4b5f3ed9c557"
+    },
+    {
+      "id": "DN-1575",
+      "at": "2026-12-31",
+      "task": "基準書の章データを noindex で検索から外す（storage に noindex を付けてから robots.txt の Disallow を外す）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-31",
+      "executor": "Claude",
+      "session": "5e65506bb36aa5712c985896",
+      "outcome": "blocked",
+      "note": "2026-12-31 に本番へ反映（da4e8534f）。本番で robots.txt の解除、章データの noindex、404 の転送30本、入口24ページの og:image を確認。サーチコンソールで robots.txt の再クロール（12:55 取得）の後、「ブロックされましたが登録」387件と「ブロックされました」495件の修正の検証を開始した",
+      "verification": null,
+      "commit": "960cf4ab8f2c",
+      "changes": {
+        "待ち": "観測",
+        "再開": "該当の件数が 387 から減ったかを見る（確認 2027-02-11）"
+      }
     }
   ]
 }

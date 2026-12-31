@@ -1064,6 +1064,6 @@ EXP-006 の本判定は予定どおり next_check 2026-08-27 に、カバレッ�
 
 - **観測**（画面の値・最終更新 12/28）: 登録 3,110・未登録 3,980（リダイレクト 1,529・クロール済み未登録 855・noindex 752・robots ブロック 495・404 142・canonical 代替 97・検出未登録 78・重複 31）。手動による対策・セキュリティ・HTTPS・パンくず・データセットの問題は 0
 - **「robots.txt によりブロックされましたが、インデックスに登録しました」387 件**: 画面の上位 10 件はすべて `/standards-data/` の章データ。noindex のヘッダーは付いているが、11/04 に robots.txt で止めたので Google が読めず、章ページからのリンク（854 本）だけで登録される。12/17 の「0 にする作業はしない」はこの副作用を見ていなかった
-- **対応**: 章データへのリンクに `rel="nofollow"` を付けた。robots.txt の Disallow はまだ外さない。外すと 301 の先の storage 側（noindex なし）が登録されうるので、先に storage の `/standards-data/` へ `X-Robots-Tag: noindex` を付ける（DN-1575）。同日に運営者の承認でルールを足し、`.md` と `.jsonld` に noindex が出ることを確かめてから Disallow を外した
+- **対応**: 章データへのリンクに `rel="nofollow"` を付けた。robots.txt の Disallow はまだ外さない。外すと 301 の先の storage 側（noindex なし）が登録されうるので、先に storage の `/standards-data/` へ `X-Robots-Tag: noindex` を付ける（DN-1575）。同日に運営者の承認でルールを足し、`.md` と `.jsonld` に noindex が出ることを確かめてから Disallow を外した。本番反映の後、robots.txt の再クロール（12:55 取得）を待って、この 387 件と「robots.txt によりブロックされました」495 件（上位 10 件はすべて章データ）の「修正を検証」を開始した。404 は意図して残すものがあり合格しないので押していない
 - **404**: 12/01 の書き出し 240 件のうち 151 件は転送済み。親が一意に決まる 30 本を `_redirects` に足した。残りは外部の不正な URL と、対応する記事の無い旧 URL なので 404 のままにする
 - **OGP**: 公開 2,794 ページを全数確認。og:image が無いのは `/` と `/sitemap-keywords` の 2 ページ（ページ側の openGraph が root の値を置き換えていた）。直して、`check-seo-build` に `og_image_missing` を足した。画像 2,637 枚はすべて 200。既定画像の共用は 102 ページ
