@@ -54,6 +54,7 @@ import {
   sleep,
   ROOT,
 } from '../lib/coconala-session.mjs';
+import { parseReplyDeadline } from '../lib/coconala-guards.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { readDataset } from '../lib/dataset-io.mjs';
 
@@ -151,16 +152,6 @@ function parseYen(s) {
 function parseSoldOn(s) {
   const m = String(s || '').match(/(\d{4})\/(\d{2})\/(\d{2})/);
   return m ? `${m[1]}-${m[2]}-${m[3]}` : null;
-}
-
-/** 「期限 8/6 16:00」→ ISO 風文字列。年は販売日の年を採る（表示に年が無いため）。 */
-function parseDeadline(text, soldOn) {
-  const m = String(text || '').match(/期限\s*(\d{1,2})\/(\d{1,2})\s*(\d{1,2}):(\d{2})/);
-  if (!m) return null;
-  const year = (soldOn || '').slice(0, 4) || String(new Date().getFullYear());
-  const [, mo, d, h, mi] = m;
-  // 画面の時刻は JST。時差を付けないと UTC で動く CI の Date.parse が 9 時間ずれて読む
-  return `${year}-${String(mo).padStart(2, '0')}-${String(d).padStart(2, '0')}T${String(h).padStart(2, '0')}:${mi}+09:00`;
 }
 
 async function gotoTab(page, url) {
@@ -281,7 +272,7 @@ async function main() {
     for (const o of targets) {
       if (!(await gotoTab(page, o.talkroomUrl))) { deadlineFailed++; continue; }
       const text = await page.evaluate(() => (document.body?.innerText || '').slice(0, 1500));
-      o.replyDueAt = parseDeadline(text, o.soldOn);
+      o.replyDueAt = parseReplyDeadline(text, o.soldOn);
       if (!o.replyDueAt) deadlineFailed++;
     }
     if (targets.length) {

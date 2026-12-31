@@ -175,7 +175,11 @@ export function buildStages({ today = todayJst(), kdpMonths = [], competitorScan
     },
     {
       id: 'coconala', phase: 'pre', title: 'ココナラの取引・出品分析・売上履歴', timeoutMin: 30, browser: true, selfCommits: true,
-      commands: [{ argv: ['scripts/coconala/coconala-local-routine.mjs'] }],
+      // 2 本目は受注の台帳（orders.json・buyers.json）との突合。台帳に無い取引は記録の保存を止めず、段を warn にして知らせる
+      commands: [
+        { argv: ['scripts/coconala/coconala-local-routine.mjs'] },
+        { argv: ['scripts/checks/check-coconala-orders.mjs'], warn: [1, 2] },
+      ],
       verify: ['coconala-analytics'],
     },
     {

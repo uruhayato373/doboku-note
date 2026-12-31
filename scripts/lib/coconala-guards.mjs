@@ -198,6 +198,21 @@ export function classifyReplyDeadlines(snapOrders, nowMs, { warnHours = 24, fetc
 }
 
 /**
+ * 「期限 8/6 16:00」→ ISO 風文字列（pure）。画面に年が無いので販売日の年を採る。
+ * 販売日より前の日付になるのは年をまたいだ期限（12/30 に売れて期限 1/3）なので翌年にする。
+ * 前の年のままだと「返信期限を経過」の不整合になり、受注スナップショットの保存が止まる。
+ */
+export function parseReplyDeadline(text, soldOn, fallbackYear = new Date().getFullYear()) {
+  const m = String(text || '').match(/期限\s*(\d{1,2})\/(\d{1,2})\s*(\d{1,2}):(\d{2})/);
+  if (!m) return null;
+  const [mo, d, h, mi] = m.slice(1).map((v) => v.padStart(2, '0'));
+  const soldYear = Number((soldOn || '').slice(0, 4)) || null;
+  const year = soldYear && `${soldYear}-${mo}-${d}` < soldOn ? soldYear + 1 : soldYear ?? fallbackYear;
+  // 画面の時刻は JST。時差を付けないと UTC で動く CI の Date.parse が 9 時間ずれて読む
+  return `${year}-${mo}-${d}T${h}:${mi}+09:00`;
+}
+
+/**
  * snapshot が検査に使える状態かを判定する（「検査ゼロを PASS と呼ばない」）。
  * staleDays の既定は台帳 coconala.orders-snapshot の freshness.failDays（scripts/lib/datasets.mjs）。
  * @returns {{ok:boolean, reason?:string, ageDays:number|null}}

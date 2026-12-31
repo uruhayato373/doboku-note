@@ -46,7 +46,7 @@ import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { commitAndPush, onBranch, pushToDevelop } from '../lib/routine-commit.mjs';
 import { commitStageRecords } from '../lib/weekly-collect-commit.mjs';
 import { DOC_META_INDEX_BUILDER } from '../lib/doc-meta-index.mjs';
-import { WEEKLY_REVIEW_LOG } from '../lib/review-automation.mjs';
+import { WEEKLY_REVIEW_LOG } from '../lib/weekly-review-launchd.mjs';
 import { heldNotice, settleStaleBrowsers } from '../lib/stale-browser.mjs';
 import { buildStages, commandFailureReason, judgeRuns, labelFailureReason, previousMonth, resumePlan, runPassed, stageStatus, verifyFailureReason } from '../lib/weekly-collect-plan.mjs';
 import { jstMonth, todayJst } from '../lib/jst-date.mjs';

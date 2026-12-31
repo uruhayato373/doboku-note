@@ -28,6 +28,11 @@
  *   node scripts/checks/check-coconala-orders.mjs --staged    # 関連 staged がある時だけ（pre-commit 用）
  *   node scripts/checks/check-coconala-orders.mjs --no-freshness  # 鮮度ゲートを外す（CI/オフライン用）
  *
+ * --staged で、受注スナップショット（機械が取った事実）だけが staged で orders.json・buyers.json が staged でないときは、
+ * 不整合を警告として出して exit 0 にする。直す先は人が書く台帳なので、取得した事実の保存まで止めない
+ * （2026-12-26: 台帳に無い取引 1 件で土曜の収集のココナラの記録 4 ファイルがまるごと退避された）。
+ * 不整合そのものは、収集の coconala 段の 2 本目（この検査の全検査）と週次レビューの --json が知らせる。
+ *
  * exit: 0=整合 / 1=違反あり / 2=検査不成立（snapshot 欠落・partial・古い）
  * 真実源: .claude/knowledge/reference/coconala-operations.md
  * ---------------------------------------------------------------------------
@@ -62,6 +67,7 @@ const noFreshness = __argv.includes('--no-freshness');
 // --json: 週次レビュー（surfacer）が読む機械可読出力。人向けログは出さない。
 const asJson = __argv.includes('--json');
 
+let snapshotOnly = false;
 if (staged) {
   let changed = '';
   try {
@@ -74,6 +80,8 @@ if (staged) {
     p.includes('scripts/checks/check-coconala-orders.mjs')
   );
   if (!relevant) __exit(0);
+  snapshotOnly = changed.includes(datasetPath('coconala.orders-snapshot')) &&
+    ![datasetPath('coconala.orders'), datasetPath('coconala.buyers'), 'scripts/checks/check-coconala-orders.mjs'].some((p) => changed.split('\n').includes(p));
 }
 
 function readJsonOrParseError(path) {
@@ -272,10 +280,10 @@ if (asJson) {
     buyerNotes: buyerInfos,
     snapshotAgeDays: Number(ageDays.toFixed(1)),
     tabsOk: snap.scan?.tabsOk ?? null, tabsTotal: snap.scan?.tabsTotal ?? null,
-    actionCount: actions.length, warningCount: warnings.length,
-    actions, warnings,
+    actionCount: actions.length, warningCount: warnings.length, violationCount: violations.length,
+    actions, warnings, violations,
   }, null, 2) + '\n');
-  __exit(actions.length || warnings.length ? 1 : 0);
+  __exit(actions.length || warnings.length || violations.length ? 1 : 0);
 }
 console.log(
   `${TAG} 実検査 ココナラ側 取引 ${snapOrders.length} 件 / orders.json ${logOrders.length} 件 / ` +
@@ -315,6 +323,12 @@ if (violations.length) {
   for (const v of violations) console.error(`  - ${v}`);
   console.error('');
   console.error('   運用・スキーマの真実源: .claude/knowledge/reference/coconala-operations.md');
+  if (snapshotOnly) {
+    console.error('   取得したスナップショットの保存は止めない。台帳（orders.json・buyers.json）を直すこと');
+    __exit(0);
+  }
+  // 最後の 1 行は土曜の収集が段の理由として記録する（weekly-collect の lastLine）
+  console.error(`${TAG} ✗ 不整合 ${violations.length} 件（1 件目: ${violations[0]}）`);
   __exit(1);
 }
 console.log('');

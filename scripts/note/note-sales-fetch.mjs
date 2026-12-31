@@ -51,6 +51,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { resolveKnownSaleEntry, resolveSaleEntry, reconcileTotal, canonicalizeProductId, emptyDetailVerdict, publishedUnresolved } from '../lib/sales-normalize.mjs';
 import { bankArticleIndex } from '../lib/note-bank-articles.mjs';
+import { publishedArticleIndex } from '../lib/note-published-product-ids.mjs';
 import { catalogMagazines } from '../lib/sales-mapping.mjs';
 import { leanContextOptions } from '../lib/playwright-launch.mjs';
 import { describeReauthResult, isNoteReauthPage, noteReauthMarkPath, passNoteReauth } from '../lib/note-reauth.mjs';
@@ -262,6 +263,9 @@ try {
   // 4. 正規化・検算
   const magazines = loadMagazines();
   const bankIndex = bankArticleIndex();
+  const publishedPath = join(ROOT, datasetPath('state.note-published'));
+  const publishedItems = existsSync(publishedPath) ? JSON.parse(readFileSync(publishedPath, 'utf8')).items : [];
+  const publishedIndex = publishedArticleIndex(publishedItems, readFileSync(join(ROOT, 'src/lib/note-magazines.ts'), 'utf8'));
   const log = existsSync(SALES_LOG) ? JSON.parse(readFileSync(SALES_LOG, 'utf8')) : { version: 1, currency: 'JPY', sales: [] };
   const entries = [];
   let unknownIdx = 0;
@@ -269,7 +273,7 @@ try {
     const dateIso = toIsoDate(r.date);
     const price = Number(r.priceText.replace(/[^\d]/g, ''));
     const cleanTitle = r.title.replace(/^(?:記事購入|マガジン|メンバーシップ)[・･]/, '');
-    const resolved = resolveKnownSaleEntry(cleanTitle, log.sales) ?? resolveSaleEntry({ title: r.title, date: dateIso }, magazines, unknownIdx, bankIndex);
+    const resolved = resolveKnownSaleEntry(cleanTitle, log.sales) ?? resolveSaleEntry({ title: r.title, date: dateIso }, magazines, unknownIdx, bankIndex, publishedIndex);
     if (!resolved.resolved) unknownIdx++;
     // 販売履歴の表示は「記事購入・<題名>」「マガジン・<題名>」「メンバーシップ・<プラン>」。ログの title は題名だけ
     entries.push({ date: dateIso, productId: canonicalizeProductId(resolved.productId), title: cleanTitle, type: resolved.type, price });
@@ -290,8 +294,7 @@ try {
   console.log('[5] 検算 OK');
 
   // 公開中の記事の売上は unknown のまま書かない（資格に分類できず書き戻しが止まる・DN-1262）
-  const publishedPath = join(ROOT, datasetPath('state.note-published'));
-  const stuck = publishedUnresolved(entries, existsSync(publishedPath) ? JSON.parse(readFileSync(publishedPath, 'utf8')).items : []);
+  const stuck = publishedUnresolved(entries, publishedItems);
   if (stuck.length > 0) {
     console.error(`ABORT: 公開中の記事の売上 ${stuck.length} 件の productId を引けない。1 バイトも書き込まない`);
     for (const x of stuck) console.error(`  - ${x.date} 「${x.title}」 ${x.path ?? ''}（utmCampaign: ${x.utmCampaign ?? '無し'}）`);

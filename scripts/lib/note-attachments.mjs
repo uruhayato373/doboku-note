@@ -16,8 +16,7 @@
 import { readdirSync, readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
 import { datasetPath } from './datasets.mjs';
-import { deliveryCopy, matchesDelivery } from './note-delivery-copy.mjs';
-import { PDF_PROMISE_RE } from './note-frontmatter.mjs';
+import { PDF_PROMISE_RE, deliveryCopy, matchesDelivery } from './note-delivery-copy.mjs';
 import { listFiles } from './fs-walk.mjs';
 
 /** 型別 article-II1.md 等を落とさない（`join()` の `\` 区切りに引っかからないようファイル名で判定する）。 */

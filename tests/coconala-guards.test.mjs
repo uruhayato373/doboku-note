@@ -23,7 +23,7 @@ import {
   resolveThumb,
   parseInquiryDate,
   inquiryClockMs, approvedThumbOnlyLocal } from '../scripts/lib/coconala-guards.mjs';
-import { findPausedServiceLinks } from '../scripts/lib/coconala-guards.mjs';
+import { findPausedServiceLinks, parseReplyDeadline } from '../scripts/lib/coconala-guards.mjs';
 
 /** 本日のカタログを模したフィクスチャ */
 const CATALOG = [
@@ -399,4 +399,16 @@ test('承認済み画像が手元にだけあり退避台帳に無いときだ�
   assert.equal(approvedThumbOnlyLocal({ thumb: local, approvedPath: 'content/coconala/assets/pop/x.png', inLedger: true }), false);
   assert.equal(approvedThumbOnlyLocal({ thumb: { source: 'approved', where: 'ledger' }, approvedPath: 'content/coconala/assets/pop/x.png', inLedger: true }), false);
   assert.equal(approvedThumbOnlyLocal({ thumb: { source: 'flat', where: 'local' }, approvedPath: null, inLedger: false }), false);
+});
+
+test('返信期限の年は販売日から決め、年をまたぐ期限は翌年にする', () => {
+  assert.equal(parseReplyDeadline('期限 8/6 16:00', '2026-08-04'), '2026-08-06T16:00+09:00');
+  assert.equal(parseReplyDeadline('期限 12/31 9:05', '2026-12-31'), '2026-12-31T09:05+09:00', '販売日と同じ日は今年');
+  assert.equal(parseReplyDeadline('期限 1/3 10:00', '2026-12-30'), '2027-01-03T10:00+09:00');
+  assert.equal(parseReplyDeadline('期限 1/3 10:00', null, 2027), '2027-01-03T10:00+09:00');
+  assert.equal(parseReplyDeadline('納品確認待ち', '2026-12-30'), null);
+  // 前の年のままだと「経過」になり、年末年始の取引で不整合が出ていた
+  const order = { talkroomId: '1', unreplied: true, replyDueAt: parseReplyDeadline('期限 1/3 10:00', '2026-12-31') };
+  const now = Date.parse('2027-01-02T09:30:00+09:00');
+  assert.ok(!classifyReplyDeadlines([order], now, { fetchedAtMs: now }).some((d) => d.level === 'expired'));
 });
