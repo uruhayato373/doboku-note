@@ -183,8 +183,9 @@ export async function attachFileInEditor(page, fileAbs, { anchor = null, timeout
 /**
  * 添付ファイル名 → ローカル実ファイルの解決。記事 dir 直下と dir/pdf/ を探す。
  * 復元できない添付が1つでもあれば呼び出し側は**全文置換をしない**（消して戻せない状態を作らない）。
+ * 同名が 2 本あるときは pickDuplicate（版の照合・note-pdf-freshness の pickRegisteredCopy）が選んだ 1 本だけを使う。
  */
-export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, join, copy = null }) {
+export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, join, copy = null, pickDuplicate = () => null }) {
   const pool = [];
   for (const d of [articleDir, join(articleDir, 'pdf')]) {
     if (!existsSync(d)) continue;
@@ -203,7 +204,12 @@ export function resolveLocalFiles(names, articleDir, { existsSync, readdirSync, 
       if (deliveryProblem(copy)) missing.push(base);
       else resolved.push({ base: copy.name, abs: copy.path });
     } else if (matches.length === 1) resolved.push(matches[0]);
-    else missing.push(base);
+    else {
+      const picked = matches.length > 1 ? pickDuplicate(matches.map((m) => m.abs)) : null;
+      const match = picked && matches.find((m) => m.abs === picked);
+      if (match) resolved.push(match);
+      else missing.push(base);
+    }
   }
   return { resolved, missing, poolSize: pool.length };
 }

@@ -90,7 +90,7 @@ import { extractBodyImages, insertImagesAtPlaceholders, insertImagesAfterAnchors
 import { insertTocBlock } from '../lib/note-toc.mjs';
 import { assertLiveBody, expectedFreePreviewMin, extractSourceUrls, formatLiveIssues, fetchNoteBody, fetchNoteData, liveBodyText, visibleProbeLines, pickUpdateProbes, visibleHrefs, pickUpdateHrefs, updateVerdict } from '../lib/note-live-check.mjs';
 import { publishLive, resolveMemberTrial } from '../lib/note-live-publish.mjs';
-import { staleProblem } from '../lib/note-pdf-freshness.mjs';
+import { pickRegisteredCopy, staleProblem } from '../lib/note-pdf-freshness.mjs';
 import { attachFileInEditor, listAttachedFiles, resolveLocalFiles } from '../lib/note-attach.mjs';
 import { deliveryCopy, deliveryProblem } from '../lib/note-delivery-copy.mjs';
 import { clearAttachmentLoss, expectedPdfs, isDraftOnlyLoss, publicAttachmentCount } from '../lib/note-attachments.mjs';
@@ -453,7 +453,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
       const expected = expectedPdfs(abs, { root: ROOT });
       const { data } = await fetchNoteData(noteId);
       const publishedCount = publicAttachmentCount(data, noteId);
-      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join, copy });
+      const files = resolveLocalFiles(expected, dir0, { existsSync, readdirSync, join, copy, pickDuplicate: (files) => pickRegisteredCopy(files, dir0, ROOT) });
       if (!files.missing.length && isDraftOnlyLoss({ editorCount: 0, expectedCount: expected.length, publishedCount })) {
         toReattach = files.resolved;
         console.log(`[3-pre] --reattach-pdf: 下書きだけ添付が無い（公開版は ${publishedCount} 件）→ 置換後に貼り直す（${toReattach.map((r) => r.base).join(' / ')}）`);
@@ -469,7 +469,7 @@ async function updateArticle(page, article, probe, parts = ['body'], sync = {}) 
   }
   if (attachedPdfs.length && REATTACH_PDF) {
     const dir = dirname(abs);
-    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join, copy });
+    const { resolved, missing, poolSize } = resolveLocalFiles(attachedPdfs, dir, { existsSync, readdirSync, join, copy, pickDuplicate: (files) => pickRegisteredCopy(files, dir, ROOT) });
     if (missing.length) {
       // **エディタを一切触っていない段階で止まる**（[3a] emptied / [3b] pasted の前）。
       // 汎用の中断理由にすると次回 --force-retry ゲートに掛かり、PDF を用意しても
