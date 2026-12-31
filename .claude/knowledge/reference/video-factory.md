@@ -218,3 +218,5 @@ npm run youtube-daily -- run     # 関連動画を記録したショートの予
 2. 改訂を書いていないエージェントが 1 本ずつ読み、`[{ publicationId, toSha256, verdict, note }]` を返す。`--record <判定.json>` で計画へ写す。迷ったら fail
 3. `npm run registry -- auto-approve-metadata --plan <計画> --commit` で承認を書く。全件が関門に通らないと 1 件も書かない
 4. develop へ入れてから、`youtube-single-publish.yml` を mode=`sync-funnel` で試しの計画に対して回し、読み戻しの一致を見て残りを回す。同じ関門を反映の直前にも通し、YouTube の文面が計画の変更前とも変更後とも違えば止まる。途中で止まったら同じ計画で打ち直す（反映済みは飛ばす）
+
+語の訂正（概要欄とタグ）は、計画の `repairKind` を `wording` にし、`fromTags`・`toTags` も入れる。公開済み・予約済み・ショートを 1 つの計画に混ぜられ、全件の今の文面を確かめてから 1 本目を書く。投稿の道具が足した識別のタグ（`dn-…`）は残る。承認は運営者が自分の端末で `registry approve` を打つ。
