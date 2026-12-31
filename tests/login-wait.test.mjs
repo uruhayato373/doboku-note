@@ -11,7 +11,8 @@ const can = (service, url, extra = {}) => {
 };
 
 test('A8: 外部のログインページと /sso/login では動かさず、管理画面に着いたら動かす', () => {
-  assert.equal(can('a8', 'https://sso.example.com/authorize'), false);
+  assert.equal(can('a8', 'https://auth.a8.net/realms/a8/protocol/openid-connect/auth'), false);
+  assert.equal(can('a8', 'https://media-console.a8.net/sso-migration'), false);
   assert.equal(can('a8', 'https://media-console.a8.net/sso/login'), false);
   assert.equal(can('a8', 'https://media-console.a8.net/top'), true);
 });

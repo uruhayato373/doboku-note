@@ -87,6 +87,8 @@ export function loadAuthAdapter(serviceId, options) {
       ...adapter,
       checkUrl: `${config.a8.baseUrl}${config.a8.homePath}`,
       expectedMarkers: [config.a8.mediaId].filter(Boolean),
+      // ログインは auth.a8.net、初回の切り替えは管理画面と同じホストの /sso-migration（2026-12-31 に確認）
+      expiredPattern: new RegExp(config.a8.reAuthPattern, 'i'),
     };
   }
   if (serviceId === 'moshimo') {
