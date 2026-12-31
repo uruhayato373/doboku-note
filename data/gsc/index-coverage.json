@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T08:23:47.000Z",
+  "updated_at": "2026-12-31T09:12:15.994Z",
   "entries": [
     {
       "date": "2026-04-27",
@@ -1274,6 +1274,119 @@
         }
       },
       "batch_file": "2026-12-24T08-09-05.json",
+      "notes": "weekly cron (index-coverage.yml・周回 2 回で全件)"
+    },
+    {
+      "date": "2026-12-31",
+      "run_at": "2026-12-31T09:12:15.994Z",
+      "sitemap_urls": 2793,
+      "inspected": 2793,
+      "indexed": 2602,
+      "discovered_not_indexed": 49,
+      "crawled_not_indexed": 101,
+      "redirect": 0,
+      "not_found": 0,
+      "excluded_noindex": 0,
+      "other": 41,
+      "indexed_ratio": 0.932,
+      "by_qualification": {
+        "administrative-scrivener": {
+          "inspected": 35,
+          "indexed": 21,
+          "ratio": 0.6
+        },
+        "applied-information-engineer": {
+          "inspected": 87,
+          "indexed": 69,
+          "ratio": 0.7931034482758621
+        },
+        "building-construction": {
+          "inspected": 19,
+          "indexed": 18,
+          "ratio": 0.9473684210526315
+        },
+        "civil-construction-1": {
+          "inspected": 189,
+          "indexed": 173,
+          "ratio": 0.9153439153439153
+        },
+        "civil-construction-2": {
+          "inspected": 61,
+          "indexed": 57,
+          "ratio": 0.9344262295081968
+        },
+        "concrete-chief-engineer": {
+          "inspected": 20,
+          "indexed": 19,
+          "ratio": 0.95
+        },
+        "concrete-diagnostician": {
+          "inspected": 19,
+          "indexed": 14,
+          "ratio": 0.7368421052631579
+        },
+        "concrete-engineer": {
+          "inspected": 18,
+          "indexed": 18,
+          "ratio": 1
+        },
+        "fundamental-information-engineer": {
+          "inspected": 30,
+          "indexed": 29,
+          "ratio": 0.9666666666666667
+        },
+        "it-passport": {
+          "inspected": 28,
+          "indexed": 11,
+          "ratio": 0.39285714285714285
+        },
+        "pavement": {
+          "inspected": 16,
+          "indexed": 10,
+          "ratio": 0.625
+        },
+        "pe-comprehensive-management": {
+          "inspected": 741,
+          "indexed": 684,
+          "ratio": 0.9230769230769231
+        },
+        "pe-construction": {
+          "inspected": 239,
+          "indexed": 236,
+          "ratio": 0.9874476987447699
+        },
+        "pe-first-stage": {
+          "inspected": 181,
+          "indexed": 176,
+          "ratio": 0.9723756906077348
+        },
+        "pe-fisheries": {
+          "inspected": 4,
+          "indexed": 4,
+          "ratio": 1
+        },
+        "pe-water-supply": {
+          "inspected": 4,
+          "indexed": 4,
+          "ratio": 1
+        },
+        "pipe-work": {
+          "inspected": 23,
+          "indexed": 23,
+          "ratio": 1
+        },
+        "rccm": {
+          "inspected": 8,
+          "indexed": 8,
+          "ratio": 1
+        },
+        "surveyor": {
+          "inspected": 28,
+          "indexed": 25,
+          "ratio": 0.8928571428571429
+        }
+      },
+      "batch_file": "2026-12-31T08-53-14.json",
       "notes": "weekly cron (index-coverage.yml・周回 2 回で全件)"
     }
   ]
