@@ -26959,6 +26959,34 @@
       "note": "Brevo の作業は運営者があとで行う（2026-12-31）。まだ何も作っていない。手順: (1) CRM → Contacts → Lists → Create a list で「doboku-note 汎用」を作る。フォルダは「技術士一次 R8 速報」と同じ。連絡先は入れない・速報のリストから写さない（同意の範囲が違う） (2) 確認メールのひな型を作る（文面はエージェントが用意） (3) Marketing → Forms → Sign-up → Create sign-up form で登録フォームを作り、メール欄・同意のチェック・(1) のリスト・Double confirmation email をつなぐ (4) Share の iframe の URL をエージェントに渡す。その後 /mail の登録ページと入口の PR を作る。メニュー名は公式ヘルプで確認・実画面は未確認",
       "verification": null,
       "commit": "68938816a351"
+    },
+    {
+      "id": "DN-1575",
+      "at": "2026-12-31",
+      "task": "基準書の章データを noindex で検索から外す（storage に noindex を付けてから robots.txt の Disallow を外す）",
+      "kind": "不具合",
+      "tier": "mid",
+      "filed": "2026-12-31",
+      "executor": "Claude",
+      "session": "5e65506bb36aa5712c985896",
+      "outcome": "observed",
+      "note": "2026-12-31 に手順1〜3を実施。運営者の承認で Cloudflare の応答ヘッダー変換ルールを足し、storage の .md と .jsonld に noindex が出ることを確認。robots.txt の Disallow を外す PR 2185 を develop へマージ（f625fffd5）。残りは本番反映と、反映後の「修正を検証」、6週後の件数の確認",
+      "verification": null,
+      "commit": "4b5f3ed9c557"
+    },
+    {
+      "id": "DN-1576",
+      "at": "2026-12-31",
+      "task": "サイトの OGP 画像の意匠を 1 系統にそろえる",
+      "kind": "意思決定",
+      "tier": "hold",
+      "filed": "2026-12-31",
+      "executor": "Claude",
+      "session": "5e65506bb36aa5712c985896",
+      "outcome": "observed",
+      "note": "2026-12-31 に PR 2184 をマージ（bf05411ec）。OGP Supply の1回目で記事200件と章・入口300件を供給し、入口25枚は R2 で 200 を確認。残りの記事と章は手動の再実行で進行中",
+      "verification": null,
+      "commit": "4b5f3ed9c557"
     }
   ]
 }
