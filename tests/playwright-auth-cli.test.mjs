@@ -289,6 +289,7 @@ test('対話ログインは本人確認画面を閉じず、人間の完了後�
   const snapshots = [
     { url: 'https://note.com/login', text: 'CAPTCHA', title: '' },
     { url: 'https://note.com/', text: 'ログイン後', title: '' },
+    { url: 'https://note.com/', text: 'ログイン後', title: '' },
     { url: 'https://note.com/settings/account', text: 'dobokunote', title: '' },
   ];
   let closed = false;
@@ -308,6 +309,24 @@ test('対話ログインは本人確認画面を閉じず、人間の完了後�
     assert.deepEqual(events.slice(0, 4), ['goto', 'snapshot', 'wait', 'snapshot']);
     assert.deepEqual(navigations, ['http://127.0.0.1/login', 'https://note.com/settings/account']);
     assert.equal(closed, true);
+  } finally {
+    rmSync(f.base, { recursive: true, force: true });
+  }
+});
+
+test('外部のログインページにいる間は画面を動かさない（2026-12-31・A8 の SSO）', async () => {
+  const f = makeFixture();
+  const navigations = [];
+  const page = {
+    goto: async (url) => { navigations.push(url); },
+    evaluate: async () => ({ url: 'https://sso.example.com/authorize', text: 'メールアドレス', title: '' }),
+    waitForTimeout: async () => { await new Promise((resolve) => setTimeout(resolve, 5)); },
+  };
+  const browser = { pages: () => [page], close: async () => {} };
+  try {
+    const result = await loginAuthService({ ...f, timeoutMs: 60, playwright: { chromium: { launchPersistentContext: async () => browser } } }, 'note');
+    assert.equal(result.ok, false);
+    assert.deepEqual(navigations, ['http://127.0.0.1/login']);
   } finally {
     rmSync(f.base, { recursive: true, force: true });
   }

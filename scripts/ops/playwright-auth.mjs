@@ -35,6 +35,7 @@ import {
 import { acquireAuthLock, readAuthLock, withAuthLock } from '../lib/playwright-auth-lock.mjs';
 import { captureAuthSnapshot, classifyAuthSnapshot, loadAuthAdapter, pollAuthStatus } from '../lib/playwright-auth-adapters.mjs';
 import { mergeLeanOptions } from '../lib/playwright-launch.mjs';
+import { canLeaveLoginPage, hostsOf } from '../lib/login-wait.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { escapeRegExp } from '../lib/regexp-escape.mjs';
 
@@ -436,6 +437,8 @@ export async function loginAuthService(context = {}, service) {
       await opened.page.goto(adapter.loginUrl, { waitUntil: 'domcontentloaded', timeout: context.timeoutMs ?? 60000 });
       const deadline = Date.now() + (context.timeoutMs ?? 600000);
       let result = { status: 'unknown', reason: 'account assert未確認' };
+      let previousUrl = null;
+      const settledHosts = [...adapter.settledHosts, ...hostsOf(adapter.checkUrl)];
       while (Date.now() < deadline) {
         const current = await captureAuthSnapshot(service, opened.page).catch(() => ({ url: opened.page.url() }));
         result = classifyAuthSnapshot(adapter, current);
@@ -445,12 +448,17 @@ export async function loginAuthService(context = {}, service) {
           await opened.page.waitForTimeout(2500);
           continue;
         }
-        if (!adapter.expiredPattern.test(current.url ?? '')) {
+        // ログインを終えて落ち着いたときだけ確認ページへ移す（入力中の画面を奪わない）
+        if (canLeaveLoginPage({ ...current, previousUrl, settledHosts, loginPattern: adapter.expiredPattern })) {
           await opened.page.goto(adapter.checkUrl, { waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {});
-          await opened.page.waitForTimeout(1000);
-          result = classifyAuthSnapshot(adapter, await captureAuthSnapshot(service, opened.page));
+          // 口座の表示はあとから描画される。描画を待たずに開き直すと、いつまでも読めない
+          result = await pollAuthStatus(
+            async () => classifyAuthSnapshot(adapter, await captureAuthSnapshot(service, opened.page).catch(() => ({ url: opened.page.url() }))),
+            { sleep: (ms) => opened.page.waitForTimeout(ms) },
+          );
           if (result.status === 'authenticated') break;
         }
+        previousUrl = current.url;
         await opened.page.waitForTimeout(2500);
       }
       if (result.status === 'authenticated' && opened.statePath) {

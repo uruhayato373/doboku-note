@@ -6,6 +6,7 @@ import { readAccountText } from './x-ui.mjs';
 import { getServiceEntry } from './playwright-auth-profile.mjs';
 import { GSC_PROPERTY, NOTE_CREATOR } from './site-identity.mjs';
 import { readDataset } from './dataset-io.mjs';
+import { hostsOf } from './login-wait.mjs';
 
 function baseAdapter(serviceId, options) {
   const entry = getServiceEntry(serviceId, { cwd: options.repoRoot });
@@ -21,6 +22,8 @@ function baseAdapter(serviceId, options) {
     expiredPattern: /(?:\/login|\/signin|ServiceLogin|InteractiveLogin|re-authentication)/i,
     // account marker が見つからないときに「ログアウトの証拠」として扱う本文（任意）
     loggedOutMarkers: [],
+    // ログインを終えたあとに着くホスト（checkUrl のホストは常に含む）。ここ以外（外部のログインページ）では auth:login が画面を動かさない
+    settledHosts: hostsOf(entry.loginUrl),
   };
 }
 
@@ -69,6 +72,8 @@ export function loadAuthAdapter(serviceId, options) {
       // 2026-09-21: 明示しないと URL にも本文にも property が出ず authenticated なのに unknown になった。
       checkUrl: `${config.gsc?.baseUrl ?? adapter.checkUrl}?resource_id=${encodeURIComponent(GSC_PROPERTY)}`,
       expectedMarkers: [property].filter(Boolean),
+      // accounts.google.com はログインの途中。終えると myaccount へ着く
+      settledHosts: ['myaccount.google.com'],
       // 未ログインの GSC は /login ではなく紹介ページ（/search-console/about）へ退避する。
       expiredPattern: /(?:\/search-console\/about|\/login|\/signin|ServiceLogin|InteractiveLogin)/i,
       // 権限の無いアカウントは /search-console/not-verified に着く。URL に property が残るため marker だけでは通ってしまう。
