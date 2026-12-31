@@ -254,7 +254,7 @@ export const WRITERS = {
   // --- data/ ---
   'coconala.orders': { writer: ['skill:coconala-order', 'human'], note: '受注の追記は coconala-order の手順、納品・クローズの欄は運営者' },
   'coconala.thumb-approved': ['human'],
-  'x.own-posts': ['script:x-own-metrics', 'automation:weekly-review'],
+  'x.own-posts': { writer: ['script:registry', 'script:x-own-metrics'], note: '画面で見た投稿の記録は registry の record-x-posts。x-own-metrics の採取は 2026-12-31 から止め、過去の記録の集計だけに使う' },
   'x.reposted': ['file:scripts/x-repost/x-repost-exec.ts'],
   'x.reply-log': ['script:x-reply-log'],
   'instagram.insights': ['script:fetch-ig-insights'],

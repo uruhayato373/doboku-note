@@ -10,6 +10,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { idShapeIssues, pubIdOf } from './content-registry.mjs';
+import { jstClock } from './jst-date.mjs';
 import { readJsonIf } from './json-io.mjs';
 import { X_HANDLE } from './site-identity.mjs';
 import { parseTweetBlocks } from './x-tweets-md.mjs';
@@ -98,6 +99,34 @@ export function xRetirePlan(reg, folderExists, now = new Date()) {
     if (kept === 0) out.removeWorks.push({ exam: w.exam, id: w.id });
   }
   return out;
+}
+
+/** X の投稿 ID（snowflake）に入っている投稿時刻（ミリ秒） */
+export const xPostTimeMs = (id) => Number((BigInt(id) >> 22n) + 1288834974657n);
+
+export const X_SCREEN_SOURCE = 'X の画面で見た投稿の一覧（registry record-x-posts）';
+
+/**
+ * X の画面で見た投稿（URL と本文）を、自分の投稿の一覧（x.own-posts）の 1 回分にする。
+ * 投稿時刻は投稿 ID から求める。いいね・リポストは見ていないので null（0 と書かない）。
+ * @param {{ url: string, text: string }[]} seen
+ * @param {Date} [now]
+ */
+export function screenOwnPosts(seen, now = new Date()) {
+  if (!Array.isArray(seen) || !seen.length) throw new Error('画面で見た投稿が 0 件（記録しない）');
+  const posts = seen.map(({ url, text } = {}, i) => {
+    const m = String(url ?? '').match(/^https:\/\/x\.com\/([^/]+)\/status\/(\d+)$/);
+    if (!m || m[1] !== X_HANDLE) throw new Error(`${i + 1} 件目: @${X_HANDLE} の投稿の URL でない: ${url}`);
+    if (!String(text ?? '').trim()) throw new Error(`${i + 1} 件目: 本文が無い: ${url}`);
+    const at = xPostTimeMs(m[2]);
+    if (at > now.getTime()) throw new Error(`${i + 1} 件目: 投稿 ID の時刻が未来: ${url}`);
+    const postedAtJst = jstClock(at).toISOString().replace('Z', '+09:00');
+    return { id: m[2], text, likes: null, rts: null, postedAtJst, date: postedAtJst.slice(0, 10), hour: Number(postedAtJst.slice(11, 13)) };
+  });
+  return {
+    schemaVersion: 1, handle: X_HANDLE, fetchedAt: `${jstClock(now).toISOString().slice(0, 19)}+09:00`, followers: null,
+    unavailableMetrics: ['impressions', 'replies', 'profileClicks', 'likes', 'rts'], source: X_SCREEN_SOURCE, posts,
+  };
 }
 
 /** 照合に使う本文（URL・#タグ・空白を落とす。own-posts は t.co の短縮 URL になるため） */

@@ -17,6 +17,7 @@
  *   npm run registry -- record-instagram-posted --pub <公開ID> --permalink <URL> --publish-at <ISO+09:00> [--commit]   # キューを通らない公開（Business Suite の旧予約など）を運営者が確かめた URL で記録する
  *   npm run registry -- import-x --folder <下書きフォルダ> [--exam <資格>] [--slot <年間の枠>] [--commit]  # X の 1 フォルダの、台帳に無い投稿の行だけを draft で足す
  *   npm run registry -- approve-x-plan --plan <月次計画> [--expect <digest>]  # X の月次計画の投稿をまとめて承認（--expect は運営者だけ・なしは一覧と digest）
+ *   npm run registry -- record-x-posts --from <JSON> [--commit]   # X の画面で見た自分の投稿 [{ url, text }] を data/x/own-posts に記録する（時刻は投稿 ID から・いいね等は欠測。次に reconcile-x）
  *   npm run registry -- reconcile-x [--commit]            # 予約の日時を過ぎた X の行を自分の投稿の一覧（data/x/own-posts）と照合して published に
  *   npm run registry -- retire-x [--commit]               # 下書きフォルダを消した X の作品の行を片付ける（止めた行・下書きを消す。投稿済みは文面の場所を外して残す）
  *   npm run registry -- prepare-youtube-revision --pub <元の公開ID> --variant <新版名> [--copy <同作品内のJSON#fragment>] [--refresh-draft] [--related-to <新版通常動画ID>] [--publish-at <日時>] [--commit --expect <digest>]
@@ -49,7 +50,7 @@
  *
  * npm run registry -- publish-youtube-revision --pub <新公開ID> --phase upload — 個別改訂版。upload/schedule/verify、既定は外部通信なし。--commit --expect <digest>でのみ実行。結果不明は再送せずverify、承認・日時・Shorts関連先条件と停止後の扱いはcontent-registry.md参照。制作担当が実行前に結果を読む
  */
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { execFileSync } from 'node:child_process';
@@ -70,7 +71,7 @@ const { values: args, positionals } = parseArgs({
   options: {
     channel: { type: 'string' }, exam: { type: 'string' }, status: { type: 'string' },
     'pack-dir': { type: 'string' }, 'video-id': { type: 'string' }, 'only-new': { type: 'boolean' }, folder: { type: 'string' }, slot: { type: 'string' }, commit: { type: 'boolean' }, delete: { type: 'boolean' },
-    pub: { type: 'string' }, plan: { type: 'string' }, media: { type: 'string' }, stage: { type: 'string' }, expect: { type: 'string' }, reason: { type: 'string' },
+    pub: { type: 'string' }, from: { type: 'string' }, plan: { type: 'string' }, media: { type: 'string' }, stage: { type: 'string' }, expect: { type: 'string' }, reason: { type: 'string' },
     variant: { type: 'string' }, 'related-to': { type: 'string' }, 'publish-at': { type: 'string' },
     phase: { type: 'string' }, copy: { type: 'string' }, 'refresh-draft': { type: 'boolean' },
     avg: { type: 'string' }, blocks: { type: 'string' }, cover: { type: 'string' }, 'stage-r2': { type: 'boolean' }, permalink: { type: 'string' },
@@ -645,6 +646,25 @@ async function importX() {
   console.log('書いた');
 }
 
+/** X の画面で見た自分の投稿を、自分の投稿の一覧（data/x/own-posts）へ記録する。同じ日の画面の記録には足し、別の取り方の記録は上書きしない */
+async function recordXPosts() {
+  const { screenOwnPosts, X_SCREEN_SOURCE } = await import('../lib/registry-x-ops.mjs');
+  const { formatDataset, writeDataset } = await import('../lib/dataset-write.mjs');
+  if (!args.from) throw new Error('record-x-posts には --from <画面で見た投稿の JSON> が要る');
+  const seen = JSON.parse(readFileSync(resolve(args.from), 'utf8'));
+  const store = screenOwnPosts(seen);
+  const values = { date: store.fetchedAt.slice(0, 10) };
+  const prev = readJsonIf(ROOT, datasetPath('x.own-posts', values));
+  if (prev && prev.source !== X_SCREEN_SOURCE) throw new Error(`同じ日に別の取り方の記録がある: ${datasetPath('x.own-posts', values)}`);
+  const byId = new Map([...(prev?.posts ?? []), ...store.posts].map((p) => [p.id, p]));
+  store.posts = [...byId.values()].sort((a, b) => (a.postedAtJst < b.postedAtJst ? -1 : 1));
+  const { file } = formatDataset('x.own-posts', store, { values });
+  console.log(`画面で見た投稿 ${seen.length} 件 → ${file}（合計 ${store.posts.length} 件・${store.posts[0].postedAtJst.slice(0, 16)}〜${store.posts.at(-1).postedAtJst.slice(0, 16)}）`);
+  if (!args.commit) { console.log('dry-run（書いていない）。書くときは --commit'); return; }
+  writeDataset(ROOT, 'x.own-posts', store, { values });
+  console.log('書いた。次は npm run registry -- reconcile-x');
+}
+
 /** 予約の日時を過ぎた X の行を、自分の投稿の一覧（data/x/own-posts）と照合して published にする */
 async function reconcileX() {
   const { loadXPosts } = await import('../lib/registry-x-store.mjs');
@@ -656,7 +676,7 @@ async function reconcileX() {
   const latest = own.posts.reduce((m, p) => (p.postedAtJst > m ? p.postedAtJst : m), '');
   const r = reconcileXPosts(loadXPosts(ROOT, { reg }), own);
   console.log(`照合の対象（予約の日時を過ぎた approved・scheduled）${r.target} 件 → 結べた ${r.matched.length}・結べない ${r.unmatched.length}（うち文面なし ${r.noText}）`);
-  console.log(`  自分の投稿の一覧: ${own.posts.length} 件・最新 ${latest || 'なし'}（これより後の投稿は結べない。先に npm run x-own-metrics）`);
+  console.log(`  自分の投稿の一覧: ${own.posts.length} 件・最新 ${latest || 'なし'}（これより後の投稿は結べない。先に X の画面で見て record-x-posts）`);
   if (!args.commit) { console.log('dry-run（台帳へは書いていない）。書くときは --commit'); return; }
   const byExam = new Map();
   for (const { post, own: o } of r.matched) byExam.set(post.exam, [...(byExam.get(post.exam) ?? []), publishedRow(post.row, o, datasetDir('x.own-posts'))]);
@@ -794,9 +814,9 @@ async function replaceYoutubeCover() {
   console.log(JSON.stringify(await applyCoverReplace(ROOT, plan, google.youtube({ version: 'v3', auth, retry: false })), null, 2));
 }
 
-const commands = { 'auto-approve-metadata': autoApproveMetadata, 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'record-instagram-posted': recordInstagramPosted, 'import-x': importX, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
+const commands = { 'auto-approve-metadata': autoApproveMetadata, 'replace-youtube-cover': replaceYoutubeCover, list, show, index, 'import-video-pack': importVideoPack, 'import-video-packs': importVideoPacks, 'prepare-youtube': prepareYoutube, 'mark-rendered': markRendered, 'import-instagram': importInstagram, 'prepare-instagram-pinned': prepareInstagramPinned, 'mark-instagram-rendered': markInstagramRendered, 'record-instagram-posted': recordInstagramPosted, 'import-x': importX, 'record-x-posts': recordXPosts, 'reconcile-x': reconcileX, 'approve-x-plan': approveXPlan, 'retire-x': retireX, 'prepare-youtube-revision': prepareYoutubeRevision, 'record-youtube-revision-qa': recordYoutubeRevisionQa, 'stage-youtube-revision': stageYoutubeRevision, 'publish-youtube-revision': publishYoutubeRevision, 'publish-youtube': publishYoutube, approve, stop, unschedule, reschedule, 'prepare-short': prepareShort, 'retime-short': retimeShort, 'auto-approve-short': autoApproveShort, 'reanchor-render': reanchorRender, 'record-related': recordRelated, 'stage-youtube': stageYoutube };
 if (!commands[command]) {
-  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|record-instagram-posted|import-x|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
+  console.error('Usage: npm run registry -- list|show|index|import-video-pack|import-video-packs|prepare-youtube|mark-rendered|import-instagram|record-instagram-posted|import-x|record-x-posts|reconcile-x|approve-x-plan|retire-x|prepare-youtube-revision|record-youtube-revision-qa|stage-youtube-revision|publish-youtube-revision|publish-youtube|approve|stop|unschedule|reschedule|prepare-short|retime-short|auto-approve-short|reanchor-render|record-related|stage-youtube …');
   process.exit(2);
 }
 await commands[command]();

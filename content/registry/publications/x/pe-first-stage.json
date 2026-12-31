@@ -561,12 +561,22 @@
       "variant": "t21",
       "legacyKey": "draft/112-pe-first-stage-final-2026-11#21",
       "copy": "content/sns/x/draft/112-pe-first-stage-final-2026-11/tweets.md#tweet/21",
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-11-21T12:25:00.000+09:00",
       "approval": {
         "by": "user",
         "contentSha256": null,
         "grandfathered": true
+      },
+      "platform": {
+        "id": "2123980972680982809",
+        "url": "https://x.com/doboku373/status/2123980972680982809",
+        "privacy": "public",
+        "publishedAt": "2026-11-21T03:25:00.202Z",
+        "evidence": {
+          "kind": "own-posts",
+          "ref": "data/x/own-posts#2123980972680982809"
+        }
       }
     },
     {
@@ -577,7 +587,7 @@
       "variant": "t22",
       "legacyKey": "draft/112-pe-first-stage-final-2026-11#22",
       "copy": "content/sns/x/draft/112-pe-first-stage-final-2026-11/tweets.md#tweet/22",
-      "status": "scheduled",
+      "status": "published",
       "publishAt": "2026-11-22T07:10:00.000+09:00",
       "approval": {
         "by": "user",
@@ -586,6 +596,16 @@
       },
       "times": {
         "queueVerified": "2026-11-21T03:37:09.445Z"
+      },
+      "platform": {
+        "id": "2124264088327131640",
+        "url": "https://x.com/doboku373/status/2124264088327131640",
+        "privacy": "public",
+        "publishedAt": "2026-11-21T22:10:00.232Z",
+        "evidence": {
+          "kind": "own-posts",
+          "ref": "data/x/own-posts#2124264088327131640"
+        }
       }
     }
   ]

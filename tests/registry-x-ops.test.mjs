@@ -13,7 +13,8 @@ import { tmpdir } from 'node:os';
 import { parseTweetBlocks } from '../scripts/lib/x-tweets-md.mjs';
 import { resolveCopy } from '../scripts/lib/content-registry.mjs';
 import { xPhase } from '../scripts/lib/registry-x-store.mjs';
-import { reconcileXPosts, xFolderRows, xFolderRef, xRetirePlan } from '../scripts/lib/registry-x-ops.mjs';
+import { XOwnPosts } from '../scripts/lib/dataset-schemas-market.mjs';
+import { reconcileXPosts, screenOwnPosts, xFolderRows, xFolderRef, xRetirePlan } from '../scripts/lib/registry-x-ops.mjs';
 import { REPO_ROOT } from '../scripts/lib/repository-paths.mjs';
 import { loadRegistryConfig } from '../scripts/lib/content-registry.mjs';
 
@@ -136,6 +137,21 @@ test('reconcileXPosts: 本文の先頭 40 字と投稿時刻 ±10 分の両方�
   assert.equal(r.target, 2);
   assert.deepEqual(r.matched.map((m) => [m.post.id, m.own.id]), [['hit', '100']]);
   assert.deepEqual(r.unmatched.map((p) => p.id), ['late']);
+});
+
+test('screenOwnPosts: 画面で見た投稿は時刻を ID から求め、いいね等は欠測（null）にし、型と照合に通る', () => {
+  const now = new Date('2026-12-31T00:00:00Z');
+  const url = 'https://x.com/doboku373/status/2126445965393777076';
+  const text = '【引っかけ集】コンクリートの側圧、スランプが小さいほど側圧も小さくなると思っていないか。実際は逆で、';
+  const store = screenOwnPosts([{ url, text }], now);
+  assert.equal(XOwnPosts.safeParse(store).success, true);
+  assert.deepEqual([store.posts[0].postedAtJst.slice(0, 16), store.posts[0].likes, store.posts[0].rts], ['2026-11-28T07:40', null, null]);
+  const r = reconcileXPosts([{ id: 'p', status: 'scheduled', publishAt: '2026-11-27T22:40:00.000Z', text, platform: null }], { posts: store.posts, ref: 'own' }, now);
+  assert.equal(r.matched.length, 1);
+  assert.throws(() => screenOwnPosts([], now), /0 件/);
+  assert.throws(() => screenOwnPosts([{ url: url.replace('doboku373', 'other'), text }], now), /投稿の URL でない/);
+  assert.throws(() => screenOwnPosts([{ url, text: ' ' }], now), /本文が無い/);
+  assert.throws(() => screenOwnPosts([{ url, text }], new Date('2026-11-01T00:00:00Z')), /未来/);
 });
 
 test('reconcileXPosts: 既に台帳で使った投稿 ID は二重に結ばない', () => {

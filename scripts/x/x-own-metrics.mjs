@@ -20,6 +20,9 @@
  *     投稿アカウント @doboku373 の認証プロファイルは触らない
  *   - 取得 0 件は「検査不成立」として exit 1（0件を緑と呼ばない）
  *
+ * 【2026-12-31】CLI は入れないと運営者が決めた（x-post-policy §11.7）。新しい採取はせず、--report で過去の記録だけを読む。
+ *   公開の確認は X の画面で行い、npm run registry -- record-x-posts で記録する
+ *
  * 使い方:
  *   node scripts/x/x-own-metrics.mjs                # 採取して state を更新
  *   node scripts/x/x-own-metrics.mjs --report       # 採取せず、保存済みデータで集計表だけ出す
@@ -31,7 +34,7 @@
 import { spawnSync } from 'node:child_process';
 import { readFileSync, mkdirSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { datasetPath, latestFile } from '../lib/datasets.mjs';
+import { datasetFiles, datasetPath } from '../lib/datasets.mjs';
 import { X_HANDLE as HANDLE } from '../lib/site-identity.mjs';
 import { jstClock } from '../lib/jst-date.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -121,7 +124,8 @@ function typeOf(hit) {
 const now = new Date();
 let store;
 if (REPORT_ONLY) {
-  const latest = latestFile(ROOT, 'x.own-posts');
+  // 画面で見た一覧（いいねは欠測）は集計に使わない
+  const latest = datasetFiles(ROOT, 'x.own-posts').find((f) => !JSON.parse(readFileSync(join(ROOT, f), 'utf8')).unavailableMetrics.includes('likes'));
   if (!latest) {
     console.error('[x-own-metrics] NG: 保存済みデータが無い。まず採取する: node scripts/x/x-own-metrics.mjs');
     process.exit(1);
