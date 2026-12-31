@@ -76,3 +76,12 @@ robots.txt は `scripts/lib/robots-txt.mjs` の一覧（AI_SEARCH_AGENTS・AI_TR
 ## 追記（2026-11-04）: 機械可読データの扱い
 
 `/standards-data/` は検索エンジン（`User-agent: *`）のクロールを止めた。全文は noindex なのに、2026-11-01 の GSC で 446 件がクロールされ、未クロールの章ページが残っていたため。一覧の `catalog.json`・`comparison.json` は `/standards/compare` の Dataset が指すので許可のまま。AI 検索のエージェントは別の群で許可しているので変わらない。
+
+## 追記（2026-12-31）: 機械可読データのブロックを外す
+
+11/04 の扱いを改め、`/standards-data/` の `Disallow` を外した（DN-1575）。止めると Google が noindex を読めず、章ページからのリンクだけで 387 件が登録されたため。検索から外すのは noindex の役目とし、次の 2 か所で付ける。
+
+- サイト側: `public/_headers` の `/standards-data/*`
+- 転送先の storage 側: Cloudflare の応答ヘッダー変換ルール「noindex storage standards-data」（`https://storage.doboku-note.com/standards-data/*` に `X-Robots-Tag: noindex`）。管理画面だけにある設定で、`fetch-cloudflare-zone-config` の監視の対象外
+
+storage 側のルールを消すときは、先に `Disallow` を戻す。
