@@ -274,9 +274,21 @@ async function switchChosenSite(page, asp, targetName, expectedSiteId, attempts 
  *   url-param     … URL に site パラメータ（もしも）
  *   chosen-widget … Chosen の実 UI クリック（afb）。URL も JS の change も効かない
  *
+ * 失敗したときは画面を debugDir に残す（描画の遅れ・ログイン切れ・画面の改修を後から見分けるため）。
+ *
  * @throws {SiteAttributionError} 想定サイトを確定できないとき
+ * @throws {Error} 開いたあとでログイン画面へ移されたとき
  */
-export async function ensureTargetSite(page, asp, rootCfg, { navigateTo = null } = {}) {
+export async function ensureTargetSite(page, asp, rootCfg, opts = {}) {
+  try {
+    return await confirmTargetSite(page, asp, rootCfg, opts);
+  } catch (e) {
+    await dumpFailure(page, aspBrowserCfg(asp), `site-${makeRunId()}`, { step: "ensure-target-site", message: e.message }).catch(() => {});
+    throw e;
+  }
+}
+
+async function confirmTargetSite(page, asp, rootCfg, { navigateTo = null } = {}) {
   const targetName = rootCfg.targetSiteName;
   const forbidden = rootCfg.forbiddenSiteText || [];
   const expectedSiteId = asp.sites ? asp.sites[targetName] : null;
@@ -297,7 +309,22 @@ export async function ensureTargetSite(page, asp, rootCfg, { navigateTo = null }
     await switchChosenSite(page, asp, targetName, expectedSiteId);
   }
 
-  const text = await visibleText(page);
+  // A8 は開いたあとで中身を描画するので、口座 ID が出る（かログイン画面へ移される）まで待つ。
+  // 固定の 2.5 秒で 1 回だけ読むと、描画前の画面を「ID が無い」と判定して止まる（2026-12-31）
+  if (asp.siteSeparation === "none") {
+    await page
+      .waitForFunction(
+        ({ id, reAuth }) => new RegExp(reAuth, "i").test(location.href) || new RegExp(id).test(document.body?.innerText ?? ""),
+        { id: asp.accountIdPattern, reAuth: asp.reAuthPattern },
+        { timeout: asp.browser.timeoutMs, polling: 500 },
+      )
+      .catch(() => {});
+  }
+  if (new RegExp(asp.reAuthPattern, "i").test(page.url())) {
+    throw new Error(`${asp.label}: ログインが必要（ログイン画面へ移された）。もう一度実行してログインする`);
+  }
+
+  const text = await visibleText(page, asp.siteSeparation === "none" ? 400000 : undefined);
   const actualSiteId =
     asp.siteSeparation === "url-param"
       ? new URL(page.url()).searchParams.get(asp.siteParam)
