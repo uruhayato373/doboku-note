@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "runId": "2026-12-31T23-45-07Z",
-  "collectedAt": "2026-12-31T23:45:07.841Z",
+  "runId": "2027-01-01T22-40-16Z",
+  "collectedAt": "2027-01-01T22:40:16.807Z",
   "property": "sc-domain:doboku-note.com",
   "mode": "commit",
-  "scriptVersion": "055335ca4",
+  "scriptVersion": "f666e6510",
   "filter": {
     "category": null,
     "group": null
@@ -24,17 +24,204 @@
         "indexingAllowed": true
       },
       "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/civil-construction-1/guide/machinery",
+      "url": "https://doboku-note.com/exam/civil-construction-1/guide/machinery",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/21 18:44:28",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/concrete-diagnostician/guide/overview",
+      "url": "https://doboku-note.com/exam/concrete-diagnostician/guide/overview",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
         "requested": false,
-        "status": "quota-exceeded"
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/applied-information-engineer/primary/r06a-management",
+      "url": "https://doboku-note.com/exam/applied-information-engineer/primary/r06a-management",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/28 3:25:35",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/practice/municipal-civil-engineer-work",
+      "url": "https://doboku-note.com/practice/municipal-civil-engineer-work",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/04 5:01:37",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/applied-information-engineer/secondary/r07a-q08",
+      "url": "https://doboku-note.com/exam/applied-information-engineer/secondary/r07a-q08",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/28 4:05:55",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/civil-construction-1/textbook/cast-in-place-pile",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/cast-in-place-pile",
+      "inspected": {
+        "state": "indexed",
+        "reason": null,
+        "lastCrawl": null,
+        "discoveredVia": "sitemap",
+        "crawlAllowed": null,
+        "indexingAllowed": null
+      },
+      "request": {
+        "requested": false,
+        "status": "already-indexed"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/concrete-diagnostician/guide/trends",
+      "url": "https://doboku-note.com/exam/concrete-diagnostician/guide/trends",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/09 4:18:29",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/civil-construction-1/textbook/pile-foundation-precast",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/pile-foundation-precast",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/11/03 17:13:30",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/civil-construction-2/primary/h27",
+      "url": "https://doboku-note.com/exam/civil-construction-2/primary/h27",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/28 14:12:01",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/fundamental-information-engineer/primary/h30a-management",
+      "url": "https://doboku-note.com/exam/fundamental-information-engineer/primary/h30a-management",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/12 16:35:39",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
+      },
+      "reachedVerdict": true
+    },
+    {
+      "slug": "/exam/civil-construction-1/textbook/law-compliance",
+      "url": "https://doboku-note.com/exam/civil-construction-1/textbook/law-compliance",
+      "inspected": {
+        "state": "not-indexed",
+        "reason": "クロール済み - インデックス未登録",
+        "lastCrawl": "2026/12/06 21:53:48",
+        "discoveredVia": "sitemap",
+        "crawlAllowed": true,
+        "indexingAllowed": true
+      },
+      "request": {
+        "requested": true,
+        "status": "accepted"
       },
       "reachedVerdict": true
     }
   ],
-  "status": "no-requests",
+  "status": "ok",
   "summary": {
-    "inspected": 1,
-    "accepted": 0,
-    "alreadyIndexed": 0,
+    "inspected": 12,
+    "accepted": 10,
+    "alreadyIndexed": 2,
     "unreadable": 0
   }
 }

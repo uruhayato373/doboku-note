@@ -4004,6 +4004,46 @@
         "/practice/sediment-disaster-erosion-control"
       ],
       "acceptedSlugs": []
+    },
+    {
+      "runId": "2027-01-01T22-40-16Z",
+      "collectedAt": "2027-01-01T22:40:16.807Z",
+      "mode": "commit",
+      "status": "ok",
+      "filter": {
+        "category": null,
+        "group": null
+      },
+      "inspected": 12,
+      "accepted": 10,
+      "alreadyIndexed": 2,
+      "unreadable": 0,
+      "slugs": [
+        "/practice/sediment-disaster-erosion-control",
+        "/exam/civil-construction-1/guide/machinery",
+        "/exam/concrete-diagnostician/guide/overview",
+        "/exam/applied-information-engineer/primary/r06a-management",
+        "/practice/municipal-civil-engineer-work",
+        "/exam/applied-information-engineer/secondary/r07a-q08",
+        "/exam/civil-construction-1/textbook/cast-in-place-pile",
+        "/exam/concrete-diagnostician/guide/trends",
+        "/exam/civil-construction-1/textbook/pile-foundation-precast",
+        "/exam/civil-construction-2/primary/h27",
+        "/exam/fundamental-information-engineer/primary/h30a-management",
+        "/exam/civil-construction-1/textbook/law-compliance"
+      ],
+      "acceptedSlugs": [
+        "/practice/sediment-disaster-erosion-control",
+        "/exam/civil-construction-1/guide/machinery",
+        "/exam/applied-information-engineer/primary/r06a-management",
+        "/practice/municipal-civil-engineer-work",
+        "/exam/applied-information-engineer/secondary/r07a-q08",
+        "/exam/concrete-diagnostician/guide/trends",
+        "/exam/civil-construction-1/textbook/pile-foundation-precast",
+        "/exam/civil-construction-2/primary/h27",
+        "/exam/fundamental-information-engineer/primary/h30a-management",
+        "/exam/civil-construction-1/textbook/law-compliance"
+      ]
     }
   ]
 }
