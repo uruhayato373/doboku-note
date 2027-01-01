@@ -1,0 +1,18 @@
+{
+  "kind": "measurement",
+  "qualification": "pe-comprehensive-management",
+  "period": {
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-27"
+  },
+  "channel": "GSC",
+  "subject": "aggregate",
+  "coverage": "partial",
+  "source": "GSC Search Analytics API sc-domain:doboku-note.com・日本/Web/final・太平洋時間。dimensions=[]・aggregation=byPage・取得1行。正規URLのpageフィルタ。Google側で明細が欠落し得るため下限。",
+  "values": {
+    "gscClicks": 1
+  },
+  "schemaVersion": 1,
+  "createdAt": "2027-01-01T01:45:18.629Z",
+  "strategyHash": "4878696cf53e96a882ed50b3b1d65a2994043fd77da654ceaede9ee5919ef1be"
+}

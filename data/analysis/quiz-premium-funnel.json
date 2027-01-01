@@ -3,25 +3,29 @@
   "measured": true,
   "status": "measured",
   "source": {
-    "startDate": "2026-11-27",
-    "endDate": "2026-12-24",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-31",
     "pagePath": "/tools/kakomon-quiz"
   },
   "metrics": {
-    "quizUsers": 2,
+    "quizUsers": 3,
     "quizCompletions": 0,
     "reviewUsers": 0,
     "noteCtaUsers": 1,
     "secondCompleteUsers": 0,
     "writtenGuideUsers": 0
   },
-  "peFirstStage": null,
+  "peFirstStage": {
+    "quizUsers": 14,
+    "secondCompleteUsers": 0,
+    "writtenGuideUsers": 0
+  },
   "stages": {
     "civil1": [
       {
         "event": "quiz_start",
         "label": "開始",
-        "users": 2,
+        "users": 3,
         "state": "counted",
         "reason": null
       },
@@ -30,7 +34,7 @@
         "label": "1問目の解答",
         "users": null,
         "state": "missing",
-        "reason": "この期間は送っていない版"
+        "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
       },
       {
         "event": "quiz_complete",
@@ -51,63 +55,329 @@
         "label": "2回目の完了",
         "users": null,
         "state": "missing",
-        "reason": "この期間は送っていない版"
+        "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
       },
       {
         "event": "written_guide_click",
         "label": "記述の解説へ移動",
         "users": null,
         "state": "missing",
-        "reason": "この期間は送っていない版"
+        "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
       }
     ],
     "peFirstStage": [
       {
         "event": "quiz_start",
         "label": "開始",
-        "users": null,
-        "state": "missing",
-        "reason": "取得していない"
+        "users": 14,
+        "state": "counted",
+        "reason": null
       },
       {
         "event": "quiz_first_answer",
         "label": "1問目の解答",
         "users": null,
         "state": "missing",
-        "reason": "取得していない"
+        "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
       },
       {
         "event": "quiz_complete",
         "label": "完了",
-        "users": null,
-        "state": "missing",
-        "reason": "取得していない"
+        "users": 3,
+        "state": "counted",
+        "reason": null
       },
       {
         "event": "review_start",
         "label": "復習の開始",
-        "users": null,
-        "state": "missing",
-        "reason": "取得していない"
+        "users": 2,
+        "state": "counted",
+        "reason": null
       },
       {
         "event": "quiz_second_complete",
         "label": "2回目の完了",
         "users": null,
         "state": "missing",
-        "reason": "取得していない"
+        "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
       },
       {
         "event": "written_guide_click",
         "label": "記述の解説へ移動",
         "users": null,
         "state": "missing",
-        "reason": "取得していない"
+        "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
       }
     ]
   },
   "deviceStages": {
-    "civil1": null,
-    "peFirstStage": null
+    "civil1": {
+      "mobile": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 1,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ],
+      "desktop": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 2,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ],
+      "tablet": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ]
+    },
+    "peFirstStage": {
+      "mobile": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 7,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ],
+      "desktop": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 7,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 3,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 2,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ],
+      "tablet": [
+        {
+          "event": "quiz_start",
+          "label": "開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_first_answer",
+          "label": "1問目の解答",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-27 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "quiz_complete",
+          "label": "完了",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "review_start",
+          "label": "復習の開始",
+          "users": 0,
+          "state": "counted",
+          "reason": null
+        },
+        {
+          "event": "quiz_second_complete",
+          "label": "2回目の完了",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        },
+        {
+          "event": "written_guide_click",
+          "label": "記述の解説へ移動",
+          "users": null,
+          "state": "missing",
+          "reason": "2026-12-26 から計測。期間の途中なので 0 人とは言えない"
+        }
+      ]
+    }
   }
 }

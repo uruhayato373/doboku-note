@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T06:48:00.000Z",
+  "updated_at": "2027-01-01T01:47:22.504Z",
   "experiments": [
     {
       "id": "EXP-002",
@@ -12531,6 +12531,27 @@
           "complete": false,
           "deltaPct": 54.6,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:17.443Z",
+          "specHash": "7f2141a296eb",
+          "metric": "gsc.position",
+          "pre": {
+            "startDate": "2026-11-04",
+            "endDate": "2026-12-01",
+            "value": 15.2,
+            "volume": 72
+          },
+          "post": {
+            "startDate": "2026-12-05",
+            "endDate": "2026-12-28",
+            "value": 25.3,
+            "volume": 19
+          },
+          "complete": false,
+          "deltaPct": 66.4,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12664,6 +12685,29 @@
           "complete": false,
           "deltaPct": null,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:17.446Z",
+          "specHash": "46f843905752",
+          "metric": "bing.ctr",
+          "pre": {
+            "startDate": "2026-11-09",
+            "endDate": "2026-12-06",
+            "value": 0.0099,
+            "volume": 2319,
+            "weeks": 3
+          },
+          "post": {
+            "startDate": "2026-12-14",
+            "endDate": "2026-12-28",
+            "value": null,
+            "volume": 0,
+            "weeks": 0
+          },
+          "complete": false,
+          "deltaPct": null,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12735,6 +12779,27 @@
           "post": {
             "startDate": "2026-12-15",
             "endDate": "2026-12-21",
+            "value": 0,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": -100,
+          "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:18.337Z",
+          "specHash": "a6f05c9ec756",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-12-07",
+            "value": 9,
+            "volume": 9
+          },
+          "post": {
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-28",
             "value": 0,
             "volume": 0
           },
@@ -12838,6 +12903,27 @@
           "complete": false,
           "deltaPct": 0,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:19.170Z",
+          "specHash": "d5fb17f15541",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-10",
+            "endDate": "2026-12-07",
+            "value": 8,
+            "volume": 8
+          },
+          "post": {
+            "startDate": "2026-12-15",
+            "endDate": "2026-12-28",
+            "value": 6,
+            "volume": 6
+          },
+          "complete": false,
+          "deltaPct": 50,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12907,6 +12993,27 @@
           "complete": false,
           "deltaPct": -17,
           "verdictHint": "in-progress"
+        },
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:20.170Z",
+          "specHash": "87945618a3c2",
+          "metric": "gsc.impressions",
+          "pre": {
+            "startDate": "2026-11-12",
+            "endDate": "2026-12-09",
+            "value": 27,
+            "volume": 27
+          },
+          "post": {
+            "startDate": "2026-12-17",
+            "endDate": "2026-12-28",
+            "value": 13,
+            "volume": 13
+          },
+          "complete": false,
+          "deltaPct": 12.3,
+          "verdictHint": "in-progress"
         }
       ]
     },
@@ -12959,7 +13066,30 @@
         }
       ],
       "started_at": "2026-12-18",
-      "next_check_date": "2027-01-25"
+      "next_check_date": "2027-01-25",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:21.099Z",
+          "specHash": "d6d7082b46f6",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-12-17",
+            "value": 10,
+            "volume": 10
+          },
+          "post": {
+            "startDate": "2026-12-25",
+            "endDate": "2026-12-28",
+            "value": 0,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": -100,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-078",
@@ -13018,7 +13148,30 @@
           "summary": "運営者の指示で、判定を待たずに機関ページの本文だけを変えた（見出しの下に公式の原典と国交省版との関係を追加・DN-1519）。題名と説明は変えていない。本番反映の後は、クリック数の変化に本文の変更も混ざり得るとして読む。"
         }
       ],
-      "started_at": "2026-12-18T00:00:00.000Z"
+      "started_at": "2026-12-18T00:00:00.000Z",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:21.775Z",
+          "specHash": "0383db4a858f",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-12-17",
+            "value": 1,
+            "volume": 1
+          },
+          "post": {
+            "startDate": "2026-12-25",
+            "endDate": "2026-12-28",
+            "value": 0,
+            "volume": 0
+          },
+          "complete": false,
+          "deltaPct": -100,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-079",
@@ -13072,7 +13225,30 @@
           "summary": "総監キーワード 4 ページの題名と導入の修正が 2026-12-18 に本番に出た（main 1c70a6264）。運営者の指示で開始。後 28 日＋遅れ 7 日で再計測"
         }
       ],
-      "started_at": "2026-12-18T00:00:00.000Z"
+      "started_at": "2026-12-18T00:00:00.000Z",
+      "measurements": [
+        {
+          "source": "auto",
+          "measuredAt": "2027-01-01T01:47:22.504Z",
+          "specHash": "bf976dbc98a0",
+          "metric": "gsc.clicks",
+          "pre": {
+            "startDate": "2026-11-20",
+            "endDate": "2026-12-17",
+            "value": 0,
+            "volume": 0
+          },
+          "post": {
+            "startDate": "2026-12-25",
+            "endDate": "2026-12-28",
+            "value": 1,
+            "volume": 1
+          },
+          "complete": false,
+          "deltaPct": null,
+          "verdictHint": "in-progress"
+        }
+      ]
     },
     {
       "id": "EXP-080",
