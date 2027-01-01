@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T23:13:28.530Z",
+  "fetchedAt": "2027-01-01T21:00:41.915Z",
   "zone": "doboku-note.com",
   "config": {
     "settings": {
@@ -29,7 +29,7 @@
       "log_to_cloudflare": "on",
       "long_lived_grpc": "off",
       "max_upload": 100,
-      "min_tls_version": "1.0",
+      "min_tls_version": "1.2",
       "minify": {
         "css": "off",
         "html": "off",
