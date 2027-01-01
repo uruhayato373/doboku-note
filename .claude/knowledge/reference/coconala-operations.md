@@ -535,6 +535,8 @@ snapshot が **無い / `status:'partial'` / 7日より古い** ときは **exit
 pre-commit では `--staged --no-freshness` で走り、**exit 1（実際の不整合）だけを止める**。
 exit 2（snapshot 欠落・陳腐化）で commit を止めると、無関係な作業のたびに Playwright 実行を
 強いることになり SKIP が常態化するため。鮮度ゲートは週次の `/coconala-status` 側で効かせる。
+受注スナップショットだけの commit（土曜の収集）では不整合も警告に留め、取得した記録の保存を止めない。
+不整合は収集の `coconala` 段が warn として記録し、週次レビューの下書きの「ココナラ取引」にも出る。
 
 ## 7. サイト導線（/links）
 

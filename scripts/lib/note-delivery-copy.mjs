@@ -6,6 +6,16 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 
+// 本文が「PDF を配る」と約束している signature（単一真実源）。
+// 元は scripts/checks/check-note-attachments.mjs のローカル定義（PROMISE_RE）。DN-0147 で
+// scripts/lib/note-frontmatter.mjs の pdfPromise 判定がこれより狭い `/PDF/ && /(ダウンロード|添付|配布)/`
+// を独自実装しており、「印刷用PDF」のような言い回しを拾えず 本文再公開の
+// pdfReady/pdfMissing 判定を ready 側に誤らせていた（2026-08-27 実測4件）。
+// 「印刷用PDF」は**半角スペース入りの表記も実在する**（2026-08-18 実測: なし 413 / あり 136）。
+// 日本語と欧文の間に空白を入れる組版慣習によるもので、総監模範論文 77 本はすべてこの形。
+// npm ci をしない ops-audit.yml の check-note-delivery-due も間接に読むので、gray-matter を使わないここに置く。
+export const PDF_PROMISE_RE = /(印刷用[ 　]?PDF|末尾に添付|記事末尾に添付|添付しています|PDF[^\n]{0,24}(ダウンロード|添付)|ダウンロードできます)/;
+
 const specs = new Map();
 const sha = /^[a-f0-9]{64}$/;
 export function deliveryCopy(article, root = process.cwd()) {

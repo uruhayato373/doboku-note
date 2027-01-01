@@ -90,7 +90,7 @@ note 有料記事・マガジンの販売履歴を一元管理する運用手順
   重複と誤転記（実際に 2026-07-13 の1件が日付か金額違いで残っていた）が混ざる
 
 `productId` の解決順: 既存ログの同一タイトルに紐づく確定済みproductIdが1種類だけなら再利用 → カタログに無い単品の手当表（`scripts/lib/sales-normalize.mjs` の `SINGLE_ARTICLE_TITLE_RULES`・題名の見分けに足りる語で当てる） → `src/lib/note-magazines.ts` の `noteTitle`（販売履歴に出る note 上のマガジン名）/`title`/`shortTitle` →
-`content/note/**/article*.md` の H1 → ディレクトリ名。note の表示名はカタログ名と揺れるので
+`scripts/lib/note-published-product-ids.mjs`（公開の台帳 → 原稿の場所と utmCampaign）。note の表示名はカタログ名と揺れるので
 （例「技術士 総監｜記述式 完全パック」＝ `essay-complete-pack`）、揺れはマガジンなら `noteTitle` 照合、カタログに無い単品なら手当表で吸収する。建設部門のカタログ id（`pe-construction-*`）は `toLedgerProductId` で台帳の `bk-*` 系統へ寄せる。
 
 ## 運用フロー
@@ -217,7 +217,7 @@ npm run report-site-to-sales -- --month 2026-08
 1. `src/lib/note-magazines.ts` にエントリ追加（マガジンの場合）／ココナラは `src/lib/coconala-services.ts`
 2. `config/sales-product-map.json` の対応表に追加
 3. 本ドキュメントの命名規則テーブルに追記
-4. カタログに無い単品で、note の題名が変わる・初出で `article:unknown-*` になる場合は、`scripts/lib/sales-normalize.mjs` の `SINGLE_ARTICLE_TITLE_RULES` に 1 行足す（`tests/sales-normalize.test.mjs` が規則同士の重なりを止める）
+4. 初めて売れた公開中の単品は、公開の台帳の原稿の場所と `utmCampaign` から `scripts/lib/note-published-product-ids.mjs` が id を決める（手作業は要らない。新しい置き場で決められない記事があれば `tests/note-published-product-ids.test.mjs` が公開後の CI で知らせる）。それでも note の題名が変わって `article:unknown-*` になる場合は、`scripts/lib/sales-normalize.mjs` の `SINGLE_ARTICLE_TITLE_RULES` に 1 行足す（`tests/sales-normalize.test.mjs` が規則同士の重なりを止める）
 
 > **機械ガード**: 手順②の取りこぼし（mapping 陳腐化）は `npm run check-sales-mapping` が検知する。
 > data/note/sales.json に出現する productId が sales-product-map.json の mapping パターンに一致しない、

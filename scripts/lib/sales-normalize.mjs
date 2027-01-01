@@ -13,7 +13,8 @@
  *    SoT が 1 つなので陳腐化しない。
  * 2. **単品記事（type: article）**: 既存ログで同じ表示名に確定済み id が1つだけあれば再利用する。
  *    カタログに無い単品は `SINGLE_ARTICLE_TITLE_RULES`（題名 → id の手当表）で解決する。
- *    どちらにも無い初出の商品名は推定せず、`article:unknown-{YYYYMMDD}-{index}` で人手確認へ回す。
+ *    初めて売れた記事は、公開の台帳の原稿の場所と utmCampaign から決めた索引（note-published-product-ids.mjs）で引く。
+ *    どれにも無い初出の商品名は推定せず、`article:unknown-{YYYYMMDD}-{index}` で人手確認へ回す。
  * 3. **既知の表記ゆれ**: アルゴリズムで一般化できない drift（サフィックス付与・命名規則の変更等）は
  *    `PRODUCT_ID_ALIASES` に個別登録する。新しい drift を見つけたら 1 行足す。
  */
@@ -172,9 +173,10 @@ export function resolveKnownSaleEntry(rawTitle, sales = []) {
  * @param {Array} magazines catalogMagazines（scripts/lib/sales-mapping.mjs）が返すカタログの配列
  * @param {number} unknownIndex 同日内の unknown 連番（0 始まり）
  * @param {Map<string, string>} [bankIndex] 想定工事バンクの題名（正規化）→ productId（scripts/lib/note-bank-articles.mjs の bankArticleIndex）
+ * @param {Map<string, string>} [publishedIndex] 公開中の単品の題名（正規化）→ productId（scripts/lib/note-published-product-ids.mjs）。ほかで引けないときの最後に使う
  * @returns {{type: 'magazine'|'article', productId: string, resolved: boolean}}
  */
-export function resolveSaleEntry(raw, magazines, unknownIndex = 0, bankIndex = null) {
+export function resolveSaleEntry(raw, magazines, unknownIndex = 0, bankIndex = null, publishedIndex = null) {
   // メンバーシップ会費（販売履歴では「メンバーシップ・<プラン名>」・価格は「1,480円 / 月」）。
   // productId は sales-tracking.md の `membership:<プラン>`。既知プランだけ解決し、未知は unknown へ。
   const membership = resolveMembershipId(raw?.title);
@@ -183,7 +185,8 @@ export function resolveSaleEntry(raw, magazines, unknownIndex = 0, bankIndex = n
   const single = resolveSingleArticleId(raw?.title);
   if (single) return { type: 'article', productId: canonicalizeProductId(single), resolved: true };
   // 想定工事バンクの単品（初めて売れた記事も原稿の題名とディレクトリの規則で当てる・DN-0817）
-  const bank = bankIndex?.get(String(raw?.title || '').replace(/^(?:記事購入|マガジン|メンバーシップ)[・･]/, '').normalize('NFKC').replace(/\s+/g, ' ').trim());
+  const plainTitle = String(raw?.title || '').replace(/^(?:記事購入|マガジン|メンバーシップ)[・･]/, '').normalize('NFKC').replace(/\s+/g, ' ').trim();
+  const bank = bankIndex?.get(plainTitle);
   if (bank) return { type: 'article', productId: bank, resolved: true };
   const magazineId = resolveMagazineId(raw?.title, magazines);
   if (magazineId) {
@@ -192,6 +195,9 @@ export function resolveSaleEntry(raw, magazines, unknownIndex = 0, bankIndex = n
     if (entry?.single) return { type: 'article', productId: `article:${magazineId}`, resolved: true };
     return { type: 'magazine', productId: magazineId, resolved: true };
   }
+  // 初めて売れた単品は公開の台帳から引く（引けないと note-sales がその月を 1 件も書かずに止まる）
+  const published = publishedIndex?.get(plainTitle);
+  if (published) return { type: 'article', productId: canonicalizeProductId(published), resolved: true };
 
   const dateCompact = String(raw?.date || '').replace(/-/g, '').slice(0, 8) || 'unknown';
   return {

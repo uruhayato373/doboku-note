@@ -1,3 +1,9 @@
+import { homedir } from 'node:os';
+import { join } from 'node:path';
+
+/** 土曜の収集のログ。npm ci をしない ops-audit.yml の死活（weekly-collect --alive）も読むので、依存の無いここに置く */
+export const WEEKLY_REVIEW_LOG = join(homedir(), 'Library', 'Logs', 'doboku-note', 'weekly-review.log');
+
 /** The installed entrypoint survives removal of the worktree used to install it. */
 const shellQuote = (value) => `'${String(value).replaceAll("'", "'\\''")}'`;
 const xml = (value) => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&apos;');

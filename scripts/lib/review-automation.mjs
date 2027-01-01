@@ -9,12 +9,12 @@
  */
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
-import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { datasetPath } from './datasets.mjs';
 import { latestChecks, checksRouting } from './review-wiring.mjs';
+import { WEEKLY_REVIEW_LOG } from './weekly-review-launchd.mjs';
 
-export const WEEKLY_REVIEW_LOG = join(homedir(), 'Library', 'Logs', 'doboku-note', 'weekly-review.log');
+export { WEEKLY_REVIEW_LOG };
 
 /**
  * 下書き（土曜の Mac が収集の後に作る）。無ければ null。week が指定の回と違えば stale

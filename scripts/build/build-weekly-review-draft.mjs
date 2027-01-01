@@ -225,7 +225,7 @@ md.push(...(coverage.error ? unreadable('収益カバレッジ ダッシュボ�
 md.push('## note 同期', '', block(R.noteSync, 10) + note(R.noteSync), '');
 md.push('## X 予約キュー', '', block(R.xQueue, 15) + note(R.xQueue), '');
 const co = R.coconala.data;
-md.push('## ココナラ取引', '', co ? `- 要対応 ${co.actionCount}・注意 ${co.warningCount}${co.inconclusive ? `・**検査不成立**（${co.reason}）` : ''}\n${(co.actions ?? []).map((a) => `- ${typeof a === 'string' ? a : JSON.stringify(a).slice(0, 160)}`).join('\n')}` : `（未取得・rc=${R.coconala.rc}）`, '');
+md.push('## ココナラ取引', '', co ? `- 要対応 ${co.actionCount}・注意 ${co.warningCount}・不整合 ${co.violationCount ?? 0}${co.inconclusive ? `・**検査不成立**（${co.reason}）` : ''}\n${[...(co.violations ?? []), ...(co.actions ?? [])].map((a) => `- ${typeof a === 'string' ? a : JSON.stringify(a).slice(0, 160)}`).join('\n')}` : `（未取得・rc=${R.coconala.rc}）`, '');
 const months = R.sales.out.split('\n').filter((l) => /^【\d{4}-\d{2}】/.test(l));
 md.push('## 売上台帳', '', '```', pick(R.sales, /^最終更新/, 1), ...months.slice(-2), '```', '');
 

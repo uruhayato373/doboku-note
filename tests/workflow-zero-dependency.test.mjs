@@ -5,6 +5,7 @@ import { builtinModules } from 'node:module';
 import { dirname, join, resolve } from 'node:path';
 import yaml from 'js-yaml';
 import { REPO_ROOT as ROOT } from '../scripts/lib/repository-paths.mjs';
+import { CHECKS, selectsCheck } from '../scripts/ops/quality-audit.mjs';
 
 /**
  * npm ci をしないジョブが node で直接実行するスクリプトは、npm のパッケージを（間接にも）import してはいけない。
@@ -64,4 +65,18 @@ test('npm ci をしないジョブが実行するスクリプトは npm のパ�
   assert.ok(scripts.length > 0, '依存ゼロで実行されるスクリプトを 1 本も見つけられなかった（検査不成立）');
   const problems = scripts.flatMap((s) => packageImports(s.script).map((p) => `${s.workflow}（${s.job}）: ${p}`));
   assert.deepEqual(problems, []);
+});
+
+/**
+ * ops-audit.yml は依存を入れずに quality-audit --ops を回す。quality-audit 自身は依存ゼロでも、子プロセスで起動する検査が
+ * npm のパッケージを読むと ERR_MODULE_NOT_FOUND で落ち、遅れの警告（赤）に見える。
+ * 2026-12-30 に weekly-collect（zod）と note-delivery-due（gray-matter）がこの形の誤報を出した。
+ */
+test('npm ci をしない日次の運用アラートが起動する検査は npm のパッケージを import しない', () => {
+  const { scripts: npmScripts } = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
+  const daily = CHECKS.filter((c) => selectsCheck(c, { ops: true }));
+  const targets = daily.map((c) => ({ id: c.id, script: [...String(c.npm ? npmScripts[c.npm] : `node ${(c.cmd ?? []).slice(1).join(' ')}`).matchAll(NODE_SCRIPT)][0]?.[1] }));
+  assert.ok(targets.length > 0, '日次の運用アラートが 0 件（検査不成立）');
+  assert.deepEqual(targets.filter((t) => !t.script || !existsSync(join(ROOT, t.script))), [], '起動するスクリプトを読み取れない検査がある（検査不成立）');
+  assert.deepEqual(targets.flatMap((t) => packageImports(t.script).map((p) => `${t.id}: ${p}`)), []);
 });

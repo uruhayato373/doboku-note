@@ -14,7 +14,7 @@
 //   2. src/lib/note-magazines.ts の公開済み単品（/n/）を article:<id> として収集
 //   3. config/sales-product-map.json の productId・examples・looseIds をパターンとして集め
 //      （`{subject}`→任意 slug, `{N}`→数字, `{a|b}`→選択肢, `*`→任意）正規表現に変換
-//   4. どのパターンにも一致せずカタログ（note-magazines.ts の公開済み）にも無い productId と、公開単品の明示 mapping 漏れを
+//   4. どのパターンにも一致せずカタログ（note-magazines.ts の公開済み）にも公開中の単品の規則（note-published-product-ids.mjs）にも無い productId と、公開単品の明示 mapping 漏れを
 //      違反として列挙。article:unknown-* は note-sales-fetch が「保留」として書く正規の状態なので WARN（題名つき）に留める
 //      （2026-10-08: unknown 1 件と新マガジンの初売上で CI の書き戻しが止まり、10 月の売上が台帳に入らなかった。
 //      未解決は business-direction が売上の網羅性を partial にして示す）
@@ -34,6 +34,7 @@ import { readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { catalogProductIds, publishedArticleProductIds } from '../lib/sales-mapping.mjs';
+import { publishedPaidArticles } from '../lib/note-published-product-ids.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT } from '../lib/repository-paths.mjs';
 import { runBody, isCliEntry, runAsCli } from '../lib/cli-run.mjs';
@@ -134,6 +135,9 @@ const patterns = patternTokens.map((t) => ({ src: t, re: patternToRegExp(t) }));
 const catalogSource = readFileSync(NOTE_CATALOG, 'utf8');
 const catalogArticleIds = publishedArticleProductIds(catalogSource);
 const catalogIds = new Set(catalogProductIds(catalogSource));
+// 初めて売れた単品は note-sales-fetch が公開の台帳から同じ規則で id を決めるので、表に行が無くても正しい
+const publishedItems = JSON.parse(readFileSync(datasetPath('state.note-published'), 'utf8')).items;
+const publishedIds = new Set(publishedPaidArticles(publishedItems, catalogSource).map((r) => r.productId).filter(Boolean));
 
 // --- 3. 公開済み単品カタログを収集し、売上実績と合わせて照合 ---
 const violations = [];
@@ -143,9 +147,9 @@ for (const id of productIds) {
     unresolved.push(id);
     continue;
   }
-  const hit = catalogIds.has(id) || patterns.some((p) => p.re.test(id));
+  const hit = catalogIds.has(id) || publishedIds.has(id) || patterns.some((p) => p.re.test(id));
   if (!hit) {
-    violations.push({ id, reason: 'note-magazines.ts の公開済みにも sales-product-map.json の mapping にも無い' });
+    violations.push({ id, reason: 'note-magazines.ts の公開済みにも、公開中の記事の id の規則（note-published-product-ids.mjs）にも、sales-product-map.json の mapping にも無い' });
   }
 }
 if (unresolved.length) {
