@@ -2,28 +2,6 @@
   "schemaVersion": 1,
   "runs": [
     {
-      "phase": "only",
-      "only": "note-traffic",
-      "host": "minamidaisukenonotobukkukonpyuta.local",
-      "startedAt": "2026-10-24T08:58:17.476Z",
-      "finishedAt": "2026-10-24T09:01:10.814Z",
-      "stages": [
-        {
-          "id": "note-traffic",
-          "title": "note のアクセス（月と 2026-10-12〜2026-10-18）",
-          "status": "ok",
-          "reason": "",
-          "exits": [
-            0,
-            0
-          ],
-          "durationSec": 142
-        }
-      ],
-      "commit": {},
-      "leftover": []
-    },
-    {
       "phase": "pre",
       "only": null,
       "host": "minamidaisukenonotobukkukonpyuta.local",
@@ -3247,6 +3225,61 @@
           ],
           "verify": [],
           "durationSec": 408
+        }
+      ],
+      "commit": {},
+      "leftover": [],
+      "browsers": {
+        "closed": [],
+        "closeFailed": [],
+        "held": []
+      }
+    },
+    {
+      "phase": "post",
+      "only": null,
+      "host": "DAISUKEnoMac-mini.local",
+      "startedAt": "2027-01-02T01:17:55.353Z",
+      "finishedAt": "2027-01-02T01:56:12.040Z",
+      "stages": [
+        {
+          "id": "note-live",
+          "title": "note の添付のライブ照合",
+          "status": "warn",
+          "reason": "1/2 本目（check-note-attachments:live -- --api-first）: ✗ 添付が期待数未満 1 件（本文で約束 1 件）。PDFのある作業ツリーで node scripts/note/note-attach-batch.mjs を実行し要照合の記事を確認",
+          "exits": [
+            1,
+            0
+          ],
+          "verify": [],
+          "durationSec": 170
+        },
+        {
+          "id": "note-sync",
+          "title": "note の記事の同期（本文・カバー・タグ）",
+          "status": "failed",
+          "reason": "[note-sync] ✗ 記事の更新が連続で失敗したので残りを止めた（note 側の変更・レート制限を疑う）",
+          "exits": [
+            1
+          ],
+          "verify": [
+            {
+              "id": "note-sync-freshness",
+              "exit": 0
+            }
+          ],
+          "durationSec": 1627
+        },
+        {
+          "id": "note-sync-check",
+          "title": "note の反映の照合（公開 API）",
+          "status": "warn",
+          "reason": "[check-note-sync] ✗ 未反映 記事 44（止まっている 11）・マガジン 0。土曜の Mac の収集（weekly-collect の note-sync 段）が反映し、止まっている分は管理画面 /content/note-sync",
+          "exits": [
+            1
+          ],
+          "verify": [],
+          "durationSec": 487
         }
       ],
       "commit": {},
