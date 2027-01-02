@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "month": "2027-01",
+  "fetchedAt": "2027-01-02T00:36:56.124Z",
+  "source": {
+    "site": "doboku-note",
+    "siteId": "672381",
+    "url": "https://af.moshimo.com/af/shop/report/kpi/promotion?from_date=2027%2F01%2F01&to_date=2027%2F01%2F02&terminal_type=0&order=result_price_d&shop_site_id=672381"
+  },
+  "period": {
+    "from": "2027-01-01",
+    "to": "2027-01-02"
+  },
+  "observedRows": 5,
+  "records": [
+    {
+      "programId": "4183",
+      "programName": "建築転職｜建築系技術者に特化した転職エージェントの求職者面談",
+      "impressions": 1,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "2228",
+      "programName": "グローバル・外資系・ハイクラスの転職支援サービス【Samurai Job】無料会員登録",
+      "impressions": 88,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "7797",
+      "programName": "MyVisionエージェント｜ハイクラス転職エージェントの無料キャリア面談",
+      "impressions": 167,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "6353",
+      "programName": "ビルドジョブ｜建設業界特化の転職エージェントの無料キャリア面談",
+      "impressions": 752,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    },
+    {
+      "programId": "6154",
+      "programName": "コンストワーク｜施工管理の転職サポート無料会員登録",
+      "impressions": 132,
+      "clicks": 0,
+      "clickRevenueYen": 0,
+      "conversions": 0,
+      "grossRevenueYen": 0,
+      "approved": 0,
+      "revenueYen": 0
+    }
+  ]
+}
