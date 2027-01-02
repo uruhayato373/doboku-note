@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-26T00:48:54.066Z",
+  "fetchedAt": "2027-01-02T00:43:56.647Z",
   "status": "ok",
   "source": "coconala.com /mypage/received_orders/*（Playwright・read-only）",
   "privacyNote": "購入者名・トークルーム本文・DM 本文は保存しない。購入者はユーザー ID（数字）だけ保存する。保存するのは talkroomId / buyerId / dmId / サービス / 金額 / 日付 / ステータス / 未返信 / 返信期限のみ。DM は subject（引用されたサービス名）だけを採る。送信者名と本文プレビューはブラウザ内で判定にのみ使い、結果のブール値（fromStaff / oneWay / violationRemoved）だけを残す。",
@@ -78,7 +78,7 @@
       "soldOn": "2026-12-23",
       "deliveryDueSet": true,
       "statusLabel": "取引中",
-      "lastMessageAt": "07:09",
+      "lastMessageAt": "2026/12/26",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -94,7 +94,7 @@
       "soldOn": "2026-12-11",
       "deliveryDueSet": false,
       "statusLabel": "取引中",
-      "lastMessageAt": "12/24 17:35",
+      "lastMessageAt": "2026/12/24",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -110,7 +110,7 @@
       "soldOn": "2026-12-08",
       "deliveryDueSet": true,
       "statusLabel": "取引中",
-      "lastMessageAt": "12/22 09:34",
+      "lastMessageAt": "2026/12/28",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -126,7 +126,7 @@
       "soldOn": "2026-11-29",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "12/08 00:40",
+      "lastMessageAt": "2026/12/08",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -142,7 +142,7 @@
       "soldOn": "2026-11-28",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "12/01 12:03",
+      "lastMessageAt": "2026/12/01",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -158,7 +158,7 @@
       "soldOn": "2026-11-26",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "11/30 15:56",
+      "lastMessageAt": "2026/11/30",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -174,7 +174,7 @@
       "soldOn": "2026-11-26",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "11/28 14:57",
+      "lastMessageAt": "2026/11/28",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -190,7 +190,7 @@
       "soldOn": "2026-11-26",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "11/28 07:02",
+      "lastMessageAt": "2026/11/28",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -206,7 +206,7 @@
       "soldOn": "2026-09-25",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "09/25 20:45",
+      "lastMessageAt": "2026/09/25",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -222,7 +222,7 @@
       "soldOn": "2026-08-25",
       "deliveryDueSet": false,
       "statusLabel": "完了",
-      "lastMessageAt": "09/07 13:38",
+      "lastMessageAt": "2026/09/07",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -238,7 +238,7 @@
       "soldOn": "2026-08-06",
       "deliveryDueSet": true,
       "statusLabel": "完了",
-      "lastMessageAt": "08/07 13:12",
+      "lastMessageAt": "2026/08/07",
       "unreplied": false,
       "replyDueAt": null
     },
@@ -254,7 +254,7 @@
       "soldOn": "2026-08-04",
       "deliveryDueSet": true,
       "statusLabel": "完了",
-      "lastMessageAt": "08/09 06:24",
+      "lastMessageAt": "2026/08/09",
       "unreplied": false,
       "replyDueAt": null
     }
@@ -262,7 +262,7 @@
   "inquiries": [
     {
       "dmId": "10497689",
-      "dateText": "1日前",
+      "dateText": "2026年12月25日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -273,7 +273,7 @@
     },
     {
       "dmId": "10479294",
-      "dateText": "6日前",
+      "dateText": "2026年12月19日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -284,7 +284,7 @@
     },
     {
       "dmId": "10409404",
-      "dateText": "12月4日",
+      "dateText": "2026年12月4日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -295,7 +295,7 @@
     },
     {
       "dmId": "10387969",
-      "dateText": "11月26日",
+      "dateText": "2026年11月26日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -306,7 +306,7 @@
     },
     {
       "dmId": "10051134",
-      "dateText": "10月13日",
+      "dateText": "2026年10月13日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -317,7 +317,7 @@
     },
     {
       "dmId": "10227804",
-      "dateText": "9月28日",
+      "dateText": "2026年9月28日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -328,7 +328,7 @@
     },
     {
       "dmId": "10075959",
-      "dateText": "9月25日",
+      "dateText": "2026年9月25日",
       "subject": "",
       "unread": false,
       "fromStaff": true,
@@ -339,7 +339,7 @@
     },
     {
       "dmId": "10052267",
-      "dateText": "8月5日",
+      "dateText": "2026年8月5日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
@@ -350,7 +350,7 @@
     },
     {
       "dmId": "10051752",
-      "dateText": "8月5日",
+      "dateText": "2026年8月5日",
       "subject": "",
       "unread": false,
       "fromStaff": false,
