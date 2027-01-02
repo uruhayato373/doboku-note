@@ -1,13 +1,13 @@
 {
   "_doc": "check-backlog-verify が前回の status を覚えておくための状態。red → green の遷移だけが「完了の疑い」で、常時 green は [検証:] の指定が完了判定になっていない疑い（surfacer を指している）。",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-02",
   "coverage": {
-    "candidateCards": 1,
-    "targetedCards": 0,
+    "candidateCards": 2,
+    "targetedCards": 1,
     "notDueCards": 1,
-    "targeted": 0,
-    "executed": 0,
-    "pass": 0,
+    "targeted": 1,
+    "executed": 1,
+    "pass": 1,
     "fail": 0,
     "timeout": 0,
     "inconclusive": 0,
@@ -20,8 +20,38 @@
       "command": "check-content-expansion:linked",
       "when": "2027-02",
       "due": null,
-      "reason": "開始予定 2027-02（検証日 2026-12-26）"
+      "reason": "開始予定 2027-02（検証日 2027-01-02）"
     }
   ],
-  "commands": {}
+  "commands": {
+    "check-note-pdf-text": {
+      "cmd": "check-note-pdf-text",
+      "status": "green",
+      "before": null,
+      "turnedGreen": false,
+      "alwaysGreen": false,
+      "outcome": "pass",
+      "exitCode": 0,
+      "startedAt": "2027-01-02T03:46:28.303Z",
+      "durationMs": 5994,
+      "monoMs": 5994,
+      "sleptMs": 0,
+      "loadavg1": 4.71,
+      "timeoutMs": 180000,
+      "outputLog": ".tmp/backlog-verify/2027-01-02T03-46-28.302Z/check-note-pdf-text.log",
+      "failedTests": [],
+      "stdoutTail": "[check-note-pdf-text] 対象 813 件 / 照合 733 件 / 配布 PDF なし 80 件 / 読めない 0 件\n[check-note-pdf-text] OK 原稿より古い PDF は増えていない\n",
+      "stderrTail": "",
+      "reason": null,
+      "cards": [
+        {
+          "line": 429,
+          "tier": "mid",
+          "kind": "改善",
+          "title": "配布PDFの残り155本を12月28〜29日に差し替える"
+        }
+      ],
+      "at": "2027-01-02"
+    }
+  }
 }

@@ -1,0 +1,28 @@
+{
+  "kind": "review",
+  "qualification": "all",
+  "cadence": "weekly",
+  "period": {
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-27"
+  },
+  "status": "provisional",
+  "snapshot": "data/business/records/snapshot-2027-01-02T04-01-32-064Z-f970e90c-bd6b-4398-b74d-dc8370752991.json",
+  "qualificationsReviewed": [
+    "civil-construction-1",
+    "pe-comprehensive-management",
+    "pe-construction",
+    "rccm"
+  ],
+  "findings": "W52 窓（12/21〜12/27）。GSC クリック 342（基線週平均 3,829.5・-91.1%・前週比 -5.3%）、自然検索 1,878（前週比 -17.2%）。確定値の週比較（12-25〜12-31 対 12-18〜12-24・速報以外）はクリック 311→168（-46%）・順位 15.87→18.85。案件 search-drop-2026-12-10 は継続（発生前に固定した週との比でクリック -81.9%）。試験後の季節減・年末年始・12 月のアップデートの重なりと読むが、影響の大きさは未確認。資格別の自然検索は 1級土木 193・総監 141・建設部門 115・RCCM 14、note CTA は 79（-9.2%）。月の受取額は 2026-12 が ¥94,532（note ¥68,508 確定・ココナラ ¥3,900 途中/12-20 取得・KDP ¥22,124 推計）、2027-01 は途中 ¥10,188。note 販売は 5 件（部分）。土曜 1/2 の収集は a8（crossCheck 超過）・coconala（ログイン切れ）・x-bookmarks・note-sync（連続失敗で停止）が失敗し、kdp・moshimo はログイン切れ。ココナラの閲覧・売上履歴、auth・psi は未取得。取れなかった値は 0 にしていない。",
+  "decision": "重点 4 資格と教材の品質優先を維持する。方針・目標は変えない。検索の急落は題名・本文の一括変更をせず、2027-01-04 の再判定で同じ検索語・同じ URL の順位が戻るかを見る。計測トリアージ 8 件は全て保留（1/5・1/12 に再表示）。起票は DN-1577・DN-1578・DN-1579・DN-1580。欠測があるため provisional。",
+  "nextAction": "(1) 2027-01-04 に検索の急落を再判定する。(2) 運営者が kdp・moshimo・coconala のログインと a8 の crossCheck 超過を確認する。(3) DN-1579・DN-1557 で note-sync と x-bookmarks を直す。(4) DN-1558（期日 1/3）・DN-1356（1/6）・DN-1392（1/16）。(5) EXP-045・EXP-063 の続行を運営者が判断する（EXP-063 は合格発表後）。",
+  "experimentIds": [
+    "EXP-045",
+    "EXP-063"
+  ],
+  "nextReviewDate": "2027-01-12",
+  "schemaVersion": 1,
+  "createdAt": "2027-01-02T04:01:43.390Z",
+  "strategyHash": "4878696cf53e96a882ed50b3b1d65a2994043fd77da654ceaede9ee5919ef1be"
+}
