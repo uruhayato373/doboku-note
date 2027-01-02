@@ -70,6 +70,13 @@ test('classifyCrossCheck: 超過が 50% を超えたら異常', () => {
   assert.equal(c.abnormal, true, '写像ミス・新たな共用案件を見逃さない');
 });
 
+test('classifyCrossCheck: 月初の数クリックの差は、比が大きくても異常にしない（件数が増えたら従来どおり落とす）', () => {
+  const at = (site, delta) => classifyCrossCheck({ exceeded: true, deltas: { clicks: { site, delta } } }).abnormal;
+  assert.equal(at(1, 1), false, '2027-01-02 の実データ: サイト別 1・口座横断 2');
+  assert.equal(at(1, 9), false);
+  assert.equal(at(1, 10), true);
+});
+
 test('classifyCrossCheck: 境界ちょうど（50%）は想定内', () => {
   const c = classifyCrossCheck({ exceeded: true, deltas: { clicks: { site: 60, delta: 30 } } });
   assert.equal(c.abnormal, false);

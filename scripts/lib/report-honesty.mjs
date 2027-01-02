@@ -58,23 +58,27 @@ export function collectFailedRequests(items, opts = {}) {
  * stats47 のクリックが**必ず**混じる。つまり超過そのものは常態で、無条件に警告すると
  * 毎回赤が出て本物の異常が埋もれる。大きさ（サイト別クリックに対する比）で分ける。
  *
+ * 比だけでは母数の小さい期間を誤る。2027-01-02 は月初 2 日分でサイト別 1・口座横断 2 になり、1 クリックの差（100%）で
+ * a8 段が落ちた。超過の件数が minExcess 未満なら、比が上限を超えても想定内にする。
+ *
  * 一方 shortfall（サイト別を allowlist で説明しきれない＝自社案件の写像もれ）は
  * 常に異常として扱う。こちらは取りこぼしで、収益の帰属が失われる。
  *
  * @param {{hasShortfall?: boolean, exceeded?: boolean, deltas?: {clicks?: {site?: number, delta?: number}}}} crossCheck
- * @param {{limit?: number}} [opts] limit=許容する超過比（既定 0.5＝サイト別の 50%）
+ * @param {{limit?: number, minExcess?: number}} [opts] limit=許容する超過比（既定 0.5＝サイト別の 50%）・minExcess=異常とみなす超過の最小件数（既定 10）
  * @returns {{shortfall: boolean, exceeded: boolean, excessClicks: number, siteClicks: number,
  *            excessRatio: number|null, abnormal: boolean, limit: number}}
  */
 export function classifyCrossCheck(crossCheck, opts = {}) {
   const limit = opts.limit ?? 0.5;
+  const minExcess = opts.minExcess ?? 10;
   const cc = crossCheck ?? {};
   const shortfall = cc.hasShortfall === true;
   const exceeded = cc.exceeded === true;
   const siteClicks = Number(cc.deltas?.clicks?.site ?? 0);
   const excessClicks = Number(cc.deltas?.clicks?.delta ?? 0);
   const excessRatio = exceeded && siteClicks > 0 ? excessClicks / siteClicks : null;
-  const abnormal = exceeded && excessRatio != null && excessRatio > limit;
+  const abnormal = exceeded && excessRatio != null && excessRatio > limit && excessClicks >= minExcess;
   return { shortfall, exceeded, excessClicks, siteClicks, excessRatio, abnormal, limit };
 }
 

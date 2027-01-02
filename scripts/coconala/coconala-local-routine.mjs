@@ -49,6 +49,7 @@ for (const [label, args] of [
 ]) {
   const code = run(args);
   if (code === 0) done.push(label);
+  else if (label === '売上履歴' && code === 3) problems.push(`${label}: 行の合計が累積売上と合わず書いていない（ログインは有効）`);
   else problems.push(`${label}: exit ${code}（ログインが切れていれば npm run auth:login -- --service coconala）`);
 }
 if (problems.length >= 3) notify('ココナラの取得がすべて失敗。ログインを確認: npm run auth:login -- --service coconala');

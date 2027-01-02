@@ -10,11 +10,11 @@
  *   node scripts/coconala/coconala-revenue.mjs              # 取得して書く
  *   node scripts/coconala/coconala-revenue.mjs --dry-run    # 書かずに表示だけ
  *   node scripts/coconala/coconala-revenue.mjs --headless
- * exit: 0=書いた（dry-run を含む）/ 2=取得不成立（未ログイン・アカウント不一致・累積売上と不一致・0 行）
+ * exit: 0=書いた（dry-run を含む）/ 2=未ログイン・アカウント不一致 / 3=ログインは有効だが読めない（累積売上と不一致・0 行）
  * ---------------------------------------------------------------------------
  */
 import { launchContext, waitForLogin, assertAccount } from '../lib/coconala-session.mjs';
-import { parseCoconalaRevenue, reconcileRevenue } from '../lib/coconala-revenue.mjs';
+import { collectRevenuePages, reconcileRevenue } from '../lib/coconala-revenue.mjs';
 import { writeDataset } from '../lib/dataset-write.mjs';
 import { datasetPath } from '../lib/datasets.mjs';
 import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
@@ -22,6 +22,21 @@ import { REPO_ROOT as ROOT } from '../lib/repository-paths.mjs';
 const TAG = '[coconala-revenue]';
 const HEADLESS = process.argv.includes('--headless');
 const DRY = process.argv.includes('--dry-run');
+
+/** 売上履歴の見出しより後ろにあるページ番号 n を押す。ほかの欄の数字（通知の件数など）は押さない。無ければ false */
+async function gotoHistoryPage(page, n) {
+  const handle = await page.evaluateHandle((label) => {
+    const heading = [...document.querySelectorAll('h1, h2, h3, h4, p, div, span')].filter((el) => el.textContent.trim() === '売上履歴').at(-1);
+    if (!heading) return null;
+    return [...document.querySelectorAll('a, button')].find((el) => el.textContent.trim() === label
+      && heading.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) ?? null;
+  }, String(n));
+  const el = handle.asElement();
+  if (!el) return false;
+  await el.click();
+  await page.waitForTimeout(3000);
+  return true;
+}
 
 async function main() {
   const ctx = await launchContext({ headless: HEADLESS });
@@ -33,11 +48,11 @@ async function main() {
     if (!acct.ok) { console.error(`${TAG} x アカウント不一致で中断: ${acct.reason}`); return 2; }
     await page.goto('https://coconala.com/mypage/revenue', { waitUntil: 'domcontentloaded', timeout: 60000 });
     await page.waitForTimeout(3000);
-    const parsed = parseCoconalaRevenue(await page.evaluate(() => document.body.innerText || ''));
+    const parsed = await collectRevenuePages({ read: () => page.evaluate(() => document.body.innerText || ''), next: (n) => gotoHistoryPage(page, n) });
     const check = reconcileRevenue(parsed);
-    console.log(`${TAG} 売上履歴 ${parsed.rows.length} 行 / 行の合計 ¥${check.sum.toLocaleString('ja-JP')} / 累積売上 ${check.expected == null ? '読めず' : `¥${check.expected.toLocaleString('ja-JP')}`}`);
-    if (!parsed.rows.length && parsed.cumulativeYen !== 0) { console.error(`${TAG} x 売上履歴を 1 行も読めない（画面の変更を疑う）。書かない`); return 2; }
-    if (!check.ok) { console.error(`${TAG} x 行の合計が累積売上と合わない（取りこぼし・ページ送り）。書かない`); return 2; }
+    console.log(`${TAG} 売上履歴 ${parsed.rows.length} 行（${parsed.pages} ページ）/ 行の合計 ¥${check.sum.toLocaleString('ja-JP')} / 累積売上 ${check.expected == null ? '読めず' : `¥${check.expected.toLocaleString('ja-JP')}`}`);
+    if (!parsed.rows.length && parsed.cumulativeYen !== 0) { console.error(`${TAG} x 売上履歴を 1 行も読めない（画面の変更を疑う）。書かない`); return 3; }
+    if (!check.ok) { console.error(`${TAG} x 行の合計が累積売上と合わない（取りこぼし・ページ送り）。書かない`); return 3; }
     const months = {};
     for (const r of parsed.rows) months[r.closedAt.slice(0, 7)] = (months[r.closedAt.slice(0, 7)] ?? 0) + r.netYen;
     console.log(`${TAG} 月別（控除後）: ${Object.entries(months).sort().map(([m, v]) => `${m} ¥${v.toLocaleString('ja-JP')}`).join(' / ')}`);

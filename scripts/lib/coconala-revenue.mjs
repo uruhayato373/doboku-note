@@ -38,6 +38,27 @@ export function parseCoconalaRevenue(text) {
   return { cumulativeYen, rows };
 }
 
+/**
+ * 履歴を 1 ページずつ読み、合計が累積売上に届くまで次のページへ進む（pure・画面の操作は呼び出し側）。
+ * 履歴の下にページ番号が並ぶ。1 ページ目だけを読むと、行が増えた時点から毎回累積売上と合わなくなる。
+ * 次のページが無い・同じ内容が返ったら止める。過不足は reconcileRevenue が見るので、読み誤っても書かれない。
+ * @param {{ read: () => Promise<string>, next: (page: number) => Promise<boolean> }} io next は指定ページへ移れたら true
+ */
+export async function collectRevenuePages({ read, next }, { maxPages = 50 } = {}) {
+  const { cumulativeYen, rows } = parseCoconalaRevenue(await read());
+  const out = { cumulativeYen, rows: [...rows], pages: 1 };
+  let last = JSON.stringify(rows);
+  while (out.pages < maxPages && Number.isInteger(cumulativeYen) && reconcileRevenue(out).sum < cumulativeYen) {
+    if (!(await next(out.pages + 1))) break;
+    const page = parseCoconalaRevenue(await read()).rows;
+    if (!page.length || JSON.stringify(page) === last) break;
+    last = JSON.stringify(page);
+    out.rows.push(...page);
+    out.pages += 1;
+  }
+  return out;
+}
+
 /** 行の合計が累積売上と一致するか（取りこぼし・ページ送りの見落としを止める）。 */
 export function reconcileRevenue({ cumulativeYen, rows }) {
   const sum = rows.reduce((s, r) => s + r.netYen, 0);

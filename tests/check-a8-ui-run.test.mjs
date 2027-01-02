@@ -41,7 +41,7 @@ test('自サイト行なし・重複キー・accountWide 消失・想定外の�
     ...good,
     siteSummary: [{ site: 'stats47', period: '202611' }],
     monthly: [{ month: '2026-11' }, { month: '2026-11', accountWide: true }],
-    crossCheck: { comparable: true, exceeded: true, hasShortfall: false, deltas: { clicks: { site: 10, delta: 9 } } },
+    crossCheck: { comparable: true, exceeded: true, hasShortfall: false, deltas: { clicks: { site: 10, delta: 12 } } },
   };
   const r = auditA8({ root: root(bad) });
   assert.ok(r.fail.some((m) => m.includes('doboku-note の行が無い')));
