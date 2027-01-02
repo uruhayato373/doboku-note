@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2027-01-02",
   "currency": "JPY",
   "source": "note クリエイターダッシュボード「販売履歴」（2026-07 以降は Playwright で read-only 取得し、月次総額をダッシュボード表示と突合）",
   "privacyNote": "購入者は ID（note.com/<ID> の英数字・ゲストは guest）だけ記録する。ニックネームは本名のことがあるので残さない（2026-12-19 運営者の判断）。",
@@ -3688,6 +3688,69 @@
       "receipt": "2fbc543ec4c1a8fc64bba48ff59650df"
     },
     {
+      "date": "2026-12-31",
+      "productId": "bk-river-coast-pack",
+      "title": "技術士 建設部門｜河川砂防まるごと合格パック",
+      "type": "magazine",
+      "price": 9800,
+      "buyerId": "yumebig",
+      "receipt": "4a8f0f38db0620d59cb5b14851cdc5de"
+    },
+    {
+      "date": "2026-12-28",
+      "productId": "article:tankan-retake-analysis",
+      "title": "【総監再受験者向け】不合格要因を特定する3パターン分析｜B判定とC判定で根本的に異なる再受験戦略",
+      "type": "article",
+      "price": 1480,
+      "buyerId": "yumebig",
+      "receipt": "1a6eb0277487692233e11a20b06eba19"
+    },
+    {
+      "date": "2026-12-27",
+      "productId": "surveyor-gogo-pack",
+      "title": "測量士 午後記述式｜まるごと合格パック",
+      "type": "magazine",
+      "price": 3480,
+      "buyerId": "carexx",
+      "receipt": "2711aaed16ac7f241af07059a42c2fba"
+    },
+    {
+      "date": "2026-12-27",
+      "productId": "bk-tunnel-secondary-magazine",
+      "title": "技術士 建設部門｜トンネル 模範解答集 R3-R8＋R9予想",
+      "type": "magazine",
+      "price": 5980,
+      "buyerId": "lovely_lilac4445",
+      "receipt": "1b14076a4fd0ef41606fd4cdf71aea2b"
+    },
+    {
+      "date": "2026-12-26",
+      "productId": "civil-1-keiken-complete-pack",
+      "title": "1級土木 施工経験記述｜完全攻略パック",
+      "type": "magazine",
+      "price": 9800,
+      "buyerId": "kokke_hata5948",
+      "receipt": "e6ab112626d800f1623df016f5018b38"
+    },
+    {
+      "date": "2026-12-26",
+      "productId": "essay-complete-pack",
+      "title": "技術士 総監 記述式 完全パック｜21ペルソナ229記事",
+      "type": "magazine",
+      "price": 12800,
+      "buyerId": "lively_oxalis474",
+      "receipt": "bd835dcc39d6153db4ba76b1d5413759"
+    },
+    {
+      "date": "2026-12-25",
+      "productId": "article:tankan-kijutsu-kakikata",
+      "title": "総監記述式で差がつく「5管理統合」の書き方｜令和7年度「少子高齢化」を題材に合格答案の構造を解剖",
+      "type": "article",
+      "price": 1480,
+      "buyerId": "yumebig",
+      "receipt": "cd485cce1f91141a80fc51a7b4a30ffa"
+    },
+    {
       "date": "2026-12-06",
       "productId": "essay-road-municipality-magazine",
       "title": "技術士 総監｜記述式 模範論文（自治体 道路担当）",
@@ -3726,7 +3789,7 @@
     {
       "date": "2026-12-04",
       "productId": "essay-complete-pack",
-      "title": "技術士 総監 記述式 完全パック｜21ペルソナ222記事",
+      "title": "技術士 総監 記述式 完全パック｜21ペルソナ229記事",
       "type": "magazine",
       "price": 12800,
       "buyerId": "shiotadaigo",
@@ -3735,7 +3798,7 @@
     {
       "date": "2026-12-04",
       "productId": "bk-i-required-essay-magazine",
-      "title": "技術士 建設部門｜必須科目I 模範解答集 R3-R8",
+      "title": "技術士 建設部門｜必須科目I 解答集 R3-R8＋R9予想",
       "type": "magazine",
       "price": 5980,
       "buyerId": "rcraumen",
@@ -3758,6 +3821,24 @@
       "price": 2980,
       "buyerId": "clear_toad8877",
       "receipt": "572efa789ed26ba634bcf9cfe3f945d8"
+    },
+    {
+      "date": "2027-01-02",
+      "productId": "bk-i-required-essay-magazine",
+      "title": "技術士 建設部門｜必須科目I 解答集 R3-R8＋R9予想",
+      "type": "magazine",
+      "price": 5980,
+      "buyerId": "grand_ferret1380",
+      "receipt": "5856821d57d8bd6f0526a6024beea7fe"
+    },
+    {
+      "date": "2027-01-02",
+      "productId": "bk-steel-concrete-secondary-magazine",
+      "title": "技術士 建設部門｜鋼コン 模範解答集 R3-R8＋R9予想",
+      "type": "magazine",
+      "price": 5980,
+      "buyerId": "grand_ferret1380",
+      "receipt": "127d85c24927c689b86907410798c6bd"
     }
   ],
   "months": {
@@ -3818,9 +3899,17 @@
       "fee": 25071
     },
     "2026-12": {
-      "fetchedAt": "2026-12-20T00:55:26.559Z",
-      "count": 8,
-      "total": 36160,
+      "fetchedAt": "2027-01-02T00:42:10.570Z",
+      "count": 15,
+      "total": 80980,
+      "finalized": true,
+      "net": 68508,
+      "fee": 12472
+    },
+    "2027-01": {
+      "fetchedAt": "2027-01-02T00:42:28.445Z",
+      "count": 2,
+      "total": 11960,
       "finalized": false
     }
   }
