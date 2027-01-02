@@ -1,0 +1,18 @@
+{
+  "kind": "measurement",
+  "qualification": "all",
+  "period": {
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31"
+  },
+  "channel": "operations",
+  "subject": "costYen",
+  "coverage": "complete",
+  "source": "固定費の表（config/operating-costs.json）の 1 項目: note プレミアム 500円。表に無い費用（変動費・単発の購入）は含めない。record-operating-costs で記録。",
+  "values": {
+    "costYen": 500
+  },
+  "schemaVersion": 1,
+  "createdAt": "2027-01-02T00:45:26.506Z",
+  "strategyHash": "4878696cf53e96a882ed50b3b1d65a2994043fd77da654ceaede9ee5919ef1be"
+}
