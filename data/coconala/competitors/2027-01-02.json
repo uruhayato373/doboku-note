@@ -1,0 +1,2296 @@
+{
+  "schemaVersion": 1,
+  "fetchedAt": "2027-01-02T01:17:20.491Z",
+  "platform": "coconala",
+  "caveat": "累計販売実績(totalSales)/nickname は公開プロフィール header 由来（clean）。個別サービスの価格/品揃えは market-research.json（検索由来・土木/技術士 関連のみ＝全出品でない）。プロフィールの出品カードは推薦カルーセルと同一DOM構造で他社品が混入するため使わない。投稿日は非公開＝cadence取得不可。有料本文は取得不可。",
+  "driftBasis": "2026-10-01.json",
+  "drift": [
+    {
+      "handle": "2442601",
+      "type": "sales",
+      "before": 1028,
+      "after": 1062,
+      "detail": "累計販売実績 1028→1062"
+    },
+    {
+      "handle": "804799",
+      "type": "sales",
+      "before": 631,
+      "after": 648,
+      "detail": "累計販売実績 631→648"
+    },
+    {
+      "handle": "578238",
+      "type": "price",
+      "field": "max",
+      "before": 6000,
+      "after": 32000,
+      "detail": "最高価格 ¥6000→¥32000"
+    },
+    {
+      "handle": "578238",
+      "type": "price",
+      "field": "median",
+      "before": 6000,
+      "after": 11500,
+      "detail": "価格中央値 ¥6000→¥11500"
+    },
+    {
+      "handle": "578238",
+      "type": "new-product",
+      "before": 1,
+      "after": 8,
+      "detail": "出品サービス 1→8件"
+    },
+    {
+      "handle": "623717",
+      "type": "sales",
+      "before": 16,
+      "after": 17,
+      "detail": "累計販売実績 16→17"
+    },
+    {
+      "handle": "5561691",
+      "type": "sales",
+      "before": 45,
+      "after": 52,
+      "detail": "累計販売実績 45→52"
+    },
+    {
+      "handle": "1528311",
+      "type": "removed",
+      "before": 2,
+      "after": 0,
+      "detail": "出品サービス 2→0件"
+    },
+    {
+      "handle": "1528311",
+      "type": "sales",
+      "before": 8049,
+      "after": 8106,
+      "detail": "累計販売実績 8049→8106"
+    },
+    {
+      "handle": "4787672",
+      "type": "price",
+      "field": "max",
+      "before": 2500,
+      "after": 7500,
+      "detail": "最高価格 ¥2500→¥7500"
+    },
+    {
+      "handle": "4787672",
+      "type": "new-product",
+      "before": 4,
+      "after": 26,
+      "detail": "出品サービス 4→26件"
+    },
+    {
+      "handle": "4787672",
+      "type": "sales",
+      "before": 98,
+      "after": 120,
+      "detail": "累計販売実績 98→120"
+    },
+    {
+      "handle": "5240267",
+      "type": "price",
+      "field": "median",
+      "before": 2500,
+      "after": 2250,
+      "detail": "価格中央値 ¥2500→¥2250"
+    },
+    {
+      "handle": "5240267",
+      "type": "new-product",
+      "before": 7,
+      "after": 8,
+      "detail": "出品サービス 7→8件"
+    },
+    {
+      "handle": "5240267",
+      "type": "sales",
+      "before": 40,
+      "after": 59,
+      "detail": "累計販売実績 40→59"
+    },
+    {
+      "handle": "2275259",
+      "type": "price",
+      "field": "max",
+      "before": 6500,
+      "after": 12000,
+      "detail": "最高価格 ¥6500→¥12000"
+    },
+    {
+      "handle": "2275259",
+      "type": "price",
+      "field": "median",
+      "before": 5000,
+      "after": 6500,
+      "detail": "価格中央値 ¥5000→¥6500"
+    },
+    {
+      "handle": "2275259",
+      "type": "new-product",
+      "before": 3,
+      "after": 5,
+      "detail": "出品サービス 3→5件"
+    },
+    {
+      "handle": "2275259",
+      "type": "sales",
+      "before": 56,
+      "after": 59,
+      "detail": "累計販売実績 56→59"
+    },
+    {
+      "handle": "2302173",
+      "type": "price",
+      "field": "max",
+      "before": 3000,
+      "after": 4500,
+      "detail": "最高価格 ¥3000→¥4500"
+    },
+    {
+      "handle": "2302173",
+      "type": "new-product",
+      "before": 2,
+      "after": 5,
+      "detail": "出品サービス 2→5件"
+    },
+    {
+      "handle": "2302173",
+      "type": "sales",
+      "before": 140,
+      "after": 142,
+      "detail": "累計販売実績 140→142"
+    },
+    {
+      "handle": "681836",
+      "type": "removed",
+      "before": 3,
+      "after": 2,
+      "detail": "出品サービス 3→2件"
+    },
+    {
+      "handle": "5475567",
+      "type": "price",
+      "field": "max",
+      "before": 10000,
+      "after": 1500,
+      "detail": "最高価格 ¥10000→¥1500"
+    },
+    {
+      "handle": "5475567",
+      "type": "price",
+      "field": "median",
+      "before": 3250,
+      "after": 1500,
+      "detail": "価格中央値 ¥3250→¥1500"
+    },
+    {
+      "handle": "5475567",
+      "type": "removed",
+      "before": 4,
+      "after": 2,
+      "detail": "出品サービス 4→2件"
+    },
+    {
+      "handle": "5475567",
+      "type": "sales",
+      "before": 6,
+      "after": 8,
+      "detail": "累計販売実績 6→8"
+    },
+    {
+      "handle": "5271408",
+      "type": "price",
+      "field": "max",
+      "before": 12000,
+      "after": 45000,
+      "detail": "最高価格 ¥12000→¥45000"
+    },
+    {
+      "handle": "5271408",
+      "type": "price",
+      "field": "median",
+      "before": 11000,
+      "after": 2500,
+      "detail": "価格中央値 ¥11000→¥2500"
+    },
+    {
+      "handle": "5271408",
+      "type": "new-product",
+      "before": 3,
+      "after": 27,
+      "detail": "出品サービス 3→27件"
+    },
+    {
+      "handle": "5271408",
+      "type": "sales",
+      "before": 15,
+      "after": 18,
+      "detail": "累計販売実績 15→18"
+    },
+    {
+      "handle": "1005143",
+      "type": "removed",
+      "before": 3,
+      "after": 0,
+      "detail": "出品サービス 3→0件"
+    },
+    {
+      "handle": "1005143",
+      "type": "sales",
+      "before": 38,
+      "after": 39,
+      "detail": "累計販売実績 38→39"
+    },
+    {
+      "handle": "3318018",
+      "type": "price",
+      "field": "max",
+      "before": 3000,
+      "after": 7500,
+      "detail": "最高価格 ¥3000→¥7500"
+    },
+    {
+      "handle": "3318018",
+      "type": "price",
+      "field": "median",
+      "before": 2500,
+      "after": 2000,
+      "detail": "価格中央値 ¥2500→¥2000"
+    },
+    {
+      "handle": "3318018",
+      "type": "new-product",
+      "before": 3,
+      "after": 22,
+      "detail": "出品サービス 3→22件"
+    },
+    {
+      "handle": "3318018",
+      "type": "sales",
+      "before": 113,
+      "after": 117,
+      "detail": "累計販売実績 113→117"
+    },
+    {
+      "handle": "2005610",
+      "type": "sales",
+      "before": 245,
+      "after": 247,
+      "detail": "累計販売実績 245→247"
+    },
+    {
+      "handle": "3321327",
+      "type": "sales",
+      "before": 106,
+      "after": 110,
+      "detail": "累計販売実績 106→110"
+    },
+    {
+      "handle": "1761437",
+      "type": "price",
+      "field": "median",
+      "before": 4000,
+      "after": 3000,
+      "detail": "価格中央値 ¥4000→¥3000"
+    },
+    {
+      "handle": "1761437",
+      "type": "new-product",
+      "before": 3,
+      "after": 4,
+      "detail": "出品サービス 3→4件"
+    },
+    {
+      "handle": "1761437",
+      "type": "sales",
+      "before": 66,
+      "after": 75,
+      "detail": "累計販売実績 66→75"
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "2442601",
+      "label": "ちゃんさと技師",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "1級2級土木 経験記述添削の最大手(09で最大競合の一つ)。note=chansato_st と同一主体。主力の経験記述添削は /services/1690708",
+      "profile": {
+        "nickname": "ちゃんさと技師\n                出品者ランク： プラチナ 直近3ヶ月間で一定の販売実績があり、納品完了率90%以上、評価4.8以上の基準をクリアし、本人確認済みの信頼性の高い出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 6,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 6000,
+        "median": 14000,
+        "max": 32000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 2,
+          "premium": 4
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 1062,
+        "totalReviews": 856,
+        "avgRating": 4.97
+      },
+      "services": [
+        {
+          "title": "新出題形式対応！経験記述セットで作成代行します",
+          "priceYen": 32000,
+          "rating": 5,
+          "reviews": 185,
+          "url": "https://coconala.com/services/2196022",
+          "segment": "daiko"
+        },
+        {
+          "title": "土木施工管理技士の経験記述※1テーマ作成代行します",
+          "priceYen": 8000,
+          "rating": 5,
+          "reviews": 15,
+          "url": "https://coconala.com/services/4355580",
+          "segment": "daiko"
+        },
+        {
+          "title": "新出題形式対応！土木の経験記述セットで添削します",
+          "priceYen": 24000,
+          "rating": 5,
+          "reviews": 164,
+          "url": "https://coconala.com/services/2280554",
+          "segment": "tensaku"
+        },
+        {
+          "title": "新出題形式対応！経験記述の作成代行・提案をします",
+          "priceYen": 16000,
+          "rating": 5,
+          "reviews": 146,
+          "url": "https://coconala.com/services/1930448",
+          "segment": "daiko"
+        },
+        {
+          "title": "土木施工管理技士経験記述(1テーマ）添削します",
+          "priceYen": 6000,
+          "rating": 4.9,
+          "reviews": 23,
+          "url": "https://coconala.com/services/4355542",
+          "segment": "tensaku"
+        },
+        {
+          "title": "新出題形式対応！土木施工の経験記述を添削します",
+          "priceYen": 12000,
+          "rating": 4.9,
+          "reviews": 323,
+          "url": "https://coconala.com/services/1690708",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "804799",
+      "label": "303geos",
+      "exams": [
+        "civil-construction-2",
+        "rccm"
+      ],
+      "note": "2級土木 出題分析・経験記述解答例予想。年度予想型",
+      "profile": {
+        "nickname": "303geos\n                出品者ランク： シルバー 直近3ヶ月間で一定の販売実績があり、納品完了率85%以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 5,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 2500,
+        "median": 2500,
+        "max": 3500,
+        "bands": {
+          "low": 0,
+          "mid": 3,
+          "high": 2,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 648,
+        "totalReviews": 534,
+        "avgRating": 3.8
+      },
+      "services": [
+        {
+          "title": "2026年★施工条件予想し経験記述の解答例送ります",
+          "priceYen": 3500,
+          "rating": 4.6,
+          "reviews": 193,
+          "url": "https://coconala.com/services/801186",
+          "segment": "other"
+        },
+        {
+          "title": "2026年★二次検定の予想問題と重点項目を送ります",
+          "priceYen": 2500,
+          "rating": 4.6,
+          "reviews": 158,
+          "url": "https://coconala.com/services/801208",
+          "segment": "other"
+        },
+        {
+          "title": "RCCM試験の択一、予想問題と重点項目集を送ります",
+          "priceYen": 2500,
+          "rating": 4.9,
+          "reviews": 49,
+          "url": "https://coconala.com/services/824879",
+          "segment": "other"
+        },
+        {
+          "title": "RCCM試験 問題Ⅲ 管理技術力の解答例を送ります",
+          "priceYen": 3500,
+          "rating": 4.9,
+          "reviews": 134,
+          "url": "https://coconala.com/services/801158",
+          "segment": "other"
+        },
+        {
+          "title": "RCCM試験 問題Ⅰ 業務経験の論文例を送ります",
+          "priceYen": 2500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4356644",
+          "segment": "other"
+        }
+      ]
+    },
+    {
+      "handle": "578238",
+      "label": "梅村在虎 建設教育",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2",
+        "pe-construction"
+      ],
+      "note": "market-research集計で発掘(未登録の最大手)。建設教育・添削系",
+      "profile": {
+        "nickname": "梅村在虎   建設教育\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 8,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 3000,
+        "median": 11500,
+        "max": 32000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 4,
+          "premium": 4
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 269,
+        "totalReviews": 196,
+        "avgRating": 4.38
+      },
+      "services": [
+        {
+          "title": "二級土木施工管理技士経験記述添削します",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/349772",
+          "segment": "tensaku"
+        },
+        {
+          "title": "一級土木施工管理技士第一次試験対応講座開講します",
+          "priceYen": 18000,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/320571",
+          "segment": "other"
+        },
+        {
+          "title": "第二種電気工事士筆記試験対策講座開講します",
+          "priceYen": 32000,
+          "rating": 5,
+          "reviews": 7,
+          "url": "https://coconala.com/services/323297",
+          "segment": "other"
+        },
+        {
+          "title": "一級土木施工管理技士経験記述例作成します",
+          "priceYen": 5000,
+          "rating": 4.7,
+          "reviews": 130,
+          "url": "https://coconala.com/services/349503",
+          "segment": "daiko"
+        },
+        {
+          "title": "二級土木施工管理経験記述例作成します",
+          "priceYen": 4000,
+          "rating": 4.7,
+          "reviews": 15,
+          "url": "https://coconala.com/services/347484",
+          "segment": "daiko"
+        },
+        {
+          "title": "一級土木施工管理技士経験記述の添削します",
+          "priceYen": 3000,
+          "rating": 4.6,
+          "reviews": 33,
+          "url": "https://coconala.com/services/323433",
+          "segment": "tensaku"
+        },
+        {
+          "title": "解体工事施工技士講座開講します",
+          "priceYen": 28000,
+          "rating": 1,
+          "reviews": 1,
+          "url": "https://coconala.com/services/349500",
+          "segment": "other"
+        },
+        {
+          "title": "一級建築施工管理技士第一次試験対応して開講します",
+          "priceYen": 18000,
+          "rating": 5,
+          "reviews": 6,
+          "url": "https://coconala.com/services/319975",
+          "segment": "other"
+        }
+      ]
+    },
+    {
+      "handle": "623717",
+      "label": "1級2級土木施工管理技士合格研究室",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "発掘。1級2級土木の合格研究室・経験記述系",
+      "profile": {
+        "nickname": "１級２級土木施工管理技士合格研究室\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 5,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 100,
+        "median": 3000,
+        "max": 20000,
+        "bands": {
+          "low": 1,
+          "mid": 1,
+          "high": 2,
+          "premium": 1
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 17,
+        "totalReviews": 17,
+        "avgRating": 2.6
+      },
+      "services": [
+        {
+          "title": "令和８年版　土木施工管理技士の経験記述作成します",
+          "priceYen": 5500,
+          "rating": 5,
+          "reviews": 13,
+          "url": "https://coconala.com/services/3895668",
+          "segment": "daiko"
+        },
+        {
+          "title": "土木施工管理技士試験の施工経験記述添削します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/3605269",
+          "segment": "tensaku"
+        },
+        {
+          "title": "コンクリート構造物などを診断します",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/313109",
+          "segment": "shindan"
+        },
+        {
+          "title": "コンクリート構造物について相談にのります",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/814775",
+          "segment": "shindan"
+        },
+        {
+          "title": "２級施工経験記述４点まとめて作成します",
+          "priceYen": 20000,
+          "rating": 3,
+          "reviews": 1,
+          "url": "https://coconala.com/services/3895666",
+          "segment": "daiko"
+        }
+      ]
+    },
+    {
+      "handle": "5561691",
+      "label": "道路プロ0609",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "発掘。道路/土木・経験記述系",
+      "profile": {
+        "nickname": "道路プロ0609\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 3,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1000,
+        "median": 3000,
+        "max": 7000,
+        "bands": {
+          "low": 0,
+          "mid": 1,
+          "high": 2,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 52,
+        "totalReviews": 44,
+        "avgRating": 5
+      },
+      "services": [
+        {
+          "title": "1・2級舗装+土木施工管理、【事前合格判定】します",
+          "priceYen": 1000,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/3881678",
+          "segment": "shindan"
+        },
+        {
+          "title": "1・2級舗装技術者+土木施工管理記述作成代行します",
+          "priceYen": 7000,
+          "rating": 5,
+          "reviews": 7,
+          "url": "https://coconala.com/services/3857438",
+          "segment": "daiko"
+        },
+        {
+          "title": "1・2級土木施工管理+舗装技術者、経験記述添削ます",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 36,
+          "url": "https://coconala.com/services/3846142",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "1528311",
+      "label": "ひげごろー（施工管理技士講師）",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2",
+        "building-construction-1",
+        "building-construction-2"
+      ],
+      "note": "market-research で発掘。1級土木二次・1級建築二次の予想模試（PDFのみ・採点なし）で販売数が突出。集客は本人の YouTube（ココナラは手数料分割高と明記）。土木模試の価格上限の実証だがブランド集客前提（06 §D7）",
+      "profile": {
+        "nickname": "ひげごろー（ひげごろ〜）施工管理技士講師\n                出品者ランク： シルバー 直近3ヶ月間で一定の販売実績があり、納品完了率85%以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 0,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": null,
+        "median": null,
+        "max": null,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 0,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 8106,
+        "totalReviews": 0,
+        "avgRating": null
+      },
+      "services": []
+    },
+    {
+      "handle": "4787672",
+      "label": "YOSHI＠技術士",
+      "exams": [
+        "pe-construction",
+        "pe-comprehensive-management"
+      ],
+      "note": "market-research から追加。技術士第二次 筆記論文添削（複数出品）。技術士二次の論文添削で検索上位",
+      "profile": {
+        "nickname": "YOSHI＠技術士\n                出品者ランク： ゴールド 直近3ヶ月間で一定の販売実績があり、納品完了率90%以上、評価4.8以上の基準をクリアし、本人確認済みの信頼性の高い出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 26,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 100,
+        "median": 2000,
+        "max": 7500,
+        "bands": {
+          "low": 2,
+          "mid": 15,
+          "high": 9,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 120,
+        "totalReviews": 122,
+        "avgRating": 1.15
+      },
+      "services": [
+        {
+          "title": "全部門｜技術士口頭試験を1か月集中で対策します",
+          "priceYen": 7500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4494415",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜業務内容からコンピテンシーの質問を作ります",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527125",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士コンピテンシーの答えを直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553933",
+          "segment": "other"
+        },
+        {
+          "title": "技術士・労働衛生コンサル試験の質問に答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4330429",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験の長い答えを短く直します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4457953",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜再現答案から口頭試験の質問を予測します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553902",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜技術士口頭試験の長い答えを3問直します",
+          "priceYen": 1000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527123",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の当日に読む1枚メモを作ります",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4558324",
+          "segment": "kyozai"
+        },
+        {
+          "title": "全部門｜業務内容の詳細を短く分かりやすく直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553923",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の不安に電話で答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527142",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜通話なしで口頭試験の一問一答を練習します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527135",
+          "segment": "other"
+        },
+        {
+          "title": "技術士第二次試験の筆記試験論文添削します",
+          "priceYen": 2000,
+          "rating": 5,
+          "reviews": 61,
+          "url": "https://coconala.com/services/3519699",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士二次試験の業務経歴を添削します",
+          "priceYen": 2000,
+          "rating": 4.9,
+          "reviews": 21,
+          "url": "https://coconala.com/services/3519681",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士二次試験口頭試験の想定問答集を提供します",
+          "priceYen": 2000,
+          "rating": 5,
+          "reviews": 10,
+          "url": "https://coconala.com/services/3510205",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士二次試験の口頭模擬試験します",
+          "priceYen": 4500,
+          "rating": 5,
+          "reviews": 28,
+          "url": "https://coconala.com/services/3344528",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験を模擬面接で対策します",
+          "priceYen": 2500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4429618",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の模擬面接を30分で行います",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527137",
+          "segment": "other"
+        },
+        {
+          "title": "技術職の昇格面接を、伝わる答えに直します",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4617833",
+          "segment": "other"
+        },
+        {
+          "title": "目標を行動計画に落とし込むコーチングをします",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575420",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術職・専門職の次の一歩をコーチングで整理します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575409",
+          "segment": "soudan"
+        },
+        {
+          "title": "労働衛生コンサルタント口述を模擬面接で対策します",
+          "priceYen": 5000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545250",
+          "segment": "other"
+        },
+        {
+          "title": "1か月に2回、コーチングで行動を支えます",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575423",
+          "segment": "soudan"
+        },
+        {
+          "title": "3回のコーチングでライフワークを形にします",
+          "priceYen": 7500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561640",
+          "segment": "soudan"
+        },
+        {
+          "title": "ライフワークを見つける初回コーチングをします",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561627",
+          "segment": "soudan"
+        },
+        {
+          "title": "起業家のライフワークをコーチングで言葉にします",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545259",
+          "segment": "soudan"
+        },
+        {
+          "title": "農業部門｜技術士二次試験の受験申込書を添削します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4632020",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "5240267",
+      "label": "コン吉",
+      "exams": [
+        "pe-construction",
+        "concrete-chief-engineer"
+      ],
+      "note": "market-research から追加。技術士 建設部門 専門キーワード解説集ほか複数出品。建設部門キーワードPDFの直接競合",
+      "profile": {
+        "nickname": "コン吉\n                出品者ランク： シルバー 直近3ヶ月間で一定の販売実績があり、納品完了率85%以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 8,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1000,
+        "median": 2250,
+        "max": 4000,
+        "bands": {
+          "low": 0,
+          "mid": 6,
+          "high": 2,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 59,
+        "totalReviews": 59,
+        "avgRating": 3.68
+      },
+      "services": [
+        {
+          "title": "技術士二次試験出願資料（業務詳細等）を添削します",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 8,
+          "url": "https://coconala.com/services/3627734",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士　建設部門　過去問－解答骨子集　を提供します",
+          "priceYen": 2000,
+          "rating": 5,
+          "reviews": 4,
+          "url": "https://coconala.com/services/4340335",
+          "segment": "kyozai"
+        },
+        {
+          "title": "AAA評価上位　技術士二次試験筆記論文を添削します",
+          "priceYen": 4000,
+          "rating": 4.8,
+          "reviews": 9,
+          "url": "https://coconala.com/services/4155976",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士　総監キーワード問題集　を提供します",
+          "priceYen": 2500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4334284",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士　建設部門　専門キーワード解説集を提供します",
+          "priceYen": 2000,
+          "rating": 4.9,
+          "reviews": 24,
+          "url": "https://coconala.com/services/3598583",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士　総監キーワード解説集　を提供します",
+          "priceYen": 2500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4331955",
+          "segment": "kyozai"
+        },
+        {
+          "title": "令和6年度技術士筆記試験のA評価論文等を提供します",
+          "priceYen": 1500,
+          "rating": 4.7,
+          "reviews": 11,
+          "url": "https://coconala.com/services/3606080",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士筆記試験の論文作成をアドバイスします",
+          "priceYen": 1000,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/3610712",
+          "segment": "soudan"
+        }
+      ]
+    },
+    {
+      "handle": "2275259",
+      "label": "けんじ２",
+      "exams": [
+        "pe-water-supply"
+      ],
+      "note": "market-research から追加。技術士（上下水道）論文添削",
+      "profile": {
+        "nickname": "けんじ２\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 5,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 2000,
+        "median": 6500,
+        "max": 12000,
+        "bands": {
+          "low": 0,
+          "mid": 1,
+          "high": 3,
+          "premium": 1
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 59,
+        "totalReviews": 59,
+        "avgRating": 3.62
+      },
+      "services": [
+        {
+          "title": "技術士（上下水道）論文添削・合格レベル論文にします",
+          "priceYen": 6500,
+          "rating": 5,
+          "reviews": 36,
+          "url": "https://coconala.com/services/1689991",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士筆記試験(下水道選択Ⅱ・Ⅲ）解答を提供します",
+          "priceYen": 5000,
+          "rating": 3.8,
+          "reviews": 8,
+          "url": "https://coconala.com/services/1798961",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士口頭試験模擬面接50分で指導します",
+          "priceYen": 12000,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/4488300",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術士口頭試験の模擬面接30分で指導します",
+          "priceYen": 7500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4488281",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術士上下水道部門筆記試験の模範解答を提供します",
+          "priceYen": 2000,
+          "rating": 4.3,
+          "reviews": 12,
+          "url": "https://coconala.com/services/1798951",
+          "segment": "kyozai"
+        }
+      ]
+    },
+    {
+      "handle": "3040228",
+      "label": "ikikd",
+      "exams": [
+        "pe-water-supply",
+        "pe-construction"
+      ],
+      "note": "market-research から追加。技術士（上下水道）キーワード・出典提供",
+      "profile": {
+        "nickname": "ikikd\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 4,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1000,
+        "median": 3000,
+        "max": 50000,
+        "bands": {
+          "low": 0,
+          "mid": 1,
+          "high": 2,
+          "premium": 1
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 53,
+        "totalReviews": 53,
+        "avgRating": 3.75
+      },
+      "services": [
+        {
+          "title": "技術士試験の論文添削、アドバイスします",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 46,
+          "url": "https://coconala.com/services/2693992",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士（上下水道部門）キーワードと出典を提供します",
+          "priceYen": 1000,
+          "rating": 5,
+          "reviews": 2,
+          "url": "https://coconala.com/services/4022956",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士(下水・総監)の面接対策、模擬面接をします",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 5,
+          "url": "https://coconala.com/services/2987293",
+          "segment": "other"
+        },
+        {
+          "title": "ストックマネジメント更新需要の試算ツール納品します",
+          "priceYen": 50000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4366036",
+          "segment": "other"
+        }
+      ]
+    },
+    {
+      "handle": "2302173",
+      "label": "やふたみんC",
+      "exams": [
+        "rccm",
+        "pe-construction"
+      ],
+      "note": "market-research から追加。RCCM 勉強法指導。技術士建設部門でも出品",
+      "profile": {
+        "nickname": "やふたみんC\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 5,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 3000,
+        "median": 3000,
+        "max": 4500,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 5,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 142,
+        "totalReviews": 55,
+        "avgRating": 3.78
+      },
+      "services": [
+        {
+          "title": "建設・土木と資格の解説記事を書きます",
+          "priceYen": 4500,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/2640605",
+          "segment": "daiko"
+        },
+        {
+          "title": "DIYで作る棚や家具の図面を作成します",
+          "priceYen": 3000,
+          "rating": 4.1,
+          "reviews": 8,
+          "url": "https://coconala.com/services/2269767",
+          "segment": "daiko"
+        },
+        {
+          "title": "RCCM試験の勉強計画と答案づくりを手伝います",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 29,
+          "url": "https://coconala.com/services/2269718",
+          "segment": "other"
+        },
+        {
+          "title": "技術士（建設）の筆記論文の骨子を添削します",
+          "priceYen": 3000,
+          "rating": 4.8,
+          "reviews": 15,
+          "url": "https://coconala.com/services/2269752",
+          "segment": "tensaku"
+        },
+        {
+          "title": "技術士（建設）口頭試験の回答を添削します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4620741",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "1712958",
+      "label": "なミタつ",
+      "exams": [
+        "rccm"
+      ],
+      "note": "market-research から追加。RCCM 試験論文添削",
+      "profile": {
+        "nickname": "なミタつ\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 1,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 5000,
+        "median": 5000,
+        "max": 5000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 1,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 16,
+        "totalReviews": 16,
+        "avgRating": 4.3
+      },
+      "services": [
+        {
+          "title": "RCCM試験論文を添削します",
+          "priceYen": 5000,
+          "rating": 4.3,
+          "reviews": 16,
+          "url": "https://coconala.com/services/2462469",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "681836",
+      "label": "ufotofu",
+      "exams": [
+        "pe-comprehensive-management"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。総監 択一過去問（技術士機械キーワード集も）。総監 択一 note 教材の直接競合",
+      "profile": {
+        "nickname": "ufotofu\n                出品者ランク： レギュラー 累積の販売実績が1件以上の出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 2,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1000,
+        "median": 1000,
+        "max": 1000,
+        "bands": {
+          "low": 0,
+          "mid": 2,
+          "high": 0,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 142,
+        "totalReviews": 37,
+        "avgRating": 2.4
+      },
+      "services": [
+        {
+          "title": "技術士(機械部門)キーワード集を提供します",
+          "priceYen": 1000,
+          "rating": 4.8,
+          "reviews": 37,
+          "url": "https://coconala.com/services/361550",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士(総合技術監理部門)択一過去問を提供します",
+          "priceYen": 1000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/362379",
+          "segment": "kyozai"
+        }
+      ]
+    },
+    {
+      "handle": "836463",
+      "label": "赤星宏一",
+      "exams": [
+        "pe-comprehensive-management",
+        "pe-construction"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。総監記述の模範論文・解説／技術士二次論文アドバイス。総監 模範論文 note の直接競合",
+      "profile": {
+        "nickname": "赤星宏一\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 2,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 6500,
+        "median": 10750,
+        "max": 15000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 1,
+          "premium": 1
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 27,
+        "totalReviews": 21,
+        "avgRating": 2.4
+      },
+      "services": [
+        {
+          "title": "技術士二次試験の論文、勉強法などアドバイスします",
+          "priceYen": 6500,
+          "rating": 4.8,
+          "reviews": 21,
+          "url": "https://coconala.com/services/824100",
+          "segment": "soudan"
+        },
+        {
+          "title": "総監記述の模範論文・解説を提供します",
+          "priceYen": 15000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4410641",
+          "segment": "kyozai"
+        }
+      ]
+    },
+    {
+      "handle": "5475567",
+      "label": "えぬおじ（技術士：道路、土質及び基礎）",
+      "exams": [
+        "pe-comprehensive-management",
+        "pe-construction"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。総監キーワード集・口頭試験対策ほか複数出品。総監キーワード note の直接競合",
+      "profile": {
+        "nickname": "えぬおじ（技術士：道路、土質及び基礎）\n                出品者ランク： レギュラー 累積の販売実績が1件以上の出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 2,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1500,
+        "median": 1500,
+        "max": 1500,
+        "bands": {
+          "low": 0,
+          "mid": 2,
+          "high": 0,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 8,
+        "totalReviews": 3,
+        "avgRating": 2.5
+      },
+      "services": [
+        {
+          "title": "技術士総合技術監理部門｜キーワード集提供します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4140206",
+          "segment": "kyozai"
+        },
+        {
+          "title": "技術士口頭試験の想定問答集（180問）提供します",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 3,
+          "url": "https://coconala.com/services/3963280",
+          "segment": "kyozai"
+        }
+      ]
+    },
+    {
+      "handle": "5271408",
+      "label": "技術士パパ 建設×総監",
+      "exams": [
+        "pe-construction",
+        "pe-comprehensive-management"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。建設×総監の論文指導・口頭準備",
+      "profile": {
+        "nickname": "技術士パパ  建設×総監\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 27,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 100,
+        "median": 2500,
+        "max": 45000,
+        "bands": {
+          "low": 2,
+          "mid": 12,
+          "high": 10,
+          "premium": 3
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 18,
+        "totalReviews": 18,
+        "avgRating": 0.73
+      },
+      "services": [
+        {
+          "title": "現役技術士が合格答案の論文を書けるように指導します",
+          "priceYen": 14000,
+          "rating": 4.8,
+          "reviews": 12,
+          "url": "https://coconala.com/services/3619267",
+          "segment": "soudan"
+        },
+        {
+          "title": "土木施工管理のキャリア相談に乗ります",
+          "priceYen": 10000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4322147",
+          "segment": "soudan"
+        },
+        {
+          "title": "全部門｜技術士口頭試験を1か月集中で対策します",
+          "priceYen": 7500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4494415",
+          "segment": "other"
+        },
+        {
+          "title": "技術士二次試験｜課題設定までの論理を徹底添削します",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 4,
+          "url": "https://coconala.com/services/4388230",
+          "segment": "tensaku"
+        },
+        {
+          "title": "全部門｜業務内容からコンピテンシーの質問を作ります",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527125",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士コンピテンシーの答えを直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553933",
+          "segment": "other"
+        },
+        {
+          "title": "口頭試験準備サポートします",
+          "priceYen": 15000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4152022",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術士・労働衛生コンサル試験の質問に答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4330429",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験の長い答えを短く直します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4457953",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜再現答案から口頭試験の質問を予測します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553902",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜技術士口頭試験の長い答えを3問直します",
+          "priceYen": 1000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527123",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の当日に読む1枚メモを作ります",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4558324",
+          "segment": "kyozai"
+        },
+        {
+          "title": "全部門｜業務内容の詳細を短く分かりやすく直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553923",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の不安に電話で答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527142",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜通話なしで口頭試験の一問一答を練習します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527135",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験を模擬面接で対策します",
+          "priceYen": 2500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4429618",
+          "segment": "other"
+        },
+        {
+          "title": "建設DX・AIを現場目線でレビューします",
+          "priceYen": 45000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4557323",
+          "segment": "tensaku"
+        },
+        {
+          "title": "農業部門｜口頭試験の模擬面接を30分で行います",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527137",
+          "segment": "other"
+        },
+        {
+          "title": "技術職の昇格面接を、伝わる答えに直します",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4617833",
+          "segment": "other"
+        },
+        {
+          "title": "目標を行動計画に落とし込むコーチングをします",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575420",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術職・専門職の次の一歩をコーチングで整理します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575409",
+          "segment": "soudan"
+        },
+        {
+          "title": "労働衛生コンサルタント口述を模擬面接で対策します",
+          "priceYen": 5000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545250",
+          "segment": "other"
+        },
+        {
+          "title": "1か月に2回、コーチングで行動を支えます",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575423",
+          "segment": "soudan"
+        },
+        {
+          "title": "3回のコーチングでライフワークを形にします",
+          "priceYen": 7500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561640",
+          "segment": "soudan"
+        },
+        {
+          "title": "ライフワークを見つける初回コーチングをします",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561627",
+          "segment": "soudan"
+        },
+        {
+          "title": "起業家のライフワークをコーチングで言葉にします",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545259",
+          "segment": "soudan"
+        },
+        {
+          "title": "農業部門｜技術士二次試験の受験申込書を添削します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4632020",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "1005143",
+      "label": "Kugelschreiber",
+      "exams": [
+        "pe-construction"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。技術士 口頭試験サポート",
+      "profile": {
+        "nickname": "Kugelschreiber\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 0,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": null,
+        "median": null,
+        "max": null,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 0,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 39,
+        "totalReviews": 0,
+        "avgRating": null
+      },
+      "services": []
+    },
+    {
+      "handle": "3318018",
+      "label": "沢村大輝＠技術士",
+      "exams": [
+        "pe-construction"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。技術士第二次 口頭試験の模擬練習",
+      "profile": {
+        "nickname": "沢村大輝＠技術士\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 22,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 100,
+        "median": 2000,
+        "max": 7500,
+        "bands": {
+          "low": 2,
+          "mid": 12,
+          "high": 8,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 117,
+        "totalReviews": 2,
+        "avgRating": 0.45
+      },
+      "services": [
+        {
+          "title": "全部門｜技術士口頭試験を1か月集中で対策します",
+          "priceYen": 7500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4494415",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜業務内容からコンピテンシーの質問を作ります",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527125",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士コンピテンシーの答えを直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553933",
+          "segment": "other"
+        },
+        {
+          "title": "技術士・労働衛生コンサル試験の質問に答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4330429",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験の長い答えを短く直します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4457953",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜再現答案から口頭試験の質問を予測します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553902",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜技術士口頭試験の長い答えを3問直します",
+          "priceYen": 1000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527123",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の当日に読む1枚メモを作ります",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4558324",
+          "segment": "kyozai"
+        },
+        {
+          "title": "全部門｜業務内容の詳細を短く分かりやすく直します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4553923",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の不安に電話で答えます",
+          "priceYen": 100,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527142",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜通話なしで口頭試験の一問一答を練習します",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527135",
+          "segment": "other"
+        },
+        {
+          "title": "全部門｜技術士口頭試験を模擬面接で対策します",
+          "priceYen": 2500,
+          "rating": 5,
+          "reviews": 1,
+          "url": "https://coconala.com/services/4429618",
+          "segment": "other"
+        },
+        {
+          "title": "農業部門｜口頭試験の模擬面接を30分で行います",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4527137",
+          "segment": "other"
+        },
+        {
+          "title": "技術職の昇格面接を、伝わる答えに直します",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4617833",
+          "segment": "other"
+        },
+        {
+          "title": "目標を行動計画に落とし込むコーチングをします",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575420",
+          "segment": "soudan"
+        },
+        {
+          "title": "技術職・専門職の次の一歩をコーチングで整理します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575409",
+          "segment": "soudan"
+        },
+        {
+          "title": "労働衛生コンサルタント口述を模擬面接で対策します",
+          "priceYen": 5000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545250",
+          "segment": "other"
+        },
+        {
+          "title": "1か月に2回、コーチングで行動を支えます",
+          "priceYen": 4000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4575423",
+          "segment": "soudan"
+        },
+        {
+          "title": "3回のコーチングでライフワークを形にします",
+          "priceYen": 7500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561640",
+          "segment": "soudan"
+        },
+        {
+          "title": "ライフワークを見つける初回コーチングをします",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4561627",
+          "segment": "soudan"
+        },
+        {
+          "title": "起業家のライフワークをコーチングで言葉にします",
+          "priceYen": 3000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4545259",
+          "segment": "soudan"
+        },
+        {
+          "title": "農業部門｜技術士二次試験の受験申込書を添削します",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4632020",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "3948001",
+      "label": "red1yoh",
+      "exams": [
+        "pe-construction"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。技術士（建設部門）二次試験対策",
+      "profile": {
+        "nickname": "red1yoh\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 1,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 3500,
+        "median": 3500,
+        "max": 3500,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 1,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 21,
+        "totalReviews": 17,
+        "avgRating": 4.7
+      },
+      "services": [
+        {
+          "title": "技術士（建設部門）2次試験対策をサポートします",
+          "priceYen": 3500,
+          "rating": 4.7,
+          "reviews": 17,
+          "url": "https://coconala.com/services/2770790",
+          "segment": "soudan"
+        }
+      ]
+    },
+    {
+      "handle": "2990006",
+      "label": "tatsubon",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2",
+        "steel-structure-diagnostician"
+      ],
+      "note": "追加検索（総合技術監理・技術士 上下水道/口頭試験/経験論文 ほか）から追加。1級2級土木 経験論文作成サポート・土木鋼構造物診断士 論文添削ほか複数出品",
+      "profile": {
+        "nickname": "tatsubon\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 6,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 2000,
+        "median": 6500,
+        "max": 14000,
+        "bands": {
+          "low": 0,
+          "mid": 1,
+          "high": 4,
+          "premium": 1
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 41,
+        "totalReviews": 25,
+        "avgRating": 2.2
+      },
+      "services": [
+        {
+          "title": "１級・２級土木施工管理　経験論文作成サポートします",
+          "priceYen": 14000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4005925",
+          "segment": "tensaku"
+        },
+        {
+          "title": "１級・２級土木施工管理技士の経験論文相談対応します",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/4192914",
+          "segment": "soudan"
+        },
+        {
+          "title": "１級・２級土木施工管理技士の経験論文を添削します",
+          "priceYen": 5000,
+          "rating": 4.3,
+          "reviews": 13,
+          "url": "https://coconala.com/services/2976318",
+          "segment": "tensaku"
+        },
+        {
+          "title": "土木鋼構造物診断士の業務経験論文を添削します",
+          "priceYen": 8000,
+          "rating": 4.9,
+          "reviews": 11,
+          "url": "https://coconala.com/services/2976386",
+          "segment": "tensaku"
+        },
+        {
+          "title": "採用試験等の業務経験論文を添削サポートします",
+          "priceYen": 5000,
+          "rating": 4,
+          "reviews": 1,
+          "url": "https://coconala.com/services/3118018",
+          "segment": "tensaku"
+        },
+        {
+          "title": "土木鋼構造診断士の記述式問題添削します",
+          "priceYen": 8000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/2995996",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "2005610",
+      "label": "一級建築士 あつぼ先生",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "report-competitor-watch の追跡外候補から追加。土木施工管理技士 経験記述 添削（関連出品あり）。1級2級土木 添削の中価格帯の大手",
+      "profile": {
+        "nickname": "一級建築士 あつぼ先生\n                出品者ランク： ブロンズ 累積の販売実績が10件以上あり、納品完了率80％以上の基準をクリアした出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 3,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 5000,
+        "median": 5000,
+        "max": 5000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 3,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 247,
+        "totalReviews": 197,
+        "avgRating": 4.9
+      },
+      "services": [
+        {
+          "title": "土木施工管理技士試験　経験記述　添削します",
+          "priceYen": 5000,
+          "rating": 4.8,
+          "reviews": 31,
+          "url": "https://coconala.com/services/2414292",
+          "segment": "tensaku"
+        },
+        {
+          "title": "建築施工管理技士試験　経験記述　添削します",
+          "priceYen": 5000,
+          "rating": 4.9,
+          "reviews": 129,
+          "url": "https://coconala.com/services/2518861",
+          "segment": "tensaku"
+        },
+        {
+          "title": "管工事施工管理技士試験　経験記述　添削します",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 37,
+          "url": "https://coconala.com/services/2518862",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "3321327",
+      "label": "フリーランス技術者K",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "report-competitor-watch の追跡外候補から追加。土木施工管理技士 経験記述 作成代行",
+      "profile": {
+        "nickname": "フリーランス技術者K\n                出品者ランク： ゴールド 直近3ヶ月間で一定の販売実績があり、納品完了率90%以上、評価4.8以上の基準をクリアし、本人確認済みの信頼性の高い出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 2,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 7000,
+        "median": 8500,
+        "max": 10000,
+        "bands": {
+          "low": 0,
+          "mid": 0,
+          "high": 2,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 110,
+        "totalReviews": 96,
+        "avgRating": 4.9
+      },
+      "services": [
+        {
+          "title": "作成代行！　土木施工管理技士試験の文章を作成します",
+          "priceYen": 10000,
+          "rating": 4.9,
+          "reviews": 80,
+          "url": "https://coconala.com/services/2346732",
+          "segment": "daiko"
+        },
+        {
+          "title": "１・２級土木施工管理技士の経験記述試験を添削します",
+          "priceYen": 7000,
+          "rating": 4.9,
+          "reviews": 16,
+          "url": "https://coconala.com/services/2346424",
+          "segment": "tensaku"
+        }
+      ]
+    },
+    {
+      "handle": "1761437",
+      "label": "たくえい☘️アステラ法務コンサルティング",
+      "exams": [
+        "civil-construction-1",
+        "civil-construction-2"
+      ],
+      "note": "report-competitor-watch の追跡外候補から追加。ゼロから土木施工経験記述を作成",
+      "profile": {
+        "nickname": "たくえい☘️アステラ法務コンサルティング\n                出品者ランク： プラチナ 直近3ヶ月間で一定の販売実績があり、納品完了率90%以上、評価4.8以上の基準をクリアし、本人確認済みの信頼性の高い出品者です。  \n          詳しくはこちら"
+      },
+      "counts": {
+        "services": 4,
+        "servicesSource": "market-research.json（土木/技術士 検索由来・関連サービスのみ＝全出品ではない）"
+      },
+      "price": {
+        "min": 1000,
+        "median": 3000,
+        "max": 5000,
+        "bands": {
+          "low": 0,
+          "mid": 2,
+          "high": 2,
+          "premium": 0
+        }
+      },
+      "cadence": null,
+      "platformExtra": {
+        "totalSales": 75,
+        "totalReviews": 51,
+        "avgRating": 3.65
+      },
+      "services": [
+        {
+          "title": "新形式OK！ゼロから土木施工経験記述を作成します",
+          "priceYen": 5000,
+          "rating": 4.7,
+          "reviews": 23,
+          "url": "https://coconala.com/services/3876781",
+          "segment": "daiko"
+        },
+        {
+          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
+          "priceYen": 4000,
+          "rating": 4.9,
+          "reviews": 24,
+          "url": "https://coconala.com/services/3661884",
+          "segment": "tensaku"
+        },
+        {
+          "title": "給水装置工事主任技術者試験のお悩みサポートします",
+          "priceYen": 2000,
+          "rating": null,
+          "reviews": null,
+          "url": "https://coconala.com/services/3721916",
+          "segment": "soudan"
+        },
+        {
+          "title": "民泊のお悩み解決－境界確定・測量のコツがわかります",
+          "priceYen": 1000,
+          "rating": 5,
+          "reviews": 4,
+          "url": "https://coconala.com/services/2615687",
+          "segment": "other"
+        }
+      ]
+    }
+  ]
+}

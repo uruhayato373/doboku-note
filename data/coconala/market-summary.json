@@ -1,38 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T11:45:03.139Z",
-  "fetchedAt": "2026-10-26T10:21:47.333Z",
+  "generatedAt": "2027-01-02T01:15:20.213Z",
+  "fetchedAt": "2027-01-02T01:11:32.188Z",
   "source": "data/coconala/market-research.json",
   "note": "エージェント参照用の派生 SSOT。生データは source を read。再生成: npm run coconala-research -- --summary-only",
   "keywords": [
     {
       "keyword": "土木施工管理技士",
       "totalHits": 195,
-      "collected": 190,
+      "collected": 240,
       "priceYen": {
         "min": 100,
-        "median": 5000,
-        "mean": 7664,
-        "max": 50000
+        "median": 4000,
+        "mean": 7821,
+        "max": 70000
       },
       "segments": {
-        "daiko": 34,
-        "tensaku": 57,
-        "other": 40,
-        "soudan": 36,
-        "shindan": 14,
-        "kyozai": 9
+        "daiko": 47,
+        "other": 54,
+        "tensaku": 69,
+        "kyozai": 23,
+        "shindan": 17,
+        "soudan": 30
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
           "seller": "ちゃんさと技師",
@@ -47,7 +38,7 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -68,34 +59,43 @@
           "reviews": 164,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2280554"
+        },
+        {
+          "title": "2026年★二次検定の予想問題と重点項目を送ります",
+          "seller": "303geos",
+          "priceYen": 2500,
+          "rating": 4.6,
+          "reviews": 158,
+          "segment": "other",
+          "url": "https://coconala.com/services/801208"
         }
       ]
     },
     {
       "keyword": "技術士",
       "totalHits": 1091,
-      "collected": 596,
+      "collected": 599,
       "priceYen": {
         "min": 100,
         "median": 4000,
-        "mean": 13919,
-        "max": 650000
+        "mean": 13322,
+        "max": 500000
       },
       "segments": {
-        "daiko": 51,
-        "tensaku": 72,
-        "soudan": 171,
-        "other": 241,
-        "kyozai": 39,
-        "shindan": 22
+        "daiko": 52,
+        "tensaku": 83,
+        "kyozai": 47,
+        "shindan": 23,
+        "soudan": 148,
+        "other": 246
       },
       "topByReviews": [
         {
-          "title": "ご依頼3,100件以上！内定報告が続々届いています",
+          "title": "ご依頼3,300件以上！内定報告が続々届いています",
           "seller": "就活サポーターTAKU",
           "priceYen": 5500,
           "rating": 5,
-          "reviews": 3214,
+          "reviews": 3324,
           "segment": "other",
           "url": "https://coconala.com/services/1481648"
         },
@@ -104,67 +104,58 @@
           "seller": "Hanako♡",
           "priceYen": 3500,
           "rating": 5,
-          "reviews": 1392,
+          "reviews": 1417,
           "segment": "other",
           "url": "https://coconala.com/services/2969177"
         },
         {
-          "title": "真実を大切に優しく鑑定します",
-          "seller": "瑠璃❀高品質で上げ下げなしの鑑定士",
-          "priceYen": 500,
-          "rating": 4.9,
-          "reviews": 1365,
-          "segment": "other",
-          "url": "https://coconala.com/services/582739"
-        },
-        {
-          "title": "ご依頼実績400件以上！現役面接官が添削します",
-          "seller": "就活サポーターTAKU",
-          "priceYen": 4000,
+          "title": "弁理士が特許・実用新案・意匠・商標の相談に応じます",
+          "seller": "伊藤隆治",
+          "priceYen": 7000,
           "rating": 5,
-          "reviews": 478,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/1567111"
+          "reviews": 485,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/158887"
         },
         {
           "title": "夢鑑定士・夢占い師があなたの見た夢を占います",
           "seller": "Spiritual Salus 芹佳",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 369,
+          "reviews": 372,
           "segment": "other",
           "url": "https://coconala.com/services/1444412"
+        },
+        {
+          "title": "チラシ作成を30年のプロが修正無制限で対応します",
+          "seller": "sunzet",
+          "priceYen": 15000,
+          "rating": 5,
+          "reviews": 367,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/1955795"
         }
       ]
     },
     {
       "keyword": "土木施工管理",
       "totalHits": 255,
-      "collected": 255,
+      "collected": 299,
       "priceYen": {
         "min": 100,
         "median": 5000,
-        "mean": 9986,
+        "mean": 10716,
         "max": 230000
       },
       "segments": {
-        "daiko": 56,
-        "tensaku": 62,
-        "other": 64,
-        "soudan": 46,
-        "shindan": 15,
-        "kyozai": 12
+        "daiko": 62,
+        "other": 81,
+        "tensaku": 70,
+        "kyozai": 30,
+        "shindan": 19,
+        "soudan": 37
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
           "seller": "ちゃんさと技師",
@@ -179,7 +170,7 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -200,6 +191,15 @@
           "reviews": 164,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2280554"
+        },
+        {
+          "title": "2026年★二次検定の予想問題と重点項目を送ります",
+          "seller": "303geos",
+          "priceYen": 2500,
+          "rating": 4.6,
+          "reviews": 158,
+          "segment": "other",
+          "url": "https://coconala.com/services/801208"
         }
       ]
     },
@@ -209,17 +209,17 @@
       "collected": 539,
       "priceYen": {
         "min": 100,
-        "median": 4000,
-        "mean": 9002,
+        "median": 3500,
+        "mean": 8229,
         "max": 400000
       },
       "segments": {
-        "daiko": 64,
-        "tensaku": 160,
-        "other": 169,
-        "shindan": 13,
-        "soudan": 121,
-        "kyozai": 12
+        "daiko": 71,
+        "tensaku": 165,
+        "kyozai": 19,
+        "shindan": 15,
+        "other": 162,
+        "soudan": 107
       },
       "topByReviews": [
         {
@@ -227,18 +227,9 @@
           "seller": "元国家公務員mihiro",
           "priceYen": 6000,
           "rating": 4.8,
-          "reviews": 740,
+          "reviews": 746,
           "segment": "tensaku",
           "url": "https://coconala.com/services/340306"
-        },
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
         },
         {
           "title": "恋人・片思いの本音本心/恋愛関係の結末を霊視します",
@@ -254,7 +245,7 @@
           "seller": "Mamiya＆Kaneko",
           "priceYen": 3500,
           "rating": 4.8,
-          "reviews": 392,
+          "reviews": 395,
           "segment": "soudan",
           "url": "https://coconala.com/services/1673850"
         },
@@ -266,24 +257,33 @@
           "reviews": 323,
           "segment": "tensaku",
           "url": "https://coconala.com/services/1690708"
+        },
+        {
+          "title": "文系の卒業論文・レポートをサポートします",
+          "seller": "国語の人",
+          "priceYen": 1500,
+          "rating": 4.9,
+          "reviews": 314,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/2425239"
         }
       ]
     },
     {
       "keyword": "技術士 口頭試験",
       "totalHits": 72,
-      "collected": 72,
+      "collected": 96,
       "priceYen": {
-        "min": 1000,
+        "min": 100,
         "median": 3000,
-        "mean": 4701,
+        "mean": 4558,
         "max": 40000
       },
       "segments": {
-        "kyozai": 6,
-        "tensaku": 18,
-        "other": 24,
-        "soudan": 23,
+        "tensaku": 29,
+        "kyozai": 7,
+        "other": 35,
+        "soudan": 24,
         "shindan": 1
       },
       "topByReviews": [
@@ -292,7 +292,7 @@
           "seller": "carriereキャリエール_深瀬⭐︎",
           "priceYen": 4000,
           "rating": 5,
-          "reviews": 254,
+          "reviews": 267,
           "segment": "other",
           "url": "https://coconala.com/services/2923506"
         },
@@ -301,57 +301,66 @@
           "seller": "carriereキャリエール_深瀬⭐︎",
           "priceYen": 12000,
           "rating": 5,
-          "reviews": 137,
+          "reviews": 141,
           "segment": "soudan",
           "url": "https://coconala.com/services/2015425"
         },
         {
           "title": "JCDA国キャリ試験面接ロープレ(50分)をします",
           "seller": "With Toku",
-          "priceYen": 2500,
+          "priceYen": 3000,
           "rating": 5,
-          "reviews": 53,
+          "reviews": 58,
           "segment": "other",
           "url": "https://coconala.com/services/2312360"
+        },
+        {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
         },
         {
           "title": "キャリアコンサルタント面接試験攻略法教えます",
           "seller": "下澤和道　shimo",
           "priceYen": 2500,
           "rating": 5,
-          "reviews": 30,
+          "reviews": 31,
           "segment": "soudan",
           "url": "https://coconala.com/services/3139449"
-        },
-        {
-          "title": "技術士　建設部門　専門キーワード解説集を提供します",
-          "seller": "コン吉",
-          "priceYen": 2000,
-          "rating": 4.9,
-          "reviews": 21,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3598583"
         }
       ]
     },
     {
       "keyword": "技術士 申込書",
       "totalHits": 32,
-      "collected": 32,
+      "collected": 47,
       "priceYen": {
-        "min": 1000,
+        "min": 1500,
         "median": 3000,
-        "mean": 13047,
+        "mean": 12266,
         "max": 100000
       },
       "segments": {
-        "soudan": 5,
-        "other": 6,
-        "tensaku": 16,
-        "kyozai": 2,
+        "tensaku": 25,
+        "soudan": 8,
+        "other": 8,
+        "kyozai": 3,
         "daiko": 3
       },
       "topByReviews": [
+        {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
+        },
         {
           "title": "技術士試験の論文添削、アドバイスします",
           "seller": "ikikd",
@@ -371,57 +380,48 @@
           "url": "https://coconala.com/services/3519681"
         },
         {
+          "title": "事務作業を効率化するAIアプリを開発します",
+          "seller": "高田　しのぶ",
+          "priceYen": 40000,
+          "rating": 4.9,
+          "reviews": 16,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/2301672"
+        },
+        {
           "title": "現役技術士が合格答案の論文を書けるように指導します",
           "seller": "技術士パパ 建設×総監",
-          "priceYen": 11000,
-          "rating": 4.9,
-          "reviews": 10,
+          "priceYen": 14000,
+          "rating": 4.8,
+          "reviews": 12,
           "segment": "soudan",
           "url": "https://coconala.com/services/3619267"
-        },
-        {
-          "title": "技術士試験(機械部門)の実務経験証明書、添削します",
-          "seller": "MASA＠技術経営コンサルタント",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 7,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/2949615"
-        },
-        {
-          "title": "技術士二次試験の「業務内容の詳細」を添削します",
-          "seller": "エンジニアのザワ",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 5,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/2723955"
         }
       ]
     },
     {
       "keyword": "RCCM",
       "totalHits": 37,
-      "collected": 34,
+      "collected": 42,
       "priceYen": {
         "min": 1000,
-        "median": 3000,
-        "mean": 5647,
+        "median": 3500,
+        "mean": 6381,
         "max": 30000
       },
       "segments": {
-        "soudan": 6,
-        "tensaku": 7,
-        "daiko": 5,
-        "other": 16
+        "daiko": 6,
+        "soudan": 4,
+        "tensaku": 12,
+        "other": 20
       },
       "topByReviews": [
         {
           "title": "粗いロゴ画像や手書きイラストのaiデータ作成します",
-          "seller": "松浦 お順",
+          "seller": "松浦お順",
           "priceYen": 1500,
           "rating": 5,
-          "reviews": 3016,
+          "reviews": 3063,
           "segment": "daiko",
           "url": "https://coconala.com/services/1521174"
         },
@@ -430,7 +430,7 @@
           "seller": "猫山田企画",
           "priceYen": 2000,
           "rating": 5,
-          "reviews": 244,
+          "reviews": 248,
           "segment": "other",
           "url": "https://coconala.com/services/2305981"
         },
@@ -439,18 +439,9 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.9,
-          "reviews": 133,
+          "reviews": 134,
           "segment": "other",
           "url": "https://coconala.com/services/801158"
-        },
-        {
-          "title": "つかいやすい！シンプルなカットイラスト描きます",
-          "seller": "うめさんのイラストや",
-          "priceYen": 8000,
-          "rating": 5,
-          "reviews": 73,
-          "segment": "other",
-          "url": "https://coconala.com/services/2973016"
         },
         {
           "title": "取扱説明書 / 商品説明イラストを作成します",
@@ -460,34 +451,43 @@
           "reviews": 59,
           "segment": "daiko",
           "url": "https://coconala.com/services/2713958"
+        },
+        {
+          "title": "RCCM試験の択一、予想問題と重点項目集を送ります",
+          "seller": "303geos",
+          "priceYen": 2500,
+          "rating": 4.9,
+          "reviews": 49,
+          "segment": "other",
+          "url": "https://coconala.com/services/824879"
         }
       ]
     },
     {
       "keyword": "コンクリート診断士",
       "totalHits": 29,
-      "collected": 31,
+      "collected": 36,
       "priceYen": {
         "min": 100,
         "median": 4000,
-        "mean": 14248,
+        "mean": 12354,
         "max": 100000
       },
       "segments": {
+        "tensaku": 10,
         "kyozai": 5,
-        "tensaku": 8,
-        "soudan": 4,
+        "soudan": 5,
         "shindan": 8,
-        "daiko": 1,
-        "other": 5
+        "daiko": 2,
+        "other": 6
       },
       "topByReviews": [
         {
           "title": "Google認定資格者がGoolge広告運用します",
           "seller": "たくや｜WEB広告運用・マーケティング",
-          "priceYen": 40000,
+          "priceYen": 30000,
           "rating": 4.9,
-          "reviews": 77,
+          "reviews": 88,
           "segment": "other",
           "url": "https://coconala.com/services/2716166"
         },
@@ -505,25 +505,25 @@
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
         },
         {
-          "title": "WEBサイト分析・SEO内部対策のご提案致します",
-          "seller": "Genstudio",
-          "priceYen": 4500,
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
           "rating": 5,
           "reviews": 12,
-          "segment": "other",
-          "url": "https://coconala.com/services/553818"
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3272523"
         },
         {
           "title": "現役技術士が合格答案の論文を書けるように指導します",
           "seller": "技術士パパ 建設×総監",
-          "priceYen": 11000,
-          "rating": 4.9,
-          "reviews": 10,
+          "priceYen": 14000,
+          "rating": 4.8,
+          "reviews": 12,
           "segment": "soudan",
           "url": "https://coconala.com/services/3619267"
         }
@@ -532,93 +532,87 @@
     {
       "keyword": "コンクリート主任技士",
       "totalHits": 5,
-      "collected": 6,
+      "collected": 12,
       "priceYen": {
         "min": 2000,
-        "median": 5000,
-        "mean": 6667,
+        "median": 4000,
+        "mean": 5125,
         "max": 20000
       },
       "segments": {
-        "tensaku": 5,
+        "tensaku": 8,
+        "kyozai": 1,
+        "daiko": 1,
+        "shindan": 1,
         "soudan": 1
       },
       "topByReviews": [
         {
-          "title": "建設・安全書類1点を実務目線でレビューします",
-          "seller": "安全AIポータル｜建設・安全×AI",
-          "priceYen": 20000,
-          "rating": null,
-          "reviews": null,
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 12,
           "segment": "tensaku",
-          "url": "https://coconala.com/services/4349684"
+          "url": "https://coconala.com/services/3272523"
         },
         {
-          "title": "難関資格取得の指導・応援します",
-          "seller": "ぶえ＠MAINS FACTORY",
-          "priceYen": 2000,
-          "rating": null,
-          "reviews": null,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/2098713"
-        },
-        {
-          "title": "土木施工管理技士の小論文2セット添削及致します",
-          "seller": "○himmel○",
-          "priceYen": 3000,
-          "rating": 1,
-          "reviews": null,
+          "title": "技術士試験（建設部門）の実務経験証明書を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 4000,
+          "rating": 5,
+          "reviews": 6,
           "segment": "tensaku",
-          "url": "https://coconala.com/services/2798148"
+          "url": "https://coconala.com/services/3581696"
         },
         {
-          "title": "コンクリート主任技士の小論文を添削します",
+          "title": "コンクリート主任技士の小論文1本を診断します",
           "seller": "dobokunote",
-          "priceYen": 5000,
-          "rating": null,
-          "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4425046"
+          "priceYen": 2000,
+          "rating": 5,
+          "reviews": 2,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/4484121"
         },
         {
-          "title": "現役の発注者が技術資料をレビューします",
-          "seller": "インフラ技術の視点",
-          "priceYen": 5000,
+          "title": "2級土木の経験記述の例文10選を提供します",
+          "seller": "どぼせこノート",
+          "priceYen": 2500,
           "rating": null,
           "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4019966"
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4587209"
+        },
+        {
+          "title": "安全書類の作成・整形を代行します",
+          "seller": "Taiyo com",
+          "priceYen": 7000,
+          "rating": null,
+          "reviews": null,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/4571531"
         }
       ]
     },
     {
       "keyword": "2級土木",
       "totalHits": 158,
-      "collected": 149,
+      "collected": 180,
       "priceYen": {
         "min": 100,
-        "median": 5000,
-        "mean": 7441,
-        "max": 60000
+        "median": 4000,
+        "mean": 6965,
+        "max": 70000
       },
       "segments": {
-        "daiko": 27,
-        "tensaku": 53,
-        "other": 34,
-        "soudan": 20,
-        "shindan": 5,
-        "kyozai": 10
+        "daiko": 35,
+        "other": 39,
+        "tensaku": 61,
+        "kyozai": 21,
+        "shindan": 9,
+        "soudan": 15
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
           "seller": "ちゃんさと技師",
@@ -633,7 +627,7 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -650,36 +644,47 @@
           "title": "2026年★二次検定の予想問題と重点項目を送ります",
           "seller": "303geos",
           "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
+          "rating": 4.6,
+          "reviews": 158,
           "segment": "other",
           "url": "https://coconala.com/services/801208"
+        },
+        {
+          "title": "新出題形式対応！経験記述の作成代行・提案をします",
+          "seller": "ちゃんさと技師",
+          "priceYen": 16000,
+          "rating": 5,
+          "reviews": 146,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/1930448"
         }
       ]
     },
     {
       "keyword": "施工管理 模擬試験",
       "totalHits": 9,
-      "collected": 5,
+      "collected": 11,
       "priceYen": {
         "min": 2000,
-        "median": 3000,
-        "mean": 7800,
-        "max": 25000
+        "median": 4000,
+        "mean": 7727,
+        "max": 28000
       },
       "segments": {
-        "kyozai": 3,
-        "other": 2
+        "kyozai": 4,
+        "tensaku": 1,
+        "other": 5,
+        "soudan": 1
       },
       "topByReviews": [
         {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 12,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3272523"
         },
         {
           "title": "本気で作った二次試験の予想問題を提供します",
@@ -700,42 +705,42 @@
           "url": "https://coconala.com/services/4372801"
         },
         {
-          "title": "技術士建設部門の口頭試験を模擬面接で対策します",
-          "seller": "kwcbaseじゅんち",
-          "priceYen": 6000,
-          "rating": null,
-          "reviews": null,
+          "title": "解体工事施工技士講座開講します",
+          "seller": "梅村在虎 建設教育",
+          "priceYen": 28000,
+          "rating": 1,
+          "reviews": 1,
           "segment": "other",
-          "url": "https://coconala.com/services/4464123"
+          "url": "https://coconala.com/services/349500"
         },
         {
-          "title": "技術士（建設部門）口頭試験の模擬面接をします",
-          "seller": "mikioooooo",
-          "priceYen": 3000,
+          "title": "BIM/CIM管理技士 予想問題100問ます",
+          "seller": "どぼせこノート",
+          "priceYen": 2000,
           "rating": null,
           "reviews": null,
-          "segment": "other",
-          "url": "https://coconala.com/services/4279817"
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4586771"
         }
       ]
     },
     {
       "keyword": "経験記述 添削",
       "totalHits": 214,
-      "collected": 211,
+      "collected": 240,
       "priceYen": {
         "min": 1000,
-        "median": 4000,
-        "mean": 6472,
+        "median": 3500,
+        "mean": 6021,
         "max": 100000
       },
       "segments": {
-        "daiko": 9,
-        "tensaku": 150,
-        "shindan": 1,
-        "other": 20,
-        "soudan": 30,
-        "kyozai": 1
+        "daiko": 11,
+        "tensaku": 167,
+        "kyozai": 4,
+        "shindan": 4,
+        "soudan": 33,
+        "other": 21
       },
       "topByReviews": [
         {
@@ -743,18 +748,9 @@
           "seller": "元国家公務員mihiro",
           "priceYen": 6000,
           "rating": 4.8,
-          "reviews": 740,
+          "reviews": 746,
           "segment": "tensaku",
           "url": "https://coconala.com/services/340306"
-        },
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
         },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
@@ -766,11 +762,11 @@
           "url": "https://coconala.com/services/1690708"
         },
         {
-          "title": "文系のレポート・卒業論文をサポートします",
+          "title": "文系の卒業論文・レポートをサポートします",
           "seller": "国語の人",
           "priceYen": 1500,
           "rating": 4.9,
-          "reviews": 284,
+          "reviews": 314,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2425239"
         },
@@ -779,46 +775,46 @@
           "seller": "betacube",
           "priceYen": 5000,
           "rating": 4.8,
-          "reviews": 189,
+          "reviews": 191,
           "segment": "tensaku",
           "url": "https://coconala.com/services/426831"
+        },
+        {
+          "title": "新出題形式対応！土木の経験記述セットで添削します",
+          "seller": "ちゃんさと技師",
+          "priceYen": 24000,
+          "rating": 5,
+          "reviews": 164,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/2280554"
         }
       ]
     },
     {
       "keyword": "経験記述 作成",
       "totalHits": 269,
-      "collected": 270,
+      "collected": 300,
       "priceYen": {
         "min": 1000,
-        "median": 4500,
-        "mean": 10574,
+        "median": 4000,
+        "mean": 9245,
         "max": 200000
       },
       "segments": {
-        "daiko": 53,
-        "tensaku": 88,
-        "other": 82,
-        "soudan": 37,
-        "kyozai": 8,
+        "daiko": 61,
+        "tensaku": 102,
+        "kyozai": 12,
+        "other": 85,
+        "soudan": 38,
         "shindan": 2
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "大学/就職/昇進　論文・レポート作成サポートします",
           "seller": "Mamiya＆Kaneko",
           "priceYen": 3500,
           "rating": 4.8,
-          "reviews": 392,
+          "reviews": 395,
           "segment": "soudan",
           "url": "https://coconala.com/services/1673850"
         },
@@ -841,44 +837,44 @@
           "url": "https://coconala.com/services/1752064"
         },
         {
-          "title": "統計解析の専門家が解析を支援します",
-          "seller": "MedStat Pro（解析・論文支援）",
+          "title": "行政書士が各種契約書類の作成致します",
+          "seller": "栗原行政書士事務所・FP",
           "priceYen": 10000,
-          "rating": 4.9,
-          "reviews": 263,
+          "rating": 5,
+          "reviews": 240,
           "segment": "soudan",
-          "url": "https://coconala.com/services/1029351"
+          "url": "https://coconala.com/services/2044723"
+        },
+        {
+          "title": "国立大学院卒の元教員が国語を中心に指導します",
+          "seller": "ひろ｜元教員・国語・英語・社会の家庭教師",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 198,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/3220417"
         }
       ]
     },
     {
       "keyword": "施工経験記述",
       "totalHits": 121,
-      "collected": 106,
+      "collected": 143,
       "priceYen": {
-        "min": 1000,
-        "median": 5000,
-        "mean": 6458,
+        "min": 100,
+        "median": 4500,
+        "mean": 5840,
         "max": 32000
       },
       "segments": {
-        "daiko": 16,
-        "tensaku": 61,
-        "other": 23,
-        "shindan": 1,
-        "soudan": 3,
-        "kyozai": 2
+        "daiko": 20,
+        "tensaku": 85,
+        "kyozai": 5,
+        "shindan": 3,
+        "other": 24,
+        "soudan": 6
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
           "seller": "ちゃんさと技師",
@@ -893,7 +889,7 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -914,42 +910,43 @@
           "reviews": 164,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2280554"
+        },
+        {
+          "title": "新出題形式対応！経験記述の作成代行・提案をします",
+          "seller": "ちゃんさと技師",
+          "priceYen": 16000,
+          "rating": 5,
+          "reviews": 146,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/1930448"
         }
       ]
     },
     {
       "keyword": "1級土木 二次",
       "totalHits": 66,
-      "collected": 55,
+      "collected": 82,
       "priceYen": {
         "min": 1000,
-        "median": 4000,
-        "mean": 5464,
-        "max": 25000
+        "median": 3500,
+        "mean": 5000,
+        "max": 27000
       },
       "segments": {
         "daiko": 6,
-        "tensaku": 25,
-        "other": 11,
-        "kyozai": 7,
-        "soudan": 6
+        "tensaku": 40,
+        "kyozai": 14,
+        "shindan": 4,
+        "soudan": 4,
+        "other": 14
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "2026年★施工条件予想し経験記述の解答例送ります",
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -957,8 +954,8 @@
           "title": "2026年★二次検定の予想問題と重点項目を送ります",
           "seller": "303geos",
           "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
+          "rating": 4.6,
+          "reviews": 158,
           "segment": "other",
           "url": "https://coconala.com/services/801208"
         },
@@ -979,37 +976,37 @@
           "reviews": 25,
           "segment": "tensaku",
           "url": "https://coconala.com/services/1282512"
+        },
+        {
+          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
+          "seller": "たくえい☘️アステラ法務コンサルティング",
+          "priceYen": 4000,
+          "rating": 4.9,
+          "reviews": 24,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3661884"
         }
       ]
     },
     {
       "keyword": "施工管理技士 添削",
       "totalHits": 146,
-      "collected": 147,
+      "collected": 180,
       "priceYen": {
         "min": 100,
         "median": 4000,
-        "mean": 6524,
-        "max": 65000
+        "mean": 7899,
+        "max": 80000
       },
       "segments": {
-        "daiko": 14,
-        "tensaku": 80,
-        "shindan": 3,
-        "soudan": 19,
-        "other": 27,
-        "kyozai": 4
+        "daiko": 22,
+        "other": 41,
+        "tensaku": 74,
+        "kyozai": 18,
+        "shindan": 6,
+        "soudan": 19
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "新出題形式対応！土木施工の経験記述を添削します",
           "seller": "ちゃんさと技師",
@@ -1033,7 +1030,7 @@
           "seller": "一級建築士 あつぼ先生",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 128,
+          "reviews": 129,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518861"
         },
@@ -1045,36 +1042,37 @@
           "reviews": 37,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518862"
+        },
+        {
+          "title": "一級土木施工管理技士経験記述の添削します",
+          "seller": "梅村在虎 建設教育",
+          "priceYen": 3000,
+          "rating": 4.6,
+          "reviews": 33,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/323433"
         }
       ]
     },
     {
       "keyword": "土木 論文 添削",
       "totalHits": 55,
-      "collected": 53,
+      "collected": 58,
       "priceYen": {
         "min": 1000,
         "median": 5000,
-        "mean": 6085,
-        "max": 29000
+        "mean": 5647,
+        "max": 18000
       },
       "segments": {
-        "daiko": 3,
-        "tensaku": 36,
+        "tensaku": 41,
+        "daiko": 2,
+        "kyozai": 2,
         "soudan": 9,
         "other": 3,
-        "kyozai": 2
+        "shindan": 1
       },
       "topByReviews": [
-        {
-          "title": "元採用担当の現役職員が伴走！市役所等ES作成します",
-          "seller": "岡田＠現役公務員（元人事課採用担当）",
-          "priceYen": 10000,
-          "rating": 5,
-          "reviews": 97,
-          "segment": "daiko",
-          "url": "https://coconala.com/services/3585585"
-        },
         {
           "title": "プロが小論文を添削・オンラインで指導します",
           "seller": "吾輩は猫！",
@@ -1089,7 +1087,7 @@
           "seller": "たくえい☘️アステラ法務コンサルティング",
           "priceYen": 4000,
           "rating": 4.9,
-          "reviews": 23,
+          "reviews": 24,
           "segment": "tensaku",
           "url": "https://coconala.com/services/3661884"
         },
@@ -1098,7 +1096,7 @@
           "seller": "吾輩は猫！",
           "priceYen": 4000,
           "rating": 5,
-          "reviews": 21,
+          "reviews": 23,
           "segment": "soudan",
           "url": "https://coconala.com/services/2968441"
         },
@@ -1106,46 +1104,47 @@
           "title": "大学院の小論文・志願書を添削し、アドバイスします",
           "seller": "吾輩は猫！",
           "priceYen": 6000,
-          "rating": 5,
-          "reviews": 17,
+          "rating": 4.9,
+          "reviews": 18,
           "segment": "tensaku",
           "url": "https://coconala.com/services/1455331"
+        },
+        {
+          "title": "1・2級土木施工 第二次検定 経験記述作成します",
+          "seller": "e Tensaku",
+          "priceYen": 5000,
+          "rating": 4.9,
+          "reviews": 16,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/4277227"
         }
       ]
     },
     {
       "keyword": "技術士 論文 添削",
       "totalHits": 210,
-      "collected": 210,
+      "collected": 240,
       "priceYen": {
         "min": 100,
         "median": 3000,
-        "mean": 4715,
+        "mean": 4509,
         "max": 50000
       },
       "segments": {
-        "daiko": 4,
-        "tensaku": 156,
-        "soudan": 20,
-        "other": 24,
-        "kyozai": 6
+        "daiko": 3,
+        "tensaku": 175,
+        "kyozai": 6,
+        "shindan": 4,
+        "soudan": 25,
+        "other": 27
       },
       "topByReviews": [
-        {
-          "title": "日↔韓 ビジネス向けの翻訳承ります",
-          "seller": "ロックメロン",
-          "priceYen": 1500,
-          "rating": 5,
-          "reviews": 742,
-          "segment": "other",
-          "url": "https://coconala.com/services/358291"
-        },
         {
           "title": "完璧な英文にイギリス人プロが校正・リライトします",
           "seller": "WordWizard",
           "priceYen": 1500,
           "rating": 5,
-          "reviews": 573,
+          "reviews": 589,
           "segment": "tensaku",
           "url": "https://coconala.com/services/1353593"
         },
@@ -1154,7 +1153,7 @@
           "seller": "Tomo＠英語翻訳家",
           "priceYen": 1500,
           "rating": 5,
-          "reviews": 570,
+          "reviews": 571,
           "segment": "other",
           "url": "https://coconala.com/services/593218"
         },
@@ -1172,29 +1171,38 @@
           "seller": "betacube",
           "priceYen": 5000,
           "rating": 4.8,
-          "reviews": 189,
+          "reviews": 191,
           "segment": "tensaku",
           "url": "https://coconala.com/services/426831"
+        },
+        {
+          "title": "学生人気サービス＊レポート・論文を添削します",
+          "seller": "筆マメタロー。",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 87,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/1951172"
         }
       ]
     },
     {
       "keyword": "技術士 二次試験",
       "totalHits": 127,
-      "collected": 121,
+      "collected": 176,
       "priceYen": {
         "min": 100,
         "median": 3000,
-        "mean": 4575,
+        "mean": 4382,
         "max": 36000
       },
       "segments": {
-        "daiko": 3,
-        "tensaku": 54,
-        "other": 23,
-        "kyozai": 15,
-        "soudan": 25,
-        "shindan": 1
+        "daiko": 4,
+        "tensaku": 77,
+        "kyozai": 22,
+        "shindan": 5,
+        "soudan": 36,
+        "other": 32
       },
       "topByReviews": [
         {
@@ -1202,7 +1210,7 @@
           "seller": "Orange Gear",
           "priceYen": 3000,
           "rating": 5,
-          "reviews": 93,
+          "reviews": 96,
           "segment": "other",
           "url": "https://coconala.com/services/2015526"
         },
@@ -1211,7 +1219,7 @@
           "seller": "Orange Gear",
           "priceYen": 3000,
           "rating": 5,
-          "reviews": 70,
+          "reviews": 72,
           "segment": "other",
           "url": "https://coconala.com/services/2011766"
         },
@@ -1225,6 +1233,15 @@
           "url": "https://coconala.com/services/3519699"
         },
         {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
+        },
+        {
           "title": "技術士試験（機械部門）の答案論文、添削します",
           "seller": "MASA＠技術経営コンサルタント",
           "priceYen": 2000,
@@ -1232,34 +1249,26 @@
           "reviews": 44,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2937635"
-        },
-        {
-          "title": "技術士（上下水道）論文添削・合格レベル論文にします",
-          "seller": "けんじ２",
-          "priceYen": 6500,
-          "rating": 5,
-          "reviews": 36,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/1689991"
         }
       ]
     },
     {
       "keyword": "技術士 建設部門",
       "totalHits": 69,
-      "collected": 59,
+      "collected": 82,
       "priceYen": {
         "min": 1000,
         "median": 3000,
-        "mean": 5127,
-        "max": 25000
+        "mean": 5439,
+        "max": 45000
       },
       "segments": {
-        "other": 11,
-        "tensaku": 26,
-        "kyozai": 6,
-        "soudan": 15,
-        "daiko": 1
+        "tensaku": 39,
+        "kyozai": 8,
+        "shindan": 4,
+        "soudan": 14,
+        "daiko": 2,
+        "other": 15
       },
       "topByReviews": [
         {
@@ -1272,11 +1281,20 @@
           "url": "https://coconala.com/services/2693992"
         },
         {
+          "title": "RCCM試験の勉強計画と答案づくりを手伝います",
+          "seller": "やふたみんC",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 29,
+          "segment": "other",
+          "url": "https://coconala.com/services/2269718"
+        },
+        {
           "title": "技術士　建設部門　専門キーワード解説集を提供します",
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
         },
@@ -1297,35 +1315,37 @@
           "reviews": 17,
           "segment": "soudan",
           "url": "https://coconala.com/services/2770790"
-        },
-        {
-          "title": "技術士試験（建設）の「試験対策」を指導します",
-          "seller": "やふたみんC",
-          "priceYen": 3000,
-          "rating": 4.8,
-          "reviews": 15,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/2269752"
         }
       ]
     },
     {
       "keyword": "総合技術監理",
       "totalHits": 50,
-      "collected": 39,
+      "collected": 60,
       "priceYen": {
         "min": 1000,
-        "median": 3000,
-        "mean": 5615,
-        "max": 50000
+        "median": 3500,
+        "mean": 8308,
+        "max": 80000
       },
       "segments": {
+        "tensaku": 20,
         "kyozai": 12,
-        "tensaku": 13,
-        "soudan": 8,
-        "other": 6
+        "shindan": 5,
+        "soudan": 13,
+        "other": 8,
+        "daiko": 2
       },
       "topByReviews": [
+        {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
+        },
         {
           "title": "技術士試験の論文添削、アドバイスします",
           "seller": "ikikd",
@@ -1358,18 +1378,9 @@
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
-        },
-        {
-          "title": "技術士二次試験の論文、勉強法などアドバイスします",
-          "seller": "赤星宏一",
-          "priceYen": 6500,
-          "rating": 4.8,
-          "reviews": 21,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/824100"
         }
       ]
     },
@@ -1379,34 +1390,35 @@
       "collected": 6,
       "priceYen": {
         "min": 2000,
-        "median": 11000,
-        "mean": 8667,
+        "median": 8000,
+        "mean": 7750,
         "max": 15000
       },
       "segments": {
-        "soudan": 2,
+        "shindan": 1,
+        "soudan": 1,
         "tensaku": 1,
         "kyozai": 2,
         "other": 1
       },
       "topByReviews": [
         {
+          "title": "現役技術士が合格答案の論文を書けるように指導します",
+          "seller": "技術士パパ 建設×総監",
+          "priceYen": 14000,
+          "rating": 4.8,
+          "reviews": 12,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/3619267"
+        },
+        {
           "title": "技術士（機械）二次試験のキーワード集を提供します",
           "seller": "たきちま＠技術士試験ノウハウ提供",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 11,
+          "reviews": 12,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3206579"
-        },
-        {
-          "title": "現役技術士が合格答案の論文を書けるように指導します",
-          "seller": "技術士パパ 建設×総監",
-          "priceYen": 11000,
-          "rating": 4.9,
-          "reviews": 10,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/3619267"
         },
         {
           "title": "技術士(総監部門、下水道部門)の論文添削をします",
@@ -1418,13 +1430,13 @@
           "url": "https://coconala.com/services/3433882"
         },
         {
-          "title": "口頭試験準備サポートします",
-          "seller": "技術士パパ 建設×総監",
-          "priceYen": 12000,
-          "rating": null,
-          "reviews": null,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/4152022"
+          "title": "技術士 総監の記述式論文を診断します",
+          "seller": "dobokunote",
+          "priceYen": 3500,
+          "rating": 5,
+          "reviews": 1,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/4502262"
         },
         {
           "title": "技術士二次試験の模擬面接をします",
@@ -1440,19 +1452,20 @@
     {
       "keyword": "技術士 上下水道",
       "totalHits": 24,
-      "collected": 23,
+      "collected": 40,
       "priceYen": {
         "min": 1000,
         "median": 4000,
-        "mean": 7891,
+        "mean": 7775,
         "max": 50000
       },
       "segments": {
-        "daiko": 1,
-        "tensaku": 6,
-        "soudan": 5,
-        "other": 8,
-        "kyozai": 3
+        "daiko": 2,
+        "tensaku": 13,
+        "shindan": 3,
+        "soudan": 7,
+        "kyozai": 6,
+        "other": 9
       },
       "topByReviews": [
         {
@@ -1474,6 +1487,15 @@
           "url": "https://coconala.com/services/1689991"
         },
         {
+          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
+          "seller": "たくえい☘️アステラ法務コンサルティング",
+          "priceYen": 4000,
+          "rating": 4.9,
+          "reviews": 24,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3661884"
+        },
+        {
           "title": "新形式OK！ゼロから土木施工経験記述を作成します",
           "seller": "たくえい☘️アステラ法務コンサルティング",
           "priceYen": 5000,
@@ -1481,15 +1503,6 @@
           "reviews": 23,
           "segment": "daiko",
           "url": "https://coconala.com/services/3876781"
-        },
-        {
-          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
-          "seller": "たくえい☘️アステラ法務コンサルティング",
-          "priceYen": 4000,
-          "rating": 4.9,
-          "reviews": 23,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/3661884"
         },
         {
           "title": "技術士二次試験の論文、勉強法などアドバイスします",
@@ -1505,89 +1518,99 @@
     {
       "keyword": "技術士 口頭試験 模擬",
       "totalHits": 19,
-      "collected": 18,
+      "collected": 33,
       "priceYen": {
-        "min": 1000,
+        "min": 100,
         "median": 3000,
-        "mean": 4000,
+        "mean": 4458,
         "max": 18000
       },
       "segments": {
-        "tensaku": 2,
-        "other": 10,
-        "kyozai": 2,
-        "soudan": 4
+        "tensaku": 7,
+        "other": 17,
+        "soudan": 7,
+        "kyozai": 2
       },
       "topByReviews": [
         {
-          "title": "技術士第二次試験口頭試験の模擬練習します",
-          "seller": "沢村大輝＠技術士",
-          "priceYen": 3000,
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
           "rating": 5,
-          "reviews": 18,
-          "segment": "other",
-          "url": "https://coconala.com/services/2368245"
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
         },
         {
           "title": "技術士二次試験の口頭模擬試験します",
           "seller": "YOSHI＠技術士",
-          "priceYen": 2500,
-          "rating": 4.9,
-          "reviews": 14,
+          "priceYen": 4500,
+          "rating": 5,
+          "reviews": 28,
           "segment": "other",
           "url": "https://coconala.com/services/3344528"
         },
         {
-          "title": "AAA評価上位　技術士二次試験筆記論文を添削します",
-          "seller": "コン吉",
-          "priceYen": 4000,
-          "rating": 4.7,
-          "reviews": 6,
+          "title": "技術士二次試験の模擬面接・講評をいたします",
+          "seller": "TAKU＠技術士×FP1級",
+          "priceYen": 2500,
+          "rating": 5,
+          "reviews": 15,
+          "segment": "other",
+          "url": "https://coconala.com/services/3892325"
+        },
+        {
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 12,
           "segment": "tensaku",
-          "url": "https://coconala.com/services/4155976"
+          "url": "https://coconala.com/services/3272523"
         },
         {
           "title": "技術士二次試験口頭試験の想定問答集を提供します",
           "seller": "YOSHI＠技術士",
           "priceYen": 2000,
           "rating": 5,
-          "reviews": 6,
+          "reviews": 10,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3510205"
-        },
-        {
-          "title": "技術士の口頭試験を受ける方へ模擬面接を行います",
-          "seller": "三人三脚　技術士 機械部門",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 3,
-          "segment": "other",
-          "url": "https://coconala.com/services/2501096"
         }
       ]
     },
     {
       "keyword": "コンクリート診断士 添削",
       "totalHits": 9,
-      "collected": 9,
+      "collected": 11,
       "priceYen": {
         "min": 1500,
         "median": 3000,
-        "mean": 4167,
-        "max": 11000
+        "mean": 4227,
+        "max": 14000
       },
       "segments": {
-        "tensaku": 6,
+        "tensaku": 7,
+        "kyozai": 2,
         "soudan": 1,
-        "kyozai": 2
+        "shindan": 1
       },
       "topByReviews": [
         {
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 12,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3272523"
+        },
+        {
           "title": "現役技術士が合格答案の論文を書けるように指導します",
           "seller": "技術士パパ 建設×総監",
-          "priceYen": 11000,
-          "rating": 4.9,
-          "reviews": 10,
+          "priceYen": 14000,
+          "rating": 4.8,
+          "reviews": 12,
           "segment": "soudan",
           "url": "https://coconala.com/services/3619267"
         },
@@ -1596,54 +1619,46 @@
           "seller": "コン吉",
           "priceYen": 1500,
           "rating": 4.7,
-          "reviews": 9,
+          "reviews": 11,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3606080"
+        },
+        {
+          "title": "AAA評価上位　技術士二次試験筆記論文を添削します",
+          "seller": "コン吉",
+          "priceYen": 4000,
+          "rating": 4.8,
+          "reviews": 9,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/4155976"
         },
         {
           "title": "技術士二次試験出願資料（業務詳細等）を添削します",
           "seller": "コン吉",
           "priceYen": 3000,
           "rating": 5,
-          "reviews": 6,
+          "reviews": 8,
           "segment": "tensaku",
           "url": "https://coconala.com/services/3627734"
-        },
-        {
-          "title": "AAA評価上位　技術士二次試験筆記論文を添削します",
-          "seller": "コン吉",
-          "priceYen": 4000,
-          "rating": 4.7,
-          "reviews": 6,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4155976"
-        },
-        {
-          "title": "技術士　建設部門　過去問－解答骨子集　を提供します",
-          "seller": "コン吉",
-          "priceYen": 2000,
-          "rating": null,
-          "reviews": 1,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/4340335"
         }
       ]
     },
     {
       "keyword": "技術士 経験論文",
       "totalHits": 105,
-      "collected": 101,
+      "collected": 115,
       "priceYen": {
         "min": 100,
         "median": 3000,
-        "mean": 5031,
+        "mean": 5044,
         "max": 36000
       },
       "segments": {
+        "tensaku": 71,
         "daiko": 3,
-        "tensaku": 64,
-        "soudan": 15,
-        "other": 17,
+        "soudan": 19,
+        "other": 19,
+        "shindan": 1,
         "kyozai": 2
       },
       "topByReviews": [
@@ -1652,9 +1667,18 @@
           "seller": "クロスリンク＆リサーチ",
           "priceYen": 2000,
           "rating": 5,
-          "reviews": 147,
+          "reviews": 148,
           "segment": "other",
           "url": "https://coconala.com/services/8773"
+        },
+        {
+          "title": "昇格論文を採点経験者が添削します",
+          "seller": "ジョジョ_昇格試験合格サポーター✨",
+          "priceYen": 3500,
+          "rating": 5,
+          "reviews": 66,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3333653"
         },
         {
           "title": "技術士第二次試験の筆記試験論文添削します",
@@ -1682,35 +1706,36 @@
           "reviews": 44,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2937635"
-        },
-        {
-          "title": "技術士（上下水道）論文添削・合格レベル論文にします",
-          "seller": "けんじ２",
-          "priceYen": 6500,
-          "rating": 5,
-          "reviews": 36,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/1689991"
         }
       ]
     },
     {
       "keyword": "技術士 総監 択一",
       "totalHits": 19,
-      "collected": 18,
+      "collected": 27,
       "priceYen": {
         "min": 1000,
-        "median": 2000,
-        "mean": 2667,
-        "max": 10000
+        "median": 2500,
+        "mean": 3500,
+        "max": 15000
       },
       "segments": {
-        "kyozai": 8,
-        "tensaku": 8,
-        "soudan": 1,
+        "tensaku": 12,
+        "kyozai": 10,
+        "soudan": 3,
+        "shindan": 1,
         "other": 1
       },
       "topByReviews": [
+        {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
+        },
         {
           "title": "技術士試験（機械部門）の答案論文、添削します",
           "seller": "MASA＠技術経営コンサルタント",
@@ -1725,56 +1750,47 @@
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
+        },
+        {
+          "title": "技術士（建設）の筆記論文の骨子を添削します",
+          "seller": "やふたみんC",
+          "priceYen": 3000,
+          "rating": 4.8,
+          "reviews": 15,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/2269752"
         },
         {
           "title": "令和6年度技術士筆記試験のA評価論文等を提供します",
           "seller": "コン吉",
           "priceYen": 1500,
           "rating": 4.7,
-          "reviews": 9,
+          "reviews": 11,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3606080"
-        },
-        {
-          "title": "技術士筆記試験(下水道選択Ⅱ・Ⅲ）解答を提供します",
-          "seller": "けんじ２",
-          "priceYen": 5000,
-          "rating": 3.8,
-          "reviews": 8,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/1798961"
-        },
-        {
-          "title": "技術士二次試験出願資料（業務詳細等）を添削します",
-          "seller": "コン吉",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 6,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/3627734"
         }
       ]
     },
     {
       "keyword": "技術士 一次試験",
       "totalHits": 116,
-      "collected": 116,
+      "collected": 120,
       "priceYen": {
         "min": 100,
         "median": 3000,
-        "mean": 4441,
+        "mean": 4148,
         "max": 36000
       },
       "segments": {
-        "daiko": 3,
-        "tensaku": 52,
-        "other": 22,
-        "kyozai": 16,
-        "soudan": 22,
-        "shindan": 1
+        "daiko": 4,
+        "tensaku": 50,
+        "kyozai": 18,
+        "shindan": 4,
+        "soudan": 18,
+        "other": 26
       },
       "topByReviews": [
         {
@@ -1782,7 +1798,7 @@
           "seller": "Orange Gear",
           "priceYen": 3000,
           "rating": 5,
-          "reviews": 93,
+          "reviews": 96,
           "segment": "other",
           "url": "https://coconala.com/services/2015526"
         },
@@ -1791,7 +1807,7 @@
           "seller": "Orange Gear",
           "priceYen": 3000,
           "rating": 5,
-          "reviews": 70,
+          "reviews": 72,
           "segment": "other",
           "url": "https://coconala.com/services/2011766"
         },
@@ -1805,6 +1821,15 @@
           "url": "https://coconala.com/services/3519699"
         },
         {
+          "title": "技術士二次試験の申込書・筆記答案を添削します",
+          "seller": "KmKm24",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 57,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3058122"
+        },
+        {
           "title": "技術士試験（機械部門）の答案論文、添削します",
           "seller": "MASA＠技術経営コンサルタント",
           "priceYen": 2000,
@@ -1812,34 +1837,25 @@
           "reviews": 44,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2937635"
-        },
-        {
-          "title": "技術士（上下水道）論文添削・合格レベル論文にします",
-          "seller": "けんじ２",
-          "priceYen": 6500,
-          "rating": 5,
-          "reviews": 36,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/1689991"
         }
       ]
     },
     {
       "keyword": "コンクリート技士",
       "totalHits": 51,
-      "collected": 51,
+      "collected": 60,
       "priceYen": {
         "min": 1000,
-        "median": 4000,
-        "mean": 7775,
-        "max": 50000
+        "median": 3000,
+        "mean": 6108,
+        "max": 30000
       },
       "segments": {
-        "soudan": 17,
-        "kyozai": 5,
-        "tensaku": 11,
-        "daiko": 2,
-        "other": 15,
+        "tensaku": 18,
+        "kyozai": 13,
+        "soudan": 11,
+        "daiko": 3,
+        "other": 14,
         "shindan": 1
       },
       "topByReviews": [
@@ -1848,63 +1864,64 @@
           "seller": "cloudeng",
           "priceYen": 3000,
           "rating": 4.9,
-          "reviews": 46,
+          "reviews": 47,
           "segment": "soudan",
           "url": "https://coconala.com/services/1476274"
+        },
+        {
+          "title": "RCCM試験の勉強計画と答案づくりを手伝います",
+          "seller": "やふたみんC",
+          "priceYen": 3000,
+          "rating": 5,
+          "reviews": 29,
+          "segment": "other",
+          "url": "https://coconala.com/services/2269718"
         },
         {
           "title": "技術士　建設部門　専門キーワード解説集を提供します",
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
         },
         {
-          "title": "技術士試験（建設）の「試験対策」を指導します",
+          "title": "技術士（建設）の筆記論文の骨子を添削します",
           "seller": "やふたみんC",
           "priceYen": 3000,
           "rating": 4.8,
           "reviews": 15,
-          "segment": "soudan",
+          "segment": "tensaku",
           "url": "https://coconala.com/services/2269752"
         },
         {
-          "title": "現役技術士が合格答案の論文を書けるように指導します",
-          "seller": "技術士パパ 建設×総監",
-          "priceYen": 11000,
-          "rating": 4.9,
-          "reviews": 10,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/3619267"
-        },
-        {
-          "title": "令和6年度技術士筆記試験のA評価論文等を提供します",
-          "seller": "コン吉",
-          "priceYen": 1500,
-          "rating": 4.7,
-          "reviews": 9,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3606080"
+          "title": "技術士第二次試験（建設部門）の論文を添削します",
+          "seller": "あ〜たそ",
+          "priceYen": 5000,
+          "rating": 5,
+          "reviews": 12,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3272523"
         }
       ]
     },
     {
       "keyword": "技術士 農業",
       "totalHits": 12,
-      "collected": 12,
+      "collected": 33,
       "priceYen": {
         "min": 100,
-        "median": 3000,
-        "mean": 3525,
+        "median": 2000,
+        "mean": 3058,
         "max": 13000
       },
       "segments": {
         "tensaku": 2,
-        "other": 6,
-        "soudan": 3,
-        "kyozai": 1
+        "other": 17,
+        "kyozai": 4,
+        "soudan": 9,
+        "shindan": 1
       },
       "topByReviews": [
         {
@@ -1935,39 +1952,58 @@
           "url": "https://coconala.com/services/2801706"
         },
         {
-          "title": "一級土木二次試験の経験記述の添削を行います",
-          "seller": "技術さん",
-          "priceYen": 3000,
-          "rating": null,
-          "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/3835515"
+          "title": "全部門｜技術士口頭試験を1か月集中で対策します",
+          "seller": "技術士（農業）・労働衛生コンサル",
+          "priceYen": 7500,
+          "rating": 5,
+          "reviews": 1,
+          "segment": "other",
+          "url": "https://coconala.com/services/4494415"
         },
         {
-          "title": "現役技術士が技術士二次試験の答案を添削します",
-          "seller": "コーチ｜技術士・労働衛生コンサルタント",
-          "priceYen": 3000,
-          "rating": null,
-          "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4330252"
+          "title": "全部門｜技術士口頭試験を模擬面接で対策します",
+          "seller": "技術士（農業）・労働衛生コンサル",
+          "priceYen": 2500,
+          "rating": 5,
+          "reviews": 1,
+          "segment": "other",
+          "url": "https://coconala.com/services/4429618"
         }
       ]
     },
     {
       "keyword": "技術士 森林",
       "totalHits": 1,
-      "collected": 1,
+      "collected": 3,
       "priceYen": {
-        "min": 3000,
-        "median": 3000,
-        "mean": 3000,
+        "min": 1500,
+        "median": 1500,
+        "mean": 2000,
         "max": 3000
       },
       "segments": {
+        "kyozai": 2,
         "other": 1
       },
       "topByReviews": [
+        {
+          "title": "技術士2次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522338"
+        },
+        {
+          "title": "技術士1次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522372"
+        },
         {
           "title": "技術士二次試験（環境部門）面接の想定問答作ります",
           "seller": "takanature",
@@ -1982,35 +2018,53 @@
     {
       "keyword": "技術士 水産",
       "totalHits": 3,
-      "collected": 3,
+      "collected": 5,
       "priceYen": {
-        "min": 5000,
-        "median": 13000,
-        "mean": 12000,
+        "min": 1500,
+        "median": 5000,
+        "mean": 7800,
         "max": 18000
       },
       "segments": {
         "soudan": 2,
-        "kyozai": 1
+        "kyozai": 3
       },
       "topByReviews": [
         {
           "title": "技術士第二次試験の模擬口頭試験を実施します",
-          "seller": "yukimegu0730",
+          "seller": "yukisato110",
           "priceYen": 5000,
-          "rating": null,
-          "reviews": null,
+          "rating": 4.8,
+          "reviews": 4,
           "segment": "soudan",
           "url": "https://coconala.com/services/4417843"
         },
         {
           "title": "技術士第二次試験の口頭試験対策（4回）を実施します",
-          "seller": "yukimegu0730",
+          "seller": "yukisato110",
           "priceYen": 18000,
           "rating": null,
           "reviews": null,
           "segment": "soudan",
           "url": "https://coconala.com/services/4418025"
+        },
+        {
+          "title": "技術士2次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522338"
+        },
+        {
+          "title": "技術士1次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522372"
         },
         {
           "title": "圃場の配置と面積を、作物ごとの作付図にします",
@@ -2026,34 +2080,27 @@
     {
       "keyword": "技術士 環境部門",
       "totalHits": 13,
-      "collected": 13,
+      "collected": 16,
       "priceYen": {
         "min": 1000,
         "median": 3000,
-        "mean": 8538,
+        "mean": 8188,
         "max": 50000
       },
       "segments": {
+        "kyozai": 6,
         "tensaku": 2,
-        "kyozai": 4,
-        "other": 7
+        "daiko": 1,
+        "other": 6,
+        "shindan": 1
       },
       "topByReviews": [
-        {
-          "title": "技術士第二次試験口頭試験の模擬練習します",
-          "seller": "沢村大輝＠技術士",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 18,
-          "segment": "other",
-          "url": "https://coconala.com/services/2368245"
-        },
         {
           "title": "技術士（機械）二次試験のキーワード集を提供します",
           "seller": "たきちま＠技術士試験ノウハウ提供",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 11,
+          "reviews": 12,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3206579"
         },
@@ -2067,6 +2114,15 @@
           "url": "https://coconala.com/services/2050438"
         },
         {
+          "title": "技術士　建設部門　過去問－解答骨子集　を提供します",
+          "seller": "コン吉",
+          "priceYen": 2000,
+          "rating": 5,
+          "reviews": 4,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4340335"
+        },
+        {
           "title": "パッシブ住宅の作りかた｜解説ブックを送ります",
           "seller": "感共ラボの森",
           "priceYen": 1000,
@@ -2076,29 +2132,31 @@
           "url": "https://coconala.com/services/2300342"
         },
         {
-          "title": "技術士　建設部門　過去問－解答骨子集　を提供します",
-          "seller": "コン吉",
-          "priceYen": 2000,
-          "rating": null,
+          "title": "技術士第二次試験の添削を行います",
+          "seller": "kishiura02",
+          "priceYen": 9000,
+          "rating": 5,
           "reviews": 1,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/4340335"
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3397303"
         }
       ]
     },
     {
       "keyword": "技術士 応用理学",
       "totalHits": 13,
-      "collected": 13,
+      "collected": 15,
       "priceYen": {
         "min": 100,
-        "median": 2500,
-        "mean": 3123,
+        "median": 2000,
+        "mean": 2807,
         "max": 7000
       },
       "segments": {
-        "tensaku": 2,
+        "tensaku": 1,
         "soudan": 6,
+        "daiko": 1,
+        "kyozai": 2,
         "other": 5
       },
       "topByReviews": [
@@ -2139,30 +2197,30 @@
           "url": "https://coconala.com/services/646028"
         },
         {
-          "title": "技術士二次試験の論文を添削します",
-          "seller": "Terayam",
-          "priceYen": 2500,
+          "title": "技術士が機械系の試験問題・解説を作成します",
+          "seller": "TAKU＠技術士×FP1級",
+          "priceYen": 3000,
           "rating": null,
           "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4311867"
+          "segment": "daiko",
+          "url": "https://coconala.com/services/4532553"
         }
       ]
     },
     {
       "keyword": "技術士 衛生工学",
       "totalHits": 4,
-      "collected": 4,
+      "collected": 6,
       "priceYen": {
-        "min": 3000,
+        "min": 1500,
         "median": 4000,
-        "mean": 8750,
+        "mean": 6667,
         "max": 25000
       },
       "segments": {
-        "soudan": 1,
-        "tensaku": 1,
-        "other": 2
+        "kyozai": 2,
+        "other": 3,
+        "tensaku": 1
       },
       "topByReviews": [
         {
@@ -2175,22 +2233,31 @@
           "url": "https://coconala.com/services/3560907"
         },
         {
-          "title": "労働衛生コンサルタント試験の合格戦略を相談します",
-          "seller": "コーチ｜技術士・労働衛生コンサルタント",
-          "priceYen": 3000,
+          "title": "技術士2次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
           "rating": null,
           "reviews": null,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/4330330"
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522338"
         },
         {
-          "title": "ISOシステムのマニュアル標準書の作成できます",
-          "seller": "山田浙雄",
-          "priceYen": 4000,
+          "title": "技術士1次試験の過去問解答解説PDFをお届けします",
+          "seller": "ゆうきくん先生",
+          "priceYen": 1500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4522372"
+        },
+        {
+          "title": "労働衛生コンサルタント口述を模擬面接で対策します",
+          "seller": "技術士（農業）・労働衛生コンサル",
+          "priceYen": 5000,
           "rating": null,
           "reviews": null,
           "segment": "other",
-          "url": "https://coconala.com/services/2779000"
+          "url": "https://coconala.com/services/4545250"
         },
         {
           "title": "品質、環境、衛生工学のコンサルティングをします",
@@ -2209,34 +2276,25 @@
       "collected": 240,
       "priceYen": {
         "min": 100,
-        "median": 4000,
-        "mean": 8282,
+        "median": 5000,
+        "mean": 9465,
         "max": 100000
       },
       "segments": {
-        "daiko": 32,
-        "tensaku": 45,
-        "other": 78,
-        "soudan": 54,
-        "kyozai": 11,
-        "shindan": 20
+        "daiko": 37,
+        "other": 86,
+        "tensaku": 47,
+        "soudan": 38,
+        "kyozai": 13,
+        "shindan": 19
       },
       "topByReviews": [
-        {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
         {
           "title": "2026年★施工条件予想し経験記述の解答例送ります",
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -2245,64 +2303,64 @@
           "seller": "ろぺ＠スーツケース１個で生きる人",
           "priceYen": 4000,
           "rating": 5,
-          "reviews": 176,
+          "reviews": 177,
           "segment": "daiko",
           "url": "https://coconala.com/services/1349820"
-        },
-        {
-          "title": "2026年★二次検定の予想問題と重点項目を送ります",
-          "seller": "303geos",
-          "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
-          "segment": "other",
-          "url": "https://coconala.com/services/801208"
         },
         {
           "title": "建築施工管理技士試験　経験記述　添削します",
           "seller": "一級建築士 あつぼ先生",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 128,
+          "reviews": 129,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518861"
+        },
+        {
+          "title": "その土地にどんな規模の建物がたつか検討します",
+          "seller": "YandA一級建築士",
+          "priceYen": 10000,
+          "rating": 4.9,
+          "reviews": 96,
+          "segment": "other",
+          "url": "https://coconala.com/services/3638971"
+        },
+        {
+          "title": "一級建築士夫婦が住まいの間取りを提案・診断します",
+          "seller": "naome一級建築士夫婦",
+          "priceYen": 40000,
+          "rating": 4.9,
+          "reviews": 94,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/3351535"
         }
       ]
     },
     {
       "keyword": "2級建築施工管理技士",
       "totalHits": 223,
-      "collected": 224,
+      "collected": 240,
       "priceYen": {
         "min": 100,
-        "median": 4000,
-        "mean": 8208,
+        "median": 5000,
+        "mean": 9984,
         "max": 100000
       },
       "segments": {
-        "daiko": 29,
-        "tensaku": 41,
-        "other": 75,
-        "soudan": 50,
+        "daiko": 37,
+        "other": 92,
+        "tensaku": 44,
+        "soudan": 38,
         "kyozai": 11,
         "shindan": 18
       },
       "topByReviews": [
         {
-          "title": "2級建築施工 2次 出題予想模擬試験販売開始します",
-          "seller": "ひげごろー（ひげごろ〜）施工管理技士講師",
-          "priceYen": 25000,
-          "rating": 4.8,
-          "reviews": 617,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3481696"
-        },
-        {
           "title": "2026年★施工条件予想し経験記述の解答例送ります",
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
         },
@@ -2311,47 +2369,56 @@
           "seller": "ろぺ＠スーツケース１個で生きる人",
           "priceYen": 4000,
           "rating": 5,
-          "reviews": 176,
+          "reviews": 177,
           "segment": "daiko",
           "url": "https://coconala.com/services/1349820"
-        },
-        {
-          "title": "2026年★二次検定の予想問題と重点項目を送ります",
-          "seller": "303geos",
-          "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
-          "segment": "other",
-          "url": "https://coconala.com/services/801208"
         },
         {
           "title": "建築施工管理技士試験　経験記述　添削します",
           "seller": "一級建築士 あつぼ先生",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 128,
+          "reviews": 129,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518861"
+        },
+        {
+          "title": "その土地にどんな規模の建物がたつか検討します",
+          "seller": "YandA一級建築士",
+          "priceYen": 10000,
+          "rating": 4.9,
+          "reviews": 96,
+          "segment": "other",
+          "url": "https://coconala.com/services/3638971"
+        },
+        {
+          "title": "一級建築士夫婦が住まいの間取りを提案・診断します",
+          "seller": "naome一級建築士夫婦",
+          "priceYen": 40000,
+          "rating": 4.9,
+          "reviews": 94,
+          "segment": "shindan",
+          "url": "https://coconala.com/services/3351535"
         }
       ]
     },
     {
       "keyword": "1級管工事施工管理技士",
       "totalHits": 151,
-      "collected": 152,
+      "collected": 180,
       "priceYen": {
         "min": 100,
-        "median": 4500,
-        "mean": 9361,
-        "max": 150000
+        "median": 5000,
+        "mean": 8844,
+        "max": 100000
       },
       "segments": {
-        "daiko": 32,
-        "tensaku": 31,
-        "other": 52,
-        "soudan": 28,
-        "shindan": 6,
-        "kyozai": 3
+        "daiko": 35,
+        "other": 57,
+        "tensaku": 42,
+        "shindan": 10,
+        "soudan": 23,
+        "kyozai": 13
       },
       "topByReviews": [
         {
@@ -2359,18 +2426,9 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
-        },
-        {
-          "title": "2026年★二次検定の予想問題と重点項目を送ります",
-          "seller": "303geos",
-          "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
-          "segment": "other",
-          "url": "https://coconala.com/services/801208"
         },
         {
           "title": "新出題形式対応！経験記述の作成代行・提案をします",
@@ -2386,7 +2444,7 @@
           "seller": "一級建築士 あつぼ先生",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 128,
+          "reviews": 129,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518861"
         },
@@ -2398,25 +2456,35 @@
           "reviews": 80,
           "segment": "daiko",
           "url": "https://coconala.com/services/2346732"
+        },
+        {
+          "title": "建築に関する図面や書類を支援します",
+          "seller": "COREBUILD｜施工図・BIM",
+          "priceYen": 4000,
+          "rating": 5,
+          "reviews": 71,
+          "segment": "other",
+          "url": "https://coconala.com/services/2873066"
         }
       ]
     },
     {
       "keyword": "2級管工事施工管理技士",
       "totalHits": 118,
-      "collected": 118,
+      "collected": 120,
       "priceYen": {
         "min": 100,
-        "median": 4000,
-        "mean": 9836,
-        "max": 150000
+        "median": 5000,
+        "mean": 9080,
+        "max": 100000
       },
       "segments": {
-        "daiko": 23,
-        "tensaku": 31,
+        "daiko": 19,
         "other": 34,
-        "soudan": 28,
-        "shindan": 2
+        "tensaku": 36,
+        "kyozai": 11,
+        "shindan": 4,
+        "soudan": 16
       },
       "topByReviews": [
         {
@@ -2424,18 +2492,9 @@
           "seller": "303geos",
           "priceYen": 3500,
           "rating": 4.6,
-          "reviews": 192,
+          "reviews": 193,
           "segment": "other",
           "url": "https://coconala.com/services/801186"
-        },
-        {
-          "title": "2026年★二次検定の予想問題と重点項目を送ります",
-          "seller": "303geos",
-          "priceYen": 2500,
-          "rating": 4.7,
-          "reviews": 152,
-          "segment": "other",
-          "url": "https://coconala.com/services/801208"
         },
         {
           "title": "新出題形式対応！経験記述の作成代行・提案をします",
@@ -2451,7 +2510,7 @@
           "seller": "一級建築士 あつぼ先生",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 128,
+          "reviews": 129,
           "segment": "tensaku",
           "url": "https://coconala.com/services/2518861"
         },
@@ -2463,25 +2522,35 @@
           "reviews": 80,
           "segment": "daiko",
           "url": "https://coconala.com/services/2346732"
+        },
+        {
+          "title": "空調・換気・衛生・消火設備設計図、施工図作成します",
+          "seller": "KSR設計",
+          "priceYen": 10000,
+          "rating": 4.9,
+          "reviews": 59,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/2037673"
         }
       ]
     },
     {
       "keyword": "舗装施工管理技術者",
       "totalHits": 7,
-      "collected": 7,
+      "collected": 12,
       "priceYen": {
         "min": 2500,
-        "median": 3000,
-        "mean": 4071,
-        "max": 7000
+        "median": 5000,
+        "mean": 6500,
+        "max": 30000
       },
       "segments": {
-        "tensaku": 2,
-        "daiko": 2,
+        "daiko": 4,
+        "kyozai": 2,
+        "tensaku": 3,
         "other": 1,
-        "shindan": 1,
-        "soudan": 1
+        "soudan": 1,
+        "shindan": 1
       },
       "topByReviews": [
         {
@@ -2512,65 +2581,56 @@
           "url": "https://coconala.com/services/2505221"
         },
         {
-          "title": "1級土木の経験記述を現場10年のプロが添削します",
-          "seller": "TERRAFT 石﨑",
-          "priceYen": 3000,
-          "rating": null,
-          "reviews": null,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/4271165"
-        },
-        {
-          "title": "御社の様式で施工体制台帳と体系図を作ります",
-          "seller": "現役施工管理AI建設未来会議",
-          "priceYen": 3000,
+          "title": "土木CAD図面（SXF対応）の修正・作成します",
+          "seller": "Taiyo com",
+          "priceYen": 8000,
           "rating": null,
           "reviews": null,
           "segment": "daiko",
-          "url": "https://coconala.com/services/4359971"
+          "url": "https://coconala.com/services/4537573"
+        },
+        {
+          "title": "2級土木の経験記述の例文10選を提供します",
+          "seller": "どぼせこノート",
+          "priceYen": 2500,
+          "rating": null,
+          "reviews": null,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/4587209"
         }
       ]
     },
     {
       "keyword": "公務員 土木",
       "totalHits": 34,
-      "collected": 34,
+      "collected": 32,
       "priceYen": {
         "min": 100,
         "median": 3000,
-        "mean": 7558,
+        "mean": 7999,
         "max": 100000
       },
       "segments": {
-        "daiko": 3,
+        "daiko": 4,
         "tensaku": 10,
         "shindan": 1,
         "soudan": 9,
-        "other": 11
+        "other": 8
       },
       "topByReviews": [
         {
-          "title": "ご依頼3,100件以上！内定報告が続々届いています",
+          "title": "ご依頼3,300件以上！内定報告が続々届いています",
           "seller": "就活サポーターTAKU",
           "priceYen": 5500,
           "rating": 5,
-          "reviews": 3214,
+          "reviews": 3324,
           "segment": "other",
           "url": "https://coconala.com/services/1481648"
         },
         {
-          "title": "ご依頼実績400件以上！現役面接官が添削します",
-          "seller": "就活サポーターTAKU",
-          "priceYen": 4000,
-          "rating": 5,
-          "reviews": 478,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/1567111"
-        },
-        {
-          "title": "公務員専門の面接.試験専門家が９０分の演習をします",
+          "title": "公務員専門の面接.試験専門家が６０分の演習をします",
           "seller": "就活・公務員専門の面接試験アドバイザー",
-          "priceYen": 8000,
+          "priceYen": 6000,
           "rating": 4.9,
           "reviews": 295,
           "segment": "other",
@@ -2581,38 +2641,47 @@
           "seller": "あかね建設 AKANEoffice",
           "priceYen": 3000,
           "rating": 4.9,
-          "reviews": 124,
+          "reviews": 126,
           "segment": "other",
           "url": "https://coconala.com/services/1253595"
         },
         {
-          "title": "元採用担当の現役職員が伴走！市役所等ES作成します",
-          "seller": "岡田＠現役公務員（元人事課採用担当）",
-          "priceYen": 10000,
+          "title": "建設・土木・工事書類！施工計画書等なんでもします",
+          "seller": "あかね建設 AKANEoffice",
+          "priceYen": 3000,
+          "rating": 4.9,
+          "reviews": 86,
+          "segment": "other",
+          "url": "https://coconala.com/services/1252900"
+        },
+        {
+          "title": "元公務員人事が公務員試験・転職の相談に乗ります",
+          "seller": "taka＠元公務員人事",
+          "priceYen": 4000,
           "rating": 5,
-          "reviews": 97,
-          "segment": "daiko",
-          "url": "https://coconala.com/services/3585585"
+          "reviews": 41,
+          "segment": "soudan",
+          "url": "https://coconala.com/services/3163067"
         }
       ]
     },
     {
       "keyword": "測量士",
       "totalHits": 120,
-      "collected": 120,
+      "collected": 146,
       "priceYen": {
         "min": 100,
         "median": 5000,
-        "mean": 11826,
-        "max": 100000
+        "mean": 13108,
+        "max": 150000
       },
       "segments": {
-        "daiko": 25,
-        "tensaku": 7,
-        "kyozai": 5,
+        "daiko": 29,
+        "tensaku": 9,
+        "kyozai": 11,
         "soudan": 38,
-        "shindan": 4,
-        "other": 41
+        "shindan": 5,
+        "other": 54
       },
       "topByReviews": [
         {
@@ -2620,7 +2689,7 @@
           "seller": "ryouhei_san",
           "priceYen": 2500,
           "rating": 4.9,
-          "reviews": 351,
+          "reviews": 352,
           "segment": "soudan",
           "url": "https://coconala.com/services/542294"
         },
@@ -2629,7 +2698,7 @@
           "seller": "brighty",
           "priceYen": 2000,
           "rating": 4.8,
-          "reviews": 154,
+          "reviews": 157,
           "segment": "other",
           "url": "https://coconala.com/services/583705"
         },
@@ -2656,7 +2725,7 @@
           "seller": "fasadesign",
           "priceYen": 30000,
           "rating": 4.9,
-          "reviews": 29,
+          "reviews": 30,
           "segment": "daiko",
           "url": "https://coconala.com/services/4030172"
         }
@@ -2665,19 +2734,19 @@
     {
       "keyword": "測量士補",
       "totalHits": 36,
-      "collected": 36,
+      "collected": 38,
       "priceYen": {
         "min": 100,
-        "median": 3000,
-        "mean": 6892,
+        "median": 4000,
+        "mean": 7455,
         "max": 50000
       },
       "segments": {
         "daiko": 7,
         "tensaku": 2,
-        "soudan": 13,
         "shindan": 1,
-        "other": 13
+        "other": 14,
+        "soudan": 14
       },
       "topByReviews": [
         {
@@ -2685,7 +2754,7 @@
           "seller": "brighty",
           "priceYen": 2000,
           "rating": 4.8,
-          "reviews": 154,
+          "reviews": 157,
           "segment": "other",
           "url": "https://coconala.com/services/583705"
         },
@@ -2699,6 +2768,15 @@
           "url": "https://coconala.com/services/2966786"
         },
         {
+          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
+          "seller": "たくえい☘️アステラ法務コンサルティング",
+          "priceYen": 4000,
+          "rating": 4.9,
+          "reviews": 24,
+          "segment": "tensaku",
+          "url": "https://coconala.com/services/3661884"
+        },
+        {
           "title": "新形式OK！ゼロから土木施工経験記述を作成します",
           "seller": "たくえい☘️アステラ法務コンサルティング",
           "priceYen": 5000,
@@ -2708,18 +2786,9 @@
           "url": "https://coconala.com/services/3876781"
         },
         {
-          "title": "新形式OK！土木施工管理技士試験経験記述添削します",
-          "seller": "たくえい☘️アステラ法務コンサルティング",
-          "priceYen": 4000,
-          "rating": 4.9,
-          "reviews": 23,
-          "segment": "tensaku",
-          "url": "https://coconala.com/services/3661884"
-        },
-        {
           "title": "資格試験合格に向けて勉強方法をアドバイスします",
           "seller": "資格ちゃん",
-          "priceYen": 1000,
+          "priceYen": 1500,
           "rating": 4.7,
           "reviews": 12,
           "segment": "soudan",
@@ -2738,18 +2807,37 @@
     {
       "keyword": "道路橋点検士",
       "totalHits": 3,
-      "collected": 3,
+      "collected": 7,
       "priceYen": {
-        "min": 2000,
+        "min": 1000,
         "median": 5000,
-        "mean": 5667,
-        "max": 10000
+        "mean": 9000,
+        "max": 30000
       },
       "segments": {
-        "other": 2,
+        "daiko": 1,
+        "other": 5,
         "soudan": 1
       },
       "topByReviews": [
+        {
+          "title": "建設・土木と資格の解説記事を書きます",
+          "seller": "やふたみんC",
+          "priceYen": 4500,
+          "rating": 5,
+          "reviews": 3,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/2640605"
+        },
+        {
+          "title": "ドローン二等の机上試験を模擬問題56問で対策します",
+          "seller": "ヨシヤ＠動画制作＆コンテンツ制作",
+          "priceYen": 1000,
+          "rating": 4,
+          "reviews": 2,
+          "segment": "other",
+          "url": "https://coconala.com/services/4448197"
+        },
         {
           "title": "Excel・VBAで定型作業を自動化します",
           "seller": "ijiDX",
@@ -2760,22 +2848,22 @@
           "url": "https://coconala.com/services/4238157"
         },
         {
-          "title": "橋梁点検の調書・写真整理をお手伝いします",
-          "seller": "Tak Works",
-          "priceYen": 5000,
-          "rating": null,
-          "reviews": null,
-          "segment": "soudan",
-          "url": "https://coconala.com/services/4397539"
-        },
-        {
-          "title": "二等無人航空機操縦士の机上試験を56問で対策します",
-          "seller": "ヨシヤ＠動画制作＆コンテンツ制作",
-          "priceYen": 2000,
+          "title": "ドローン・測量の技術文書の日本語を確かめます",
+          "seller": "愛徳コンサルタント",
+          "priceYen": 10000,
           "rating": null,
           "reviews": null,
           "segment": "other",
-          "url": "https://coconala.com/services/4448197"
+          "url": "https://coconala.com/services/4552270"
+        },
+        {
+          "title": "測量・補償・点検の成果品を有資格者が確かめます",
+          "seller": "愛徳コンサルタント",
+          "priceYen": 30000,
+          "rating": null,
+          "reviews": null,
+          "segment": "other",
+          "url": "https://coconala.com/services/4552265"
         }
       ]
     },
@@ -2791,8 +2879,8 @@
       },
       "segments": {
         "tensaku": 6,
-        "soudan": 2,
-        "kyozai": 5
+        "kyozai": 5,
+        "soudan": 2
       },
       "topByReviews": [
         {
@@ -2800,7 +2888,7 @@
           "seller": "コン吉",
           "priceYen": 2000,
           "rating": 4.9,
-          "reviews": 21,
+          "reviews": 24,
           "segment": "kyozai",
           "url": "https://coconala.com/services/3598583"
         },
@@ -2814,6 +2902,15 @@
           "url": "https://coconala.com/services/2976318"
         },
         {
+          "title": "令和6年度技術士筆記試験のA評価論文等を提供します",
+          "seller": "コン吉",
+          "priceYen": 1500,
+          "rating": 4.7,
+          "reviews": 11,
+          "segment": "kyozai",
+          "url": "https://coconala.com/services/3606080"
+        },
+        {
           "title": "土木鋼構造物診断士の業務経験論文を添削します",
           "seller": "tatsubon",
           "priceYen": 8000,
@@ -2823,42 +2920,33 @@
           "url": "https://coconala.com/services/2976386"
         },
         {
-          "title": "令和6年度技術士筆記試験のA評価論文等を提供します",
+          "title": "AAA評価上位　技術士二次試験筆記論文を添削します",
           "seller": "コン吉",
-          "priceYen": 1500,
-          "rating": 4.7,
+          "priceYen": 4000,
+          "rating": 4.8,
           "reviews": 9,
-          "segment": "kyozai",
-          "url": "https://coconala.com/services/3606080"
-        },
-        {
-          "title": "技術士二次試験出願資料（業務詳細等）を添削します",
-          "seller": "コン吉",
-          "priceYen": 3000,
-          "rating": 5,
-          "reviews": 6,
           "segment": "tensaku",
-          "url": "https://coconala.com/services/3627734"
+          "url": "https://coconala.com/services/4155976"
         }
       ]
     },
     {
       "keyword": "中小企業診断士",
       "totalHits": 776,
-      "collected": 120,
+      "collected": 599,
       "priceYen": {
         "min": 100,
-        "median": 5500,
-        "mean": 21188,
-        "max": 250000
+        "median": 8000,
+        "mean": 23811,
+        "max": 400000
       },
       "segments": {
-        "tensaku": 10,
-        "soudan": 19,
-        "daiko": 15,
-        "other": 13,
-        "shindan": 60,
-        "kyozai": 3
+        "tensaku": 49,
+        "other": 152,
+        "daiko": 73,
+        "shindan": 202,
+        "soudan": 89,
+        "kyozai": 34
       },
       "topByReviews": [
         {
@@ -2866,45 +2954,45 @@
           "seller": "ヒロ☆カウンセリング＆コンサルティング",
           "priceYen": 100,
           "rating": 5,
-          "reviews": 5190,
+          "reviews": 5278,
           "segment": "soudan",
           "url": "https://coconala.com/services/1646875"
+        },
+        {
+          "title": "最安！志望動機・自己PRなど就活ES作成します",
+          "seller": "Schu2020",
+          "priceYen": 1500,
+          "rating": 5,
+          "reviews": 919,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/1573026"
         },
         {
           "title": "ＰｏｗｅｒＰｏｉｎｔ資料作成いたします",
           "seller": "ぷら＠中小企業診断士",
           "priceYen": 5000,
           "rating": 4.9,
-          "reviews": 414,
+          "reviews": 416,
           "segment": "daiko",
           "url": "https://coconala.com/services/1222480"
         },
         {
-          "title": "仕事や職場１分１００円タロットで占います",
-          "seller": "高次元鑑定",
-          "priceYen": 100,
+          "title": "知りたい事を鑑定します",
+          "seller": "紫　いずみ",
+          "priceYen": 2000,
           "rating": 5,
-          "reviews": 179,
-          "segment": "shindan",
-          "url": "https://coconala.com/services/2067566"
-        },
-        {
-          "title": "事業計画書のテンプレート（解説動画付）を販売します",
-          "seller": "ヤマダオフィス",
-          "priceYen": 5000,
-          "rating": 4.9,
-          "reviews": 152,
+          "reviews": 363,
           "segment": "other",
-          "url": "https://coconala.com/services/801849"
+          "url": "https://coconala.com/services/1613929"
         },
         {
-          "title": "小規模事業者持続化補助金の計画書の作成を支援します",
+          "title": "事業計画書、企画書を作成します",
           "seller": "nara consultant",
-          "priceYen": 25000,
+          "priceYen": 10000,
           "rating": 4.9,
-          "reviews": 103,
-          "segment": "shindan",
-          "url": "https://coconala.com/services/2173875"
+          "reviews": 340,
+          "segment": "daiko",
+          "url": "https://coconala.com/services/2150226"
         }
       ]
     }
