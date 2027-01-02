@@ -3,7 +3,7 @@
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseCoconalaRevenue, reconcileRevenue } from '../scripts/lib/coconala-revenue.mjs';
+import { collectRevenuePages, parseCoconalaRevenue, reconcileRevenue } from '../scripts/lib/coconala-revenue.mjs';
 
 // 2026-10-11 の実画面の形（サービス名は伏せた）
 const PAGE = [
@@ -30,4 +30,21 @@ test('行が欠けたら累積売上と合わず、書かない側に倒れる',
   const r = parseCoconalaRevenue(PAGE.replace('2026/08/08 12:00', 'x'));
   assert.equal(reconcileRevenue(r).ok, false);
   assert.equal(reconcileRevenue(parseCoconalaRevenue('')).ok, false);
+});
+
+test('履歴が 2 ページに分かれても、合計が累積売上に届くまで読む', async () => {
+  const row = (day, yen) => [`2026/12/${day} 10:00`, 'トークルームNo：1', 'サービス', `${yen} 円`];
+  const page = (...rows) => ['売上実績', 'サービス', '累積売上', '600 円', '売上履歴', ...rows.flat(), '1', '2'].join('\n');
+  const pages = [page(row('10', 300), row('09', 200)), page(row('08', 100))];
+  const io = (list) => { let at = 0; return { read: async () => list[at], next: async (n) => { if (!list[n - 1]) return false; at = n - 1; return true; } }; };
+  const r = await collectRevenuePages(io(pages));
+  assert.equal(r.pages, 2);
+  assert.deepEqual(r.rows.map((x) => x.netYen), [300, 200, 100]);
+  assert.equal(reconcileRevenue(r).ok, true);
+  // 2 ページ目へ移れない・押しても同じ画面のままなら、足りないまま返して書かない側に倒す
+  assert.equal(reconcileRevenue(await collectRevenuePages(io(pages.slice(0, 1)))).ok, false);
+  assert.equal(reconcileRevenue(await collectRevenuePages(io([pages[0], pages[0]]))).ok, false);
+  // 1 ページ目で合えば次を押さない
+  const one = io([page(row('10', 600))]);
+  assert.equal((await collectRevenuePages({ ...one, next: async () => assert.fail('押さない') })).pages, 1);
 });

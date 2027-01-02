@@ -70,6 +70,15 @@ async function scrapeBookmarks(page, known, handle) {
   return [...seen.values()];
 }
 
+/** 1 件も読めないときに、どこで読めなくなったかを次に直す人へ残す。件数と開いている場所だけで、投稿の中身は出さない */
+async function describeEmptyPage(page) {
+  const n = await page.evaluate(() => {
+    const count = (selector) => document.querySelectorAll(selector).length;
+    return { article: count('article'), status: count('a[href*="/status/"]'), articleStatus: count('article a[href*="/status/"]'), cell: count('[data-testid="cellInnerDiv"]'), progress: count('[role="progressbar"]') };
+  });
+  return `${new URL(page.url()).pathname} article ${n.article}・投稿リンク ${n.status}（article 内 ${n.articleStatus}）・一覧の枠 ${n.cell}・読み込み中 ${n.progress}`;
+}
+
 /** 外部リンクを開き、最終 URL・題名・本文の文字・画面の撮影を取る */
 async function captureLink(context, href, dir) {
   const page = await context.newPage();
@@ -144,7 +153,7 @@ async function main() {
     const { fresh } = takeUntilKnown(seen, known, { all: flags.all });
     const targets = fresh.slice(0, LIMIT);
     log(`画面で見えた ${seen.length} 件 / 台帳に無い ${fresh.length} 件 / 取り込む ${targets.length} 件`);
-    if (seen.length === 0 && known.size > 0) throw new Error('ブックマークを 1 件も読めなかった（画面の形が変わった可能性。台帳は書かない）');
+    if (seen.length === 0 && known.size > 0) throw new Error(`ブックマークを 1 件も読めなかった（画面の形が変わった可能性。台帳は書かない）: ${await describeEmptyPage(page)}`);
     log(`引用 ${targets.filter((b) => b.quoteHref).length} 件 / 本文なし ${targets.filter((b) => !b.text).length} 件 / 本文が途中まで ${targets.filter((b) => b.truncated).length} 件`);
     if (flags.dryRun || targets.length === 0) return;
 
