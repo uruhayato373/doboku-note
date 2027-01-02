@@ -820,7 +820,7 @@
       "work": "pe-fugoukaku-ichinen",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/cover",
         "scene-001": "pe-construction/pe-fugoukaku-ichinen/youtube.longform/scene-001",
@@ -945,11 +945,12 @@
       "platform": {
         "id": "hO84fpiE3mY",
         "url": "https://www.youtube.com/watch?v=hO84fpiE3mY",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/pe-construction/pe-fugoukaku-ichinen/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2027-01-02T03:42:07.552Z"
+        },
+        "publishedAt": "2027-01-02T03:15:20.000Z"
       },
       "thumbnail": {
         "status": "set",

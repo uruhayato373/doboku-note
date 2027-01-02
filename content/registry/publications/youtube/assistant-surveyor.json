@@ -84,7 +84,7 @@
       "work": "as-keisan-tekeisan-tooshi",
       "account": "youtube:main",
       "format": "longform",
-      "status": "scheduled",
+      "status": "published",
       "media": {
         "cover": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/cover",
         "scene-001": "assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.longform/scene-001",
@@ -255,11 +255,12 @@
       "platform": {
         "id": "RZLfR6S3bLE",
         "url": "https://www.youtube.com/watch?v=RZLfR6S3bLE",
-        "privacy": "private",
+        "privacy": "public",
         "evidence": {
-          "kind": "publisher-live-check",
-          "ref": "content/sns/video-packs/assistant-surveyor/as-keisan-tekeisan-tooshi/youtube.json#longform"
-        }
+          "kind": "youtube-api",
+          "ref": "videos.list@2027-01-02T03:42:07.552Z"
+        },
+        "publishedAt": "2027-01-01T11:30:16.000Z"
       },
       "thumbnail": {
         "status": "set",
